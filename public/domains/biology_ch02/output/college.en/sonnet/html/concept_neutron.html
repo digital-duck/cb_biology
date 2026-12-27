@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,27 +43,12 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="neutron">Neutron</h2>
-<p><strong>Definition.</strong> A neutron is a subatomic particle with electric charge $q = 0$ and rest mass $m_n \approx 1.6749 \times 10^{-27}\ \text{kg} \approx 1.00867\ \text{u}$, found together with protons in atomic nuclei. Together with the number of protons $Z$ (atomic number), the number of neutrons $N$ in a nucleus determines the mass number $A = Z + N$. Nuclei with the same $Z$ but different $N$ are isotopes of the same element; the neutron is thus the quantity that distinguishes isotopes from one another, since $Z$ alone fixes the element.</p>
-<p><strong>Worked example.</strong> Carbon-12 and carbon-14 are both isotopes of carbon ($Z = 6$), differing only in neutron number. For $^{12}\text{C}$: $A = 12$, so $N = A - Z = 12 - 6 = 6$ neutrons. For $^{14}\text{C}$: $N = 14 - 6 = 8$ neutrons. The extra two neutrons make $^{14}\text{C}$ unstable; it decays by converting a neutron into a proton plus an emitted electron,</p>
-$$
-n \rightarrow p^+ + e^-,
-$$
-<p>with a half-life of about $5730$ years — the basis of radiocarbon dating.</p>
-<p><strong>Key theorem (mass–energy balance).</strong> In any such nuclear process, total mass–energy is conserved: for reactants and products with rest masses $m_i$,</p>
-$$
-\sum_i m_i c^2 = \sum_f m_f c^2 + Q,
-$$
-<p>where $Q$ is the released kinetic energy. Because a free neutron ($m_n c^2 = 939.565\ \text{MeV}$) has slightly more mass–energy than a proton plus electron ($m_p c^2 + m_e c^2 \approx 938.783\ \text{MeV}$), the decay of a free neutron releases $Q \approx 0.782\ \text{MeV}$. This confirms that a free neutron is unstable, in contrast to neutrons bound within most stable nuclei.</p>
-<p><strong>Lab cell (SymPy).</strong></p>
-<pre><code>from sympy import symbols, Rational
-
-m_n, m_p, m_e, c = symbols('m_n m_p m_e c', positive=True)
-Q = (m_n - m_p - m_e) * c**2
-
-values = {m_n: 939.565, m_p: 938.272, m_e: 0.511, c: 1}  # MeV/c^2 units
-print(Q.subs(values))  # released energy in MeV</code></pre>
+<p>The neutron is an electrically neutral particle residing in the atomic nucleus alongside protons. Its mass, $1.675 \times 10^{-27}\text{ kg}$ (about $1.0087$ atomic mass units), is slightly greater than that of the proton, and its existence explains a puzzle that troubled early 20th-century physicists: why do atoms of the same element sometimes have different masses? Ernest Rutherford had proposed in 1920 that the nucleus might contain a neutral particle to account for the "missing" mass beyond what protons alone could supply, but no one could detect it directly, since detectors of the era relied on charge to register particles. James Chadwick resolved this in 1932 by bombarding beryllium with alpha particles and observing a radiation that could knock protons out of paraffin wax yet left no trace in a charge-sensitive detector. He correctly interpreted this as a neutral particle with roughly the mass of a proton — the neutron — earning him the 1935 Nobel Prize in Physics.</p>
+<p><strong>Worked example.</strong> Consider carbon: every carbon atom has 6 protons (defining it as carbon), but the number of neutrons can vary. Carbon-12 has 6 neutrons ($6p + 6n = 12$ mass units), while carbon-14 has 8 neutrons ($6p + 8n = 14$). These are isotopes — same element, different neutron count, different mass and different nuclear stability. Carbon-14 is unstable and undergoes radioactive decay at a known rate, which is exactly why it is used in radiocarbon dating.</p>
+<p><strong>Problem-solving application.</strong> Given an isotope notation like $^{23}_{11}\text{Na}$, you can find the neutron count directly: mass number ($A = 23$) minus atomic number ($Z = 11$) gives $N = A - Z = 12$ neutrons. This simple subtraction is a standard tool for identifying isotopes, predicting nuclear stability (nuclei with neutron-to-proton ratios far from typical values tend to be radioactive), and balancing nuclear equations in fission and fusion reactions, where the total number of protons and neutrons must be conserved on both sides.</p>
+<p>Because neutrons carry no charge, they are not repelled by the positively charged nucleus, making them effective projectiles for inducing nuclear reactions — a property later exploited in nuclear fission reactors and weapons research.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>
