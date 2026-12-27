@@ -115,6 +115,7 @@ _LLM_TO_MODEL: dict[str, str] = {
     "ollama:gemma3":                    "gemma3",
     "ollama:gemma4":                    "gemma4",
     "claude_cli:claude-sonnet-5":     "sonnet",
+    "claude_cli:claude-sonnet-5-6":   "sonnet",
     "claude_cli:claude-haiku-4-5-20251001": "haiku",
     "claude_cli:claude-opus-4-8":       "opus",
 }
