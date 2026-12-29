@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vbnc State | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="vbnc-state">Vbnc State</h2>
+<p>The <strong>viable but nonculturable (VBNC) state</strong> is a dormant survival state in which prokaryotes, best studied in bacteria, remain alive but fail to grow on the culture media that normally support them. Triggers include cold, starvation, high salinity, and disinfectants such as chlorine. VBNC cells typically have very low metabolic activity, keep their membranes intact, and may regain culturability (<strong>resuscitate</strong>) once conditions improve.</p>
+<p>A negative culture therefore does not prove that a sample is free of living cells. VBNC cells also differ from <strong>endospores</strong>, which are specialized, highly resistant structures that only some bacteria form, and from <strong>persisters</strong>, which tolerate antibiotics but can usually grow on standard media once the drug is removed.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A lab tests cold seawater for <em>Vibrio vulnificus</em> using species-specific methods and obtains:</p>
+<li>Total cells: $1.0 \times 10^6$ cells/mL</li>
+<li>Cells with intact membranes: $4.0 \times 10^5$ cells/mL</li>
+<li>Plate count: $2.0 \times 10^2$ colony-forming units (CFU)/mL</li>
+<p><strong>Estimate the VBNC population.</strong> Assuming each colony came from one cell and intact membranes indicate viability:</p>
+$$N_{\text{VBNC}} \approx N_{\text{intact}} - N_{\text{culturable}} = 4.0 \times 10^5 - 2.0 \times 10^2 \approx 4.0 \times 10^5 \text{ cells/mL}$$
+<p>Plating detects only $0.05\%$ of the apparently viable cells. Because an intact membrane is only a proxy for life, a stronger study would also check for activity, such as gene expression or respiration.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A cold-stressed culture shows fewer than 1 CFU/mL. Six hours after warming, it shows $10^5$ CFU/mL. Did dormant cells resuscitate, or did a few undetected culturable cells simply multiply? Under these conditions, the fastest doubling time is 1 hour.</p>
+<p><strong>Strategy:</strong> Test the most generous case for regrowth. Suppose there was 1 culturable cell/mL at the start and it began dividing immediately:</p>
+$$N = N_0 \times 2^{t/g} = 1 \times 2^{6/1} = 64 \text{ CFU/mL}$$
+<p>Here $N_0$ is the starting number, $t$ is elapsed time, and $g$ is the doubling time.</p>
+<p><strong>Conclusion:</strong> Regrowth can explain at most 64 CFU/mL, far below $10^5$. Most of the recovered cells must have resuscitated.</p>
+<p><strong>Try it:</strong> A water treatment plant reports zero colonies after chlorination. What would you do before declaring the water safe? A good answer pairs culturing with a culture-independent viability test, such as PMA-qPCR, which suppresses DNA signal from cells with damaged membranes. It also recognizes that a positive result shows intact target cells, but not necessarily that they can resuscitate or cause disease.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phytochrome System | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phytochrome-system">Phytochrome System</h2>
+<h3 id="定义">定义</h3>
+<p><strong>光敏色素（phytochrome）</strong>是植物感受红光和远红光的光受体蛋白，有两种可以相互转换的形式：</p>
+<li><strong>Pr</strong>：主要吸收红光（约 $660\,\text{nm}$），吸收后转为 Pfr。植物最初合成的就是这种形式。</li>
+<li><strong>Pfr</strong>：主要吸收远红光（约 $730\,\text{nm}$），吸收后转回 Pr。它是主要的<strong>生理活性形式</strong>，可进入细胞核调控基因表达。</li>
+<p>在黑暗中，Pfr 还会缓慢地自发变回 Pr（暗逆转），部分 Pfr 也会被降解。阳光中红光相对充足，所以白天 Pfr 比例较高；树荫下的红光大多被上层叶片吸收，Pfr 比例下降，许多喜阳植物因此加速伸长茎秆（避荫反应）。</p>
+<p><strong>解题关键</strong>：对于可被红光/远红光逆转的反应，连续短暂照光时，通常<strong>由最后一次照光决定结果</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>需光萌发的莴苣种子吸水后，在黑暗中接受下列短暂照光（R = 红光，FR = 远红光），哪组的萌发率高？</p>
+<p>| 组别 | 处理 | 最后的主要形式 | 结果 | |---|---|---|---| | 甲 | R | Pfr | 萌发率高 | | 乙 | R → FR | Pr | 萌发率低 | | 丙 | R → FR → R | Pfr | 萌发率高 |</p>
+<p><strong>思路</strong>：先找最后一次光照，再判断它产生哪种形式，最后由 Pfr 的多少推断反应。</p>
+<h3 id="解题应用-控制开花时间">解题应用：控制开花时间</h3>
+<p><strong>问题</strong>：某短日植物的临界夜长为 10 小时，即连续黑暗超过 10 小时才开花。当地夜长为 14 小时。花农想推迟开花，应怎么办？</p>
+<p><strong>分析</strong>：决定开花的关键是<strong>连续黑暗的长度</strong>。</p>
+<li>在第 7 小时给一次红光：Pr 转为 Pfr，长夜被分成两段约 7 小时的短夜。两段都不足 10 小时，因此<strong>不开花</strong>。</li>
+<li>红光后立即照远红光：Pfr 转回 Pr，红光的打断作用被抵消，植物<strong>仍能开花</strong>。</li>
+<p>所以花农应在半夜补充红光，且之后不能再照远红光。</p>
+<p><strong>举一反三</strong>：长日植物在夜长短于临界值时开花。若它处于长夜环境，半夜的红光闪照通常会<strong>促进</strong>开花。</p>
+<p><strong>易错提醒</strong>：不要把 Pfr 的暗逆转当成植物唯一的“计时器”。测量昼夜长短还需要<strong>生物钟</strong>参与，光敏色素主要负责向植物传递光信号。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

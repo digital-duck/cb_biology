@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rhizosphere | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rhizosphere">Rhizosphere</h2>
+<p><strong>Definition.</strong> The <strong>rhizosphere</strong> is the narrow zone of soil, typically a few millimeters thick, that is directly influenced by living plant roots and the microorganisms around them. Roots release <strong>exudates</strong> (sugars, amino acids, organic acids), mucilage, and shed cells. These feed bacteria and fungi, so microbial populations are often 10 to 100 times denser here than in the surrounding <strong>bulk soil</strong>.</p>
+<p>As a biological factor in soil formation, the rhizosphere speeds the conversion of rock-derived minerals into soil. Respiring roots and microbes release $\mathrm{CO_2}$, which forms carbonic acid. Together with organic acids and root-released $\mathrm{H^+}$, it dissolves minerals. Mucilage and fungal threads also bind particles into stable <strong>aggregates</strong>, while dead roots and microbes add organic matter.</p>
+<pre class="mermaid">flowchart LR
+    A[Plant root] -->|exudates| B[Microbial growth]
+    A -->|CO2, H+, organic acids| C[Mineral weathering]
+    B -->|CO2, acids| C
+    B -->|sticky polymers| D[Soil aggregation]
+    B -->|dead cells| E[Organic matter]
+    C --> F[Nutrient release]
+    F -->|uptake| A</pre>
+<p><em>How root activity drives microbial growth, weathering, aggregation, and nutrient cycling in the rhizosphere.</em></p>
+<p><strong>Worked example.</strong> A student measures $8 \times 10^{8}$ bacteria per gram of dry soil next to wheat roots and $4 \times 10^{7}$ per gram in bulk soil. The <strong>R/S ratio</strong> (rhizosphere to soil) is</p>
+$$\text{R/S} = \frac{8 \times 10^{8}}{4 \times 10^{7}} = 20$$
+<p>Bacteria are 20 times more abundant near the roots. This is consistent with exudates supplying carbon, which usually limits microbial growth in soil.</p>
+<p><strong>Problem-solving application.</strong> <em>A field has alkaline soil (pH 8), where iron is poorly soluble. Maize seedlings turn yellow between their leaf veins, but a neighboring grass stays green. Propose an explanation.</em></p>
+<li><strong>Identify the symptom.</strong> Yellowing between the veins of young leaves suggests iron deficiency, since iron is needed to make chlorophyll.</li>
+<li><strong>Locate the constraint.</strong> The soil may contain plenty of iron, but at high pH it is locked in insoluble $\mathrm{Fe^{3+}}$ compounds.</li>
+<li><strong>Apply the concept.</strong> Plants can modify their own rhizosphere. Many grasses secrete <strong>phytosiderophores</strong>, molecules that bind $\mathrm{Fe^{3+}}$ and carry it into the root. The neighboring grass may release more of them than this maize variety does.</li>
+<li><strong>Test it.</strong> Grow both plants in the same soil, collect root exudates, and compare their iron-binding capacity. If the explanation is correct, the grass exudates should dissolve more iron.</li>
+<p>The key strategy is to ask what the root and its microbes are changing <em>locally</em>. A bulk soil test may not reflect the conditions a root actually experiences.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telomerase | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="telomerase">Telomerase</h2>
+<p><strong>端粒酶</strong>（telomerase）是一种核糖核蛋白复合体，能向染色体末端添加端粒重复序列。它主要由两部分组成：催化亚基 TERT（一种逆转录酶）和自带的 RNA 模板 TERC。人类端粒的重复单位是 $5'\text{-TTAGGG-}3'$。</p>
+<p>它解决的是<strong>末端复制问题</strong>：DNA 聚合酶只能沿 $5' \to 3'$ 方向合成，且需要引物。后随链最末端的 RNA 引物被去除后，缺口无法补齐，因此线性染色体会随细胞分裂逐渐缩短。</p>
+<p>端粒酶的工作分三步循环进行：</p>
+<li><strong>结合</strong>：TERC 模板与染色体 $3'$ 单链突出端配对。</li>
+<li><strong>延伸</strong>：TERT 以 RNA 为模板合成 DNA，使 $3'$ 端加长。</li>
+<li><strong>移位</strong>：酶向新末端移动，重复上述过程。</li>
+<p>随后，引物酶和 DNA 聚合酶以延长的链为模板合成互补链。</p>
+<p>端粒酶在生殖细胞和多数干细胞中有活性，在大多数体细胞中活性很低或检测不到，而约 85–90% 的人类癌症重新激活了它。</p>
+<h3 id="例题">例题</h3>
+<p>某体细胞的端粒长 $10{,}000$ bp，每次分裂缩短 $100$ bp。当端粒缩至 $4{,}000$ bp 时，细胞停止分裂（复制性衰老）。它最多能分裂几次？</p>
+<p><strong>解</strong>：可损耗的长度为 $10{,}000 - 4{,}000 = 6{,}000$ bp，因此</p>
+$$n = \frac{6{,}000 \text{ bp}}{100 \text{ bp/次}} = 60 \text{ 次}$$
+<p>这与培养的人类成纤维细胞约 40–60 次的分裂上限（海弗利克极限）相符。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：若上述细胞被导入 TERT 基因，每次分裂平均补回 $80$ bp，分裂上限如何变化？这对抗癌药物设计有何启示？</p>
+<p><strong>分析</strong>：每次分裂的净缩短量变为 $100 - 80 = 20$ bp，因此</p>
+$$n = \frac{6{,}000}{20} = 300 \text{ 次}$$
+<p>分裂潜力提高到原来的 $5$ 倍。如果补回量不少于 $100$ bp，端粒就不再净缩短，细胞在这一限制上可以“永生化”。</p>
+<p>反过来，抑制端粒酶可使癌细胞端粒重新缩短。但要注意两点：</p>
+<li><strong>起效延迟</strong>：若癌细胞端粒还剩 $2{,}000$ bp 的可损耗长度，每次缩短 $100$ bp，仍需约 $20$ 次分裂才会受限。</li>
+<li><strong>潜在副作用与耐药</strong>：干细胞可能受影响；部分癌细胞还能通过基于重组的 ALT 途径维持端粒。</li>
+<p>解这类题的关键是先求<strong>每次分裂的净变化量</strong>，再用可损耗长度除以它。还要记住，永生化并不等于癌变，癌变通常还需要其他突变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antigen Presenting Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antigen-presenting-cell">Antigen Presenting Cell</h2>
+<p><strong>Definition.</strong> An antigen-presenting cell (APC) is an immune cell that captures antigen, processes it into peptides, and displays those peptides on major histocompatibility complex (MHC) molecules for T cells to inspect. The "professional" APCs are dendritic cells, macrophages, and B cells. They express MHC class II and can supply the costimulatory signals (such as CD80/CD86) needed for T cell activation. Almost all nucleated cells present peptides on MHC class I, but they are not usually called professional APCs.</p>
+<p>The pathway depends mainly on where the antigen comes from:</p>
+<li><strong>MHC I:</strong> Proteins in the cytosol (for example, viral proteins made inside the cell) are cut by the proteasome, moved into the endoplasmic reticulum by the TAP transporter, and shown to <strong>CD8⁺</strong> T cells.</li>
+<li><strong>MHC II:</strong> Proteins taken in from outside are digested in endosomes and lysosomes, loaded onto MHC II, and shown to <strong>CD4⁺</strong> T cells.</li>
+<p>Dendritic cells can also place external antigen on MHC I, a process called <strong>cross-presentation</strong>.</p>
+<pre class="mermaid">flowchart LR
+    A[External antigen] --> B[Endosomal digestion]
+    B --> C[Peptide on MHC II]
+    C --> D[CD4+ T cell]
+    E[Cytosolic antigen] --> F[Proteasome]
+    F --> G[TAP into ER]
+    G --> H[Peptide on MHC I]
+    H --> I[CD8+ T cell]</pre>
+<p><em>The two main routes of antigen processing and presentation.</em></p>
+<p><strong>Worked example.</strong> A bacterium that lives outside cells enters a skin wound. Which cells respond?</p>
+<li>A dendritic cell engulfs the bacterium by phagocytosis.</li>
+<li>The phagosome fuses with lysosomes, which digest bacterial proteins into peptides.</li>
+<li>The peptides bind MHC II, and the complex moves to the cell surface.</li>
+<li>The dendritic cell migrates to a lymph node and increases its costimulatory molecules.</li>
+<li>A CD4⁺ T cell with a matching receptor binds, receives both signals, and proliferates.</li>
+<li>These helper T cells then help B cells make antibodies and strengthen macrophage killing.</li>
+<p><strong>Problem-solving application.</strong> A patient has a loss-of-function mutation in TAP. Predict the effect.</p>
+<p><em>Reasoning:</em> TAP supplies the ER with most peptides for MHC I. Without it, MHC I molecules are poorly loaded and unstable, so few reach the surface. Developing CD8⁺ T cells depend on MHC I for selection in the thymus, so their numbers typically fall. The MHC II pathway does not use TAP, so CD4⁺ responses should remain largely intact.</p>
+<p><em>Try it:</em> A vaccine contains only a killed virus. Which T cell type will it activate most directly, and what would improve the other response?</p>
+<p><em>Answer:</em> The killed virus cannot make new proteins inside cells, so it mainly enters the MHC II route and activates CD4⁺ T cells. Some cross-presentation may occur. A live attenuated, viral vector, or mRNA vaccine causes host cells to make antigen in the cytosol, which strengthens CD8⁺ activation.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Replication Cycle | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viral-replication-cycle">Viral Replication Cycle</h2>
+<p><strong>病毒复制周期</strong>是病毒利用宿主细胞的原料、能量和合成机器，产生并释放新病毒颗粒（virion）的过程。病毒自身不能独立增殖，通常经历以下六步：</p>
+<li><strong>吸附</strong>：病毒表面蛋白与细胞的特异性受体结合，这决定了它能感染哪些细胞。</li>
+<li><strong>进入</strong>：通过膜融合、内吞或注入核酸等方式进入细胞。</li>
+<li><strong>脱壳</strong>：衣壳解离，释放基因组。</li>
+<li><strong>复制与表达</strong>：复制基因组，并合成病毒蛋白。DNA 病毒多在细胞核内复制，RNA 病毒多在细胞质中复制，但都有例外。例如 HIV 先将 RNA 逆转录为 DNA，再整合进宿主基因组。</li>
+<li><strong>组装</strong>：基因组与衣壳蛋白装配成新颗粒。</li>
+<li><strong>释放</strong>：通过裂解细胞或出芽离开。有些病毒（如 HIV）还需经蛋白酶切割<strong>成熟</strong>，才具有感染性。</li>
+<h3 id="例题-计算病毒扩增">例题：计算病毒扩增</h3>
+<p><strong>裂解量</strong>是指一个受感染细胞平均释放的病毒颗粒数。假设 $10^4$ 个细胞各被一个病毒感染，裂解量为 $200$。</p>
+<p>第一轮释放的病毒数为：</p>
+$$10^4 \times 200 = 2\times 10^6$$
+<p>若其中只有 $10\%$ 成功感染新细胞（每个细胞仅感染一个病毒，且细胞充足），则有 $2\times 10^5$ 个细胞被感染。第二轮释放：</p>
+$$2\times 10^5 \times 200 = 4\times 10^7$$
+<p>每一轮的有效扩增倍数为 $200 \times 10\% = 20$。因此，降低裂解量或感染成功率，都能抑制病毒扩散。</p>
+<h3 id="解题应用-推断药物作用于哪一步">解题应用：推断药物作用于哪一步</h3>
+<p><strong>问题</strong>：研究者让细胞同步感染 HIV，再于不同时间加入药物。药物 X 在感染后 0–2 小时加入可阻止感染，4 小时后加入则基本无效。药物 Y 即使在 12 小时后加入，仍能显著减少<strong>有感染性</strong>的子代病毒。二者可能作用于哪一步？</p>
+<p><strong>分析思路</strong>：如果药物的靶步骤已经完成，再加药就来不及了。</p>
+<li><strong>药物 X</strong>：靶点是早期步骤，可能是吸附、进入或逆转录。要进一步区分，可检测细胞内是否出现病毒 DNA：若病毒已进入细胞却没有生成 DNA，则支持它抑制逆转录。</li>
+<li><strong>药物 Y</strong>：靶点是晚期步骤，可能是组装、释放或成熟。若病毒颗粒数量基本正常，但大多没有感染性，则最可能是蛋白酶抑制剂。</li>
+<p><strong>迁移练习</strong>：流感药物奥司他韦抑制神经氨酸酶，使新病毒难以脱离细胞表面。它阻断的是哪一步？为什么它在感染早期使用效果更好？（提示：阻断的是释放；结合上面的逐轮扩增来思考。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

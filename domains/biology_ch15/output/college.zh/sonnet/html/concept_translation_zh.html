@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translation | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="translation">Translation</h2>
+<p><strong>翻译</strong>（translation）是核糖体读取 mRNA、借助 tRNA 合成多肽链的过程。mRNA 按 $5'\to3'$ 方向被读取，每三个核苷酸构成一个<strong>密码子</strong>；多肽从 N 端向 C 端延伸。tRNA 用<strong>反密码子</strong>与密码子配对，另一端携带对应的氨基酸。</p>
+<p>翻译分为三个阶段：</p>
+<li><strong>起始</strong>：核糖体小亚基结合 mRNA，起始 tRNA 识别起始密码子 AUG，随后大亚基加入。起始 tRNA 位于 P 位点。</li>
+<li><strong>延伸</strong>：携带氨基酸的 tRNA 进入 A 位点；rRNA 催化形成肽键；核糖体沿 mRNA 移动一个密码子，空载 tRNA 经 E 位点离开。此循环不断重复。</li>
+<li><strong>终止</strong>：A 位点遇到 UAA、UAG 或 UGA 时，释放因子结合，多肽链被水解释放，核糖体解体。</li>
+<h3 id="例题">例题</h3>
+<p>写出下列 mRNA 编码的多肽：</p>
+$$5'\text{-GGAUGUUUGGCAAAUAAGC-}3'$$
+<p><strong>解题步骤：</strong></p>
+<li>找到起始密码子 AUG，由它确定阅读框。</li>
+<li>从 AUG 起每三个碱基一组：GG｜AUG｜UUU｜GGC｜AAA｜UAA｜GC</li>
+<li>查密码子表，遇到终止密码子即停止。</li>
+<p><strong>答案：</strong> Met–Phe–Gly–Lys。UAA 不编码氨基酸，起始密码子之前和终止密码子之后的碱基也不被翻译。</p>
+<p>识别 GGC 的 tRNA，若按标准碱基配对，反密码子为 $5'\text{-GCC-}3'$（注意两条链反向平行）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：无义突变。</strong> 若密码子 AAA 的第一个 A 变为 U，会怎样？</p>
+<p>AAA 变成终止密码子 UAA，翻译提前结束，产物只有 Met–Phe–Gly。</p>
+<p><strong>问题二：移码突变。</strong> 若在 AUG 后插入一个 A，会怎样？</p>
+<p>新的读法为 AUG｜AUU｜UGG｜CAA｜AUA｜AGC，产物变为 Met–Ile–Trp–Gln–Ile–Ser…。下游阅读框全部改变，原终止密码子也不再被识别。</p>
+<p><strong>问题三：能量估算。</strong> 合成含 300 个氨基酸的多肽，大约消耗多少高能磷酸键？</p>
+<p>每个氨基酸连接到 tRNA 时消耗 2 个（ATP → AMP）；延伸中进位和移位各消耗 1 个 GTP。因此总量约为</p>
+$$4\times300=1200$$
+<p>这是近似值，未细算起始、终止和校对的消耗。可见蛋白质合成是细胞中耗能很高的过程。</p>
+<p><strong>解题要诀：</strong> 先定方向，再找 AUG，然后逐个密码子读取，直到终止密码子。分析突变时，先判断阅读框是否改变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

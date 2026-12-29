@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stomata | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="stomata">Stomata</h2>
+<p><strong>气孔（stomata）</strong>是植物表皮上由一对<strong>保卫细胞（guard cells）</strong>围成的小孔，主要分布在叶片上。CO₂ 经气孔进入叶内供光合作用利用，O₂ 和水蒸气经气孔散出。因此植物面临一个权衡：气孔张开有利于固定碳，但也会因蒸腾作用失水。</p>
+<p><strong>开闭机制</strong>取决于保卫细胞的膨压：</p>
+<li><strong>张开</strong>：光照（尤其蓝光）激活质子泵，K⁺ 进入保卫细胞，细胞内水势下降，水随渗透作用流入，膨压升高。保卫细胞靠孔一侧的壁较厚，加上纤维素微纤丝呈辐射状排列，使细胞膨胀时向外弯曲，孔随之张开。</li>
+<li><strong>关闭</strong>：缺水时植物激素<strong>脱落酸（ABA）</strong>增多，促使 K⁺ 等离子流出，水随之流出，保卫细胞变软，孔闭合。</li>
+<h3 id="例题-计算气孔密度">例题：计算气孔密度</h3>
+<p>撕取叶片下表皮制片，显微镜视野直径为 0.40 mm，视野内数到 25 个气孔。求气孔密度。</p>
+<p><strong>解：</strong> 视野面积为</p>
+$$A=\pi r^2=\pi\times(0.20\ \text{mm})^2\approx 0.126\ \text{mm}^2$$
+$$\text{气孔密度}=\frac{25}{0.126\ \text{mm}^2}\approx 2.0\times10^2\ \text{个/mm}^2$$
+<p>实际实验中应随机选取多个视野取平均值，以减小抽样误差。</p>
+<h3 id="解题应用-分析-光合午休">解题应用：分析“光合午休”</h3>
+<p><strong>问题：</strong> 某植物在晴朗炎热的夏日，上午光合速率持续上升，正午光照最强时反而下降，傍晚前又略有回升。请解释原因。</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找限制因素</strong>：正午光照充足，所以下降不是光照不足造成的。</li>
+<li><strong>联系环境</strong>：高温、干燥使蒸腾加快，叶片失水超过根系供水。</li>
+<li><strong>推出气孔反应</strong>：ABA 信号增强，气孔部分关闭。</li>
+<li><strong>得出结果</strong>：CO₂ 进入减少，卡尔文循环减慢，光合速率下降。午后气温降低、水分状况改善，气孔重新张开，速率回升。</li>
+<p><strong>验证方法：</strong> 同时测量气孔导度和叶肉细胞间隙 CO₂ 浓度。若两者在正午一起下降，说明气孔限制是主要原因；若气孔导度下降而胞间 CO₂ 浓度不变或升高，则应考虑高温或强光损害了叶肉细胞的光合能力。</p>
+<p><strong>迁移思考：</strong> 仙人掌等景天酸代谢（CAM）植物通常在夜间开放气孔，吸收 CO₂ 并以苹果酸形式储存，白天关闭气孔，再释放 CO₂ 进行光合作用。夜间较凉、湿度较高，所以这种方式能显著减少失水。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

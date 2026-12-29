@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemoglobin | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hemoglobin">Hemoglobin</h2>
+<p><strong>血红蛋白</strong>（hemoglobin, Hb）是红细胞中运输氧气的蛋白质，由四个亚基组成（成人主要为两个α亚基和两个β亚基）。每个亚基含一个血红素基团，其中心的 Fe²⁺ 可逆地结合一个 O₂，因此一个血红蛋白分子最多携带四个 O₂。</p>
+<p>它的关键特性是<strong>协同结合</strong>：一个亚基结合 O₂ 后，蛋白质构象改变，使其余亚基更容易结合氧。因此氧解离曲线呈S形：在肺部（氧分压约 100 mmHg）几乎饱和，在组织（静息时约 40 mmHg）则释放一部分氧。CO₂ 增多或 pH 降低会使曲线右移，促进放氧，称为<strong>波尔效应</strong>。</p>
+<h3 id="例题-血液向组织输送了多少氧">例题：血液向组织输送了多少氧？</h3>
+<p>已知血红蛋白浓度为 150 g/L，每克最多结合 1.34 mL O₂；动脉血氧饱和度为 97%，静脉血为 75%；心输出量为 5 L/min。忽略血浆中溶解的少量氧。</p>
+<li>最大携氧量：$150 \times 1.34 = 201\ \text{mL/L}$</li>
+<li>动脉血氧含量：$201 \times 0.97 \approx 195\ \text{mL/L}$</li>
+<li>静脉血氧含量：$201 \times 0.75 \approx 151\ \text{mL/L}$</li>
+<li>每分钟释放氧量：$(195 - 151) \times 5 = 220\ \text{mL/min}$</li>
+<p>可见静息时血液只卸下了一小部分氧，其余是运动或缺氧时可动用的储备。</p>
+<h3 id="应用-贫血患者">应用：贫血患者</h3>
+<p><strong>问题：</strong> 某患者血红蛋白降至 75 g/L，动脉血氧饱和度仍为 97%。若组织耗氧量和心输出量不变，静脉血氧饱和度是多少？</p>
+<p><strong>分析：</strong></p>
+<li>最大携氧量：$75 \times 1.34 = 100.5\ \text{mL/L}$</li>
+<li>动脉血氧含量：$100.5 \times 0.97 \approx 97.5\ \text{mL/L}$</li>
+<li>每升血液仍需释放 $220 \div 5 = 44\ \text{mL}$</li>
+<li>静脉血氧含量：$97.5 - 44 = 53.5\ \text{mL/L}$</li>
+<li>静脉血氧饱和度：$53.5 \div 100.5 \approx 53\%$</li>
+<p><strong>结论：</strong> 饱和度正常不代表血氧含量正常。饱和度是“已占用结合位点的比例”，含量还取决于血红蛋白的总量。患者的氧储备明显减少，身体常通过加快心率、增加心输出量来代偿。</p>
+<p><strong>延伸思考：</strong> 一氧化碳与血红素的亲和力约为氧的 200 倍以上。它不仅占据结合位点，还使曲线左移，让已结合的氧更难释放。想一想：为什么一氧化碳中毒可能比失去同等比例血红蛋白的贫血更危险？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

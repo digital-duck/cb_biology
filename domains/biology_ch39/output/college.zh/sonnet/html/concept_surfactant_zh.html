@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surfactant | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="surfactant">Surfactant</h2>
+<p><strong>肺表面活性物质</strong>（surfactant）是由肺泡Ⅱ型上皮细胞分泌的脂质与蛋白质混合物，能降低肺泡内气液界面的表面张力。其中脂质约占90%，以二棕榈酰磷脂酰胆碱（DPPC）为主；蛋白质约占10%，其中SP-B和SP-C帮助脂质铺展，SP-A和SP-D参与免疫防御。</p>
+<p>磷脂的亲水头部朝向液体，疏水尾部朝向空气，插在水分子之间，削弱水分子间的相互吸引。呼气时肺泡缩小，这些分子排列得更紧密，表面张力随之进一步降低。其结果是吸气更省力，小肺泡也不易塌陷。</p>
+<h3 id="例题">例题</h3>
+<p>把肺泡近似为球形，维持其张开所需的压强由拉普拉斯定律给出：</p>
+$$P=\frac{2T}{r}$$
+<p>其中 $T$ 为表面张力，$r$ 为半径。两个相通的肺泡，半径分别为 $50\ \mu\text{m}$ 和 $100\ \mu\text{m}$。以下数值为便于计算的示意值。</p>
+<p><strong>(1) 没有表面活性物质</strong>，两者的 $T$ 均为 $0.050\ \text{N/m}$：</p>
+$$P_{\text{小}}=\frac{2(0.050)}{50\times10^{-6}}=2000\ \text{Pa},\qquad P_{\text{大}}=\frac{2(0.050)}{100\times10^{-6}}=1000\ \text{Pa}$$
+<p>气体从高压流向低压，即从小肺泡流入大肺泡，小肺泡趋于塌陷。</p>
+<p><strong>(2) 有表面活性物质</strong>，小肺泡中分子更密集，$T=0.010\ \text{N/m}$；大肺泡 $T=0.025\ \text{N/m}$：</p>
+$$P_{\text{小}}=400\ \text{Pa},\qquad P_{\text{大}}=500\ \text{Pa}$$
+<p>压强差发生反转，小肺泡不再向大肺泡排气。两处所需压强也都大幅下降。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>一名孕28周出生的早产儿呼吸急促、吸气时胸壁凹陷、血氧偏低。请解释原因并提出对策。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找出缺失因素：</strong>胎儿约从孕24周开始合成表面活性物质，通常到孕34～35周才较充足，因此该婴儿很可能含量不足。</li>
+<li><strong>推导力学后果：</strong>$T$ 升高，由 $P=2T/r$ 可知，撑开肺泡需要更大的压强，呼吸做功增加。</li>
+<li><strong>联系症状：</strong>肺泡在呼气末塌陷，气体交换面积减小，导致低氧血症。这就是新生儿呼吸窘迫综合征。</li>
+<li><strong>选择对策：</strong>经气管给予外源性表面活性物质，并用持续气道正压通气（CPAP）防止肺泡塌陷。若预计早产，可在产前给母亲注射糖皮质激素，促进胎儿肺成熟。</li>
+<p><strong>自测：</strong>若某肺泡半径不变，表面张力从 $0.025$ 升至 $0.050\ \text{N/m}$，所需压强如何变化？（答：加倍。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

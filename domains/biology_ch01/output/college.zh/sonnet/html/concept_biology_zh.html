@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biology | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="生物学">生物学</h2>
+<p><strong>生物学</strong>是研究生命的科学。生物通常由细胞构成，能进行新陈代谢、生长发育、繁殖，对刺激作出反应，并在世代间演化。病毒具有遗传物质、能够演化，却必须依赖宿主细胞才能复制，因此处于生命定义的边界。</p>
+<p>生命可按尺度分层：分子 → 细胞器 → 细胞 → 组织 → 器官 → 个体 → 种群 → 群落 → 生态系统 → 生物圈（并非所有生物都具备每一层，例如细菌没有组织和器官）。每一层都会出现单看下层部件难以预见的性质。贯穿各层的主线包括：结构与功能相适应、物质与能量流动、遗传信息传递，以及演化。</p>
+<h3 id="例题-细胞为什么通常很小">例题：细胞为什么通常很小？</h3>
+<p>把细胞近似为边长为 $L$ 的立方体，则表面积与体积之比为</p>
+$$\frac{S}{V}=\frac{6L^2}{L^3}=\frac{6}{L}$$
+<p>当 $L=1\ \mu\text{m}$ 时，比值为 $6\ \mu\text{m}^{-1}$；当 $L=10\ \mu\text{m}$ 时，比值降为 $0.6\ \mu\text{m}^{-1}$。</p>
+<p>边长扩大到 10 倍，表面积增至 100 倍，体积却增至 1000 倍。也就是说，单位体积细胞质分到的膜面积只剩十分之一，吸收养分和排出废物更难满足需要。这就是结构限制功能的典型例子。小肠上皮细胞的微绒毛则通过折叠细胞膜来增大吸收面积。</p>
+<h3 id="解题应用-用实验回答生物学问题">解题应用：用实验回答生物学问题</h3>
+<p><strong>问题：</strong>温度如何影响酵母的发酵速率？</p>
+<li><strong>提出假设：</strong>在 $15$–$35\,^\circ\text{C}$ 范围内，温度越高，发酵越快。</li>
+<li><strong>确定变量：</strong>自变量是温度；因变量是单位时间产生的 $\text{CO}_2$ 体积。</li>
+<li><strong>控制条件：</strong>各组的酵母量、葡萄糖浓度、溶液体积和 pH 保持相同。</li>
+<li><strong>设置对照与重复：</strong>用不加葡萄糖的酵母悬液作阴性对照，每个温度至少重复三次。</li>
+<li><strong>分析数据：</strong>若 $25\,^\circ\text{C}$ 下 10 分钟产气 $18\ \text{mL}$，则平均速率为 $1.8\ \text{mL/min}$。</li>
+<p><strong>解释结果时要注意：</strong>若升至 $50\,^\circ\text{C}$ 后产气明显减少，可能的原因是酶变性和细胞受损。结论应限定在实测条件内，不能认为“温度越高越好”。</p>
+<p><strong>练习：</strong>一个球形细胞的半径从 $2\ \mu\text{m}$ 增至 $6\ \mu\text{m}$，其 $S/V$ 如何变化？（提示：$S/V=3/r$。答案：从 $1.5$ 降至 $0.5\ \mu\text{m}^{-1}$，即变为原来的三分之一。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

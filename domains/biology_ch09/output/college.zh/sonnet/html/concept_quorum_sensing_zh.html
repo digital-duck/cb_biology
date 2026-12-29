@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quorum Sensing | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="quorum-sensing">Quorum Sensing</h2>
+<p><strong>定义</strong>：群体感应（quorum sensing）是细菌利用分泌的信号分子“清点人数”，并据此协调基因表达的通讯机制。这类分子称为自诱导物（autoinducer）。每个细胞持续释放少量自诱导物，细胞密度越高，局部浓度越高。浓度超过阈值后，信号与受体结合，启动发光、毒力因子分泌或生物膜形成等群体行为。革兰氏阴性菌常用酰基高丝氨酸内酯（AHL），革兰氏阳性菌常用寡肽。许多系统中，被激活的基因还包括自诱导物合成酶，形成正反馈，使整个群体近乎同步地“开启”。</p>
+<pre class="mermaid">flowchart LR
+    A[细胞密度升高] --> B[自诱导物积累]
+    B --> C{超过阈值？}
+    C -- 否 --> D[维持个体行为]
+    C -- 是 --> E[受体激活]
+    E --> F[群体基因表达]
+    F --> G[发光、毒力、生物膜]
+    E --> H[合成更多自诱导物]
+    H --> B</pre>
+<p><em>群体感应的阈值开关与正反馈回路。</em></p>
+<p><strong>例题</strong>：费氏弧菌（<em>Aliivibrio fischeri</em>）生活在夏威夷短尾乌贼的发光器官中。为什么它在器官内发光，在开阔海水中却几乎不发光？</p>
+<p><strong>解答</strong>：</p>
+<li>合成酶 LuxI 产生 AHL，AHL 可自由扩散穿过细胞膜。</li>
+<li>在海水中细胞稀疏，AHL 扩散流失，达不到阈值。</li>
+<li>在发光器官内细胞密集且空间封闭，AHL 积累并结合受体 LuxR。</li>
+<li>LuxR–AHL 复合物激活 <em>lux</em> 操纵子，产生荧光素酶，同时增加 LuxI，信号进一步放大。</li>
+<p>可见细菌感知的实际上是信号浓度，它同时受细胞密度和扩散条件影响。</p>
+<p><strong>解题应用</strong>：铜绿假单胞菌借助群体感应调控生物膜和毒力。研究者比较三种菌株在高密度下的表现：</p>
+<p>| 菌株 | 生物膜 | 外加 AHL 后 | |---|---|---| | 野生型 | 成熟 | 成熟 | | 突变株甲 | 薄弱 | 恢复成熟 | | 突变株乙 | 薄弱 | 仍薄弱 |</p>
+<p>请推断两个突变株的缺陷位置。</p>
+<p><strong>分析思路</strong>：外加信号相当于“绕过”合成步骤。甲能被挽救，说明其感知和响应通路完好，缺陷很可能在自诱导物<strong>合成</strong>（如 <em>lasI</em>）。乙不能被挽救，说明缺陷很可能在信号<strong>下游</strong>，如受体（<em>lasR</em>）或生物膜合成基因。要进一步区分，可检测乙是否仍表达其他受 LasR 调控的基因：若表达正常，问题更可能出在生物膜合成环节。</p>
+<p>这一逻辑也提示了治疗策略：阻断合成酶、降解信号分子或封闭受体（即“群体淬灭”），可以削弱致病性而不直接杀菌，预期产生耐药性的选择压力较小，但耐药仍可能出现。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

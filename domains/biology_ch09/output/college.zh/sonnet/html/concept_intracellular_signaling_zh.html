@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intracellular Signaling | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intracellular-signaling">Intracellular Signaling</h2>
+<p><strong>细胞内信号传导</strong>（intracellular signaling）是指受体被激活后，信号在单个细胞内部逐级传递，最终改变细胞行为的过程。常见组成包括：</p>
+<li><strong>受体</strong>：接收信号，位于细胞膜上或细胞内。</li>
+<li><strong>转导分子</strong>：如 G 蛋白和蛋白激酶。激酶给蛋白质加磷酸基团，从而改变其活性。</li>
+<li><strong>第二信使</strong>：如 cAMP、$\text{Ca}^{2+}$ 和 $\text{IP}_3$，可在细胞内快速扩散。</li>
+<li><strong>效应分子</strong>：如代谢酶或转录因子，负责产生最终反应。</li>
+<p>信号还必须能够<strong>关闭</strong>：磷酸酶去除磷酸基团，磷酸二酯酶降解 cAMP，G 蛋白则通过水解 GTP 使自身失活。</p>
+<h3 id="例题-肾上腺素如何放大信号">例题：肾上腺素如何放大信号</h3>
+<p>在肝细胞中，信号路径为：肾上腺素受体 → G 蛋白 → 腺苷酸环化酶 → cAMP → 蛋白激酶 A（PKA）→ 磷酸化酶激酶 → 糖原磷酸化酶 → 葡萄糖-1-磷酸。</p>
+<p><strong>问题</strong>：假设 1 个受体激活 10 个 G 蛋白，每个 G 蛋白激活 1 个环化酶，每个环化酶生成 100 个 cAMP。4 个 cAMP 可释放 2 个有活性的 PKA 催化亚基。此后两级激酶各激活 10 个下游分子，每个糖原磷酸化酶产生 100 个葡萄糖-1-磷酸。共产生多少产物？</p>
+<p><strong>解</strong>：</p>
+<li>cAMP：$10 \times 100 = 1000$ 个</li>
+<li>PKA 催化亚基：$1000 \times \frac{2}{4} = 500$ 个</li>
+<li>磷酸化酶激酶：$500 \times 10 = 5000$ 个</li>
+<li>糖原磷酸化酶：$5000 \times 10 = 50{,}000$ 个</li>
+<li>葡萄糖-1-磷酸：$50{,}000 \times 100 = 5 \times 10^6$ 个</li>
+<p>可见少量激素即可引发强烈反应。注意，并非每一步都放大信号：一个 G 蛋白只激活一个环化酶。</p>
+<h3 id="解题应用-定位故障点">解题应用：定位故障点</h3>
+<p><strong>问题</strong>：某癌细胞的 Ras（一种小 G 蛋白）发生突变，无法水解 GTP。其通路为：生长因子受体 → Ras → Raf → MEK → ERK → 细胞增殖。阻断受体的药物能否阻止增殖？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>确定故障的后果</strong>：Ras 无法水解 GTP，因此持续处于“开启”状态。</li>
+<li><strong>比较药物与故障的位置</strong>：受体在 Ras 的<strong>上游</strong>，而突变的 Ras 不依赖受体即可传递信号。</li>
+<li><strong>得出结论</strong>：阻断受体基本无效。应抑制 Ras 本身或其下游分子，如 Raf 或 MEK。</li>
+<p><strong>通用方法</strong>：先画出通路顺序，再判断异常使某一步“常开”还是“常关”，最后检查干预点位于故障的上游还是下游。实际细胞中的通路常有分支和反馈，因此推断结果仍需实验验证。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

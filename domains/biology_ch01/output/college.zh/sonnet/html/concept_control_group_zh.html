@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control Group | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="control-group">Control Group</h2>
+<p><strong>定义</strong>：对照组（control group）是实验中的一组对象，它具备实验组的一切特征，<strong>唯独不接受所要检验的那项处理</strong>。实验者主动改变的因素叫自变量，观测的结果叫因变量，两组中应保持一致的其他条件叫控制变量。只有两组仅在自变量上不同，结果的差异才能归因于它。</p>
+<p>常见类型有：<strong>阴性对照</strong>（预期无效应，用于排查污染或背景信号）、<strong>阳性对照</strong>（已知会产生效应，用于证明实验体系有效）和<strong>安慰剂对照</strong>（给予外观相同但无有效成分的处理，以排除心理预期的影响）。</p>
+<p><strong>例题</strong>：研究某种氮肥能否促进番茄幼苗生长。实验组 20 株，每天浇 100 mL 含该氮肥的水溶液。对照组应如何设置？</p>
+<p><strong>解答</strong>：对照组也取 20 株，品种、苗龄、土壤、光照和温度均与实验组相同，每天浇 100 mL <strong>不含氮肥的水</strong>。注意，对照组不是“什么都不做”：如果它不浇水，两组就同时在氮肥和水分上不同，无法判断差异来自哪一个。此外，应将 40 株幼苗<strong>随机分配</strong>到两组，避免把长势好的苗集中到某一组。</p>
+<p>若两周后实验组平均株高增加 $12\ \text{cm}$，对照组增加 $7\ \text{cm}$，则可归因于氮肥的效应估计为</p>
+$$12\ \text{cm} - 7\ \text{cm} = 5\ \text{cm}$$
+<p>而不是 $12\ \text{cm}$。至于这一差异是否超出随机波动，还需结合组内变异做统计检验。</p>
+<p><strong>解题应用</strong>：某学生检验一种植物提取物（溶于乙醇）是否抑制细菌生长。实验组滤纸片滴加“提取物＋乙醇”，对照组用空白干滤纸片。结果实验组出现抑菌圈，对照组没有。能否得出提取物有抑菌作用？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>列出两组的全部差异</strong>：提取物和乙醇，共两项。</li>
+<li><strong>寻找替代解释</strong>：乙醇本身就能抑菌，抑菌圈可能完全由它造成。</li>
+<li><strong>修正对照</strong>：阴性对照应滴加等体积、同浓度的乙醇，并与实验组一样晾干。</li>
+<li><strong>增设阳性对照</strong>：使用已知对该菌有效的抗生素纸片。若它也不出现抑菌圈，说明菌株或操作有问题，实验组的阴性结果便不可信。</li>
+<p><strong>判断口诀</strong>：设计或评价实验时，把两组条件逐项对比。如果除了待检验因素外还有任何不同，那个因素就是<strong>混杂变量</strong>，结论需要重新审视。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Surface Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-surface-receptor">Cell Surface Receptor</h2>
+<p>A <strong>cell surface receptor</strong> is a protein embedded in the plasma membrane that binds a specific external signal molecule and converts that event into an intracellular response. The signal molecule usually never enters the cell. Instead, binding changes the receptor's shape or clustering, which alters activity on the cytoplasmic side. This matters most for hydrophilic signals, such as insulin or epinephrine, which cannot easily cross the lipid bilayer.</p>
+<pre class="mermaid">flowchart LR
+    A[Signal molecule] --> B[Receptor binds it]
+    B --> C[Shape or clustering change]
+    C --> D[Intracellular relay molecules]
+    D --> E[Signal grows]
+    E --> F[Cellular response]</pre>
+<p><em>A molecule outside the cell triggers a chain of intracellular events without needing to enter.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>During stress, epinephrine reaches a liver cell:</p>
+<li>Epinephrine binds a β-adrenergic receptor on the cell surface.</li>
+<li>The receptor causes a relay protein, called a G protein, to release GDP and bind GTP.</li>
+<li>The activated Gα subunit of this protein stimulates the enzyme adenylyl cyclase.</li>
+<li>Adenylyl cyclase converts ATP into cyclic AMP (cAMP), a small molecule that carries the message within the cell.</li>
+<li>cAMP activates protein kinase A, starting a series of phosphate transfers that leads to glycogen breakdown and glucose release.</li>
+<p>Because each active enzyme can act on many substrate molecules, the signal grows as it travels. As an idealized illustration, if one receptor activates 10 G proteins, each G protein activates one cyclase, and each cyclase makes 100 cAMP, then one epinephrine molecule yields $10 \times 100 = 1000$ cAMP molecules.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A mutant Gα subunit can bind GTP but cannot hydrolyze it. What happens after epinephrine is removed?</p>
+<p><strong>Strategy:</strong> Identify the pathway's "off switch," then trace the effect of losing it downstream.</p>
+<p><strong>Solution:</strong> Gα normally turns itself off by hydrolyzing GTP to GDP. The mutant stays active after the receptor is no longer stimulated, so adenylyl cyclase keeps producing cAMP. The enzyme phosphodiesterase still degrades cAMP, but continuous production can keep levels elevated, prolonging glycogen breakdown.</p>
+<p><strong>Try it:</strong> A drug binds the β-adrenergic receptor without activating it and blocks epinephrine. Predict the effect on cAMP. Then decide whether it would stop signaling by the mutant Gα.</p>
+<p><strong>Check:</strong> The drug reduces epinephrine-induced cAMP production because epinephrine can no longer bind. It cannot switch off a mutant Gα that is already active, because that defect lies downstream of the receptor. When troubleshooting any pathway, locate both the defect and the intervention: blocking an upstream step generally cannot correct a downstream component stuck "on."</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atp Synthase | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="atp-synthase">Atp Synthase</h2>
+<p><strong>定义</strong>：ATP合酶（ATP synthase）是嵌在类囊体膜上的蛋白质复合体。它让H⁺顺浓度梯度从类囊体腔流回基质，并利用释放的能量合成ATP：</p>
+$$\text{ADP} + \text{P}_i \longrightarrow \text{ATP} + \text{H}_2\text{O}$$
+<p>它由两部分组成：<strong>CF₀</strong> 嵌在膜内，构成H⁺通道和可旋转的c环；<strong>CF₁</strong> 伸向基质，负责催化。H⁺流过CF₀时推动c环旋转，中央轴随之转动，使CF₁的催化位点依次改变构象：结合ADP和Pᵢ、形成ATP、释放ATP。因此它不只是一个通道，更像一台“分子水轮机”。线粒体内膜上也有同类的酶。</p>
+<p><strong>例题</strong>：菠菜叶绿体的c环有14个亚基，每个亚基转运1个H⁺时，c环转过一格；CF₁每转一整圈生成3个ATP。若线性电子传递每释放1分子O₂，就在类囊体腔内积累12个H⁺，理论上能生成多少ATP？</p>
+<p><strong>解</strong>：每个ATP所需的H⁺数为</p>
+$$\frac{14\ \text{H}^+}{3\ \text{ATP}} \approx 4.67\ \text{H}^+/\text{ATP}$$
+<p>所以ATP产量为</p>
+$$12 \times \frac{3}{14} \approx 2.57\ \text{ATP}$$
+<p>同时还生成2分子NADPH。</p>
+<p><strong>解题应用一：ATP够用吗？</strong></p>
+<p>卡尔文循环每固定1分子CO₂，需要3个ATP和2个NADPH。按上例，线性电子传递只能提供约2.57个ATP，每个CO₂还缺约0.43个。合成一分子葡萄糖需固定6个CO₂，共缺约2.57个ATP，相当于还需要</p>
+$$\left(18 - 6 \times \frac{18}{7}\right) \times \frac{14}{3} = 12\ \text{个H}^+$$
+<p>植物可以通过<strong>环式电子传递</strong>补充：它只增加H⁺梯度，不生成NADPH，也不释放O₂。</p>
+<p><strong>解题应用二：预测实验结果</strong></p>
+<p>把类囊体先放在pH 4的缓冲液中，使腔内酸化；然后在<strong>黑暗</strong>中迅速转入含ADP和Pᵢ的pH 8缓冲液。能生成ATP吗？</p>
+<p><strong>分析</strong>：能。此时腔内H⁺浓度约为外部的 $10^4$ 倍，H⁺经ATP合酶外流即可驱动合成。这说明ATP合酶直接依赖的是H⁺梯度，而不是光。梯度耗尽后，合成随之停止。</p>
+<p><strong>思考</strong>：若加入使膜对H⁺通透的解偶联剂，结果如何？H⁺会绕过ATP合酶直接穿膜，梯度迅速消失，ATP产量因而大幅下降。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

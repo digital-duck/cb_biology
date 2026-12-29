@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cryptobiosis | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cryptobiosis">Cryptobiosis</h2>
+<p><strong>Cryptobiosis</strong> is a reversible state in which an organism's metabolism drops to an undetectable level in response to environmental stress. Active life stops, but the structures needed to restart it are preserved. Tardigrades are the classic example; some nematodes and rotifers can also do this. Its forms are named for their triggers: anhydrobiosis (drying), cryobiosis (freezing), osmobiosis (high solute concentration), and anoxybiosis (lack of oxygen). Anoxybiosis is unusual because animals swell and remain hydrated.</p>
+<p>In anhydrobiosis, a tardigrade retracts its legs and head and contracts into a compact <strong>tun</strong>, which slows water loss. Protective molecules, including tardigrade-specific intrinsically disordered proteins (and, in some species, the sugar trehalose), help form a glass-like matrix that limits protein clumping and membrane damage. Antioxidants and DNA-protecting proteins reduce or help manage molecular damage. The tun's tolerance of radiation and temperature extremes is much greater than that of many animals, but it has limits, and survival depends on species, duration, and conditions.</p>
+<pre class="mermaid">flowchart LR
+    A[Active tardigrade] -->|Gradual drying| B[Tun formation]
+    B --> C[Dry, suspended state]
+    C -->|Rehydration| D[Repair and recovery]
+    D --> A</pre>
+<p><em>The anhydrobiotic cycle: controlled drying leads to a tun, and rehydration permits recovery.</em></p>
+<p><strong>Worked example.</strong> A hydrated tardigrade has a mass of $5.0\ \mu\text{g}$, of which 80% is water. As a tun, it retains water equal to 3% of its dry mass. What fraction of its original water has it lost?</p>
+<li>Original water: $0.80 \times 5.0 = 4.0\ \mu\text{g}$</li>
+<li>Dry mass: $5.0 - 4.0 = 1.0\ \mu\text{g}$</li>
+<li>Remaining water: $0.03 \times 1.0 = 0.03\ \mu\text{g}$</li>
+<li>Fraction lost: $(4.0 - 0.03)/4.0 = 0.9925$</li>
+<p>The animal has lost about 99% of its water. Note that the two percentages use different bases: total mass and dry mass.</p>
+<p><strong>Problem-solving application.</strong> A student dries one group of tardigrades over 24 hours and another over 10 minutes. After rehydration, 85% of the first group and 10% of the second resume movement. What explains this, and how could you test it?</p>
+<p>A strong hypothesis is that slow drying gives animals time to form tuns and make protective adjustments. To test it, use several drying rates while holding species, age, temperature, dry duration, and rehydration method constant. Include a hydrated control, use replicate groups, and record both tun formation and recovery at fixed times. If protection requires time, faster drying should produce fewer normal tuns and lower survival. Lack of movement immediately after adding water is not proof of death, so observation should continue for a preset period, such as 24 hours.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

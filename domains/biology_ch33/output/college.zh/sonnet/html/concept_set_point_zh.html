@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set Point | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="set-point-调定点">Set Point（调定点）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>调定点</strong>是稳态系统力图维持的目标值。实际值偏离它时，机体启动<strong>负反馈</strong>，将变量拉回目标附近。一个典型回路包括：感受器检测实际值，控制中枢将其与调定点比较，效应器做出纠正。可用误差描述：</p>
+$$\text{误差} = \text{实际值} - \text{调定点}$$
+<p>误差的正负决定反应方向。调定点并非一成不变，它可以被<strong>重新设定</strong>，例如发热、昼夜节律或长期适应。</p>
+<pre class="mermaid">flowchart LR
+    A[刺激使体温改变] --> B[温度感受器]
+    B --> C[下丘脑与调定点比较]
+    C --> D[效应器：出汗、寒战、血管舒缩]
+    D --> E[体温回到调定点]
+    E -.负反馈.-> B
+    F[致热原与前列腺素] -->|上调调定点| C</pre>
+<p><em>体温调节的负反馈回路，致热原通过改变调定点引起发热。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某人体温调定点原为 $37.0\,^\circ\text{C}$，感染后升至 $39.0\,^\circ\text{C}$，此刻实测体温为 $37.5\,^\circ\text{C}$。他会出汗还是寒战？</p>
+<p><strong>分析：</strong></p>
+<li>应与<strong>当前</strong>调定点比较，而不是"正常值"。</li>
+<li>误差 $= 37.5 - 39.0 = -1.5\,^\circ\text{C}$。</li>
+<li>误差为负，机体认为自己"太冷"。</li>
+<p><strong>结论：</strong> 他会寒战、皮肤血管收缩、感觉发冷，使体温向 $39.0\,^\circ\text{C}$ 上升。虽然 $37.5\,^\circ\text{C}$ 已高于平常体温，身体仍在继续产热。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到稳态题目，可按四步分析：</p>
+<li><strong>找变量</strong>：调节的是什么？</li>
+<li><strong>定调定点</strong>：它是否已被改变？</li>
+<li><strong>比较方向</strong>：实际值高于还是低于调定点？</li>
+<li><strong>推反应</strong>：哪些效应器能缩小误差？</li>
+<p><strong>练习：</strong> 接上题，服用退热药后，前列腺素合成受抑制，调定点回到 $37.0\,^\circ\text{C}$，而体温仍为 $39.0\,^\circ\text{C}$。会发生什么？</p>
+<p><strong>解答：</strong> 误差 $= 39.0 - 37.0 = +2.0\,^\circ\text{C}$，机体此时"太热"，于是皮肤血管舒张、大量出汗。这就是"退烧时出汗"的原因。</p>
+<p><strong>易错提醒：</strong> 区分发热与中暑。发热是调定点<strong>升高</strong>；中暑通常是调定点<strong>未变</strong>，但产热或环境热负荷超过了散热能力。因此，针对调定点的退热药对中暑基本无效，应立即采取物理降温并就医。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

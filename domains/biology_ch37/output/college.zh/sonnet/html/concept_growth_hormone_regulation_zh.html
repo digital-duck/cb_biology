@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Growth Hormone Regulation | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="生长激素的调节">生长激素的调节</h2>
+<p><strong>定义</strong></p>
+<p>生长激素（GH）是垂体前叶分泌的肽类激素，其分泌受下丘脑双重控制：生长激素释放激素（GHRH）起促进作用，生长抑素（SST）起抑制作用；胃分泌的胃饥饿素也能促进分泌。GH 既直接作用于组织（如促进脂肪分解、升高血糖），也刺激肝脏等产生胰岛素样生长因子 1（IGF-1），后者介导大部分促生长效应，例如骨骺板软骨细胞增殖。IGF-1 与 GH 又反过来抑制上游分泌，构成<strong>负反馈</strong>。GH 呈脉冲式分泌，深睡眠时最高。</p>
+<pre class="mermaid">flowchart TD
+    H["下丘脑"] -->|"GHRH（+）"| P["垂体前叶"]
+    H -->|"生长抑素（−）"| P
+    P -->|"GH"| L["肝脏"]
+    P -->|"GH 直接作用"| T["骨、肌肉、脂肪"]
+    L -->|"IGF-1"| T
+    L -.->|"IGF-1 负反馈（−）"| P
+    L -.->|"IGF-1 负反馈（−）"| H</pre>
+<p><em>生长激素轴：实线表示信号传递，虚线表示负反馈抑制。</em></p>
+<p><strong>例题</strong></p>
+<p>某儿童生长迟缓。检查显示 IGF-1 偏低，而 GH 激发后峰值很高。病变最可能在哪一环节？</p>
+<p>分析步骤：</p>
+<li>GH 峰值高，说明垂体能够正常分泌。</li>
+<li>IGF-1 低，说明靶器官对 GH 反应不足。</li>
+<li>IGF-1 低导致负反馈减弱，使 GH 进一步升高。</li>
+<p>结论：最可能是 GH 抵抗，例如 GH 受体缺陷（Laron 综合征）。此时补充外源 GH 效果很差，应考虑重组 IGF-1 治疗。营养不良也可出现类似的激素变化，需先排除。</p>
+<p><strong>解题应用</strong></p>
+<p>判断病变部位时，可按“上游—下游”逐级比较：</p>
+<p>| 病变部位 | GH | IGF-1 | |---|---|---| | 下丘脑或垂体功能不足 | 低 | 低 | | GH 受体缺陷 | 高 | 低 | | 垂体 GH 腺瘤 | 高 | 高 |</p>
+<p><strong>练习</strong>：一名成人手脚逐渐增大、下颌突出。口服葡萄糖后，GH 仍未被抑制，IGF-1 升高。如何解释？</p>
+<p><strong>解答</strong>：正常情况下，葡萄糖负荷会明显抑制 GH。抑制失败且 IGF-1 升高，提示 GH 自主过量分泌，最常见原因是垂体腺瘤。由于成人骨骺已闭合，身高不再增加，表现为肢端肥大症；若发生在骨骺闭合前，则导致巨人症。治疗常首选手术切除腺瘤，也可使用生长抑素类似物，这正是利用了下丘脑的天然抑制通路。</p>
+<p><strong>解题要诀</strong>：不要只看单次随机 GH 值（脉冲分泌使其波动很大）；应结合 IGF-1，怀疑分泌不足时做激发试验，怀疑过量时做抑制试验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

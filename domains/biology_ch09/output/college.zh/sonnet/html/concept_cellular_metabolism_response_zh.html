@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cellular Metabolism Response | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cellular-metabolism-response">Cellular Metabolism Response</h2>
+<p><strong>細胞代謝反應</strong>是指細胞接收訊號後，藉由改變酵素活性（或基因表現），調整代謝路徑的速率與方向。它是訊號傳遞「接收 → 轉導 → 反應」中的最後一步。典型例子是腎上腺素作用於肌肉細胞：激素不進入細胞，卻能讓肝醣分解加速，同時讓肝醣合成減慢。</p>
+<p>訊號鏈如下：腎上腺素結合 β 腎上腺素受體（一種 G 蛋白偶聯受體），活化 $G_s$ 蛋白，再活化腺苷酸環化酶，使 ATP 轉成 cAMP。cAMP 活化蛋白激酶 A（PKA），PKA 接著同時控制兩條路徑：</p>
+<li><strong>分解開啟</strong>：PKA 磷酸化並活化磷酸化酶激酶，後者再磷酸化並活化肝醣磷酸化酶，使肝醣釋出葡萄糖-1-磷酸。</li>
+<li><strong>合成關閉</strong>：PKA 磷酸化肝醣合成酶，使其活性下降。</li>
+<pre class="mermaid">flowchart TD
+    A["腎上腺素結合受體"] --> B["G 蛋白活化腺苷酸環化酶"]
+    B --> C["cAMP 增加"]
+    C --> D["蛋白激酶 A 活化"]
+    D --> E["磷酸化酶激酶活化"]
+    E --> F["肝醣磷酸化酶活化"]
+    F --> G["肝醣分解增加"]
+    D --> H["肝醣合成酶受抑制"]
+    H --> I["肝醣合成減少"]</pre>
+<p><em>腎上腺素經 cAMP 與 PKA，同時促進肝醣分解並抑制肝醣合成。</em></p>
+<h3 id="範例演練">範例演練</h3>
+<p>假設 1 個活化受體可活化 10 個 $G_s$ 蛋白，每個 $G_s$ 活化 1 個環化酶，每個環化酶產生 100 個 cAMP。（數字僅為教學假設。）可得：</p>
+$$10 \times 1 \times 100 = 1000 \text{ 個 cAMP}$$
+<p>每 4 個 cAMP 可使 1 個 PKA 全酶釋出 2 個催化次單元，因此最多得到 $1000 \div 4 \times 2 = 500$ 個活性催化次單元。注意 cAMP 結合 PKA 這一步本身不放大訊號；放大主要來自酵素能反覆催化許多受質。</p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>問題：</strong> 某藥物抑制磷酸二酯酶（分解 cAMP 的酵素）。給予腎上腺素後，肌肉的肝醣代謝會如何改變？</p>
+<p><strong>推理步驟：</strong></p>
+<li>找出藥物的直接作用：cAMP 分解變慢。</li>
+<li>推到下游：cAMP 濃度較高且持續較久，PKA 活性延長。</li>
+<li>分別判斷兩條路徑：肝醣分解增強且延長，肝醣合成持續受抑制。</li>
+<p><strong>延伸思考：</strong> 肌肉缺乏葡萄糖-6-磷酸酶，因此分解出的葡萄糖主要經醣解作用供肌肉自身產生 ATP，而非釋入血液。肝臟則具有此酵素，可提高血糖。可見相似的訊號在不同細胞中，能產生不同的生理結果。</p>
+<p>解這類題目時，請先定位受影響的步驟，再沿路徑逐步判斷「增加或減少」，最後考慮細胞類型。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

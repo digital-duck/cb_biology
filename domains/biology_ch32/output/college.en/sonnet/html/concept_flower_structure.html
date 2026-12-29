@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower Structure | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="flower-structure">Flower Structure</h2>
+<p><strong>Definition.</strong> A flower is the reproductive shoot of an angiosperm. Its parts are attached to a swollen stem tip, the <strong>receptacle</strong>, and a typical flower arranges them in four concentric rings called <strong>whorls</strong>. From outermost to innermost:</p>
+<p>| Whorl | Made of | Function | |---|---|---| | <strong>Calyx</strong> | sepals | protect the bud | | <strong>Corolla</strong> | petals | often attract pollinators | | <strong>Androecium</strong> | stamens (anther + filament) | anthers produce pollen | | <strong>Gynoecium</strong> | one or more carpels (stigma, style, ovary) | receives pollen; ovules become seeds, and the ovary becomes fruit |</p>
+<p>The calyx and corolla are protective or attractive but not directly reproductive. A <strong>complete</strong> flower has all four whorls, and an <strong>incomplete</strong> flower lacks at least one. A <strong>perfect</strong> flower has both stamens and carpels, while an <strong>imperfect</strong> flower lacks one of them.</p>
+<pre class="mermaid">flowchart TD
+    R[Receptacle] --> K[Calyx: sepals]
+    R --> C[Corolla: petals]
+    R --> A[Androecium: stamens]
+    R --> G[Gynoecium: carpels]
+    A --> P[Anther makes pollen]
+    G --> S[Stigma receives pollen]
+    G --> O[Ovary holds ovules]</pre>
+<p><em>The four whorls arise from the receptacle; the androecium and gynoecium carry out sexual reproduction.</em></p>
+<p><strong>Worked example.</strong> A squash flower has 5 sepals, 5 fused petals, and stamens, but no carpels. Classify it.</p>
+<li>One whorl (the gynoecium) is missing, so it is <strong>incomplete</strong>.</li>
+<li>It has only one kind of reproductive organ, so it is <strong>imperfect</strong>.</li>
+<li>It is staminate ("male"), so it cannot itself develop into a squash.</li>
+<p>Note that every imperfect flower is incomplete, but not every incomplete flower is imperfect. A flower lacking only petals is incomplete yet perfect.</p>
+<p><strong>Problem-solving application.</strong> A gardener covers an unopened flower with a fine bag that excludes pollinators and outside pollen. No one touches it, yet it produces seeds. What can you infer?</p>
+<p><em>Reasoning:</em> Seeds normally require pollination and fertilization. Since no outside pollen could enter, the most direct explanation is that the flower is perfect and <strong>self-pollinated</strong>, moving pollen from its own anthers to its own stigma. An alternative is <strong>apomixis</strong>, in which seeds form without fertilization. To distinguish them, remove the anthers before they release pollen, then bag the flower again. If seed production stops, its own pollen was needed. If seeds still form, apomixis is indicated.</p>
+<p><strong>Try it:</strong> A flower has petals and carpels but no sepals or stamens. Is it complete? Perfect? Can it set seed if isolated? (Answer: incomplete and imperfect; it normally cannot without outside pollen, unless it is apomictic.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

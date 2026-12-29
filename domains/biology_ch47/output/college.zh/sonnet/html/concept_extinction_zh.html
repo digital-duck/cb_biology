@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extinction | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="extinction">Extinction</h2>
+<p><strong>灭绝</strong>（extinction）指一个物种在地球上的所有个体全部死亡，该演化支系就此终止。若某物种只在某一地区消失、别处仍有存活，则称为<strong>局部灭绝</strong>。</p>
+<p>灭绝是自然的宏观演化过程。当环境变化快于种群的适应或迁移能力时，物种就可能消失。平时持续发生的低频灭绝称为<strong>背景灭绝</strong>；在地质学上的短时间内约 75% 以上的物种消失，称为<strong>大灭绝</strong>，地质史上公认有五次。如今，栖息地破坏、过度捕猎利用、外来入侵种、污染和气候变化正使灭绝明显加速。</p>
+<h3 id="例题-现在的灭绝有多快">例题：现在的灭绝有多快？</h3>
+<p>灭绝速率常用单位 E/MSY 表示，即每一百万“物种·年”中灭绝的物种数：</p>
+$$\text{灭绝速率}=\frac{\text{灭绝物种数}}{\text{物种总数}\times\text{年数}}\times 10^6$$
+<p><strong>问题：</strong> 设鸟类约有 10,000 种，1500 年以来的 500 年间约有 160 种灭绝。若背景速率约为 1 E/MSY，现代速率是它的多少倍？</p>
+<p><strong>解：</strong></p>
+$$\frac{160}{10{,}000\times 500}\times 10^6=32\ \text{E/MSY}$$
+<p>即约为背景速率的 <strong>32 倍</strong>。由于有些物种尚未被描述就已消失，实际数值可能更高。但背景速率本身也是估计值，结论应理解为数量级上的比较。</p>
+<h3 id="解题应用-如何拯救一种岛屿鸟类">解题应用：如何拯救一种岛屿鸟类？</h3>
+<p><strong>情境：</strong> 某岛屿鸟类仅剩 40 只，外来老鼠大量捕食鸟蛋。应采取什么措施？</p>
+<p><strong>第一步，处理衰退的直接原因。</strong> 清除老鼠。否则即使人工增加个体，种群仍会继续下降。</p>
+<p><strong>第二步，评估小种群风险。</strong> 近亲繁殖、遗传漂变和一场偶然的风暴，都可能把种群推向“灭绝漩涡”：种群越小，衰退越容易自我加剧。遗传多样性（杂合度 $H$）的预期变化为：</p>
+$$H_t=H_0\left(1-\frac{1}{2N_e}\right)^t$$
+<p>其中 $N_e$ 为有效种群大小，$t$ 为世代数。即使乐观地假设 $N_e=40$，10 代后 $H_{10}/H_0=(79/80)^{10}\approx 0.88$，即约丧失 12%。实际的 $N_e$ 通常小于个体总数，损失会更大。</p>
+<p><strong>第三步，制定组合方案。</strong> 灭鼠后扩大繁殖种群，在另一座无鼠岛屿建立第二种群以分散风险；若存在亲缘关系合适的其他种群，可考虑引入个体，增加遗传多样性。</p>
+<p><strong>自测：</strong> 如果只做人工繁育放归而不灭鼠，为什么很可能失败？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

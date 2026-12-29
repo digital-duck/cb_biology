@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physical Map | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="physical-map">Physical Map</h2>
+<p>A <strong>physical map</strong> shows where genes or genetic markers sit on a chromosome and how far apart they are in physical DNA, ideally measured in base pairs (bp). It differs from a <strong>genetic (linkage) map</strong>, which measures separation by recombination frequency in centimorgans. Because recombination rates vary along chromosomes, the two maps generally agree on marker order but not on relative spacing.</p>
+<p>Three common approaches offer different levels of detail:</p>
+<li><strong>Cytogenetic mapping</strong> assigns a marker to a visible chromosome band, for example by fluorescence in situ hybridization (FISH). Resolution is coarse, often several million bp.</li>
+<li><strong>Radiation hybrid mapping</strong> uses radiation to break chromosomes, then keeps the fragments in hybrid cell lines. The farther apart two markers are, the more likely a break separates them.</li>
+<li><strong>Sequence mapping</strong> locates markers within the DNA sequence itself, giving distances to the nucleotide where the sequence is complete and accurate.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p>Two overlapping DNA clones are used to build a continuous stretch, or <strong>contig</strong>. Clone 1 is 150 kilobases (kb) long, Clone 2 is 120 kb, and the right end of Clone 1 overlaps the left end of Clone 2 by 40 kb. Marker P lies 30 kb from the left end of Clone 1, and marker Q lies 90 kb from the left end of Clone 2. How far apart are P and Q?</p>
+<p>Clone 2 begins at $150 - 40 = 110$ kb on the contig, so Q is at $110 + 90 = 200$ kb. The distance is $200 - 30 = 170$ kb, or 170,000 bp. Simply adding clone lengths would count the overlap twice.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Researchers test 100 radiation hybrid lines for markers A, B, and C. They count the lines that retain one marker of a pair but not the other:</p>
+<p>| Marker pair | Lines with only one of the two | |---|---| | A and B | 12 | | B and C | 18 | | A and C | 27 |</p>
+<p><strong>What is the most likely order?</strong> Separation by a radiation-induced break produces these mismatches, so more mismatches suggest a greater distance. A and C differ most often, making them the outer markers. The order is therefore <strong>A–B–C</strong> (or C–B–A, which is equivalent), with B closer to A than to C.</p>
+<p>Note what you <em>cannot</em> conclude: 12 mismatched lines does not mean 12 kb. Converting radiation hybrid data into distance requires a statistical model and calibration against known physical lengths, and the conversion depends on the radiation dose. Also, 27 is less than $12 + 18 = 30$. This is expected, since some lines that differ between A and B also differ between B and C, leaving A and C matching.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

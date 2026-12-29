@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second Messenger Signaling | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="second-messenger-signaling">Second Messenger Signaling</h2>
+<h3 id="定义">定义</h3>
+<p><strong>第二信使信号传导</strong>是指细胞外的信号分子（第一信使）与膜受体结合后，促使细胞内产生或释放小分子、离子（第二信使），由后者把信号传给下游蛋白。肾上腺素是亲水性激素，不易穿过细胞膜，因此需要这种“接力”。常见的第二信使有 cAMP、$\mathrm{Ca^{2+}}$ 和 $\mathrm{IP_3}$。</p>
+<p>以 cAMP 通路为例：</p>
+<li>肾上腺素结合 β 肾上腺素受体（一种 G 蛋白偶联受体）。</li>
+<li>$\mathrm{G_s}$ 蛋白的 α 亚基释放 GDP、结合 GTP，进而激活腺苷酸环化酶。</li>
+<li>该酶催化 $\mathrm{ATP \rightarrow cAMP + PP_i}$。</li>
+<li>cAMP 激活蛋白激酶 A（PKA），PKA 再通过磷酸化改变靶蛋白的活性。</li>
+<p>信号的终止同样重要：α 亚基将 GTP 水解为 GDP，磷酸二酯酶（PDE）将 cAMP 分解为 AMP，蛋白磷酸酶则去除靶蛋白上的磷酸基团。</p>
+<h3 id="例题-信号放大">例题：信号放大</h3>
+<p><strong>题目</strong>：肝细胞中，一个活化受体激活 10 个 $\mathrm{G_s}$ 蛋白，每个 $\mathrm{G_s}$ 激活一个环化酶，每个环化酶生成 100 个 cAMP。每 4 个 cAMP 使 PKA 释放 2 个催化亚基。之后每个催化亚基激活 10 个磷酸化酶激酶，每个激酶激活 10 个糖原磷酸化酶，每个磷酸化酶切下 100 个葡萄糖-1-磷酸。最多产生多少个产物分子？（数值为教学假设。）</p>
+<p><strong>解答</strong>：</p>
+<li>cAMP：$10 \times 100 = 1000$</li>
+<li>PKA 催化亚基：$1000 \div 4 \times 2 = 500$</li>
+<li>磷酸化酶激酶：$500 \times 10 = 5000$</li>
+<li>糖原磷酸化酶：$5000 \times 10 = 50\,000$</li>
+<li>葡萄糖-1-磷酸：$50\,000 \times 100 = 5 \times 10^6$</li>
+<p>可见，酶的逐级催化能把微弱的激素信号放大为显著的代谢反应。注意，cAMP 结合 PKA 这一步本身并不放大分子数目。</p>
+<h3 id="解题应用-预测通路故障">解题应用：预测通路故障</h3>
+<p>分析此类问题时，先找出受影响的环节，再判断 cAMP 是增多还是减少，最后推断细胞反应。</p>
+<p><strong>情境一</strong>：加入 PDE 抑制剂（如茶碱）。cAMP 降解变慢，因此在有激素刺激时，反应更强、持续更久。</p>
+<p><strong>情境二</strong>：霍乱毒素使肠上皮细胞的 $\mathrm{G_s}$ α 亚基无法水解 GTP。环化酶持续活化，cAMP 大量积累，导致 $\mathrm{Cl^-}$ 分泌增加、$\mathrm{Na^+}$ 吸收减少，水随之进入肠腔，引起严重腹泻。</p>
+<p><strong>自测</strong>：某突变使 PKA 的调节亚基无法结合 cAMP。加入肾上腺素后，cAMP 和糖原分解会怎样变化？</p>
+<p><strong>答案</strong>：cAMP 仍会升高，因为其上游环节正常；但 PKA 无法释放催化亚基，经此通路引发的糖原分解基本不会增强。由此可以判断，故障位于 cAMP 的<strong>下游</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

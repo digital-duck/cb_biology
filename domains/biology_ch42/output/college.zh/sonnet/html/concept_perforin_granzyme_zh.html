@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perforin Granzyme | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="perforin-granzyme">Perforin Granzyme</h2>
+<p><strong>穿孔素–颗粒酶途径</strong>（perforin–granzyme pathway）是细胞毒性T细胞（CTL）和自然杀伤细胞（NK细胞）清除病毒感染细胞与肿瘤细胞的主要手段。两种蛋白储存在杀伤细胞的细胞毒性颗粒中，分工明确：</p>
+<li><strong>穿孔素</strong>：在 Ca²⁺ 存在下结合靶细胞膜，多个分子聚合成环形孔道。</li>
+<li><strong>颗粒酶</strong>：一类丝氨酸蛋白酶，借助穿孔素进入靶细胞胞质。其中颗粒酶B可切割并激活胱天蛋白酶（caspase），也可切割Bid蛋白，引发线粒体途径，最终导致<strong>细胞凋亡</strong>。</li>
+<p>杀伤过程依次为：识别并黏附靶细胞 → 形成免疫突触 → 颗粒定向胞吐 → 穿孔素打孔 → 颗粒酶进入 → 凋亡。目前认为，穿孔素孔道既可让颗粒酶直接穿过质膜，也可诱发膜修复性内吞，再从内体中释放颗粒酶。</p>
+<pre class="mermaid">flowchart TD
+    A["杀伤细胞识别靶细胞"] --> B["形成免疫突触"]
+    B --> C["释放穿孔素和颗粒酶"]
+    C --> D["穿孔素在靶膜上打孔"]
+    D --> E["颗粒酶进入胞质"]
+    E --> F["激活胱天蛋白酶"]
+    E --> G["切割Bid，损伤线粒体"]
+    G --> F
+    F --> H["靶细胞凋亡"]</pre>
+<p><em>图示：从识别靶细胞到诱导凋亡的穿孔素–颗粒酶途径。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：将病毒感染细胞与特异性CTL共培养。若培养液中加入螯合 Ca²⁺ 的EGTA，靶细胞死亡会怎样变化？</p>
+<p><strong>分析</strong>：颗粒胞吐和穿孔素结合膜都依赖 Ca²⁺。EGTA使这两步受阻，颗粒酶无法进入靶细胞，因此经该途径的杀伤大幅下降。但CTL还可通过Fas配体（FasL）结合靶细胞的Fas诱导凋亡。若FasL已表达在CTL表面，这一途径受影响较小，所以可能仍有少量靶细胞死亡。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某患儿反复出现严重的过度炎症。检查发现其NK细胞数量正常，能与靶细胞结合，脱颗粒指标CD107a也正常上升，但几乎不能杀伤靶细胞。最可能的缺陷在哪里？</p>
+<p><strong>推理步骤</strong>：</p>
+<li>细胞数量正常，排除单纯的细胞缺失。</li>
+<li>能结合靶细胞，说明识别与黏附基本正常。</li>
+<li>CD107a上升，说明颗粒能与质膜融合。</li>
+<li>故障应位于释放之后：首先怀疑<strong>穿孔素基因（<em>PRF1</em>）缺陷</strong>，可用流式细胞术检测穿孔素表达，并做基因测序确认。</li>
+<p>这类缺陷可导致家族性噬血细胞性淋巴组织细胞增生症：杀伤细胞无法清除靶细胞和活化的免疫细胞，持续释放干扰素γ，过度激活巨噬细胞。</p>
+<p><strong>自测</strong>：若CD107a不上升，应优先考虑哪一步出错？（提示：颗粒的运输、锚定与膜融合。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Variability | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-variability">Genetic Variability</h2>
+<p><strong>遗传变异性</strong>（genetic variability）是指一个种群内等位基因和基因型的多样程度。它的原始来源是突变；有性生殖中的重组产生新的组合，基因流则从其他种群带入等位基因。遗传漂变、瓶颈效应和强烈的定向选择通常会削弱它。变异是自然选择的原材料，变异越少，种群应对新病害或环境变化的余地往往越小。</p>
+<p>衡量时要区分两个层面：</p>
+<li><strong>等位基因层面</strong>：有几种等位基因，频率是否均衡。常用指标是期望杂合度 $H_e = 1-\sum p_i^2$，其中 $p_i$ 是第 $i$ 个等位基因的频率。</li>
+<li><strong>基因型层面</strong>：个体实际如何携带这些等位基因。常用指标是观测杂合度 $H_o$，即杂合个体所占比例。</li>
+<h3 id="例题">例题</h3>
+<p>某种群有 100 个个体：$AA$ 36 个，$Aa$ 48 个，$aa$ 16 个。</p>
+<p><strong>第一步</strong>，计算等位基因频率：</p>
+$$p=\frac{2\times36+48}{200}=0.6,\qquad q=1-p=0.4$$
+<p><strong>第二步</strong>，计算期望杂合度：</p>
+$$H_e=1-(0.6^2+0.4^2)=0.48$$
+<p><strong>第三步</strong>，计算观测杂合度：$H_o=48/100=0.48$。</p>
+<p>两者相等，说明杂合子比例与哈迪–温伯格平衡的预期一致（但仅凭这一点不能证明种群没有受到任何进化力量影响）。</p>
+<h3 id="解题应用-保护生物学决策">解题应用：保护生物学决策</h3>
+<p>保护团队调查了两个种群，各 100 个个体：</p>
+<p>| 种群 | $AA$ | $Aa$ | $aa$ | $p$ | $H_e$ | $H_o$ | |---|---|---|---|---|---|---| | 甲 | 81 | 18 | 1 | 0.9 | 0.18 | 0.18 | | 乙 | 45 | 10 | 45 | 0.5 | 0.50 | 0.10 |</p>
+<p><strong>问题</strong>：哪个种群的遗传变异性更高？</p>
+<p><strong>分析</strong>：按等位基因层面，乙更高，因为两种等位基因频率均衡。但按实际杂合个体比例，甲反而更高。乙的杂合子远少于预期，可用近交系数量化：</p>
+$$F=1-\frac{H_o}{H_e}=1-\frac{0.10}{0.50}=0.8$$
+<p><strong>判断</strong>：乙保存了较丰富的等位基因变异，但可能存在近亲交配，也可能是样本中混合了两个彼此很少交配的亚群（华伦德效应）。下一步应核查谱系和采样地点。若确认是近交，可安排无亲缘关系的个体配对，以提高后代杂合度；若是不同亚群，则应先评估它们是否各有局部适应，再决定是否混合。</p>
+<p><strong>解题要点</strong>：先数等位基因，再算 $H_e$，最后与 $H_o$ 比较。实际研究还应分析多个基因座，单一基因座不能代表整个基因组。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endemic Species | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endemic-species">Endemic Species</h2>
+<p><strong>特有种</strong>（endemic species）是指自然分布仅限于某一特定地理区域的物种。这个区域可以小到一眼泉水，也可以大到一座岛屿或整个大陆。因此，说某物种“特有”时必须指明范围，例如环尾狐猴是马达加斯加特有种。</p>
+<p>特有种常见于岛屿、孤立的山顶和湖泊。地理隔离阻断了基因交流，种群在当地独立演化，可能形成新物种。分布范围狭窄的特有种尤其容易灭绝，因为一次火灾、干旱或外来物种入侵就可能波及全部个体。不过，“特有”描述的是分布范围，“濒危”描述的是灭绝风险，两者不能画等号。</p>
+<h3 id="实例分析">实例分析</h3>
+<p>魔鳉（<em>Cyprinodon diabolis</em>）只生活在美国内华达州的“魔鬼洞”中，这是一个充满温水的石灰岩洞穴。它的脆弱性来自几个方面：</p>
+<li><strong>分布极窄</strong>：没有其他野生种群可以补充个体。</li>
+<li><strong>种群很小</strong>：2013年的一次调查只记录到35尾，容易受偶然事件和近亲繁殖影响。</li>
+<li><strong>条件苛刻</strong>：水温高、溶解氧低，可供觅食和产卵的浅水岩架面积很小，地下水位下降会直接威胁栖息地。</li>
+<p>保护措施因此包括限制抽取地下水、监测种群数量，以及建立人工圈养种群作为“保险”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某特有蛙类只分布在一个山谷中。假设每年有2%的概率发生毁灭性灾害，那么50年内它灭绝的概率是多少？若在另一个独立的山谷建立第二个种群呢？</p>
+<p><strong>解答</strong>：单一种群连续50年幸存的概率为 $(1-0.02)^{50} \approx 0.36$，所以灭绝概率约为 $1-0.36=0.64$。</p>
+<p>若两个种群面临的灾害相互独立，且风险相同，只有两者都消失，物种才会灭绝：</p>
+$$P(\text{灭绝}) \approx 0.64^2 \approx 0.41$$
+<p><strong>解读</strong>：增加一个种群可以明显降低风险。但如果两个山谷会同时遭受同一场干旱或传染病，独立性假设就不成立，实际收益会小于计算值。因此，选择迁地保护地点时，不仅要看栖息地是否适宜，还要尽量避免两地面临相同的威胁。此模型还忽略了种群恢复、再定殖和种群数量波动，只适合用于比较保护策略，不能作为精确预测。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

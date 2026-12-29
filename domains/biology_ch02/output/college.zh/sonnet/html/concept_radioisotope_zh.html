@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radioisotope | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="radioisotope">Radioisotope</h2>
+<p><strong>放射性同位素</strong>（radioisotope）是原子核不稳定的同位素。它通过发射亚原子粒子或能量（称为放射性衰变），转变为更稳定的构型。同一元素的各同位素质子数相同、中子数不同。例如，碳-12 是稳定的，而碳-14 具有放射性。</p>
+<p>常见的衰变类型有三种：</p>
+<li><strong>α 衰变</strong>：放出氦核 ${}^{4}_{2}\text{He}$，质量数减 4，原子序数减 2。</li>
+<li><strong>β⁻ 衰变</strong>：一个中子转变为质子，并放出电子和反中微子，质量数不变，原子序数加 1。</li>
+<li><strong>γ 辐射</strong>：原子核释放高能光子，质量数和原子序数都不变。</li>
+<p>衰变速率用<strong>半衰期</strong> $t_{1/2}$ 描述，即样品中一半的放射性原子核发生衰变所需的时间。单个原子核何时衰变无法预测，但大量原子核的整体行为很有规律：</p>
+$$N = N_0\left(\frac{1}{2}\right)^{t/t_{1/2}}$$
+<p>其中 $N_0$ 是初始数量，$N$ 是经过时间 $t$ 后剩余的数量。</p>
+<h3 id="例题">例题</h3>
+<p>碘-131 用于治疗甲状腺疾病，半衰期约为 8.0 天。</p>
+<p><strong>(a)</strong> 写出它的 β⁻ 衰变方程。 <strong>(b)</strong> 一份 $200\ \text{mg}$ 的碘-131，24 天后还剩多少？</p>
+<p><strong>解：</strong></p>
+<p><strong>(a)</strong> 衰变前后质量数和电荷数分别守恒：</p>
+$${}^{131}_{53}\text{I} \rightarrow {}^{131}_{54}\text{Xe} + {}^{0}_{-1}e + \bar{\nu}_e$$
+<p><strong>(b)</strong> 经过的半衰期个数为 $24/8.0 = 3$，因此</p>
+$$m = 200 \times \left(\tfrac{1}{2}\right)^3 = 25\ \text{mg}$$
+<p>注意：减少的 175 mg 碘并没有“消失”，而是几乎全部转变成了氙。</p>
+<h3 id="解题应用-放射性碳测年">解题应用：放射性碳测年</h3>
+<p>考古学家发现一块木炭，其碳-14 含量为现代活体样品的 30%。碳-14 的半衰期约为 5730 年，这棵树大约死于多久以前？</p>
+<p><strong>思路：</strong> 生物活着时不断与环境交换碳，体内碳-14 的比例大致恒定；死亡后交换停止，碳-14 只衰变、不补充。</p>
+$$0.30 = \left(\frac{1}{2}\right)^{t/5730}$$
+<p>两边取对数：</p>
+$$t = 5730 \times \frac{\ln 0.30}{\ln 0.5} \approx 9.95 \times 10^3\ \text{年}$$
+<p>即约一万年前。</p>
+<p><strong>合理性检查：</strong> 30% 介于 50%（1 个半衰期）和 25%（2 个半衰期）之间，所以答案应在 5730 年与 11460 年之间，结果相符。实际测年还需要用树轮等记录进行校准，因为大气中碳-14 的含量并非始终不变。</p>
+<p><strong>练习：</strong> 医院选择体内示踪剂时，为什么常选半衰期为数小时的放射性同位素，而不是数千年的？提示：同时考虑检测信号的强度和患者受到的总辐射剂量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

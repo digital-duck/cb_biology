@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Linkage Recombination | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="基因连锁与重组">基因连锁与重组</h2>
+<p><strong>基因连锁</strong>是指位于同一条染色体上、距离较近的基因倾向于一起传给后代。减数第一次分裂前期，同源染色体的非姐妹染色单体可能发生<strong>交换</strong>。如果交换点落在两个基因之间，就会产生新的等位基因组合，即<strong>重组型配子</strong>。两基因相距越远，其间发生交换的机会通常越大。</p>
+<p>衡量指标是<strong>重组率</strong>：</p>
+$$RF=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>在遗传图谱上，$1\%$ 的重组率约等于 $1$ 厘摩（cM）。$RF$ 最高约为 $50\%$，此时两基因表现得如同独立分配，它们可能位于不同染色体上，也可能在同一染色体上相距很远。</p>
+<h3 id="例题">例题</h3>
+<p>将双杂合子 $AaBb$ 与隐性纯合子 $aabb$ 测交，得到后代：</p>
+<p>| 表型 | $AB$ | $ab$ | $Ab$ | $aB$ | |---|---|---|---|---| | 数量 | 420 | 430 | 72 | 78 |</p>
+<p><strong>第一步：区分类型。</strong> 数量多的 $AB$、$ab$ 是亲本型，说明双杂合亲本的连锁相为 $AB/ab$。数量少的 $Ab$、$aB$ 是重组型。</p>
+<p><strong>第二步：计算。</strong></p>
+$$RF=\frac{72+78}{1000}\times100\%=15\%$$
+<p>所以两基因相距约 $15$ cM。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：预测后代。</strong> 若另一个体的连锁相为 $Ab/aB$，两基因仍相距 $15$ cM，测交后代中 $aabb$ 占多少？</p>
+<p>此时 $ab$ 是重组型配子。重组型共占 $15\%$，由 $Ab$ 以外的两种重组配子 $AB$ 和 $ab$ 平分，因此 $aabb$ 的比例为 $7.5\%$。可见解题时必须先判断连锁相。</p>
+<p><strong>问题二：确定基因顺序。</strong> 已知另一基因 $C$ 与 $A$ 相距 $9$ cM，与 $B$ 相距 $6$ cM。因为 $9+6=15$，所以顺序为 $A—C—B$。</p>
+<p><strong>注意：</strong> 两基因之间若发生两次交换，且涉及同样两条染色单体，两端的等位基因会恢复原组合，从而无法被检出。因此，对相距较远的基因，直接测得的 $RF$ 往往低估实际图距。绘制图谱时，应尽量将相邻的短区间距离相加。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

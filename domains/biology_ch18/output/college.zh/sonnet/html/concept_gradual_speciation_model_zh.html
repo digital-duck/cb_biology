@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradual Speciation Model | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gradual-speciation-model">Gradual Speciation Model</h2>
+<p><strong>渐进式物种形成模型</strong>（又称渐变论）认为，物种通过长时间的微小变化逐步分化。一个祖先种群分成若干支系后（例如被山脉或河流隔开），各支系在自然选择、遗传漂变和突变的作用下积累差异，最终形成生殖隔离，成为不同物种。</p>
+<p>该模型对化石记录的预测是：在连续沉积的地层中，应能看到一系列过渡形态。与之相对的<strong>间断平衡模型</strong>则认为，物种大部分时间保持稳定（停滞），形态变化集中在地质上较短的时期内，并常与物种分支相伴。</p>
+<h3 id="例题">例题</h3>
+<p>假设某祖先蜗牛的壳长为 10 mm，种群被隔离成两支。200 万年后，甲支平均壳长为 14 mm，乙支为 8 mm。若每年繁殖一代，甲支平均每代变化多少？</p>
+<p>甲支经历了约 $2\times10^{6}$ 代，因此：</p>
+$$\text{平均每代变化量}=\frac{14-10}{2\times10^{6}}=2\times10^{-6}\ \text{mm}$$
+<p>如此微小的变化在几代之内根本无法察觉，长期累积却十分显著。注意，这只是<strong>长期平均值</strong>，并不表示每一代都按此幅度匀速变化。渐进模型也不要求速率恒定。</p>
+<h3 id="解题应用-判断化石数据支持哪种模型">解题应用：判断化石数据支持哪种模型</h3>
+<p>两个假想支系的平均壳长（mm）如下：</p>
+<p>| 时间（百万年） | 0 | 0.5 | 1.0 | 1.5 | 2.0 | |---|---|---|---|---|---| | 支系 X | 10 | 11 | 12 | 13 | 14 | | 支系 Y | 10 | 10.1 | 10 | 13.9 | 14 |</p>
+<p><strong>第一步，看变化的分布。</strong> X 每 50 万年增加约 1 mm，变化分散在整个时期。Y 的变化几乎全部集中在 1.0 至 1.5 百万年之间。</p>
+<p><strong>第二步，比较速率。</strong> X 的速率为 2 mm/百万年。Y 在突变区间的速率为 $(13.9-10)/0.5=7.8$ mm/百万年，而其他区间接近零。</p>
+<p><strong>第三步，得出结论并检查其他解释。</strong> X 符合渐进模型，Y 更符合间断平衡模型。但 Y 的“跳跃”也可能是假象：若该处存在沉积间断，长期的渐变就会被压缩或缺失。因此应测定地层年龄，并在其他地点补充采样。</p>
+<p>还要注意，化石主要记录形态，通常无法直接证明生殖隔离。壳长改变本身并不足以说明新物种已经形成。两种模型也并非完全互斥：不同类群，甚至同一类群的不同时期，都可能呈现不同的演化节奏。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

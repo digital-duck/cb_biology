@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Polymerase | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-polymerase">Dna Polymerase</h2>
+<p><strong>DNA polymerase</strong> is an enzyme that builds a new DNA strand by adding nucleotides one at a time, each complementary to a template strand (A pairs with T, G with C). It has two key restrictions:</p>
+<li><strong>It cannot start a strand.</strong> It can only extend an existing $3'$ hydroxyl (–OH) group, usually supplied by a short RNA <strong>primer</strong> made by the enzyme primase.</li>
+<li><strong>It synthesizes only $5' \to 3'$.</strong> It therefore reads the template $3' \to 5'$.</li>
+<p>Each incoming building block is a deoxynucleoside triphosphate (dNTP). When it joins the strand, it releases pyrophosphate, and the subsequent breakdown of pyrophosphate helps drive the reaction forward. Many DNA polymerases also <strong>proofread</strong>, using $3' \to 5'$ exonuclease activity to remove a mismatched nucleotide before continuing.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A primer is bound to this template:</p>
+$$\text{Template: } 3'\text{-TACGGATCCA-}5'$$
+$$\text{Primer: } 5'\text{-AUG-}3'$$
+<p>What will DNA polymerase add, and how many pyrophosphates are released?</p>
+<p>The primer already pairs with the first three template bases (TAC). The enzyme extends its $3'$ end across the remaining bases, GGATCCA, adding $5'\text{-CCTAGGT-}3'$. The product is $5'\text{-AUGCCTAGGT-}3'$. Seven nucleotides were added, so <strong>7 pyrophosphates</strong> are released. The RNA primer is later removed and replaced with DNA.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><em>E. coli</em> has a circular chromosome of about $4.6 \times 10^6$ base pairs. Replication starts at one origin and proceeds in both directions, with each fork moving about $1000$ base pairs per second. How long does one round of replication take?</p>
+<p>Two forks share the work:</p>
+$$t = \frac{4.6 \times 10^6 \text{ bp}}{2 \times 1000 \text{ bp/s}} = 2300 \text{ s} \approx 38 \text{ min}$$
+<p>At each fork, the two template strands are antiparallel. One new strand, the <strong>leading strand</strong>, grows continuously toward the fork. The other, the <strong>lagging strand</strong>, must be made away from the fork in short <strong>Okazaki fragments</strong>, each needing its own primer.</p>
+<p><strong>Try it:</strong> Under rich conditions, <em>E. coli</em> can divide every 20 minutes, faster than your calculated replication time. How is this possible? <em>(Hint: a new round can begin at the origin before the previous one finishes, so daughter cells inherit chromosomes that are already partly copied.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

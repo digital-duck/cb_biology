@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sociobiology | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sociobiology">Sociobiology</h2>
+<p><strong>社会生物学</strong>（sociobiology）是用种群生物学与进化论解释动物（包括人类）社会组织和行为的交叉学科，由 E. O. Wilson 于 1975 年系统提出。它的核心思路是：影响社会行为的遗传倾向，若能提高携带者基因在后代中的比例，就会被自然选择保留。</p>
+<p>难题在于<strong>利他行为</strong>：个体付出代价帮助他人，为何没有被淘汰？W. D. Hamilton 的<strong>亲缘选择</strong>理论指出，亲属很可能携带相同的基因，因此帮助亲属也能间接传递自己的基因。利他基因受选择青睐的条件称为 <strong>Hamilton 法则</strong>：</p>
+$$rB > C$$
+<p>其中 $r$ 是亲缘系数（双方共享来自共同祖先的某一基因的概率），$B$ 是受助者增加的繁殖收益，$C$ 是施助者损失的繁殖成果，二者通常以后代数计。</p>
+<h3 id="例题">例题</h3>
+<p>一只地松鼠发现捕食者后发出警报，自己被捕食的风险上升，代价相当于 $C = 1$ 个后代；附近 3 个全同胞因此获救，每个多产 1 个后代。这种行为会受选择青睐吗？</p>
+<p><strong>解：</strong> 全同胞的 $r = 0.5$。受益者有多个时，应把各自的 $rB$ 相加：</p>
+$$\sum rB = 3 \times 0.5 \times 1 = 1.5 > 1$$
+<p>因此受青睐。若获救的是 3 个表亲（$r = 0.125$），则总和仅为 $0.375 < 1$，不受青睐。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者观察到某鸟类的年轻个体推迟繁殖，留巢帮父母喂养全同胞弟妹。若独立繁殖，它平均可养活 2 只子代；留下帮忙，可使弟妹多存活 3 只。应如何分析？</p>
+<li><strong>确定代价与收益：</strong> $C = 2$，$B = 3$。</li>
+<li><strong>确定亲缘系数：</strong> 对弟妹 $r = 0.5$；对自己的子代也是 $0.5$。</li>
+<li><strong>比较两种选择：</strong> 帮忙的遗传收益为 $0.5 \times 3 = 1.5$，独立繁殖为 $0.5 \times 2 = 1.0$，故帮忙更有利。</li>
+<li><strong>检验假设：</strong> 若母鸟另有配偶，弟妹只是半同胞（$r = 0.25$），帮忙收益降为 $0.75 < 1.0$，结论反转。</li>
+<p>由此可得可检验的预测：亲缘关系越近、独立繁殖机会越差（如领地短缺），帮手行为应越常见。</p>
+<p>注意两点：第一，社会生物学解释的是行为<strong>为何进化</strong>，并不要求动物有意识地计算；第二，“有进化基础”不等于“由基因决定”或“道德上正当”。尤其在解释人类行为时，必须同时考虑学习与文化，避免无法检验的事后编故事。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cellular Respiration | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cellular-respiration-细胞呼吸">Cellular Respiration（细胞呼吸）</h2>
+<p><strong>定义</strong>：细胞呼吸是细胞通过一系列酶促反应氧化葡萄糖，把释放的能量储存到 ATP 中的过程。有氧条件下的总反应为：</p>
+$$\mathrm{C_6H_{12}O_6 + 6O_2 \rightarrow 6CO_2 + 6H_2O + 能量}$$
+<p>它分为四个阶段。NADH 和 $\mathrm{FADH_2}$ 是运送高能电子的载体。下表按每分子葡萄糖计算：</p>
+<p>| 阶段 | 场所（真核细胞） | 主要产物 | |---|---|---| | 糖酵解 | 细胞质基质 | 2 丙酮酸、净得 2 ATP、2 NADH | | 丙酮酸氧化 | 线粒体基质 | 2 乙酰辅酶A、2 $\mathrm{CO_2}$、2 NADH | | 柠檬酸循环 | 线粒体基质 | 4 $\mathrm{CO_2}$、2 ATP（或 GTP）、6 NADH、2 $\mathrm{FADH_2}$ | | 氧化磷酸化 | 线粒体内膜 | 约 26–28 ATP、水 |</p>
+<p>在氧化磷酸化中，电子沿传递链最终交给 $\mathrm{O_2}$，释放的能量把 $\mathrm{H^+}$ 泵入膜间隙；$\mathrm{H^+}$ 经 ATP 合酶回流时驱动 ATP 合成。</p>
+<pre class="mermaid">flowchart LR
+    A["葡萄糖"] --> B["糖酵解"]
+    B --> C["丙酮酸氧化"]
+    C --> D["柠檬酸循环"]
+    B -->|NADH| E["氧化磷酸化"]
+    C -->|NADH| E
+    D -->|"NADH、FADH₂"| E
+    F["氧气"] --> E
+    E --> G["水和大量 ATP"]</pre>
+<p><em>图示：碳骨架依次经过前三个阶段，电子载体把能量送往氧化磷酸化。</em></p>
+<p><strong>例题</strong>：按 1 NADH ≈ 2.5 ATP、1 $\mathrm{FADH_2}$ ≈ 1.5 ATP 估算每分子葡萄糖的 ATP 产量。</p>
+<li>NADH 共 $2+2+6=10$ 个，约产生 $10\times2.5=25$ ATP。</li>
+<li>$\mathrm{FADH_2}$ 共 2 个，约产生 $2\times1.5=3$ ATP。</li>
+<li>加上直接生成的 $2+2=4$ ATP，总计约 $32$ ATP。</li>
+<p>细胞质中 NADH 的电子需经“穿梭系统”进入线粒体。若以 $\mathrm{FADH_2}$ 的形式进入，总量约为 30 ATP。</p>
+<p><strong>解题应用</strong>：某药物使线粒体内膜允许 $\mathrm{H^+}$ 自由通过（解偶联剂）。耗氧量、ATP 产量和体温会怎样变化？</p>
+<p><strong>分析思路</strong>：先找出被破坏的环节，再向前后推理。</p>
+<li>质子梯度被消除，ATP 合酶缺少驱动力，因此 ATP 产量<strong>下降</strong>。</li>
+<li>电子传递链仍能运行，且泵质子时受到的阻力减小，因此耗氧量通常<strong>上升</strong>。</li>
+<li>原本用于合成 ATP 的能量以热的形式散失，因此体温可能<strong>升高</strong>。</li>
+<p><strong>自测</strong>：若改用阻断电子传递链的毒物（如氰化物），耗氧量会如何变化？（答案：急剧下降，因为电子无法传给 $\mathrm{O_2}$；质子梯度难以维持，ATP 产量也随之下降。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

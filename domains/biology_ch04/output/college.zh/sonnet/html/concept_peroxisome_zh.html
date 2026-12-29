@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peroxisome | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="peroxisome">Peroxisome</h2>
+<p><strong>过氧化物酶体</strong>（peroxisome）是由单层膜包围的小型细胞器，直径约 0.1–1 µm，内含氧化酶和过氧化氢酶。它可氧化脂肪酸（尤其是超长链脂肪酸）和某些氨基酸，并参与解毒。其典型反应是氧化酶把底物的氢直接交给氧气，生成过氧化氢：</p>
+$$\mathrm{RH_2 + O_2 \rightarrow R + H_2O_2}$$
+<p>$\mathrm{H_2O_2}$ 对细胞有毒，过氧化氢酶在原地将其清除：</p>
+$$\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}$$
+<p>过氧化氢酶也能利用 $\mathrm{H_2O_2}$ 氧化乙醇等物质：</p>
+$$\mathrm{H_2O_2 + R'H_2 \rightarrow R' + 2H_2O}$$
+<p>产生和清除危险中间产物的酶被"关在同一个房间里"，体现了细胞区室化的意义。</p>
+<pre class="mermaid">flowchart LR
+    A["超长链脂肪酸"] --> B["氧化酶（β氧化）"]
+    B --> C["较短的脂酰辅酶A"]
+    B --> D["乙酰辅酶A"]
+    B --> E["过氧化氢"]
+    E --> F["过氧化氢酶"]
+    F --> G["水和氧气"]
+    C --> H["线粒体继续氧化"]</pre>
+<p><em>过氧化物酶体缩短超长链脂肪酸，并就地分解产生的过氧化氢。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一分子二十四碳饱和脂肪酸（C24:0，已活化为脂酰辅酶A）在过氧化物酶体中缩短为八碳脂酰辅酶A。会生成多少乙酰辅酶A和 $\mathrm{H_2O_2}$？</p>
+<p><strong>解答：</strong> 每轮β氧化切下 2 个碳，因此轮数为</p>
+$$\frac{24-8}{2}=8$$
+<p>每轮产生 1 个乙酰辅酶A；第一步脱氢把电子交给 $\mathrm{O_2}$，生成 1 个 $\mathrm{H_2O_2}$。所以共得 <strong>8 个乙酰辅酶A和 8 个 $\mathrm{H_2O_2}$</strong>。这些 $\mathrm{H_2O_2}$ 若全部按歧化反应分解，可放出 4 个 $\mathrm{O_2}$。</p>
+<p>注意：线粒体β氧化的第一步把电子经 FAD 传入电子传递链，可用于合成 ATP；过氧化物酶体中这部分能量则主要以热的形式散失。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某患者血浆中超长链脂肪酸明显升高，而长链脂肪酸（如 C16）的氧化正常。哪个细胞器最可能出了问题？</p>
+<p><strong>分析思路：</strong></p>
+<li>C16 氧化正常，说明线粒体β氧化大体完好。</li>
+<li>超长链脂肪酸需先在过氧化物酶体中缩短，它的积累指向过氧化物酶体。</li>
+<li>进一步区分：若多种过氧化物酶体功能同时丧失，应怀疑细胞器组装缺陷（如 Zellweger 综合征）；若主要只有超长链脂肪酸积累，则可能是单一蛋白缺陷（如 X 连锁肾上腺脑白质营养不良，其缺陷在于膜转运蛋白 ABCD1）。</li>
+<p><strong>练习：</strong> 向新鲜肝组织匀浆中滴加 $\mathrm{H_2O_2}$ 会剧烈冒泡。若样品先煮沸，结果如何？为什么？（提示：气泡是 $\mathrm{O_2}$；高温使过氧化氢酶变性，因此几乎不再冒泡。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

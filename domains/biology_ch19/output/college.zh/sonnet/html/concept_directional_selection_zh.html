@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Directional Selection | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="directional-selection">Directional Selection</h2>
+<p><strong>定向选择（directional selection）</strong>是自然选择的一种模式：处于表型分布某一端的个体具有更高的适合度（存活并繁殖后代的能力），使种群的性状平均值逐代向该端移动。它常发生在环境改变之后，例如气候变化、新的捕食者出现或使用抗生素。要产生进化响应，性状必须存在变异，且该变异至少部分可遗传。选择只是“筛选”已有变异，并不会按需要制造新变异。</p>
+<p>定量上常用<strong>育种者方程</strong>预测响应：</p>
+$$R = h^2 S$$
+<p>其中 $S$ 是选择差（被选中繁殖的亲本均值减去全种群均值），$h^2$ 是狭义遗传力，$R$ 是子代均值相对原种群均值的变化量。</p>
+<h3 id="例题">例题</h3>
+<p>干旱使某岛上的小而软的种子减少，剩下的多为大而硬的种子。地雀种群原平均喙深为 $9.4\ \text{mm}$，存活并繁殖的个体平均喙深为 $10.2\ \text{mm}$，$h^2 = 0.7$。求下一代的平均喙深。</p>
+<li>选择差：$S = 10.2 - 9.4 = 0.8\ \text{mm}$</li>
+<li>选择响应：$R = 0.7 \times 0.8 = 0.56\ \text{mm}$</li>
+<li>子代均值：$9.4 + 0.56 = 9.96\ \text{mm}$</li>
+<p>喙深向较大一端移动，这正是定向选择。注意子代均值低于亲本的 $10.2\ \text{mm}$，因为亲本的部分优势来自环境等不能稳定遗传的因素。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>某细菌培养物用抗生素处理后，耐药菌比例从 $0.1\%$ 升至 $85\%$。有同学说：“抗生素让细菌为了生存而产生了耐药性。”如何评价并检验？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找原有变异：</strong>耐药突变通常在用药前就已随机出现，频率很低。</li>
+<li><strong>找适合度差异：</strong>用药后敏感菌大量死亡或停止分裂，耐药菌继续繁殖。</li>
+<li><strong>判断模式：</strong>种群向“高耐药性”一端移动，属于定向选择。</li>
+<li><strong>设计检验：</strong>把原培养物分成许多小份，各自扩增，再分别取样接种到含药平板上。若突变在接触药物前随机发生，各份的耐药菌落数应差异很大（突变早的份数目多）；若仅由药物诱发，各份数目应较为接近。这就是卢里亚–德尔布吕克波动实验的思路。</li>
+<p><strong>解题提示：</strong>判断选择类型时，应比较选择前后的分布。均值向一端移动是定向选择；中间型受青睐、方差减小是稳定选择；两端同时受青睐则是分裂选择。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

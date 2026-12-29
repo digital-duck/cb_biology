@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sporangium | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="孢子囊">孢子囊</h2>
+<p><strong>孢子囊</strong>是植物体上产生孢子的囊状生殖结构。它长在二倍体（$2n$）的孢子体上，囊内的二倍体母细胞经<strong>减数分裂</strong>形成单倍体（$n$）孢子。孢子不需要受精，经有丝分裂即可发育成单倍体的配子体。</p>
+<p>理解时抓住三点：</p>
+<li><strong>位置</strong>：长在孢子体上，例如苔藓的孢蒴内、蕨类的叶背、种子植物的花药内。</li>
+<li><strong>分裂方式</strong>：孢子由减数分裂产生，因此染色体数减半。</li>
+<li><strong>结构</strong>：外面是起保护作用、不产生孢子的囊壁，里面是能产生孢子的细胞。</li>
+<p>注意：根霉等真菌也有称为“孢子囊”的结构，但其中的孢子通常由有丝分裂产生，不适用上述定义。</p>
+<h3 id="例题">例题</h3>
+<p>某蕨类的孢子体 $2n = 44$。一个孢子囊内有 16 个母细胞，全部正常完成减数分裂。问：产生多少个孢子？每个孢子有多少条染色体？</p>
+<p><strong>解：</strong></p>
+<li>每个母细胞经减数分裂产生 4 个孢子，故孢子数为 $16 \times 4 = 64$。</li>
+<li>减数分裂使染色体数减半，故 $n = 44 / 2 = 22$。</li>
+<p>答：共 64 个孢子，每个含 22 条染色体。由这些孢子长成的配子体，每个体细胞也含 22 条染色体。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某蕨类的一片叶背面有 30 堆孢子囊，每堆 50 个，每个孢子囊含 16 个母细胞。一种突变使 25% 的孢子囊完全不能进行减数分裂。这片叶最多能产生多少个孢子？</p>
+<p><strong>思路：</strong> 按“堆→囊→母细胞→孢子”逐级相乘，并扣除失效部分。</p>
+<li>孢子囊总数：$30 \times 50 = 1500$</li>
+<li>正常孢子囊数：$1500 \times (1 - 0.25) = 1125$</li>
+<li>孢子数：$1125 \times 16 \times 4 = 72000$</li>
+<p><strong>进一步判断：</strong> 若在显微镜下看到孢子囊内某细胞的同源染色体正在两两配对，它应是母细胞，而不是囊壁细胞或孢子。这种配对发生在减数第一次分裂，囊壁细胞不进行减数分裂，而孢子已是减数分裂的产物。</p>
+<p><strong>解题口诀：</strong> 先确认世代（$2n$ 还是 $n$），再确认分裂方式（减数还是有丝），最后计算数量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

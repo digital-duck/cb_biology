@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surface To Volume Ratio | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="表面积与体积比">表面积与体积比</h2>
+<p><strong>表面积与体积比</strong>（$SA/V$）是物体外表面积除以其体积，表示每单位体积能分到多少交换面积。对细胞来说，营养物质和氧气必须穿过细胞膜进入，所以<strong>供给能力大致取决于表面积，代谢需求大致取决于体积</strong>。</p>
+<p>边长为 $a$ 的立方体和半径为 $r$ 的球体分别有：</p>
+$$\frac{SA}{V}_{\text{立方体}}=\frac{6a^2}{a^3}=\frac{6}{a},\qquad \frac{SA}{V}_{\text{球}}=\frac{4\pi r^2}{\frac{4}{3}\pi r^3}=\frac{3}{r}$$
+<p>形状不变时，尺寸越大，比值越小。同时，扩散时间约与距离的平方成正比（$t\approx x^2/2D$）。因此大细胞既“入口不足”，又“路途太远”。</p>
+<h3 id="例题">例题</h3>
+<p>比较边长 $1\ \mu m$ 和 $10\ \mu m$ 的立方体细胞。</p>
+<p>| 边长 | 表面积 | 体积 | $SA/V$ | |---|---|---|---| | $1\ \mu m$ | $6\ \mu m^2$ | $1\ \mu m^3$ | $6\ \mu m^{-1}$ | | $10\ \mu m$ | $600\ \mu m^2$ | $1000\ \mu m^3$ | $0.6\ \mu m^{-1}$ |</p>
+<p>边长增为 10 倍，表面积增为 100 倍，体积却增为 1000 倍，因此每单位体积的交换面积只剩 $1/10$。</p>
+<p>再看扩散时间。取氧气的 $D\approx 2\times10^{-9}\ m^2/s$，扩散 $10\ \mu m$ 约需 $0.025\ s$；扩散 $1\ cm$ 则约需 $2.5\times10^4\ s$（约 7 小时）。所以大型生物不能只靠扩散，还需要循环系统。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>一个体积为 $1000\ \mu m^3$ 的立方体细胞，怎样在体积不变的情况下提高 $SA/V$？</p>
+<p><strong>方法一：分裂。</strong> 分成 1000 个边长 $1\ \mu m$ 的小立方体，总表面积从 $600$ 增至 $6000\ \mu m^2$，比值提高为 10 倍。</p>
+<p><strong>方法二：变扁。</strong> 压成厚 $1\ \mu m$、长宽各约 $31.6\ \mu m$ 的薄片：</p>
+$$SA=2(1000)+4(31.6\times1)\approx2126\ \mu m^2$$
+<p>$SA/V\approx2.1\ \mu m^{-1}$，约为原来的 3.5 倍，而且内部任一点到膜的距离不超过 $0.5\ \mu m$。</p>
+<p><strong>迁移思考：</strong>小肠上皮细胞的微绒毛、肺泡和植物根毛都利用了同一原理：增加交换面积。解这类题时，先问三点：交换面积有多大？需要供应的体积有多大？物质要扩散多远？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

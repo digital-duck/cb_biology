@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gel Electrophoresis | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gel-electrophoresis">Gel Electrophoresis</h2>
+<p><strong>凝胶电泳</strong>是一种按片段大小分离 DNA 的技术。DNA 的磷酸骨架带负电，因此在电场中会从加样孔所在的负极向正极迁移。各种长度的 DNA 电荷与质量之比几乎相同，真正造成分离的是琼脂糖凝胶的网状孔隙：<strong>片段越短，穿过孔隙越容易，跑得越远</strong>。</p>
+<p>实验时通常同时加入一组长度已知的 DNA 标准品（marker）。凝胶浓度要根据目标片段选择：分离小片段用较高浓度（如 2%），分离大片段用较低浓度（如 0.7%）。</p>
+<h3 id="例题-估算未知片段的长度">例题：估算未知片段的长度</h3>
+<p>在一定范围内，迁移距离 $d$ 与片段长度（碱基对数 $N$）的对数近似呈线性关系：</p>
+$$\log_{10} N = a - bd$$
+<p>同一块胶上，标准品中 10000 bp 的条带迁移了 2.0 cm，1000 bp 的条带迁移了 5.0 cm。某未知片段迁移了 3.5 cm，它有多长？</p>
+<p><strong>解：</strong> 两个标准点的 $\log_{10}N$ 分别为 4 和 3，因此</p>
+$$b = \frac{4-3}{5.0-2.0} = \frac{1}{3}\ \text{cm}^{-1}$$
+<p>3.5 cm 恰好位于两点正中间，所以 $\log_{10}N = 3.5$，$N = 10^{3.5} \approx 3200$ bp。</p>
+<p>注意：答案不是两个长度的平均值 5500 bp，因为这一关系是对数的，而不是线性的。</p>
+<h3 id="解题应用-推断限制酶切位点">解题应用：推断限制酶切位点</h3>
+<p>一个 5000 bp 的<strong>环状</strong>质粒经不同限制酶处理，结果如下：</p>
+<p>| 处理方式 | 条带（bp） | |---|---| | EcoRI | 5000 | | BamHI | 5000 | | EcoRI + BamHI | 3000、2000 |</p>
+<p><strong>推理步骤：</strong></p>
+<li>环状 DNA 切一次变成一条线状分子。两种酶单独处理都只得到一条全长条带，说明各有一个切点（这里假设没有大小相同或过小而看不到的片段）。</li>
+<li>双酶切有两个切点，把环分成两段。</li>
+<li>因此两个位点沿环的一个方向相距 2000 bp，另一个方向相距 3000 bp。</li>
+<li>检验：$2000 + 3000 = 5000$，与质粒总长一致。</li>
+<p><strong>易错提醒：</strong> 未经酶切的质粒多呈超螺旋状，结构紧密，迁移速度与同样长度的线状 DNA 不同，不能直接用线状标准品读出它的长度。</p>
+<p><strong>自测：</strong> 若第三种酶单独处理该质粒后得到 4000 bp 和 1000 bp 两条带，它有几个切点？（答案：两个。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

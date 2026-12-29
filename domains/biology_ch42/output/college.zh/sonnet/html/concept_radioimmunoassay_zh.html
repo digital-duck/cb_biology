@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Radioimmunoassay | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="radioimmunoassay">Radioimmunoassay</h2>
+<p><strong>放射免疫分析法</strong>（radioimmunoassay, RIA）是利用抗原与抗体的<strong>竞争性结合</strong>，测定样品中极微量物质（如胰岛素、甲状腺激素、某些药物）的技术，灵敏度可达 $10^{-12}$ mol/L 量级。</p>
+<p>体系中有三个要素：</p>
+<li><strong>标记抗原</strong> $Ag^*$：带放射性同位素（常用 $^{125}\text{I}$），加入量固定；</li>
+<li><strong>未标记抗原</strong> $Ag$：样品中的待测物，量未知；</li>
+<li><strong>特异性抗体</strong> $Ab$：量固定且<strong>不足</strong>，无法结合全部抗原。</li>
+$$Ag + Ag^* + Ab \rightleftharpoons Ag\text{-}Ab + Ag^*\text{-}Ab$$
+<p>两种抗原争夺有限的结合位点。样品中 $Ag$ 越多，能结合上抗体的 $Ag^*$ 就越少，因此结合部分的放射性与待测物浓度呈<strong>反向关系</strong>。反应达平衡后，分离结合态与游离态，测量结合部分的计数率（cpm），再与已知浓度标准品绘成的<strong>标准曲线</strong>对照。</p>
+<pre class="mermaid">flowchart LR
+    A["标记抗原（定量）"] --> D["与限量抗体竞争结合"]
+    B["样品抗原（未知）"] --> D
+    C["特异性抗体（限量）"] --> D
+    D --> E["分离结合态与游离态"]
+    E --> F["测结合部分放射性"]
+    F --> G["对照标准曲线求浓度"]</pre>
+<p><em>放射免疫分析的基本流程。</em></p>
+<h3 id="例题">例题</h3>
+<p>测定血清胰岛素，标准品结果如下（$B_0$ 为不含未标记胰岛素时的结合计数，$B$ 为各管结合计数）：</p>
+<p>| 胰岛素（μU/mL） | 0 | 10 | 20 | 40 | 80 | |---|---|---|---|---|---| | 结合计数（cpm） | 8000 | 6000 | 4800 | 3200 | 2000 |</p>
+<p>某患者样品测得 4000 cpm，求其胰岛素浓度。</p>
+<p><strong>解：</strong> 4000 cpm 介于 4800（20 μU/mL）与 3200（40 μU/mL）之间。在此小区间内作线性内插：</p>
+$$c \approx 20 + \frac{4800-4000}{4800-3200}\times(40-20) = 30\ \mu\text{U/mL}$$
+<p>此时 $B/B_0 = 4000/8000 = 50\%$。标准曲线整体并非直线，所以只能在相邻两点间近似内插；实际工作中常用 logit–log 变换或曲线拟合。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 另一患者的样品仅测得 1500 cpm。能否直接报告结果？</p>
+<p><strong>分析：</strong> 计数低于最高标准品（2000 cpm），说明浓度<strong>高于</strong> 80 μU/mL，超出标准曲线范围，不可外推。应将样品稀释后重测。若按 1:4 稀释（终体积为原来的 4 倍）后测得 4800 cpm，对应 20 μU/mL，则原浓度为：</p>
+$$20 \times 4 = 80\ \mu\text{U/mL}$$
+<p>这一结果高于 80 μU/mL 的预期并不相符：原样计数 1500 cpm 表明浓度应超过 80 μU/mL，而复测恰好等于 80。出现这种矛盾时，应检查稀释操作、加样误差和样品基质干扰，并重新测定。</p>
+<p><strong>自测：</strong> 若实验中误加了过量抗体，会怎样？抗原之间的竞争将减弱，不同浓度样品的结合计数差异变小，方法的灵敏度随之下降。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

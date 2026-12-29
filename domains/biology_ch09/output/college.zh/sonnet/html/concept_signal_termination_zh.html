@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal Termination | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="signal-termination">Signal Termination</h2>
+<p><strong>信号终止</strong>（signal termination）是指细胞关闭信号级联、使通路回到静息状态的过程。信号若不能及时关闭，细胞就会在刺激消失后继续反应，也难以分辨下一次新信号。终止通常在多个层级同时进行：</p>
+<li><strong>清除配体</strong>：降解或回收胞外信号分子。例如，乙酰胆碱酯酶水解突触间隙中的乙酰胆碱。</li>
+<li><strong>关闭受体与转导蛋白</strong>：受体可被磷酸化而脱敏，或经内吞移出膜表面；G蛋白的 $\alpha$ 亚基将GTP水解为GDP后失活。</li>
+<li><strong>去磷酸化</strong>：蛋白磷酸酶移除激酶添加的磷酸基团。</li>
+<li><strong>清除第二信使</strong>：磷酸二酯酶（PDE）将cAMP水解为AMP；钙泵将 $\mathrm{Ca^{2+}}$ 移出细胞质。</li>
+<h3 id="例题">例题</h3>
+<p>肾上腺素通路为：受体 → $\mathrm{G_s}$ → 腺苷酸环化酶 → cAMP → 蛋白激酶A（PKA）。假设cAMP合成已完全停止，其浓度为 $8\ \mu\mathrm{M}$，降解近似为一级反应，半衰期为10秒。降到 $1\ \mu\mathrm{M}$ 需要多久？</p>
+<p><strong>解：</strong></p>
+$$8 \rightarrow 4 \rightarrow 2 \rightarrow 1\ \mu\mathrm{M}$$
+<p>共经历3个半衰期，即 $3 \times 10 = 30$ 秒。</p>
+<p>若加入PDE抑制剂，使降解速率常数 $k$ 降为原来的四分之一，由 $t_{1/2} = \ln 2 / k$ 可知，半衰期变为40秒，所需时间变为120秒。可见抑制剂并未增加cAMP的合成，却能延长信号。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某细胞在肾上腺素被洗去后，PKA仍持续活跃。可能的故障在哪里？如何区分？</p>
+<p><strong>思路：</strong> 沿通路从上游到下游，逐一检查“关闭开关”。</p>
+<p>| 假设 | 检测结果应为 | |---|---| | $\mathrm{G_s}\alpha$ 无法水解GTP | $\mathrm{G_s}\alpha$ 持续结合GTP，cAMP持续偏高 | | PDE失活 | $\mathrm{G_s}\alpha$ 正常失活，但cAMP下降很慢 | | 磷酸酶缺陷 | cAMP和PKA活性恢复正常，但PKA的底物蛋白仍带磷酸 |</p>
+<p>由于题中PKA本身仍活跃，应优先检查前两项。单纯的磷酸酶缺陷会延长下游效应，但不足以解释PKA持续激活。</p>
+<p>霍乱毒素正是第一种情况的实例：它修饰 $\mathrm{G_s}\alpha$，抑制其GTP酶活性，使肠上皮细胞的cAMP居高不下，引起大量离子和水分泌入肠腔。</p>
+<p><strong>练习：</strong> 西地那非抑制分解cGMP的PDE5。请预测它对cGMP信号的影响，并说明：若上游完全没有cGMP生成，该药为何难以起效？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

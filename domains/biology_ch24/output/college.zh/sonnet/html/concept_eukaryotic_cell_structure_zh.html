@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eukaryotic Cell Structure | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="真核细胞结构">真核细胞结构</h2>
+<p><strong>定义</strong>：真核细胞是遗传物质包裹在<strong>细胞核</strong>内、并含有多种膜包被细胞器的细胞。动物、植物、真菌和原生生物都由真核细胞构成。膜将细胞分隔成不同的“车间”（区室化），使彼此冲突的化学反应能同时进行。</p>
+<p>| 结构 | 主要功能 | |---|---| | 细胞核 | 储存DNA，进行转录 | | 线粒体 | 有氧呼吸，产生ATP | | 糙面内质网 | 附有核糖体，合成并折叠分泌蛋白和膜蛋白 | | 光面内质网 | 合成脂质，解毒 | | 高尔基体 | 修饰、分选、运输蛋白质 | | 叶绿体 | 光合作用（植物和藻类有，动物和真菌无） |</p>
+<p>真菌细胞具有细胞核、线粒体、内质网和高尔基体，但没有叶绿体，因此只能从外界吸收有机物。它们的细胞壁主要含几丁质和葡聚糖，而植物细胞壁以纤维素为主。</p>
+<pre class="mermaid">flowchart LR
+    A["细胞核：转录出信使RNA"] --> B["糙面内质网：合成并折叠蛋白质"]
+    B -->|囊泡| C["高尔基体：修饰与分选"]
+    C -->|囊泡| D["细胞膜：胞吐分泌"]
+    E["线粒体：供应ATP"] -.-> B
+    E -.-> C</pre>
+<p><em>图示：分泌蛋白从基因信息到排出细胞的路径，虚线表示能量供应。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：酵母菌（一种真菌）分泌蔗糖酶，在细胞外分解蔗糖。请追踪该酶的合成与运输路径。</p>
+<p><strong>解答</strong>：</p>
+<li>细胞核中编码蔗糖酶的基因转录成mRNA，mRNA经核孔进入细胞质。</li>
+<li>核糖体开始翻译，新生肽链的信号序列将核糖体引导至糙面内质网，肽链进入内质网腔并折叠。</li>
+<li>囊泡将蛋白质运至高尔基体，进一步进行糖基化修饰。</li>
+<li>分泌囊泡与细胞膜融合，通过胞吐释放蔗糖酶。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某突变酵母在37 °C下无法分泌蔗糖酶，电镜显示细胞内大量蛋白质堆积在内质网中。故障最可能出在哪一步？</p>
+<p><strong>思路</strong>：运输是有方向的流水线，物质通常堆积在受阻步骤的<strong>上游</strong>。蛋白质已进入内质网，说明转录、翻译和进入内质网基本正常；它们没有到达高尔基体，因此最可能是<strong>内质网到高尔基体的囊泡运输</strong>受阻（蛋白质错误折叠而滞留也可能造成同样现象，需进一步实验区分）。</p>
+<p><strong>自测</strong>：如果蛋白质堆积在大量分泌囊泡中，缺陷在哪里？（答：囊泡与细胞膜的融合，即胞吐步骤。）</p>
+<p><strong>解题口诀</strong>：先确定细胞类型，再画出路径，最后根据“堆积点”推断“断裂点”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cohesion Tension Theory | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cohesion-tension-theory">Cohesion Tension Theory</h2>
+<p><strong>定义</strong>：内聚力–张力学说（cohesion–tension theory）解释植物如何不直接耗费代谢能量，就能把水和溶解的矿质离子从根运到数十米高的树冠。其过程是：</p>
+<li><strong>蒸腾产生张力</strong>：叶肉细胞壁表面的水分蒸发并经气孔散失，细胞壁微孔中的气–水界面弯曲成弯月面，表面张力使木质部内的水处于负压（张力）状态。</li>
+<li><strong>内聚力传递张力</strong>：水分子之间以氢键相连，使水柱像一根"绳子"，把拉力从叶一直传到根。</li>
+<li><strong>黏附力支撑水柱</strong>：水分子附着在亲水的导管壁和管胞壁上，有助于抵抗重力；加厚的木质化细胞壁则防止导管在负压下塌陷。</li>
+<p>根本动力是太阳能驱动的蒸发。水沿水势 $\Psi_w$ 由高到低移动：土壤 > 根 > 茎 > 叶 > 大气。矿质离子由根主动吸收进入木质部后，随水流（集流）上运。</p>
+<pre class="mermaid">flowchart BT
+    A["土壤水：水势较高"] --> B["根吸收水和矿质离子"]
+    B --> C["木质部连续水柱：内聚与黏附"]
+    C --> D["叶肉细胞壁蒸发，产生张力"]
+    D --> E["水蒸气经气孔进入大气：水势最低"]</pre>
+<p><em>图示：水沿水势梯度自下而上运输，张力在叶中产生，经连续水柱向下传递。</em></p>
+<p><strong>例题</strong>：一棵树高 $30\ \text{m}$。仅为克服重力，叶与根之间至少需要多大的压强差？</p>
+<p>静水压强差为</p>
+$$\Delta P = \rho g h = 1000 \times 9.8 \times 30 \approx 0.29\ \text{MPa}$$
+<p>即每升高 $10\ \text{m}$ 约需 $0.1\ \text{MPa}$。实际水流还要克服导管阻力；若阻力损失也取约 $0.3\ \text{MPa}$，总压强差约为 $0.6\ \text{MPa}$。晴天叶木质部水势常可低至 $-1$ 至 $-2\ \text{MPa}$，在土壤湿润时足以维持上升水流。</p>
+<p><strong>解题应用</strong></p>
+<p><em>问题</em>：在下列情况下，水分运输速率如何变化？为什么？（a）空气湿度升高；（b）干旱使气孔关闭；（c）导管中进入气泡。</p>
+<p><em>分析思路</em>：依次检查"蒸发拉力"和"水柱连续性"。</p>
+<li>（a）叶内外水蒸气浓度差减小，蒸腾减弱，张力减小，运输<strong>变慢</strong>。</li>
+<li>（b）水蒸气散失通道受阻，运输<strong>显著变慢</strong>。代价是 $\text{CO}_2$ 进入减少，光合作用随之下降。</li>
+<li>（c）气泡打断水柱（栓塞），该导管<strong>失去输水能力</strong>。水可经纹孔绕行到邻近导管，因此整株植物未必立即受害。</li>
+<p><strong>易错提醒</strong>：根压确实能把水向上推，并可引起吐水现象，但它通常太小，无法解释高大树木在强蒸腾时的水分运输。解题时应强调：水主要是被上方"拉"上去的，而不是被下方"泵"上去的。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

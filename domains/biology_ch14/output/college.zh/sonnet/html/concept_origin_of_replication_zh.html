@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Origin Of Replication | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="origin-of-replication">Origin Of Replication</h2>
+<p><strong>定义</strong></p>
+<p>复制起点（origin of replication, ori）是 DNA 上一段特定的核苷酸序列，DNA 复制从这里开始，双螺旋也最先在此解开。起始蛋白识别并结合该序列，引发局部解链，随后解旋酶装载上来，形成向两侧推进的两个复制叉（双向复制）。</p>
+<p>起点通常富含 A–T 碱基对。A–T 对只有两个氢键，G–C 对有三个，再加上 A–T 区域的碱基堆积作用较弱，因此更容易打开。</p>
+<p>细菌的环状染色体一般只有一个起点（大肠杆菌称为 <em>oriC</em>，起始蛋白为 DnaA）。真核生物的线状染色体则有许多起点，由起点识别复合物（ORC）识别。</p>
+<p><strong>例题</strong></p>
+<p>大肠杆菌基因组约为 $4.6\times10^{6}$ bp，每个复制叉的速度约为 $1000$ bp/s。复制整个染色体需要多长时间？</p>
+<li>一个起点产生两个复制叉，总合成速度为 $2\times1000=2000$ bp/s。</li>
+<li>时间为 $t=\dfrac{4.6\times10^{6}}{2000}=2300\ \text{s}\approx 38$ 分钟。</li>
+<p>注意：在营养丰富的条件下，大肠杆菌约 20 分钟就能分裂一次。这是因为上一轮复制尚未完成，<em>oriC</em> 就已启动下一轮，子细胞继承的是“复制到一半”的染色体。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题一：</strong> 某人类染色体长 $1.5\times10^{8}$ bp，复制叉速度约为 $33$ bp/s。如果只有一个位于正中央的起点，需要多久？若要在 8 小时的 S 期内完成，至少需要几个起点？</p>
+<li>单起点：$t=\dfrac{1.5\times10^{8}}{2\times33}\approx2.3\times10^{6}$ s，约 26 天。</li>
+<li>8 小时 $=28800$ s，每个起点最多复制 $2\times33\times28800\approx1.9\times10^{6}$ bp。</li>
+<li>所需起点数为 $\dfrac{1.5\times10^{8}}{1.9\times10^{6}}\approx 78.9$，向上取整为 <strong>79 个</strong>。</li>
+<p>这一估算假设起点均匀分布且同时启动。实际上各起点分批启动，使用的起点数远多于这个下限。</p>
+<p><strong>问题二：</strong> 科学家构建了一个携带抗生素抗性基因、但缺少复制起点的质粒，并将其导入细菌。结果会怎样？</p>
+<p><strong>分析：</strong> 质粒无法自主复制。细胞分裂时它不会倍增，只能传给少数后代而被不断稀释，因此在含抗生素的培养基上通常长不出正常菌落（除非质粒整合进染色体）。所以克隆载体必须同时具备复制起点和筛选标记。</p>
+<p><strong>解题要点：</strong> 计算复制时间时，先确定起点数目，再记住每个起点对应<strong>两个</strong>复制叉。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

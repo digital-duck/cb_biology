@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antibiotic Resistance | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antibiotic-resistance">Antibiotic Resistance</h2>
+<p><strong>抗生素耐药性</strong>（antibiotic resistance）是指细菌能在原本可抑制或杀死它们的药物浓度下存活并繁殖。发生改变的是细菌，而不是人体。</p>
+<p>耐药性的来源有两条：一是<strong>基因突变</strong>，随细胞分裂传给后代；二是<strong>水平基因转移</strong>，包括接合（细胞间直接传递质粒）、转化（摄取环境中的DNA）和转导（由噬菌体携带）。常见耐药机制有：酶解药物（如β-内酰胺酶）、改变药物靶点、用外排泵排出药物、降低膜通透性。</p>
+<p>抗生素的主要作用是<strong>筛选</strong>：敏感菌死亡，耐药菌留下并扩增。滥用和过度使用抗生素会大大加强这种选择压力。</p>
+<h3 id="例题">例题</h3>
+<p>某细菌群体有 $10^9$ 个细胞，其中耐药菌比例为 $10^{-8}$。假设每次用药杀死 99.99% 的敏感菌，不杀死耐药菌；停药后两类细菌以相同速率恢复到约 $10^9$ 个。求两次用药后的耐药菌比例。</p>
+<p><strong>第一次用药：</strong> 耐药菌有 $10^9\times10^{-8}=10$ 个，敏感菌剩下约 $10^9\times10^{-4}=10^5$ 个。耐药菌比例为</p>
+$$\frac{10}{10^5+10}\approx10^{-4}$$
+<p><strong>恢复生长：</strong> 比例不变，总数回到 $10^9$，因此耐药菌约有 $10^5$ 个。</p>
+<p><strong>第二次用药：</strong> 敏感菌剩约 $10^5$ 个，耐药菌仍为 $10^5$ 个，耐药菌比例约为 <strong>50%</strong>。</p>
+<p>可见，仅两轮筛选就能让极罕见的类型占到一半。这是简化模型，实际结果还受免疫清除、药物浓度和耐药代价等因素影响。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某病房先发现一株耐药的大肠杆菌，数周后，另一物种肺炎克雷伯菌也出现了相同的耐药性。如何解释和应对？</p>
+<li><strong>提出假设：</strong> 两个物种可能各自独立突变，也可能通过质粒接合共享了耐药基因。</li>
+<li><strong>寻找证据：</strong> 对两株菌做基因组测序。若都带有几乎相同的耐药基因和质粒，则强烈支持水平转移（直接或经由其他细菌）；若是染色体上不同的突变，则更支持独立起源。</li>
+<li><strong>制定对策：</strong> 依据药敏试验选药；加强手卫生和患者隔离，阻断传播；减少不必要的抗生素使用，降低选择压力。</li>
+<p><strong>思考：</strong> 停用某种抗生素后，耐药菌会立刻消失吗？不一定。若耐药性使细菌生长变慢（即有“适应代价”），其比例可能逐渐下降；但代价很小或可被其他突变补偿时，耐药菌会长期存在。因此，预防耐药性产生和扩散，比事后逆转更有效。例如，普通感冒由病毒引起，使用抗生素无治疗作用，反而会筛选体内的耐药细菌。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

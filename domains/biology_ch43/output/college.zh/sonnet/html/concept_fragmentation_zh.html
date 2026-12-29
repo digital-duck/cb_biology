@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fragmentation | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fragmentation">Fragmentation</h2>
+<p><strong>定义</strong></p>
+<p>断裂生殖（fragmentation）是一种无性生殖方式：亲代身体断成两段或多段，每一段都能生长发育为一个完整的新个体。它依赖两个条件：断片中保留有能分裂和分化的细胞（如干细胞或分生组织），并且能重建缺失的结构（即再生）。常见例子有水绵、部分扁形动物和环节动物、某些海星以及许多珊瑚。</p>
+<p>需要区分两个概念：<strong>再生</strong>只是修复缺失部分（如壁虎长出新尾巴，断尾不会长成新壁虎），个体数不变；<strong>断裂生殖</strong>则使个体数增加。后代由有丝分裂产生，因此在没有突变时，与亲代遗传上一致。</p>
+<p><strong>例题</strong></p>
+<p>一种扁虫每次断裂成 3 段，每段用 2 周长成完整个体，随后立即再次断裂。假设全部存活，从 1 条完整扁虫开始（第 0 周立即断裂），6 周后有多少条？</p>
+<p>解：每个 2 周周期，个体数变为原来的 3 倍。6 周包含 $6/2=3$ 个周期：</p>
+$$N = N_0 \times 3^{n} = 1 \times 3^{3} = 27$$
+<p>因此有 27 条。注意这是理想化的指数增长；现实中食物、空间和死亡率会使实际数量低于此值。</p>
+<p><strong>解决问题的应用</strong></p>
+<p>情境：某养殖户发现海星捕食贝类，于是把捞到的海星切成两半扔回海里。结果海星反而可能增多，为什么？</p>
+<p>分析步骤：</p>
+<li><strong>查再生条件</strong>：许多海星的断片若带有足够的中央盘，就能再生为完整个体；少数种类（如 <em>Linckia</em> 属）单独一条腕即可再生。</li>
+<li><strong>判断结果</strong>：若切口穿过中央盘，两半都可能存活，1 只变成 2 只。</li>
+<li><strong>提出对策</strong>：应将海星带离海水妥善处理，而不是切碎后丢回。</li>
+<p>再考虑生态权衡：断裂生殖无需寻找配偶，能在适宜环境中快速扩增，这对固着生活的珊瑚尤其有利（风暴折断的枝条可在别处附着生长）。但后代遗传多样性低，一种病原体或水温异常就可能同时危及整个克隆群体。因此在珊瑚礁修复中，人们既利用断枝快速繁育，也应混合移植多个不同基因型的来源，以降低集体死亡的风险。</p>
+<pre class="mermaid">flowchart LR
+    A["亲代个体"] --> B["身体断裂"]
+    B --> C["断片甲"]
+    B --> D["断片乙"]
+    C --> E["细胞分裂与分化"]
+    D --> F["细胞分裂与分化"]
+    E --> G["完整新个体甲"]
+    F --> H["完整新个体乙"]</pre>
+<p><em>断裂生殖过程：亲代断裂后，各断片分别再生为独立的完整个体。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

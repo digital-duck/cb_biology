@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electron Carrier | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electron-carrier">Electron Carrier</h2>
+<p><strong>电子载体（electron carrier）</strong>是一类能够可逆地被还原和氧化、从而在代谢反应之间运送高能电子的小分子辅酶。最常见的两种都来自 B 族维生素：$\text{NAD}^+$ 源自烟酸（维生素 B3），FAD 源自核黄素（维生素 B2）。</p>
+$$\text{NAD}^+ + 2e^- + \text{H}^+ \rightleftharpoons \text{NADH}$$
+$$\text{FAD} + 2e^- + 2\text{H}^+ \rightleftharpoons \text{FADH}_2$$
+<p>左边是<strong>氧化型</strong>（可接收电子），右边是<strong>还原型</strong>（携带电子）。判断要点是：得电子为还原，失电子为氧化。细胞中载体的总量很少，所以必须不断循环使用：在分解代谢中装载电子，再到别处（如线粒体电子传递链）卸下电子。</p>
+<h3 id="例题">例题</h3>
+<p>柠檬酸循环中有一步反应：</p>
+$$\text{苹果酸} + \text{NAD}^+ \rightarrow \text{草酰乙酸} + \text{NADH} + \text{H}^+$$
+<p><strong>问：</strong>哪种物质被氧化？哪种被还原？</p>
+<p><strong>分析：</strong></p>
+<li>苹果酸的一个羟基（$\text{CHOH}$）变成羰基（$\text{C=O}$），失去 2 个 H，因此苹果酸<strong>被氧化</strong>。</li>
+<li>这 2 个 H 包含 2 个质子和 2 个电子。$\text{NAD}^+$ 接收其中 2 个电子和 1 个质子（合称氢负离子 $\text{H}^-$），因此<strong>被还原</strong>为 NADH。</li>
+<li>剩下的 1 个质子以 $\text{H}^+$ 形式释放到溶液中。</li>
+<p>检查电荷：左侧净电荷与右侧相等（苹果酸和草酰乙酸所带负电荷相同，$\text{NAD}^+$ 的 $+1$ 对应产物 $\text{H}^+$ 的 $+1$）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong>1 分子葡萄糖完全氧化产生 10 个 NADH 和 2 个 FADH₂。若每个 NADH 约生成 2.5 个 ATP，每个 FADH₂ 约生成 1.5 个 ATP，氧化磷酸化共生成多少 ATP？</p>
+$$10 \times 2.5 + 2 \times 1.5 = 28$$
+<p>约 28 个。这是理论估算值，实际产量会因胞质 NADH 进入线粒体的穿梭途径等因素而降低。</p>
+<p><strong>问题 2：</strong>缺氧时，肌细胞为什么要把丙酮酸还原为乳酸？</p>
+<p><strong>思路：</strong>缺氧使电子传递链无法接收电子，NADH 不能通过它变回 $\text{NAD}^+$。而糖酵解需要 $\text{NAD}^+$ 作为电子受体，一旦耗尽就会停止。乳酸发酵让 NADH 把电子交给丙酮酸，<strong>再生 $\text{NAD}^+$</strong>，使糖酵解得以继续产生少量 ATP。</p>
+<p><strong>解题提示：</strong>遇到代谢题时，先追踪电子从哪里来、到哪里去，再检查载体能否再生。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

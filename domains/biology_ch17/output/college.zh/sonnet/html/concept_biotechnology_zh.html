@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biotechnology | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="生物技术">生物技术</h2>
+<p><strong>生物技术</strong>（biotechnology）是利用活的生物体、细胞或其组分（如酶和DNA）来制造产品或解决问题的技术。它既包括用酵母发酵面包、酿酒和选育作物等传统方法，也包括基因工程等现代方法。其应用遍及医学（胰岛素、疫苗）、农业（抗虫的Bt棉花）和工业（洗涤剂中的酶、生物燃料）。分析任何生物技术方案时，都可以问三个问题：目标产物是什么？由哪种生物体系来生产？如何让它获得所需的指令，并确认它确实在工作？</p>
+<h3 id="实例解析-用细菌生产人胰岛素">实例解析：用细菌生产人胰岛素</h3>
+<li><strong>获取基因</strong>：人胰岛素基因含有内含子，而细菌通常无法剪接。因此应以成熟mRNA为模板，经逆转录得到互补DNA（cDNA），或直接人工合成编码序列。</li>
+<li><strong>构建重组质粒</strong>：用同一种限制酶（如识别GAATTC的EcoRI）切割目的基因和质粒，再用DNA连接酶连接。质粒还需带有细菌能识别的启动子。</li>
+<li><strong>转化与筛选</strong>：将质粒导入大肠杆菌。若质粒带有氨苄青霉素抗性基因，在含该抗生素的培养基上，只有获得质粒的细菌能长成菌落。</li>
+<li><strong>生产与纯化</strong>：在发酵罐中扩大培养，提取蛋白质，再经加工形成具有正确二硫键的活性胰岛素。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一</strong>：用聚合酶链式反应（PCR）扩增目的基因，起始有100个双链DNA分子，理想条件下循环30次后有多少个？</p>
+<p>每次循环数量加倍，因此：</p>
+$$N = N_0 \times 2^n = 100 \times 2^{30} \approx 1.07 \times 10^{11}$$
+<p>实际产量会低于此值，因为扩增效率达不到100%，后期引物等原料也逐渐消耗。</p>
+<p><strong>问题二</strong>：某团队用大肠杆菌生产促红细胞生成素（EPO），得到的蛋白质氨基酸序列正确，在人体内却效果很差。可能的原因是什么？</p>
+<p><strong>分析</strong>：序列正确，说明编码信息大体无误，应检查翻译后加工。EPO的体内活性依赖糖基化，而常用的大肠杆菌不能完成人类式的糖基化。<strong>解决方案</strong>是改用哺乳动物细胞，例如中国仓鼠卵巢（CHO）细胞。代价是培养成本更高、生长更慢。</p>
+<p><strong>练习</strong>：如果转化后的细菌能在含氨苄青霉素的培养基上生长，却不产生目标蛋白，你会检查什么？（提示：抗性只能证明质粒已进入细胞；还需确认目的基因是否插入、方向是否正确、阅读框和启动子是否有效。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

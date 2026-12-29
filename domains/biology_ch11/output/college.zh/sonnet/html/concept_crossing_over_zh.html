@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crossing Over | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="crossing-over">Crossing Over</h2>
+<p><strong>交换（crossing over，又称互换）</strong>是指在减数分裂第一次分裂前期（前期 I），同源染色体的<strong>非姐妹染色单体</strong>之间交换对应片段，从而产生<strong>重组染色体</strong>。此时每条染色体已复制为两条姐妹染色单体，配对的同源染色体通过联会形成四分体。非姐妹染色单体在相同位置发生DNA断裂并交叉重接，其可见的连接点称为<strong>交叉（chiasma）</strong>。交换不仅产生新的等位基因组合，交叉还能帮助同源染色体在分离前保持连接，使其正确分配。</p>
+<h3 id="例题">例题</h3>
+<p>某个体的一对同源染色体上，一条携带等位基因 $AB$，另一条携带 $ab$。若一个初级精母细胞在这两个基因之间发生一次交换，它产生的四个精子基因型是什么？</p>
+<p><strong>分析：</strong></p>
+<li>复制后，四条染色单体为 $AB$、$AB$、$ab$、$ab$。</li>
+<li>交换只涉及其中两条非姐妹染色单体，使一条 $AB$ 变为 $Ab$，一条 $ab$ 变为 $aB$。</li>
+<li>经两次分裂，四个精子分别为 $AB$、$Ab$、$aB$、$ab$。</li>
+<p>可见，即使该细胞发生了交换，也只有一半配子是重组型。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遗传学家常用<strong>重组频率</strong>判断基因间的相对距离：</p>
+$$\text{重组频率}=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p><strong>问题：</strong> 将 $AB/ab$ 个体与 $ab/ab$ 个体测交，后代中 $AaBb$ 有 420 个，$aabb$ 有 410 个，$Aabb$ 有 90 个，$aaBb$ 有 80 个。求两基因的图距。</p>
+<p><strong>解答：</strong> 数量较多的两类是亲本型，较少的 $Aabb$ 和 $aaBb$ 是重组型，因此</p>
+$$\frac{90+80}{1000}\times 100\%=17\%$$
+<p>两基因相距约 17 个图距单位（厘摩，cM）。</p>
+<p><strong>延伸思考：</strong> 若有 $40\%$ 的初级精母细胞在这两个基因间发生一次交换（其余不交换），重组配子占多少？由于每个发生交换的细胞只有一半配子重组，答案是 $40\%\times\frac{1}{2}=20\%$。</p>
+<p>注意：基因相距较远时，两者间可能发生多次交换，其中偶数次交换可能恢复亲本组合，使重组频率低估实际距离。对于两个基因，观测到的重组频率最高约为 $50\%$，此时其结果与位于不同染色体上的基因自由组合无法区分。</p>
+<pre class="mermaid">flowchart LR
+    A["同源染色体复制"] --> B["前期 I 联会<br>形成四分体"]
+    B --> C["非姐妹染色单体<br>断裂并交换片段"]
+    C --> D["两条重组染色单体<br>Ab 与 aB"]
+    C --> E["两条亲本型染色单体<br>AB 与 ab"]
+    D --> F["减数分裂完成<br>四种配子"]
+    E --> F</pre>
+<p><em>图：一次交换使四条染色单体中的两条成为重组型，最终形成四种配子。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

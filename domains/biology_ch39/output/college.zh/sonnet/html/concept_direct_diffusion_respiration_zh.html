@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direct Diffusion Respiration | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="直接扩散呼吸">直接扩散呼吸</h2>
+<p><strong>直接扩散呼吸</strong>是指气体直接穿过生物体的外表面进行交换，不依赖鳃、肺等专门的呼吸器官，也不依靠循环系统运输。氧气顺浓度梯度进入体内，二氧化碳则反向排出。其速率可用菲克定律描述：</p>
+$$J = -D\frac{dC}{dx}$$
+<p>其中 $J$ 为单位面积的扩散通量，$D$ 为扩散系数，$dC/dx$ 为浓度梯度。要高效交换，生物需要湿润、通透的表面，较大的表面积与体积比（$SA/V$），以及较短的扩散距离。因此，这种方式常见于单细胞生物、海绵、水螅和扁形动物。</p>
+<h3 id="例题">例题</h3>
+<p>比较半径为 $0.05\ \text{mm}$ 和 $5\ \text{mm}$ 的两个球形生物。氧在水中的 $D \approx 2\times10^{-3}\ \text{mm}^2/\text{s}$。</p>
+<p><strong>表面积与体积比：</strong></p>
+$$\frac{SA}{V}=\frac{4\pi r^2}{\frac{4}{3}\pi r^3}=\frac{3}{r}$$
+<p>两者分别为 $60\ \text{mm}^{-1}$ 和 $0.6\ \text{mm}^{-1}$。</p>
+<p><strong>扩散到中心的时间</strong>（用 $t\approx x^2/2D$ 估算，$x=r$）：</p>
+<li>小球：$t \approx 0.6\ \text{s}$</li>
+<li>大球：$t \approx 6250\ \text{s}$，约 $1.7$ 小时</li>
+<p>半径增大到 $100$ 倍，单位体积可用的表面积降为 $1/100$，扩散时间却增至 $10^4$ 倍。可见大型球状生物无法只靠扩散供氧。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某扁虫体积为 $1\ \text{cm}^3$，可简化为 $10\times10\times0.01\ \text{cm}$ 的薄片。为什么它能靠扩散呼吸，而同体积的立方体生物很难做到？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>比较表面积。</strong> 立方体为 $6\ \text{cm}^2$；薄片为 $2(100)+4(10\times0.01)=200.4\ \text{cm}^2$，约为立方体的 $33$ 倍。</li>
+<li><strong>比较最远扩散距离。</strong> 立方体中心距表面 $0.5\ \text{cm}$；薄片中央距表面仅 $0.005\ \text{cm}$。</li>
+<li><strong>估算时间差异。</strong> 因 $t\propto x^2$，距离相差 $100$ 倍，时间相差 $10^4$ 倍。</li>
+<p><strong>结论：</strong> 决定扩散呼吸是否可行的不只是体积，还有形状。扁平化既增大了交换面积，又缩短了扩散距离。当然，代谢耗氧越快，允许的体厚就越小。</p>
+<p><strong>易错提醒：</strong> “用皮肤呼吸”不一定是直接扩散呼吸。蚯蚓的气体虽然穿过体表，但仍需血液将氧运往深层组织，属于依赖循环系统的<strong>皮肤呼吸</strong>。判断时应追问：气体进入体表后，是否仅靠扩散就能到达耗氧细胞？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

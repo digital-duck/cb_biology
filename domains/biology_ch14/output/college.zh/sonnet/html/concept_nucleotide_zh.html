@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nucleotide | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nucleotide">Nucleotide</h2>
+<p><strong>核苷酸</strong>（nucleotide）是核酸（DNA 和 RNA）的单体，由三部分组成：</p>
+<li><strong>含氮碱基</strong>：分为嘌呤（双环：腺嘌呤 A、鸟嘌呤 G）和嘧啶（单环：胞嘧啶 C、胸腺嘧啶 T、尿嘧啶 U）。</li>
+<li><strong>戊糖</strong>：RNA 中是核糖；DNA 中是脱氧核糖，其 $2'$ 位碳上连的是 H 而不是 OH。</li>
+<li><strong>磷酸基团</strong>：一个或多个，通常连在糖的 $5'$ 位碳上。</li>
+<p>碱基连在糖的 $1'$ 位碳上。只有“碱基 + 糖”的分子叫<strong>核苷</strong>，加上磷酸后才是核苷酸。相邻核苷酸通过<strong>磷酸二酯键</strong>相连：一个核苷酸的 $3'$-OH 与下一个核苷酸的 $5'$ 磷酸结合，因此核酸链具有 $5' \to 3'$ 的方向性。核苷酸也有其他功能，例如 ATP 是细胞的直接能源物质。</p>
+<h3 id="例题-识别核苷酸">例题：识别核苷酸</h3>
+<p><strong>问题：</strong> 某分子含尿嘧啶、一分子戊糖和一个磷酸基团。它是哪种核苷酸？可用于合成哪种核酸？</p>
+<p><strong>分析：</strong></p>
+<li>尿嘧啶是嘧啶类碱基，通常只出现在 RNA 中。</li>
+<li>因此与之相连的戊糖应为核糖。</li>
+<li>只有一个磷酸，所以它是<strong>尿苷一磷酸（UMP）</strong>，是 RNA 的组成单位。</li>
+<p>需要注意，细胞合成 RNA 时实际使用的原料是三磷酸形式（UTP）。它掺入链中时脱去一个焦磷酸，只留下一个磷酸。</p>
+<h3 id="解题应用-由组成推算结构">解题应用：由组成推算结构</h3>
+<p><strong>问题：</strong> 一段线性双链 DNA 含 100 个碱基对，其中腺嘌呤有 30 个。求核苷酸总数、鸟嘌呤数、氢键数和磷酸二酯键数。</p>
+<p><strong>解：</strong></p>
+<li><strong>核苷酸总数：</strong> 每个碱基对含 2 个核苷酸，共 $100 \times 2 = 200$ 个。</li>
+<li><strong>鸟嘌呤数：</strong> A 与 T 配对，故 $T = A = 30$。其余为 G–C 对，即 $100 - 30 = 70$ 对，所以 $G = 70$。</li>
+<li><strong>氢键数：</strong> A–T 对有 2 个氢键，G–C 对有 3 个，共 $30 \times 2 + 70 \times 3 = 270$ 个。</li>
+<li><strong>磷酸二酯键数：</strong> 一条含 $n$ 个核苷酸的线性链有 $n-1$ 个键，两条链共 $2 \times (100 - 1) = 198$ 个。</li>
+<p><strong>举一反三：</strong> 如果这段 DNA 是环状的（如细菌质粒），每条链首尾相接，磷酸二酯键就变为 200 个，而氢键数不变。解这类题时，应先判断分子是单链还是双链、线性还是环状，再套用配对规则。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Surface Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-surface-receptor">Cell Surface Receptor</h2>
+<p><strong>细胞表面受体</strong>是跨越质膜的蛋白质。它的胞外结构域结合特定配体（如激素、神经递质、生长因子），引起受体构象改变或聚集，从而在胞内启动<strong>信号转导</strong>。配体本身通常不进入细胞，传入细胞的是“信息”。</p>
+<p>主要有三类：</p>
+<li><strong>G蛋白偶联受体（GPCR）</strong>：七次跨膜，激活G蛋白。</li>
+<li><strong>受体酪氨酸激酶（RTK）</strong>：结合配体后形成二聚体或改变二聚体构象，使胞内酪氨酸磷酸化。</li>
+<li><strong>配体门控离子通道</strong>：结合配体后通道打开，离子跨膜流动。</li>
+<pre class="mermaid">flowchart LR
+    A["配体（肾上腺素）"] --> B["GPCR"]
+    B --> C["G蛋白活化"]
+    C --> D["腺苷酸环化酶"]
+    D --> E["cAMP增多"]
+    E --> F["蛋白激酶A"]
+    F --> G["糖原分解"]</pre>
+<p><em>图：肾上腺素经细胞表面受体在肝细胞内引发的级联放大。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 假设1个活化受体激活10个G蛋白；每个G蛋白激活1个腺苷酸环化酶；每个环化酶生成100个cAMP。一个受体最终产生多少cAMP？</p>
+<p><strong>解：</strong></p>
+$$1 \times 10 \times 1 \times 100 = 1000$$
+<p>即产生1000个cAMP分子。注意放大发生在“一个分子能作用于多个底物”的步骤；G蛋白与环化酶是一对一结合，这一步不放大。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某突变使G蛋白的α亚基失去GTP水解能力。肝细胞对肾上腺素的反应会怎样？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>确定正常的“关闭开关”：</strong> α亚基将GTP水解为GDP后失活。</li>
+<li><strong>定位缺陷：</strong> 受体和配体结合正常，问题在下游的关闭步骤。</li>
+<li><strong>推断后果：</strong> α亚基一旦活化便持续结合GTP，环化酶持续工作，cAMP保持高水平，即使肾上腺素已经离开，糖原仍继续分解。</li>
+<li><strong>检验干预：</strong> 阻断受体的药物能减少新的G蛋白被活化，却无法关闭已经活化的突变蛋白。更有效的靶点应在下游，例如抑制蛋白激酶A。</li>
+<p><strong>通用策略：</strong> 遇到信号通路题，先画出“配体→受体→中继分子→应答”链条，标出故障点，再判断它使信号“无法开启”还是“无法关闭”。位于故障点上游的干预，通常无法纠正下游的持续激活。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

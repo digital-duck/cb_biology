@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcriptional Repressor Eukaryotic | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transcriptional-repressor-eukaryotic">Transcriptional Repressor Eukaryotic</h2>
+<p><strong>真核转录阻遏蛋白</strong>（transcriptional repressor）是一类降低或阻止特定基因转录的调控蛋白。它通常结合在启动子、增强子或沉默子（silencer）等DNA调控序列上，常见的作用方式有四种：</p>
+<li><strong>竞争结合</strong>：占据与激活蛋白重叠的位点，使激活蛋白无法结合。</li>
+<li><strong>淬灭（quenching）</strong>：遮蔽邻近激活蛋白的激活结构域。</li>
+<li><strong>干扰转录机器</strong>：妨碍通用转录因子、中介体（Mediator）或RNA聚合酶II发挥作用。</li>
+<li><strong>改变染色质</strong>：招募辅阻遏物，例如组蛋白去乙酰化酶（HDAC），使染色质更紧密。</li>
+<p>阻遏通常是可调节的：细胞信号可以改变阻遏蛋白的数量、活性或细胞内位置。</p>
+<h3 id="实例分析-酵母的葡萄糖阻遏">实例分析：酵母的葡萄糖阻遏</h3>
+<p>酵母的 <em>SUC2</em> 基因编码分解蔗糖的蔗糖酶。葡萄糖充足时，酵母无须利用其他糖源：阻遏蛋白Mig1进入细胞核，结合 <em>SUC2</em> 上游序列，并招募辅阻遏复合物Cyc8–Tup1，抑制转录。</p>
+<p>葡萄糖不足时，激酶Snf1被激活，使Mig1磷酸化。磷酸化的Mig1被运出细胞核，阻遏随之解除。</p>
+<p><strong>推理练习</strong>：若 <em>SNF1</em> 基因缺失，低葡萄糖下会怎样？Mig1无法被正常磷酸化，因而滞留核内，<em>SUC2</em> 仍受阻遏，细胞利用蔗糖的能力明显下降。</p>
+<h3 id="解题应用-判断阻遏机制">解题应用：判断阻遏机制</h3>
+<p>研究者将假想阻遏蛋白R的结合位点接到报告基因上，测得相对表达量如下。TSA是一种HDAC抑制剂。</p>
+<p>| 条件 | 表达量 | |---|---| | 无R | 100 | | 有R | 20 | | 有R，加TSA | 85 | | 无R，加TSA | 100 | | 有R，但结合位点突变 | 100 |</p>
+<p><strong>第一步：计算阻遏倍数。</strong> 未加TSA时为 $100/20=5$ 倍；加TSA后降至 $100/85\approx1.2$ 倍。</p>
+<p><strong>第二步：计算解除比例。</strong></p>
+$$\frac{85-20}{100-20}\approx81\%$$
+<p><strong>第三步：得出结论。</strong> 位点突变使阻遏消失，说明R的作用依赖该DNA序列。TSA解除了大部分阻遏，而对无R对照没有影响，说明HDAC活性很可能是主要机制之一。</p>
+<p><strong>第四步：检查局限。</strong> TSA作用于整个细胞，可能产生间接效应；剩余的阻遏也提示可能存在其他机制。可进一步用染色质免疫沉淀（ChIP）检测：R结合后，该位点是否出现HDAC富集和组蛋白乙酰化水平下降。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

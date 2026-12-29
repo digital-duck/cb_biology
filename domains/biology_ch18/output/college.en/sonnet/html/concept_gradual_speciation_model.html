@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradual Speciation Model | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gradual-speciation-model">Gradual Speciation Model</h2>
+<p><strong>Definition.</strong> The gradual speciation model (often called <em>phyletic gradualism</em>) proposes that species diverge slowly and continuously as small heritable changes accumulate over many generations. Natural selection, genetic drift, and mutation shift allele frequencies bit by bit, especially when gene flow between populations is limited. On a phylogeny plotted as trait against time, lineages separate at gentle angles. The model predicts that a sufficiently complete fossil record would show a series of intermediate forms. It contrasts with <em>punctuated equilibrium</em>, in which long periods of little change (stasis) are interrupted by geologically brief bursts of change associated with speciation.</p>
+<pre class="mermaid">graph TD
+    A["Ancestral population"] --> B["Population 1: slightly longer beak"]
+    A --> C["Population 2: slightly shorter beak"]
+    B --> D["Population 1: longer still"]
+    C --> E["Population 2: shorter still"]
+    D --> F["Species X: long beak"]
+    E --> G["Species Y: short beak"]</pre>
+<p><em>Two isolated populations accumulate small differences until they become distinct species.</em></p>
+<p><strong>Worked example.</strong> A snail lineage has a mean shell length of 20.0 mm in the oldest rock layer and 26.0 mm in a layer 3 million years younger. If change was gradual and steady, the average rate is</p>
+$$\text{rate} = \frac{26.0 - 20.0\ \text{mm}}{3\ \text{million years}} = 2.0\ \text{mm per million years}$$
+<p>The model then predicts a mean of about $22.0$ mm after 1 million years and $24.0$ mm after 2 million years. Finding these intermediates would support gradual change.</p>
+<p><strong>Problem-solving application.</strong> Suppose sampling the intermediate layers gives these means:</p>
+<p>| Time after oldest layer (million years) | 0 | 0.5 | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 | |---|---|---|---|---|---|---|---| | Mean shell length (mm) | 20.0 | 20.1 | 20.0 | 20.1 | 25.8 | 25.9 | 26.0 |</p>
+<p>Does the gradual model fit?</p>
+<li><strong>Compare with the prediction.</strong> At 1.5 million years, gradualism predicts 23.0 mm, but the observed mean is 20.1 mm.</li>
+<li><strong>Check rates by interval.</strong> From 1.5 to 2.0 million years, the rate is $5.7 / 0.5 = 11.4$ mm per million years. Elsewhere it is close to zero.</li>
+<li><strong>Interpret.</strong> The pattern of stasis, rapid shift, and stasis fits punctuated equilibrium better.</li>
+<li><strong>Consider alternatives.</strong> A gap or very slow sediment deposition could compress gradual change into an apparent jump. Migration of a different population into the area could also cause one. Dating the layers and sampling other sites would help distinguish these explanations.</li>
+<p>Note that the overall average rate alone could not reveal this pattern; you need intermediate samples. Also, shell size by itself does not show that a new species formed. Both models describe real patterns, and different lineages may follow different tempos.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

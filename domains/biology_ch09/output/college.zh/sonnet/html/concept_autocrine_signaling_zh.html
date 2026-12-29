@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autocrine Signaling | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="autocrine-signaling">Autocrine Signaling</h2>
+<p><strong>自分泌信号传导</strong>（autocrine signaling）是指细胞释放配体（信号分子），该配体又与<strong>自身</strong>或邻近<strong>同类细胞</strong>表面（或内部）的受体结合，从而改变释放者自身的行为。判断要点是：信号的“发送者”与“接收者”是同一个细胞或同一类细胞。相比之下，旁分泌作用于附近的其他类型细胞，内分泌则经血液作用于远处细胞。</p>
+<p>自分泌常形成<strong>正反馈</strong>：信号促使细胞分泌更多同种配体。同类细胞聚集得越密，局部配体浓度越高，受体被占据的比例也越高，因此细胞群能够“感知”自身的数量。</p>
+<pre class="mermaid">flowchart LR
+    A["细胞"] -->|分泌| B["配体"]
+    B -->|结合| C["同一细胞或同类细胞的受体"]
+    C --> D["胞内信号通路"]
+    D -->|改变行为| A</pre>
+<p><em>自分泌回路：细胞分泌的配体作用于自身或同类细胞，进而改变其行为。</em></p>
+<h3 id="实例分析-t细胞的克隆扩增">实例分析：T细胞的克隆扩增</h3>
+<p>辅助性T细胞识别抗原并获得共刺激信号后，会同时做两件事：分泌白细胞介素-2（IL-2），并表达高亲和力的IL-2受体。IL-2与自身及同一克隆的邻近细胞结合，驱动细胞增殖。新生细胞继续参与这一过程，使应答迅速放大。抗原清除后，IL-2减少，多数效应T细胞随之凋亡。这种设计保证只有被激活的细胞才大量扩增。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某肿瘤细胞系在不添加生长因子的培养液中，高密度接种时增殖良好，低密度接种时几乎不增殖。如何检验它是否依赖自分泌信号？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>提出假设：</strong> 细胞分泌某种生长因子。高密度时因子积累到足以激活受体的浓度，低密度时则被培养液稀释。</li>
+<li><strong>条件培养液实验：</strong> 将高密度培养液离心去除细胞，加给低密度细胞。若增殖恢复，说明存在可溶性促增殖因子。</li>
+<li><strong>阻断实验：</strong> 向高密度培养物中加入针对候选配体的中和抗体，或受体抑制剂。若增殖下降，说明该配体与受体参与其中。</li>
+<li><strong>确认来源与靶点：</strong> 检测同一类细胞是否既表达配体，又表达相应受体。</li>
+<p><strong>结论判断：</strong> 单凭第2步只能证明有分泌因子；第2至4步结果一致，才能有力支持自分泌机制。还应注意，若受体发生突变而持续激活（无需配体），中和抗体将无效，这<strong>不属于</strong>自分泌信号传导。</p>
+<p><strong>练习：</strong> 如果抗体无效，但受体激酶抑制剂能阻止增殖，你会提出哪些解释？（提示：考虑受体组成型激活，以及配体在胞内就与受体结合的情况。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osmolarity | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="osmolarity">Osmolarity</h2>
+<p><strong>Osmolarity</strong> is the total concentration of dissolved solute particles in a solution, expressed in osmoles per liter (Osm/L). It counts <em>particles</em>, not formula units, because water movement across a membrane depends on how many particles are dissolved, largely regardless of what they are.</p>
+$$\text{Osmolarity} = \sum i \times M$$
+<p>Here $M$ is the molarity of each solute and $i$ is the number of particles each formula unit produces in water. Glucose stays intact ($i = 1$), NaCl separates into $\text{Na}^+$ and $\text{Cl}^-$ ($i \approx 2$), and $\text{CaCl}_2$ yields three ions ($i \approx 3$).</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Medical saline is 0.90% NaCl by mass per volume, or 9.0 g/L. What is its osmolarity?</p>
+<li>Find the molarity: $\dfrac{9.0\ \text{g/L}}{58.44\ \text{g/mol}} = 0.154\ \text{M}$</li>
+<li>Count the particles: $2 \times 0.154 = 0.308\ \text{Osm/L} = 308\ \text{mOsm/L}$</li>
+<p>This is close to the osmolarity of human blood plasma, about 290 mOsm/L. The ideal calculation slightly overestimates the true value because some oppositely charged ions interact and do not behave as fully independent particles.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Red blood cells (about 300 mOsm/L inside) are placed in a solution containing 0.100 M NaCl and 0.050 M $\text{CaCl}_2$. Assuming none of these ions cross the membrane, what happens to the cells?</p>
+<p><strong>Solution:</strong> Add the contributions of all solutes:</p>
+$$(2 \times 0.100) + (3 \times 0.050) = 0.350\ \text{Osm/L} = 350\ \text{mOsm/L}$$
+<p>The outside solution is <strong>hyperosmotic</strong> to the cells. Water moves out toward the higher solute concentration, so the cells shrink (crenate).</p>
+<p><strong>A common trap:</strong> Would cells be safe in 300 mOsm/L urea? The solution is <em>isosmotic</em>, but urea crosses the red cell membrane. As urea enters, the internal solute concentration rises, water follows, and the cells swell and burst. The solution is therefore <strong>hypotonic</strong>. Osmolarity counts all solutes, while <strong>tonicity</strong>, the effect on cell volume, depends on the solutes that cannot cross.</p>
+<p><strong>Try it:</strong> How many grams of glucose (180.16 g/mol) make 1.0 L of a 300 mOsm/L solution? Since $i = 1$, you need $0.300\ \text{mol} \times 180.16\ \text{g/mol} \approx 54\ \text{g}$.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biological Carbon Pump | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biological-carbon-pump">Biological Carbon Pump</h2>
+<p><strong>生物碳泵</strong>（biological carbon pump）是海洋生物把表层的碳向深海输送的过程。硅藻、颗石藻等光合原生生物与蓝细菌一起，通过光合作用固定溶解的 $\mathrm{CO_2}$：</p>
+$$\mathrm{CO_2 + H_2O \rightarrow CH_2O + O_2}$$
+<p>这些生物死亡或被摄食后，一部分有机碳以聚集体（“海雪”）和粪粒的形式下沉。表层海水的 $\mathrm{CO_2}$ 被消耗后，可以从大气中吸收更多 $\mathrm{CO_2}$。</p>
+<p>需要注意，大部分有机碳在下沉途中就被细菌和动物呼吸分解，重新变回 $\mathrm{CO_2}$，只有很少一部分到达海底。碳到达的深度越大，通常与大气隔离的时间越长。</p>
+<h3 id="例题-有多少碳能沉下去">例题：有多少碳能沉下去？</h3>
+<p>全球海洋净初级生产力约为每年 $50\ \mathrm{Pg\ C}$（$1\ \mathrm{Pg}=10^{15}\ \mathrm{g}$）。假设其中 20% 能离开 100 m 深的表层，之后的通量遵循经验公式“Martin 曲线”：</p>
+$$F(z)=F_{100}\left(\frac{z}{100}\right)^{-0.86}$$
+<p>其中 $z$ 是深度（单位：m）。求到达 1000 m 和 4000 m 的碳通量。</p>
+<p><strong>解：</strong></p>
+<li>输出通量：$F_{100}=50\times 0.20=10\ \mathrm{Pg\ C/年}$</li>
+<li>1000 m 处：$F=10\times 10^{-0.86}\approx 1.4\ \mathrm{Pg\ C/年}$</li>
+<li>4000 m 处：$F=10\times 40^{-0.86}\approx 0.42\ \mathrm{Pg\ C/年}$</li>
+<p>到达 4000 m 的碳不足初级生产力的 1%，而最终埋入沉积物的还要更少。</p>
+<h3 id="解题应用-评估-铁施肥-方案">解题应用：评估“铁施肥”方案</h3>
+<p><strong>问题：</strong> 某海区缺铁。施铁后浮游植物多固定了 1000 吨碳。若群落以大型硅藻为主，输出比例为 30%；若以微小细胞为主，则为 10%。两种情况下，各有多少 $\mathrm{CO_2}$ 当量的碳能到达 1000 m？</p>
+<p><strong>思路：</strong> 固定量 × 输出比例 × 深度衰减系数（$10^{-0.86}\approx 0.138$），再乘以 $44/12$ 把碳换算为 $\mathrm{CO_2}$。</p>
+<li>硅藻群落：$1000\times0.30\times0.138\approx41$ 吨碳，约合 <strong>152 吨</strong> $\mathrm{CO_2}$</li>
+<li>微小细胞群落：$1000\times0.10\times0.138\approx14$ 吨碳，约合 <strong>51 吨</strong> $\mathrm{CO_2}$</li>
+<p><strong>结论：</strong> 判断碳泵效果不能只看藻华有多大，还要看群落组成和碳下沉的深度。上述结果也不等于大气实际减少的 $\mathrm{CO_2}$ 量，因为还需考虑海气交换，以及施肥消耗的养分是否会降低下游海区的生产力。</p>
+<p><strong>易错点：</strong> 颗石藻形成碳酸钙外壳时会释放 $\mathrm{CO_2}$：</p>
+$$\mathrm{Ca^{2+}+2HCO_3^-\rightarrow CaCO_3+CO_2+H_2O}$$
+<p>因此，“外壳下沉”并不简单等于“大气 $\mathrm{CO_2}$ 减少”，必须同时计算有机碳输出和钙化作用的影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

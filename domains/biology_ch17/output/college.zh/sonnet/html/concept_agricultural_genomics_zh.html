@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agricultural Genomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="agricultural-genomics">Agricultural Genomics</h2>
+<h3 id="定义">定义</h3>
+<p><strong>农业基因组学</strong>（agricultural genomics）利用全基因组的DNA信息，把性状（如产量、抗病性、品质）与基因或染色体区段联系起来，并据此改良作物。常用工具有三类：</p>
+<li><strong>QTL定位与全基因组关联分析（GWAS）</strong>：寻找与性状差异相关的位点。QTL定位通常利用杂交后代，GWAS则利用自然群体或品种资源。</li>
+<li><strong>标记辅助选择（MAS）</strong>：用与目标基因紧密连锁的DNA标记筛选植株，适合由少数大效应基因控制的性状。</li>
+<li><strong>基因组选择（GS）</strong>：综合全基因组大量标记的效应来预测育种值，适合由许多小效应基因控制的性状，如产量。</li>
+<h3 id="实例分析">实例分析</h3>
+<p>水稻品种Swarna高产，但不耐长时间淹水。研究者发现，耐淹品种FR13A的关键基因是 <em>SUB1A</em>。育种者将两者杂交，再让后代多次与Swarna回交，并用DNA标记完成两项筛选：保留含 <em>SUB1A</em> 的植株，同时挑选其余基因组更接近Swarna的个体。由此育成的Swarna-Sub1能耐受约两周的完全淹没，正常条件下仍基本保持原品种的产量和品质。</p>
+<p>若不做背景选择，回交 $n$ 代后，来自轮回亲本（Swarna）的基因组比例平均为 $1-(1/2)^{n+1}$。例如回交2代后约为87.5%。标记可以帮助育种者挑出高于平均值的个体，从而缩短育种周期。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 抗病等位基因 $R$ 与标记 $M$ 连锁，重组率 $r=0.05$。F₁基因型为 $MR/mr$，自交后选出标记基因型为 $MM$ 的F₂植株。它是 $RR$ 的概率是多少？</p>
+<p><strong>解：</strong> 带 $M$ 的配子同时带 $R$ 的概率为 $1-r=0.95$。$MM$ 植株的两个配子相互独立，因此</p>
+$$P(RR\mid MM)=(0.95)^2\approx 0.90$$
+<p>可见标记并不等于基因本身，约10%的入选植株仍可能携带 $r$，必要时应做抗病性鉴定。</p>
+<p><strong>问题2：</strong> 某性状由基因组选择模型预测，三个标记的单个等位基因效应依次为 $+4$、$-1$、$+2$（单位：kg/亩）。植株甲的有利计数（所评估等位基因的拷贝数）为 $(2,2,0)$，植株乙为 $(1,0,2)$。应选哪一株？</p>
+<p><strong>解：</strong> 将拷贝数与效应相乘后求和：甲为 $2(4)+2(-1)+0(2)=6$，乙为 $1(4)+0(-1)+2(2)=8$。应选<strong>乙</strong>。实际模型会使用成千上万个标记，并须先在既有基因型又有田间表型的训练群体中估计效应；当环境或群体差异很大时，预测准确度可能下降。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

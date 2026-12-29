@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translational Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="translational-regulation-翻译调控">Translational Regulation（翻译调控）</h2>
+<p><strong>定义</strong>　翻译调控是指细胞在 mRNA 已经存在的情况下，通过控制翻译起始复合物的组装，决定蛋白质合成的时机与速率。它不需要重新转录，因此反应很快。在真核生物中，典型的起始过程是：eIF2·GTP 携带起始 tRNA（Met-tRNAi）与 40S 小亚基结合；eIF4F 复合物（含帽结合蛋白 eIF4E）识别 mRNA 的 5′ 帽子；小亚基随后扫描到起始密码子 AUG，再与 60S 大亚基结合。</p>
+<p>调控分为两类：</p>
+<li><strong>全局调控</strong>：影响大多数 mRNA。例如 eIF2α 被磷酸化后，会抑制 eIF2B 将 eIF2·GDP 再生为 eIF2·GTP；又如低磷酸化的 4E-BP 结合 eIF4E，阻止 eIF4F 形成。</li>
+<li><strong>特异性调控</strong>：只影响特定 mRNA，通常依靠非翻译区（UTR）上的蛋白结合位点或 miRNA 结合位点。</li>
+<p><strong>示例：铁蛋白</strong>　铁蛋白负责储存铁。其 mRNA 的 5′ UTR 含有一个茎环结构，称为铁反应元件（IRE）。</p>
+<li><strong>缺铁时</strong>：铁调节蛋白（IRP）结合 IRE，阻碍 40S 复合物的招募，铁蛋白合成减少，铁保持可利用状态。</li>
+<li><strong>铁充足时</strong>：IRP 失去结合 IRE 的能力，翻译得以进行，多余的铁被储存起来。</li>
+<p>整个过程中，铁蛋白的 mRNA 量可以基本不变。</p>
+<pre class="mermaid">flowchart LR
+    A[细胞缺铁] --> B[IRP 结合 5′ 端 IRE]
+    B --> C[40S 无法招募]
+    C --> D[铁蛋白合成减少]
+    E[细胞铁充足] --> F[IRP 脱离 IRE]
+    F --> G[起始复合物组装]
+    G --> H[铁蛋白合成增加]</pre>
+<p><em>图：铁浓度通过 IRP 与 IRE 的结合控制铁蛋白翻译。</em></p>
+<p><strong>解题应用</strong>　<strong>问题</strong>：用某药物处理细胞后，蛋白 X 的量在 30 分钟内降至原来的 20%，而 X 的 mRNA 量不变。如何判断这是翻译起始受阻，还是蛋白降解加快？</p>
+<p><strong>分析思路</strong>：</p>
+<li>mRNA 量不变，说明总量层面的转录和 mRNA 降解不太可能是原因。</li>
+<li>做多聚核糖体分析。若 X 的 mRNA 从重多聚核糖体组分移向游离或单核糖体组分，表明起始受抑制。</li>
+<li>做脉冲追踪实验。脉冲阶段的标记掺入量反映合成速率，追踪阶段的信号衰减反映降解速率。</li>
+<li>判断范围：若总蛋白合成也大幅下降，应检查 eIF2α 磷酸化和 4E-BP 状态；若只有 X 受影响，应检查其 UTR，例如将该 UTR 接到报告基因上，观察药物是否仍有抑制作用。</li>
+<p><strong>迁移练习</strong>：如果把 IRE 从铁蛋白 mRNA 上删除，缺铁细胞会怎样？由于 IRP 无处结合，铁蛋白会持续合成，把本已稀缺的铁封存起来，使缺铁状况加重。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

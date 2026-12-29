@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synapsis | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="synapsis">Synapsis</h2>
+<p><strong>定義</strong></p>
+<p>Synapsis（聯會）是指<strong>減數分裂第一次分裂前期（前期 I）</strong>中，同源染色體沿全長緊密配對的過程。配對由一種蛋白質結構<strong>聯會複合體（synaptonemal complex, SC）</strong>維持。SC 形似拉鍊：兩側的側生元件分別附著於兩條同源染色體的軸上，中間由橫絲與中央元件連接。</p>
+<li>主要發生於<strong>偶線期（zygotene）</strong>，在<strong>粗線期（pachytene）</strong>完成，<strong>雙線期（diplotene）</strong>時 SC 解體。</li>
+<li>配對後的結構稱為<strong>二價體（bivalent）</strong>或<strong>四分體（tetrad）</strong>，含 2 條染色體、4 條染色分體。</li>
+<li>SC 為<strong>互換（crossing over）</strong>的完成提供穩定環境。注意：聯會是「配對」，互換是「DNA 片段交換」，兩者並不相同。</li>
+<p><strong>例題</strong></p>
+<p>人類 $2n = 46$。粗線期的一個初級精母細胞中，有多少個四分體、染色分體與 DNA 分子？</p>
+<li>同源染色體兩兩聯會，四分體數為 $46 / 2 = 23$。</li>
+<li>每個四分體含 4 條染色分體，共 $23 \times 4 = 92$ 條。</li>
+<li>每條染色分體含一個雙股 DNA 分子，故核內 DNA 分子為 92 個。</li>
+<p>補充：男性的 X 與 Y 染色體只在兩端的<strong>擬體染色體區（pseudoautosomal regions）</strong>聯會，但計數時仍視為一對。</p>
+<p><strong>解題應用</strong></p>
+<p><strong>情境：</strong>某突變小鼠無法製造 SC 的橫絲蛋白（SYCP1）。請預測對配子形成的影響。</p>
+<p><strong>推理步驟：</strong></p>
+<li><strong>直接影響：</strong>同源染色體的軸仍可形成，也可能彼此靠近排列，但無法緊密聯會。</li>
+<li><strong>對互換的影響：</strong>多數互換無法順利完成，交叉（chiasmata）大幅減少。</li>
+<li><strong>對分離的影響：</strong>缺少交叉，同源染色體在中期 I 難以穩定地成對排列並承受兩極拉力，容易提早分開。</li>
+<li><strong>結果：</strong>可能觸發細胞週期檢查點，使生殖細胞凋亡，導致不孕；若細胞逃過檢查，則可能發生<strong>不分離（nondisjunction）</strong>，產生非整倍體配子。</li>
+<p><strong>解題要訣：</strong>遇到聯會缺陷的題目，依「聯會 → 互換與交叉 → 染色體排列 → 分離 → 配子染色體數」的因果鏈逐步推論。</p>
+<p><strong>自我檢測：</strong>某生物 $2n = 8$，其中一對同源染色體未聯會，且在後期 I 同時移向同一極。若其餘分裂正常，四個配子的染色體數為何？（答案：$5, 5, 3, 3$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

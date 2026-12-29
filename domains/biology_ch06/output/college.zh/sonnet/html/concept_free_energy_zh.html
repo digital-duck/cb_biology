@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Energy | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="自由能">自由能</h2>
+<p><strong>定义。</strong> 自由能是指化学反应中，扣除熵的影响后可用于做功的能量。恒温恒压下用吉布斯自由能 $G$ 表示，其变化量为</p>
+$$\Delta G = \Delta H - T\Delta S$$
+<p>其中 $\Delta H$ 是焓变，$T$ 是热力学温度（单位 K），$\Delta S$ 是熵变。$\Delta G<0$ 时，正反应自发进行；$\Delta G>0$ 时，正反应非自发（逆反应自发）；$\Delta G=0$ 时，体系处于平衡。$-\Delta G$ 是理论上可获得的最大非体积功。注意，“自发”并不代表“快”，反应速率由动力学决定。</p>
+<p><strong>例题。</strong> 合成氨反应 $\mathrm{N_2(g)+3H_2(g)\rightarrow 2NH_3(g)}$ 的 $\Delta H^\circ=-92.2\ \mathrm{kJ/mol}$，$\Delta S^\circ=-198.7\ \mathrm{J/(mol\cdot K)}$。判断它在 298 K 时是否自发。</p>
+<p>先统一单位：$\Delta S^\circ=-0.1987\ \mathrm{kJ/(mol\cdot K)}$。代入得</p>
+$$\Delta G^\circ=-92.2-(298)(-0.1987)\approx -33.0\ \mathrm{kJ/mol}$$
+<p>结果为负，说明在标准状态下正反应自发。放热有利于反应，但气体分子数由 4 减为 2，熵减小，对反应不利。</p>
+<pre class="mermaid">flowchart TD
+    A["判断 ΔH 与 ΔS 的符号"] --> B["ΔH<0 且 ΔS>0：任何温度都自发"]
+    A --> C["ΔH>0 且 ΔS<0：任何温度都不自发"]
+    A --> D["ΔH<0 且 ΔS<0：低温自发"]
+    A --> E["ΔH>0 且 ΔS>0：高温自发"]</pre>
+<p><em>图：焓变与熵变的符号组合决定温度如何影响反应自发性。</em></p>
+<p><strong>解题应用。</strong> 问题：合成氨在什么温度以上不再自发（标准状态）？</p>
+<p>思路是找出临界点 $\Delta G^\circ=0$，并假设 $\Delta H^\circ$、$\Delta S^\circ$ 不随温度变化：</p>
+$$T=\frac{\Delta H^\circ}{\Delta S^\circ}=\frac{-92.2}{-0.1987}\approx 464\ \mathrm{K}$$
+<p>因此，高于约 464 K 时，标准状态下的正反应不再自发。然而工业上常在约 700 K 下生产，因为低温时反应太慢。工厂通过加催化剂、加高压并不断移走氨来兼顾速率与产率。非标准状态下应使用 $\Delta G=\Delta G^\circ+RT\ln Q$：移走产物会使反应商 $Q$ 减小，从而使 $\Delta G$ 降低。</p>
+<p><strong>练习：</strong> 碳酸钙分解反应的 $\Delta H^\circ=+178\ \mathrm{kJ/mol}$，$\Delta S^\circ=+161\ \mathrm{J/(mol\cdot K)}$。求它开始自发的温度。（答案：约 $1.11\times10^3\ \mathrm{K}$）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

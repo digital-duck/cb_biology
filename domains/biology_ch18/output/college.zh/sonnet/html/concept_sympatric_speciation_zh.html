@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sympatric Speciation | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sympatric-speciation-同域物种形成">Sympatric Speciation（同域物种形成）</h2>
+<p><strong>同域物种形成</strong>是指新物种在亲本物种的分布区内部产生，种群之间<strong>没有地理隔离</strong>。由于个体仍生活在同一区域、有机会相遇，关键问题是：<strong>什么阻断了基因流？</strong> 常见机制有三类：</p>
+<li><strong>多倍化</strong>：染色体组加倍，立即造成生殖隔离，在植物中尤其常见。</li>
+<li><strong>生境或资源分化</strong>：不同个体利用不同的食物或寄主，并在该处交配。</li>
+<li><strong>性选择</strong>：配偶偏好分化，形成选型交配。</li>
+<pre class="mermaid">flowchart TD
+    A["同一区域的亲本种群"] --> B["染色体组加倍"]
+    A --> C["寄主或资源分化"]
+    A --> D["配偶偏好分化"]
+    B --> E["生殖隔离"]
+    C --> E
+    D --> E
+    E --> F["新物种形成"]</pre>
+<p><em>图示：在没有地理屏障的情况下，三条途径都可通过阻断基因流而导致新物种形成。</em></p>
+<h3 id="例题">例题</h3>
+<p>某二倍体植物 A（$2n=14$）与二倍体植物 B（$2n=18$）杂交。杂种是否可育？若杂种发生染色体组加倍，结果如何？</p>
+<p><strong>解：</strong></p>
+<li>配子染色体数分别为 $n=7$ 和 $n=9$，故杂种有 $7+9=16$ 条染色体。</li>
+<li>来自 A 和 B 的染色体缺少同源配对对象，减数分裂异常，杂种通常<strong>不育</strong>（但可能靠无性繁殖存活）。</li>
+<li>加倍后有 $2\times16=32$ 条染色体，每条都有配对对象，可以产生 $n=16$ 的配子，<strong>恢复育性</strong>。</li>
+<li>新植株若与 A 回交，后代含 $16+7=23$ 条染色体；与 B 回交则含 $16+9=25$ 条。两类后代通常高度不育。</li>
+<p>因此，这种<strong>异源多倍体</strong>能自交或彼此交配，却与两个亲本生殖隔离，可视为新物种。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 北美的苹果实蝇原本在山楂上取食和交配。苹果引入后，部分个体转移到苹果上。两类实蝇分布重叠，但各自偏好原寄主，且羽化时间不同。这是否属于同域物种形成？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断地理条件：</strong> 两类实蝇分布重叠，不存在地理屏障。</li>
+<li><strong>寻找隔离机制：</strong> 寄主偏好造成生境隔离，羽化时间差异造成时间隔离。</li>
+<li><strong>评估基因流：</strong> 两类群体之间仍有少量杂交，隔离尚不完全。</li>
+<li><strong>得出结论：</strong> 这是<strong>正在进行中的</strong>同域分化的经典案例，通常称为“寄主族”，还不宜直接认定为两个独立物种。</li>
+<p><strong>解题要诀：</strong> 不要仅凭“生活在同一地区”就下结论。应依次确认：分化是否在同域条件下<strong>发生</strong>（而非异地分化后再次相遇），哪种机制限制了基因流，以及隔离是否已足够完全。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

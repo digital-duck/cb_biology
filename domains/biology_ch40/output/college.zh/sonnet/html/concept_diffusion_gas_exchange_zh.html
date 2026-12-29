@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diffusion Gas Exchange | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="diffusion-gas-exchange">Diffusion Gas Exchange</h2>
+<p><strong>扩散式气体交换</strong>是指 O₂ 和 CO₂ 顺着各自的浓度梯度（气体常用分压梯度表示），直接穿过体表和细胞层，不依靠循环系统运输。海绵、刺胞动物（如水螅）和扁形动物的身体很薄或内腔贴近组织，大多数细胞离外界环境很近。营养物质和含氮废物也可在细胞间扩散（有时需膜蛋白协助），水则通过渗透跨膜移动。</p>
+<p>菲克定律概括了影响扩散速率的因素：</p>
+$$J = DA\frac{\Delta C}{\Delta x}$$
+<p>其中 $J$ 为单位时间扩散的物质的量，$D$ 为扩散系数，$A$ 为交换面积，$\Delta C$ 为浓度差，$\Delta x$ 为扩散距离。面积大、浓度差大、距离短，交换就快。扩散所需时间则近似与距离的平方成正比：$t \approx x^2/(2D)$。</p>
+<h3 id="例题">例题</h3>
+<p>O₂ 在水中的 $D \approx 2\times10^{-9}\ \mathrm{m^2/s}$。它扩散 100 μm 和 1 cm 各需多久？</p>
+<li>$x=10^{-4}\ \mathrm{m}$：$t \approx (10^{-4})^2/(4\times10^{-9}) = 2.5\ \mathrm{s}$</li>
+<li>$x=10^{-2}\ \mathrm{m}$：$t \approx (10^{-2})^2/(4\times10^{-9}) = 2.5\times10^{4}\ \mathrm{s}$，约 7 小时</li>
+<p>距离增大到 100 倍，时间增大到 10 000 倍。因此，扩散只在短距离内有效。</p>
+<h3 id="解题应用-扁虫最多能有多厚">解题应用：扁虫最多能有多厚？</h3>
+<p><strong>问题：</strong> 一只扁虫从上下两面吸收 O₂。体表浓度 $C_0=0.25\ \mathrm{mol/m^3}$，组织耗氧率 $Q=4\times10^{-3}\ \mathrm{mol/(m^3\cdot s)}$，$D$ 仍取上述值。若中央细胞不能缺氧，最大厚度是多少？</p>
+<p><strong>思路：</strong> 对均匀耗氧的扁平组织，稳态下中央浓度为 $C_0 - QL^2/(8D)$。令其等于零：</p>
+$$L_{\max}=\sqrt{\frac{8DC_0}{Q}}=\sqrt{\frac{8(2\times10^{-9})(0.25)}{4\times10^{-3}}}=10^{-3}\ \mathrm{m}$$
+<p>即约 <strong>1 mm</strong>。这是理想化的上限：实际组织中的 $D$ 通常比水中小，体表浓度也可能更低。</p>
+<p><strong>再推一步：</strong> 若活动使 $Q$ 加倍，因 $L_{\max}\propto 1/\sqrt{Q}$，上限降至约 0.71 mm。若水中溶氧减少使 $C_0$ 减半，结果相同。</p>
+<p><strong>解题要点：</strong> 判断生物能否只靠扩散供氧，应比较“供应”与“需求”，重点看扩散距离、表面积、浓度差和代谢率。身体扁平可以在增大体积的同时保持较短的扩散距离；体形厚实且活跃的动物，通常需要呼吸器官和循环系统。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

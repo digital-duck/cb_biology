@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Law Of Dominance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="显性定律">显性定律</h2>
+<p><strong>定义</strong>：显性定律是孟德尔遗传学的基本规律之一。在杂合子（两个等位基因不同，如 $Pp$）中，<strong>显性等位基因</strong>决定表现出来的性状，<strong>隐性等位基因</strong>的作用则被掩盖。隐性等位基因并没有消失，也没有被改变，仍可传给后代。因此，隐性性状通常只在隐性纯合子（$pp$）中出现。</p>
+<p>需要区分两个概念：<strong>基因型</strong>是个体的等位基因组合，<strong>表型</strong>是实际表现出的性状。$PP$ 和 $Pp$ 基因型不同，表型却相同。另外，“显性”不代表该等位基因更常见或更有利。</p>
+<p><strong>例题</strong>：豌豆的紫花（$P$）对白花（$p$）为显性。两株杂合紫花豌豆杂交（$Pp \times Pp$），后代的表型比例是多少？</p>
+<p>每个亲本产生 $P$ 和 $p$ 两种配子，各占 $\frac{1}{2}$：</p>
+<p>| | $P$ | $p$ | |---|---|---| | <strong>$P$</strong> | $PP$（紫） | $Pp$（紫） | | <strong>$p$</strong> | $Pp$（紫） | $pp$（白） |</p>
+<p>基因型比例为 $PP:Pp:pp = 1:2:1$。由于 $Pp$ 表现为紫花，表型比例为<strong>紫花 : 白花 = 3 : 1</strong>。</p>
+<p><strong>解题应用：测交</strong></p>
+<p><strong>问题</strong>：一株紫花豌豆的基因型可能是 $PP$ 或 $Pp$，如何判断？</p>
+<p><strong>思路</strong>：让它与隐性纯合的白花植株（$pp$）杂交。白花亲本只能提供 $p$，所以后代的表型直接反映待测植株给出了哪种配子。</p>
+<li>若待测植株为 $PP$：后代全部是 $Pp$，均开紫花。</li>
+<li>若待测植株为 $Pp$：每个后代开紫花和白花的概率各为 $\frac{1}{2}$。</li>
+<p><strong>结论</strong>：只要出现一株白花后代，就能确定待测植株是 $Pp$。若后代全是紫花，则支持 $PP$，但不能绝对证明。例如，$Pp$ 亲本连续产生 $n$ 个紫花后代的概率为 $\left(\frac{1}{2}\right)^n$；当 $n=10$ 时，仅为 $\frac{1}{1024}$。可见样本越大，判断越可靠。</p>
+<p><strong>适用范围</strong>：并非所有性状都遵循显性定律。在<strong>不完全显性</strong>中，杂合子呈中间表型，如红花与白花金鱼草杂交得到粉花；在<strong>共显性</strong>中，两个等位基因的性状同时表现，如人类的 AB 血型。解题时，应先根据题目信息判断显隐性关系，再推算比例。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

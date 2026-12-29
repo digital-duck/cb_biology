@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extinction Rate | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="extinction-rate-灭绝速率">Extinction Rate（灭绝速率）</h2>
+<p><strong>定义</strong>：灭绝速率是单位时间内物种灭绝的数量，常用单位是 <strong>E/MSY</strong>（每百万物种-年的灭绝数）。“物种-年”指被观察的物种数乘以观察年数。例如，追踪 1 万个物种 100 年，就累积了 $10^6$ 物种-年。计算公式为：</p>
+$$\text{E/MSY}=\frac{E}{S\times t}\times 10^6$$
+<p>其中 $E$ 为灭绝物种数，$S$ 为所考察的物种数，$t$ 为年数。这样标准化后，物种数目不同、时间跨度不同的类群就可以相互比较。判断当前灭绝是否异常，要与<strong>背景灭绝速率</strong>（大灭绝事件之外的长期平均水平）比较。化石记录给出的估计常在 0.1–1 E/MSY 左右，有些研究（如哺乳动物）采用约 2 E/MSY。</p>
+<p><strong>例题</strong>：假设某类群有 5,000 个物种，自 1900 年至 2000 年间有 40 种灭绝。求灭绝速率，并与 1 E/MSY 的背景速率比较。</p>
+<li>物种-年：$5000\times100=5\times10^5$</li>
+<li>速率：$\dfrac{40}{5\times10^5}\times10^6=80$ E/MSY</li>
+<li>比较：$80\div1=80$，即约为背景速率的 80 倍。</li>
+<p><strong>解题应用</strong>：某岛屿有 200 种特有蜗牛。若按背景速率 1 E/MSY，500 年内预期灭绝多少种？实际记录到 30 种灭绝，说明什么？</p>
+<p>将公式变形：</p>
+$$E=\text{速率}\times\frac{S\times t}{10^6}=1\times\frac{200\times500}{10^6}=0.1\text{ 种}$$
+<p>实际值是预期值的 $30\div0.1=300$ 倍，即实际速率为 300 E/MSY。这强烈提示存在异常的灭绝压力。下一步应调查原因，例如入侵捕食者、栖息地丧失或气候变化。仅凭速率本身不能确定是哪一个原因。</p>
+<p><strong>解读数据时要注意</strong>：</p>
+<li><strong>低估</strong>：许多物种尚未被描述就可能已经消失；确认灭绝也往往需要多年搜寻。</li>
+<li><strong>时间尺度</strong>：短时间窗口测得的速率波动较大，与跨越百万年的化石平均值比较时应谨慎。</li>
+<li><strong>样本偏差</strong>：鸟类、哺乳类研究较充分，结果不能直接推广到昆虫或真菌。</li>
+<p><strong>自测</strong>：10,000 种鸟类在 200 年内灭绝了 150 种，速率是多少？（答案：75 E/MSY）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

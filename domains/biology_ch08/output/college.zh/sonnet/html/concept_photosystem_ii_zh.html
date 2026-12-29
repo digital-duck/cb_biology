@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photosystem Ii | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="光系统-ii">光系统 II</h2>
+<p><strong>定义</strong>：光系统 II（PSII）是嵌在叶绿体类囊体膜上的蛋白质与色素复合体，反应中心是一对特殊的叶绿素 a，称为 P680（红光吸收峰约在 680 nm）。它的功能是利用光能从水中夺取电子，并把电子送入电子传递链。</p>
+<p>它的工作可分为三步：</p>
+<li><strong>电荷分离</strong>：天线色素把光能传给 P680，激发态 P680\* 将电子交给去镁叶绿素，电子再依次传到质体醌 $Q_A$ 和 $Q_B$。</li>
+<li><strong>补充电子</strong>：失去电子的 $\text{P680}^+$ 是极强的氧化剂，能经由一个酪氨酸残基，从放氧复合体（含 $\text{Mn}_4\text{CaO}_5$ 簇）获得电子。该复合体每累积失去 4 个电子，就氧化 2 分子水：</li>
+$$2\,\text{H}_2\text{O} \rightarrow \text{O}_2 + 4\,\text{H}^+ + 4\,e^-$$
+<li><strong>输出电子</strong>：$Q_B$ 接收 2 个电子，并从基质摄取 2 个 $\text{H}^+$，形成 $\text{PQH}_2$，随后离开 PSII，把电子送往细胞色素 $b_6f$ 复合体。</li>
+<p>水分解释放的 $\text{H}^+$ 留在类囊体腔内，有助于建立驱动 ATP 合成的质子梯度。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问</strong>：PSII 释放 3 分子 $\text{O}_2$ 时，至少需要吸收多少光子？生成多少 $\text{PQH}_2$？</p>
+<p><strong>解</strong>：</p>
+<li>每分子 $\text{O}_2$ 对应 4 个电子，故共转移 $3 \times 4 = 12$ 个电子。</li>
+<li>PSII 每次电荷分离吸收 1 个光子、转移 1 个电子，故至少需要 <strong>12 个光子</strong>。</li>
+<li>每个 $\text{PQH}_2$ 携带 2 个电子，故生成 <strong>6 个 $\text{PQH}_2$</strong>。</li>
+<li>同时消耗 6 分子水，向类囊体腔释放 12 个 $\text{H}^+$。</li>
+<p>注意：这里只计算了 PSII。电子若最终到达 $\text{NADP}^+$，还需在光系统 I 再次吸收光子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：除草剂敌草隆（DCMU）会占据 $Q_B$ 结合位点。向离体叶绿体加入 DCMU 后，光照下会发生什么？</p>
+<p><strong>推理方法</strong>：找到阻断点，再分别分析其上游和下游。</p>
+<li><strong>阻断点</strong>：电子无法从 $Q_A$ 传给 $Q_B$。</li>
+<li><strong>上游</strong>：$Q_A$ 保持还原状态，无法继续接收电子，水的氧化随之停止，$\text{O}_2$ 释放几乎消失。吸收的光能更多以荧光和热的形式散失，因此叶绿素荧光增强。</li>
+<li><strong>下游</strong>：$\text{PQH}_2$ 得不到补充，线性电子传递中断，NADPH 生成停止。</li>
+<p><strong>进一步预测</strong>：若再加入能直接向光系统 I 一侧供电子的人工供体（如抗坏血酸与 DCPIP），NADPH 的生成可以恢复，但 $\text{O}_2$ 释放仍不会恢复，因为电子不再来自水。这说明放氧依赖 PSII，而 NADPH 的还原直接依赖光系统 I。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Energy | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-energy">Chemical Energy</h2>
+<p><strong>Chemical energy</strong> is potential energy stored in the arrangement of electrons and nuclei in a substance's chemical bonds. A common misconception is that breaking a bond releases this energy. In fact, <strong>breaking a bond always requires energy, and forming a bond always releases it.</strong> A reaction gives off energy when the bonds formed in the products are stronger overall than the bonds broken in the reactants.</p>
+<p>You can estimate the enthalpy change of a gas-phase reaction from average bond energies:</p>
+$$\Delta H \approx \sum E_{\text{bonds broken}} - \sum E_{\text{bonds formed}}$$
+<p>A negative $\Delta H$ means the reaction is <strong>exothermic</strong> (releases heat). A positive $\Delta H$ means it is <strong>endothermic</strong> (absorbs heat).</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Estimate $\Delta H$ for the combustion of methane:</p>
+$$\text{CH}_4 + 2\,\text{O}_2 \rightarrow \text{CO}_2 + 2\,\text{H}_2\text{O}(g)$$
+<p>Average bond energies in kJ/mol are: C–H 413, O=O 498, C=O (in $\text{CO}_2$) 799, and O–H 463.</p>
+<p><strong>Step 1: Bonds broken</strong> (four C–H and two O=O)</p>
+$$4(413) + 2(498) = 2648 \text{ kJ}$$
+<p><strong>Step 2: Bonds formed</strong> (two C=O and four O–H)</p>
+$$2(799) + 4(463) = 3450 \text{ kJ}$$
+<p><strong>Step 3: Subtract</strong></p>
+$$\Delta H \approx 2648 - 3450 = -802 \text{ kJ per mole of CH}_4$$
+<p>The reaction is strongly exothermic. The energy comes from moving to a set of stronger bonds, with lower total potential energy.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A camp stove must release 669 kJ of heat to warm a pot of water for a meal. What mass of methane must burn?</p>
+<p><strong>1. Connect heat to the reaction.</strong> The estimate above shows that each mole of methane burned releases about 802 kJ. The negative sign of $\Delta H$ indicates the direction of heat flow, so use the magnitude when calculating how much fuel is needed.</p>
+<p><strong>2. Find the moles of methane.</strong></p>
+$$n = \frac{669 \text{ kJ}}{802 \text{ kJ/mol}} = 0.834 \text{ mol}$$
+<p><strong>3. Convert moles to mass.</strong></p>
+$$m = (0.834 \text{ mol})(16.04 \text{ g/mol}) \approx 13 \text{ g}$$
+<p><strong>Check your reasoning:</strong> The stove needs less than 802 kJ, so it should burn less than one mole of methane, or less than about 16 g. The answer of 13 g passes this check. You can use the same chain (bonds → energy per mole → moles → mass) to estimate how much of another gaseous fuel is needed to supply a given amount of heat.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

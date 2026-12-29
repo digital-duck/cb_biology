@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptive Field | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="receptive-field">Receptive Field</h2>
+<p><strong>感受野</strong>（receptive field）是指某个感受器能对刺激作出反应的空间区域。只有落在该区域内的刺激，才能改变它的电活动。对皮肤触觉感受器来说，感受野是一小块皮肤；对视觉神经元来说，它对应视网膜上的一块区域，也就是视野中的某个位置。这一概念也适用于更高级的神经元：多个感受器的信号<strong>会聚</strong>到同一个神经元上，使它拥有更大的感受野。</p>
+<p>一般而言，感受野越小、排列越密，空间分辨率越高。会聚程度高则有利于汇总微弱信号、提高灵敏度，但会丢失位置细节。</p>
+<h3 id="例题-两点辨别">例题：两点辨别</h3>
+<p><strong>问题：</strong> 用圆规的两个尖端同时轻触皮肤，两尖相距 $10\ \text{mm}$。为什么指尖能感到两个点，后背却往往只感到一个点？</p>
+<p><strong>分析：</strong> 指尖的两点辨别阈约为 $2$–$4\ \text{mm}$，后背则常达 $40\ \text{mm}$ 左右。在指尖，两个尖端容易落入不同的感受野，并由不同的神经通路传向大脑。在后背，两者很可能落在同一感受野内，大脑无法区分。指尖在大脑躯体感觉皮层中占据较大的代表区，这也有助于精细辨别。</p>
+<h3 id="解题应用-中心-周围拮抗">解题应用：中心–周围拮抗</h3>
+<p>许多视网膜神经节细胞的感受野呈同心圆结构。“给光中心型”细胞的中心受光时兴奋，周围受光时受抑制。</p>
+<p><strong>问题：</strong> 某细胞的自发放电频率为 $10\ \text{Hz}$。光照满中心使频率增加 $40\ \text{Hz}$，照满周围使频率降低 $35\ \text{Hz}$。假设两种效应可以直接相加（简化模型），比较以下三种情况。</p>
+<p>| 刺激方式 | 计算 | 放电频率 | |---|---|---| | 只照中心 | $10+40$ | $50\ \text{Hz}$ | | 只照周围 | $\max(0,\ 10-35)$ | $0\ \text{Hz}$ | | 中心和周围全照 | $10+40-35$ | $15\ \text{Hz}$ |</p>
+<p>放电频率不能为负，所以第二种情况取 $0$。</p>
+<p><strong>结论：</strong> 均匀强光只引起微弱反应，局限在中心的光点却引起强烈反应。可见这类细胞主要检测<strong>对比度</strong>，而非单纯的亮度，因此有助于识别物体的边缘。</p>
+<p><strong>解题思路：</strong> 遇到感受野问题，依次判断：刺激落在哪里？覆盖了兴奋区还是抑制区？有多少个神经元能分别传递这些信息？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

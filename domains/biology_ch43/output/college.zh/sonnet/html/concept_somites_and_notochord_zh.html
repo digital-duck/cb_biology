@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somites And Notochord | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="somites-and-notochord">Somites And Notochord</h2>
+<p><strong>脊索（notochord）</strong>是胚胎背部中线上的一条棒状结构，来源于轴旁中胚层内侧的<strong>轴中胚层</strong>。它支撑早期胚胎、确立身体纵轴，并释放 Sonic hedgehog（Shh）等信号指挥周围组织分化。脊椎动物的脊索大部分随发育退化，残余部分参与形成椎间盘的髓核。</p>
+<p><strong>体节（somite）</strong>是由脊索和神经管两侧的<strong>轴旁中胚层</strong>按从头到尾的顺序分割出的成对细胞团。每个体节随后分化为：</p>
+<li><strong>生骨节</strong>：形成椎骨和肋骨</li>
+<li><strong>生肌节</strong>：形成躯干和四肢的骨骼肌</li>
+<li><strong>生皮节</strong>：形成背部真皮</li>
+<p>体节形成常用“时钟与波前”模型解释：细胞内基因表达周期性振荡（时钟），同时一个成熟边界向尾端推进（波前）。每过一个周期，就切出一对体节。因此体节长度 $S$ 近似为</p>
+$$S = vT$$
+<p>其中 $v$ 是波前推进速度，$T$ 是时钟周期。</p>
+<h3 id="例题">例题</h3>
+<p>某鸡胚现有 10 对体节，每 90 分钟新增一对，波前速度为 $100\ \mu\text{m/h}$。问：12 小时后有多少对体节？每个新体节约多长？</p>
+<p><strong>解：</strong> 新增对数为 $12 \div 1.5 = 8$，所以共有 $18$ 对。体节长度为</p>
+$$S = 100\ \mu\text{m/h} \times 1.5\ \text{h} = 150\ \mu\text{m}$$
+<p>可见，体节数目可用来推算胚胎的发育阶段。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 若时钟变慢（$T$ 增大），而波前速度和体轴生长总时间不变，体节会怎样变化？</p>
+<p><strong>分析：</strong> 由 $S = vT$ 可知每个体节变长；相同时间内周期数减少，所以体节数目变少。</p>
+<p><strong>问题 2：</strong> 实验者将一段额外的脊索移植到神经管侧面、紧邻体节处。预测结果。</p>
+<p><strong>分析：</strong> 移植的脊索提供额外的 Shh。邻近的体节细胞会更多地分化为生骨节，生肌节和生皮节的前体（生皮肌节）则受到抑制。解这类题时，应依次确认<strong>信号来源、靶组织和命运变化</strong>。</p>
+<p><strong>易错点：</strong> 一个椎骨并非由一个体节直接变成。相邻两对体节的生骨节会发生<strong>再分节</strong>：前一体节的后半部与后一体节的前半部融合成椎骨。肌节不随之重新分割，因此肌肉能够跨越椎间关节，带动脊柱运动。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

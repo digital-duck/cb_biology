@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inbreeding | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="inbreeding">Inbreeding</h2>
+<p><strong>Inbreeding</strong> is mating between individuals who share one or more recent common ancestors. Relatives can each inherit copies of the same ancestral allele, so their offspring have a higher chance of receiving that allele from both parents. Such alleles are <strong>identical by descent</strong>. The probability that an individual's two alleles at a locus are identical by descent is the <strong>inbreeding coefficient</strong>, $F$.</p>
+<p>Inbreeding raises homozygosity and lowers heterozygosity, but by itself does not change allele frequencies. For a recessive allele $a$ at frequency $q$ (with $p = 1 - q$), the expected frequency of affected individuals is</p>
+$$P(aa) = q^2 + Fpq$$
+<p>Because many harmful alleles are rare and recessive, they usually hide in heterozygotes. Inbreeding exposes them, which can reduce survival, fertility, or growth. This decline is <strong>inbreeding depression</strong>.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A recessive disorder is caused by an allele with $q = 0.01$. Compare the risk for a child of unrelated parents ($F = 0$) with that for a child of first cousins ($F = 1/16$).</p>
+<li>Unrelated: $P(aa) = (0.01)^2 = 0.0001$</li>
+<li>First cousins: $P(aa) = 0.0001 + \frac{1}{16}(0.99)(0.01) \approx 0.00072$</li>
+<p>The relative risk is about 7 times higher, although the absolute risk remains below 0.1%. Repeating the calculation with $q = 0.2$ gives 0.040 versus 0.050, only 1.25 times higher. Inbreeding has its greatest <em>proportional</em> effect on rare alleles.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A zoo manages a small, isolated population of an endangered cat. Newborn survival is falling. Keepers can pair a female with her half-brother ($F = 1/8$ for their offspring) or with an unrelated male from another zoo ($F = 0$). A harmful recessive allele has $q = 0.05$. Which pairing is safer?</p>
+<li><strong>Half-sibling:</strong> $P(aa) = 0.0025 + \frac{1}{8}(0.95)(0.05) \approx 0.0084$</li>
+<li><strong>Unrelated:</strong> $P(aa) = 0.0025$</li>
+<p>These values treat $q$ as the same in both source populations. The half-sibling pairing carries about 3.4 times the risk at this one locus. Since genomes contain many loci with harmful recessives, the combined effect can be substantial.</p>
+<p>The keepers should choose the unrelated male. Introducing new breeding animals, called <strong>genetic rescue</strong>, tends to restore heterozygosity and mask recessive alleles. They should also track pedigrees, because the newcomer's descendants will eventually become related to one another, and check that the source population is not so genetically different that its offspring are poorly adapted.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

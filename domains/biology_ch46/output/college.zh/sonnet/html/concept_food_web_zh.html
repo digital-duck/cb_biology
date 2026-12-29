@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Web | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="food-web">Food Web</h2>
+<p><strong>食物网</strong>（food web）是用图的形式，整体呈现生态系统中生产者、初级消费者和更高级消费者之间取食关系的网络。它由许多相互交叉的<strong>食物链</strong>构成，是非线性的：一种生物可以取食多种食物，也可以被多种生物捕食。</p>
+<p>读图时要记住：<strong>箭头从被食者指向捕食者</strong>，表示物质和能量的流动方向。生产者位于第一营养级，初级消费者位于第二营养级，依此类推。同一种生物在不同食物链中可能处于不同的营养级。</p>
+<h3 id="例题">例题</h3>
+<p>某草原食物网包含以下取食关系：</p>
+<li>草 → 兔；草 → 蝗虫</li>
+<li>蝗虫 → 蛙；蝗虫 → 麻雀</li>
+<li>兔 → 蛇；兔 → 鹰</li>
+<li>蛙 → 蛇</li>
+<li>麻雀 → 鹰；蛇 → 鹰</li>
+<p><strong>问：鹰处于哪些营养级？</strong></p>
+<p><strong>解：</strong> 从生产者出发，沿箭头列出所有通向鹰的路径：</p>
+<p>| 食物链 | 鹰的营养级 | |---|---| | 草 → 兔 → 鹰 | 第三 | | 草 → 兔 → 蛇 → 鹰 | 第四 | | 草 → 蝗虫 → 麻雀 → 鹰 | 第四 | | 草 → 蝗虫 → 蛙 → 蛇 → 鹰 | 第五 |</p>
+<p>因此，鹰分别处于第三、第四和第五营养级。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>应用一：估算能量传递</strong></p>
+<p>设草固定的能量为 $10{,}000\ \text{kJ}$，相邻营养级间的传递效率按 $10\%$ 估算。假设这些能量只沿一条食物链传递，鹰能获得多少？</p>
+<li>沿“草 → 兔 → 鹰”：$10{,}000 \times 0.1^2 = 100\ \text{kJ}$</li>
+<li>沿最长的食物链：$10{,}000 \times 0.1^4 = 1\ \text{kJ}$</li>
+<p>可见食物链越长，到达顶级消费者的能量越少。注意，$10\%$ 只是经验近似值，实际效率因生态系统和生物种类而异。</p>
+<p><strong>应用二：预测扰动的影响</strong></p>
+<p>如果蛙因疾病大量减少，会发生什么？分析时应逐条追踪相关路径：</p>
+<li><strong>向下看食物：</strong> 蝗虫的天敌减少，数量可能上升，使草受到更多啃食。</li>
+<li><strong>向上看捕食者：</strong> 蛇失去一种食物，可能更多地捕食兔，也可能因食物不足而减少。</li>
+<li><strong>寻找补偿路径：</strong> 麻雀可获得更多蝗虫，从而抑制蝗虫增长，并为鹰提供更多食物。</li>
+<p>结论应表述为“可能”而非“必然”：食物网中的直接和间接效应可能相互抵消，要确定净结果，还需要种群数量和取食比例等数据。一般来说，可替代的取食路径有助于缓冲扰动，但复杂的食物网并不一定更稳定，关键物种的消失仍可能引发连锁反应。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

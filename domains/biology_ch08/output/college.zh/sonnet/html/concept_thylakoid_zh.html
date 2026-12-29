@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thylakoid | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="thylakoid-类囊体">Thylakoid（类囊体）</h2>
+<p><strong>定义</strong></p>
+<p>类囊体是叶绿体内部由单层膜围成的扁平囊状结构，膜内的空间称为<strong>类囊体腔</strong>，膜外是叶绿体<strong>基质</strong>。多个圆盘状类囊体堆叠成<strong>基粒</strong>，基粒之间由基质类囊体相连。光合作用的<strong>光反应</strong>就发生在类囊体膜上：膜上嵌有光系统 II（PSII）、细胞色素 $b_6f$ 复合体、光系统 I（PSI）和 ATP 合酶。</p>
+<p>理解类囊体的关键是“膜把两个区域隔开”。光驱动电子传递时，$\mathrm{H^+}$ 在腔内积累：一部分来自水的光解（$2\mathrm{H_2O} \rightarrow \mathrm{O_2} + 4\mathrm{H^+} + 4e^-$），一部分由细胞色素 $b_6f$ 从基质泵入。$\mathrm{H^+}$ 再经 ATP 合酶顺浓度梯度流回基质，推动 ATP 合成。电子最终在基质侧将 $\mathrm{NADP^+}$ 还原为 NADPH。</p>
+<pre class="mermaid">flowchart LR
+    W["水（腔侧）"] -->|电子| P2["光系统II"]
+    P2 -->|电子| C["细胞色素b6f"]
+    C -->|电子| P1["光系统I"]
+    P1 -->|电子| N["生成NADPH（基质侧）"]
+    W -->|释放质子| L["类囊体腔：质子积累"]
+    C -->|泵入质子| L
+    L -->|质子流出| A["ATP合酶"]
+    A --> T["生成ATP（基质侧）"]</pre>
+<p><em>图：类囊体膜上的电子传递与质子流动。</em></p>
+<p><strong>例题</strong></p>
+<p>测得光照下类囊体腔 pH 为 5，基质 pH 为 8。两侧 $\mathrm{H^+}$ 浓度相差多少倍？</p>
+<p>由 $[\mathrm{H^+}] = 10^{-\mathrm{pH}}$ 得：</p>
+$$\frac{[\mathrm{H^+}]_{腔}}{[\mathrm{H^+}]_{基质}} = \frac{10^{-5}}{10^{-8}} = 10^{3}$$
+<p>腔内浓度是基质的 1000 倍。这一梯度储存了可用于合成 ATP 的能量。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 向正在光照的叶绿体中加入一种解偶联剂，它能让 $\mathrm{H^+}$ 直接穿过类囊体膜。ATP、NADPH 和 $\mathrm{O_2}$ 的产生会怎样变化？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找出直接影响：</strong> $\mathrm{H^+}$ 绕过 ATP 合酶泄漏，质子梯度消失。</li>
+<li><strong>判断 ATP：</strong> 缺少驱动力，ATP 合成大幅下降。</li>
+<li><strong>判断电子传递：</strong> 解偶联剂并未阻断电子载体，因此 NADPH 仍可生成，$\mathrm{O_2}$ 仍可释放。由于泵质子时要对抗的梯度减小，电子传递甚至可能加快。</li>
+<li><strong>推及整体：</strong> 卡尔文循环同时需要 ATP 和 NADPH，所以即使有光，糖的合成也会受阻。</li>
+<p><strong>方法总结：</strong> 遇到类囊体实验题，先问两个问题：“电子能否继续传递？”和“质子梯度能否维持？”前者主要决定 $\mathrm{O_2}$ 与 NADPH，后者决定 ATP。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Immunity | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="adaptive-immunity">Adaptive Immunity</h2>
+<p>Adaptive immunity is the defense that targets specific antigens (molecules that immune receptors recognize) and improves after exposure. Its central idea is <strong>clonal selection</strong>: an antigen activates only the lymphocytes whose receptors match it, and those cells multiply into copies of themselves.</p>
+<p>Each lymphocyte's receptor specificity is set randomly before any encounter, so the antigen <em>selects</em> cells rather than instructing them. Some copies fight now, while long-lived memory cells remain for later. Innate immunity responds within hours, but a first adaptive response takes about 1–2 weeks to peak.</p>
+<p>Selection operates in cooperating groups of lymphocytes:</p>
+<li><strong>B cells</strong> give rise to cells that secrete antibodies against pathogens and toxins outside host cells.</li>
+<li><strong>Cytotoxic T cells</strong> kill infected cells that display antigen fragments on their surface.</li>
+<li><strong>Helper T cells</strong> recognize displayed fragments and send chemical signals that help activate the other two.</li>
+<pre class="mermaid">flowchart TD
+    A[Antigen] --> C[Matching helper T cells multiply]
+    A --> D[Matching B cells multiply]
+    A --> E[Matching cytotoxic T cells multiply]
+    C -->|help| D
+    C -->|help| E
+    D --> F[Antibody-secreting cells]
+    E --> H[Infected cells killed]
+    C --> G[Memory cells]
+    D --> G
+    E --> G</pre>
+<p><em>One selection rule applies to all three groups.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A child receives a tetanus vaccine (containing inactivated toxin) and, years later, a booster. Compare the antibody responses.</p>
+<li><strong>First dose:</strong> Few B and helper T cells match. They must be activated and multiply, so antibody takes several days to appear and reaches a modest level.</li>
+<li><strong>Booster:</strong> Matching memory cells are more numerous and activate faster. Antibody rises sooner, climbs much higher, and binds the toxin more tightly.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mouse is injected with protein X. Four weeks later, it receives X and an unrelated protein Y together. On day 5, anti-X antibody is high, but anti-Y antibody is low. Explain why, and predict the result if the mouse had lacked helper T cells from the start.</p>
+<p><strong>Solution:</strong></p>
+<li><strong>Identify each history.</strong> X is a second exposure; Y is a first.</li>
+<li><strong>Apply clonal selection.</strong> X previously expanded matching clones and left memory cells. These do not recognize Y, so its few matching cells must start from the beginning.</li>
+<li><strong>Trace the dependency.</strong> B cells generally need helper T cells to respond strongly to proteins and form memory.</li>
+<li><strong>Predict.</strong> Without helper T cells, both antibody responses would be weak, including the second response to X.</li>
+<p><strong>Strategy:</strong> Ask which clones match, whether they have expanded before, and what help they need.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

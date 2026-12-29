@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yeast Mating Signaling | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="yeast-mating-signaling">Yeast Mating Signaling</h2>
+<p><strong>酵母交配信号转导</strong>是指出芽酵母（<em>Saccharomyces cerevisiae</em>）的单倍体细胞通过分泌交配因子来探测异性伙伴，并启动交配程序的过程。单倍体有两种交配型：<strong>a 细胞</strong>分泌 a 因子，带有识别 α 因子的受体 Ste2；<strong>α 细胞</strong>分泌 α 因子，带有识别 a 因子的受体 Ste3。</p>
+<p>两种受体都是 G 蛋白偶联受体（GPCR）。信号按以下顺序传递：</p>
+<li>交配因子结合受体，使 Gα 亚基（Gpa1）释放 GDP、结合 GTP。</li>
+<li>Gβγ 二聚体（Ste4–Ste18）与 Gα 分离。</li>
+<li>Gβγ 将支架蛋白 Ste5 招募到质膜，激酶 Ste20 随之启动级联反应：Ste11 → Ste7 → Fus3（MAPK）。</li>
+<li>Fus3 激活转录因子 Ste12，开启交配基因；同时作用于 Far1，使细胞停滞在 G1 期。</li>
+<p>最终，细胞朝信号浓度较高的方向伸出突起（称为“shmoo”），两细胞融合成 a/α 二倍体。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 将 a 细胞和 α 细胞分别用纯化的 α 因子处理，哪一种会停滞在 G1 期？</p>
+<p><strong>分析：</strong> 判断的关键是细胞表面有什么受体。a 细胞表达 Ste2，能结合 α 因子，因此激活级联反应，出现 G1 停滞和 shmoo。α 细胞表达的是 Ste3，不识别自身分泌的 α 因子，所以继续增殖。</p>
+<p><strong>结论：</strong> 只有 a 细胞停滞。信号分子能否引起反应，取决于靶细胞是否具有相应受体。</p>
+<h3 id="解题应用-用突变体推断通路顺序">解题应用：用突变体推断通路顺序</h3>
+<p><strong>问题：</strong> 预测 a 细胞中下列突变的表型：(1) 缺失 <em>GPA1</em>；(2) 缺失 <em>STE4</em>；(3) 两者同时缺失。</p>
+<p><strong>思路：</strong> 先确定每个蛋白的作用是“传递信号”还是“抑制信号”。</p>
+<li><strong>缺失 <em>GPA1</em>：</strong> Gβγ 失去束缚，即使没有 α 因子也持续发出信号，细胞发生 G1 停滞。</li>
+<li><strong>缺失 <em>STE4</em>：</strong> 没有 Gβ，无法招募 Ste5。即使加入 α 因子也无反应，细胞不能交配（不育）。</li>
+<li><strong>双缺失：</strong> 虽然没有 Gpa1 的抑制，但也没有可释放的有效 Gβγ，因此表型与 <em>STE4</em> 单缺失相同。</li>
+<p><strong>推论：</strong> 双突变体呈现 <em>ste4</em> 的表型，说明 Ste4 在遗传通路上位于 Gpa1 的下游。这种分析称为<strong>上位性分析</strong>。</p>
+<p><strong>自测：</strong> a 细胞会分泌蛋白酶 Bar1 来降解 α 因子。若缺失 <em>BAR1</em>，细胞对低浓度 α 因子会更敏感还是更迟钝？（提示：考虑胞外信号分子能存留多久。答案：更敏感。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

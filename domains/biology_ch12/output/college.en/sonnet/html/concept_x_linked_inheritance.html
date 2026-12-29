@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X Linked Inheritance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="x-linked-inheritance">X Linked Inheritance</h2>
+<p><strong>X-linked inheritance</strong> is the transmission pattern of genes located on the X chromosome. In mammals and <em>Drosophila</em>, females are typically XX and males XY, and the Y lacks copies of most X-linked genes. A male is therefore <strong>hemizygous</strong>: he has only one allele, so it determines his phenotype even if it is recessive. A female needs two copies of a recessive allele to show the trait; with one, she is usually an unaffected <strong>carrier</strong>.</p>
+<p>A father passes his X only to daughters and his Y to sons. A son gets his X from his mother. As a result, <strong>reciprocal crosses</strong> (swapping which parent has the trait) can give different results.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In <em>Drosophila</em>, white eyes ($X^w$) are recessive to red eyes ($X^{W}$).</p>
+<p><strong>Cross 1:</strong> white-eyed female ($X^wX^w$) × red-eyed male ($X^{W}Y$)</p>
+<p>| | $X^{W}$ | $Y$ | |---|---|---| | $X^w$ | $X^{W}X^w$ (red female) | $X^wY$ (white male) |</p>
+<p>All daughters are red-eyed and all sons are white-eyed.</p>
+<p><strong>Cross 2:</strong> red-eyed female ($X^{W}X^{W}$) × white-eyed male ($X^wY$)</p>
+<p>Daughters are $X^{W}X^w$ and sons are $X^{W}Y$, so <strong>all offspring are red-eyed</strong>. An autosomal gene with true-breeding parents would give the same F₁ in both directions, so this difference points to X linkage.</p>
+<pre class="mermaid">flowchart TD
+    M["Mother: X^w X^w (white)"] -->|X^w| D["Daughters: X^W X^w (red)"]
+    F["Father: X^W Y (red)"] -->|X^W| D
+    M -->|X^w| S["Sons: X^w Y (white)"]
+    F -->|Y| S</pre>
+<p><em>Cross 1: daughters receive the father's X, while sons receive their only X from the mother.</em></p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Red-green color blindness is X-linked recessive. A woman with typical vision, whose father was color-blind, has children with a man with typical vision. What is the probability that their first child is a color-blind son?</p>
+<li><strong>Find the mother's genotype.</strong> She received her father's only X, which carried the allele $X^c$. Since her vision is typical, she is $X^{C}X^c$.</li>
+<li><strong>Find the father's genotype.</strong> His vision is typical, so he is $X^{C}Y$.</li>
+<li><strong>Combine the gametes.</strong> The four equally likely offspring are $X^{C}X^{C}$, $X^{C}X^c$, $X^{C}Y$, and $X^cY$.</li>
+<li><strong>Read the question carefully.</strong> $P(\text{color-blind son}) = \tfrac{1}{4}$.</li>
+<p>If you are instead told the child is a son, the probability of color blindness is $\tfrac{1}{2}$, because only the two male outcomes remain.</p>
+<p><strong>Pedigree clues</strong> for X-linked recessive traits include more affected males than females and no father-to-son transmission. An affected daughter requires an affected father and a mother who carries at least one copy of the allele, barring rare events such as new mutations or unusual X inactivation.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

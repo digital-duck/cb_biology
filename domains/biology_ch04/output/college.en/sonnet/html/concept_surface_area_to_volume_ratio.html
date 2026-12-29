@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surface Area To Volume Ratio | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="surface-area-to-volume-ratio">Surface Area To Volume Ratio</h2>
+<p>The <strong>surface area to volume ratio</strong> (SA:V) is the amount of outer surface an object has for each unit of its volume. For a cell, the plasma membrane is the surface where oxygen and nutrients enter and wastes leave. The volume holds the metabolizing cytoplasm that uses those nutrients and produces those wastes. Roughly speaking, surface area sets the <em>supply</em> and volume sets the <em>demand</em>.</p>
+<p>For a cube with side length $s$:</p>
+$$\text{SA:V} = \frac{6s^2}{s^3} = \frac{6}{s}$$
+<p>A sphere of radius $r$ follows the same pattern, with $\text{SA:V} = 3/r$. As a cell grows without changing shape, surface area increases with the square of its length, but volume increases with the cube. The ratio therefore falls, leaving less membrane to serve each unit of cytoplasm.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Compare cube-shaped cells with sides of $2\ \mu\text{m}$ and $10\ \mu\text{m}$.</p>
+<p>| Side length | Surface area | Volume | SA:V | |---|---|---|---| | $2\ \mu\text{m}$ | $24\ \mu\text{m}^2$ | $8\ \mu\text{m}^3$ | $3\ \mu\text{m}^{-1}$ | | $10\ \mu\text{m}$ | $600\ \mu\text{m}^2$ | $1000\ \mu\text{m}^3$ | $0.6\ \mu\text{m}^{-1}$ |</p>
+<p>The larger cell has 25 times more membrane but 125 times more volume to serve. Each unit of cytoplasm gets only one fifth as much membrane.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A cube-shaped cell with $8\ \mu\text{m}$ sides needs more exchange surface without losing volume. Which works better: flattening into a $2 \times 16 \times 16\ \mu\text{m}$ slab, or dividing into eight cubes with $4\ \mu\text{m}$ sides?</p>
+<p><strong>Step 1: Find the starting values.</strong> The volume is $8^3 = 512\ \mu\text{m}^3$ and the area is $6(8^2) = 384\ \mu\text{m}^2$, so SA:V $= 0.75\ \mu\text{m}^{-1}$.</p>
+<p><strong>Step 2: Analyze the slab.</strong> Its area is $2(16 \times 16) + 4(2 \times 16) = 640\ \mu\text{m}^2$. Its volume is still $512\ \mu\text{m}^3$, giving SA:V $= 1.25\ \mu\text{m}^{-1}$.</p>
+<p><strong>Step 3: Analyze division.</strong> The total area is $8 \times 6(4^2) = 768\ \mu\text{m}^2$, and the total volume is still $512\ \mu\text{m}^3$, giving SA:V $= 1.5\ \mu\text{m}^{-1}$.</p>
+<p><strong>Conclusion:</strong> Division gives the greater improvement, doubling the original ratio. Flattening also helps, showing that a cell can raise its SA:V by changing shape alone.</p>
+<p>The same reasoning explains why many exchange surfaces are folded or flattened. Intestinal cells have microvilli that add membrane with little added volume, and red blood cells have a flattened, biconcave shape that provides more membrane than a sphere of the same volume. When solving similar problems, ask how much surface serves each unit of volume.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

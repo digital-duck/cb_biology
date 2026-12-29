@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fission | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fission">Fission</h2>
+<p><strong>Fission</strong> is a form of asexual reproduction in which one organism divides into two separate organisms of similar size. A single parent supplies all the genetic material, so the offspring are genetically identical to it and to each other, except for mutations.</p>
+<p>The most familiar type is <strong>binary fission</strong> in bacteria and archaea:</p>
+<li>The cell grows and copies its DNA, typically a single circular chromosome.</li>
+<li>The two copies move toward opposite ends of the cell.</li>
+<li>A ring of protein (FtsZ in most bacteria) assembles at the middle.</li>
+<li>The membrane and, if present, the cell wall grow inward, separating the parent into two cells.</li>
+<p>Some eukaryotes also reproduce by fission, including <em>Paramecium</em>, amoebas, and certain sea anemones. In single-celled eukaryotes, the nucleus must divide before the cell splits.</p>
+<p>Size helps distinguish fission from <strong>budding</strong>, in which a smaller outgrowth develops on a larger parent, as in many yeasts.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A culture starts with 50 <em>E. coli</em> cells that divide every 20 minutes. How many cells are present after 3 hours, assuming that all survive and keep dividing at this rate?</p>
+<p>First, find the number of generations:</p>
+$$n = \frac{180 \text{ min}}{20 \text{ min}} = 9$$
+<p>Each generation doubles the population, so starting with $N_0$ cells,</p>
+$$N = N_0 \times 2^n = 50 \times 2^9 = 25{,}600 \text{ cells}$$
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A bacterial population grows from 2,000 to 128,000 cells in 2.5 hours. What is its generation time?</p>
+<p><strong>Step 1: Find the fold increase.</strong></p>
+$$\frac{N}{N_0} = \frac{128{,}000}{2{,}000} = 64$$
+<p><strong>Step 2: Convert it to doublings.</strong> Since $64 = 2^6$, the population went through 6 generations.</p>
+<p><strong>Step 3: Divide the elapsed time by the number of generations.</strong></p>
+$$\text{generation time} = \frac{150 \text{ min}}{6} = 25 \text{ min}$$
+<p><strong>Interpret the result.</strong> This is an average for the population; individual cells do not all divide at the same moment. The calculation also applies only during exponential growth. As nutrients run out and wastes accumulate, division slows, so extending the doubling pattern indefinitely would greatly overestimate the population.</p>
+<p><strong>Try it:</strong> An antibiotic is added to a culture, and some cells survive because of a resistance mutation. Explain why fission can quickly produce a resistant population. <em>Hint:</em> consider which cells reproduce and what their offspring inherit.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

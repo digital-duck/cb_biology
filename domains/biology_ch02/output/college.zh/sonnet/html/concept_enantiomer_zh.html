@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enantiomer | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enantiomer">Enantiomer</h2>
+<p><strong>对映异构体</strong>（enantiomer，简称对映体）是指两个分子的分子式和原子连接顺序完全相同，但互为<strong>不可重合的镜像</strong>。就像左手和右手：彼此成镜像，却无法完全叠合。具有这种性质的分子称为<strong>手性分子</strong>。最常见的手性来源是<strong>手性中心</strong>：一个连有四个不同基团的碳原子。</p>
+<p>对映体的熔点、沸点、在非手性溶剂中的溶解度等通常完全相同。区别主要体现在两方面：它们使平面偏振光旋转的角度大小相等、方向相反；它们与其他手性物质（如酶、受体）的作用可能不同。</p>
+<h3 id="例题-判断-2-丁醇是否有对映体">例题：判断 2-丁醇是否有对映体</h3>
+<p>2-丁醇的结构为 $\mathrm{CH_3CH(OH)CH_2CH_3}$。</p>
+<li><strong>找候选碳原子</strong>：连有两个或三个 H 的碳不可能是手性中心，因此只需检查 C2。</li>
+<li><strong>比较四个基团</strong>：C2 连有 $-\mathrm{H}$、$-\mathrm{OH}$、$-\mathrm{CH_3}$、$-\mathrm{CH_2CH_3}$，四者各不相同。</li>
+<li><strong>得出结论</strong>：C2 是手性中心，2-丁醇存在一对对映体，即 (R)-2-丁醇和 (S)-2-丁醇。</li>
+<p>对比 2-丙醇 $\mathrm{CH_3CH(OH)CH_3}$：中心碳连有两个相同的甲基，分子与其镜像可以重合，因此没有对映体。</p>
+<pre class="mermaid">flowchart TD
+    A["分子"] --> B["作出其镜像"]
+    B --> C{"镜像能否与原分子重合？"}
+    C -->|能| D["同一种分子（非手性）"]
+    C -->|不能| E["一对对映体（手性）"]</pre>
+<p><em>判断一个分子是否存在对映体的基本思路。</em></p>
+<h3 id="解题应用-由旋光度推算混合物组成">解题应用：由旋光度推算混合物组成</h3>
+<p><strong>问题</strong>：某手性药物的纯 (S) 型比旋光度为 $+40^\circ$。一份仅含 (R)、(S) 两种对映体的样品，在相同条件下测得比旋光度为 $+30^\circ$。两者各占多少？</p>
+<p><strong>思路</strong>：两种对映体的旋光作用相互抵消，因此先求<strong>对映体过量值</strong>（ee）：</p>
+$$ee=\frac{[\alpha]_{\text{样品}}}{[\alpha]_{\text{纯}}}\times 100\%=\frac{+30^\circ}{+40^\circ}\times 100\%=75\%$$
+<p>结果为正，说明 (S) 型过量。其余 $25\%$ 是等量混合的外消旋部分，两种构型各占 $12.5\%$。所以：</p>
+<li>(S) 型：$75\%+12.5\%=87.5\%$</li>
+<li>(R) 型：$12.5\%$</li>
+<p><strong>注意</strong>：R/S 是按基团优先级规则命名的构型标记，(+)/(−) 是实验测得的旋光方向，两者没有固定的对应关系，不能由 R 或 S 直接推断旋光方向。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

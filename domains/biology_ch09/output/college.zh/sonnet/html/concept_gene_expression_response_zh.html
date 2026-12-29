@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Expression Response | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gene-expression-response">Gene Expression Response</h2>
+<p><strong>基因表达应答</strong>（gene expression response）是指细胞接收信号后，通过改变特定基因的<strong>转录</strong>或<strong>翻译</strong>来调整蛋白质的种类和数量。它通常需要数十分钟到数小时，比直接修饰现有蛋白质慢，但效果更持久。</p>
+<p>两条典型通路如下：</p>
+<li><strong>MAPK/ERK 通路</strong>：生长因子 → 受体酪氨酸激酶 → Ras → Raf → MEK → ERK。活化的 ERK 进入细胞核，磷酸化 Elk-1 等转录因子，诱导 <em>c-Fos</em> 等基因转录；ERK 还可经下游激酶促进翻译。</li>
+<li><strong>NF-κB 通路</strong>：静息时，抑制蛋白 IκBα 把 NF-κB 扣留在细胞质中。TNF-α 等信号激活 IKK，使 IκBα 磷酸化、泛素化并被降解，NF-κB 随即入核启动转录。</li>
+<h3 id="例题-定量判断转录变化">例题：定量判断转录变化</h3>
+<p>用 TNF-α 处理细胞后，用 RT-qPCR 检测某炎症基因。定义 $\Delta C_t = C_{t,\text{目标基因}} - C_{t,\text{内参基因}}$，测得对照组 $\Delta C_t = 8$，处理组 $\Delta C_t = 5$。</p>
+$$\Delta\Delta C_t = 5 - 8 = -3,\qquad \text{相对表达量} = 2^{-\Delta\Delta C_t} = 2^{3} = 8$$
+<p>即该基因的 mRNA 水平升高到对照的 8 倍（假设扩增效率接近 100%）。注意：mRNA 增多可能源于转录增强，也可能源于降解减慢，单凭这一数据无法区分。</p>
+<h3 id="解题应用-直接应答还是间接应答">解题应用：直接应答还是间接应答？</h3>
+<p><strong>问题</strong>：生长因子刺激后，基因 A 和基因 B 的 mRNA 都增加。若事先加入翻译抑制剂放线菌酮（cycloheximide），A 仍然增加，B 不再增加。如何解释？</p>
+<p><strong>分析步骤</strong>：</p>
+<li>放线菌酮阻止合成新蛋白，但不阻止已有蛋白的磷酸化。</li>
+<li>A 的诱导不需要新蛋白，说明现成的转录因子被激活后即可启动它。A 属于<strong>即早基因</strong>（如 <em>c-Fos</em>）。</li>
+<li>B 的诱导依赖新蛋白，很可能需要先合成某个即早基因产物（如转录因子），再由它启动 B。B 属于<strong>迟发应答基因</strong>。</li>
+<p><strong>举一反三</strong>：NF-κB 会诱导 IκBα 基因的转录。新合成的 IκBα 重新结合 NF-κB，形成<strong>负反馈</strong>，使应答减弱。请预测：若 TNF-α 持续存在的同时阻断蛋白质合成，NF-κB 的核内活性会如何变化？由于 IκBα 无法得到补充，NF-κB 在核内的滞留时间应当延长。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

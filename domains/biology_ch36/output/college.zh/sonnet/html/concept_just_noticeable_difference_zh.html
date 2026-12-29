@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Just Noticeable Difference | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="just-noticeable-difference">Just Noticeable Difference</h2>
+<p><strong>最小可觉差</strong>（just noticeable difference, JND），又称差别阈限，是指人能够察觉出两个刺激不同所需的最小变化量。在实验中，它通常定义为在多次测试中有 50% 的次数能被察觉到的差异（在二选一的迫选任务中，常改用 75% 正确率）。因此，它是一个统计意义上的界限：略小于 JND 的差异也可能偶尔被察觉。</p>
+<p><strong>韦伯定律</strong>指出，JND 与原刺激强度成正比：</p>
+$$\frac{\Delta I}{I}=k$$
+<p>其中 $I$ 是原刺激强度，$\Delta I$ 是 JND，$k$ 是韦伯分数。$k$ 因感觉类型和实验条件而异；$k$ 越小，辨别能力越强。可见，决定能否察觉的关键是<strong>相对变化</strong>，而不只是绝对变化。</p>
+<h3 id="例题">例题</h3>
+<p>某人手持 200 g 砝码时，重量至少增加到 205 g 才能察觉出差异。那么基准为 800 g 时，JND 是多少？</p>
+<p><strong>第一步</strong>，由已知数据求韦伯分数：</p>
+$$k=\frac{205-200}{200}=0.025$$
+<p><strong>第二步</strong>，应用到新的基准：</p>
+$$\Delta I = kI = 0.025\times 800\ \text{g}=20\ \text{g}$$
+<p>所以重量需达到约 820 g 才能被察觉。注意：JND 从 5 g 变成了 20 g，但 $k$ 保持不变。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一家饮料公司想减少含糖量，又不希望顾客察觉。原配方每瓶含糖 40 g，假设甜味的韦伯分数为 0.08。第一次最多减多少？第二次呢？</p>
+<p><strong>分析：</strong> 第一次的 JND 为 $0.08\times 40=3.2$ g，所以减糖量应<strong>小于</strong> 3.2 g，即新含糖量应略高于 36.8 g。</p>
+<p>待顾客适应新配方后，第二次调整必须以新值为基准。以 36.8 g 作为临界值计算，$\Delta I=0.08\times 36.8\approx 2.94$ g，下限约为 33.9 g。不能直接连减两个 3.2 g，因为基准降低后，JND 也随之变小。</p>
+<p><strong>解题要点：</strong></p>
+<li>确认基准值 $I$。</li>
+<li>区分变化量 $\Delta I$ 与变化后的总量 $I+\Delta I$（减少时为 $I-\Delta I$）。</li>
+<li>基准改变时，重新计算 $\Delta I$。</li>
+<p>还需注意，韦伯定律是一个近似规律，在中等强度范围内通常较准确；当刺激极弱或极强时，$k$ 可能明显偏离常数，不宜随意外推。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

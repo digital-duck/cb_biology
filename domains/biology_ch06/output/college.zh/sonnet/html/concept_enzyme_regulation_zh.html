@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enzyme Regulation | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enzyme-regulation">Enzyme Regulation</h2>
+<p><strong>酶调节</strong>（enzyme regulation）指细胞控制酶催化速率的各种方式，使代谢产物在需要的时间、地点按需要的量生成。主要机制有：</p>
+<li><strong>环境因素</strong>：温度和 pH 影响酶的构象与活性位点的电荷状态。偏离最适条件会使活性下降，极端条件可导致变性。</li>
+<li><strong>辅因子与辅酶</strong>：许多酶须结合金属离子（如 $\text{Mg}^{2+}$）或有机辅酶（如 $\text{NAD}^+$）才有活性。</li>
+<li><strong>区室化</strong>：把酶与底物限制在特定细胞器中。例如溶酶体水解酶最适 pH 约为 5，即使漏入 pH 约 7.2 的细胞质，活性也会大幅降低。</li>
+<li><strong>抑制剂与激活剂</strong>：<strong>竞争性抑制剂</strong>与底物争夺活性位点；<strong>非竞争性抑制剂</strong>结合在别处，降低催化能力。<strong>别构调节物</strong>结合于活性位点以外的部位，通过改变构象来抑制或激活酶。代谢终产物抑制途径上游的酶，称为<strong>反馈抑制</strong>。</li>
+<h3 id="例题">例题</h3>
+<p>某酶的 $V_{max}=100\ \mu\text{mol/min}$，$K_m=2\ \text{mM}$，速率遵循米氏方程：</p>
+$$v=\frac{V_{max}[S]}{K_m+[S]}$$
+<p>加入抑制剂，使 $[I]=K_i$。比较两类抑制在 $[S]=2$ 和 $18\ \text{mM}$ 时的速率。</p>
+<p><strong>解：</strong> 竞争性抑制使表观 $K_m$ 变为 $K_m(1+[I]/K_i)=4\ \text{mM}$，$V_{max}$ 不变。单纯非竞争性抑制使 $V_{max}$ 变为 $V_{max}/(1+[I]/K_i)=50$，$K_m$ 不变。</p>
+<p>| $[S]$ (mM) | 无抑制剂 | 竞争性 | 非竞争性 | |---|---|---|---| | 2 | 50 | 33.3 | 25 | | 18 | 90 | 81.8 | 45 |</p>
+<p>可见提高底物浓度能基本抵消竞争性抑制，却无法解除非竞争性抑制：后者的速率始终只有原来的一半。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 甲醇本身毒性较低，但经乙醇脱氢酶代谢后会生成有毒产物。为什么可以用乙醇救治甲醇中毒？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找出目标</strong>：需要减慢甲醇的氧化，而不是清除已生成的产物。</li>
+<li><strong>判断机制</strong>：乙醇也是该酶的底物，且亲和力更高，会与甲醇竞争活性位点。</li>
+<li><strong>预测结果</strong>：维持较高的乙醇浓度，可使甲醇氧化显著减慢，让未代谢的甲醇有时间排出体外（临床上常配合透析）。</li>
+<li><strong>检查局限</strong>：竞争性抑制可被高浓度底物克服，因此甲醇量越大，所需的乙醇浓度越高。</li>
+<p><strong>解题要诀：</strong> 遇到未知抑制剂时，逐步增加 $[S]$。若速率能趋近原 $V_{max}$，提示竞争性抑制；若最大速率下降，则提示非竞争性等其他类型，需结合 $K_m$ 的变化进一步判断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

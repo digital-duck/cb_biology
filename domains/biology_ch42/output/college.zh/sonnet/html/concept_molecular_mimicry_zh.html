@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molecular Mimicry | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="分子模拟-分子拟态">分子模拟(分子拟态)</h2>
+<p><strong>定义。</strong> 分子模拟(molecular mimicry)是指针对病原体抗原产生的抗体或T细胞受体(TCR),因为与自身抗原在结构上相似,而与自身抗原发生交叉反应的现象。关键在于:免疫识别的对象是抗原表位(抗体识别约5–8个氨基酸构成的构象表位,TCR识别MHC呈递的8–15肽段),而不是整个蛋白。因此,序列不同的分子,只要关键接触残基的形状和电荷相近,就可能被同一受体识别。一旦这种交叉反应打破外周耐受,就可能引发自身免疫病。</p>
+<p><strong>典型实例:风湿热。</strong> A组链球菌(<em>Streptococcus pyogenes</em>)咽部感染后2–4周,部分患者出现心肌炎、关节炎。链球菌M蛋白含有α螺旋卷曲螺旋结构,与人心肌肌球蛋白、心脏瓣膜的层粘连蛋白有结构相似性。针对M蛋白产生的抗体和Th1/Th17细胞随后识别心脏组织,引起炎症与瓣膜损伤。其他例子还有:空肠弯曲菌脂寡糖与神经节苷脂GM1相似,可导致吉兰–巴雷综合征;EB病毒EBNA1与髓鞘相关分子的交叉识别被认为与多发性硬化有关。</p>
+<p><strong>问题解决应用。</strong> 判断某一病例是否符合分子模拟,可按以下步骤推理:</p>
+<li><strong>时间关系:</strong> 感染先于自身免疫症状,通常间隔数周(时间差对应适应性免疫应答建立的时间)。</li>
+<li><strong>找共享表位:</strong> 比较病原体与宿主蛋白的氨基酸序列或三维结构。注意,序列同源性并不必须很高;例如6个连续残基中有4个相同,就可能足以形成交叉反应。</li>
+<li><strong>验证交叉反应:</strong> 病人血清抗体能否同时结合病原体抗原和自身组织(ELISA、免疫荧光)?病原体特异性T细胞克隆能否被自身肽刺激增殖?</li>
+<li><strong>排除其他机制:</strong> 需区分旁观者激活(bystander activation)和表位扩展(epitope spreading)。前者是炎症环境使自身反应性T细胞被非特异性活化;后者是组织损伤后暴露出新的自身表位。两者都不需要结构相似性。</li>
+<p><strong>例题。</strong> 一名10岁儿童咽炎后3周出现关节痛和心脏杂音,血清抗链球菌溶血素O(ASO)滴度升高,其抗体与心肌切片发生染色。<em>问:这支持分子模拟吗?</em> 解答:时间关系(3周)符合;ASO升高证明近期链球菌感染;抗体与心肌组织结合证明存在对自身抗原的交叉反应。三项证据共同支持分子模拟机制。若抗体不能与链球菌M蛋白结合,则应转而考虑其他机制。</p>
+<pre class="mermaid">flowchart LR
+A[病原体感染] --> B[产生抗病原体抗体和T细胞]
+B --> C[受体识别相似的自身表位]
+C --> D[交叉反应]
+D --> E[组织炎症与自身免疫病]</pre>
+<p><em>图:分子模拟的基本过程:针对病原体的免疫应答因表位相似而攻击自身组织。</em></p>
+<p><strong>小结。</strong> 分子模拟的核心是“受体识别的是表位的形状,而不是分子的名称”。分析时抓住三点:感染在先、表位相似、交叉反应有实验证据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

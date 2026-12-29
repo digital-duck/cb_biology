@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Stability | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-stability">Rna Stability</h2>
+<p><strong>RNA稳定性</strong>是指一个RNA分子在细胞质中保持完整、尚未被降解的时间长短，常用<strong>半衰期</strong> $t_{1/2}$（某批RNA降解掉一半所需的时间）来衡量。mRNA存在得越久，可供核糖体翻译的时间就越长，通常产生的蛋白质也越多。</p>
+<p>影响稳定性的主要因素有：5′帽和3′端poly(A)尾能保护mRNA免受核酸外切酶降解；3′非翻译区（3′ UTR）中的序列，如富含AU的元件（ARE），常招募促进降解的蛋白质；microRNA结合也会加速降解或抑制翻译。</p>
+<p>许多mRNA的降解近似遵循一级动力学。停止转录后：</p>
+$$N(t)=N_0e^{-kt},\qquad t_{1/2}=\frac{\ln 2}{k}$$
+<p>若转录速率恒定为 $\alpha$，当合成与降解达到平衡时，稳态mRNA数量为 $N_{ss}=\alpha/k$。</p>
+<h3 id="例题">例题</h3>
+<p>mRNA A和B的转录速率都是每小时100个分子，半衰期分别为2小时和8小时。求稳态数量，以及停止转录8小时后的剩余比例。</p>
+<p><strong>解：</strong> 由 $k=\ln 2/t_{1/2}$ 得 $k_A\approx0.347\ \text{h}^{-1}$，$k_B\approx0.0866\ \text{h}^{-1}$。</p>
+<li>稳态数量：$N_A=100/0.347\approx288$，$N_B=100/0.0866\approx1155$。</li>
+<li>8小时后：A经历4个半衰期，剩余 $(1/2)^4=6.25\%$；B经历1个半衰期，剩余 $50\%$。</li>
+<p>可见半衰期变为4倍，稳态数量也变为4倍。不稳定的mRNA虽然“积累”得少，但能在转录改变后迅速调整水平，适合需要快速开启和关闭的调控基因。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 研究者怀疑某肿瘤细胞中一个促生长基因的3′ UTR发生突变，丢失了ARE。用放线菌素D阻断转录3小时后，正常细胞中该mRNA剩余25%，肿瘤细胞中剩余50%。这能解释蛋白质过量吗？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>求半衰期：</strong> 正常细胞剩余25%，即经历了2个半衰期，$t_{1/2}=1.5$ 小时；肿瘤细胞经历了1个半衰期，$t_{1/2}=3$ 小时。</li>
+<li><strong>比较稳态水平：</strong> 若转录速率相同，半衰期加倍意味着稳态mRNA量加倍。</li>
+<li><strong>推断蛋白质：</strong> 若翻译效率和蛋白质降解速率不变，稳态蛋白质量也约为原来的2倍。</li>
+<li><strong>检验结论：</strong> 数据支持“mRNA更稳定导致蛋白质增多”，但不能证明原因就是ARE缺失。可将正常与突变的3′ UTR分别接到同一报告基因上，导入同种细胞，比较mRNA半衰期和蛋白质产量。</li>
+<p>解这类题时，要区分<strong>合成</strong>与<strong>降解</strong>：mRNA含量升高，不一定是因为转录增强。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

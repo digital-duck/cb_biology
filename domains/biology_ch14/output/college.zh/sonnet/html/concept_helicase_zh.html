@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Helicase | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="helicase">Helicase</h2>
+<p><strong>解旋酶</strong>（helicase）是一类马达蛋白：它利用 ATP 水解释放的能量沿核酸链定向移动，破坏碱基对之间的氢键，把双链分开。在 DNA 复制中，它位于<strong>复制叉</strong>最前端，为 DNA 聚合酶提供单链模板。</p>
+<p>理解解旋酶要抓住三点：</p>
+<li><strong>只拆氢键</strong>：磷酸二酯键保持完整。A–T 有 2 个氢键，G–C 有 3 个，加上碱基堆积作用的差异，富含 GC 的区域通常更难解开。</li>
+<li><strong>有方向性</strong>：大肠杆菌的 DnaB 沿后随链模板按 $5'\to3'$ 移动；真核生物的 CMG 复合体则沿前导链模板按 $3'\to5'$ 移动。</li>
+<li><strong>需要配合</strong>：单链结合蛋白（SSB）防止两条链重新配对；拓扑异构酶消除复制叉前方积累的超螺旋。</li>
+<h3 id="例题">例题</h3>
+<p>大肠杆菌基因组约为 $4.6\times10^{6}$ bp，从单一起点向两侧复制。设每个复制叉的速度为 1000 bp/s，解旋酶每水解 1 个 ATP 解开 2 bp（本题假设值）。求复制时间和解旋消耗的 ATP 数。</p>
+<p><strong>解：</strong> 两个复制叉同时工作，每个只需走完一半基因组：</p>
+$$t=\frac{4.6\times10^{6}/2}{1000}=2300\ \text{s}\approx38\ \text{min}$$
+<p>全部碱基对都要解开一次：</p>
+$$N_{\text{ATP}}=\frac{4.6\times10^{6}}{2}=2.3\times10^{6}$$
+<p>注意：复制叉数目影响时间，但不改变解旋所需的 ATP 总数。</p>
+<p>再进一步：B 型 DNA 每圈约 10.5 bp，所以每个复制叉前方每秒需要解开约 $1000/10.5\approx95$ 圈。这解释了为什么拓扑异构酶必不可少。</p>
+<h3 id="应用-诊断突变体">应用：诊断突变体</h3>
+<p><strong>问题：</strong> 某细菌的温度敏感突变株在 30 °C 下生长正常；升温到 42 °C 后，正在进行的 DNA 合成几乎立即停止。已知突变位于解旋酶或复制起始蛋白 DnaA，应如何判断？</p>
+<p><strong>分析：</strong> 关键是区分“延伸”和“起始”缺陷。</p>
+<li>解旋酶在整个延伸阶段都不可缺少。一旦失活，复制叉无法前进，DNA 合成会迅速停止。</li>
+<li>DnaA 只负责启动新一轮复制。它失活后，已经出发的复制叉仍能完成复制，因此 DNA 合成是逐渐减慢的。</li>
+<p><strong>结论：</strong> 突变最可能位于解旋酶基因。解这类题时，先问“该蛋白在哪个阶段起作用”，再推断失活后现象出现的快慢。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

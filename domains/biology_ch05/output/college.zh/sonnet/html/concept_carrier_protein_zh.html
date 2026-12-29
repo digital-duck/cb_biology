@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrier Protein | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carrier-protein">Carrier Protein</h2>
+<p><strong>载体蛋白</strong>（carrier protein）是一类跨膜蛋白。它与特定物质结合后发生<strong>构象变化</strong>，使结合位点从膜的一侧转向另一侧，从而把该物质运过质膜。它有三个重要特征：</p>
+<li><strong>特异性</strong>：结合位点通常只识别某一种或某一类结构相近的分子。</li>
+<li><strong>饱和性</strong>：载体数量和转换速度有限，因此运输速率存在上限。</li>
+<li><strong>可受抑制</strong>：结构类似物可以竞争结合位点。</li>
+<p>载体蛋白既可介导<strong>协助扩散</strong>（顺浓度梯度，不额外耗能），也可介导<strong>主动运输</strong>（逆梯度，需要能量）。例如，钠钾泵每水解 1 个 ATP，就将 3 个 $\text{Na}^+$ 运出细胞，将 2 个 $\text{K}^+$ 运入细胞。通道蛋白则不同：它提供亲水孔道，运输时不需要对每个离子或分子做一次结合和构象转换，通常快得多。</p>
+<h3 id="例题">例题</h3>
+<p>红细胞通过载体蛋白 GLUT1 摄取葡萄糖。初始运输速率 $J$ 可近似表示为</p>
+$$J=\frac{J_{\max}[S]}{K_m+[S]}$$
+<p>其中 $[S]$ 是膜外葡萄糖浓度，$K_m$ 是速率达到最大值一半时的浓度。设 $K_m = 1.5\ \text{mM}$，胞内葡萄糖浓度可忽略。求 $[S]$ 从 $5\ \text{mM}$ 升至 $10\ \text{mM}$ 时，速率如何变化。</p>
+<p><strong>解：</strong></p>
+$$\frac{J_5}{J_{\max}}=\frac{5}{1.5+5}\approx 0.77,\qquad \frac{J_{10}}{J_{\max}}=\frac{10}{1.5+10}\approx 0.87$$
+<p>浓度加倍，速率只提高约 13%，因为大部分载体已经处于工作状态。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断运输方式时，可以依次问两个问题：</p>
+<li><strong>是否逆浓度梯度（离子还要考虑膜电位）？</strong> 若是，则为主动运输。</li>
+<li><strong>若顺梯度，速率是否会饱和？</strong> 若随浓度近似线性增加，倾向于简单扩散；若趋于平台，说明依赖膜蛋白，再结合结构类似物竞争、构象变化等证据判断是否为载体。</li>
+<p><strong>练习情境：</strong> 某细胞摄取糖 X，胞内浓度始终低于胞外；提高胞外浓度，速率趋于平台；加入结构相似的糖 Y 后，X 的摄取变慢；耗尽 ATP 在短时间内对摄取几乎无影响。</p>
+<p><strong>分析：</strong> 顺梯度且不直接依赖 ATP，符合协助扩散；饱和与竞争抑制则支持“载体蛋白介导”。注意，仅凭“不受 ATP 耗尽影响”不能排除所有主动运输，因为有些载体利用离子梯度供能，而这种梯度可能在 ATP 耗尽后仍维持一段时间。本题中“胞内浓度始终较低”这一条件同样关键。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

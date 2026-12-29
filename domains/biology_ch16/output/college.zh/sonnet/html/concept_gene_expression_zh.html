@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Expression | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gene-expression">Gene Expression</h2>
+<p><strong>基因表达</strong>（gene expression）是细胞把基因中的遗传信息转变为功能产物的过程。对编码蛋白质的基因来说，它主要分两步：</p>
+<li><strong>转录</strong>：RNA聚合酶以DNA的一条链为模板合成RNA。在真核细胞中，前体mRNA还需加帽、加尾和剪接。</li>
+<li><strong>翻译</strong>：核糖体按mRNA上的密码子（每3个核苷酸一组）把氨基酸连接成多肽链。</li>
+<p>有些基因的终产物就是RNA（如tRNA和rRNA），并不翻译成蛋白质。</p>
+<p>细胞并非让所有基因一直工作，而是通过调节蛋白和小分子信号控制基因何时表达、表达多少。同一个人的肌细胞与神经细胞，DNA基本相同，功能却不同，主要原因就是表达的基因组合不同。</p>
+<h3 id="例题-从dna到多肽">例题：从DNA到多肽</h3>
+<p>某基因片段的模板链为 $3'\text{-TAC GGA CTT ACT-}5'$，求mRNA和多肽序列。</p>
+<li><strong>转录</strong>：按碱基互补配对（A→U，T→A，G→C，C→G），得到mRNA：$5'\text{-AUG CCU GAA UGA-}3'$。</li>
+<li><strong>翻译</strong>：查密码子表，AUG为甲硫氨酸（起始），CCU为脯氨酸，GAA为谷氨酸，UGA为终止密码子。</li>
+<li><strong>结果</strong>：甲硫氨酸—脯氨酸—谷氨酸。</li>
+<h3 id="解题应用-预测调控结果">解题应用：预测调控结果</h3>
+<p>大肠杆菌的<strong>乳糖操纵子</strong>编码利用乳糖所需的酶，受两个开关控制：</p>
+<li><strong>阻遏蛋白</strong>（由 <em>lacI</em> 基因编码）结合在操纵序列上，阻碍转录；乳糖的衍生物异乳糖与它结合后，它便脱离DNA。</li>
+<li><strong>激活蛋白CAP</strong>在葡萄糖缺乏时与cAMP结合，大大增强转录。</li>
+<p><strong>问题</strong>：某突变株的 <em>lacI</em> 基因失活。在以下两种无乳糖的环境中，操纵子的表达水平如何？(a) 无葡萄糖；(b) 有葡萄糖。</p>
+<p><strong>思路</strong>：分别判断两个开关的状态。</p>
+<li>阻遏蛋白失效，所以无论有没有乳糖，“刹车”都已解除。</li>
+<li>(a) 葡萄糖缺乏，cAMP水平高，CAP被激活，因此<strong>高水平表达</strong>。</li>
+<li>(b) 葡萄糖存在，cAMP水平低，CAP基本不起作用，因此只有<strong>低水平表达</strong>。</li>
+<p><strong>解题要点</strong>：遇到基因调控题，先找出每个调节因子是促进还是抑制转录，再判断信号分子或突变如何改变它的状态，最后综合得出表达水平。</p>
+<p><strong>自测</strong>：如果突变使阻遏蛋白无法结合异乳糖，但仍能结合操纵序列，那么加入乳糖后操纵子能否被充分诱导？（答案：不能，因为阻遏蛋白无法从操纵序列上脱离。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

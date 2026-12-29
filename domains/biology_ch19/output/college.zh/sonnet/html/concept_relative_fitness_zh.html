@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relative Fitness | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="relative-fitness">Relative Fitness</h2>
+<p><strong>相对适合度</strong>（relative fitness，记作 $w$）是指某一基因型或个体的繁殖成功程度与种群中其他个体相比的结果。<strong>绝对适合度</strong> $W$ 衡量的是一个个体平均留下多少能存活到繁殖年龄的后代。相对适合度则把它除以某个参照值，通常取适合度最高基因型的绝对适合度：</p>
+$$w_i=\frac{W_i}{W_{\max}}$$
+<p>因此最优基因型的 $w=1$，其余介于 0 和 1 之间。<strong>选择系数</strong> $s=1-w$ 表示某基因型相对于最优者的劣势。自然选择能否改变基因频率，取决于相对差异，而不是后代的绝对数量。</p>
+<h3 id="例题">例题</h3>
+<p>某甲虫种群中，三种基因型个体平均产生的可育后代数为：$AA$ 8 个，$Aa$ 6 个，$aa$ 2 个。求各自的 $w$ 和 $s$。</p>
+<p>以最高值 8 为参照：</p>
+<p>| 基因型 | $W$ | $w=W/8$ | $s=1-w$ | |---|---|---|---| | $AA$ | 8 | 1.00 | 0 | | $Aa$ | 6 | 0.75 | 0.25 | | $aa$ | 2 | 0.25 | 0.75 |</p>
+<p>注意：若环境改善，三者的后代数都翻倍（16、12、4），$w$ 值完全不变，选择的相对强度也不变。</p>
+<h3 id="解题应用-预测下一代的等位基因频率">解题应用：预测下一代的等位基因频率</h3>
+<p>接上题，设当前 $p(A)=0.5$，$q(a)=0.5$，随机交配，且 $W$ 的差异全部在繁殖前起作用（如存活率差异）。</p>
+<p><strong>第一步</strong>：写出选择前的基因型频率（哈迪–温伯格比例）：$p^2=0.25$，$2pq=0.50$，$q^2=0.25$。</p>
+<p><strong>第二步</strong>：计算种群平均适合度：</p>
+$$\bar{w}=0.25(1)+0.50(0.75)+0.25(0.25)=0.6875$$
+<p><strong>第三步</strong>：求选择后 $A$ 的频率。$AA$ 贡献的全是 $A$，$Aa$ 贡献一半：</p>
+$$p'=\frac{p^2w_{AA}+pq\,w_{Aa}}{\bar{w}}=\frac{0.25+0.1875}{0.6875}\approx 0.636$$
+<p>仅一代，$A$ 的频率就从 0.50 升至约 0.64。</p>
+<p><strong>解题提醒</strong>：</p>
+<li>“适合度高”不等于“强壮”或“长寿”。一只长寿但不育的个体，适合度为 0。</li>
+<li>$w$ 依赖于环境和参照群体。环境改变后（例如杀虫剂出现），原本的劣势基因型可能变为 $w=1$。</li>
+<p><strong>自测</strong>：若上述种群中 $aa$ 的后代数变为 8，而 $AA$ 和 $Aa$ 不变，哪个基因型的 $w=1$？$A$ 的频率会怎样变化？（提示：$AA$ 与 $aa$ 均为 $w=1$，杂合子处于劣势；当 $p=0.5$ 时两个等位基因受到对称的选择，$p$ 保持不变。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

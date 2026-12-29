@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuron Structure | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="neuron-structure-神经元结构">Neuron Structure（神经元结构）</h2>
+<p><strong>定义</strong></p>
+<p>神经元是神经系统中专门接收、整合和传递信号的细胞。典型的多极神经元包括以下五个部分，信号通常沿固定方向依次经过它们：</p>
+<li><strong>树突（dendrite）</strong>：分支状突起，是接收其他神经元信号的主要部位。信号在此引起局部的<strong>分级电位</strong>，幅度随传播距离而衰减。</li>
+<li><strong>胞体（soma）</strong>：含细胞核和多数细胞器，负责合成蛋白质，并汇集来自树突的电位。</li>
+<li><strong>轴丘（axon hillock）</strong>：胞体与轴突的连接处。它和紧邻的轴突起始段是决定是否产生<strong>动作电位</strong>的关键区域，电压门控 Na⁺ 通道在起始段密度很高。</li>
+<li><strong>轴突（axon）</strong>：传导动作电位的长纤维。许多轴突外包<strong>髓鞘</strong>，动作电位在郎飞结之间“跳跃”传导，速度更快。</li>
+<li><strong>轴突末梢（axon terminal）</strong>：动作电位到达后，Ca²⁺ 内流，触发神经递质释放到突触间隙。</li>
+<pre class="mermaid">flowchart LR
+    A["树突：接收信号"] --> B["胞体：汇集电位"]
+    B --> C["轴丘与起始段：判断是否达到阈值"]
+    C --> D["轴突：传导动作电位"]
+    D --> E["轴突末梢：释放神经递质"]
+    E --> F["下一个细胞"]</pre>
+<p><em>图：信号在典型神经元中的传递方向。</em></p>
+<p><strong>例题</strong></p>
+<p>某神经元静息电位为 $-70\ \text{mV}$，阈值为 $-55\ \text{mV}$。三个兴奋性输入同时到达，在轴丘处分别引起 $+6$、$+7$、$+8\ \text{mV}$ 的变化；一个抑制性输入引起 $-4\ \text{mV}$ 的变化。它会发放动作电位吗？（按简单线性叠加近似。）</p>
+<p><strong>解</strong>：</p>
+$$V = -70 + 6 + 7 + 8 - 4 = -53\ \text{mV}$$
+<p>$-53\ \text{mV}$ 高于阈值 $-55\ \text{mV}$，因此会发放。若缺少 $+8\ \text{mV}$ 的输入，则 $V=-61\ \text{mV}$，不会发放。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境</strong>：某药物阻断了轴突末梢的电压门控 Ca²⁺ 通道。动作电位能否产生？下游细胞会怎样？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>定位受影响的结构</strong>：只有末梢的 Ca²⁺ 通道被阻断。</li>
+<li><strong>判断上游功能</strong>：树突接收、轴丘整合和轴突传导不直接依赖这些通道，所以动作电位仍能产生并到达末梢。</li>
+<li><strong>推断下游后果</strong>：Ca²⁺ 内流受阻，神经递质释放减少或停止，下游细胞接收到的信号随之减弱或消失。</li>
+<p><strong>自测</strong>：若脱髓鞘疾病损伤了轴突的髓鞘，会出现什么现象？（提示：离子电流会从裸露的膜漏出，传导减慢甚至中断；树突接收信号的能力并不因此直接改变。）</p>
+<p>解这类题的通用方法是：先确定<strong>哪个结构</strong>受损，再确定它承担<strong>哪一步功能</strong>，最后沿信号方向推断后果。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

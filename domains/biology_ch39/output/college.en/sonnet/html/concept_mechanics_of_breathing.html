@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mechanics Of Breathing | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mechanics-of-breathing">Mechanics Of Breathing</h2>
+<p><strong>Mechanics of breathing</strong> (pulmonary ventilation) is the way muscles change the volume of the thoracic cavity, creating pressure differences that move air into and out of the lungs. The governing principle is <strong>Boyle's Law</strong>: for a fixed amount of gas at constant temperature,</p>
+$$P_1V_1 = P_2V_2$$
+<p>Increasing volume lowers pressure, and air flows from higher to lower pressure.</p>
+<p>The lungs have no skeletal muscle to inflate themselves. A thin film of pleural fluid couples them to the chest wall, and the negative pressure in this pleural space (relative to the atmosphere) keeps them from collapsing.</p>
+<li><strong>Quiet inhalation (active):</strong> The diaphragm contracts and flattens, while the external intercostals lift the ribs up and out. Thoracic volume rises, alveolar pressure drops slightly below atmospheric, and air flows in.</li>
+<li><strong>Quiet exhalation (passive):</strong> These muscles relax, and elastic recoil of the lungs, aided by surface tension in the alveoli, reduces volume. Alveolar pressure rises above atmospheric, and air flows out.</li>
+<li><strong>Forced breathing:</strong> Accessory neck muscles enhance inhalation. Internal intercostals and abdominal muscles actively drive exhalation.</li>
+<pre class="mermaid">flowchart LR
+    A[Inspiratory muscles contract] --> B[Thoracic volume rises]
+    B --> C[Alveolar pressure falls]
+    C --> D[Air flows in]
+    D --> E[Muscles relax and lungs recoil]
+    E --> F[Thoracic volume falls]
+    F --> G[Alveolar pressure rises]
+    G --> H[Air flows out]</pre>
+<p><em>The sequence of muscle action, volume change, pressure change, and airflow in one quiet breath.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>At the end of a quiet exhalation, a person's lungs hold $2400\ \text{mL}$ of gas at $760\ \text{mmHg}$. Suppose the chest expands by $5\ \text{mL}$ before any air enters. What is the new alveolar pressure?</p>
+$$P_2 = \frac{P_1V_1}{V_2} = \frac{(760)(2400)}{2405} \approx 758.4\ \text{mmHg}$$
+<p>Alveolar pressure is now about $1.6\ \text{mmHg}$ below atmospheric. This small gradient is enough to start airflow. As air enters, the number of gas molecules increases (so Boyle's Law no longer applies to the whole process), and pressure returns to $760\ \text{mmHg}$ at the end of inhalation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A stab wound opens the right side of the chest wall. The diaphragm still contracts normally. Why does the right lung fail to inflate?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Air enters the pleural space through the wound (<strong>pneumothorax</strong>).</li>
+<li>Pleural pressure rises to atmospheric, eliminating the pressure difference that held the lung open.</li>
+<li>The lung's elastic recoil, now unopposed, collapses it.</li>
+<li>When the chest expands, air can move through the wound into the pleural space instead of expanding the lung.</li>
+<p><strong>Conclusion:</strong> Muscle contraction alone is not enough; the lung must remain mechanically coupled to the chest wall. Treatment seals the opening and removes pleural air, restoring negative pressure.</p>
+<p><strong>Try it:</strong> Pulmonary fibrosis stiffens lung tissue. Predict how this affects the muscular effort needed to inhale the same volume. (<em>Hint:</em> compliance is $C = \Delta V / \Delta P$.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

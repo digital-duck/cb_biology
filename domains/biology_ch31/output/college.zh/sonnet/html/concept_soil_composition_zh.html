@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soil Composition | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="土壤组成">土壤组成</h2>
+<p><strong>土壤组成</strong>是指土壤中矿物质、有机质、水和空气四类成分及其比例。适宜植物生长的壤质表土，按体积计大致为矿物质45%、有机质5%、水25%、空气25%。</p>
+<li><strong>矿物质</strong>：来自岩石风化，按粒径从大到小分为砂粒、粉粒和黏粒，三者比例决定土壤质地。</li>
+<li><strong>有机质</strong>：包括动植物残体、腐殖质等，能提供养分、保持水分、稳定团粒结构。</li>
+<li><strong>水和空气</strong>：共同占据孔隙，此消彼长。水溶解并运输养分，空气为根和微生物提供氧气。</li>
+<h3 id="例题-由土样求各组分比例">例题：由土样求各组分比例</h3>
+<p>取原状土样 $100\ \text{cm}^3$，湿重 $158\ \text{g}$，经 $105^\circ\text{C}$ 烘干后为 $133\ \text{g}$。有机质占干重的5%，矿物质和有机质的颗粒密度分别取 $2.65$ 和 $1.30\ \text{g/cm}^3$。</p>
+<li><strong>水</strong>：$158-133=25\ \text{g}$，即 $25\ \text{cm}^3$。</li>
+<li><strong>有机质</strong>：$133\times 5\%=6.65\ \text{g}$，体积 $6.65/1.30\approx 5.1\ \text{cm}^3$。</li>
+<li><strong>矿物质</strong>：$(133-6.65)/2.65\approx 47.7\ \text{cm}^3$。</li>
+<li><strong>空气</strong>：$100-25-5.1-47.7=22.2\ \text{cm}^3$。</li>
+<p>因总体积为 $100\ \text{cm}^3$，以上数值即为体积百分数，接近理想比例。</p>
+<h3 id="应用-诊断土壤压实">应用：诊断土壤压实</h3>
+<p>某农田经重型机械反复碾压后，作物叶片发黄、根系很浅。测得容重（单位体积原状土的干重）$\rho_b=1.65\ \text{g/cm}^3$，体积含水量为30%。问题出在哪里？</p>
+<p>总孔隙度为：</p>
+$$
+f=1-\frac{\rho_b}{\rho_p}=1-\frac{1.65}{2.65}\approx 37.7\%
+$$
+<p>其中 $\rho_p$ 为土粒密度。充气孔隙度为 $37.7\%-30\%=7.7\%$，低于常用的经验临界值10%，说明根系很可能缺氧。若容重为 $1.33\ \text{g/cm}^3$，同样含水量下充气孔隙度约为19.8%。</p>
+<p><strong>对策</strong>：此时继续灌溉只会进一步排挤空气。应改善排水，避免在土壤潮湿时进行机械作业，必要时深松，并长期增施有机肥、种植覆盖作物以恢复团粒结构。</p>
+<p><strong>自测</strong>：若该田块排水后含水量降至22%，容重不变，充气孔隙度是多少？（答：$15.7\%$，通气已明显改善，但压实问题仍然存在。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

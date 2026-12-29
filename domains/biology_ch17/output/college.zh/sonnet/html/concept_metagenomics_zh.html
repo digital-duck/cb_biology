@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metagenomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="metagenomics">Metagenomics</h2>
+<p><strong>宏基因组学</strong>（metagenomics）研究某一生态位（如土壤、海水或人体肠道）中共同生长、相互作用的多个物种的全部基因组。它直接从环境样本中提取 DNA，无需先分离培养。这一点很关键，因为许多微生物在常规实验室条件下难以培养。</p>
+<p>常用的研究策略有两种：</p>
+<li><strong>16S rRNA 基因扩增子测序</strong>：只扩增细菌和古菌共有的一个标记基因，主要回答“有哪些类群”。它成本较低，但通常不能直接测定群落的功能基因。</li>
+<li><strong>鸟枪法宏基因组测序</strong>：随机测序样本中的全部 DNA 片段，既能分析“有谁”，也能分析“它们具备哪些功能潜力”。</li>
+<p>鸟枪法的基本流程是：采样 → 提取 DNA → 打断并测序 → 质量控制 → 序列拼接或比对数据库 → 物种与功能注释。</p>
+<h3 id="例题-读段多-细胞就多吗">例题：读段多，细胞就多吗？</h3>
+<p>某样本只含细菌 A 和 B。A 的基因组为 6 Mb，获得 600,000 条读段；B 的基因组为 2 Mb，获得 400,000 条读段。假设两者的 DNA 提取和测序效率相同，每个细胞含一份基因组，且所有读段都能正确归类。求两者的细胞比例。</p>
+<p><strong>分析：</strong> 基因组越大，每个细胞贡献的读段越多，因此要先用读段数除以基因组大小：</p>
+$$
+A:\ \frac{600{,}000}{6}=100{,}000,\qquad B:\ \frac{400{,}000}{2}=200{,}000
+$$
+<p>所以细胞数之比为 $A:B=1:2$，即 A 约占 $33\%$，B 约占 $67\%$。虽然 A 的读段占 $60\%$，数量更多的却是 B。</p>
+<h3 id="解题应用-污染土壤能否自我修复">解题应用：污染土壤能否自我修复？</h3>
+<p><strong>问题：</strong> 研究者想知道某块受石油污染的土壤是否具有降解烃类的能力，应如何设计研究？</p>
+<p><strong>思路：</strong></p>
+<li><strong>选方法：</strong> 问题涉及功能，应选鸟枪法，检索与烃降解有关的基因，例如编码烷烃单加氧酶的 <em>alkB</em>。</li>
+<li><strong>设对照：</strong> 同时采集性质相近的未污染土壤，并设置生物学重复，比较相关基因的丰度。</li>
+<li><strong>谨慎下结论：</strong> 检测到 <em>alkB</em> 只说明群落有降解某些烷烃的<em>潜力</em>，不能证明该基因正在表达，更不能证明污染物正在减少。</li>
+<li><strong>补充证据：</strong> 用宏转录组学检测基因表达，并随时间测定烃浓度；同时设置灭菌对照，以区分生物降解与挥发等非生物损失。</li>
+<p><strong>自测：</strong> 若污染土壤中 <em>alkB</em> 的相对丰度升高，能否断定携带它的细胞绝对数量增加了？</p>
+<p><strong>答案：</strong> 不能。相对丰度是比例，其他基因减少也会使它升高。还需结合定量 PCR 或总细胞计数等绝对定量数据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

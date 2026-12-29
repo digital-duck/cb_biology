@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photosynthesis Respiration Energy Cycle | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="photosynthesis-respiration-energy-cycle">Photosynthesis Respiration Energy Cycle</h2>
+<p><strong>定义</strong>：光合作用与细胞呼吸构成一个互补的能量循环。光合作用在叶绿体中利用光能，把 $CO_2$ 和 $H_2O$ 合成糖类并释放 $O_2$；细胞呼吸（有氧呼吸始于细胞质基质，主要在线粒体中完成）氧化糖类，把其中的化学能部分转移到 ATP 中。两者的总反应式互为逆向：</p>
+$$6CO_2 + 6H_2O \xrightarrow{\text{光能}} C_6H_{12}O_6 + 6O_2$$
+$$C_6H_{12}O_6 + 6O_2 \rightarrow 6CO_2 + 6H_2O + \text{能量（ATP 与热）}$$
+<p>需要注意，二者的酶和反应途径完全不同，并非简单的倒转。另外，<strong>物质可以循环，能量却单向流动</strong>：能量以光的形式进入生态系统，最终以热的形式散失。</p>
+<pre class="mermaid">flowchart LR
+    S["太阳光能"] --> P["光合作用（叶绿体）"]
+    P -->|"葡萄糖和氧气"| R["细胞呼吸（线粒体）"]
+    R -->|"二氧化碳和水"| P
+    R --> A["ATP（生命活动）"]
+    R --> H["热能散失"]</pre>
+<p><em>图示：碳和氧在两个过程之间循环，能量则单向流动。</em></p>
+<p><strong>例题</strong>：某植物在光照下，每小时从外界净吸收 $CO_2$ 12 mmol；在黑暗中，每小时释放 $CO_2$ 3 mmol。假设呼吸速率在光下与黑暗中相同，求光下每小时实际合成多少葡萄糖。</p>
+<li>净吸收量是光合消耗量减去呼吸产生量。</li>
+<li>总光合 $CO_2$ 固定量 $= 12 + 3 = 15$ mmol。</li>
+<li>由化学计量比 $6CO_2 : 1C_6H_{12}O_6$，合成葡萄糖 $15 \div 6 = 2.5$ mmol。</li>
+<p><strong>解题应用</strong>：若该植物每天光照 10 小时、黑暗 14 小时，温度恒定，它能否积累有机物？</p>
+<li>光照期间净吸收 $CO_2$：$12 \times 10 = 120$ mmol</li>
+<li>黑暗期间释放 $CO_2$：$3 \times 14 = 42$ mmol</li>
+<li>全天净固定：$120 - 42 = 78$ mmol，相当于 $13$ mmol 葡萄糖，约 $2.34$ g（摩尔质量 $180$ g/mol）。</li>
+<p>结果为正，说明植物可以积累有机物用于生长。</p>
+<p><strong>解这类题的关键</strong>：先分清“净光合”“总光合”和“呼吸”，即</p>
+$$\text{总光合速率} = \text{净光合速率} + \text{呼吸速率}$$
+<p>再注意时间段：呼吸全天进行，光合作用只在有光时进行。</p>
+<p><strong>思考题</strong>：保持其他条件不变，光照至少要多少小时，植物才不会消耗储备？设光照时间为 $t$，令 $12t = 3(24 - t)$，解得 $t = 4.8$ 小时。光照超过此值，植物才有净积累。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Domain Classification | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="domain-classification">Domain Classification</h2>
+<p><strong>Domain classification</strong> is the sorting of all cellular life into three domains, the broadest standard taxonomic rank: <strong>Bacteria</strong>, <strong>Archaea</strong>, and <strong>Eukarya</strong>. It rests on cell features and on ancestry, inferred largely from ribosomal RNA (rRNA) gene sequences. Carl Woese and colleagues showed that archaea, although they look like bacteria under a microscope, are a distinct lineage.</p>
+<p>Bacteria and Archaea both lack a nucleus, while Eukarya have one. However, lacking a nucleus does not make two organisms close relatives. Archaea share many features of DNA copying and gene expression with Eukarya.</p>
+<p>| Feature | Bacteria | Archaea | Eukarya | |---|---|---|---| | Nucleus | No | No | Yes | | Peptidoglycan in cell wall | Typically present | Absent | Absent | | Membrane lipids | Ester-linked, unbranched chains | Ether-linked, branched chains | Ester-linked, unbranched chains |</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A single-celled organism from a hot spring has no nucleus. Its cell wall lacks peptidoglycan, and its membrane lipids contain ether linkages. Which domain does it belong to?</p>
+<li><strong>No nucleus</strong> rules out Eukarya (for a normal, living cell of this kind).</li>
+<li><strong>No peptidoglycan</strong> suggests Archaea, but is not decisive, since a few bacteria also lack it.</li>
+<li><strong>Ether-linked lipids</strong> strongly support Archaea, especially if the chains are branched.</li>
+<p>The organism is an archaeon. Notice that the hot spring itself is not diagnostic: some bacteria thrive in extreme heat, and many archaea live in ordinary soils, oceans, and the human gut.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A researcher isolates two single-celled organisms. Organism X has a nucleus and a chitin cell wall. Organism Y has no nucleus, and its growth stops when treated with penicillin, which blocks peptidoglycan synthesis.</p>
+<p><strong>Classify each.</strong> X has a nucleus, so it belongs to Eukarya (a yeast fits this description). Y is sensitive to a drug targeting peptidoglycan, so it belongs to Bacteria.</p>
+<p><strong>Test the reasoning.</strong> Could you conclude that a penicillin-<em>resistant</em> cell without a nucleus is an archaeon? No. Many bacteria resist penicillin, for example by producing enzymes that destroy it. You would need further evidence, such as membrane lipid structure or, most reliably, rRNA gene sequences.</p>
+<p>The general strategy is to check for a nucleus first, then separate Bacteria from Archaea using molecular traits. Appearance and habitat alone can mislead.</p>
+<pre class="mermaid">graph TD
+    A[Shared ancestor of all cellular life] --> B[Bacteria]
+    A --> C[Shared ancestor of Archaea and Eukarya]
+    C --> D[Archaea]
+    C --> E[Eukarya]</pre>
+<p><em>A simplified three-domain tree: Archaea and Eukarya share a more recent common ancestor with each other than with Bacteria. Many recent genomic studies suggest that Eukarya arose from within the Archaea.</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

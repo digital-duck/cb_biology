@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proteome | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="proteome">Proteome</h2>
+<p><strong>蛋白质组</strong>（proteome）是指某一类型的细胞在特定时间和条件下所产生的全部蛋白质，包括它们的种类、数量和修饰状态。<strong>基因组</strong>在同一个体的绝大多数体细胞中基本相同且相对稳定，蛋白质组却随细胞类型、发育阶段和环境信号而变化。肝细胞与肌细胞的差异，主要来自它们表达了不同的蛋白质组合，以及各种蛋白质的含量不同。</p>
+<p>蛋白质的种类可以远多于基因数，主要原因有两个：<strong>可变剪接</strong>使一个基因产生多种mRNA；<strong>翻译后修饰</strong>（如磷酸化、糖基化）使同一条多肽链呈现不同形式。</p>
+<h3 id="例题">例题</h3>
+<p>某基因含有3个可独立保留或跳过的外显子，其编码的蛋白质另有2个可独立磷酸化的位点。该基因最多能产生多少种蛋白质形式？</p>
+<p><strong>解：</strong> 每个可选外显子有2种可能，因此剪接异构体有 $2^3 = 8$ 种。假设每种异构体都保留这2个位点，则每种异构体有 $2^2 = 4$ 种磷酸化状态。总数为</p>
+$$8 \times 4 = 32$$
+<p>可见，一个基因最多可对应32种蛋白质形式。这是理论上限，细胞实际产生的种类通常需要实验测定。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 细胞甲和细胞乙中，蛋白X的mRNA含量相同，翻译速率也相同，但该蛋白在甲中的半衰期为2小时，在乙中为20小时。稳态时哪种细胞含有更多蛋白X？</p>
+<p><strong>分析：</strong> 蛋白质含量取决于合成与降解的平衡。设mRNA含量为 $m$，翻译速率常数为 $k_s$，降解速率常数为 $k_d$，蛋白质含量为 $P$。稳态时合成速率等于降解速率：</p>
+$$k_s m = k_d P$$
+<p>又因 $k_d = \ln 2 / t_{1/2}$，所以</p>
+$$P = \frac{k_s m \, t_{1/2}}{\ln 2}$$
+<p>当 $k_s$ 和 $m$ 相同时，$P$ 与半衰期成正比（此处忽略细胞分裂造成的稀释）：</p>
+$$\frac{P_乙}{P_甲} = \frac{20}{2} = 10$$
+<p><strong>结论：</strong> 细胞乙中的蛋白X是甲的10倍。因此，仅测定mRNA（<strong>转录组</strong>）不能可靠推断蛋白质组。要比较两种细胞的实际蛋白质水平，应直接检测蛋白质，例如用<strong>质谱法</strong>进行大规模鉴定和定量。解题时遇到“基因相同、表现不同”的情况，可依次检查转录、剪接、翻译、修饰和降解这几个环节。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

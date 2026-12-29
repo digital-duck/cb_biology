@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temporal Isolation | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="temporal-isolation-时间隔离">Temporal Isolation（时间隔离）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>时间隔离</strong>是一种<strong>合子前隔离屏障</strong>：两个亲缘关系较近的物种，因为繁殖时间不同而无法交配或完成受精。这种时间差异可以出现在不同尺度上：</p>
+<li><strong>一天之内</strong>：一种在清晨释放配子，另一种在傍晚释放；</li>
+<li><strong>一年之内</strong>：一种在春季繁殖，另一种在秋季繁殖；</li>
+<li><strong>多年之间</strong>：例如北美周期蝉，有的每13年、有的每17年集中羽化一次。</li>
+<p>关键在于：即使两个物种生活在同一地区，甚至人工授精能产生后代，只要自然状态下繁殖时间不重叠，基因流就会受阻。</p>
+<h3 id="例题">例题</h3>
+<p><strong>情境</strong>：美国西部的两种斑臭鼬分布区有重叠。西部斑臭鼬（<em>Spilogale gracilis</em>）在夏末至秋季交配，东部斑臭鼬（<em>Spilogale putorius</em>）在冬末交配。它们属于哪种隔离？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>能否相遇？</strong> 分布区有重叠，因此不能仅用地理隔离或生境隔离来解释重叠区内的情况。</li>
+<li><strong>屏障发生在受精之前还是之后？</strong> 交配季节错开，受精根本不会发生，属于合子前屏障。</li>
+<li><strong>造成阻隔的直接原因是什么？</strong> 是繁殖时间，而不是求偶行为或生殖器结构。</li>
+<p><strong>结论</strong>：时间隔离。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：研究者在同一片珊瑚礁记录到三种珊瑚的排卵时间（假设数据）：</p>
+<p>| 物种 | 排卵月份 | 排卵时刻 | 配子存活时间 | |---|---|---|---| | 甲 | 10月 | 20:00 | 约2小时 | | 乙 | 10月 | 23:30 | 约2小时 | | 丙 | 10月 | 20:30 | 约2小时 |</p>
+<p>哪些物种之间存在时间隔离？</p>
+<p><strong>思路</strong>：不能只看月份，还要比较<strong>配子有活性的时间窗口</strong>是否重叠。</p>
+<li>甲：20:00–22:00</li>
+<li>乙：23:30–次日01:30</li>
+<li>丙：20:30–22:30</li>
+<p>甲与乙、丙与乙的窗口均不重叠，存在时间隔离。甲与丙在20:30–22:00重叠，时间隔离不足以阻止它们杂交。若二者仍无杂种，应检验其他屏障，例如<strong>配子隔离</strong>（精子与卵子无法识别结合）。</p>
+<p><strong>解题要诀</strong>：先确认时间窗口是否重叠，再判断时间差异是<strong>完全</strong>阻隔还是仅<strong>部分</strong>降低杂交机会。部分重叠时仍可能有少量基因流。</p>
+<p><strong>自测</strong>：两种植物花期分别为3–5月和5–7月。若气候变暖使前者花期推迟、后者提前，时间隔离会怎样变化？（提示：重叠期延长，屏障减弱，杂交机会可能增加。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forked Line And Probability Methods | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="forked-line-and-probability-methods">Forked Line And Probability Methods</h2>
+<p><strong>分支法</strong>（forked line method）与<strong>概率法</strong>是预测多基因杂交后代比例的两种工具。它们的依据相同：若各基因独立分配（如位于不同对的染色体上），就可以把多基因杂交拆成若干个单基因杂交分别分析，再将结果组合。</p>
+<li><strong>乘法法则</strong>：独立事件同时发生的概率等于各概率之积（“A 且 B”）。</li>
+<li><strong>加法法则</strong>：互斥事件中任一发生的概率等于各概率之和（“甲或乙”）。</li>
+<p>分支法把所有组合逐级画成树状分支；概率法则只计算题目所问的组合。三对杂合基因的亲本各产生 $2^3=8$ 种配子，庞纳特方格需要 64 格，用这两种方法则简便得多。</p>
+<h3 id="例题-分支法">例题：分支法</h3>
+<p>求 $AaBb \times Aabb$ 的后代表型比例（均为完全显性）。</p>
+<p>先拆分：$Aa \times Aa$ 得 $\frac34$ A\_、$\frac14$ aa；$Bb \times bb$ 得 $\frac12$ B\_、$\frac12$ bb。再逐级分支，沿每条路径相乘：</p>
+<li>$\frac34$ A\_</li>
+<p>  - $\frac12$ B\_ → A\_B\_：$\frac38$   - $\frac12$ bb → A\_bb：$\frac38$</p>
+<li>$\frac14$ aa</li>
+<p>  - $\frac12$ B\_ → aaB\_：$\frac18$   - $\frac12$ bb → aabb：$\frac18$</p>
+<p>表型比为 $3:3:1:1$。四项之和为 1，可用来检验计算。</p>
+<h3 id="解题应用-概率法">解题应用：概率法</h3>
+<p>对于杂交 $AaBbCc \times AabbCc$，先列出各基因出现显性表型的概率：A 为 $\frac34$，B 为 $\frac12$，C 为 $\frac34$。</p>
+<p><strong>问题 1：后代基因型为 $AaBbCc$ 的概率？</strong></p>
+$$P=\frac12\times\frac12\times\frac12=\frac18$$
+<p><strong>问题 2：恰好表现两种显性性状的概率？</strong></p>
+<p>列出三种互斥情况，先乘后加：</p>
+$$P=\underbrace{\tfrac34\cdot\tfrac12\cdot\tfrac14}_{A\_B\_cc}+\underbrace{\tfrac34\cdot\tfrac12\cdot\tfrac34}_{A\_bbC\_}+\underbrace{\tfrac14\cdot\tfrac12\cdot\tfrac34}_{aaB\_C\_}=\frac{15}{32}$$
+<p><strong>问题 3：至少表现一种隐性性状的概率？</strong></p>
+<p>遇到“至少”，优先考虑补事件，即用 1 减去“三种性状全为显性”的概率：</p>
+$$P=1-\frac34\cdot\frac12\cdot\frac34=\frac{23}{32}$$
+<p><strong>解题要点</strong>：需要完整的比例分布时用分支法，只问特定结果时用概率法。动笔前应确认基因能独立分配；对于紧密连锁的基因，不能直接套用乘法法则。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

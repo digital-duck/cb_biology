@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capillary Exchange | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="capillary-exchange">Capillary Exchange</h2>
+<p><strong>毛细血管交换</strong>（capillary exchange）指血液与组织间液之间，跨毛细血管壁交换气体、营养物质、代谢废物和液体的过程。毛细血管壁仅由一层内皮细胞构成，血流缓慢、总表面积大，因而利于交换。</p>
+<p>主要机制有三种：</p>
+<li><strong>扩散</strong>：最重要的方式。O₂ 和 CO₂ 直接穿过细胞膜；葡萄糖等水溶性小分子经细胞间隙或转运蛋白通过。</li>
+<li><strong>跨细胞转运</strong>（胞吞转运）：部分大分子由囊泡运送。</li>
+<li><strong>整体流动</strong>（bulk flow）：液体连同溶质因压力差而滤出或回收。</li>
+<p>整体流动的方向由 Starling 力决定：</p>
+$$\text{NFP} = (P_c - P_i) - (\pi_c - \pi_i)$$
+<p>其中 $P_c$、$P_i$ 为毛细血管和组织间液的静水压，$\pi_c$、$\pi_i$ 为两者的胶体渗透压。NFP（净滤过压）为正表示滤出，为负表示重吸收。</p>
+<p>经典模型认为动脉端滤出、静脉端重吸收。现代研究（考虑内皮糖萼的作用）表明，多数组织的毛细血管全程以净滤过为主。多余液体和漏出的蛋白质由<strong>淋巴系统</strong>收集，送回静脉。</p>
+<h3 id="例题">例题</h3>
+<p>某毛细血管动脉端 $P_c=35$、$P_i=0$、$\pi_c=25$、$\pi_i=3$（单位均为 mmHg）。求 NFP 并判断液体流向。</p>
+<p><strong>解：</strong></p>
+$$\text{NFP}=(35-0)-(25-3)=+13\ \text{mmHg}$$
+<p>结果为正，液体由血浆滤出到组织间隙。若静脉端 $P_c$ 降至 $17$，其他值不变，则 $\text{NFP}=17-22=-5\ \text{mmHg}$，按经典模型此处发生重吸收。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一名患者因严重肝病导致血浆白蛋白减少，$\pi_c$ 由 $25$ 降至 $15$ mmHg。沿用上述动脉端其他数据，会发生什么？</p>
+<p><strong>分析步骤：</strong></p>
+<li>找出改变的量：白蛋白是血浆胶体渗透压的主要来源，故 $\pi_c$ 下降。</li>
+<li>代入计算：$\text{NFP}=(35-0)-(15-3)=+23\ \text{mmHg}$。</li>
+<li>推断后果：滤过压比原来增加 $10$ mmHg，滤出增多。当滤出量超过淋巴回流能力时，组织间隙积液，出现<strong>水肿</strong>。</li>
+<p><strong>迁移练习：</strong> 判断下列情况为何也会引起水肿：①心力衰竭使静脉压升高（$P_c$ 上升）；②炎症使血管通透性增大（蛋白漏出，$\pi_i$ 上升）；③淋巴管阻塞（回流减少）。解题时先确定哪个变量改变，再判断滤出与回流是否失衡。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

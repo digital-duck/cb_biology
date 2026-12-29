@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaf Venation | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="leaf-venation">Leaf Venation</h2>
+<p><strong>Leaf venation</strong> is the arrangement of veins in a leaf blade. Each vein is a vascular bundle containing <strong>xylem</strong>, which delivers water and minerals, and <strong>phloem</strong>, which exports sugars. Veins also help support the blade. Three patterns are especially useful to recognize:</p>
+<li><strong>Parallel:</strong> major veins run side by side, typically from base to tip, joined by tiny cross-veins. It is typical of monocots (grasses, lilies).</li>
+<li><strong>Reticulate (netted):</strong> veins branch repeatedly into a mesh. It is typical of dicots, most of which are now classified as eudicots. It may be <em>pinnate</em> (one midrib with side branches) or <em>palmate</em> (several main veins from one point).</li>
+<li><strong>Dichotomous:</strong> veins repeatedly fork into two, with little or no rejoining. <em>Ginkgo biloba</em> is the classic example.</li>
+<p>A netted pattern provides alternative routes around damage. In an open dichotomous system, cutting a vein can deprive the tissue beyond it of much of its supply.</p>
+<pre class="mermaid">flowchart TD
+    A{"Do the veins form a dense, branching net?"}
+    A -->|Yes| B["Reticulate: likely dicot"]
+    A -->|No| C{"Do veins repeatedly fork in two?"}
+    C -->|Yes| D["Dichotomous: e.g., Ginkgo"]
+    C -->|No| E{"Do main veins run side by side?"}
+    E -->|Yes| F["Parallel: likely monocot"]
+    E -->|No| G["Examine other traits"]</pre>
+<p><em>A decision key for classifying a leaf by its venation.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A leaf is long and narrow. About a dozen veins of similar size run from base to tip without forming an obvious net. Classify the plant and predict two other traits.</p>
+<p><strong>Solution:</strong></p>
+<li>The side-by-side veins indicate parallel venation.</li>
+<li>This suggests a monocot.</li>
+<li>Likely traits include one cotyledon, flower parts in multiples of three, scattered vascular bundles in the stem, and a fibrous root system.</li>
+<p>Note that leaf shape alone is not diagnostic; the vein pattern is the stronger clue. Even so, confirm the identification with other traits, since exceptions occur.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> An insect chews a small notch that severs one side vein in an oak leaf and one vein near the base of a <em>Ginkgo</em> leaf. Which tissue is more likely to dry out?</p>
+<p><strong>Reasoning:</strong> Trace the path water can take. The oak's reticulate network lets water detour through neighboring veins, although flow may be reduced. The <em>Ginkgo</em> vein feeds a fan of forks beyond the cut, and these have few connections to neighboring veins. Water must move more through living tissue, which resists flow far more than xylem does. The <em>Ginkgo</em> tissue beyond the notch is therefore more vulnerable.</p>
+<p><strong>Try it:</strong> A fossil leaf shows a central midrib, side veins, and a fine mesh between them. What venation is this? <em>(Answer: pinnate reticulate, suggesting a eudicot or similar net-veined plant. Venation alone cannot settle the classification, because some ferns, gymnosperms, and monocots also have netted veins.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

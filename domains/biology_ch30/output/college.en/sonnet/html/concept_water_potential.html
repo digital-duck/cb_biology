@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Potential | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="water-potential">Water Potential</h2>
+<p><strong>Water potential</strong> ($\Psi$) is the potential energy of water per unit volume, relative to pure water at atmospheric pressure and a reference height, where $\Psi = 0$. It is usually measured in megapascals (MPa). Water moves spontaneously from <strong>higher to lower</strong> water potential, meaning toward the more negative value.</p>
+<p>Four components contribute:</p>
+$$\Psi = \Psi_s + \Psi_p + \Psi_g + \Psi_m$$
+<li><strong>Solute potential</strong> ($\Psi_s$): dissolved particles lower $\Psi$. It is estimated by $\Psi_s = -iCRT$, where $i$ is the number of particles per formula unit, $C$ is molarity, $R = 0.00831\ \text{L·MPa·mol}^{-1}\text{·K}^{-1}$, and $T$ is in kelvin.</li>
+<li><strong>Pressure potential</strong> ($\Psi_p$): positive in a turgid cell, negative when water is under tension, as in transpiring xylem.</li>
+<li><strong>Gravitational potential</strong> ($\Psi_g$): increases by about $0.01$ MPa per meter of height.</li>
+<li><strong>Matric potential</strong> ($\Psi_m$): zero or negative, caused by water clinging to surfaces such as soil particles and cell walls.</li>
+<p>For many cell-scale problems, gravity and matric effects are neglected, leaving $\Psi = \Psi_s + \Psi_p$.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A plant cell with $\Psi_s = -0.90$ MPa and $\Psi_p = 0.40$ MPa is placed in an open beaker of $0.30$ M sucrose at $25^\circ$C. Which way does water move?</p>
+<p><strong>Cell:</strong> $\Psi = -0.90 + 0.40 = -0.50$ MPa</p>
+<p><strong>Solution:</strong> Sucrose does not ionize $(i = 1)$, and an open beaker has $\Psi_p = 0$:</p>
+$$\Psi = -(1)(0.30)(0.00831)(298) \approx -0.74\ \text{MPa}$$
+<p>Water moves <strong>out of the cell</strong>, from $-0.50$ to $-0.74$ MPa. As it leaves, turgor pressure falls. At equilibrium, the cell's $\Psi$ equals $-0.74$ MPa. If we assume its volume, and therefore $\Psi_s$, changes very little, the final pressure is $\Psi_p = -0.74 - (-0.90) = 0.16$ MPa.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>How much tension must develop in the xylem to draw water into a leaf $30$ m above the ground? Suppose soil water at ground level has $\Psi = -0.30$ MPa and xylem sap has $\Psi_s = -0.10$ MPa.</p>
+<p>At $30$ m, $\Psi_g \approx +0.29$ MPa. Upward flow requires the leaf xylem's total potential to be lower than the soil's:</p>
+$$-0.10 + \Psi_p + 0.29 < -0.30$$
+$$\Psi_p < -0.49\ \text{MPa}$$
+<p>The xylem pressure must therefore be below $-0.49$ MPa. In a real tree, friction along the flow path demands even greater tension.</p>
+<p><strong>Strategy:</strong> choose the relevant components, calculate total $\Psi$ at each location, and then compare. Solute concentration alone does not determine the direction of water movement.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

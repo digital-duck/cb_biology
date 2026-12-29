@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extinction Rate | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="extinction-rate">Extinction Rate</h2>
+<p><strong>Extinction rate</strong> is the number of species that become extinct in a given period, relative to the number of species that could have been lost. It is often expressed in <strong>extinctions per million species-years (E/MSY)</strong>:</p>
+$$
+\text{E/MSY} = \frac{E}{S \times t} \times 10^6
+$$
+<p>Here $E$ is the number of extinctions, $S$ is the number of species monitored, and $t$ is the time in years. A <em>species-year</em> is one species observed for one year, so this unit allows fair comparisons between groups of different sizes and studies of different lengths. A rate of 1 E/MSY means that, on average, one extinction occurs each year among a million species.</p>
+<p>Scientists compare modern rates with the <strong>background extinction rate</strong>, the typical rate between mass extinctions. Estimates from the fossil record and molecular phylogenies are commonly about 0.1 to 1 E/MSY.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Suppose that about 80 of 5,500 mammal species have gone extinct in the past 500 years (rounded figures). What is the extinction rate?</p>
+$$
+\text{E/MSY} = \frac{80}{5500 \times 500} \times 10^6 \approx 29
+$$
+<p>This is about 29 times a background rate of 1 E/MSY, and about 290 times a background rate of 0.1 E/MSY. The conclusion that modern losses are elevated holds under either baseline, but the size of the increase depends strongly on which one you choose.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An island region had 400 native bird species 150 years ago, and 6 have since become extinct. How many extinctions would be expected at a background rate of 1 E/MSY, and how does the observed rate compare?</p>
+<p><strong>Step 1: Find the species-years.</strong></p>
+$$
+400 \times 150 = 60{,}000
+$$
+<p><strong>Step 2: Find the expected number of extinctions.</strong></p>
+$$
+60{,}000 \times \frac{1}{10^6} = 0.06
+$$
+<p><strong>Step 3: Compare.</strong></p>
+<p>The observed rate is $(6 / 60{,}000) \times 10^6 = 100$ E/MSY, which is 100 times the background rate.</p>
+<p><strong>Step 4: Interpret carefully.</strong></p>
+<li>Island species are often especially vulnerable to introduced predators and habitat loss, so this result should not be applied to all birds worldwide.</li>
+<li>With small numbers or short time windows, one or two extinctions can change the estimate considerably.</li>
+<li>The count may be too low if species vanished before being described, or if rare species are gone but not yet officially declared extinct.</li>
+<p>When evaluating any reported extinction rate, ask which organisms were counted, over what period, and against what baseline.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

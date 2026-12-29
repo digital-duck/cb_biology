@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open Circulatory System | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="open-circulatory-system">Open Circulatory System</h2>
+<p><strong>定义</strong></p>
+<p>开放式循环系统（open circulatory system）是一种血液并不始终封闭在血管内的循环方式。心脏将循环液泵入短血管，液体随后流出血管，进入称为<strong>血腔</strong>（hemocoel）的体腔，在那里与组织液混合，直接浸润细胞，因此这种液体称为<strong>血淋巴</strong>（hemolymph）。心脏舒张时，血淋巴经心脏侧壁上带瓣膜的小孔——<strong>心门</strong>（ostia）流回心脏；心脏收缩时心门关闭，防止倒流。节肢动物（昆虫、虾、蜘蛛）和多数软体动物（如蜗牛、蛤，头足类除外）具有这种系统。</p>
+<p>其主要特点是压力低、流速较慢，维持循环的能量消耗较少，但难以快速、精确地调节流向特定器官的血量。</p>
+<pre class="mermaid">flowchart LR
+    A["心脏收缩（心门关闭）"] --> B["短动脉"]
+    B --> C["血腔：血淋巴浸润组织"]
+    C --> D["围心腔"]
+    D --> E["心门（舒张时开放）"]
+    E --> A</pre>
+<p><em>图：血淋巴从心脏流入血腔，再经心门返回心脏的循环路径。</em></p>
+<p><strong>例题</strong></p>
+<p><strong>问：</strong> 某蝗虫体内血淋巴总量为 $200\ \mu\text{L}$，心脏每次搏动泵出 $2\ \mu\text{L}$，心率为 $50$ 次/分。全部血淋巴平均多久经过心脏一次？</p>
+<p><strong>解：</strong> 每分钟泵出量为</p>
+$$2\ \mu\text{L} \times 50\ \text{min}^{-1} = 100\ \mu\text{L/min}$$
+<p>所需时间为</p>
+$$t = \frac{200\ \mu\text{L}}{100\ \mu\text{L/min}} = 2\ \text{min}$$
+<p>注意这只是平均估计值：血腔中液体混合不均，部分血淋巴返回心脏的时间会更长。</p>
+<p><strong>问题解决应用</strong></p>
+<p><strong>情境：</strong> 昆虫飞行时耗氧量极高，为什么低压的开放式循环系统没有限制它的飞行？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>确认运输任务：</strong> 循环液主要运输什么？昆虫的血淋巴运输营养物质、激素和代谢废物，通常不含血红蛋白一类的呼吸色素。</li>
+<li><strong>寻找替代途径：</strong> 氧气经<strong>气管系统</strong>直接送达组织，细小的微气管可深入飞行肌。</li>
+<li><strong>得出结论：</strong> 氧气供应基本不依赖循环系统，因此血淋巴流动慢并不妨碍高代谢活动。</li>
+<p><strong>迁移练习：</strong> 鱿鱼游动迅速，靠鳃呼吸，由血液运输氧气。它更可能具有哪种循环系统？</p>
+<p><strong>思路：</strong> 鱿鱼没有气管系统，氧气必须靠血液快速输送到肌肉，因此需要较高的血压和流速。它具有<strong>闭管式循环系统</strong>，这正是头足类区别于多数软体动物之处。解题时应同时考虑代谢需求和气体运输途径，不能只凭动物类群或体型判断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

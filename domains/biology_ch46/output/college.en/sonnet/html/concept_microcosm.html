@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microcosm | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microcosm">Microcosm</h2>
+<p><strong>Definition.</strong> A microcosm is a small, enclosed, replicated system that re-creates the essential parts of a natural ecosystem in the laboratory: its organisms, its physical environment, and the interactions among them. A jar of pond water with sediment, algae, bacteria, and zooplankton under a timed lamp is a typical example. Unlike a single-species culture, a microcosm keeps interactions such as grazing and nutrient recycling. Unlike a field study, it lets you control temperature and light, change one factor at a time, and run true replicates. The trade-off is <strong>realism</strong>: small containers often lack large predators, weather, and immigration, and their walls grow biofilms. Results therefore show what <em>can</em> happen, and need field checks before you claim it <em>does</em> happen in nature.</p>
+<p><strong>Worked example.</strong> Does phosphorus limit algal growth in a particular lake?</p>
+<li>Fill six 2 L flasks with well-mixed lake water.</li>
+<li>Randomly assign three as controls and add phosphate to the other three.</li>
+<li>Incubate all six under identical light and temperature for 7 days.</li>
+<li>Measure chlorophyll <em>a</em>, a proxy for algal biomass.</li>
+<p>Suppose chlorophyll starts at 5 µg/L and averages 8 µg/L in controls and 24 µg/L in phosphate flasks. The response ratio is</p>
+$$RR = \frac{24}{8} = 3$$
+<p>Phosphorus tripled biomass relative to controls. If the difference is large compared with variation among replicates, this supports phosphorus limitation. The controls matter: they also rose, so comparing 24 with the starting value of 5 would wrongly credit all growth to phosphate.</p>
+<p><strong>Problem-solving application.</strong> <em>You want to know whether a pesticide indirectly causes algal blooms by killing zooplankton. How would you test this?</em></p>
+<p>Build microcosms containing algae and <em>Daphnia</em> (a grazer), then use four treatments, each replicated:</p>
+<p>| Treatment | <em>Daphnia</em> | Pesticide | |---|---|---| | A | present | no | | B | present | yes | | C | absent | no | | D | absent | yes |</p>
+<p>Now predict. If the effect is indirect, algae should be higher in B than in A, <em>Daphnia</em> should decline in B, and C and D should be similar. If D exceeds C, the pesticide affects algae even without grazers. If D is lower than C, it harms algae directly, which could mask part of the bloom.</p>
+<p>Before generalizing to a real pond, ask what is missing. Fish, for instance, also eat <em>Daphnia</em> and could change the outcome. A larger outdoor <strong>mesocosm</strong> would be a sensible next test.</p>
+<pre class="mermaid">flowchart LR
+    P[Pesticide] -->|kills| D[Daphnia]
+    D -->|graze on| A[Algae]
+    P -.->|possible direct effect| A</pre>
+<p><em>The hypothesized indirect pathway (solid arrows) and the alternative direct effect (dashed arrow) that the four treatments help separate.</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

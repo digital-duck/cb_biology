@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secondary Active Transport | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="secondary-active-transport">Secondary Active Transport</h2>
+<p><strong>次级主动运输</strong>（继发性主动运输）是指细胞利用某种离子的电化学梯度，把另一种物质逆着其梯度运过膜。它不直接水解 ATP，能量来自离子"顺坡下行"。这个梯度由初级主动运输建立，例如动物细胞的 Na⁺/K⁺ 泵不断消耗 ATP 把 Na⁺ 排出细胞。因此，次级主动运输是<strong>间接</strong>依赖 ATP 的。</p>
+<p>它有两种类型：</p>
+<li><strong>同向转运</strong>：两种物质朝同一方向移动，如小肠上皮的 Na⁺–葡萄糖同向转运体（SGLT1）。</li>
+<li><strong>反向转运</strong>：两种物质朝相反方向移动，如 Na⁺/Ca²⁺ 交换体让 Na⁺ 进入细胞，同时排出 Ca²⁺。</li>
+<h3 id="例题-na-梯度能把葡萄糖浓缩多少倍">例题：Na⁺ 梯度能把葡萄糖浓缩多少倍？</h3>
+<p>已知细胞外 $[\text{Na}^+]=145\ \text{mM}$，细胞内为 $12\ \text{mM}$，膜电位 $\Delta\psi=-70\ \text{mV}$，温度 $310\ \text{K}$。SGLT1 每运入 1 个葡萄糖，同时运入 2 个 Na⁺。</p>
+<p><strong>第一步</strong>：计算 1 mol Na⁺ 进入细胞的自由能变化。</p>
+$$\Delta G=RT\ln\frac{[\text{Na}^+]_{内}}{[\text{Na}^+]_{外}}+zF\Delta\psi\approx(-6.4)+(-6.8)=-13.2\ \text{kJ/mol}$$
+<p><strong>第二步</strong>：2 mol Na⁺ 共释放约 $26.4\ \text{kJ}$。</p>
+<p><strong>第三步</strong>：达到平衡时，这些能量恰好等于逆梯度运输葡萄糖所需的能量（葡萄糖不带电荷）：</p>
+$$RT\ln\frac{[\text{葡萄糖}]_{内}}{[\text{葡萄糖}]_{外}}=26.4\ \text{kJ/mol}$$
+<p>解得浓度比约为 $2.8\times10^4$。这是理论上限。若只偶联 1 个 Na⁺，上限仅约 170 倍。可见<strong>偶联离子数</strong>对浓缩能力影响极大。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：用哇巴因（ouabain）抑制 Na⁺/K⁺ 泵后，小肠上皮细胞对葡萄糖的吸收会怎样变化？</p>
+<p><strong>分析思路</strong>：沿着能量链条逐步推理。</p>
+<li>泵停止工作，Na⁺ 仍不断进入细胞，却无法排出。</li>
+<li>细胞内 $[\text{Na}^+]$ 升高，膜电位也逐渐减弱。</li>
+<li>SGLT1 的驱动力随之下降。</li>
+<p><strong>结论</strong>：葡萄糖的主动吸收会<strong>逐渐</strong>减弱，而不是瞬间停止，因为已有的梯度需要一段时间才会耗散。</p>
+<p><strong>解题要诀</strong>：遇到此类问题，先问三点：哪种离子提供能量？它的梯度由谁维持？目标物质与它同向还是反向？</p>
+<p><strong>自测</strong>：口服补液盐为什么同时含有葡萄糖和钠盐？（提示：SGLT1 使两者一起被吸收，水再顺着渗透梯度进入体内。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

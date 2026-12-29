@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Species Area Relationship | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="species-area-relationship">Species Area Relationship</h2>
+<p>The <strong>species-area relationship (SAR)</strong> describes how the number of species found increases as the area surveyed grows. New species accumulate quickly at first, then more slowly as additional area mostly contains species already recorded. It is commonly modeled as a power law:</p>
+$$S = cA^{z}$$
+<p>Here $S$ is the number of species, $A$ is area, $c$ is a constant that depends on the taxon and region, and $z$ describes how strongly richness responds to area. Taking logarithms gives a straight line with slope $z$:</p>
+$$\log S = \log c + z\log A$$
+<p>Values of $z$ often fall between about 0.15 and 0.35, with isolated habitats such as islands tending to have higher values than sample plots within a continuous mainland.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A survey finds 40 plant species in 10 km² and 126 species in 1,000 km². Estimate $z$.</p>
+<p>Dividing one power law by the other cancels $c$:</p>
+$$z = \frac{\log(S_2/S_1)}{\log(A_2/A_1)} = \frac{\log(126/40)}{\log(1000/10)} \approx \frac{0.498}{2} \approx 0.25$$
+<p>A 100-fold increase in area therefore only slightly more than triples the number of species.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A 5,000 km² forest supports 200 bird species. Clearing will leave 1,000 km². If $z = 0.25$, how many species are expected to persist?</p>
+<p><strong>Solution:</strong> Use the ratio form, which does not require $c$:</p>
+$$S_{\text{new}} = S_{\text{old}}\left(\frac{A_{\text{new}}}{A_{\text{old}}}\right)^{z} = 200(0.20)^{0.25} \approx 134$$
+<p>The model predicts that about 66 species (33%) will eventually be lost, even though 80% of the habitat is destroyed.</p>
+<p><strong>Check the sensitivity:</strong> For $z$ from 0.15 to 0.35, predicted losses range from about 43 to 86 species. Always report how your choice of $z$ affects the conclusion.</p>
+<p><strong>Work backward:</strong> To retain 90% of species with $z = 0.25$, the fraction of area preserved must be $(0.90)^{1/0.25} \approx 0.66$, or about 66%.</p>
+<h3 id="interpreting-the-estimate">Interpreting the estimate</h3>
+<p>These predictions are approximations, not counts of immediate extinctions. Some species linger in shrinking habitat before disappearing, a delay called <strong>extinction debt</strong>. Conversely, reversing the SAR can overestimate extinctions, because the area needed to first encounter a species is smaller than the area that must be destroyed to eliminate all its individuals. Fragmentation, the location of cleared land, and species' ability to use altered habitat also affect the outcome.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

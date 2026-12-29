@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parental And Nonparental Types | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="parental-and-nonparental-types">Parental And Nonparental Types</h2>
+<p><strong>Definition.</strong> In a genetic cross, <strong>parental types</strong> are offspring (or gametes) with the same allele combinations that the original parents contributed. <strong>Nonparental types</strong>, also called <strong>recombinants</strong>, carry new combinations. They arise from independent assortment of genes on different chromosomes, or from crossing over between linked genes during prophase I of meiosis.</p>
+<p>"Parental" refers to how the alleles were arranged in the parents, not to which alleles are dominant. If an F₁ heterozygote received $AB$ from one parent and $ab$ from the other, then $AB$ and $ab$ are parental. If it received $Ab$ and $aB$, those are the parental types instead.</p>
+<p><strong>Worked example.</strong> In fruit flies, gray body ($b^+$) is dominant to black ($b$), and normal wings ($vg^+$) are dominant to vestigial ($vg$). A true-breeding gray, normal-winged fly is crossed with a black, vestigial one. The F₁ females are then testcrossed to $b\,vg/b\,vg$ males:</p>
+<p>| Offspring phenotype | Number | Type | |---|---|---| | Gray, normal | 415 | Parental | | Black, vestigial | 405 | Parental | | Gray, vestigial | 92 | Nonparental | | Black, normal | 88 | Nonparental |</p>
+<p>The proportion of nonparental offspring is</p>
+$$\frac{\text{nonparental offspring}}{\text{total offspring}} = \frac{92+88}{1000} = 0.18 = 18\%$$
+<p>Unlinked genes would give about 50% nonparental offspring. Because 18% is far lower, the genes are linked.</p>
+<pre class="mermaid">flowchart TD
+    A["F1 female: b+ vg+ / b vg"] --> B["Meiosis"]
+    B -->|"No exchange between genes"| C["Parental gametes: b+ vg+ and b vg"]
+    B -->|"Crossover between genes"| D["Nonparental gametes: b+ vg and b vg+"]</pre>
+<p><em>Meiosis in the F₁ female produces mostly parental gametes, with fewer nonparental ones.</em></p>
+<p><strong>Problem-solving application.</strong> A testcross of a dihybrid yields: purple, long 47; red, round 43; purple, round 405; red, long 395. The parents' phenotypes are not given. Are the genes linked, and how were the alleles arranged?</p>
+<li><strong>Identify parentals.</strong> For linked genes, the two most frequent classes are parental: purple round and red long.</li>
+<li><strong>Identify nonparentals.</strong> The two rare classes are purple long and red round.</li>
+<li><strong>Calculate.</strong> The nonparental proportion is $(47+43)/890 \approx 10.1\%$. This is well below 50%, so the genes are linked.</li>
+<li><strong>Infer the arrangement.</strong> The heterozygote carried the purple and round alleles on one homolog, and the red and long alleles on the other.</li>
+<p>A common mistake is to assume that the doubly dominant phenotype must be parental. Let the offspring numbers, or known parental genotypes, decide.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

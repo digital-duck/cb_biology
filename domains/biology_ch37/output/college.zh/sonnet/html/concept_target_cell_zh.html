@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Target Cell | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="target-cell-靶细胞">Target Cell（靶细胞）</h2>
+<p><strong>定义</strong> 靶细胞是指具有某种激素的特异性受体、因而能对该激素产生应答的细胞。激素随血液流遍全身，接触到大量细胞，但只有带相应受体的细胞才会“读懂”信号。决定一个细胞是否为靶细胞的关键是<strong>受体</strong>，而不是它离分泌腺有多远。</p>
+<p>受体主要分两类：</p>
+<li><strong>细胞膜受体</strong>：结合水溶性激素（如胰岛素、肾上腺素），通过胞内信号通路引发应答，通常较快。</li>
+<li><strong>胞内受体</strong>：结合脂溶性激素（如雌激素、皮质醇），激素–受体复合物多调节基因转录，通常较慢。</li>
+<p>同一激素可在不同靶细胞中引起不同效应，因为各类细胞的受体亚型、信号蛋白和表达的基因不同。一个细胞也可以同时是多种激素的靶细胞。</p>
+<p><strong>示例解析</strong> 问题：肾上腺素释放后，为什么肝细胞分解糖原，而皮肤血管平滑肌却收缩？</p>
+<p>分析步骤：</p>
+<li>两种细胞都有肾上腺素受体，因此都是靶细胞。</li>
+<li>肝细胞的相关受体（如 β₂ 型）激活后，使胞内 cAMP 升高，促进糖原分解。</li>
+<li>皮肤血管平滑肌以 α₁ 受体为主，激活后使胞内 Ca²⁺ 升高，引起收缩。</li>
+<p>结论：应答方式由<strong>靶细胞本身</strong>决定，激素只是传递信号。结果是血糖升高，同时血液从皮肤调往肌肉等器官，有利于应对紧急状况。</p>
+<p><strong>解题应用</strong> 情境：某患者血液中胰岛素水平正常甚至偏高，血糖却持续偏高。可能的原因是什么？</p>
+<p>推理思路：</p>
+<li>先看信号：胰岛素不缺，因此问题不像是分泌不足。</li>
+<li>再看靶细胞：肌肉、脂肪和肝细胞可能对胰岛素反应减弱，即<strong>胰岛素抵抗</strong>（常见于 2 型糖尿病）。</li>
+<li>可能的环节：受体数量减少、受体功能异常，或受体下游信号传导受阻。</li>
+<p>由此可得一个通用的排查框架：激素应答异常时，依次检查<strong>激素量 → 受体 → 胞内信号通路</strong>。</p>
+<p><strong>自测</strong>：若某细胞浸泡在高浓度的促甲状腺激素中却毫无反应，最直接的解释是什么？（答：它很可能没有该激素的受体，即不是其靶细胞。促甲状腺激素的主要靶细胞是甲状腺滤泡细胞。）</p>
+<pre class="mermaid">flowchart LR
+    A["内分泌细胞"] -->|分泌激素| B["血液运输"]
+    B --> C{"细胞有无特异性受体？"}
+    C -->|有| D["靶细胞：产生应答"]
+    C -->|无| E["非靶细胞：无应答"]</pre>
+<p><em>图：激素经血液到达各处，只有带特异性受体的靶细胞产生应答。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

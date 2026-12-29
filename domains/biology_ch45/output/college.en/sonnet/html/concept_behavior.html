@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Behavior | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="behavior">Behavior</h2>
+<p><strong>Behavior</strong> is a change in an organism's activity in response to a <strong>stimulus</strong>, a detectable change in its internal or external environment. A pill bug crawling toward damp soil, a plant bending toward light, and a person drinking when thirsty all qualify.</p>
+<p>A behavior can be analyzed as a chain: a stimulus is detected by receptors, the information is processed, and effectors (such as muscles or glands) produce a response. Organisms without nervous systems, including plants and bacteria, use chemical signaling instead.</p>
+<p>Biologists ask two kinds of questions about behavior. <strong>Proximate</strong> questions ask <em>how</em> it happens (mechanisms and development). <strong>Ultimate</strong> questions ask <em>why</em> it evolved (its effect on survival and reproduction). Behaviors may be <strong>innate</strong> (performed without prior experience), <strong>learned</strong> (modified by experience), or a mix of both.</p>
+<pre class="mermaid">flowchart LR
+    A[Stimulus] --> B[Receptor]
+    B --> C[Processing]
+    C --> D[Effector]
+    D --> E[Response]</pre>
+<p><em>A stimulus is detected, processed, and converted into a response.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A student places 10 pill bugs in a two-sided chamber, 5 on a damp side and 5 on a dry side. After 10 minutes, 9 are on the damp side and 1 is on the dry side.</p>
+<li><strong>Stimulus:</strong> a difference in moisture.</li>
+<li><strong>Response:</strong> movement that results in gathering on the damp side.</li>
+<li><strong>Proximate explanation:</strong> pill bugs sense humidity and move more when conditions are dry, so they tend to stop in damp areas. This non-directional change in activity is called <strong>kinesis</strong>. (Directed movement toward or away from a stimulus is <strong>taxis</strong>.)</li>
+<li><strong>Ultimate explanation:</strong> pill bugs breathe through gill-like structures that must stay moist, so individuals that remained in damp places were more likely to survive and reproduce.</li>
+<p>The final counts alone cannot distinguish kinesis from taxis. You would need to track each animal's speed, turning, and direction.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> In the same chamber, the damp side was also shaded and the dry side brightly lit. Can you conclude that moisture caused the pill bugs' distribution?</p>
+<p><strong>Solution:</strong> No. Moisture and light varied together, so they are <strong>confounded</strong>. To isolate each factor:</p>
+<li><strong>Test moisture:</strong> damp versus dry, with equal light on both sides.</li>
+<li><strong>Test light:</strong> light versus dark, with equal moisture on both sides.</li>
+<li><strong>Control:</strong> identical conditions on both sides, to reveal any chamber bias.</li>
+<p>Run many trials, alternate which side receives each treatment, and use fresh or rested animals. If the animals still favor the damp side under uniform light, moisture affects their behavior. A preference for darkness in the second test would show that light does too.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

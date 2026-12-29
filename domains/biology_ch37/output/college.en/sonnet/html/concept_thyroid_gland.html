@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thyroid Gland | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="thyroid-gland">Thyroid Gland</h2>
+<p><strong>Definition.</strong> The thyroid is a butterfly-shaped endocrine gland in the front of the neck, just below the larynx. It makes iodine-containing <strong>thyroid hormone</strong>, which raises metabolic rate and heat production and is essential for growth and brain development. The gland releases mostly the form called <strong>T4</strong>, which target tissues convert to a more active form.</p>
+<p>The key idea is the <strong>thyroid feedback loop</strong>. The hypothalamus stimulates the anterior pituitary, which releases <strong>thyroid-stimulating hormone (TSH)</strong>. TSH tells the thyroid to make and release its hormone. High thyroid hormone levels then suppress the hypothalamus and pituitary.</p>
+<pre class="mermaid">flowchart TD
+    H[Hypothalamus] -->|Stimulates| P[Anterior pituitary]
+    P -->|TSH| T[Thyroid gland]
+    T -->|Thyroid hormone| B[Target tissues]
+    T -.->|Negative feedback| P
+    T -.->|Negative feedback| H</pre>
+<p><em>Thyroid hormone inhibits the signals that stimulate its own release.</em></p>
+<p><strong>Worked example.</strong> A patient reports fatigue, weight gain, and cold intolerance. Tests show high TSH and low free T4 (T4 not bound to blood proteins). Where is the problem?</p>
+<li>Low T4 explains the symptoms, which reflect a slowed metabolism.</li>
+<li>Low T4 weakens negative feedback, so a healthy pituitary should increase TSH. It has.</li>
+<li>The pituitary is signaling, but the thyroid is not responding adequately. The fault is in the thyroid itself. A common cause is an autoimmune attack on the gland (Hashimoto's thyroiditis).</li>
+<p><strong>Problem-solving application.</strong> First read T4 to determine the hormone state. Then ask whether TSH is responding <em>appropriately</em>.</p>
+<p>| Free T4 | TSH | Likely interpretation | |---|---|---| | Low | High | Underactive thyroid; fault in the thyroid | | Low | Low or inappropriately normal | Underactive thyroid; fault in the pituitary or hypothalamus | | High | Low | Overactive thyroid, or excess hormone intake | | High | High or inappropriately normal | TSH-secreting pituitary tumor, or tissues resisting thyroid hormone |</p>
+<p>Now apply it. A person with <strong>dietary iodine deficiency</strong> cannot make enough thyroid hormone. Predict TSH and the effect on the gland. Falling hormone levels reduce feedback, so TSH rises. TSH also stimulates thyroid cell growth, so persistent stimulation can enlarge the gland.</p>
+<p>Try one yourself: in <strong>Graves' disease</strong>, antibodies activate the TSH receptor. What happens to T4, TSH, and gland size? (T4 rises, TSH falls through feedback, and the gland often enlarges because the antibodies mimic TSH.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Splicing | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="splicing-剪接">Splicing（剪接）</h2>
+<p><strong>定义</strong>：剪接是真核生物加工前体 mRNA（pre-mRNA）时，由<strong>剪接体</strong>（spliceosome）精确切除<strong>内含子</strong>（intron）并将<strong>外显子</strong>（exon）连接起来的过程。剪接体由多种 snRNP（小核核糖核蛋白）和蛋白质组成，依靠内含子上的信号序列定位：</p>
+<li><strong>5′ 剪接位点</strong>：内含子起始处通常为 GU</li>
+<li><strong>分支点</strong>：内含子内部的一个腺苷酸（A）</li>
+<li><strong>3′ 剪接位点</strong>：内含子末端通常为 AG</li>
+<p>反应分两步，均为转酯反应。首先，分支点 A 的 2′-OH 攻击 5′ 剪接位点，使内含子形成<strong>套索结构</strong>（lariat）。然后，上游外显子游离出的 3′-OH 攻击 3′ 剪接位点，两个外显子相连，套索被释放。</p>
+<pre class="mermaid">flowchart LR
+    A["前体 mRNA：外显子1－内含子－外显子2"] --> B["剪接体识别 GU、分支点 A、AG"]
+    B --> C["第一步：切开 5′ 端，形成套索"]
+    C --> D["第二步：切开 3′ 端，连接外显子"]
+    D --> E["成熟序列：外显子1－外显子2"]
+    D --> F["释放内含子套索"]</pre>
+<p><em>剪接体通过两步反应切除内含子并连接外显子。</em></p>
+<p><strong>例题</strong>：某前体 mRNA 依次含外显子1（120 nt）、内含子1（800 nt）、外显子2（90 nt）、内含子2（1500 nt）和外显子3（210 nt）。求剪接后的长度。</p>
+<p><strong>解</strong>：只保留外显子：$120 + 90 + 210 = 420$ nt。原转录本长 $420 + 800 + 1500 = 2720$ nt，约 $85\%$ 的序列被切除。实际的成熟 mRNA 还带有 5′ 帽和 poly(A) 尾，因此总长度会更长。（本题假设外显子长度已包含非翻译区。）</p>
+<p><strong>解题应用</strong>：仍用上述基因。某突变使内含子1的 5′ 端 GU 变为 AU，会产生什么后果？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>确定受损信号</strong>：内含子1的 5′ 剪接位点难以被识别。</li>
+<li><strong>列出可能结果</strong>：</li>
+<p>   - <strong>内含子保留</strong>：产物长 $420 + 800 = 1220$ nt。    - <strong>外显子跳跃</strong>：外显子1仅有这一个下游 5′ 位点，且它是首个外显子，通常不能像内部外显子那样被整个跳过。    - <strong>启用隐蔽剪接位点</strong>：剪接体改用附近另一处类似 GU 的序列，使产物变长或变短。</p>
+<li><strong>推断对蛋白质的影响</strong>：若改变发生在编码区，且增减的核苷酸数不是 3 的倍数，就会造成移码；保留的内含子还可能带入提前终止密码子。</li>
+<li><strong>设计验证实验</strong>：用位于外显子1和外显子2的引物做 RT-PCR。正常产物与保留内含子的产物应相差 800 bp。</li>
+<p><strong>延伸思考</strong>：同一前体 mRNA 可通过<strong>选择性剪接</strong>保留不同的外显子组合，因此一个基因能编码多种蛋白质。若只有外显子2可被选择性跳过，会得到 420 nt 和 $120 + 210 = 330$ nt 两种剪接产物。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

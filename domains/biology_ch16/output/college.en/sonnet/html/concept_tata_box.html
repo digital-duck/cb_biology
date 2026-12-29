@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tata Box | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tata-box">Tata Box</h2>
+<p>The <strong>TATA box</strong> is a short, AT-rich DNA sequence in the core promoter of some genes transcribed by RNA polymerase II, the enzyme that makes messenger RNA. Its consensus (most typical) sequence, read 5′→3′ on the coding strand, is $\text{TATAWAAR}$, where W is A or T and R is A or G. In animals, it typically begins about 25–35 base pairs upstream of the transcription start site (TSS, numbered $+1$).</p>
+<p>A protein complex that helps RNA polymerase II begin transcription recognizes and bends the DNA at this site, helping position the polymerase. AT-rich DNA is well suited to this bending.</p>
+<p>Many genes, including most human genes, lack a TATA box. Their promoters rely on other sequence features.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>This segment of a coding strand spans positions $-36$ to $-20$. Where is the TATA box?</p>
+$$5'\text{-GGGCGTATAAAAGGCGC-}3'$$
+<li>Scan for a TATA-like core: <code>TATA</code> appears after the first five bases.</li>
+<li>Compare eight bases with the consensus: <code>TATAAAAG</code> matches $\text{TATAWAAR}$ at every position.</li>
+<li>Assign coordinates: the first base shown is $-36$, so the motif begins at $-31$ and ends at $-24$.</li>
+<p>Both its sequence and location support identifying it as a TATA box.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem 1:</strong> How often would this motif occur by chance on one strand, assuming independent bases at equal frequencies?</p>
+<p>Six positions require one specific base, and two allow either of two bases:</p>
+$$P = \left(\tfrac{1}{4}\right)^6\left(\tfrac{1}{2}\right)^2 = \tfrac{1}{16{,}384}$$
+<p>A large genome therefore contains many chance matches. A matching sequence alone does not prove that a site is a functional promoter.</p>
+<p><strong>Problem 2:</strong> A researcher changes <code>TATAAAAG</code> to <code>TGTAAAAG</code>. Predict the effect.</p>
+<p>The substitution disrupts the consensus and would likely weaken protein binding, reducing transcription initiation. Comparing RNA levels produced from the normal and mutant sequences would test this prediction.</p>
+<p><strong>Problem 3:</strong> The intact TATA box is moved 10 base pairs farther downstream. What might happen?</p>
+<p>Because the TATA box helps position RNA polymerase II, the start site may also shift downstream by about 10 base pairs. Other promoter sequences can limit this shift, so researchers should experimentally determine where the new RNA molecules begin.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

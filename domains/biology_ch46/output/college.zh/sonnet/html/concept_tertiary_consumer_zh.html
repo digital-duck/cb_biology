@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tertiary Consumer | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tertiary-consumer">Tertiary Consumer</h2>
+<p><strong>三级消费者</strong>（tertiary consumer）是以次级消费者为食的生物，通常是吃其他食肉动物的食肉动物。在食物链中，各营养级依次为：生产者（第一营养级）→ 初级消费者（第二营养级，植食动物）→ 次级消费者（第三营养级）→ 三级消费者（第四营养级）。</p>
+<p>判断时要注意两点。第一，营养级取决于“吃了什么”，而不是体型大小。第二，同一物种在不同食物链中可以处于不同营养级。例如，鹰吃兔子时是次级消费者，吃捕食过昆虫的蛇时则是三级消费者或更高级别。</p>
+<p>由于生物通过呼吸散失热量，且有部分食物未被摄入或吸收，营养级之间只有一部分能量得以传递。常用的估算值是约 $10\%$（即“10% 定律”），但它只是经验近似，实际效率因生态系统和物种而异。因此三级消费者可利用的能量很少，种群数量通常也较少。</p>
+<pre class="mermaid">flowchart LR
+    A["浮游植物<br>生产者"] --> B["浮游动物<br>初级消费者"]
+    B --> C["小鱼<br>次级消费者"]
+    C --> D["金枪鱼<br>三级消费者"]</pre>
+<p><em>图示：一条海洋食物链，箭头表示能量流动方向，即从被食者指向捕食者。</em></p>
+<h3 id="例题">例题</h3>
+<p>在上述食物链中，浮游植物固定的能量为 $50\,000\ \text{kJ}$。按 $10\%$ 传递效率估算，金枪鱼所在营养级能获得多少能量？</p>
+<p>从生产者到三级消费者共经历 <strong>3 次</strong>传递（不是 4 次）：</p>
+$$E = 50\,000 \times (0.10)^3 = 50\ \text{kJ}$$
+<p>即只有原始能量的 $0.1\%$ 到达三级消费者。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某湖泊受到一种难降解、脂溶性的农药污染。食物链为：藻类 → 水蚤 → 小鱼 → 鲈鱼。哪种生物体内的农药浓度最可能最高？若鲈鱼被大量捕捞，短期内水蚤数量会如何变化？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>确定营养级：</strong> 藻类是生产者，水蚤是初级消费者，小鱼是次级消费者，鲈鱼是三级消费者。</li>
+<li><strong>判断富集：</strong> 脂溶性、难降解的物质不易排出，会储存在脂肪中。每一级捕食者都要摄入大量下级生物，因此浓度逐级升高（生物放大作用），鲈鱼体内浓度最可能最高。</li>
+<li><strong>追踪级联效应：</strong> 鲈鱼减少 → 小鱼受到的捕食压力下降而增多 → 水蚤被吃得更多而<strong>减少</strong>。进一步推测，藻类可能因此增多。这种自上而下的连锁反应称为<strong>营养级联</strong>。</li>
+<p><strong>解题要领：</strong> 先画出箭头，再数传递次数；分析种群变化时，从发生改变的营养级出发，逐级推理。真实生态系统是复杂的食物网，单链分析得出的只是初步预测。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

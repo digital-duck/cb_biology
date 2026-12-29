@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flu Vaccine Evolution | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="流感疫苗进化">流感疫苗进化</h2>
+<p><strong>定义。</strong> 流感疫苗进化是指把进化理论用于预测流感病毒的变异方向,并据此每年设计疫苗的做法。流感病毒(尤其是甲型 H3N2 和 H1N1)的 RNA 聚合酶缺乏校对功能,每次复制的突变率很高。表面蛋白血凝素(HA)和神经氨酸酶(NA)是抗体的主要靶点。HA 上的突变若让抗体难以结合,就会被自然选择保留。这种逐步积累的变化叫作<strong>抗原漂变</strong>。若两种亚型在同一宿主中发生基因片段重配,则会产生<strong>抗原转变</strong>,可能引发大流行。因为病毒不断逃避既有免疫,去年的疫苗今年可能失效。</p>
+<p><strong>预测的逻辑。</strong> 世界卫生组织(WHO)全年监测全球分离株,测序 HA 基因,并用雪貂抗血清做血凝抑制实验,以判断新毒株与现有疫苗株的抗原差异。系统发育树可以显示哪个分支正在扩张。其中适合度较高的分支,例如带有抗原位点突变并且传播更快的分支,更可能在下一季占优势。北半球的疫苗株一般在每年二月选定,生产约需六个月。因此预测必须提前半年做出。</p>
+<p><strong>例题。</strong> 某季疫苗株为 A 株。监测发现,流行株 B 的 HA 与 A 株相比,在抗原位点上有 5 处氨基酸差异。HA1 区共 328 个氨基酸。</p>
+<p>(1)氨基酸差异比例为 $\dfrac{5}{328}\approx 1.5\%$。 (2)只有位于抗原位点的差异才影响抗体识别。若其中 3 处位于已知的抗原位点,则这 3 处是判断疫苗是否匹配的关键。 (3)血凝抑制效价下降 $\ge 4$ 倍,通常说明抗原性发生明显变化。</p>
+<p><strong>问题求解应用。</strong> 假设疫苗对匹配毒株的保护率为 $\text{VE}=60\%$。免疫学家用病例对照研究估算保护率:</p>
+$$\text{VE}=(1-\text{OR})\times 100\%$$
+<p>其中 OR 是接种者与未接种者患病的比值比。</p>
+<p>若某季研究发现 OR $=0.7$,则 $\text{VE}=(1-0.7)\times100\%=30\%$。这明显低于 60%,提示疫苗株与流行株不匹配。可能的原因有:</p>
+<li>预测的分支没有成为优势分支;</li>
+<li>疫苗株在鸡胚中培养时,HA 发生了适应鸡胚的突变,与流行株的抗原性产生偏差。</li>
+<p>由此可得出应对策略:缩短生产周期(如使用细胞培养或 mRNA 技术),选用能诱导广谱抗体的免疫原,并利用进化模型,例如以适合度估计和突变趋势为基础的预测。</p>
+<p><strong>要点。</strong> 疫苗设计不是单纯的免疫学问题,而是在与快速进化的病原体竞争中,利用系统发育、选择压力和群体监测做出的预测。</p>
+<pre class="mermaid">flowchart LR
+A[全球监测与采样] --> B[HA基因测序]
+B --> C[系统发育分析]
+C --> D[血凝抑制实验]
+D --> E[预测优势分支]
+E --> F[WHO选定疫苗株]
+F --> G[疫苗生产约六个月]
+G --> H[接种与效果评估]</pre>
+<p><em>图:年度流感疫苗株选择的流程,从全球监测到效果评估,评估结果又反馈给下一年的预测。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

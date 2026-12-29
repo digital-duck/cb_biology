@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbon Dating | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbon-dating">Carbon Dating</h2>
+<p><strong>碳定年法</strong>（放射性碳定年法）是利用碳-14的衰变来推算生物遗骸年代的技术。大气中的碳-14由宇宙射线不断产生，并以二氧化碳的形式进入食物链，所以活着的生物体内，碳-14与碳-12的比例大致与大气保持一致。生物死亡后不再摄入碳，碳-14经β衰变逐渐减少：</p>
+$$^{14}_{6}\text{C} \rightarrow {}^{14}_{7}\text{N} + e^- + \bar{\nu}_e$$
+<p>碳-14的半衰期 $T_{1/2}$ 约为5730年。设初始量为 $N_0$，经过时间 $t$ 后的剩余量为 $N$，则</p>
+$$\frac{N}{N_0}=\left(\frac{1}{2}\right)^{t/T_{1/2}} \quad\Longrightarrow\quad t=T_{1/2}\,\frac{\ln(N_0/N)}{\ln 2}$$
+<h3 id="例题">例题</h3>
+<p>一块古木炭的碳-14含量是现代活体样品的60%。它的年代有多久？</p>
+$$t=5730\times\frac{\ln(1/0.60)}{\ln 2}\approx 4.2\times10^{3}\ \text{年}$$
+<p><strong>检验：</strong> 剩余量多于50%，所以年龄应小于一个半衰期，结果合理。注意，这个年龄指的是木材停止与大气交换碳的时间，不一定是它被烧成木炭的时间。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 现代碳样品的放射性活度约为每克每分钟13.6次衰变，某骨骼样品测得1.7次。求其年代。</p>
+<p>活度与碳-14的数量成正比，而 $1.7/13.6=1/8=(1/2)^3$，即经历了3个半衰期，$t\approx 17{,}190$ 年。</p>
+<p><strong>问题2：</strong> 能否用此法测定6600万年前的恐龙化石？</p>
+<p>不能。这相当于一万多个半衰期，原有的碳-14早已衰变殆尽。碳定年法一般只适用于约5万年以内的含碳生物材料。更古老的地质年代需改用长半衰期体系，如铀-铅法。</p>
+<p><strong>问题3：</strong> 一个真实年龄为5万年的样品混入了1%的现代碳，测出的年龄是多少？</p>
+<p>真实剩余比例为 $(1/2)^{50000/5730}\approx 0.0024$。混合后的比例约为</p>
+$$0.99\times0.0024+0.01\times1\approx0.0124$$
+<p>代入公式得 $t\approx 3.6\times10^4$ 年，比真实值年轻了约1.4万年。可见样品越古老，污染的影响越严重，因此测量前必须仔细清除外来碳。</p>
+<p>实际工作中还有一点需要注意：历史上大气的碳-14水平并非恒定。科学家会利用树木年轮等已知年代的记录，对计算出的“放射性碳年龄”进行<strong>校正</strong>，得到日历年龄。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

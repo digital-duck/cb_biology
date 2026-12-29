@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post Translational Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="post-translational-regulation">Post Translational Regulation</h2>
+<p><strong>Post-translational regulation</strong> is the control of a protein's activity, location, or lifespan after it has been synthesized. A central way cells do this is <strong>phosphorylation</strong>, the addition of a phosphate group to a protein, typically on a serine, threonine, or tyrosine.</p>
+<p>Enzymes called <strong>kinases</strong> add the phosphate, and enzymes called <strong>phosphatases</strong> remove it. The added negative charge can change the protein's shape and switch it on or off. The direction of the effect depends on the protein: phosphorylation activates some and inhibits others.</p>
+<p>Because the protein already exists, this control can act within seconds to minutes, much faster than making new mRNA and protein. It is also reversible, so a cell can turn a response off without destroying the protein.</p>
+<pre class="mermaid">flowchart LR
+    A[Unphosphorylated protein] -->|Kinase adds phosphate| B[Phosphorylated protein]
+    B -->|Phosphatase removes phosphate| A</pre>
+<p><em>The balance between kinase and phosphatase activity determines how much of the protein is phosphorylated.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A cell is treated with a growth factor. Within 5 minutes, the activity of enzyme X rises tenfold, but the amounts of X mRNA and X protein are unchanged. What explains this?</p>
+<li><strong>Check transcription:</strong> mRNA is unchanged, so increased mRNA levels are not the cause.</li>
+<li><strong>Check protein quantity:</strong> protein is unchanged, so a higher enzyme level is not the cause.</li>
+<li><strong>Infer:</strong> each existing molecule, or some subset, has become more active. Phosphorylation is a strong hypothesis, although binding of an activator could also explain it.</li>
+<li><strong>Test:</strong> treat the activated enzyme with a phosphatase. If activity falls to baseline, phosphorylation is required for the increased activity.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose the phosphatase test lowers enzyme X's activity to baseline. You now suspect that one particular serine is the site that controls activation.</p>
+<p><strong>Design:</strong> Make a mutant enzyme X in which that serine is replaced by alanine, which cannot be phosphorylated. Treat cells carrying either the normal or the mutant enzyme with the growth factor, then measure activity.</p>
+<p><strong>Predict:</strong> If the serine is essential for activation, the normal enzyme's activity should rise about tenfold, while the mutant's should stay near baseline.</p>
+<p><strong>Interpret:</strong> A mutant that fails to activate supports your hypothesis but does not prove it, because the mutation might also disrupt the enzyme's folding. Check that the mutant still folds properly, and show that the serine in the normal enzyme gains a phosphate after growth factor treatment.</p>
+<p><strong>Extend:</strong> If the mutant still activates fully, that serine is not required. Look for phosphorylation at other sites.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

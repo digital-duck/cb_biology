@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three Domain System | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="three-domain-system">Three Domain System</h2>
+<p><strong>定义</strong></p>
+<p>三域系统（three-domain system）由卡尔·沃斯（Carl Woese）及其合作者建立。1977年，他们根据序列比较发现古菌是一个独立类群；1990年正式提出“域”（domain）这一高于“界”的分类等级，将细胞生物分为<strong>细菌域</strong>（Bacteria）、<strong>古菌域</strong>（Archaea）和<strong>真核域</strong>（Eukarya）。</p>
+<p>其主要依据是小亚基核糖体RNA（原核生物为16S，真核生物为18S）的基因序列。这个分子适合作“分子钟”式的比较，原因是：所有细胞生物都有它；功能保守；不同区域变化速度不同；较少发生水平基因转移。序列差异越小，通常说明亲缘关系越近。</p>
+<p>需要注意：细菌和古菌都没有细胞核，但古菌与真核生物的亲缘关系比它与细菌更近。因此，“原核生物”描述的是细胞结构，并不是一个单一的演化支。</p>
+<p>| 特征 | 细菌 | 古菌 | 真核生物 | |---|---|---|---| | 细胞核 | 无 | 无 | 有 | | 细胞壁肽聚糖 | 通常有 | 无 | 无 | | 膜脂连接方式 | 酯键 | 醚键 | 酯键 | | RNA聚合酶 | 一种，较简单 | 一种，较复杂 | 多种，复杂 | | 蛋白质合成起始氨基酸 | 甲酰甲硫氨酸 | 甲硫氨酸 | 甲硫氨酸 |</p>
+<p><strong>例题</strong></p>
+<p>比较三种生物X、Y、Z的一段rRNA序列，各取100个已对齐的位点。X与Y有28处不同，X与Z有30处不同，Y与Z有16处不同。哪两者亲缘关系最近？</p>
+<p>差异比例为 $p=\dfrac{\text{不同位点数}}{\text{比较位点总数}}$，所以：</p>
+$$p_{XY}=0.28,\quad p_{XZ}=0.30,\quad p_{YZ}=0.16$$
+<p>Y与Z差异最小，应归为一支，X是它们之外的分支。如果已知X是细菌、Y是古菌，且Z有细胞核，那么结果正体现了古菌与真核生物较近的关系。实际研究会使用更长的序列和统计模型，并借助外类群等方法确定树根。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 从热泉中分离出一种单细胞生物：无细胞核，细胞壁不含肽聚糖，膜脂以醚键连接。它属于哪个域？</p>
+<p><strong>分析步骤：</strong></p>
+<li>无细胞核：初步排除真核域。</li>
+<li>无肽聚糖：倾向古菌，但少数细菌也缺少肽聚糖，不能单凭此点判断。</li>
+<li>醚键膜脂：这是支持古菌的有力证据。</li>
+<li>验证：测定16S rRNA基因序列，并与数据库比对。</li>
+<p><strong>结论：</strong> 它最可能属于古菌域。注意，“生活在热泉”不能作为判断依据，因为细菌也可嗜热，许多古菌则生活在土壤、海洋或人体肠道等温和环境中。</p>
+<p><strong>延伸思考：</strong> 近年对阿斯加德古菌（Asgard archaea）的基因组研究提示，真核生物可能起源于古菌内部。若如此，生命树的主干更接近“两域”格局。这说明分类系统是可随证据修正的科学假说。</p>
+<pre class="mermaid">graph TD
+    L["最后共同祖先"] --> B["细菌域"]
+    L --> AE["古菌与真核的共同祖先"]
+    AE --> A["古菌域"]
+    AE --> E["真核域"]</pre>
+<p><em>图：经典三域系统的演化关系，古菌域与真核域互为最近的类群。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

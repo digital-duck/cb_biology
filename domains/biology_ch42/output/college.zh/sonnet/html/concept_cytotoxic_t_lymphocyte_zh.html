@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cytotoxic T Lymphocyte | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cytotoxic-t-lymphocyte-细胞毒性t淋巴细胞">Cytotoxic T Lymphocyte（细胞毒性T淋巴细胞）</h2>
+<p><strong>定义</strong>：细胞毒性T淋巴细胞（CTL）是活化后能直接杀死靶细胞的CD8⁺ T细胞。它用T细胞受体（TCR）识别靶细胞表面由MHC I类分子呈递的抗原肽，CD8分子则结合MHC I，起稳定作用。几乎所有有核细胞都表达MHC I，并不断展示胞内蛋白的片段，因此CTL能发现被病毒感染或发生癌变的细胞。</p>
+<p>初始CD8⁺ T细胞需先在淋巴结中被树突状细胞激活（抗原信号加共刺激信号，常需CD4⁺辅助性T细胞协助），经克隆扩增后才成为效应CTL。杀伤时，CTL与靶细胞形成免疫突触，定向释放颗粒：<strong>穿孔素</strong>帮助<strong>颗粒酶</strong>进入靶细胞胞质，颗粒酶激活胱天蛋白酶（caspase）等途径，引发细胞凋亡。CTL还可通过Fas配体诱导凋亡。完成杀伤后，它能脱离并攻击下一个靶细胞。</p>
+<pre class="mermaid">flowchart LR
+    A["CTL的TCR识别<br>MHC I–抗原肽"] --> B["形成免疫突触"]
+    B --> C["释放穿孔素与颗粒酶"]
+    C --> D["颗粒酶进入靶细胞"]
+    D --> E["激活凋亡途径"]
+    E --> F["靶细胞死亡"]</pre>
+<p><em>图：CTL通过穿孔素–颗粒酶途径杀伤靶细胞的过程。</em></p>
+<p><strong>例题</strong>：小鼠感染病毒X后，取其CTL与四种细胞分别混合。该小鼠的MHC单倍型为 $H\text{-}2^b$。哪种细胞会被明显裂解？</p>
+<p>| 靶细胞 | MHC单倍型 | 感染情况 | 结果 | |---|---|---|---| | ① | $H\text{-}2^b$ | 病毒X | 裂解 | | ② | $H\text{-}2^b$ | 未感染 | 不裂解 | | ③ | $H\text{-}2^k$ | 病毒X | 不裂解 | | ④ | $H\text{-}2^b$ | 病毒Y | 不裂解 |</p>
+<p><strong>分析</strong>：CTL要求“正确的抗原肽”和“正确的MHC”同时满足，这称为<strong>MHC限制性</strong>。②缺少病毒抗原，③的MHC不匹配，④呈递的是另一种病毒的肽段（假设两种病毒无交叉反应）。</p>
+<p><strong>解题应用</strong>：某肿瘤起初能被CTL清除，复发后却不再被杀伤。检测发现肿瘤抗原仍正常表达，但 $\beta_2$ 微球蛋白基因失活。原因是什么？</p>
+<p><strong>推理步骤</strong>：</p>
+<li>$\beta_2$ 微球蛋白是MHC I稳定折叠并到达细胞表面所必需的组分。</li>
+<li>它缺失后，即使抗原存在，也无法被有效呈递。</li>
+<li>TCR识别不到靶标，肿瘤因而发生<strong>免疫逃逸</strong>。</li>
+<p><strong>延伸思考</strong>：这种肿瘤反而可能更易被自然杀伤（NK）细胞攻击，因为MHC I缺失解除了NK细胞的一种重要抑制信号（但通常还需要活化信号）。治疗上，单纯用PD-1抑制剂解除T细胞抑制，对完全缺失MHC I的肿瘤细胞效果可能有限。遇到此类题目，可依次检查：抗原、呈递、识别、杀伤，找出哪一环中断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

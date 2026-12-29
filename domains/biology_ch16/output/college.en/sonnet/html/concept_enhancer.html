@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enhancer | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enhancer">Enhancer</h2>
+<p>An <strong>enhancer</strong> is a DNA segment that binds certain transcription factors to increase transcription of a target gene. It can lie upstream, downstream, or within an intron, sometimes hundreds of thousands of base pairs away. The DNA between the enhancer and the <strong>promoter</strong> can loop out, bringing the bound proteins close to the promoter, where they help RNA polymerase II begin transcription.</p>
+<p>Enhancers help explain how cells with the same genome express different genes. An enhancer is active only when a cell contains the right combination of transcription factors and those proteins can reach the DNA. A single gene may have several enhancers, each controlling expression in a different tissue or developmental stage.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>The <em>Sonic hedgehog</em> (<em>SHH</em>) gene helps pattern the developing limb. The enhancer that controls it there lies about 1 million base pairs away, inside an intron of a different gene.</p>
+<li>In a normal limb bud, this enhancer drives <em>SHH</em> expression on the pinky side only.</li>
+<li>Certain point mutations in the enhancer also switch <em>SHH</em> on at the thumb side, producing extra digits.</li>
+<li>The SHH protein is unchanged. The mutation alters <em>where</em> the gene is expressed, not <em>what</em> it encodes.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You suspect that DNA fragment X is a liver enhancer. You join it to a promoter and a "reporter" gene whose protein product produces light. You then measure light output (arbitrary units) in cultured cells.</p>
+<p>| DNA construct | Liver cells | Muscle cells | |---|---|---| | Promoter only | 200 | 200 | | Promoter + X | 3,000 | 220 | | Promoter + X reversed, placed downstream | 2,800 | 210 |</p>
+<p>What can you conclude?</p>
+<p><strong>Step 1: Compare each result</strong> with the promoter-only result in the same cell type.</p>
+$$\text{Liver: } \frac{3000}{200} = 15 \qquad \text{Muscle: } \frac{220}{200} = 1.1$$
+<p>X increases output 15 times in liver cells but only 1.1 times in muscle cells.</p>
+<p><strong>Step 2: Test position and orientation.</strong> The reversed, downstream construct still gives $2800/200 = 14$ times the control output in liver cells. This flexibility is characteristic of enhancers, whereas a promoter depends on its orientation and position next to the transcription start site.</p>
+<p><strong>Step 3: Interpret specificity.</strong> The likely explanation for the difference between cell types is that liver cells contain transcription factors that bind X and activate transcription, while muscle cells lack them.</p>
+<p><strong>Conclusion:</strong> X behaves as a liver-specific enhancer in this assay. To show that it regulates a particular gene in its natural chromosomal location, you could delete X from the chromosome and check whether that gene's mRNA level falls in liver cells.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

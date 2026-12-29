@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pcr | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pcr">Pcr</h2>
+<p>The <strong>polymerase chain reaction (PCR)</strong> is a method for copying a specific stretch of DNA many times in a test tube. A reaction contains template DNA, two short single-stranded <strong>primers</strong> that flank the target, a heat-stable DNA polymerase (such as <em>Taq</em>), the four dNTPs, and a buffer containing $\text{Mg}^{2+}$. Each cycle has three steps:</p>
+<li><strong>Denaturation</strong> (about 95 °C): the two DNA strands separate.</li>
+<li><strong>Annealing</strong> (about 50–65 °C): primers base-pair with their complementary sequences.</li>
+<li><strong>Extension</strong> (about 72 °C for <em>Taq</em>): polymerase adds nucleotides to each primer's 3′ end.</li>
+<p>Because each new strand can serve as a template in the next cycle, the target accumulates exponentially:</p>
+$$N = N_0(1+E)^n$$
+<p>Here $N_0$ is the starting number of target copies, $n$ is the number of cycles, and $E$ is the efficiency ($E = 1$ means perfect doubling).</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A sample contains 100 copies of a target. How many copies are expected after 30 cycles?</p>
+<li>At $E = 1$: $N = 100 \times 2^{30} \approx 1.1 \times 10^{11}$</li>
+<li>At $E = 0.90$: $N = 100 \times 1.9^{30} \approx 2.3 \times 10^{10}$</li>
+<p>A 10-percentage-point drop in efficiency cuts the yield almost fivefold, because the loss compounds every cycle. In real reactions, growth eventually plateaus as reagents are consumed and product strands reanneal to each other, so the equation applies only to the exponential phase.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Design primers</strong> for a target whose top strand is:</p>
+<p>5′-<strong>ATGCGTACCTGA</strong> ... <strong>GGATCCTTAGCA</strong>-3′</p>
+<p>The forward primer matches the left end of this strand: 5′-ATGCGTACCTGA-3′.</p>
+<p>The reverse primer must bind the top strand at the right end and point back toward the left. It is therefore the <em>reverse complement</em> of that end: 5′-TGCTAAGGATCC-3′.</p>
+<p>Next, check that the primers will anneal at similar temperatures. A rough estimate for short oligonucleotides is $T_m \approx 2(A+T) + 4(G+C)$ in °C. Each primer has six A/T and six G/C bases, giving $T_m \approx 36$ °C. The pair is matched, but these 12-nucleotide teaching primers are short. Practical primers are usually 18–25 nucleotides, which improves specificity and permits higher annealing temperatures.</p>
+<p><strong>Now troubleshoot:</strong> Your gel shows the expected band, but also several unwanted bands. The likely problem is primers binding to partially matching sites. Try raising the annealing temperature, which destabilizes mismatched pairing. If a band appears in the <em>no-template control</em>, however, suspect contaminating DNA and replace reagents rather than adjusting temperatures.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

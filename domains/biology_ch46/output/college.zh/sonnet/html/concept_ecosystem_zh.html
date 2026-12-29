@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecosystem | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecosystem">Ecosystem</h2>
+<p><strong>生态系统</strong>（ecosystem）是指某一特定区域内的全部生物（生物群落，community）与它们所处的非生物环境（abiotic factors，如阳光、水、温度、土壤和无机盐）共同构成、并相互作用的整体。判断一个对象是否为生态系统，关键看两点：是否同时包含生物和非生物成分，以及两者之间是否存在联系。生态系统可以小到一个水族箱，也可以大到整片海洋。</p>
+<p>两个核心过程把各成分连接起来：</p>
+<li><strong>能量单向流动</strong>：能量主要由生产者通过光合作用固定，沿食物链传递，并在每一级以热的形式散失，不能循环利用。</li>
+<li><strong>物质循环</strong>：碳、氮等元素在生物与环境之间反复利用，分解者在其中起关键作用。</li>
+<pre class="mermaid">flowchart LR
+    S["阳光"] --> P["生产者"]
+    P --> C["消费者"]
+    P --> D["分解者"]
+    C --> D
+    D --> N["无机环境（二氧化碳、水、无机盐）"]
+    N --> P
+    P --> H["热能散失"]
+    C --> H
+    D --> H</pre>
+<p><em>图：能量从阳光进入系统，最终以热能散失；物质则经分解者返回无机环境，再被生产者利用。</em></p>
+<h3 id="例题">例题</h3>
+<p>某池塘中，藻类每年固定的能量为 $20000\ \text{kJ/m}^2$。浮游动物同化了 $2400\ \text{kJ/m}^2$，小鱼同化了 $300\ \text{kJ/m}^2$。求相邻营养级间的能量传递效率。</p>
+$$\text{传递效率}=\frac{\text{本营养级同化量}}{\text{上一营养级同化量}}\times 100\%$$
+<li>藻类 → 浮游动物：$2400/20000 = 12\%$</li>
+<li>浮游动物 → 小鱼：$300/2400 = 12.5\%$</li>
+<p>可见大部分能量没有进入下一营养级，而是用于呼吸消耗、流向分解者或暂未被利用。这解释了为什么食物链通常较短。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境</strong>：大量含磷污水排入上述池塘，几周后鱼类大批死亡。请分析原因并提出对策。</p>
+<p><strong>分析思路</strong>：从非生物因素的变化入手，逐步追踪它对生物的影响。</p>
+<li>磷增加，藻类暴发性繁殖（富营养化）。</li>
+<li>表层藻类遮光，深层植物因光合作用减弱而死亡。</li>
+<li>分解者分解大量死亡的藻类和植物，消耗大量溶解氧。</li>
+<li>水体缺氧，鱼类死亡。</li>
+<p><strong>对策</strong>：首先截断磷的来源，再考虑种植挺水植物吸收多余养分（需定期收割移出，否则养分会重新回到水中），必要时人工增氧。</p>
+<p><strong>自测</strong>：若只给池塘增氧而不控制污水，问题能否根治？请用上面的因果链说明理由。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

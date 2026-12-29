@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allopolyploidy | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="异源多倍体">异源多倍体</h2>
+<p><strong>定义</strong>：异源多倍体（allopolyploid）是指细胞中含有来自两个或多个不同物种的染色体组，且染色体组数多于两个的生物。它通常经过两步形成：先是两个物种杂交，再发生染色体加倍。</p>
+<p>种间杂种往往不育，因为来自双亲的染色体缺少同源配对对象，减数分裂时无法正常联会和分离，难以产生可育配子。染色体加倍后，每条染色体都有了完全相同的"伙伴"，育性便可能恢复。加倍可以源于受精后有丝分裂异常，也可以源于减数分裂产生的未减数配子。新形成的异源多倍体与亲本之间通常存在生殖隔离，因此这是植物快速形成新物种的重要途径。</p>
+<p><strong>例题</strong>：萝卜（$2n=18$，记为 RR）与甘蓝（$2n=18$，记为 CC）杂交。F₁ 及其加倍后代各有多少条染色体？育性如何？</p>
+<li>萝卜配子含 $n=9$（R），甘蓝配子含 $n=9$（C）。</li>
+<li>F₁ 为 RC，共 $9+9=18$ 条。R 与 C 染色体基本不能配对，因此高度不育。</li>
+<li>加倍后为 RRCC，共 $36$ 条，减数分裂时可形成 $18$ 个二价体，育性得以恢复。</li>
+<p>注意：F₁ 与亲本的染色体<strong>数目</strong>相同，但<strong>组成</strong>不同。判断能否配对要看染色体来源，不能只看总数是否为偶数。</p>
+<p><strong>解题应用</strong>：欧洲油菜（AACC，$2n=38$）由白菜型油菜（AA，$2n=20$）与甘蓝（CC）经杂交和加倍形成。育种者想把白菜型油菜的抗病基因导入欧洲油菜，于是让两者杂交。请分析子代的染色体构成。</p>
+<li><strong>推配子</strong>：欧洲油菜配子为 AC，含 $19$ 条；白菜型油菜配子为 A，含 $10$ 条。</li>
+<li><strong>合子</strong>：子代为 AAC，共 $29$ 条。</li>
+<li><strong>分析配对</strong>：理想情况下，两套 A 组形成 $10$ 个二价体，C 组的 $9$ 条染色体成为单价体。</li>
+<li><strong>预测结果</strong>：单价体随机分配，许多配子染色体数目不平衡，因此子代育性通常降低。</li>
+<li><strong>育种对策</strong>：让子代与欧洲油菜连续回交，并在每一代筛选抗病且育性良好的植株。抗病基因位于 A 组，可通过 A 染色体间的交换稳定保留。</li>
+<p><strong>通用解题步骤</strong>：先写出各亲本的染色体组符号，再推配子、合并成合子，最后检查每个染色体组是否有配对对象。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

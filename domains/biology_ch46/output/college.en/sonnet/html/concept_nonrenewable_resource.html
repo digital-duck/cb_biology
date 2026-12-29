@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nonrenewable Resource | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nonrenewable-resource">Nonrenewable Resource</h2>
+<p>A <strong>nonrenewable resource</strong> is a natural material or energy source that forms so slowly, relative to how fast we use it, that its supply is effectively fixed on a human timescale. Fossil fuels (coal, petroleum, natural gas) take millions of years to form. Metal ores and uranium are also nonrenewable. The key test is the comparison of rates: if use greatly exceeds replenishment, the stock shrinks. Even groundwater can behave as nonrenewable when pumping far outpaces recharge.</p>
+<p>Two quantities are easy to confuse. The <strong>resource</strong> is the total amount that exists in the Earth, while the <strong>reserve</strong> is the portion that can be extracted profitably with current technology. Reserves can grow through new discoveries, better technology, or higher prices, even as the total resource declines.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A hypothetical metal has reserves of $R = 1000$ million tonnes, and the world mines $P = 20$ million tonnes per year. How long will the reserves last?</p>
+<p>If use stays constant, the <strong>reserves-to-production ratio</strong> gives</p>
+$$T = \frac{R}{P} = \frac{1000}{20} = 50 \text{ years}$$
+<p>This is not a firm prediction of when the metal will "run out." It is a snapshot that assumes both reserves and consumption stay unchanged.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose demand for the same metal grows by 3% per year ($r = 0.03$). For continuously compounded growth, the time needed to use up the reserves is</p>
+$$T = \frac{1}{r}\ln\left(1 + \frac{rR}{P_0}\right)$$
+<p>where $P_0$ is the current annual production. Substituting:</p>
+$$T = \frac{1}{0.03}\ln\left(1 + \frac{(0.03)(1000)}{20}\right) = \frac{\ln 2.5}{0.03} \approx 31 \text{ years}$$
+<p>Modest growth cuts the lifetime from 50 years to about 31.</p>
+<p>Now suppose exploration <strong>doubles</strong> the reserves to 2000 million tonnes:</p>
+$$T = \frac{\ln 4}{0.03} \approx 46 \text{ years}$$
+<p>Doubling the supply adds only about 15 years, and still does not restore the original 50-year estimate. When consumption grows exponentially, slowing demand can matter as much as finding more.</p>
+<p><strong>Try it:</strong> Recycling reduces the need for newly mined metal to 12 million tonnes per year, with no growth. How long would the original 1000 million tonnes last? You should get about 83 years. Recycling stretches a nonrenewable resource but cannot make it last forever, because some material is always lost and demand must still be met.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gills | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gills">Gills</h2>
+<p><strong>鳃（gills）</strong>是水生生物从水中摄取溶解氧、同时排出二氧化碳的呼吸器官。鱼鳃由鳃弓、鳃丝和鳃小片组成。氧靠扩散进入血液，扩散速率可用菲克定律概括：</p>
+$$\text{扩散速率} \propto \frac{A \times \Delta P}{d}$$
+<p>其中 $A$ 为交换面积，$\Delta P$ 为膜两侧的氧分压差，$d$ 为扩散距离。大量鳃小片增大了 $A$；鳃小片壁极薄，缩短了 $d$；血流不断带走氧，水流不断补充氧，从而维持 $\Delta P$。</p>
+<p>鱼类还利用<strong>逆流交换</strong>：水与鳃小片内的血液流向相反，血液在前进中不断遇到含氧更高的水，因此整段交换面上都能保持分压差。</p>
+<h3 id="例题">例题</h3>
+<p>设进入鳃的水 $P_{O_2}=150$ mmHg，血液为 $40$ mmHg。比较两种流向下血液离开鳃时的 $P_{O_2}$（简化假设：两侧流体携氧能力相同）。</p>
+<li><strong>并流</strong>：水和血液同向流动，分压逐渐靠拢，最多在中间值达到平衡：$(150+40)/2=95$ mmHg。此后 $\Delta P=0$，净扩散停止。</li>
+<li><strong>逆流</strong>：血液出口正对着新鲜的入水，理论上可接近 $150$ mmHg，实际值（如 $130$ mmHg）仍能明显高于 $95$ mmHg。</li>
+<p>可见逆流的优势来自流向安排，并不需要额外消耗能量来运输氧分子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>某鱼的通水量为 $1.0$ L/min，入水溶氧 $8$ mg/L，出水 $2$ mg/L。水温升高后，入水溶氧降为 $6$ mg/L，鱼的耗氧需求升至 $9$ mg/min。若摄取率不变，通水量应为多少？</p>
+<p><strong>第一步：求摄取率。</strong></p>
+$$E=\frac{8-2}{8}=75\%$$
+<p><strong>第二步：列出供需关系。</strong>设通水量为 $V$，则摄氧速率 $=V \times C_{入} \times E$：</p>
+$$9 = V \times 6 \times 0.75$$
+<p><strong>第三步：求解。</strong>得 $V=2.0$ L/min，是原来的两倍。</p>
+<p><strong>结论：</strong>升温造成“双重压力”：水中溶氧减少，而鱼的需氧量增加（由原来的 $6$ mg/min 升至 $9$ mg/min）。加快通水本身也要耗能耗氧，因此热浪期间鱼类容易缺氧。</p>
+<p><strong>思考：</strong>鱼离开水后，空气含氧更多，为什么反而会窒息？提示：失去水的浮力支撑后，鳃小片会塌陷粘连，使 $A$ 急剧减小。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

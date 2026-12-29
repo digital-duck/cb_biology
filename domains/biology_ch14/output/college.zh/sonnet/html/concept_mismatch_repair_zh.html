@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mismatch Repair | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mismatch-repair">Mismatch Repair</h2>
+<p><strong>錯配修復</strong>（mismatch repair, MMR）是 DNA 複製後的修正系統，專門處理聚合酶校對功能漏掉的錯誤，包括鹼基錯配（如 G–T），以及重複序列中因鏈滑動造成的小型插入或缺失環。</p>
+<p>關鍵難題在於：錯配的兩個鹼基本身都是正常鹼基，細胞必須判斷<strong>哪一股是新合成的</strong>。大腸桿菌靠甲基化辨認：Dam 甲基化酶會在 GATC 序列的腺嘌呤上加甲基，但新股要過一段時間才會被甲基化。修復步驟如下：</p>
+<li><strong>MutS</strong> 辨認並結合錯配處。</li>
+<li><strong>MutL</strong> 加入，活化 <strong>MutH</strong>。</li>
+<li>MutH 在半甲基化的 GATC 處切開<strong>未甲基化的新股</strong>。</li>
+<li>解旋酶與外切酶移除從切口到略過錯配處的片段。</li>
+<li>DNA 聚合酶 III 補合，DNA 連接酶封口。</li>
+<p>真核生物有 MutS、MutL 的同源蛋白（如 MSH2、MLH1），但不靠 GATC 甲基化辨股，而主要利用新股上的切口（例如岡崎片段之間的不連續處）。</p>
+<h3 id="範例">範例</h3>
+<p><strong>題目：</strong> 大腸桿菌複製後出現一個 G–T 錯配。模板股（已甲基化）此處為 G，新股為 T。修復後是什麼鹼基對？若誤修了模板股呢？</p>
+<p><strong>解答：</strong> 正確修復會切除新股的 T，依模板 G 補入 C，得到 <strong>G–C</strong>，恢復原序列。若誤切模板股的 G，則會依 T 補入 A，得到 <strong>A–T</strong>。再次複製後，這個改變就固定為突變。</p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong> 假設複製聚合酶經校對後的錯誤率約為每鹼基 $10^{-7}$，MMR 能修正其中 99%。複製一個 $4.6\times10^{6}$ 鹼基對的基因組（每次複製合成約 $9.2\times10^{6}$ 個核苷酸），預期留下多少錯誤？</p>
+<p><strong>步驟一：</strong> 無 MMR 時：</p>
+$$9.2\times10^{6}\times10^{-7}=0.92$$
+<p><strong>步驟二：</strong> 有 MMR 時，僅 1% 的錯誤殘留：</p>
+$$0.92\times0.01=0.0092$$
+<p><strong>解讀：</strong> 缺少 MMR 會使突變率提高約 100 倍。</p>
+<p><strong>延伸思考：</strong> 若細胞過量表現 Dam，新股幾乎立即被甲基化，會發生什麼事？由於 MutH 無法在完全甲基化的位點切割，也就失去修復的切入點，許多錯配會保留下來，突變率因而上升。</p>
+<p>在人類中，<em>MSH2</em> 或 <em>MLH1</em> 等基因缺陷會導致<strong>林奇症候群</strong>，提高大腸癌等癌症的風險；其腫瘤常呈現<strong>微衛星不穩定性</strong>，即短重複序列的長度發生改變。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

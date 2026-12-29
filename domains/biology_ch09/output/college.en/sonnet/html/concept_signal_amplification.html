@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal Amplification | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="signal-amplification">Signal Amplification</h2>
+<p><strong>Signal amplification</strong> is the increase in the number of activated molecules from one step of a signaling pathway to the next. It occurs when an activated protein stays active long enough to act on many targets. An enzyme can convert many substrate molecules, so a few bound ligands can change millions of molecules inside a cell.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Epinephrine triggers glycogen breakdown in liver cells. Suppose one occupied receptor activates 10 G proteins, and use the illustrative values below. Assume every molecule finds an available target.</p>
+<p>| Step | Calculation | Product | |---|---|---| | Each G protein activates one adenylyl cyclase | $10 \times 1$ | 10 active cyclases | | Each cyclase makes 100 cAMP | $10 \times 100$ | 1,000 cAMP | | 4 cAMP release 2 active protein kinase A (PKA) subunits | $(1000/4) \times 2$ | 500 PKA subunits | | Each PKA subunit activates 10 phosphorylase kinases | $500 \times 10$ | 5,000 kinases | | Each kinase activates 10 glycogen phosphorylases | $5000 \times 10$ | 50,000 phosphorylases | | Each phosphorylase releases 100 glucose 1-phosphate | $50{,}000 \times 100$ | $5 \times 10^6$ molecules |</p>
+<p>Not every step amplifies. Each G protein activates only one cyclase, and several cAMP molecules are needed to activate PKA. The large gains come from catalytic steps.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem 1:</strong> A drug inhibits phosphodiesterase, the enzyme that degrades cAMP. Predict its effect on a liver cell receiving a weak epinephrine signal.</p>
+<p><strong>Approach:</strong></p>
+<li>Locate the target: phosphodiesterase normally turns the signal off.</li>
+<li>Trace the immediate effect: cAMP survives longer, so its concentration rises.</li>
+<li>Follow the cascade: more PKA is activated, increasing glycogen breakdown.</li>
+<li>Check limits: the response cannot grow indefinitely, because the amounts of PKA, downstream enzymes, and glycogen are finite.</li>
+<p>The drug should therefore strengthen and prolong the response.</p>
+<p><strong>Problem 2:</strong> A mutation causes each adenylyl cyclase to make only 50 cAMP instead of 100. How does this change the output from one occupied receptor?</p>
+<p><strong>Approach:</strong></p>
+<li>Recalculate the affected step: $10 \times 50 = 500$ cAMP.</li>
+<li>Carry the new value forward: 500 cAMP release 250 PKA subunits, which lead to 2,500 active kinases and then 25,000 active phosphorylases.</li>
+<li>Calculate the output: $25{,}000 \times 100 = 2.5 \times 10^6$ glucose 1-phosphate molecules.</li>
+<p>In this model, halving the gain at one step halves the final output, even though all later enzymes work normally. In a real cell, the effect also depends on whether any downstream step is saturated (already working at its maximum capacity). If it is, a change in an earlier step may have a smaller effect on the final response.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

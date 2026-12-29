@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phylogeny | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phylogeny">Phylogeny</h2>
+<p><strong>Phylogeny</strong> is the evolutionary history of an organism or group of organisms, showing how they descended from common ancestors. Biologists draw this history as a branching tree, which is a hypothesis that can be revised as new evidence appears.</p>
+<p>To read a tree, start with its parts. The ends of the branches are the organisms being compared. Each branch point represents the most recent common ancestor of the lineages that split there. Two groups that split from the same branch point are each other's closest relatives in the tree. A complete branch of the tree consists of an ancestor plus <em>all</em> of its descendants.</p>
+<p>Trees are built from shared traits, both anatomical and molecular. The most informative are features that first appeared in a common ancestor and were passed to its descendants. Similarity can mislead, however. Bird wings and insect wings evolved independently, so they do not indicate close kinship.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Use the data below to build a tree (1 = trait present).</p>
+<p>| Organism | Jaws | Four limbs | Amniotic egg | Hair | |---|---|---|---|---| | Lamprey | 0 | 0 | 0 | 0 | | Trout | 1 | 0 | 0 | 0 | | Frog | 1 | 1 | 0 | 0 | | Lizard | 1 | 1 | 1 | 0 | | Mouse | 1 | 1 | 1 | 1 |</p>
+<p>The lamprey lacks all four traits, so it serves as a reference point outside the group that shares them. Traits shared by more of these organisms arose earlier: jaws first, then four limbs, then the amniotic egg, and finally hair.</p>
+<pre class="mermaid">flowchart LR
+    R(( )) --> L[Lamprey]
+    R -->|jaws| A((A))
+    A --> T[Trout]
+    A -->|four limbs| B((B))
+    B --> F[Frog]
+    B -->|amniotic egg| C((C))
+    C --> Z[Lizard]
+    C -->|hair| M[Mouse]</pre>
+<p><em>Tree of five vertebrates, with each trait marked on the branch where it arose.</em></p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Is a frog more closely related to a trout or to a mouse?</p>
+<p><strong>Strategy:</strong> Compare most recent common ancestors, not physical resemblance or the order of the branch ends. The frog and mouse share the ancestor at point B. The frog and trout share only the ancestor at point A, which is older. Therefore, the frog is more closely related to the mouse.</p>
+<p><strong>Try it:</strong> Do trout, frogs, and lizards make up a complete branch? Check whether any descendant of their common ancestor is missing. Their most recent common ancestor is at point A, which also gave rise to the mouse. Because the group leaves out the mouse, it is not a complete branch.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

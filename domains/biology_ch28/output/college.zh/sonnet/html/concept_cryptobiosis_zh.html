@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cryptobiosis | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cryptobiosis">Cryptobiosis</h2>
+<p><strong>隐生</strong>（cryptobiosis）是生物在不利环境中进入的一种可逆的“暂停”状态：代谢降到极低甚至无法检测，生长与繁殖停止；条件恢复后，生命活动重新启动。它不同于冬眠，冬眠动物的代谢虽然减慢，但仍明显在进行。</p>
+<p>按诱因不同，隐生主要分为<strong>脱水隐生</strong>（干燥）、<strong>低温隐生</strong>（冻结）、<strong>渗透隐生</strong>（高盐等）和<strong>缺氧隐生</strong>（缺氧）。缓步动物（水熊虫）脱水时会缩回头和足，蜷成桶状的“小桶”（tun）。海藻糖和缓步动物特有的无序蛋白等保护物质，可形成类似玻璃的基质，帮助稳定细胞结构；某些物种的 Dsup 蛋白还能减轻辐射造成的 DNA 损伤。</p>
+<h3 id="例题">例题</h3>
+<p>一只水熊虫湿重 $5.0\ \mu g$，含水量为 $85\%$。进入小桶状态后，含水量（占当时总质量）降至 $3\%$。它失去了原有水分的百分之多少？</p>
+<p><strong>解：</strong> 原有水量为 $5.0\times 0.85=4.25\ \mu g$，干物质为 $0.75\ \mu g$，脱水过程中视为不变。设剩余水量为 $w$：</p>
+$$\frac{w}{0.75+w}=0.03 \quad\Rightarrow\quad w\approx 0.023\ \mu g$$
+<p>失水比例为</p>
+$$\frac{4.25-0.023}{4.25}\approx 99.5\%$$
+<p>注意：含水量从 $85\%$ 降到 $3\%$，不能直接相减得出“失水 $82\%$”，因为总质量也在改变。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 同一种水熊虫分为两组，甲组在数分钟内迅速烘干，乙组在高湿度环境中用一天缓慢干燥。复水后乙组存活率远高于甲组。如何解释？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找出变量</strong>：两组最终都失水，关键差别在干燥速率。（严格实验还应控制温度和最终含水量。）</li>
+<li><strong>联系机制</strong>：缓慢干燥使动物有时间收缩成小桶，并调整或积累保护物质。</li>
+<li><strong>得出结论</strong>：隐生不是“干了就自动暂停”，而是需要主动准备的生理过程。</li>
+<li><strong>检验存活</strong>：干燥时静止不动无法区分隐生与死亡，应在复水后观察能否恢复运动，最好进一步观察能否繁殖。</li>
+<p><strong>迁移思考：</strong> 若小桶的代谢率仅为正常的 $0.01\%$，按能量消耗估算，正常状态下 $1$ 天的储备理论上可维持 $10^4$ 天（约 $27$ 年）。但这不等于它一定能存活这么久，因为氧化等损伤仍会累积，而修复能力在休眠时十分有限。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

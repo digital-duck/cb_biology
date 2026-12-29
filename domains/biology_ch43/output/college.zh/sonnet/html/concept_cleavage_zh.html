@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cleavage | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="卵裂">卵裂</h2>
+<p><strong>卵裂</strong>（cleavage）是受精卵（合子）最初进行的一系列快速有丝分裂。分裂产生的子细胞称为<strong>卵裂球</strong>。与一般细胞周期不同，卵裂期的 $G_1$、$G_2$ 期极短或缺失，细胞几乎不生长。因此细胞数目增多，胚胎总体积却基本不变，核质比逐渐升高。</p>
+<p>胚胎先形成实心细胞团<strong>桑葚胚</strong>（约16–32个细胞），再发育为内部出现<strong>囊胚腔</strong>的<strong>囊胚</strong>（哺乳动物中称为胚泡）。</p>
+<p>卵黄会阻碍胞质分裂，因此其含量和分布影响卵裂方式：卵黄较少或中等时，整个卵被分开，称<strong>完全卵裂</strong>（如海胆、蛙）；卵黄很多时只有部分胞质分裂，称<strong>不完全卵裂</strong>（如鸟类、多数鱼类和昆虫）。</p>
+<h3 id="例题">例题</h3>
+<p>一个直径 $100\ \mu\text{m}$ 的球形卵经过5次卵裂。假设每次分裂都均等、同步，且总体积不变，求卵裂球的数目和直径。</p>
+<p><strong>解：</strong> 细胞数为 $2^5=32$。每个卵裂球的体积是原来的 $1/32$，而体积与直径的立方成正比，所以</p>
+$$d=\frac{100}{\sqrt[3]{32}}\approx 31.5\ \mu\text{m}$$
+<p>全部细胞的总表面积则变为原来的 $32\times(1/\sqrt[3]{32})^2=\sqrt[3]{32}\approx 3.2$ 倍。可见卵裂提高了表面积与体积之比，有利于物质交换。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 某蛙胚在受精后90分钟完成第一次卵裂，此后每30分钟同步分裂一次。何时达到4096个细胞？</p>
+<p><strong>思路：</strong> $4096=2^{12}$，即需12次分裂。第一次之后还有11次，所以时间为 $90+11\times30=420$ 分钟，即受精后7小时。在非洲爪蟾中，大约从这一阶段起，细胞周期变长、分裂不再同步，合子基因组大规模激活，称为<strong>中期囊胚转换</strong>。</p>
+<p><strong>问题2：</strong> 用药物分别抑制蛙受精卵的转录和翻译，哪一种会更早使卵裂停止？</p>
+<p><strong>思路：</strong> 早期卵裂主要依靠卵母细胞预先储存的<strong>母源 mRNA</strong> 和蛋白质。抑制转录后，卵裂通常仍可进行到囊胚期；抑制翻译则会很快使卵裂停滞，因为每个周期都需要重新合成细胞周期蛋白B。结论是：早期卵裂不依赖新的转录，但离不开蛋白质合成。</p>
+<p><strong>解题要点：</strong> 遇到卵裂问题，先分清“数目、大小、总量”三者：细胞数按 $2^n$ 增加（仅限同步分裂），单个细胞变小，胚胎总体积近似不变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

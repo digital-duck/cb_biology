@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sound Wave | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sound-wave">Sound Wave</h2>
+<p>A <strong>sound wave</strong> is a mechanical pressure disturbance that travels through a medium (gas, liquid, or solid). A vibrating source pushes on neighboring particles, creating alternating regions of high pressure (<strong>compressions</strong>) and low pressure (<strong>rarefactions</strong>). In air and other fluids, sound is <strong>longitudinal</strong>: particles oscillate back and forth parallel to the direction the wave travels. The wave carries energy forward, but the particles only jiggle about their average positions. Because it needs particles, sound cannot cross a vacuum.</p>
+<p>Two properties largely determine what you hear:</p>
+<li><strong>Frequency</strong> $f$, the number of cycles per second (in hertz, Hz), sets <strong>pitch</strong>. Humans hear roughly 20 Hz to 20,000 Hz.</li>
+<li><strong>Amplitude</strong>, the size of the pressure variation, mainly sets <strong>loudness</strong>. Intensity is proportional to amplitude squared.</li>
+<p>Speed $v$, frequency, and wavelength $\lambda$ are related by</p>
+$$v = f\lambda$$
+<p>The medium and its conditions, such as temperature, largely determine $v$. The source determines $f$.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A tuning fork vibrates at 440 Hz. Find the wavelength in air ($v = 343$ m/s at 20 °C) and in water ($v \approx 1480$ m/s).</p>
+$$\lambda_{\text{air}} = \frac{343}{440} = 0.780\ \text{m} \qquad \lambda_{\text{water}} = \frac{1480}{440} = 3.36\ \text{m}$$
+<p>When sound passes from air into water, its frequency stays the same, so the faster speed produces a longer wavelength.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A bat emits a 50 kHz chirp in 20 °C air and hears the echo 12 ms later. (a) How far away is the insect? (b) What is the wavelength? (c) If the echo's pressure amplitude doubled, how would its intensity level change?</p>
+<p><strong>(a)</strong> The sound travels to the insect <em>and back</em>, so divide the total path by two:</p>
+$$d = \frac{vt}{2} = \frac{(343)(0.012)}{2} \approx 2.1\ \text{m}$$
+<p><strong>(b)</strong></p>
+$$\lambda = \frac{343}{50{,}000} = 6.9 \times 10^{-3}\ \text{m} = 6.9\ \text{mm}$$
+<p>Objects much smaller than a wavelength reflect sound weakly. This short wavelength, far above human hearing in frequency, helps the bat detect small prey.</p>
+<p><strong>(c)</strong> Doubling amplitude quadruples intensity $I$. In decibels (dB),</p>
+$$\Delta\beta = 10\log_{10}\left(\frac{I_2}{I_1}\right) = 10\log_{10}(4) \approx +6.0\ \text{dB}$$
+<p><strong>Strategy:</strong> Identify what the source controls ($f$) and what the medium controls ($v$), then apply $v = f\lambda$. For any echo, check whether the measured time covers a round trip.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

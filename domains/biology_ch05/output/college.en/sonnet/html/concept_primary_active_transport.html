@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primary Active Transport | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="primary-active-transport">Primary Active Transport</h2>
+<p><strong>Definition.</strong> Primary active transport is the movement of ions or molecules across a membrane, typically <em>against</em> their gradient, by a protein that directly hydrolyzes ATP:</p>
+$$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_i + \text{energy}$$
+<p>The transporter, often called a <em>pump</em>, uses this energy to change shape, exposing its binding sites to one side of the membrane and then the other. When a pump moves unequal amounts of charge in the two directions, it is <strong>electrogenic</strong>: it directly contributes to a voltage across the membrane.</p>
+<p>The classic example is the sodium–potassium pump ($\text{Na}^+/\text{K}^+$-ATPase). Each cycle exports 3 $\text{Na}^+$ and imports 2 $\text{K}^+$ per ATP.</p>
+<pre class="mermaid">flowchart LR
+    A["Pump open inward: binds 3 Na+"] --> B["ATP phosphorylates pump"]
+    B --> C["Opens outward: releases 3 Na+"]
+    C --> D["Binds 2 K+"]
+    D --> E["Phosphate released"]
+    E --> F["Opens inward: releases 2 K+"]
+    F --> A</pre>
+<p><em>One cycle of the sodium–potassium pump: phosphorylation and dephosphorylation drive the shape changes.</em></p>
+<p><strong>Worked example.</strong> A cell's pumps hydrolyze $1.0 \times 10^6$ ATP molecules per second. What is the net charge movement?</p>
+<li>$\text{Na}^+$ exported: $3 \times 1.0 \times 10^6 = 3.0 \times 10^6$ ions/s.</li>
+<li>$\text{K}^+$ imported: $2 \times 1.0 \times 10^6 = 2.0 \times 10^6$ ions/s.</li>
+<li>Net export: $1.0 \times 10^6$ positive charges/s.</li>
+<p>Each cycle therefore leaves the inside one charge more negative. However, this direct effect accounts for only a few millivolts of a typical resting potential. Most of the voltage arises from $\text{K}^+$ leaking out through channels, down the concentration gradient that the pump maintains.</p>
+<p><strong>Problem-solving application.</strong> A researcher adds ouabain, a specific inhibitor of the $\text{Na}^+/\text{K}^+$-ATPase, to animal cells. Predict the effects over time.</p>
+<p>To solve this, separate immediate effects from delayed ones.</p>
+<li><strong>Immediately:</strong> The pump's net outward current stops, so the membrane becomes slightly less negative.</li>
+<li><strong>Over minutes to hours:</strong> Leaks are no longer counteracted. Intracellular $\text{Na}^+$ rises, $\text{K}^+$ falls, and the membrane potential gradually collapses.</li>
+<li><strong>Downstream:</strong> Transport that relies on the $\text{Na}^+$ gradient, such as sodium–glucose cotransport, slows. This is <em>secondary</em> active transport because it uses ATP only indirectly. Cells may also swell as solutes accumulate and water follows.</li>
+<p><strong>Try it:</strong> A poison blocks mitochondrial ATP production. Would sodium–glucose uptake stop instantly? No. It can continue while the existing $\text{Na}^+$ gradient lasts, then declines as the pumps run short of ATP and the gradient dissipates.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dominant Recessive Traits | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dominant-recessive-traits">Dominant Recessive Traits</h2>
+<h3 id="定义">定义</h3>
+<p>在一对相对性状的纯合亲本杂交实验中，子一代（F₁）表现出来的亲本性状称为<strong>显性性状</strong>；F₁ 中未表现、但在子二代（F₂）中重新出现的性状称为<strong>隐性性状</strong>。</p>
+<p>隐性性状在 F₁ 中只是"潜伏"，并没有消失。其原因是：性状由成对的遗传因子（等位基因）控制。显性等位基因记作 $A$，隐性等位基因记作 $a$。基因型 $AA$ 和 $Aa$ 都表现显性性状，只有 $aa$ 表现隐性性状。形成配子时，成对的等位基因彼此分离，分别进入不同的配子。</p>
+<p>注意："显性"只描述杂合子中哪种性状得以表现，并不代表该性状更常见或更有利。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆的高茎对矮茎为显性。纯合高茎（$AA$）与纯合矮茎（$aa$）杂交，F₁ 自交。求 F₂ 的表现型比例。</p>
+<p><strong>第一步</strong>：亲本 $AA \times aa$，F₁ 全部为 $Aa$，均为高茎。</p>
+<p><strong>第二步</strong>：F₁ 自交（$Aa \times Aa$），雌雄配子各有 $\tfrac12 A$ 和 $\tfrac12 a$：</p>
+<p>| | $A$ | $a$ | |---|---|---| | $A$ | $AA$ | $Aa$ | | $a$ | $Aa$ | $aa$ |</p>
+<p><strong>第三步</strong>：基因型比例为 $AA:Aa:aa=1:2:1$，因此高茎与矮茎之比为 $3:1$。矮茎在 F₂ 中重新出现。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某高茎豌豆的基因型可能是 $AA$ 或 $Aa$，如何判断？</p>
+<p><strong>策略</strong>：采用<strong>测交</strong>，即让它与隐性纯合子 $aa$ 杂交。$aa$ 只提供 $a$ 配子，所以后代的表现型能直接反映待测个体产生的配子类型。</p>
+<li>若待测个体为 $AA$：后代全部高茎。</li>
+<li>若待测个体为 $Aa$：后代高茎与矮茎的预期比例为 $1:1$。</li>
+<p><strong>数据分析</strong>：测交得到 18 株高茎和 21 株矮茎。出现了矮茎后代（$aa$），说明待测个体必定提供过 $a$，故其基因型为 $Aa$。观察值接近 $1:1$，也支持这一结论。</p>
+<p>反之，若后代全为高茎，只能推断亲本<strong>很可能</strong>是 $AA$。若亲本实为 $Aa$，连续得到 $n$ 株高茎的概率为 $(\tfrac12)^n$。当 $n=10$ 时，该概率仅为 $\tfrac{1}{1024}$，因此后代数量越多，判断越可靠。</p>
+<p><strong>练习</strong>：两株高茎豌豆杂交，后代出现了矮茎。请推断双亲基因型，并求下一株后代为高茎的概率。（答案：均为 $Aa$；$\tfrac34$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

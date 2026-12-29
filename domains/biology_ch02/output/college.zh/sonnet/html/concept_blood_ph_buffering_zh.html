@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Ph Buffering | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="血液-ph-缓冲">血液 pH 缓冲</h2>
+<p><strong>血液 pH 缓冲</strong>是指人体主要依靠碳酸–碳酸氢盐–二氧化碳系统，将动脉血 pH 维持在 7.35–7.45 的机制：</p>
+$$\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}$$
+<p>血液中 $\mathrm{H^+}$ 增多时，$\mathrm{HCO_3^-}$ 与之结合，平衡左移；$\mathrm{H^+}$ 减少时，$\mathrm{H_2CO_3}$ 解离补充，平衡右移。该系统的强大之处在于它是<strong>开放系统</strong>：肺通过呼吸调节 $\mathrm{CO_2}$（数分钟内见效），肾通过排出 $\mathrm{H^+}$、回收和生成 $\mathrm{HCO_3^-}$ 进行调节（需数小时至数天）。</p>
+<p>定量关系由 Henderson–Hasselbalch 方程给出：</p>
+$$\mathrm{pH} = 6.1 + \log\frac{[\mathrm{HCO_3^-}]}{0.030 \times P_{\mathrm{CO_2}}}$$
+<p>其中 $[\mathrm{HCO_3^-}]$ 的单位为 mmol/L，$P_{\mathrm{CO_2}}$ 的单位为 mmHg。可见 pH 取决于两者的<strong>比值</strong>，而非某一项的绝对量。</p>
+<h3 id="例题">例题</h3>
+<p>正常动脉血中 $[\mathrm{HCO_3^-}] = 24$ mmol/L，$P_{\mathrm{CO_2}} = 40$ mmHg，求 pH。</p>
+<li>溶解的 $\mathrm{CO_2}$ 浓度：$0.030 \times 40 = 1.2$ mmol/L</li>
+<li>比值：$24 / 1.2 = 20$</li>
+<li>$\mathrm{pH} = 6.1 + \log 20 \approx 7.40$</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一名糖尿病患者因酮体堆积入院，测得 $[\mathrm{HCO_3^-}] = 14$ mmol/L。</p>
+<p><strong>问题 1：</strong> 若 $P_{\mathrm{CO_2}}$ 仍为 40 mmHg，pH 是多少？</p>
+$$\mathrm{pH} = 6.1 + \log\frac{14}{1.2} \approx 7.17$$
+<p>pH 低于 7.35，属于酸中毒；起因是 $\mathrm{HCO_3^-}$ 被酸消耗，故为<strong>代谢性酸中毒</strong>。</p>
+<p><strong>问题 2：</strong> 患者出现深快呼吸，$P_{\mathrm{CO_2}}$ 降至 29 mmHg，此时 pH 是多少？</p>
+$$\mathrm{pH} = 6.1 + \log\frac{14}{0.030 \times 29} \approx 7.31$$
+<p>呼吸代偿使 pH 明显回升，但仍未恢复正常。彻底纠正需要消除酮体来源（如给予胰岛素和补液），并恢复 $\mathrm{HCO_3^-}$ 储备。</p>
+<p><strong>解题步骤小结：</strong> 先看 pH 判断酸中毒或碱中毒；再看哪一项的变化能解释它（$\mathrm{HCO_3^-}$ 异常为代谢性，$P_{\mathrm{CO_2}}$ 异常为呼吸性）；最后检查另一项是否朝代偿方向变化。</p>
+<p><strong>自测：</strong> 某人 $P_{\mathrm{CO_2}} = 60$ mmHg，$[\mathrm{HCO_3^-}] = 26$ mmol/L。请计算 pH 并判断类型。（答案：约 7.26，呼吸性酸中毒。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reinforcement | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="reinforcement">Reinforcement</h2>
+<p><strong>定义</strong>：「強化」（reinforcement）是指兩個近緣族群再次接觸並發生雜交時，若雜交後代的適合度（fitness）偏低，天擇便會偏好「避免跨族群交配」的個體，使合子前隔離（prezygotic isolation）逐漸增強，兩者持續分化。合子前隔離包括求偶訊號、擇偶偏好、繁殖季節或配子相容性的差異。</p>
+<p>其邏輯是：與異族交配的個體，把生殖資源投入在難以存活或不育的後代上；只與同類交配的個體，則能留下更多有生育力的子孫。因此，造成「挑剔」的等位基因頻率上升。</p>
+<p><strong>範例</strong>：兩種蛙在部分地區分布重疊（同域），其他地區各自獨居（異域）。雄蛙鳴叫頻率（Hz）的平均值如下：</p>
+<p>| 地區 | 甲種 | 乙種 | 差距 | |---|---|---|---| | 異域 | 2000 | 2200 | 200 | | 同域 | 1800 | 2500 | 700 |</p>
+<p>同域族群的差距是異域的 $700/200 = 3.5$ 倍。這種「同域差異大於異域差異」的模式稱為生殖性狀置換（reproductive character displacement），符合強化的預測。但單憑此表還不能下定論，仍須確認：</p>
+<li>雜交後代的適合度確實較低；</li>
+<li>鳴叫差異可遺傳，而非僅由環境造成；</li>
+<li>雌蛙會依鳴叫頻率擇偶。</li>
+<p><strong>解題應用</strong>：某研究測得，同種配對平均產生 80 個可育後代，異種配對只產生 20 個。雜交配對的相對適合度為</p>
+$$w = \frac{20}{80} = 0.25$$
+<p>對雜交的選擇係數為 $s = 1 - w = 0.75$，表示每次錯配平均損失 75% 的生殖成果，因此強烈有利於辨識同類的能力。</p>
+<p>接著預測三種情境：</p>
+<li><strong>雜交後代與親代一樣健康</strong>（$s = 0$）：沒有避免雜交的選擇壓力；若基因持續交流，兩族群可能重新融合。</li>
+<li><strong>雜交後代完全不育</strong>（$s = 1$）：選擇壓力最強，但仍需族群中存在擇偶相關的遺傳變異，強化才能發生。</li>
+<li><strong>雜交後代適合度低，但遷入的基因流很大且重組頻繁</strong>：擇偶基因與造成雜交劣勢的基因容易被拆散，強化較難完成，也可能有一方先走向局部滅絕。</li>
+<p><strong>判斷訣竅</strong>：遇到考題時，依序檢查「是否接觸並雜交 → 雜交是否不利 → 合子前隔離是否增強」。若只是雜交後代不育，那是合子後隔離；因這項代價而<strong>演化出更強的交配屏障</strong>，才是強化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

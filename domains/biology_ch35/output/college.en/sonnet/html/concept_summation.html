@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summation | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="summation">Summation</h2>
+<p><strong>Summation</strong> is the process by which a neuron combines many small, graded changes in membrane potential into a single "fire or don't fire" outcome. <strong>Excitatory postsynaptic potentials (EPSPs)</strong> depolarize the membrane, moving it toward threshold. <strong>Inhibitory postsynaptic potentials (IPSPs)</strong> usually hyperpolarize it or hold it below threshold. These signals spread from the dendrites and cell body, weakening with distance, to the axon hillock and adjoining initial segment. If the combined potential there reaches threshold, an action potential begins.</p>
+<p>Summation takes two forms, which often occur together:</p>
+<li><strong>Spatial summation:</strong> inputs from <em>different</em> synapses arrive at about the same time.</li>
+<li><strong>Temporal summation:</strong> inputs from the <em>same</em> synapse arrive in such quick succession that each builds on what remains of the last.</li>
+<h3 id="worked-example">Worked example</h3>
+<p>A neuron rests at $-70$ mV and has a threshold of $-55$ mV. Three excitatory synapses and one inhibitory synapse are active simultaneously. Their effects, as measured at the hillock, are $+6$, $+5$, $+7$, and $-4$ mV. Does the neuron fire?</p>
+<p>Treating the potentials as simply additive (a useful approximation):</p>
+$$V = -70 + 6 + 5 + 7 - 4 = -56 \text{ mV}$$
+<p>The result is 1 mV short of threshold, so the neuron <strong>does not fire</strong>. Without the IPSP, it would have reached $-52$ mV and fired.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> One synapse produces a $+9$ mV EPSP at the hillock. Assume it fades by half every 10 ms. Can two signals from this synapse trigger an action potential if they arrive 10 ms apart? What about 5 ms apart?</p>
+<p><strong>Strategy:</strong> Find how much of the first EPSP remains when the second arrives, then add the two.</p>
+<p><strong>10 ms apart:</strong> Half of the first EPSP remains.</p>
+$$V = -70 + 4.5 + 9 = -56.5 \text{ mV (no action potential)}$$
+<p><strong>5 ms apart:</strong> The fraction remaining is $(1/2)^{5/10} \approx 0.71$, or about 6.4 mV.</p>
+$$V = -70 + 6.4 + 9 = -54.6 \text{ mV (action potential)}$$
+<p><strong>Interpretation:</strong> The same two inputs give different outcomes depending only on timing. A higher firing frequency at the presynaptic neuron can therefore turn a subthreshold signal into an effective one.</p>
+<p><strong>Check yourself:</strong> In the 5 ms case, suppose a $-4$ mV IPSP also reaches the hillock as the second EPSP arrives. The potential becomes $-58.6$ mV, and the neuron stays silent. When solving summation problems, identify each input's sign, its size <em>at the hillock</em>, and how much of it remains at the moment you are evaluating.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromatin | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromatin">Chromatin</h2>
+<p><strong>Chromatin</strong> is the complex of DNA and proteins that packages eukaryotic chromosomes inside the nucleus. It resembles beads on a string. In each bead, about 147 base pairs (bp) of DNA wrap roughly 1.65 times around a core of eight proteins, two copies each of four kinds. These spool proteins are rich in the positively charged amino acids lysine and arginine, which attract the negatively charged DNA backbone. Short stretches of connecting DNA join neighboring beads, and an additional protein can bind where DNA enters and leaves a bead.</p>
+<p>Packaging also regulates access to genes. Loosely packed chromatin is generally accessible to transcription machinery, while genes in densely packed chromatin are largely silent.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A diploid human cell contains about $6.4 \times 10^9$ bp of DNA. If one bead occurs every 200 bp (wrapped plus connecting DNA), how many beads and core proteins are needed?</p>
+$$\text{Beads} = \frac{6.4 \times 10^9 \text{ bp}}{200 \text{ bp}} = 3.2 \times 10^7$$
+<p>Each bead has eight core proteins:</p>
+$$3.2 \times 10^7 \times 8 = 2.6 \times 10^8 \text{ proteins}$$
+<p>DNA replication doubles the amount of DNA, so the cell needs about as many new spool proteins. This explains why their synthesis rises sharply while DNA is being copied.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You briefly treat chromatin with an enzyme that preferentially cuts exposed connecting DNA. You then remove the proteins and separate the DNA by size on a gel. What pattern should you see, and what would longer digestion produce?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Brief digestion cuts only <em>some</em> connecting stretches, leaving pieces that contain one, two, three, or more beads.</li>
+<li>With a 200 bp repeat, the gel shows a "ladder" of bands near 200, 400, 600 bp, and so on.</li>
+<li>Longer digestion cuts more sites and trims the remaining ends. Larger bands fade, and DNA accumulates near 147 bp, the length protected by the protein core.</li>
+<p><strong>Extension:</strong> Suppose the region that switches on a gene is digested much faster in liver cells than in neurons. That region is likely more accessible in liver cells, consistent with more open chromatin there. One possible cause is the addition of acetyl groups to the spool proteins. This neutralizes positive charges on lysines, weakening compaction, and creates binding sites for regulatory proteins. To test this, you could compare the amount of this modification at that region in both cell types. Accessibility alone does not prove the gene is being transcribed, so you would also measure its RNA.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

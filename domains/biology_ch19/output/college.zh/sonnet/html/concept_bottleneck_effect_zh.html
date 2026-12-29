@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bottleneck Effect | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bottleneck-effect">Bottleneck Effect</h2>
+<p><strong>瓶颈效应</strong>（bottleneck effect）是指自然灾害、疾病或人类活动使种群数量在短期内急剧减少，只有少数个体存活并繁殖后代，从而使遗传漂变显著增强的现象。关键在于，存活者主要由“运气”决定，而非因为它们更适应环境。因此，幸存种群的等位基因频率可能与原种群大不相同，一些稀有等位基因会彻底丢失。即使个体数量日后回升，遗传多样性也不会随之迅速恢复，新的变异只能靠突变（长期积累）或来自其他种群的基因流补充。</p>
+<h3 id="例题">例题</h3>
+<p>某二倍体种群中，等位基因 $a$ 的频率为 $0.1$。一场洪水后只剩 5 个个体。假设这 10 个等位基因是从原种群中随机独立抽取的，$a$ 完全丢失的概率是多少？</p>
+<p>每次抽到的不是 $a$ 的概率为 $0.9$，因此：</p>
+$$P(\text{丢失}) = (1-0.1)^{10} = 0.9^{10} \approx 0.35$$
+<p>若幸存者有 500 个个体（1000 个等位基因），丢失概率为 $0.9^{1000} \approx 1.7\times10^{-46}$，几乎为零。可见<strong>种群越小，随机丢失越容易发生</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 北象海豹在19世纪因人类捕猎而数量锐减，可能不足100头；如今已超过10万头，但遗传多样性仍然很低。某同学认为：“数量已经恢复，所以瓶颈的影响消失了。”请评价这一说法，并估算：若有效种群大小 $N_e=10$ 并持续5代，杂合度还剩多少？</p>
+<p><strong>分析：</strong> 杂合度（个体在某基因座上携带两个不同等位基因的预期比例）可衡量遗传多样性。仅考虑漂变时：</p>
+$$H_t = H_0\left(1-\frac{1}{2N_e}\right)^t$$
+<p>代入数值（此为假设情景，并非北象海豹的实测参数）：</p>
+$$\frac{H_5}{H_0} = (0.95)^5 \approx 0.77$$
+<p>即约 23% 的杂合度丢失。该同学的说法不正确：数量增长只能减缓进一步的漂变，不能找回已丢失的等位基因。遗传多样性低的种群，在面对新病原体或环境变化时，可供自然选择作用的变异较少，灭绝风险可能更高。</p>
+<p><strong>解题提示：</strong> 判断是否为瓶颈效应，应检查三点：种群是否骤减；存活是否基本随机；事后多样性是否下降。如果个体因携带抗病基因而存活，主要机制是<strong>自然选择</strong>；如果是少数个体迁出并建立新种群，则属于与瓶颈效应相近的<strong>奠基者效应</strong>（founder effect）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pigment | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pigment-色素">Pigment（色素）</h2>
+<p><strong>色素</strong>是能选择性吸收特定波长可见光、并反射或透射其余光的分子，我们看到的颜色来自后者。吸收的关键在于能级：只有当光子能量与分子中电子的能级差匹配时，电子才会跃迁到高能级。许多色素含有较长的<strong>共轭体系</strong>（单、双键交替排列）。一般来说，共轭体系越长，能级差越小，吸收的波长越长。</p>
+<p>光子能量与波长的关系为：</p>
+$$E=\frac{hc}{\lambda}\approx\frac{1240\ \text{eV·nm}}{\lambda}$$
+<p>需要区分“吸收色”和“观察色”：两者大致互补。例如，主要吸收蓝光的物质通常呈黄色或橙色。</p>
+<h3 id="例题">例题</h3>
+<p>叶绿素 a 在丙酮中的两个主要吸收峰约为 430 nm（蓝紫光）和 662 nm（红光）。哪种光子能量更高？叶片为什么呈绿色？</p>
+<p><strong>解：</strong></p>
+$$E_{430}=\frac{1240}{430}\approx 2.88\ \text{eV},\qquad E_{662}=\frac{1240}{662}\approx 1.87\ \text{eV}$$
+<p>蓝紫光光子的能量更高。叶绿素对绿光吸收较弱，较多绿光被反射或透射进入眼睛，所以叶片呈绿色。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：预测颜色。</strong> 在暗室中只用红光照射一种吸收红光、反射蓝光的蓝色颜料，它看起来是什么颜色？</p>
+<p>分析时分两步：先看光源提供了哪些波长，再看色素如何处理这些波长。光源中只有红光，而红光几乎都被吸收，没有蓝光可供反射，所以颜料看起来接近黑色。可见，颜色取决于色素和光源两者。</p>
+<p><strong>情境二：测定浓度。</strong> β-胡萝卜素的己烷溶液在 450 nm 处的吸光度为 $A=0.695$，光程 $l=1.00\ \text{cm}$，摩尔吸光系数 $\varepsilon\approx1.39\times10^{5}\ \text{L·mol}^{-1}\text{·cm}^{-1}$。求浓度。</p>
+<p>由比尔–朗伯定律 $A=\varepsilon lc$：</p>
+$$c=\frac{A}{\varepsilon l}=\frac{0.695}{(1.39\times10^{5})(1.00)}=5.00\times10^{-6}\ \text{mol/L}$$
+<p>选择 450 nm 是因为它位于该色素的强吸收区，测量灵敏度高。实际操作中应先用纯己烷调零，并确认吸光度处于仪器的线性范围内。</p>
+<p><strong>自测：</strong> 若将该溶液稀释一倍，吸光度是多少？（答案：约 0.348；溶液颜色变浅，但吸收峰位置基本不变。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

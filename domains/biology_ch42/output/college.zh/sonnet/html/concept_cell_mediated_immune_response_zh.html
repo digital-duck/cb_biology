@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Mediated Immune Response | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-mediated-immune-response">Cell Mediated Immune Response</h2>
+<p><strong>定义</strong>：细胞介导的免疫应答是适应性免疫中由 T 细胞执行的部分，主要针对被病毒或胞内细菌感染的细胞、肿瘤细胞和移植的异体细胞。T 细胞受体（TCR）只识别由 MHC 分子呈递的抗原肽：</p>
+<li><strong>辅助性 T 细胞（CD4⁺）</strong>识别抗原呈递细胞（如树突状细胞）上的 MHC II 类分子，分泌 IL-2 等细胞因子，协调并放大免疫应答。</li>
+<li><strong>细胞毒性 T 淋巴细胞（CTL，CD8⁺）</strong>识别 MHC I 类分子。几乎所有有核细胞都表达 MHC I，因此 CTL 能"巡检"全身细胞。</li>
+<p>T 细胞的完全活化通常需要两个信号：TCR 识别抗原肽–MHC 复合物，以及共刺激信号（如 CD28 结合 B7）。活化后的细胞发生克隆扩增，分化为效应细胞和记忆细胞。CTL 通过穿孔素和颗粒酶，或 Fas/FasL 途径，诱导靶细胞凋亡。</p>
+<pre class="mermaid">flowchart TD
+    A["病毒感染"] --> B["树突状细胞呈递抗原"]
+    B -->|MHC II| C["辅助性T细胞活化"]
+    B -->|MHC I| D["CD8⁺ T细胞活化"]
+    C -->|细胞因子及辅助信号| D
+    D --> E["克隆扩增与分化"]
+    E --> F["效应CTL杀伤感染细胞"]
+    E --> G["记忆T细胞"]</pre>
+<p><em>图示：辅助性 T 细胞与细胞毒性 T 细胞在抗病毒应答中的协作（记忆 CD4⁺ T 细胞未画出）。</em></p>
+<p><strong>例题</strong>：某人首次感染一种病毒。为什么清除感染通常需要约一周或更久，而再次感染时反应快得多？</p>
+<p><strong>解析</strong>：初次应答中，能识别该抗原的初始 T 细胞极少，必须先在淋巴结中被激活，再经多轮分裂。假设某克隆起始有 100 个细胞，每 8 小时分裂一次，且暂不计细胞死亡，5 天共分裂 15 次：</p>
+$$N = 100 \times 2^{15} \approx 3.3 \times 10^{6}$$
+<p>再次感染时，记忆 T 细胞数量更多、活化门槛更低，因此能更快控制病毒。</p>
+<p><strong>解题应用</strong>：分析免疫缺陷或实验情境时，可依次追问：抗原在细胞内还是细胞外？由哪类 MHC 呈递？缺失的是哪一步？</p>
+<p><strong>练习情境</strong>：一种突变使细胞无法将 MHC I 运到细胞表面。后果如何？</p>
+<p><strong>推理</strong>：CTL 无法识别这些受感染细胞，杀伤作用受损；CD4⁺ T 细胞依赖的 MHC II 途径基本不受影响。但自然杀伤（NK）细胞会识别"MHC I 缺失"，在一定程度上进行补偿。此外，由于胸腺中 CD8⁺ T 细胞的发育依赖 MHC I，若突变是全身性、先天性的，CD8⁺ T 细胞数量也会明显减少。</p>
+<p><strong>自测</strong>：HIV 主要感染 CD4⁺ T 细胞。请解释为什么这不仅削弱细胞免疫，也会削弱抗体应答。（提示：B 细胞的充分活化需要谁的帮助？）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

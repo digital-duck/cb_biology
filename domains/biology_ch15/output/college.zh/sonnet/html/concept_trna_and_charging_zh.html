@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trna And Charging | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="trna-and-charging">Trna And Charging</h2>
+<p><strong>定义</strong></p>
+<p>转运RNA（tRNA）是长约76–90个核苷酸的衔接分子。它折叠成三叶草形的二级结构，再进一步形成L形的三维结构。一端的<strong>反密码子</strong>与mRNA密码子反向平行配对，另一端的3′末端（序列为CCA）携带氨基酸。</p>
+<p><strong>装载</strong>（charging）是指<strong>氨酰-tRNA合成酶</strong>把正确的氨基酸连到对应tRNA上。细胞中通常有20种合成酶，每种对应一种氨基酸。反应分两步：</p>
+<li>氨基酸 + ATP → 氨酰-AMP + PP$_i$</li>
+<li>氨酰-AMP + tRNA → 氨酰-tRNA + AMP</li>
+<p>PP$_i$ 随后水解，推动反应进行。由于ATP变为AMP，每装载一个氨基酸相当于消耗<strong>2个高能磷酸键</strong>。</p>
+<p>核糖体只检查密码子与反密码子是否配对，并不核对氨基酸。因此翻译的准确性很大程度上取决于合成酶，有些合成酶还具有<strong>校对</strong>功能，能水解掉错误的氨基酸。</p>
+<p><strong>例题</strong></p>
+<p>mRNA密码子为 5′-GCA-3′（丙氨酸）。求与之完全配对的反密码子。</p>
+<li>配对为反向平行：密码子 5′-G C A-3′ 对应 3′-C G U-5′。</li>
+<li>按5′→3′书写，反密码子为 <strong>5′-UGC-3′</strong>。</li>
+<p>由于<strong>摆动配对</strong>（密码子第3位与反密码子第1位的配对较宽松），这一tRNA的U还可能与G配对，从而也识别GCG。所以细胞不需要为61个有义密码子各备一种tRNA。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 研究者将半胱氨酸装载到tRNA$^{Cys}$上，再用化学方法把已连接的半胱氨酸转变为丙氨酸。用这种tRNA进行翻译，蛋白质会有什么变化？</p>
+<p><strong>分析步骤：</strong></p>
+<li>找出决定识别密码子的部分：反密码子未改变，仍识别半胱氨酸密码子（UGU、UGC）。</li>
+<li>判断核糖体是否会检查氨基酸：不会。</li>
+<li>得出结论：原本应为半胱氨酸的位置会掺入<strong>丙氨酸</strong>。</li>
+<p>这正是经典实验的逻辑，它证明了tRNA是衔接分子。</p>
+<p><strong>自测：</strong> 合成一条含150个氨基酸的多肽，仅装载tRNA需要多少个高能磷酸键？ <strong>答案：</strong> $150 \times 2 = 300$ 个。注意题目只问装载，不包括核糖体延伸和移位时消耗的GTP。</p>
+<pre class="mermaid">flowchart LR
+    A[氨基酸与ATP] --> B[氨酰-AMP]
+    B --> C[氨酰-tRNA]
+    T[空载tRNA] --> C
+    C --> R[核糖体上密码子配对]
+    R --> P[氨基酸加入肽链]
+    R --> T</pre>
+<p><em>图：tRNA的装载与循环使用。合成酶催化前两步反应，卸载后的tRNA可再次被装载。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

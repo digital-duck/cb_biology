@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryotic Vs Eukaryotic Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prokaryotic-vs-eukaryotic-regulation">Prokaryotic Vs Eukaryotic Regulation</h2>
+<p>A <strong>control point</strong> is any step between a gene and its working protein where a cell can change how much product results, what kind, or when. Prokaryotes mainly control the start of transcription. Without a nucleus, ribosomes can translate an mRNA while it is still being transcribed, and most bacterial mRNAs last only minutes, so switching transcription on or off changes protein output quickly. Related genes often share one promoter and are transcribed together.</p>
+<p>Eukaryotes use many control points: DNA packaging, transcription, RNA processing, mRNA export and stability, translation, and protein modification or breakdown. The nuclear envelope separates transcription from translation, creating additional opportunities for control. Prokaryotes also regulate some steps after transcription, so the difference is one of emphasis and complexity.</p>
+<pre class="mermaid">flowchart LR
+  subgraph Prokaryote
+    A[DNA] -->|main control: transcription| B[mRNA] -->|coupled translation| C[Protein]
+  end
+  subgraph Eukaryote
+    D[Packaged DNA] -->|transcription| E[pre-mRNA] -->|processing and export| F[Cytoplasmic mRNA] -->|translation| G[Protein] -->|modification or breakdown| H[Protein fate]
+  end</pre>
+<p><em>Control points in prokaryotic and eukaryotic gene expression; DNA packaging is an additional eukaryotic control.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><em>E. coli</em> is moved into medium containing lactose but no glucose. A molecule made from lactose causes a repressor protein to release the DNA, while the lack of glucose leads to activation of a protein that helps transcription start. One transcript then encodes all three lactose-use proteins, so they rise together within minutes.</p>
+<p>Compare a human liver cell responding to the hormone cortisol. Cortisol binds its receptor, which enters the nucleus and attaches to DNA near many separate genes. The DNA must be accessible, and each transcript must be processed and exported before translation. The response is slower, often taking hours, but can be tailored by cell type.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A human gene produces equal amounts of pre-mRNA in muscle and brain, but the two tissues make proteins of different lengths. Where is the control point most likely located?</p>
+<p><strong>Approach:</strong></p>
+<li>Equal pre-mRNA levels suggest that the amount of transcription is not the source of the difference.</li>
+<li>Different protein lengths point to a change in coding content or in later protein handling.</li>
+<li>A leading hypothesis is that each tissue splices the pre-mRNA differently, keeping different coding segments.</li>
+<li>Test this by sequencing mature mRNA from both tissues. Different segment combinations would support the hypothesis. Identical mRNAs would direct attention to translation or protein cutting.</li>
+<p><strong>Try it:</strong> A bacterial mutant makes lactose-use enzymes even without lactose. Propose two DNA mutations that could explain this. (Consider what would happen if the repressor were nonfunctional, or if it could no longer bind the DNA.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vertebrate Conservation | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="vertebrate-conservation-脊椎动物保护">Vertebrate Conservation（脊椎动物保护）</h2>
+<p><strong>定义</strong>：脊椎动物保护是指评估鱼类、两栖类、爬行类、鸟类和哺乳类的灭绝风险，找出威胁因素（如栖息地丧失与污染），并采取行动维持其种群。国际自然保护联盟（IUCN）红色名录将已评估物种分为：无危（LC）、近危（NT）、易危（VU）、濒危（EN）、极危（CR）、野外灭绝（EW）和灭绝（EX），资料不足者记为 DD。其中 VU、EN、CR 合称“受威胁”。</p>
+<p>分级依据是定量标准，满足任一标准即可列入相应等级，最终取最高者。常用阈值如下：</p>
+<p>| 标准 | CR | EN | VU | |---|---|---|---| | A：10年或3代内（取较长者）种群下降 | ≥80% | ≥50% | ≥30% | | D：成熟个体数 | <50 | <250 | <1000 |</p>
+<p>表中 A 的阈值适用于下降原因尚未消除等情形；若原因可逆、已查明且已停止，阈值更高（90%、70%、50%）。</p>
+<p>主要的国际机制包括：《濒危野生动植物种国际贸易公约》（CITES）管制跨国贸易；《生物多样性公约》下的“昆明—蒙特利尔框架”提出到2030年保护至少30%的陆地与海洋；《拉姆萨尔公约》保护湿地。注意：红色名录只评估风险，本身没有法律效力。</p>
+<p><strong>例题</strong>：某种蛙（假设数据）的世代长度为4年。因湿地开垦和农药污染，成熟个体在12年内从2000只降至800只，且威胁仍在持续。应如何分级？</p>
+<li>时间窗口：$\max(10, 3\times4)=12$ 年。</li>
+<li>下降比例：$\dfrac{2000-800}{2000}=60\%$。</li>
+<li>标准 A：$50\%\le 60\%<80\%$，符合 EN。</li>
+<li>标准 D：$800<1000$，符合 VU。</li>
+<li>取较高等级：<strong>濒危（EN）</strong>。</li>
+<p><strong>解题应用</strong>：你有一笔经费，只能优先实施一项措施：（甲）人工繁殖后放归；（乙）恢复湿地，并在周围设置植被缓冲带以拦截农药；（丙）禁止该蛙的国际贸易。应选哪项？</p>
+<p>分析思路是让措施对准威胁来源。本例的下降源于栖息地丧失和污染，因此<strong>乙</strong>最直接。若不先消除威胁，甲放归的个体仍难以存活；题中没有贸易威胁，丙作用有限。但如果种群已小到随时可能消失，则应将甲作为乙的补充。</p>
+<p>实施后还需检验效果：定期用相同方法调查成熟个体数、繁殖成功率和水中农药浓度，并与未干预的相似地点比较。仅凭某一年数量回升不能断定成功，因为两栖类种群常随降雨大幅波动。</p>
+<p><strong>练习</strong>：若另一种鸟仅剩200只成熟个体，但数量稳定，按标准 D 应列为哪一级？（答案：EN，因为 $50\le200<250$。数量稳定并不代表没有风险。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

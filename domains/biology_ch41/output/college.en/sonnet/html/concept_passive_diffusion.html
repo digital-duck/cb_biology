@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passive Diffusion | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="passive-diffusion">Passive Diffusion</h2>
+<p><strong>Passive diffusion</strong> is the net movement of a substance from a region of higher concentration to one of lower concentration, driven by random molecular motion and requiring no cellular energy such as ATP. Across membranes, the term usually means <em>simple diffusion</em>: molecules pass directly through the lipid bilayer without a transport protein. Small nonpolar molecules such as $O_2$ and $CO_2$ cross readily, while ions and large polar molecules such as glucose cross very poorly.</p>
+<p>Molecules move in both directions at all times. At equilibrium, movement continues, but the <em>net</em> flux is zero. (For ions, electrical charge also affects the direction of movement.)</p>
+<p>Water follows the same principle in <strong>osmosis</strong>: it moves across a selectively permeable membrane toward the side with the higher effective solute concentration. Much of this water movement passes through channel proteins called aquaporins, still without energy input.</p>
+<p>For an uncharged solute, the rate of diffusion is</p>
+$$\text{Rate} = P \times A \times (C_{out} - C_{in})$$
+<p>where $P$ is the membrane's permeability to the solute and $A$ is the membrane area.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A cell with area $5 \times 10^{-6}\ \text{cm}^2$ is exposed to a drug with $P = 2 \times 10^{-4}\ \text{cm/s}$. The concentration is 5 mM outside and 1 mM inside. How fast does the drug enter?</p>
+<p>First, convert the concentration difference into units compatible with centimeters:</p>
+$$\Delta C = 4\ \text{mM} = 4 \times 10^{-6}\ \text{mol/cm}^3$$
+<p>Then substitute:</p>
+$$\text{Rate} = (2 \times 10^{-4})(5 \times 10^{-6})(4 \times 10^{-6}) = 4 \times 10^{-15}\ \text{mol/s}$$
+<p>When the internal concentration rises to 3 mM, the difference is halved, so the rate falls to $2 \times 10^{-15}\ \text{mol/s}$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Neither solute below is actively transported. Which one enters by simple diffusion?</p>
+<p>| External concentration (mM) | 1 | 2 | 4 | 8 | |---|---|---|---|---| | Uptake rate of X (units/s) | 3 | 6 | 12 | 24 | | Uptake rate of Y (units/s) | 10 | 17 | 25 | 33 |</p>
+<p><strong>Strategy:</strong> Check what happens each time the concentration doubles (measuring initial rates, when little solute is inside).</p>
+<p><strong>Solution:</strong> The rate for X doubles every time, a linear relationship consistent with simple diffusion. The rate for Y rises by progressively smaller proportions, suggesting <strong>saturation</strong>. Y likely uses <strong>facilitated diffusion</strong>, in which a limited number of membrane proteins become increasingly occupied. It is still passive, but it is not simple diffusion.</p>
+<p><strong>Check your reasoning:</strong> Would a brief treatment that blocks ATP production immediately stop either process? No, because neither directly uses ATP. Over longer periods, however, the cell's damaged condition could alter concentration gradients and therefore uptake.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

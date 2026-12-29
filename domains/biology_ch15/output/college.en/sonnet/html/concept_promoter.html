@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promoter | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="promoter">Promoter</h2>
+<p>A <strong>promoter</strong> is a DNA sequence, usually just upstream (5′) of a gene, where RNA polymerase and its helper proteins bind to begin transcription. It determines where transcription starts, which direction it proceeds (and so which strand serves as template), and how often it begins. The promoter itself is typically not part of the protein-coding sequence.</p>
+<p>Positions are counted from the first transcribed nucleotide, labeled +1. Upstream positions are negative, and there is no position 0. In bacteria such as <em>E. coli</em>, a detachable part of RNA polymerase, the sigma subunit, recognizes two short stretches of the promoter. Their most typical sequences, read on the nontemplate strand, are:</p>
+<li><strong>Near position −35:</strong> 5′-TTGACA-3′</li>
+<li><strong>Near position −10:</strong> 5′-TATAAT-3′</li>
+<p>The spacing between them, ideally about 17 base pairs, also matters. In general, the closer a promoter is to these typical sequences, the stronger it is. Eukaryotic promoters are more varied. Some contain a TA-rich sequence near position −30, where helper proteins must assemble to recruit the RNA polymerase that makes mRNA (RNA polymerase II).</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Two bacterial promoters have the same spacing but different sequences. Which is likely stronger?</p>
+<p>| Promoter | Near −35 | Near −10 | |---|---|---| | A | TTGACA | TATAAT | | B | TTTACA | TATGTT |</p>
+<p>Compare each with the typical sequences, position by position. Promoter A matches at all 12 positions. Promoter B has one mismatch near −35 and two near −10, giving 9 of 12 matches. A is therefore predicted to be stronger. B is the promoter of the <em>lac</em> genes, which needs help from an activating protein for high expression.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A mutation changes promoter B's sequence near −10 from TATGTT to TATAAT. Predict the effect on the amount and sequence of the protein made.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Locate the mutation.</strong> It lies in the promoter, not the coding sequence.</li>
+<li><strong>Compare with the typical sequences.</strong> Matches rise from 9 to 11 of 12.</li>
+<li><strong>Predict transcription.</strong> RNA polymerase should begin transcription more often, producing more mRNA.</li>
+<li><strong>Predict the protein.</strong> More mRNA generally means more protein, but its amino acid sequence is unchanged.</li>
+<p><strong>Check your reasoning:</strong> If a mutation instead made the sequence near −35 less typical, you would expect less transcription. Counting matches is a useful prediction, not a guarantee: surrounding DNA and regulatory proteins also affect promoter activity, so confirm predictions by measuring mRNA or protein levels.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

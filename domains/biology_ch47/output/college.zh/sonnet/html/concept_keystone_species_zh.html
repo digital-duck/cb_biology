@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keystone Species | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="keystone-species">Keystone Species</h2>
+<p><strong>关键种（keystone species）</strong>是指对群落结构和生物多样性的影响远大于其数量或生物量占比的物种。移除它，多样性可能急剧下降；重新引入它，生态系统可能逐步恢复。判断关键种的要点不是"数量多不多"，而是"影响与占比是否不成比例"。数量庞大、影响也大的物种（如森林中的优势树种）通常称为优势种。</p>
+<h3 id="实例分析">实例分析</h3>
+<p>20世纪60年代，生态学家 Robert Paine 在美国华盛顿州的岩石潮间带持续移除捕食者赭色海星（<em>Pisaster ochraceus</em>）。结果，实验区的物种数从15种降到8种，对照区则无此变化。</p>
+<p>其因果链是：贻贝是争夺附着空间的强势竞争者，而海星大量捕食贻贝。海星消失后，贻贝迅速扩张，把藤壶、藻类等其他生物挤走。可见，捕食者可以通过抑制优势竞争者，为其他物种保留生存空间。</p>
+<p>另一个例子是黄石公园在1995年重新引入灰狼。狼捕食马鹿并可能改变其觅食行为，有助于部分地区的柳树和杨树恢复，这种跨营养级的间接效应称为<strong>营养级联</strong>。不过，气候、水文和其他捕食者也有影响，狼的贡献大小仍有争议。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某群落原有20种生物。在两组独立实验中，分别移除物种甲和乙：</p>
+<p>| 移除物种 | 原生物量占比 $p$ | 移除后物种数 | |---|---|---| | 甲 | 0.02 | 10 | | 乙 | 0.40 | 12 |</p>
+<p>哪一个更符合关键种的特征？</p>
+<p><strong>思路：</strong> 可用群落重要性指数比较单位占比的影响：</p>
+$$CI=\frac{t_N-t_D}{t_N}\cdot\frac{1}{p}$$
+<p>其中 $t_N$ 是移除前（或对照组）的群落指标，$t_D$ 是移除后的指标，本题中指物种数。</p>
+<li>甲：$CI=\dfrac{20-10}{20}\times\dfrac{1}{0.02}=25$</li>
+<li>乙：$CI=\dfrac{20-12}{20}\times\dfrac{1}{0.40}=1$</li>
+<p><strong>结论：</strong> 乙的影响与其生物量占比大致相称，更像优势种；甲只占2%的生物量，移除后却损失了一半物种，是典型的关键种。</p>
+<p><strong>实验设计提醒：</strong> 要在现实中得出这一结论，还需设置未移除的对照区、进行重复实验并长期监测，以排除天气或季节变化的干扰。关键种的地位也依赖环境：同一物种在某个群落中举足轻重，在另一个群落中可能作用有限。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

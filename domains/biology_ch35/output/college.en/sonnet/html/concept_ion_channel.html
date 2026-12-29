@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ion Channel | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ion-channel">Ion Channel</h2>
+<p>An <strong>ion channel</strong> is a membrane-spanning protein with a central pore that lets specific ions cross a cell membrane, which the lipid bilayer otherwise blocks almost completely. Three properties define a channel:</p>
+<li><strong>Selectivity:</strong> the pore favors particular ions, such as $\text{Na}^+$, $\text{K}^+$, $\text{Ca}^{2+}$, or $\text{Cl}^-$.</li>
+<li><strong>Gating:</strong> the pore opens or closes. <em>Voltage-gated</em> channels respond to changes in membrane potential, <em>ligand-gated</em> channels to bound chemicals such as neurotransmitters, and <em>leak</em> channels are open much of the time.</li>
+<li><strong>Passive transport:</strong> ions move down their electrochemical gradient without direct ATP use. Pumps such as the $\text{Na}^+/\text{K}^+$ ATPase build the concentration gradients that channels exploit.</li>
+<p>The electrochemical gradient combines the concentration difference and the electrical force on the ion. The membrane potential at which these two balance is the <strong>equilibrium potential</strong>, given by the Nernst equation. At $37^\circ\text{C}$:</p>
+$$E_{ion} = \frac{61.5\text{ mV}}{z}\log_{10}\frac{[\text{ion}]_{out}}{[\text{ion}]_{in}}$$
+<p>Here $z$ is the ion's charge.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A neuron has $[\text{K}^+]_{out} = 5$ mM and $[\text{K}^+]_{in} = 140$ mM. Find $E_K$.</p>
+$$E_K = \frac{61.5}{+1}\log_{10}\frac{5}{140} \approx -89\text{ mV}$$
+<p>At a resting potential of $-70$ mV, the inside is not negative enough to hold $\text{K}^+$ at equilibrium. Open $\text{K}^+$ channels therefore produce a net <strong>outward</strong> flow, pulling the membrane toward $-89$ mV.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Voltage-gated $\text{Na}^+$ channels open in this neuron at $-55$ mV. Given $[\text{Na}^+]_{out} = 145$ mM and $[\text{Na}^+]_{in} = 15$ mM, which way does $\text{Na}^+$ move, and what happens to the voltage?</p>
+<p><strong>Step 1: Find the equilibrium potential.</strong></p>
+$$E_{Na} = 61.5\log_{10}\frac{145}{15} \approx +61\text{ mV}$$
+<p><strong>Step 2: Compare it with the membrane potential.</strong> The membrane ($-55$ mV) is far below $E_{Na}$. Both the concentration gradient and the negative interior drive $\text{Na}^+$ <strong>inward</strong>.</p>
+<p><strong>Step 3: Predict the effect.</strong> Incoming positive charge depolarizes the membrane, which opens more voltage-gated $\text{Na}^+$ channels. This positive feedback produces the rising phase of the action potential. The voltage approaches, but does not reach, $+61$ mV because $\text{Na}^+$ channels soon inactivate and voltage-gated $\text{K}^+$ channels open, repolarizing the cell.</p>
+<p><strong>Try it:</strong> If $[\text{K}^+]_{out}$ rises to 10 mM, what happens to $E_K$? Substituting gives about $-70$ mV, which is less negative than before. The resting membrane would therefore depolarize. This helps explain why abnormal blood potassium levels can dangerously disrupt nerve and heart function.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

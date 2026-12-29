@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Harvesting Complex | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="light-harvesting-complex">Light Harvesting Complex</h2>
+<p><strong>捕光复合体</strong>（light harvesting complex, LHC）是由蛋白质与大量色素分子（叶绿素 a、叶绿素 b、类胡萝卜素）组成的结构，位于类囊体膜上。一个光系统的天线通常包含数百个色素分子，它们吸收光子，再把<strong>激发能</strong>传递给反应中心。</p>
+<p>传递过程主要靠<strong>共振能量转移</strong>：一个受激色素回到基态，同时使邻近色素被激发。这一步传递的是能量，不是电子，也不是重新发出再吸收的光子。能量倾向于从吸收较短波长的色素流向吸收较长波长的色素，像进入漏斗一样汇向反应中心。到达反应中心后，特殊的叶绿素 a 对才把电子交给电子受体，开始电荷分离。</p>
+<h3 id="例题-天线有多大作用">例题：天线有多大作用？</h3>
+<p><strong>问题：</strong> 假设弱光下每个色素分子平均每秒吸收 1 个光子。某反应中心配有 250 个天线色素，能量传递效率为 90%。它每秒得到多少次激发？</p>
+<p><strong>解：</strong></p>
+$$250 \times 1\ \text{s}^{-1} \times 0.90 = 225\ \text{s}^{-1}$$
+<p>若只靠单个色素，每秒最多约 1 次。可见天线并不改变反应中心的催化本领，而是扩大了它的“采光面积”，使它在弱光下不至于长时间空等。</p>
+<h3 id="解题应用-预测突变体的光反应曲线">解题应用：预测突变体的光反应曲线</h3>
+<p><strong>情境：</strong> 某突变植株缺少叶绿素 b，天线色素从 250 个减至 125 个，反应中心数目不变。设反应中心每秒最多处理 200 次激发，传递效率仍为 90%。它的光合作用会怎样变化？</p>
+<p>设每个色素每秒吸收 $r$ 个光子。</p>
+<p><strong>第一步：分析弱光。</strong> 速率受光子供应限制，约为 $0.90 \times N \times r$。色素数 $N$ 减半，单个反应中心的速率也减半。</p>
+<p><strong>第二步：求饱和点。</strong> 令供应量等于处理上限：</p>
+$$0.90\,N r = 200\ \text{s}^{-1}$$
+<p>正常植株 $r \approx 0.89\ \text{s}^{-1}$，突变体 $r \approx 1.78\ \text{s}^{-1}$。突变体需要两倍光强才能饱和。</p>
+<p><strong>第三步：分析强光。</strong> 两者的反应中心都已满负荷，在本模型中最大速率相同。</p>
+<p><strong>结论：</strong> 突变体的光反应曲线初始斜率较小、饱和点右移、平台高度不变。</p>
+<p><strong>解题要点：</strong> 先判断限制因素是“光子供应”还是“下游处理能力”。天线大小主要影响前者。真实植株还需考虑其他因素：例如缺少叶绿素 b 可能影响复合体的稳定性；强光下，类胡萝卜素参与把多余能量以热的形式耗散，减少光损伤。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

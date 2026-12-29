@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atp | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="atp">Atp</h2>
+<p><strong>ATP（腺苷三磷酸）</strong>是细胞中最主要的“能量货币”，由腺嘌呤、核糖和三个磷酸基团组成。磷酸基团之间的两个<strong>磷酸酐键</strong>常被称为“高能键”。末端磷酸键水解的反应为：</p>
+$$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_i \qquad \Delta G^{\circ\prime} \approx -30.5\ \text{kJ/mol}$$
+<p>在细胞内的实际浓度下，$\Delta G$ 通常约为 $-50$ 至 $-60\ \text{kJ/mol}$。</p>
+<p>需要注意，断开化学键本身需要吸收能量。水解之所以放能，是因为<strong>产物整体比反应物更稳定</strong>：磷酸基团间的负电荷排斥得以缓解，产物的共振稳定和水合作用也更强。</p>
+<p>细胞利用ATP的关键是<strong>反应偶联</strong>：通过共同的中间产物（常为磷酸化分子），让放能的ATP水解驱动原本不能自发进行的反应。</p>
+<pre class="mermaid">flowchart LR
+    A["营养物质氧化或光能"] --> B["ADP + 磷酸"]
+    B -->|吸收能量| C["ATP"]
+    C -->|水解释能| B
+    C --> D["生物合成"]
+    C --> E["主动运输"]
+    C --> F["肌肉收缩"]</pre>
+<p><em>ATP与ADP的循环把产能过程和耗能过程连接起来。</em></p>
+<h3 id="例题">例题</h3>
+<p>糖酵解第一步需要给葡萄糖加上磷酸：</p>
+$$\text{葡萄糖} + \text{P}_i \rightarrow \text{葡萄糖-6-磷酸} + \text{H}_2\text{O} \qquad \Delta G^{\circ\prime} = +13.8\ \text{kJ/mol}$$
+<p><strong>问：</strong>与ATP水解偶联后，反应能否自发进行？</p>
+<p><strong>解：</strong>偶联反应的自由能变化可以相加：</p>
+$$\Delta G^{\circ\prime}_{\text{总}} = (+13.8) + (-30.5) = -16.7\ \text{kJ/mol}$$
+<p>结果为负，说明在标准条件下可以自发进行。实际上，己糖激酶把磷酸基团直接从ATP转移给葡萄糖，并不是先水解ATP、再利用放出的热量。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>由谷氨酸和 $\text{NH}_3$ 合成谷氨酰胺的 $\Delta G^{\circ\prime} = +14.2\ \text{kJ/mol}$。细胞如何完成这一反应？</p>
+<p><strong>思路：</strong></p>
+<li><strong>判断方向：</strong>$\Delta G^{\circ\prime} > 0$，标准条件下不能自发进行。</li>
+<li><strong>偶联求和：</strong>$14.2 + (-30.5) = -16.3\ \text{kJ/mol}$，偶联后可以自发进行。</li>
+<li><strong>找出共同中间产物：</strong>ATP先把磷酸基团转给谷氨酸，生成γ-谷氨酰磷酸；随后 $\text{NH}_3$ 取代磷酸基团，生成谷氨酰胺。</li>
+<p><strong>自测：</strong>某反应的 $\Delta G^{\circ\prime} = +40\ \text{kJ/mol}$，偶联一分子ATP够吗？两分子呢？</p>
+<p><strong>答案：</strong>一分子不够（总值为 $+9.5\ \text{kJ/mol}$）；两分子在热力学上足够（总值为 $-21\ \text{kJ/mol}$），但细胞还需要有相应的酶和反应机制，才能实现这种偶联。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

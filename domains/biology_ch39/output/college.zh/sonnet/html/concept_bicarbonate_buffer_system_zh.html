@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bicarbonate Buffer System | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bicarbonate-buffer-system">Bicarbonate Buffer System</h2>
+<p><strong>碳酸氢盐缓冲系统</strong>是血液中由 CO₂、碳酸（H₂CO₃）和碳酸氢根（HCO₃⁻）构成的缓冲体系，同时承担运输 CO₂ 和稳定 pH 两项任务：</p>
+$$\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}$$
+<p>第一步由红细胞内的<strong>碳酸酐酶</strong>催化，反应速度大幅提高。在组织中，CO₂ 浓度高，平衡右移。生成的 H⁺ 主要被血红蛋白结合；HCO₃⁻ 则运出红细胞进入血浆，同时 Cl⁻ 进入细胞以维持电荷平衡（<strong>氯转移</strong>）。到了肺部，CO₂ 不断呼出，平衡左移，上述过程逆转。血液中约 70% 的 CO₂ 以 HCO₃⁻ 形式运输，其余则与血红蛋白等蛋白质结合或直接溶解。</p>
+<p>缓冲作用同样来自这一平衡：酸增多时，HCO₃⁻ 结合 H⁺；碱增多时，H₂CO₃ 释放 H⁺。血液 pH 可用 Henderson–Hasselbalch 方程计算：</p>
+$$\mathrm{pH} = 6.1 + \log\frac{[\mathrm{HCO_3^-}]}{0.03 \times P_{\mathrm{CO_2}}}$$
+<p>其中 $[\mathrm{HCO_3^-}]$ 的单位为 mmol/L，$P_{\mathrm{CO_2}}$ 的单位为 mmHg。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> 某健康人血浆 $[\mathrm{HCO_3^-}] = 24$ mmol/L，$P_{\mathrm{CO_2}} = 40$ mmHg，求血液 pH。</p>
+<p><strong>解：</strong> 溶解的 CO₂ 浓度为 $0.03 \times 40 = 1.2$ mmol/L，因此</p>
+$$\mathrm{pH} = 6.1 + \log\frac{24}{1.2} = 6.1 + \log 20 \approx 7.40$$
+<p>pH 6.1 与 7.4 相差较远，按理缓冲能力有限。但该系统是<strong>开放系统</strong>：肺调节 CO₂，肾调节 HCO₃⁻，所以它在体内依然高效。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问：</strong> 一名慢性肺病患者通气不足，测得 $P_{\mathrm{CO_2}} = 60$ mmHg，$[\mathrm{HCO_3^-}] = 26$ mmol/L。判断其酸碱状态，并估算肾脏需将 HCO₃⁻ 提高到多少才能使 pH 恢复到 7.40。</p>
+<p><strong>第一步：计算 pH。</strong></p>
+$$\mathrm{pH} = 6.1 + \log\frac{26}{1.8} \approx 7.26$$
+<p>pH 低于正常范围（7.35–7.45），且原因是 CO₂ 潴留，属于<strong>呼吸性酸中毒</strong>。</p>
+<p><strong>第二步：确定代偿目标。</strong> 要使 pH 为 7.40，浓度比必须回到 20:1：</p>
+$$[\mathrm{HCO_3^-}] = 20 \times 1.8 = 36\ \mathrm{mmol/L}$$
+<p>因此，肾脏需要增加 HCO₃⁻ 的重吸收与生成，并加强 H⁺ 排泄。这一过程需要数天，实际代偿通常也不能使 pH 完全恢复正常。</p>
+<p><strong>解题要诀：</strong> 先看 pH 判断酸中毒或碱中毒；再看是 $P_{\mathrm{CO_2}}$（呼吸性）还是 HCO₃⁻（代谢性）的变化能解释它；最后检查另一项是否发生了代偿性变化。</p>
+<p><strong>自测：</strong> 过度换气会使血液 pH 如何变化？（提示：CO₂ 排出增多，平衡左移，H⁺ 减少，pH 升高，即呼吸性碱中毒。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

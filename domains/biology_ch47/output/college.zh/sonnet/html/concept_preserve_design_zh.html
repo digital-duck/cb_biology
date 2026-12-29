@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preserve Design | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="保护区设计">保护区设计</h2>
+<p><strong>保护区设计</strong>是指运用岛屿生物地理学原理，规划保护区的面积、形状、缓冲区和廊道，在有限的土地与经费下尽可能多地保护生物多样性。被农田和城市包围的保护区就像“生境岛屿”：面积越小，种群越小，越容易灭绝；隔离越强，外来个体越难迁入补充。</p>
+<p>四条基本原则：</p>
+<li><strong>面积</strong>：大型保护区通常能维持更多物种和更大的种群。</li>
+<li><strong>形状</strong>：近圆形优于狭长形，因为边缘比例低，受光照、风、捕食者和入侵物种等<strong>边缘效应</strong>的影响较小。</li>
+<li><strong>缓冲区</strong>：在严格保护的核心区外围安排低强度利用地带，减轻外界干扰。</li>
+<li><strong>廊道</strong>：用带状生境连接斑块，促进迁移和基因交流，但也可能传播疾病、火灾或入侵物种。</li>
+<h3 id="例题">例题</h3>
+<p>物种数与面积的关系常写作 $S = cA^z$。设某地区 $c = 20$，$z = 0.25$，$A$ 以 km² 为单位。比较一个 100 km² 的保护区与其中一块 25 km² 的保护区。</p>
+$$S_{100} = 20 \times 100^{0.25} \approx 63, \qquad S_{25} = 20 \times 25^{0.25} \approx 45$$
+<p>面积缩小到四分之一，预计物种数减少约 29%。但这<strong>不</strong>意味着四个小保护区共有 $4 \times 45 = 180$ 种，因为它们的物种会重叠。若各处物种组成差异很大，几个小保护区合计可能超过一个大保护区；若高度重叠，或目标物种需要大片领地，则单个大保护区更好。这就是著名的 <strong>SLOSS 之争</strong>（一大还是数小）。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>问题</strong>：有两个面积均为 100 km² 的候选方案：圆形，或 50 km × 2 km 的长条形。某林内鸟类只能在距边缘 0.5 km 以上的区域繁殖。应选哪个？</p>
+<p><strong>第一步</strong>：圆的半径 $r = \sqrt{100/\pi} \approx 5.64$ km，核心面积为</p>
+$$\pi (5.64 - 0.5)^2 \approx 83 \text{ km}^2$$
+<p><strong>第二步</strong>：长条形的长和宽两端各扣除 0.5 km，核心面积为</p>
+$$(50 - 1)(2 - 1) = 49 \text{ km}^2$$
+<p><strong>结论</strong>：总面积相同，圆形的可用生境却多出约 70%，应优先选圆形。</p>
+<p><strong>进一步思考</strong>：如果长条形恰好连接两个大型森林，它作为廊道的价值可能很高。实际决策应先明确保护目标，再综合考虑目标物种的活动范围、生境类型、连通性和当地社区的土地需求。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prr | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prr">Prr</h2>
+<p><strong>定义</strong>：模式识别受体（pattern recognition receptor, PRR）是先天免疫细胞（如巨噬细胞、树突状细胞）用来识别病原体的一类受体。它们识别的是<strong>病原体相关分子模式（PAMP）</strong>，即许多微生物共有、而宿主细胞通常没有的保守结构，例如细菌的脂多糖（LPS）和真菌的 β-葡聚糖。许多 PRR 也能识别受损细胞释放的损伤相关分子模式（DAMP）。PRR 由生殖细胞系基因编码，无需事先接触病原体即可发挥作用。</p>
+<p>PRR 按主要功能可粗分为两类（部分受体兼具两种功能）：</p>
+<li><strong>吞噬型受体</strong>：如甘露糖受体、Dectin-1 和清道夫受体，结合病原体后促进细胞将其吞入。</li>
+<li><strong>信号型受体</strong>：如 Toll 样受体（TLR）和胞质中的 NOD 样受体，激活后诱导细胞因子等防御分子的产生。</li>
+<p><strong>例题</strong>：一个巨噬细胞遇到酵母菌，会发生什么？</p>
+<li><strong>识别</strong>：细胞表面的 Dectin-1 结合酵母细胞壁的 β-葡聚糖。</li>
+<li><strong>吞噬</strong>：细胞膜包裹酵母，形成吞噬体。</li>
+<li><strong>杀灭</strong>：吞噬体与溶酶体融合，酶和活性氧等破坏病原体。</li>
+<li><strong>报警</strong>：Dectin-1 与 TLR2 等受体发出信号，促使细胞分泌细胞因子，招募其他免疫细胞。</li>
+<p>树突状细胞还会把病原体蛋白加工成肽段，通过 MHC 分子呈递给 T 细胞，从而启动适应性免疫。</p>
+<p><strong>解题应用</strong>：某实验让三组巨噬细胞分别接触酵母菌，得到以下假设数据。</p>
+<p>| 细胞类型 | 发生吞噬的细胞比例 | 细胞因子 TNF 水平 | |---|---|---| | 正常细胞 | $60\%$ | 高 | | 受体 X 缺失 | $15\%$ | 中 | | 受体 Y 缺失 | $58\%$ | 低 |</p>
+<p><strong>问</strong>：X 和 Y 的主要功能分别是什么？</p>
+<p><strong>分析</strong>：缺失 X 后，吞噬比例的相对下降幅度为</p>
+$$\frac{60\% - 15\%}{60\%} = 75\%$$
+<p>说明 X 对吞噬起主要作用。TNF 只降到中等水平，提示 X 可能也参与信号传导，或吞噬减少间接削弱了信号。缺失 Y 后吞噬几乎不变，但 TNF 明显减少，说明 Y 主要负责信号传导。</p>
+<p><strong>结论</strong>：X 的表现符合 Dectin-1 一类的吞噬受体，Y 则符合 TLR2 一类的信号受体。但仅凭这组数据不能确定受体的具体身份，还需做配体结合实验等加以验证。解这类题时，应把“能否吞进去”和“能否发出警报”作为两个指标分别判断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

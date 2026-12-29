@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abiotic Factors | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="abiotic-factors">Abiotic Factors</h2>
+<p><strong>非生物因素</strong>（abiotic factors）是指生态系统中所有非生命的物理与化学组成部分，主要包括光、温度、水、空气（如 $O_2$、$CO_2$）和土壤（矿物质、pH、盐度）等。它们决定了某地<strong>能够</strong>生存哪些生物，以及这些生物的数量与分布。与之相对的是生物因素，例如捕食、竞争和疾病。</p>
+<p>两个关键原则有助于分析问题：</p>
+<li><strong>耐受范围</strong>：每个物种对某一因素都有最低限、最适区和最高限，超出范围便无法长期存活。</li>
+<li><strong>限制因子</strong>：在某一时刻，最短缺（或最偏离最适值）的因素限制着生长或种群规模；此时增加其他因素，效果很小。</li>
+<pre class="mermaid">flowchart LR
+    A["光"] --> P["植物光合作用与生长"]
+    B["温度"] --> P
+    C["水"] --> P
+    D["二氧化碳"] --> P
+    E["土壤养分与酸碱度"] --> P
+    P --> F["消费者的种类与数量"]</pre>
+<p><em>非生物因素共同影响生产者，并进一步影响整个食物网。</em></p>
+<h3 id="例题">例题</h3>
+<p>某学生用水生植物做实验，在不同光照强度下记录每分钟产生的气泡数（近似代表光合速率），温度保持 25 °C。</p>
+<p>| 相对光照强度 | 1 | 2 | 4 | 8 | 16 | |---|---|---|---|---|---| | 气泡数/分钟 | 6 | 12 | 23 | 30 | 30 |</p>
+<p><strong>问：</strong> 光照强度为 2 和 16 时，限制因子分别是什么？</p>
+<p><strong>分析：</strong></p>
+<li>光照从 1 增至 2，速率从 6 升至 12，几乎成正比，说明在强度 2 时<strong>光</strong>是限制因子。</li>
+<li>光照从 8 增至 16，速率保持 30 不变，说明光已不再限制光合作用。</li>
+<li>此时的限制因子可能是 $CO_2$ 浓度或温度。要加以区分，应一次只改变一个变量，例如向水中加入少量 $NaHCO_3$ 以提高 $CO_2$ 供应。若速率上升，则原先的限制因子是 $CO_2$。</li>
+<h3 id="解决问题的应用">解决问题的应用</h3>
+<p><strong>情境：</strong> 一个池塘在炎热的夏夜出现大量鱼类死亡，白天水质检测却基本正常。请找出可能原因。</p>
+<p><strong>推理步骤：</strong></p>
+<li><strong>列出相关非生物因素</strong>：水温、溶解氧、pH、污染物。</li>
+<li><strong>分析相互作用</strong>：水温越高，氧气的溶解度越低；同时鱼类代谢加快，需氧量增加。</li>
+<li><strong>考虑时间变化</strong>：夜间藻类和水生植物停止光合作用，但呼吸作用仍在消耗 $O_2$，溶解氧通常在黎明前降到最低。</li>
+<li><strong>提出可检验的假设</strong>：死亡由夜间缺氧引起。应连续 24 小时监测溶解氧，而不是只在白天取样。</li>
+<li><strong>提出对策</strong>：夜间增氧曝气，并减少导致藻类过度繁殖的氮、磷输入。</li>
+<p><strong>练习：</strong> 若两块相邻农田光照和降水相同，但一块产量明显较低，你会优先检测哪些非生物因素？请设计一个只改变单一变量的对照实验来验证你的判断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

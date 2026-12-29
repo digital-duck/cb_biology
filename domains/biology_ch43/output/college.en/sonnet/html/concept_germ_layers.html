@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Germ Layers | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="germ-layers">Germ Layers</h2>
+<p><strong>Germ layers</strong> are the three primary cell layers of most animal embryos: the <strong>ectoderm</strong> (outer), <strong>mesoderm</strong> (middle), and <strong>endoderm</strong> (inner). They are established during <strong>gastrulation</strong>, when cells of the early embryo move and rearrange themselves. In humans this happens during the third week after fertilization. Each layer normally gives rise to a predictable set of tissues:</p>
+<p>| Germ layer | Major derivatives | |---|---| | Ectoderm | Epidermis, nervous system, neural crest derivatives (e.g., pigment cells, much of the facial skeleton) | | Mesoderm | Muscle, most bone, blood, heart, kidneys, gonads, dermis of the trunk | | Endoderm | Epithelial lining of the gut and airways, liver, pancreas, thyroid |</p>
+<p>Animals with all three layers are <strong>triploblastic</strong>. Cnidarians, such as jellyfish, are generally described as <strong>diploblastic</strong>, having only ectoderm and endoderm.</p>
+<pre class="mermaid">flowchart TD
+    A[Epiblast] -->|Gastrulation| B[Ectoderm]
+    A -->|Gastrulation| C[Mesoderm]
+    A -->|Gastrulation| D[Endoderm]
+    B --> E[Epidermis and nervous system]
+    C --> F[Muscle, blood, bone]
+    D --> G[Gut lining, liver, pancreas]</pre>
+<p><em>In humans and other amniotes, all three germ layers arise from the epiblast.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Question:</strong> Which germ layers build the wall of the small intestine?</p>
+<p><strong>Solution:</strong> Break the organ into its tissues, then trace each one.</p>
+<li>The inner epithelium, which absorbs nutrients, comes from <strong>endoderm</strong>.</li>
+<li>The smooth muscle, connective tissue, and blood vessels come from <strong>mesoderm</strong>.</li>
+<li>The enteric neurons, which help control contractions, come from neural crest cells and therefore from <strong>ectoderm</strong>.</li>
+<p>The key principle is that germ layers map onto <em>tissues</em>, so a single organ often combines all three.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mouse embryo carries a mutation that disrupts a gene needed only in mesoderm formation. Predict which would be most directly affected: the heart, the brain, or the liver's epithelial cells.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Assign origins.</strong> Heart muscle is mesodermal, brain neurons are ectodermal, and liver epithelial cells (hepatocytes) are endodermal.</li>
+<li><strong>Identify the direct effect.</strong> The heart should fail to form properly, since its precursor cells are missing or defective.</li>
+<li><strong>Consider indirect effects.</strong> Layers signal to one another, a process called <strong>induction</strong>. Signals from mesoderm help pattern the nervous system and trigger liver development, so the brain and liver may also be abnormal.</li>
+<p><strong>Conclusion:</strong> The heart is most directly affected. A defect in another organ does not by itself show that the organ came from the mutated layer. To separate these possibilities, you could restore the gene only in mesoderm. If the liver then develops normally, its defect was caused by faulty signaling from neighboring tissue.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

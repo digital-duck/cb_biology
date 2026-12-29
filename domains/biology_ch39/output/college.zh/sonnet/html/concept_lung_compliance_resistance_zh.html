@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lung Compliance Resistance | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lung-compliance-resistance">Lung Compliance Resistance</h2>
+<p><strong>定义</strong></p>
+<p><strong>肺顺应性（compliance）</strong>衡量肺扩张的难易程度，即单位压力变化引起的容积变化：</p>
+$$C=\frac{\Delta V}{\Delta P}$$
+<p>这里的 $\Delta P$ 指跨肺压（肺泡内压减胸膜腔内压）的变化。顺应性低表示肺“僵硬”，见于肺纤维化等<strong>限制性疾病</strong>；肺气肿则因弹性组织破坏，顺应性升高，吸气容易而呼气回缩无力。</p>
+<p><strong>气道阻力（resistance）</strong>是产生单位气流所需的压力差：</p>
+$$R=\frac{\Delta P}{\dot V}$$
+<p>这里的 $\Delta P$ 指口腔与肺泡之间的压力差，$\dot V$ 为气流速率。在层流条件下 $R\propto 1/r^4$，气道半径减半，阻力增至16倍。因此支气管收缩、黏液堵塞会显著增加阻力，这是哮喘、慢性支气管炎等<strong>阻塞性疾病</strong>的特征。</p>
+<p><strong>例题</strong></p>
+<p>某人平静吸气时吸入 500 mL 气体，跨肺压由 5 升至 7.5 cmH₂O；吸气中某一时刻，口腔与肺泡压差为 1 cmH₂O，气流为 0.5 L/s。</p>
+$$C=\frac{500}{7.5-5}=200\ \text{mL/cmH}_2\text{O}$$
+$$R=\frac{1}{0.5}=2\ \text{cmH}_2\text{O·s/L}$$
+<p>两者均在健康成人的典型范围内。</p>
+<p><strong>解题应用：呼吸机上的鉴别</strong></p>
+<p>一名插管患者采用恒定流速通气：潮气量 500 mL，流速 1 L/s，呼气末正压（PEEP）5，峰压 32，平台压 12（压力单位均为 cmH₂O）。问题出在哪里？</p>
+<p><strong>思路：</strong>屏气时气流为零，阻力不产生压降，所以平台压只反映弹性负荷；峰压与平台压之差则反映阻力。</p>
+$$C=\frac{500}{12-5}\approx 71\ \text{mL/cmH}_2\text{O}$$
+$$R=\frac{32-12}{1}=20\ \text{cmH}_2\text{O·s/L}$$
+<p>注意，此处的 $C$ 是肺与胸廓合起来的总顺应性，正常值低于单纯肺顺应性。插管患者的阻力通常约为 5–10，故本例主要是<strong>阻力升高</strong>，应排查支气管痉挛、痰液堵塞或导管扭折。</p>
+<p><strong>变式：</strong>若峰压仍为 32，平台压升至 25，则 $C=25$ mL/cmH₂O，$R=7$ cmH₂O·s/L。此时主要问题是<strong>顺应性下降</strong>，应考虑肺水肿、急性呼吸窘迫综合征或气胸等。</p>
+<p><strong>延伸：</strong>时间常数 $\tau=RC$ 决定肺充气和排空的快慢。被动呼气经过 $3\tau$ 约呼出 95% 的潮气量。阻塞性疾病患者的 $\tau$ 增大，若呼吸频率过快，气体来不及呼出，就会造成气体潴留。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

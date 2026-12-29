@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heat Of Vaporization | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heat-of-vaporization">Heat Of Vaporization</h2>
+<p><strong>汽化热</strong>（heat of vaporization，$\Delta H_{vap}$）是指使单位质量的液体在恒温下变为气体所需的能量。常以每克计（J/g），也常以每摩尔计（kJ/mol）。水在 100 °C 时的汽化热约为 $2260\ \text{J/g}$（$40.7\ \text{kJ/mol}$），在同等大小的分子中异常高。</p>
+<p>原因在于<strong>氢键</strong>。液态水中，每个水分子与邻近分子形成多个氢键。分子要逸出成为气体，必须挣脱这些吸引力，因此需要吸收大量能量。注意，汽化时断开的是分子<strong>之间</strong>的氢键，而不是分子内部的 O–H 共价键。沸腾过程中，输入的热量用于克服分子间作用力，而非提高分子平均动能，所以温度保持不变。</p>
+<p>所需热量的计算式为：</p>
+$$q = m\,\Delta H_{vap}$$
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 将 50.0 g、25 °C 的水完全变为 100 °C 的水蒸气，需要多少热量？（水的比热容 $c = 4.18\ \text{J/(g·°C)}$）</p>
+<p><strong>解：</strong> 过程分两步。</p>
+<li>升温：$q_1 = mc\Delta T = 50.0 \times 4.18 \times 75 = 15{,}675\ \text{J} \approx 15.7\ \text{kJ}$</li>
+<li>汽化：$q_2 = m\,\Delta H_{vap} = 50.0 \times 2260 = 113{,}000\ \text{J} = 113\ \text{kJ}$</li>
+<p>总热量 $q = q_1 + q_2 \approx 129\ \text{kJ}$。</p>
+<p>汽化所需能量约为升温所需能量的 7 倍。</p>
+<h3 id="解题应用-出汗降温">解题应用：出汗降温</h3>
+<p><strong>问题：</strong> 一名体重 60 kg 的跑步者通过运动额外产生 1200 kJ 热量。若全部靠汗液蒸发散失，需要蒸发多少汗水？若不散热，体温会升高多少？（皮肤温度下水的汽化热约为 $2420\ \text{J/g}$；人体比热容约为 $3.5\ \text{J/(g·°C)}$）</p>
+<p><strong>解：</strong></p>
+$$m_{\text{汗}} = \frac{q}{\Delta H_{vap}} = \frac{1.2\times10^{6}\ \text{J}}{2420\ \text{J/g}} \approx 496\ \text{g}$$
+$$\Delta T = \frac{q}{m c} = \frac{1.2\times10^{6}}{60{,}000 \times 3.5} \approx 5.7\ \text{°C}$$
+<p>蒸发约半升汗水，就能避免体温上升近 6 °C，而这样的升温足以危及生命。</p>
+<p><strong>思考：</strong> 为什么潮湿天气里运动更容易中暑？空气中水蒸气含量高时，汗液的净蒸发速率下降。汗水若只是滴落而没有蒸发，几乎带不走汽化热。因此解题时，应只把<strong>实际蒸发</strong>的那部分汗水计入散热量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

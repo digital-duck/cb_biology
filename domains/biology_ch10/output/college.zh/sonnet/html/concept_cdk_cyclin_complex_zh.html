@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cdk Cyclin Complex | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cdk-周期蛋白复合物">Cdk–周期蛋白复合物</h2>
+<p><strong>定义</strong>：Cdk–周期蛋白复合物由<strong>周期蛋白依赖性激酶</strong>（Cdk）与<strong>周期蛋白</strong>（cyclin）结合而成。活化后，它通过磷酸化靶蛋白推动细胞越过细胞周期检查点。Cdk 是催化亚基，含量在整个周期中大致稳定；周期蛋白是调节亚基，含量随周期阶段而升降。</p>
+<p>结合周期蛋白只是第一步，完全活化还需要：</p>
+<li>Cdk 获得<strong>激活性</strong>磷酸基团；</li>
+<li>去除 Cdk 上的<strong>抑制性</strong>磷酸基团；</li>
+<li>没有抑制蛋白结合在复合物上进行阻遏。</li>
+<p>| 复合物 | 主要作用时期 | 关键效应 | |---|---|---| | 周期蛋白 D–Cdk4/6 | G₁ | 开始解除进入 S 期的“刹车” | | 周期蛋白 E–Cdk2 | G₁/S 转换 | 进一步解除刹车，启动 S 期 | | 周期蛋白 A–Cdk2 | S | 促进 DNA 复制 | | 周期蛋白 B–Cdk1 | G₂/M 转换 | 启动有丝分裂 |</p>
+<p><strong>示例解析</strong></p>
+<p><em>问题</em>：某突变细胞的周期蛋白 B 无法被降解，它会停在哪里？</p>
+<p><em>分析</em>：</p>
+<li>周期蛋白 B 与 Cdk1 结合并活化后，细胞进入有丝分裂：染色体凝缩，核膜解体。</li>
+<li>正常情况下，细胞在中期向后期转换时开始降解周期蛋白 B。</li>
+<li>Cdk1 活性下降后，核膜才能重建，胞质分裂才能顺利进行。</li>
+<p><em>结论</em>：Cdk1 活性持续偏高，细胞无法退出有丝分裂，通常停滞在后期或末期。可见复合物的<strong>关闭</strong>与开启同样重要。</p>
+<p><strong>解题应用</strong></p>
+<p>解这类题时依次追问：受影响的是哪个复合物？该变化使其活性升高还是降低？对应的转换会提前、受阻还是无法结束？</p>
+<li><strong>添加抑制性磷酸基团的酶失活</strong>：Cdk1 过早活化，细胞提前分裂，子细胞偏小。</li>
+<li><strong>DNA 损伤</strong>：细胞增加抑制蛋白的合成，抑制 Cdk，使细胞主要停在 G₁ 期，争取修复时间。</li>
+<li><strong>Cdk4/6 抑制剂</strong>（如哌柏西利）：进入 S 期的刹车无法正常解除，细胞停滞于 G₁ 期。</li>
+<p><strong>练习</strong>：若肿瘤细胞已完全丧失这一刹车，Cdk4/6 抑制剂还有效吗？</p>
+<p><strong>答案</strong>：通常无效。刹车已不存在，细胞无需 Cdk4/6 的活性即可进入 S 期。因此，判断药物效果时，不仅要看靶点本身，还要检查其下游通路是否完整。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

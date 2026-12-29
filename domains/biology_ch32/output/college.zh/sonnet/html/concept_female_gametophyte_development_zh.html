@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Female Gametophyte Development | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="female-gametophyte-development">Female Gametophyte Development</h2>
+<h3 id="定义">定义</h3>
+<p><strong>雌配子体发育</strong>是被子植物胚珠内形成<strong>胚囊</strong>（embryo sac，即雌配子体）的过程，分为两个阶段：</p>
+<li><strong>大孢子发生</strong>（megasporogenesis）：珠心中的二倍体（$2n$）大孢子母细胞经减数分裂，产生 4 个单倍体（$n$）大孢子。在最常见的<strong>蓼型</strong>（<em>Polygonum</em> type）发育中，通常靠近珠孔的 3 个退化，仅合点端的 1 个存活。</li>
+<li><strong>大配子体发生</strong>（megagametogenesis）：功能大孢子连续进行 3 次有丝分裂且暂不分裂细胞质，核数依次为 $1 \to 2 \to 4 \to 8$。随后发生细胞化，形成 <strong>7 个细胞、8 个核</strong>的成熟胚囊。</li>
+<p>| 结构 | 数目与位置 | 功能 | |---|---|---| | 卵细胞 | 1 个，珠孔端 | 与一个精子结合形成合子（$2n$） | | 助细胞 | 2 个，卵细胞两侧 | 分泌信号吸引花粉管，并接纳花粉管 | | 中央细胞 | 1 个，含 2 个极核 | 与另一个精子结合形成初生胚乳核（$3n$） | | 反足细胞 | 3 个，合点端 | 功能因物种而异，常与营养转运有关，多会退化 |</p>
+<pre class="mermaid">flowchart TD
+    A["大孢子母细胞 2n"] -->|减数分裂| B["4个大孢子 n"]
+    B -->|3个退化| C["功能大孢子 n"]
+    C -->|有丝分裂| D["2核"]
+    D -->|有丝分裂| E["4核"]
+    E -->|有丝分裂| F["8核"]
+    F -->|细胞化| G["7细胞8核胚囊"]</pre>
+<p><em>蓼型胚囊的形成流程：一次减数分裂，三次有丝分裂，最后细胞化。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某植物 $2n = 24$。求功能大孢子、卵细胞、中央细胞（两极核融合后）和初生胚乳核的染色体数。</p>
+<p><strong>解答：</strong></p>
+<li>功能大孢子是减数分裂产物：$n = 12$。</li>
+<li>卵细胞由功能大孢子经有丝分裂产生，染色体数不变：$12$。</li>
+<li>中央细胞的两个极核融合：$12 + 12 = 24$。</li>
+<li>再与精子结合：$24 + 12 = 36$，即 $3n$。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某突变体胚珠中，功能大孢子只完成了 <strong>2 次</strong>有丝分裂便开始细胞化。胚囊有几个核？对受精可能有何影响？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>数核：</strong> 核数为 $2^k$（$k$ 为有丝分裂次数），故 $2^2 = 4$ 个核，少于正常的 8 个。</li>
+<li><strong>看分配：</strong> 正常胚囊两端各有 4 个核；此突变体两端各只有约 2 个，细胞组成必然异常。</li>
+<li><strong>推后果：</strong> 若缺少助细胞，花粉管难以被吸引；若缺少卵细胞，则无法形成胚；若中央细胞只得到 1 个极核，受精后胚乳为 $2n$ 而非 $3n$，母本与父本基因组比例由 $2:1$ 变为 $1:1$，可能导致胚乳发育异常、种子败育。</li>
+<li><strong>下结论：</strong> 仅凭核数无法确定缺失哪类细胞，需用显微观察或细胞特异性荧光标记加以验证。</li>
+<p><strong>解题要诀：</strong> 遇到此类题目，按“减数分裂定倍性 → 有丝分裂定核数 → 细胞位置定功能”的顺序推理。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

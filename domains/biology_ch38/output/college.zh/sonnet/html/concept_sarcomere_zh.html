@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarcomere | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sarcomere">Sarcomere</h2>
+<p><strong>肌节</strong>（sarcomere）是骨骼肌收缩的基本功能单位，指相邻两条 <strong>Z 盘</strong>（Z disc）之间的一段肌原纤维。大量肌节首尾串联成肌原纤维，使骨骼肌呈现明暗相间的横纹。肌节内有两种规则排列的肌丝：</p>
+<li><strong>细肌丝</strong>：主要由肌动蛋白（actin）构成，一端锚定在 Z 盘上，另一端伸向肌节中央。</li>
+<li><strong>粗肌丝</strong>：主要由肌球蛋白（myosin）构成，位于肌节中央，固定于 M 线。</li>
+<p>由此形成几个区带：<strong>A 带</strong>是粗肌丝的全长；<strong>I 带</strong>只含细肌丝，横跨 Z 盘两侧；<strong>H 区</strong>是 A 带中央只含粗肌丝的部分。</p>
+<p>收缩遵循<strong>肌丝滑行学说</strong>：$\text{Ca}^{2+}$ 与肌钙蛋白结合后，肌动蛋白上的结合位点暴露，肌球蛋白头部随即利用 ATP 反复结合、摆动、脱离，把细肌丝拉向 M 线。肌丝本身长度不变，改变的只是两者的重叠程度。</p>
+<h3 id="例题">例题</h3>
+<p>某肌节静息长度为 $2.4\ \mu m$，粗肌丝长 $1.6\ \mu m$，每条细肌丝长 $1.0\ \mu m$。求它缩短到 $2.0\ \mu m$ 前后各区带的长度。</p>
+<p><strong>解：</strong> A 带等于粗肌丝长度。一个肌节所含的两个半 I 带总长等于肌节长度减去 A 带长度。H 区等于肌节长度减去两侧细肌丝的长度（$2 \times 1.0\ \mu m$）。</p>
+<p>| 项目 | 静息 | 收缩后 | |---|---|---| | 肌节长度 | $2.4\ \mu m$ | $2.0\ \mu m$ | | A 带 | $1.6\ \mu m$ | $1.6\ \mu m$ | | I 带（合计） | $0.8\ \mu m$ | $0.4\ \mu m$ | | H 区 | $0.4\ \mu m$ | $0$ |</p>
+<p>可见 <strong>A 带不变，I 带和 H 区缩短</strong>。这是判断肌丝滑行的关键证据。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 若将上述肌节拉长到 $3.8\ \mu m$ 后给予刺激，能产生多大的主动张力？</p>
+<p><strong>分析：</strong> 粗、细肌丝还能发生重叠的最大肌节长度为 $1.6 + 2 \times 1.0 = 3.6\ \mu m$。在 $3.8\ \mu m$ 时两者完全分离，肌球蛋白头部无法形成横桥，因此主动张力约为零。由此可理解“长度–张力关系”：肌肉过度拉伸或过度缩短，发力都会下降。</p>
+<p><strong>问题二：</strong> 一根长 $10\ cm$ 的肌纤维，肌节长度为 $2.5\ \mu m$。若每个肌节缩短 $0.4\ \mu m$，整根纤维缩短多少？</p>
+<p><strong>分析：</strong> 串联的肌节数为</p>
+$$N = \frac{10 \times 10^{4}\ \mu m}{2.5\ \mu m} = 4 \times 10^{4}$$
+<p>总缩短量为 $N \times 0.4\ \mu m = 1.6 \times 10^{4}\ \mu m = 1.6\ cm$。每个肌节的微小位移经串联累加，就成为肉眼可见的动作。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

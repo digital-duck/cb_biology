@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Behavioral Isolation | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="behavioral-isolation">Behavioral Isolation</h2>
+<p><strong>行为隔离</strong>（behavioral isolation）是一种合子前生殖隔离：两个物种即使生活在同一地区、同一时间繁殖，也会因为求偶行为或交配信号不同而很少交配。这些信号可以是鸟类的鸣唱、蛙类的叫声、萤火虫的闪光节律、蛾类的性信息素或孔雀蜘蛛的舞蹈。关键在于<strong>发出信号</strong>与<strong>识别信号</strong>要相互匹配：一方“说”的，另一方不“认”，受精就无从发生。</p>
+<p>例如，东草地鹨与西草地鹨外形极为相似，分布区也有重叠，但雄鸟的鸣唱明显不同，雌鸟通常只回应本物种的鸣唱，因此两者很少杂交。</p>
+<h3 id="例题">例题</h3>
+<p>研究者向两种近缘树蛙的雌蛙同时播放两种雄蛙叫声，记录雌蛙趋向哪一个扬声器（以下为假设数据）：</p>
+<p>| 受试雌蛙 | 选择本种叫声 | 选择异种叫声 | |---|---|---| | 甲种 | 46 | 4 | | 乙种 | 38 | 2 |</p>
+<p>可用一个简单的隔离指数衡量偏好强度：</p>
+$$RI = 1 - \frac{\text{异种选择数}}{\text{本种选择数}}$$
+<p>$RI=0$ 表示没有偏好，$RI=1$ 表示完全不选异种。</p>
+<li>甲种：$RI = 1 - 4/46 \approx 0.91$</li>
+<li>乙种：$RI = 1 - 2/38 \approx 0.95$</li>
+<p><strong>结论</strong>：两种雌蛙都强烈偏好本种叫声，说明叫声差异可能构成有效的行为隔离。但播放实验测的是“偏好”，不等于野外实际的基因交流量。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：两种果蝇在野外分布重叠、繁殖期相同。在实验室混养时很少跨种交配；但若人为促成跨种交配，能产生可育后代。主要的隔离机制是什么？如何进一步检验？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>排除合子后隔离</strong>：杂交后代可育，说明杂种不育不是主要障碍（仍需检查杂种后代的存活与适合度）。</li>
+<li><strong>排除时间与栖息地隔离</strong>：繁殖期相同，混养时也处于同一空间。</li>
+<li><strong>提出假设</strong>：行为隔离。但还需排除机械隔离，即个体尝试交配却因生殖结构不匹配而失败。</li>
+<li><strong>设计检验</strong>：观察求偶过程。若多在交配尝试<strong>之前</strong>就中断，支持行为隔离。再逐一操纵信号，例如去除雄蝇用于振翅“唱歌”的翅，或播放录制的求偶歌，看交配率如何变化。</li>
+<p><strong>自测</strong>：若在黑暗中跨种交配率显著上升，说明什么？   <strong>参考答案</strong>：视觉信号很可能参与物种识别。但还应比较黑暗中的同种交配率，以排除光照只是改变了整体活动水平。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

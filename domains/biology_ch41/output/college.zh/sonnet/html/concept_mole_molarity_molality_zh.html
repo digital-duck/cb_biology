@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mole Molarity Molality | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mole-molarity-molality">Mole Molarity Molality</h2>
+<h3 id="定义">定义</h3>
+<p><strong>摩尔</strong>(mol)是物质的量的单位。1 mol 任何物质恰好含有 $6.02214076\times10^{23}$ 个指定微粒(原子、分子、离子等)。它把无法逐个清点的微粒数与可以称量的质量联系起来:</p>
+$$n=\frac{m}{M}$$
+<p>其中 $n$ 为物质的量,$m$ 为质量,$M$ 为摩尔质量(g/mol)。</p>
+<p>表示溶液浓度时,常用两个量:</p>
+<p>| 名称 | 公式 | 单位 | 分母指什么 | |---|---|---|---| | 物质的量浓度(molarity) | $c=n_{\text{溶质}}/V_{\text{溶液}}$ | mol/L(记作 M) | 整个<strong>溶液</strong>的体积 | | 质量摩尔浓度(molality) | $b=n_{\text{溶质}}/m_{\text{溶剂}}$ | mol/kg | 仅<strong>溶剂</strong>的质量 |</p>
+<p>溶液体积会随温度热胀冷缩,因此 $c$ 随温度变化;质量不受温度影响,所以研究沸点升高、凝固点降低等性质时常用 $b$。</p>
+<h3 id="例题">例题</h3>
+<p>将 5.85 g NaCl($M=58.44$ g/mol)溶于水,定容至 500 mL,求 $c$。</p>
+$$n=\frac{5.85}{58.44}=0.100\ \text{mol},\qquad c=\frac{0.100}{0.500}=0.200\ \text{M}$$
+<p>注意操作顺序:先用少量水溶解,再加水<strong>至</strong>总体积 500 mL,而不是直接加入 500 mL 水。若改为把这些 NaCl 溶于 500 g 水,得到的则是 $b=0.200$ mol/kg 的溶液。</p>
+<h3 id="解题应用-两种浓度的换算">解题应用:两种浓度的换算</h3>
+<p><strong>问题:</strong> 2.00 M NaCl 溶液的密度为 1.08 g/mL,求其质量摩尔浓度。</p>
+<p><strong>思路:</strong> 题目未给总量,可自行选取方便的基准,这里取 <strong>1 L 溶液</strong>。</p>
+<li>溶质:$n=2.00$ mol,质量为 $2.00\times58.44=116.9$ g</li>
+<li>溶液总质量:$1000\ \text{mL}\times1.08\ \text{g/mL}=1080$ g</li>
+<li>溶剂质量:$1080-116.9=963$ g $=0.963$ kg</li>
+<li>结果:$b=2.00/0.963=2.08$ mol/kg</li>
+<p>关键在第 3 步:必须从溶液质量中<strong>扣除溶质</strong>。</p>
+<p><strong>自测:</strong> 浓盐酸中 HCl 的质量分数为 37.0%,密度为 1.19 g/mL,$M=36.46$ g/mol。求 $c$ 和 $b$。(提示:求 $c$ 时取 1 L 溶液为基准,求 $b$ 时取 100 g 溶液更方便。)</p>
+<p><strong>答案:</strong> $c\approx12.1$ M,$b\approx16.1$ mol/kg。两者相差明显,可见浓溶液中绝不能把 molarity 与 molality 混用;而稀水溶液的密度接近 1 g/mL,两者数值才近似相等。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

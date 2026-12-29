@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lung Capacity | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lung-capacity-肺容量">Lung Capacity(肺容量)</h2>
+<p><strong>定义</strong></p>
+<p>肺容积(lung volume)是单一、互不重叠的气量;<strong>肺容量(lung capacity)则是两个或两个以上肺容积之和</strong>。四种基本肺容积(以健康成年男性的典型值为例)如下:</p>
+<p>| 肺容积 | 符号 | 典型值 | |---|---|---| | 潮气量(平静呼吸时一次吸入或呼出的气量) | TV | 500 mL | | 补吸气量(平静吸气后还能再吸入的气量) | IRV | 3000 mL | | 补呼气量(平静呼气后还能再呼出的气量) | ERV | 1100 mL | | 残气量(用力呼气后仍留在肺内的气量) | RV | 1200 mL |</p>
+<p>由它们组合出四种肺容量:</p>
+<li>深吸气量:$IC = TV + IRV$</li>
+<li>功能残气量:$FRC = ERV + RV$</li>
+<li>肺活量:$VC = IRV + TV + ERV$</li>
+<li>肺总量:$TLC = VC + RV$</li>
+<p>其中,肺活量是一个呼吸周期中所能移动的最大气量。残气量无法呼出,因此普通肺量计测不出 RV,也测不出包含它的 FRC 和 TLC;这些数值需用氦稀释法或体积描记法等测定。</p>
+<p><strong>例题</strong></p>
+<p>某人的 TV = 500 mL,IRV = 3000 mL,ERV = 1100 mL,RV = 1200 mL。求 IC、FRC、VC 和 TLC。</p>
+<p>解:</p>
+<li>$IC = 500 + 3000 = 3500\ \text{mL}$</li>
+<li>$FRC = 1100 + 1200 = 2300\ \text{mL}$</li>
+<li>$VC = 3000 + 500 + 1100 = 4600\ \text{mL}$</li>
+<li>$TLC = 4600 + 1200 = 5800\ \text{mL}$</li>
+<p>检验:$TLC = IC + FRC = 3500 + 2300 = 5800\ \text{mL}$,结果一致。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题:</strong> 一名患者的肺量计结果为 VC = 3000 mL,IC = 2000 mL,TV = 450 mL。氦稀释法测得 FRC = 3500 mL。求 ERV、RV、TLC,并判断其特点。</p>
+<p><strong>思路:</strong> 先从已知容量中“拆出”未知容积,再重新组合。</p>
+<li>肺活量由深吸气量和补呼气量组成:$ERV = VC - IC = 3000 - 2000 = 1000\ \text{mL}$</li>
+<li>$RV = FRC - ERV = 3500 - 1000 = 2500\ \text{mL}$</li>
+<li>$TLC = VC + RV = 3000 + 2500 = 5500\ \text{mL}$</li>
+<p>注意,TV = 450 mL 在本题中是多余条件,因为它已包含在 IC 内。</p>
+<p><strong>解读:</strong> $RV/TLC = 2500/5500 \approx 45\%$,明显高于健康年轻人的约 20%–25%。这提示<strong>气体陷闭</strong>,常见于肺气肿等阻塞性肺疾病:肺弹性回缩力下降,小气道在呼气时过早闭合。可见,总量接近正常并不代表功能正常,还要看其中有多少气体能够真正参与交换。临床诊断还需结合年龄、身高、性别对应的预计值以及用力呼气指标。</p>
+<p><strong>解题要诀:</strong> 画出四个容积的堆叠条形图,标出每种容量覆盖哪几段,再做加减;切勿把两个有重叠的容量直接相加。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

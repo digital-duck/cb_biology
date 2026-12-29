@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Attenuation | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="病毒减毒-viral-attenuation">病毒减毒(Viral Attenuation)</h2>
+<p><strong>定义。</strong> 病毒减毒是指在实验室中人为削弱致病病毒的毒力,使其仍能在宿主体内<strong>有限地复制</strong>,却不再引起明显疾病。因为减毒病毒保留了完整的抗原组成,并能在细胞内繁殖,它能同时激活体液免疫(抗体)和细胞免疫(细胞毒性 T 细胞),并产生记忆细胞。这就是减毒活疫苗通常只需一至两剂就能提供长期保护的原因。</p>
+<p>最经典的方法是<strong>连续传代(serial passage)</strong>:让病毒在非天然宿主或非天然条件下(如鸡胚细胞、人二倍体细胞,或低于体温的温度,如 $25\text{–}32\,^\circ\text{C}$)反复培养。在这样的环境中,能更好地适应培养条件的突变株被选择出来,而这些突变往往降低了病毒在人体内(尤其是 $37\,^\circ\text{C}$ 下的下呼吸道和内脏)的复制能力。其他方法包括冷适应、基因工程删除毒力基因和密码子去优化。</p>
+<p><strong>例题(传代的选择逻辑)。</strong> 假设某病毒在人体细胞中复制良好。研究者将其在 $30\,^\circ\text{C}$ 的鸡胚成纤维细胞中连续传代 50 次。</p>
+<li><em>发生了什么?</em> 每一轮复制都会产生随机突变。在 $30\,^\circ\text{C}$ 鸡细胞中复制更快的突变株在群体中所占比例逐代上升。</li>
+<li><em>为什么毒力下降?</em> 这些适应突变常使病毒蛋白在 $37\,^\circ\text{C}$ 的人体细胞中效率变差(温度敏感表型),或使其不再有效识别人类受体。</li>
+<li><em>结果:</em> 在人体内病毒只能少量复制,足以刺激免疫,但不足以造成组织损伤。</li>
+<p><strong>问题解决应用。</strong> </p>
+<p><em>问题:</em> 一种减毒活疫苗株的毒力回复突变率为每次复制周期每个位点 $10^{-6}$。若减毒由<strong>单个</strong>点突变造成,而疫苗接种者体内病毒经过约 $10^{8}$ 次基因组复制,预期有多少个基因组发生该特定回复?若减毒由<strong>三个</strong>独立位点的突变共同造成,情况如何?</p>
+<p><em>解:</em></p>
+<li>单位点:$10^{8} \times 10^{-6} = 100$ 个回复基因组。因此单点减毒存在较高风险。</li>
+<li>三位点同时回复:概率约为 $(10^{-6})^3 = 10^{-18}$,预期数目为 $10^{8} \times 10^{-18} = 10^{-10}$,实际上可忽略。</li>
+<p><em>结论:</em> 这说明了现代疫苗设计为何偏好<strong>多重突变或大片段缺失</strong>:回复所需的变化越多,疫苗株恢复毒力的可能性就越低。</p>
+<p><strong>局限与安全考虑。</strong> 减毒活疫苗仍可能在免疫缺陷者中引起疾病,且通常不适用于孕妇。口服脊髓灰质炎疫苗在极少数情况下发生回复,并产生循环疫苗衍生病毒,这是需要权衡的真实风险。因此,疫苗评估必须同时考察<strong>免疫原性</strong>(能否诱导保护)与<strong>遗传稳定性</strong>(是否会回复)。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

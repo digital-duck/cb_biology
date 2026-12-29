@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linkage Analysis | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="linkage-analysis">Linkage Analysis</h2>
+<p><strong>连锁分析</strong>（linkage analysis）是通过计算基因间的重组频率，判断两个基因是<strong>连锁</strong>（位于同一条染色体上且距离较近）还是<strong>独立分配</strong>的方法。常用手段是测交：让双杂合子与隐性纯合子杂交，使后代表型直接反映双杂合亲本产生的配子类型。</p>
+$$RF=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>若两基因独立分配，四类配子比例应为 $1:1:1:1$，$RF\approx 50\%$；若 $RF$ 显著小于 $50\%$，则说明两基因连锁。在距离较短时，$1\%$ 的重组频率约等于 1 厘摩（cM）。</p>
+<h3 id="例题">例题</h3>
+<p>将 $AaBb$ 个体与 $aabb$ 个体测交，得到后代：</p>
+<p>| 表型 | AB | ab | Ab | aB | |---|---|---|---|---| | 数量 | 420 | 430 | 75 | 75 |</p>
+<p><strong>第一步：检验是否独立分配。</strong> 零假设为 $1:1:1:1$，每类期望值为 250：</p>
+$$\chi^2=\sum\frac{(O-E)^2}{E}=490.2$$
+<p>自由度为 3，$\alpha=0.05$ 时临界值为 7.815。$490.2$ 远大于临界值，故拒绝零假设。结合各类后代的分布（两多两少），可判断两基因连锁。</p>
+<p><strong>第二步：区分亲本型与重组型。</strong> 数量多的 AB、ab 是亲本型，数量少的 Ab、aB 是重组型。</p>
+<p><strong>第三步：计算图距。</strong></p>
+$$RF=\frac{75+75}{1000}=15\%$$
+<p>因此两基因相距约 15 cM。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：预测后代。</strong> 另一个体的基因型为 $Ab/aB$（两个显性等位基因分别位于两条同源染色体上），将其测交，后代比例如何？</p>
+<p>此时亲本型变为 Ab 和 aB，各占 $(100\%-15\%)/2=42.5\%$；AB 和 ab 是重组型，各占 $7.5\%$。可见，解题时必须先确定等位基因的排列相位。</p>
+<p><strong>问题二：确定基因顺序。</strong> 已知另一基因 C 与 B 的重组频率为 8%，与 A 的重组频率为 22%。三者如何排列？</p>
+<p>距离最远的两个基因位于两端，所以顺序为 <strong>A–B–C</strong>。$15+8=23$ 略大于 22，原因是 A 与 C 之间可能发生双交换，使两端基因恢复亲本组合，导致直接测得的距离偏小。</p>
+<p><strong>易错提醒：</strong> $RF\approx 50\%$ 并不证明两基因位于不同染色体上。同一染色体上相距很远的基因，也可能表现为独立分配。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

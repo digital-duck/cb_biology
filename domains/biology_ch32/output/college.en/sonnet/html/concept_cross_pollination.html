@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cross Pollination | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cross-pollination">Cross Pollination</h2>
+<p><strong>Cross-pollination</strong> is the transfer of pollen from an anther of one plant to a stigma of a flower on a genetically different plant of the same species. Wind, water, or animals usually carry the pollen. Pollination is only delivery: fertilization follows if the pollen germinates and its tube carries sperm to an ovule. Because the two gametes come from different parents, cross-pollination creates new allele combinations and tends to increase heterozygosity. Moving pollen between flowers on the <em>same</em> plant is genetically self-pollination, as is moving it between clones.</p>
+<p>Many plants promote crossing by having separate male and female plants, by maturing anthers and stigmas at different times, or through <strong>self-incompatibility</strong>, in which the pistil rejects genetically similar pollen.</p>
+<h3 id="worked-example-choosing-an-apple-pollinator">Worked Example: Choosing an Apple Pollinator</h3>
+<p>In apples, a self-incompatibility gene called $S$ has many alleles. A pollen grain (haploid) is rejected if its single $S$ allele matches either allele in the pistil (diploid).</p>
+<p>A grower's main tree is $S_1S_2$. Which pollen donor works best: $S_1S_2$, $S_1S_3$, or $S_3S_4$?</p>
+<p>| Donor | Compatible pollen | Seed genotypes | |---|---|---| | $S_1S_2$ | none | no seeds | | $S_1S_3$ | $S_3$ only (50%) | $S_1S_3$, $S_2S_3$ | | $S_3S_4$ | $S_3$ and $S_4$ (100%) | $S_1S_3$, $S_1S_4$, $S_2S_3$, $S_2S_4$ |</p>
+<p>The $S_3S_4$ tree is the best choice, provided it blooms at the same time and pollinators move between the two trees.</p>
+<h3 id="problem-solving-application-measuring-outcrossing">Problem-Solving Application: Measuring Outcrossing</h3>
+<p>Pea flowers usually self-pollinate. To estimate how often crossing occurs, a researcher grows white-flowered plants ($pp$) among purple-flowered plants and collects 200 seeds from the white plants. Of these, 48 grow into purple-flowered offspring. In the pollen arriving from other plants, the frequency of the dominant $P$ allele is 0.8. What is the outcrossing rate, $t$?</p>
+<p><strong>Reasoning:</strong> A purple offspring must have received $P$ from another plant. However, some crosses deliver $p$ and go undetected. Therefore:</p>
+$$\text{fraction purple} = t \times 0.8$$
+$$\frac{48}{200} = 0.24 = 0.8t \quad\Rightarrow\quad t = 0.30$$
+<p>About 30% of the seeds resulted from cross-pollination, although only 24% visibly showed it. This estimate assumes that all seed types survive equally well and that $P$ and $p$ pollen are equally successful at fertilization.</p>
+<p><strong>Try it:</strong> If the donor pollen had a $P$ frequency of 0.5, what fraction of purple offspring would the same outcrossing rate produce? (Answer: $0.30 \times 0.5 = 0.15$.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

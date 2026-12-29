@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homospory Heterospory | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="homospory-heterospory">Homospory Heterospory</h2>
+<p>A plant's <strong>spore pattern</strong> is the number of developmental kinds of spores its sporophyte produces. There are two possibilities:</p>
+<li><strong>Homospory:</strong> one kind of spore. The spores are typically similar in size and usually grow into bisexual gametophytes, which can make both sperm and eggs. Most ferns, horsetails, and many lycophytes are homosporous.</li>
+<li><strong>Heterospory:</strong> two kinds of spores, formed in separate spore cases. Small spores develop into male gametophytes, and large spores develop into female gametophytes. Size usually differs, but the key distinction is developmental fate. All seed plants are heterosporous, as are some lycophytes (<em>Selaginella</em>, <em>Isoetes</em>) and a few ferns (water ferns).</li>
+<p>In both patterns, spores are made by meiosis, so they are haploid. Heterosporous gametophytes are generally reduced and develop largely within the spore wall, nourished by resources from the parent sporophyte. This is especially important for the large spore, which supports the early embryo.</p>
+<pre class="mermaid">flowchart TD
+    A[Homosporous sporophyte] --> B[One spore type]
+    B --> C[Usually bisexual gametophyte]
+    C --> D[Sperm and eggs]
+    E[Heterosporous sporophyte] --> F[Small spore]
+    E --> G[Large spore]
+    F --> H[Male gametophyte: sperm]
+    G --> I[Female gametophyte: eggs]</pre>
+<p><em>Homospory yields one spore type, while heterospory separates male and female development from the spore stage.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A student examines a <em>Selaginella</em> cone and finds one spore case containing 4 large spores and another containing hundreds of tiny spores. Is the plant homosporous or heterosporous, and how many meiotic events produced the large spores?</p>
+<li>Two distinct spore classes occur in separate cases, so the plant is <strong>heterosporous</strong>.</li>
+<li>The large spores will develop into female gametophytes, and the tiny ones into male gametophytes.</li>
+<li>One diploid cell undergoing meiosis yields 4 haploid spores. The 4 large spores therefore came from <strong>one meiotic event</strong> (two successive divisions, meiosis I and II).</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You can introduce just one spore to an isolated, moist, volcanic island. Which is more likely to start a new population: a spore from a homosporous fern or from a heterosporous lycophyte?</p>
+<p><strong>Reasoning:</strong> The fern spore can grow into a bisexual gametophyte that may fertilize itself, producing a sporophyte. A lone lycophyte spore yields only one sex, so it needs a second spore of the other type nearby. The <strong>homosporous fern</strong> therefore has the advantage.</p>
+<p><strong>Trade-off:</strong> Self-fertilization within one gametophyte produces a completely homozygous sporophyte, exposing harmful recessive alleles. Some homosporous species limit this by producing sperm and eggs at different times. Heterospory prevents same-gametophyte selfing and provisions the embryo well, and it was an important evolutionary step toward the seed. However, two spores from one sporophyte can still produce gametophytes that mate, so heterospory does not eliminate inbreeding.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

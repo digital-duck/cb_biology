@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coal Formation | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="coal-formation">Coal Formation</h2>
+<p><strong>煤的形成（coal formation）</strong>是指陆地植物遗体在缺氧环境中先堆积为泥炭（peat），再经长期埋藏、受热和受压而变成富碳沉积岩的过程，称为<strong>煤化作用（coalification）</strong>。今天开采的煤有很大一部分来自石炭纪（约 3.59 亿至 2.99 亿年前）的沼泽森林，其优势植物是石松类、木贼类和蕨类等<strong>无种子维管植物</strong>，其中高大的石松类（如鳞木）贡献尤其突出。</p>
+<p>形成过程的关键条件是：</p>
+<li><strong>高生产量</strong>：温暖湿润的沼泽中植物生长旺盛。</li>
+<li><strong>分解受阻</strong>：积水缺氧，有机物积累快于分解。</li>
+<li><strong>埋藏</strong>：泥沙覆盖泥炭，温度和压力升高，水分和挥发物逸出，碳的比例上升。</li>
+<p>煤阶通常按以下顺序升高：泥炭（煤的前身）→ 褐煤 → 次烟煤 → 烟煤 → 无烟煤。煤阶主要取决于受热程度和持续时间，而不只是年龄。燃烧煤，就是释放数亿年前光合作用储存的太阳能。</p>
+<pre class="mermaid">flowchart LR
+    A["阳光与二氧化碳"] --> B["石炭纪无种子维管植物"]
+    B --> C["缺氧沼泽中堆积"]
+    C --> D["泥炭"]
+    D -->|"埋藏、受热"| E["褐煤"]
+    E --> F["次烟煤与烟煤"]
+    F --> G["无烟煤"]
+    F --> H["燃烧发电，释放二氧化碳"]</pre>
+<p><em>从光合作用固定碳，到成煤，再到燃烧释放碳的路径。</em></p>
+<h3 id="例题">例题</h3>
+<p>某烟煤含碳 75%（质量分数）。完全燃烧 1.0 t 这种煤，会产生多少二氧化碳？</p>
+<p><strong>解：</strong>碳的质量为 $1.0\ \text{t}\times 0.75=0.75\ \text{t}$。反应式为</p>
+$$\mathrm{C + O_2 \rightarrow CO_2}$$
+<p>12 g 碳生成 44 g 二氧化碳，因此</p>
+$$m(\mathrm{CO_2})=0.75\ \text{t}\times\frac{44}{12}=2.75\ \text{t}$$
+<p>产物比煤本身还重，因为其中的氧来自空气。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>一座燃煤电厂发电效率为 35%，所用煤的热值为 24 GJ/t，含碳量同上。每发 1 MWh 电排放多少二氧化碳？</p>
+<p><strong>思路：</strong>先由电能反推燃料能量，再换算煤量，最后计算排放量。</p>
+<li>1 MWh = 3.6 GJ，所需燃料能量为 $3.6/0.35\approx 10.3\ \text{GJ}$。</li>
+<li>需煤量为 $10.3/24\approx 0.43\ \text{t}$。</li>
+<li>排放量为 $0.43\times 2.75\approx 1.18\ \text{t CO}_2$。</li>
+<p><strong>延伸判断：</strong>若效率提高到 42%，排放量按反比降为 $1.18\times 35/42\approx 0.98\ \text{t}$，减少约 17%。但这仍是在把地质时期封存的碳快速送回大气。成煤需要数百万年，而开采燃烧只需很短时间，所以煤在人类时间尺度上属于<strong>不可再生资源</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

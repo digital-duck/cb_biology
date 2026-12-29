@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hardy Weinberg Application | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hardy-weinberg-application">Hardy Weinberg Application</h2>
+<p><strong>定义。</strong> 哈迪-温伯格检验是把种群中<strong>实际观察到的基因型频率</strong>与<strong>平衡状态下的预期值</strong>进行比较。平衡模型假设种群极大、随机交配，且没有突变、迁移和自然选择。对于一对等位基因 $A$、$a$（频率分别为 $p$、$q$）：</p>
+$$p+q=1,\qquad p^2+2pq+q^2=1$$
+<p>若观察值与预期值的差异超出抽样误差所能解释的范围，说明该基因座偏离平衡，至少有一项假设可能不成立。</p>
+<p><strong>例题。</strong> 随机调查某种群的 500 个个体，得到 $AA$ 280 个、$Aa$ 160 个、$aa$ 60 个。该种群是否处于哈迪-温伯格平衡？</p>
+<p><strong>第一步：由观察数据计算等位基因频率。</strong></p>
+$$p=\frac{2(280)+160}{2(500)}=0.72,\qquad q=1-p=0.28$$
+<p>注意：检验平衡时，不能直接用 $q=\sqrt{aa\text{ 的频率}}$，因为该公式已经假定种群处于平衡。</p>
+<p><strong>第二步：计算预期个体数，并用卡方检验比较。</strong></p>
+<p>| 基因型 | 观察值 $O$ | 预期值 $E$ | $(O-E)^2/E$ | |---|---|---|---| | $AA$ | 280 | $p^2\times500=259.2$ | 1.67 | | $Aa$ | 160 | $2pq\times500=201.6$ | 8.58 | | $aa$ | 60 | $q^2\times500=39.2$ | 11.04 |</p>
+$$\chi^2=\sum\frac{(O-E)^2}{E}\approx 21.29$$
+<p><strong>第三步：得出结论。</strong> 自由度为 $3-1-1=1$（3 类基因型，减 1，再减去由数据估计的 1 个参数 $p$）。显著性水平 0.05 时的临界值为 3.84。由于 $21.29>3.84$，拒绝“种群处于平衡”的假设。</p>
+<p><strong>解决问题：如何解释结果？</strong> 本例中杂合子明显偏少，纯合子偏多。可能的原因包括近亲交配、同型选配、不利于杂合子的选择，或样本实际上混合了两个等位基因频率不同的群体。卡方检验只能发现偏离，<strong>不能指出原因</strong>，还需结合谱系、分组抽样或跟踪调查来判断。</p>
+<p><strong>练习。</strong> 另一种群今年的样本为 $AA$ 72、$Aa$ 96、$aa$ 32；几代之前 $p=0.8$。它在进化吗？</p>
+<p><strong>解答：</strong> 现在 $p=(2\times72+96)/400=0.6$，预期个体数恰为 72、96、32，故 $\chi^2=0$。但 $p$ 已从 0.8 变为 0.6；若这一变化超出抽样误差，说明种群<strong>发生过进化</strong>。因此，单代数据符合平衡比例，并不能证明种群没有进化；判断进化还应比较不同世代的等位基因频率。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

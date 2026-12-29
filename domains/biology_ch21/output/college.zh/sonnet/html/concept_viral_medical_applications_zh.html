@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Medical Applications | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viral-medical-applications">Viral Medical Applications</h2>
+<p><strong>病毒的医学应用</strong>，是指利用病毒“识别特定细胞并进入其中”的天然能力，经过筛选或改造，使它为治疗服务。常见的有三类：</p>
+<p>| 类型 | 原理 | 实例 | |---|---|---| | 基因治疗载体 | 删去部分或大部分病毒基因，装入治疗基因 | 用腺相关病毒（AAV）递送 <em>SMN1</em> 基因，治疗脊髓性肌萎缩症 | | 溶瘤病毒 | 优先在癌细胞中复制并裂解细胞，同时激活免疫反应 | T-VEC（改造的单纯疱疹病毒），用于黑色素瘤 | | 噬菌体疗法 | 用裂解性噬菌体感染并杀死特定细菌 | 治疗多重耐药的鲍曼不动杆菌感染 |</p>
+<p>设计时要回答三个问题：病毒能否到达<strong>目标细胞</strong>？进入后应该<strong>做什么</strong>（递送基因还是裂解细胞）？有哪些<strong>风险</strong>（免疫清除、脱靶、插入突变、耐药）？</p>
+<h3 id="例题-计算基因治疗剂量">例题：计算基因治疗剂量</h3>
+<p>某 AAV 药物的剂量为 $1.1\times10^{14}$ 个载体基因组（vg）/kg。一名 5 kg 的婴儿需要多少？</p>
+$$
+5\ \text{kg}\times1.1\times10^{14}\ \text{vg/kg}=5.5\times10^{14}\ \text{vg}
+$$
+<p>剂量按体重计算，因此体重越大，所需病毒越多，生产成本和免疫不良反应的风险也可能随之上升。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 某患者感染了耐药菌，细菌总数约 $10^9$。细菌对噬菌体 A 或 B 产生抗性突变的频率均为 $10^{-6}$。单用一种与联用两种，预计各有多少个抗性菌？</p>
+<p><strong>分析：</strong> 单用时：</p>
+$$
+10^9\times10^{-6}=1000
+$$
+<p>假设两种噬菌体识别不同受体，且两种抗性突变相互独立，则联用时：</p>
+$$
+10^9\times10^{-6}\times10^{-6}=10^{-3}
+$$
+<p>即治疗开始时几乎不存在双重抗性菌。所以临床上常用“噬菌体鸡尾酒”。但若两者使用同一受体，一次突变就可能同时逃避两者，上述乘法不再成立。用药前还须用患者的菌株做敏感性测试，因为噬菌体的宿主范围通常很窄。</p>
+<p><strong>问题二：</strong> AAV 的装载上限约为 4.7 kb。某基因的编码序列为 4.4 kb，启动子等调控元件共需 0.8 kb，能否直接装入？</p>
+<p><strong>分析：</strong> $4.4+0.8=5.2\ \text{kb}>4.7\ \text{kb}$，不能。可以考虑缩短调控元件、使用保留功能的截短基因、拆分到两个载体中，或改用容量更大的载体（如慢病毒）。每种方案都需要重新评估表达效率与安全性。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

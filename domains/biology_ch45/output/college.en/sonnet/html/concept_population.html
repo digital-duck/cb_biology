@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="population">Population</h2>
+<p><strong>Definition.</strong> A <strong>population</strong> is the complete set of all individuals, objects, or measurements whose properties are being studied. A numerical summary of a population is a <strong>parameter</strong>. A <strong>sample</strong> is a subset of the population, and a summary computed from it is a <strong>statistic</strong>.</p>
+<p>For a finite population of $N$ values $x_1, x_2, \dots, x_N$, the population mean and variance are</p>
+$$\mu = \frac{1}{N}\sum_{i=1}^{N} x_i, \qquad \sigma^2 = \frac{1}{N}\sum_{i=1}^{N}(x_i-\mu)^2.$$
+<p>A population may also be infinite or conceptual, such as all possible tosses of a coin. It is then described by a probability distribution, and $\mu = E[X]$, $\sigma^2 = E[(X-\mu)^2]$, when these expectations exist.</p>
+<p><strong>Worked example.</strong> A seminar has $N=5$ students, and you care only about these students. Their quiz scores are $6, 7, 8, 9, 10$, so the five scores form the population.</p>
+$$\mu = \frac{40}{5} = 8, \qquad \sigma^2 = \frac{4+1+0+1+4}{5} = 2.$$
+<p>These are parameters, known exactly, with no sampling uncertainty. If the goal were instead to learn about <em>all students in the school</em>, the same five scores would be only a sample, and probably not a representative one. The research question determines the population.</p>
+<pre class="mermaid">flowchart LR
+    A["Population (size N)<br/>parameters: μ, σ²"] -->|sampling| B["Sample (size n)<br/>statistics: x̄, s²"]
+    B -->|inference| A</pre>
+<p><em>Sampling draws from the population; inference uses sample statistics to estimate population parameters.</em></p>
+<p><strong>Problem-solving application.</strong> A factory produces $12{,}000$ batteries in one day. A manager wants the mean lifetime of that day's batteries, so an engineer tests $100$ of them until they fail and finds $\bar{x} = 41.3$ hours.</p>
+<li><strong>Identify the population:</strong> all $12{,}000$ batteries from that day ($N = 12{,}000$), not batteries from other days.</li>
+<li><strong>Identify the parameter:</strong> $\mu$, their mean lifetime.</li>
+<li><strong>Identify the sample and statistic:</strong> the $n=100$ tested batteries, with $\bar{x}=41.3$.</li>
+<li><strong>Decide whether to take a census:</strong> testing destroys each battery, so measuring all of them would leave nothing to sell. Sampling is necessary.</li>
+<li><strong>Check the sampling frame:</strong> if all $100$ came from the first hour of production, they represent that hour, not the day. Selecting serial numbers at random from all $12{,}000$ gives every battery the same chance of selection.</li>
+<p>With random selection, we can estimate $\mu \approx 41.3$ hours and quantify the uncertainty. A larger sample generally reduces random error, but it cannot repair a biased selection method.</p>
+<p><strong>Practice.</strong> A pollster surveys $800$ registered voters in a city about a transit tax. State the population if the goal concerns registered voters. Then explain why the results may not describe all adult residents. (Unregistered adults had no chance of being selected.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

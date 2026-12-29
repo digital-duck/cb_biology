@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haploid Dominant Life Cycle | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="haploid-dominant-life-cycle">Haploid Dominant Life Cycle</h2>
+<p><strong>单倍体占优势的生活史</strong>（又称合子减数分裂型生活史）是指生物的主要营养体（多细胞或单细胞个体）为单倍体（$n$），二倍体（$2n$）阶段通常只有合子。合子不进行有丝分裂，而是直接进行减数分裂，产生单倍体孢子。多数真菌和部分藻类（如衣藻、水绵）采用这种方式。</p>
+<p>其循环可概括为：单倍体个体（$n$）经<strong>有丝分裂</strong>产生配子（或直接由营养细胞充当配子），两个配子融合为合子（$2n$），合子经<strong>减数分裂</strong>形成孢子（$n$），孢子再通过有丝分裂长成新个体。许多真菌在细胞质融合后并不立即进行核融合，会经历一个双核阶段（$n+n$）。</p>
+<h3 id="示例分析">示例分析</h3>
+<p>莱茵衣藻的单倍体细胞含 17 条染色体。缺氮时，细胞分化为配子，两种交配型 $mt^+$ 与 $mt^-$ 的配子融合。</p>
+<li><strong>合子</strong>：$2n = 34$。它形成厚壁结构，以度过不良环境。</li>
+<li><strong>减数分裂</strong>：条件适宜时，合子产生 4 个单倍体细胞，每个含 17 条染色体。</li>
+<li><strong>交配型分离</strong>：交配型由一对等位基因座控制，因此 4 个子细胞中通常有 2 个 $mt^+$、2 个 $mt^-$。</li>
+<p>注意：此处减数分裂的产物是孢子而<strong>不是</strong>配子。这与动物不同。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某种单倍体占优势的真菌中，$arg^+$ 菌株能自己合成精氨酸，$arg^-$ 菌株不能。将两者杂交，后代在不含精氨酸的培养基上能生长的比例是多少？若再考虑另一对独立分配的等位基因 $B/b$，杂交组合为 $arg^+\,B \times arg^-\,b$，后代基因型比例如何？</p>
+<p><strong>思路</strong>：</p>
+<li>写出合子基因型：$arg^+/arg^-$。</li>
+<li>减数分裂使等位基因分离，孢子中 $arg^+ : arg^- = 1:1$。</li>
+<li>单倍体只有一套基因，没有显性等位基因掩盖隐性等位基因，表型直接反映基因型。因此能生长的后代占 $\frac{1}{2}$。</li>
+<li>两对基因独立分配时，四种后代 $arg^+B$、$arg^+b$、$arg^-B$、$arg^-b$ 各占 $\frac{1}{4}$。</li>
+<p><strong>对比</strong>：在二倍体生物中，杂合子 $Aa$ 自交，隐性表型占 $\frac{1}{4}$；而单倍体杂交的后代中，隐性表型直接占 $\frac{1}{2}$，无需测交。正因如此，酵母、链孢霉和衣藻成为遗传学研究的常用材料（酵母的单倍体和二倍体细胞都能进行有丝分裂增殖，但同样便于分析单倍体后代）。</p>
+<p><strong>解题要诀</strong>：判断生活史类型时，先问两个问题：“哪个倍性阶段进行有丝分裂、长成主要个体？”以及“减数分裂发生在何时？”</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

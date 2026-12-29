@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryote | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prokaryote">Prokaryote</h2>
+<p><strong>原核生物</strong>（prokaryote）是指细胞内没有细胞核的生物，通常为单细胞，分属<strong>细菌域</strong>（Bacteria）和<strong>古菌域</strong>（Archaea）。其主要特征有：</p>
+<li><strong>遗传物质</strong>：DNA 通常是一条环状染色体，集中在没有膜包围的<strong>拟核</strong>区；许多个体还携带小型环状 DNA，即<strong>质粒</strong>。</li>
+<li><strong>细胞结构</strong>：一般没有线粒体、内质网等膜性细胞器，但有<strong>核糖体</strong>（70S 型）。</li>
+<li><strong>大小</strong>：直径多为 $0.5$–$5\ \mu\text{m}$，通常远小于真核细胞。细胞小，表面积与体积之比就大，有利于物质交换。</li>
+<li><strong>繁殖</strong>：主要通过<strong>二分裂</strong>进行无性繁殖。</li>
+<p>注意：细菌和古菌虽然都是原核生物，但差别很大。例如，细菌的细胞壁通常含<strong>肽聚糖</strong>，古菌则不含。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某细菌在理想条件下每 $20$ 分钟分裂一次。初始有 $100$ 个细胞，$3$ 小时后有多少个？</p>
+<p><strong>解答</strong>：</p>
+<li>计算分裂代数：$n = \dfrac{180}{20} = 9$。</li>
+<li>每分裂一代，细胞数加倍，因此 $N = N_0 \times 2^n$。</li>
+<li>代入数据：$N = 100 \times 2^9 = 51\,200$。</li>
+<p><strong>结论</strong>：$3$ 小时后约有 $5.1 \times 10^4$ 个细胞。实际环境中，养分耗尽和废物积累会使增长减慢，指数增长不会无限持续。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：患者发生细菌感染。为什么青霉素能抑制许多细菌，对人体细胞的毒性却很低？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>找差异</strong>：比较病原体与宿主的细胞结构。细菌有含肽聚糖的细胞壁，人体细胞没有细胞壁。</li>
+<li><strong>定靶点</strong>：青霉素阻止肽聚糖链之间的交联。</li>
+<li><strong>推结果</strong>：正在生长的细菌无法建成牢固的细胞壁，在低渗环境中容易吸水破裂；人体细胞没有这一靶点。</li>
+<li><strong>作推广</strong>：支原体没有细胞壁，所以青霉素对它无效。病毒没有细胞结构，青霉素同样无效。</li>
+<p><strong>练习</strong>：某药物专门结合 70S 核糖体。它为什么能抑制细菌，又为什么仍可能对人体产生副作用？</p>
+<p><strong>提示</strong>：人体细胞质中的核糖体为 80S 型，但线粒体内的核糖体与细菌的核糖体相似。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protein | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="protein">Protein</h2>
+<p><strong>蛋白质</strong>（protein）是由一条或多条氨基酸链构成的生物大分子，承担结构支撑、调节和催化等多种功能。相邻氨基酸通过<strong>肽键</strong>相连，每形成一个肽键脱去一分子水。</p>
+<p>蛋白质的结构分为四个层次：</p>
+<li><strong>一级结构</strong>：氨基酸的排列顺序。</li>
+<li><strong>二级结构</strong>：主链氢键形成的 α 螺旋和 β 折叠。</li>
+<li><strong>三级结构</strong>：整条链的三维折叠，主要由侧链（R 基团）之间的相互作用及疏水效应驱动。</li>
+<li><strong>四级结构</strong>：多条肽链的组装。并非所有蛋白质都有这一层次。</li>
+<p>分析问题时的核心思路是：<strong>序列决定结构，结构影响功能</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>成人血红蛋白由 2 条 α 链（各 141 个氨基酸）和 2 条 β 链（各 146 个氨基酸）组成。求肽键总数，并估算蛋白部分的相对分子质量（氨基酸残基平均按 110 计）。</p>
+<p><strong>解：</strong> 氨基酸总数为</p>
+$$2\times141+2\times146=574$$
+<p>一条含 $n$ 个氨基酸的直链有 $n-1$ 个肽键，所以 4 条链共有</p>
+$$574-4=570 \text{ 个肽键}$$
+<p>即合成时脱去 570 分子水。相对分子质量约为</p>
+$$574\times110\approx 6.3\times10^4$$
+<p>注意：110 是残基的平均质量，已扣除脱去的水，因此不要再减一次。</p>
+<h3 id="解题应用-预测突变的影响">解题应用：预测突变的影响</h3>
+<p><strong>问题：</strong> 镰状细胞病中，β 链第 6 位的谷氨酸被缬氨酸取代。在 pH 7.4 下做电泳，正常血红蛋白（HbA）和突变血红蛋白（HbS）哪个向正极移动得更快？突变为何使红细胞变形？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>比较侧链性质。</strong> 谷氨酸侧链带负电、亲水；缬氨酸侧链不带电、疏水。</li>
+<li><strong>计算电荷变化。</strong> 每个分子有 2 条 β 链，因此 HbS 比 HbA 少 2 个负电荷。</li>
+<li><strong>预测电泳结果。</strong> 两者在此 pH 下净电荷均为负，HbA 带的负电荷更多，向正极移动更快。</li>
+<li><strong>联系结构与功能。</strong> 新出现的疏水位点在脱氧状态下会嵌入另一个血红蛋白分子的疏水口袋，使分子聚合成长纤维，把红细胞扭曲成镰刀状。</li>
+<p><strong>方法总结：</strong> 遇到突变题，依次追问：侧链的电荷、极性和大小如何改变？位于蛋白质表面、内部还是活性位点？会如何影响折叠、结合或催化？单个氨基酸的改变可能几乎无影响，也可能引起严重疾病，关键在于它的性质和位置。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

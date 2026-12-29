@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="metabolomics-代谢组学">Metabolomics（代谢组学）</h2>
+<p><strong>代谢组学</strong>是系统研究生物体、组织或细胞中全部小分子代谢物（通常相对分子质量低于约 1500）的学科。这些代谢物的总和称为<strong>代谢组</strong>，例如葡萄糖、氨基酸、脂质和有机酸。基因组说明细胞“可能做什么”，代谢组则更接近细胞“此刻正在做什么”：它受基因型影响，也受饮食、药物、环境和肠道微生物影响。</p>
+<p>典型研究流程是：采样并迅速终止酶活性（如液氮淬灭），提取代谢物，用液相色谱–质谱联用（LC-MS）或核磁共振（NMR）检测，最后做数据分析与通路解释。</p>
+<pre class="mermaid">flowchart LR
+    A[基因型] --> B[酶等蛋白质]
+    B --> D[代谢组]
+    C[环境与饮食] --> D
+    D --> E[表型]</pre>
+<p><em>基因型与环境共同塑造代谢组，代谢组与表型密切相关。</em></p>
+<h3 id="例题">例题</h3>
+<p>苯丙酮尿症（PKU）患者的苯丙氨酸羟化酶缺陷，使苯丙氨酸难以转化为酪氨酸。某血样测得苯丙氨酸为 $900\ \mu\text{mol/L}$，酪氨酸为 $45\ \mu\text{mol/L}$。假设本题参考范围为：苯丙氨酸 $35$–$120\ \mu\text{mol/L}$，比值（苯丙氨酸/酪氨酸）小于 $2$。请分析结果。</p>
+<p><strong>解：</strong></p>
+$$\frac{900}{45}=20$$
+<p>苯丙氨酸为参考上限的 $900/120=7.5$ 倍，比值也远高于 $2$。底物堆积而产物偏低，符合该步反应受阻的特征，提示 PKU。但确诊还需复查，并排除辅因子四氢生物蝶呤（BH₄）代谢异常。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 研究者比较用药组与对照组细胞，发现用药后代谢物按“A → B → C → D”排列的通路中，A、B 浓度升至原来的 4 倍，C、D 降至原来的 $1/5$。药物最可能作用于哪一步？如何验证？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找分界点：</strong> 堆积与减少的交界在 B 和 C 之间。</li>
+<li><strong>提出假设：</strong> 药物可能抑制催化 B → C 的酶。A 升高可能是因为 B 堆积后向上游“回堵”。</li>
+<li><strong>排除其他解释：</strong> 浓度是生成与消耗共同作用的结果，单次测量不能确定反应速率。C 减少也可能是因为它被其他支路加速消耗。</li>
+<li><strong>设计验证：</strong> 用 $^{13}\text{C}$ 标记的 A 做示踪实验，观察标记进入 B、C 的速度；再用纯化的酶测定药物对其活性的影响。若 B → C 的标记传递明显变慢，且酶活性随药物剂量增加而下降，假设便得到有力支持。</li>
+<p><strong>要点：</strong> 解读代谢组数据时，应沿通路寻找变化模式，而不是孤立地看某一种分子；相关性提供线索，因果关系需要实验检验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

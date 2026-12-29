@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capsid | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="capsid">Capsid</h2>
+<p><strong>衣壳</strong>（capsid）是包围病毒核酸核心的蛋白质外壳，由许多称为<strong>壳粒</strong>（capsomere）的结构单位组装而成，每个壳粒又由一个或多个蛋白质亚基构成。衣壳与其内部的核酸合称<strong>核衣壳</strong>（nucleocapsid）。衣壳能保护基因组，无包膜病毒还靠它识别并附着宿主细胞。</p>
+<p>衣壳主要分为三类：</p>
+<li><strong>螺旋对称</strong>：亚基沿核酸盘旋排列成杆状或丝状，如烟草花叶病毒（TMV）。</li>
+<li><strong>二十面体对称</strong>：具有20个三角形面和12个顶点，如腺病毒。</li>
+<li><strong>复合型</strong>：结构不属于单纯的前两类，如具有头部和尾部的T4噬菌体。</li>
+<p>用重复亚基搭建外壳体现了<strong>遗传经济性</strong>：病毒只需编码少数几种蛋白质，就能反复使用它们组装出大型结构。</p>
+<h3 id="例题-二十面体衣壳的组成">例题：二十面体衣壳的组成</h3>
+<p>理想的二十面体衣壳可用三角剖分数 $T$ 描述：蛋白质亚基数为 $60T$，壳粒数为 $10T+2$，其中12个是位于顶点的五聚体，其余 $10(T-1)$ 个是六聚体。</p>
+<p><strong>问题：</strong> 某病毒的 $T=3$，其衣壳如何组成？</p>
+<p><strong>解：</strong> 亚基数为 $60\times3=180$；壳粒数为 $10\times3+2=32$，即12个五聚体和20个六聚体。</p>
+<p><strong>检验：</strong> $12\times5+20\times6=180$，结果一致。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：由电镜图像推断结构。</strong> 某理想二十面体衣壳可数出162个壳粒。由 $10T+2=162$ 得 $T=16$，因此含960个亚基，壳粒中有12个五聚体和150个六聚体。</p>
+<p><strong>情境二：估算螺旋衣壳长度。</strong> TMV约有2130个亚基，每圈约16.3个，螺距为 $2.3\ \text{nm}$。圈数为 $2130/16.3\approx131$，长度约为 $131\times2.3\approx300\ \text{nm}$。解题思路是：先求圈数，再乘以每圈上升的高度。</p>
+<p><strong>情境三：选择消毒方法。</strong> 某病毒只有衣壳、没有包膜，能否认定酒精可有效灭活它？不能。酒精容易破坏脂质包膜，而许多无包膜病毒（如诺如病毒）的蛋白质衣壳对酒精有较强抵抗力。应选用经验证对该病毒有效的消毒剂，例如适当浓度的含氯消毒剂。</p>
+<p><strong>易错提醒：</strong> 衣壳由蛋白质构成；包膜则是部分病毒在衣壳外具有的脂质膜，通常来自宿主细胞膜系统。两者不可混淆。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

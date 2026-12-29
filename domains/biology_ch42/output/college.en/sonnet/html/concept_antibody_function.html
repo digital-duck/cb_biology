@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antibody Function | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antibody-function">Antibody Function</h2>
+<p><strong>Antibody function</strong> is how an antibody protects the body after recognizing a specific antigen (its target). The key idea is that a Y-shaped antibody has <strong>two ends with different jobs</strong>: the two arms bind the antigen, while the stem, called the <strong>Fc region</strong>, signals other immune defenses. This division explains three protective actions:</p>
+<li><strong>Blocking (neutralization):</strong> The arms cover the sites a virus or toxin needs to attach to host cells. Binding alone can be enough.</li>
+<li><strong>Tagging for engulfment (opsonization):</strong> Antibodies coat a pathogen, and phagocytes (eating cells) grab the exposed stems.</li>
+<li><strong>Activating complement:</strong> Stems of antigen-bound antibodies can trigger complement, a set of blood proteins. These proteins also tag pathogens, promote inflammation, and can punch holes in susceptible membranes.</li>
+<pre class="mermaid">flowchart TD
+    A[Antibody binds antigen] --> B[Arms block attachment]
+    A --> C[Stem is grabbed by phagocytes]
+    C --> D[Engulfment]
+    A --> E[Stem activates complement]
+    E --> D
+    E --> F[Inflammation]
+    E --> G[Holes in membranes]</pre>
+<p><em>Blocking depends on the arms. Engulfment by antibody tagging and antibody-triggered complement also require the stem.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>An enzyme can cut off an antibody's stem, leaving both binding arms joined. Which functions would an antitoxin (an antibody against a toxin) keep?</p>
+<li><strong>Identify what each function requires.</strong> Blocking needs the arms. Engulfment tagging and complement activation also need the stem.</li>
+<li><strong>Apply this to the fragment.</strong> It can still bind and block the toxin. With two arms, it can also link toxin molecules together.</li>
+<li><strong>Conclude.</strong> It loses the stem-dependent functions but can still protect against a toxin that must attach to a host cell to cause harm. This is why some antivenoms use such fragments.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A patient has repeated <em>Neisseria</em> bacterial infections. Antibody levels are normal, and their phagocytes engulf antibody-coated bacteria normally. Where is the likely defect?</p>
+<p>Work by elimination. Normal antibody levels argue against a general failure of antibody production. Normal engulfment indicates that phagocytes can recognize antibody stems. A major remaining possibility is complement. <em>Neisseria</em> are particularly vulnerable to membrane holes, so suspect a missing protein in the final, hole-forming part of complement. Testing overall complement activity, followed by individual proteins, would check this hypothesis.</p>
+<p><strong>Your turn:</strong> A virus is coated with antibodies that do <em>not</em> block its attachment site. Which protective actions could still operate, and which part of the antibody does each require?</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

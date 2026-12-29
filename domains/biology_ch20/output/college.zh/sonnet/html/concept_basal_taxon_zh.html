@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basal Taxon | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="basal-taxon">Basal Taxon</h2>
+<p><strong>基部类群</strong>（basal taxon）是指在某一类群的演化历史中，很早就从根部附近分出，并且在系统发育树上此后不再分支的谱系。它与该类群中<strong>其余所有成员的总和</strong>互为姐妹群。</p>
+<p>理解这一概念要注意三点：</p>
+<li><strong>它是相对的</strong>：必须先说明“在哪个类群中”处于基部。</li>
+<li><strong>它不是祖先</strong>：现存的基部类群与其姐妹群从同一个共同祖先分出，经历了同样长的演化时间。</li>
+<li><strong>不代表“原始”</strong>：它可能保留某些祖先特征，也可能演化出许多独有的新特征。“不分支”仅指在这棵树上没有画出分支。</li>
+<h3 id="例题解析">例题解析</h3>
+<p>下面是一棵简化的被子植物（开花植物）系统发育树：</p>
+<pre><code>根 ─┬──────────────── 无油樟
+    └─┬────────────── 睡莲类
+      └─┬──────────── 木兰类
+        └─┬────────── 单子叶植物
+          └────────── 真双子叶植物</code></pre>
+<p><strong>问题：</strong> 哪一个是基部类群？</p>
+<p><strong>分析步骤：</strong></p>
+<li>找到根，即图中所有类群的最近共同祖先。</li>
+<li>查看根处的第一个分支点：一侧只有无油樟，另一侧包含其余四类。</li>
+<li>无油樟一支此后没有再分支，因此它是这棵树中的基部类群。</li>
+<p>这并不表示睡莲类或单子叶植物是由无油樟演化来的。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某树的括号表示法为 $(((\text{乙},\text{丙}),(\text{丁},\text{戊})),\text{甲})$，其中每对括号代表一个分支点。甲被画在图的最下方。请判断基部类群；如果将根部两个分支上下旋转，答案会改变吗？</p>
+<p><strong>解答：</strong> 最外层括号把类群分成两支：$\{\text{乙},\text{丙},\text{丁},\text{戊}\}$ 和 $\{\text{甲}\}$。因此甲是基部类群。绕分支点旋转只改变排列顺序，不改变亲缘关系，所以答案<strong>不变</strong>。</p>
+<p><strong>进一步思考：</strong> 如果只研究乙、丙、丁、戊组成的类群，其第一次分支产生（乙、丙）和（丁、戊）两支，每支都继续分叉，因此按上述定义，这个类群内没有单一的基部类群。</p>
+<p><strong>解题口诀：</strong> 先定研究范围，再找根，然后看最早的分支点，不要根据类群在图中的上下左右位置下结论。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

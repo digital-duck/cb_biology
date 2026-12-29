@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cancer | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cancer">Cancer</h2>
+<p><strong>癌症</strong>（cancer）是细胞生长失控的一类疾病：体细胞逐步积累突变（有些人还遗传了易感突变），使细胞周期检查点等控制机制失效。恶性肿瘤细胞还能侵袭周围组织，并可能转移到远处器官。</p>
+<p>关键基因主要分两类：</p>
+<li><strong>原癌基因</strong>（如 <em>RAS</em>）：正常时促进细胞分裂，好比"油门"。发生<strong>功能获得性</strong>突变后成为癌基因，通常一个等位基因突变就能产生效应（显性）。</li>
+<li><strong>抑癌基因</strong>（如 <em>RB1</em>、<em>TP53</em>）：抑制分裂、促进修复或凋亡，好比"刹车"。通常两个等位基因都<strong>丧失功能</strong>才会失控（在细胞水平上呈隐性）。</li>
+<h3 id="例题-视网膜母细胞瘤与-二次打击">例题：视网膜母细胞瘤与"二次打击"</h3>
+<p><strong>问题：</strong> 假设发育中的视网膜有 $10^7$ 个易感细胞，每个 <em>RB1</em> 等位基因发生失活的概率为 $10^{-6}$。比较遗传型（出生时每个细胞已有一个失活等位基因）与散发型个体中，预期出现多少个两个等位基因都失活的细胞。（数值为简化的假设。）</p>
+<p><strong>解：</strong></p>
+<li>遗传型只需再发生一次打击：$10^7 \times 10^{-6} = 10$ 个细胞。</li>
+<li>散发型需要在同一细胞中发生两次独立打击：$10^7 \times (10^{-6})^2 = 10^{-5}$ 个细胞。</li>
+<p><strong>结论：</strong> 两者相差约一百万倍。这解释了为什么遗传型患者发病早，且常累及双眼，而散发型通常只累及单眼。注意，遗传的是患癌的<strong>易感性</strong>，单个突变细胞并不会因此直接成为肿瘤。</p>
+<h3 id="解题应用-根据通路选择药物">解题应用：根据通路选择药物</h3>
+<p><strong>情境：</strong> 某结直肠癌的生长信号通路为 EGFR → RAS → 细胞分裂。检测发现肿瘤带有使 RAS 持续激活的 <em>KRAS</em> 突变。阻断 EGFR 的抗体药物会有效吗？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断突变性质：</strong> RAS 持续激活，属于功能获得。</li>
+<li><strong>定位药物靶点：</strong> EGFR 位于 RAS 的<strong>上游</strong>。</li>
+<li><strong>预测结果：</strong> 即使 EGFR 被阻断，突变的 RAS 仍会向下游发送信号，因此药物预计无效。应考虑作用于 RAS 本身或其下游的治疗。</li>
+<p>这正是临床上使用抗 EGFR 抗体前需要检测 <em>RAS</em> 基因的原因。</p>
+<p><strong>自测：</strong> 如果一个肿瘤的 <em>TP53</em> 两个等位基因均已失活，那么依靠"阻止 p53 被降解"来起作用的药物是否有效？（提示：先问细胞里是否还有功能正常的 p53。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

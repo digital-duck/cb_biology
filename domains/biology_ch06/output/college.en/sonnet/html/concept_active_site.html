@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Active Site | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="active-site">Active Site</h2>
+<p><strong>Definition.</strong> The active site is the specific region of an enzyme, usually a pocket or cleft, where the substrate binds and the catalytic reaction occurs. It involves only a small fraction of the enzyme's amino acids, which may be far apart in the primary sequence but are brought together by protein folding. Some residues mainly <em>bind</em> the substrate through hydrogen bonds, ionic attractions, and hydrophobic contacts. Others are <em>catalytic</em>, for example by donating or accepting protons or forming a temporary covalent bond.</p>
+<p>Specificity comes from complementary shape and chemistry. In the <strong>induced-fit</strong> model, the site adjusts as the substrate binds, positioning reactive groups and stabilizing the transition state. This lowers the activation energy without changing the reaction's overall $\Delta G$ or equilibrium.</p>
+<p><strong>Worked example.</strong> Chymotrypsin cuts peptide bonds, mainly after large aromatic residues such as phenylalanine. Its active site has two key features:</p>
+<li>A <strong>hydrophobic pocket</strong> that holds the aromatic side chain, positioning the neighboring peptide bond for attack.</li>
+<li>A <strong>catalytic triad</strong>, Ser195, His57, and Asp102. Asp102 orients His57, which accepts a proton from Ser195. The activated serine then attacks the peptide's carbonyl carbon.</li>
+<p>The residue numbers show that amino acids widely separated in the sequence can be neighbors in the folded enzyme.</p>
+<p><strong>Problem-solving application.</strong> When predicting the effect of a mutation or inhibitor, ask whether it changes binding, catalysis, or both.</p>
+<p><em>Problem:</em> Trypsin, a relative of chymotrypsin, cuts after lysine and arginine. An aspartate (Asp189) lies at the bottom of its binding pocket. Predict the effect of replacing it with a nonpolar residue.</p>
+<p><em>Reasoning:</em> Lysine and arginine side chains are positively charged at physiological pH, while aspartate is negatively charged. The mutation removes an ionic attraction, so binding of the normal substrates should weaken considerably, and cleavage efficiency should fall. The catalytic triad is still present, but it works poorly if the substrate is not held correctly. Do not assume the enzyme will now efficiently cut after hydrophobic residues: specificity also depends on the precise shape and flexibility of the surrounding protein.</p>
+<p><em>Extension:</em> A <strong>competitive inhibitor</strong> resembling the substrate occupies the active site and blocks entry. Raising substrate concentration can largely overcome this effect. A <strong>noncompetitive inhibitor</strong> binds elsewhere and reduces catalytic activity, so adding more substrate does not restore the maximum rate.</p>
+<pre class="mermaid">flowchart LR
+    A["Enzyme + substrate"] --> B["Enzyme–substrate complex"]
+    B --> C["Transition state stabilized"]
+    C --> D["Enzyme–product complex"]
+    D --> E["Free enzyme + products"]</pre>
+<p><em>The catalytic cycle at the active site, ending with the enzyme free to bind another substrate.</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

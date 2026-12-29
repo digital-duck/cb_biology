@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oncogenes | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="oncogenes">Oncogenes</h2>
+<p><strong>原癌基因</strong>（proto-oncogene）是细胞中的正常基因，编码生长因子、受体、信号蛋白或转录因子等，在需要时促进细胞分裂。当它发生突变、过度表达或被异常激活时，就成为<strong>癌基因</strong>（oncogene），持续发出“分裂”信号。</p>
+<p>常见的激活方式有三种：</p>
+<li><strong>点突变</strong>：改变蛋白质结构，使其持续处于活性状态。</li>
+<li><strong>基因扩增</strong>：基因拷贝数增多，产物随之增加。</li>
+<li><strong>染色体易位</strong>：基因移到强调控元件旁而过量表达，或与另一基因融合，产生异常蛋白。</li>
+<p>癌基因通常是<strong>功能获得性</strong>的，在细胞水平上呈显性：一个等位基因被激活就足以产生效应。抑癌基因则一般要两个等位基因都失活。不过，单个癌基因通常不足以致癌，癌症多源于多个突变的累积。</p>
+<h3 id="实例-伯基特淋巴瘤中的-myc">实例：伯基特淋巴瘤中的 <em>MYC</em></h3>
+<p><em>MYC</em> 编码一种转录因子，调控许多与细胞生长和增殖有关的基因。多数伯基特淋巴瘤带有易位 $t(8;14)$：8号染色体上的 <em>MYC</em> 移到14号染色体的免疫球蛋白重链基因座附近。该基因座的增强子在B细胞中非常活跃，使 <em>MYC</em> 持续高表达。即使MYC蛋白的氨基酸序列完全正常，<strong>表达量和表达时机失控</strong>也能推动癌变。</p>
+<h3 id="解题应用-判断激活机制">解题应用：判断激活机制</h3>
+<p><strong>问题：</strong> 正常体细胞每个基因有 $2$ 个拷贝。请判断以下肿瘤的癌基因激活机制。</p>
+<p>| 肿瘤 | 观察结果 | |---|---| | 甲 | <em>HRAS</em> 第12号密码子由 GGC 变为 GTC，拷贝数为 $2$ | | 乙 | <em>HER2</em> 序列正常，拷贝数为 $20$ | | 丙 | 9号与22号染色体易位，产生 <em>BCR-ABL</em> 融合基因 |</p>
+<p><strong>分析思路：</strong> 依次检查序列、拷贝数和染色体位置。</p>
+<li><strong>甲：点突变。</strong> 甘氨酸变为缬氨酸，使Ras难以水解GTP，长时间停留在“开启”状态。</li>
+<li><strong>乙：基因扩增。</strong> 拷贝数是正常的 $20/2=10$ 倍，可导致细胞表面HER2受体过多。</li>
+<li><strong>丙：易位形成融合基因。</strong> BCR-ABL是持续活化的酪氨酸激酶。</li>
+<p><strong>延伸到治疗：</strong> 机制决定靶点。乙可考虑抗HER2抗体（曲妥珠单抗），丙可考虑激酶抑制剂（伊马替尼）。想一想：伊马替尼能用于伯基特淋巴瘤吗？一般不能指望它奏效，因为该病的关键驱动因素是 <em>MYC</em> 过表达，而不是BCR-ABL激酶。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

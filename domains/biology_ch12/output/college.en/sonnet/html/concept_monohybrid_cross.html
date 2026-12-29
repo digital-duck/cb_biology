@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monohybrid Cross | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="monohybrid-cross">Monohybrid Cross</h2>
+<p><strong>Definition.</strong> A <strong>monohybrid cross</strong> follows the inheritance of one characteristic controlled by one gene. It classically starts with two true-breeding (homozygous) parents showing different forms of that trait (the P generation). Their offspring (F₁) are then crossed with each other to produce the F₂ generation. An allele is <strong>dominant</strong> if it determines the phenotype of a heterozygote and <strong>recessive</strong> if its effect is hidden there. The pattern reflects Mendel's <strong>law of segregation</strong>: a diploid parent's two alleles separate during meiosis, so each gamete receives only one.</p>
+<p><strong>Worked example.</strong> In pea plants, purple flowers ($P$) are dominant over white ($p$). A true-breeding purple plant ($PP$) is crossed with a white one ($pp$). Every F₁ plant is $Pp$ and purple. Crossing two F₁ plants gives this Punnett square:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The F₂ <strong>genotypic ratio</strong> is $1\,PP : 2\,Pp : 1\,pp$, and the <strong>phenotypic ratio</strong> is $3$ purple $: 1$ white. White flowers reappear because the recessive allele was carried, unchanged, through the F₁.</p>
+<pre class="mermaid">flowchart TD
+    A["P: PP (purple)"] --> C["F1: all Pp (purple)"]
+    B["P: pp (white)"] --> C
+    C -->|"Pp × Pp"| D["F2: 1 PP (purple)"]
+    C --> E["F2: 2 Pp (purple)"]
+    C --> F["F2: 1 pp (white)"]</pre>
+<p><em>A monohybrid cross from true-breeding parents through the F₂ generation.</em></p>
+<p><strong>Problem-solving application.</strong> A purple-flowered plant could be $PP$ or $Pp$. How can you tell which?</p>
+<li><strong>Choose a test cross.</strong> Cross it with a $pp$ plant, which can contribute only $p$, so each offspring's phenotype reveals the allele it received from the unknown parent.</li>
+<li><strong>Predict each case.</strong> $PP \times pp$ gives all purple offspring. $Pp \times pp$ gives an expected $1:1$ ratio of purple to white.</li>
+<li><strong>Interpret the data.</strong> Even one white offspring shows the parent is $Pp$. If all offspring are purple, the parent is probably $PP$, but chance matters. A $Pp$ parent produces $n$ purple offspring in a row with probability $\left(\tfrac{1}{2}\right)^n$. For $n = 10$, this is $\tfrac{1}{1024}$, or about $0.1\%$.</li>
+<p><strong>Try it.</strong> Two purple plants produce 74 purple and 26 white offspring. What are the parents' genotypes? White offspring ($pp$) must receive $p$ from both parents, and both parents are purple, so each is $Pp$. For 100 offspring, the expected counts are 75 and 25. The observed numbers differ only slightly, as expected from random fertilization.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

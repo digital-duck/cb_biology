@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Synaptic Transmission | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-synaptic-transmission">Chemical Synaptic Transmission</h2>
+<p><strong>化学突触传递</strong>是指神经元借助化学物质（神经递质），把电信号传给另一个细胞的过程。突触前膜与突触后膜之间隔着约 20–40 nm 的突触间隙，动作电位无法直接跨越，信号需经以下步骤转换：</p>
+<li>动作电位到达轴突末梢，电压门控 $\text{Ca}^{2+}$ 通道开放，$\text{Ca}^{2+}$ 内流。</li>
+<li>$\text{Ca}^{2+}$ 与突触结合蛋白结合，触发 SNARE 蛋白介导的囊泡融合，递质经胞吐释放。</li>
+<li>递质扩散穿过间隙，与突触后受体结合。离子型受体本身就是通道，作用快；代谢型受体经 G 蛋白等发挥作用，较慢而持久。</li>
+<li>递质经酶解、再摄取或扩散被清除，信号终止。</li>
+<p>突触后反应是兴奋性（EPSP）还是抑制性（IPSP），取决于受体开放的通道和离子梯度，而不只取决于递质本身。例如，乙酰胆碱使骨骼肌兴奋，却使心率减慢。</p>
+<h3 id="例题-释放了多少个囊泡">例题：释放了多少个囊泡？</h3>
+<p>在神经肌肉接头处，单个囊泡自发释放产生的微终板电位（mEPP）平均为 $0.5\ \text{mV}$。一次动作电位引起的终板电位（EPP）为 $35\ \text{mV}$。求参与释放的囊泡数（量子含量 $m$）。</p>
+<p><strong>解：</strong> 假设各囊泡的效应可线性叠加：</p>
+$$m=\frac{\text{EPP}}{\text{mEPP}}=\frac{35}{0.5}=70$$
+<p>即约 70 个囊泡。实际上，膜电位越接近反转电位，每个囊泡的增量越小，所以此值偏低。</p>
+<h3 id="解题应用-故障在突触前还是突触后">解题应用：故障在突触前还是突触后？</h3>
+<p>两名肌无力患者的 EPP 都只有 $14\ \text{mV}$（正常值按上题取 $35\ \text{mV}$）。患者甲的 mEPP 为 $0.2\ \text{mV}$，患者乙的 mEPP 为 $0.5\ \text{mV}$。病变各在何处？</p>
+<p><strong>思路：</strong> mEPP 主要反映突触后对一个囊泡的敏感度（前提是囊泡装载量正常），$m$ 则反映突触前的释放能力。</p>
+<li><strong>甲：</strong> $m=14/0.2=70$。释放正常而敏感度下降，提示突触后缺陷，符合<strong>重症肌无力</strong>（乙酰胆碱受体受自身抗体攻击）。</li>
+<li><strong>乙：</strong> $m=14/0.5=28$。敏感度正常而释放减少，提示突触前缺陷，符合 <strong>Lambert–Eaton 综合征</strong>（抗体攻击突触前 $\text{Ca}^{2+}$ 通道）。</li>
+<p><strong>延伸思考：</strong> 胆碱酯酶抑制剂为何能缓解甲的症状？它减慢乙酰胆碱的分解，使递质有更多机会结合剩余的受体，从而增大 EPP。注意，它并没有增加受体数量，因此只能改善症状，不能消除病因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

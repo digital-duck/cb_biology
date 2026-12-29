@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primer Synthesis | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="primer-synthesis">Primer Synthesis</h2>
+<p><strong>引物合成</strong>(primer synthesis)是指引物酶(primase)以单链DNA为模板,合成一小段RNA(引物)的过程。DNA聚合酶只能把核苷酸加到已有链的3'-OH末端,无法从头起始;引物酶是一种特殊的RNA聚合酶,能够从头连接前两个核苷酸。因此,引物为DNA聚合酶提供了必需的起点。</p>
+<p>引物遵循碱基互补配对(A–U、T–A、G–C、C–G),与模板反向平行,按 $5' \to 3'$ 方向延伸。细菌引物通常长约10–12个核苷酸;真核生物中,DNA聚合酶α–引物酶复合体先合成约8–12个核苷酸的RNA,再接上约20个脱氧核苷酸。前导链在每个复制叉上原则上只需一个引物,后随链的每个冈崎片段都需要一个新引物。复制完成前,RNA引物会被切除,换成DNA,再由DNA连接酶封闭缺口。</p>
+<h3 id="例题">例题</h3>
+<p><strong>题目:</strong> 模板链片段为 $3'\text{-TACGGATC-}5'$,引物酶从其3'端开始合成。写出引物序列,并指出DNA聚合酶从哪里延伸。</p>
+<p><strong>解:</strong></p>
+<li>引物与模板反向平行,所以从5'端写起。</li>
+<li>逐一配对,注意用U代替T:T→A,A→U,C→G,G→C。</li>
+<li>引物为 $5'\text{-AUGCCUAG-}3'$。</li>
+<li>DNA聚合酶将脱氧核苷酸加到引物3'端G的3'-OH上。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境:</strong> 某细菌的环状染色体含 $4.6 \times 10^6$ 个碱基对,从单一起点双向复制。设冈崎片段平均长1,500个核苷酸,约需多少个引物?</p>
+<p><strong>分析:</strong> 两个复制叉合起来复制整条染色体一次。在每个复制叉处,一条新链连续合成,另一条不连续合成,因此后随链合成的DNA总长约等于 $4.6 \times 10^6$ 个核苷酸。</p>
+$$N_{\text{后随链}} \approx \frac{4.6 \times 10^6}{1500} \approx 3067$$
+<p>再加上两条前导链各一个引物,总数约为 $3.1 \times 10^3$ 个。</p>
+<p><strong>推广思考:</strong> 若某突变使引物酶在复制开始后失活,前导链已有引物,可以暂时继续延伸;后随链却无法起始新的冈崎片段。解这类题时,关键是追问:“这条链此刻是否需要一个新的3'-OH?”(实际细胞中,引物酶与解旋酶相互作用,其缺陷还可能影响整个复制叉的推进。)</p>
+<pre class="mermaid">flowchart LR
+    A["解旋酶解开双链"] --> B["引物酶合成RNA引物"]
+    B --> C["提供游离的3'-OH"]
+    C --> D["DNA聚合酶延伸DNA链"]
+    D --> E["切除引物并补入DNA"]
+    E --> F["连接酶封闭缺口"]</pre>
+<p><em>图示:从引物合成到新DNA链连接完整的主要步骤。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meiosis | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="meiosis">Meiosis</h2>
+<p><strong>Meiosis</strong> is a form of nuclear division in which one round of DNA replication is followed by two rounds of division, turning one diploid ($2n$) cell into four haploid ($n$) cells that are typically genetically different.</p>
+<p>Recall that homologous chromosomes are the maternal and paternal versions of a chromosome, while sister chromatids are the two copies made by replication.</p>
+<li><strong>First division:</strong> homologous chromosomes separate, halving the chromosome number.</li>
+<li><strong>Second division:</strong> sister chromatids separate, much as in mitosis.</li>
+<p>The first division also generates variation. Homologous chromosomes pair and exchange segments, and each pair lines up independently of the others. Random fertilization then adds further variation.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A cell has $2n = 6$. Track its chromosomes and DNA molecules, counting chromosomes by their centromeres.</p>
+<p>| Stage (per cell) | Chromosomes | DNA molecules | |---|---|---| | Before replication | 6 | 6 | | After replication | 6 | 12 | | After first division | 3 | 6 | | After second division | 3 | 3 |</p>
+<p>Replication doubles the DNA but not the chromosome number, because sister chromatids remain joined at the centromere.</p>
+<p>How many chromosome combinations can independent lining up produce? Each of the $n$ pairs can face either way, giving $2^n$ combinations. Here, $2^3 = 8$. In humans ($n = 23$), $2^{23} \approx 8.4$ million, even before segment exchange is considered. One cell undergoing meiosis yields at most four of these possibilities.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In the same organism, one chromosome pair fails to separate properly. How do the gametes differ if the error occurs in the first division rather than the second?</p>
+<p><strong>Strategy:</strong> Follow the affected chromosome through each division, then count chromosomes in all four products.</p>
+<p><strong>First-division error:</strong> Both homologous chromosomes move into one cell, so the two cells receive 4 and 2 chromosomes. The second division proceeds normally, producing gametes with <strong>4, 4, 2, and 2</strong>. All four are abnormal.</p>
+<p><strong>Second-division error:</strong> The first division is normal, giving two cells with 3 chromosomes each. If sister chromatids fail to separate in one of them, the gametes have <strong>4, 2, 3, and 3</strong>. Only half are abnormal.</p>
+<p><strong>Check:</strong> Each set totals 12, or four gametes averaging 3, so no chromosomes were gained or lost overall.</p>
+<p><strong>Extend it:</strong> If a gamete with 4 chromosomes fuses with a normal gamete with 3, the zygote has 7 chromosomes, including three copies of one chromosome instead of two. In humans, three copies of chromosome 21 cause Down syndrome.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X Inactivation | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="x-inactivation">X Inactivation</h2>
+<p><strong>X染色体失活</strong>（X inactivation）是指雌性哺乳动物在胚胎发育早期，体细胞中两条X染色体的一条被高度浓缩、大部分基因停止转录的过程。失活的X染色体在间期细胞核中呈现为一个深染小体，称为<strong>巴氏小体</strong>（Barr body）。雌性（XX）的X连锁基因拷贝数是雄性（XY）的两倍，X失活使两性的基因表达量大致相当，这称为<strong>剂量补偿</strong>。</p>
+<p>其机制和特点如下：</p>
+<li><strong>启动</strong>：即将失活的X染色体表达 <em>XIST</em> 基因，产生的非编码RNA包裹该染色体，招募蛋白质对组蛋白和DNA进行修饰，使染色质浓缩沉默。</li>
+<li><strong>随机性</strong>：在人类胚胎中，每个细胞独立地"选择"失活父源或母源X染色体。</li>
+<li><strong>稳定遗传</strong>：一旦确定，该细胞的所有有丝分裂后代都失活同一条X染色体，因此雌性是由两类细胞组成的<strong>嵌合体</strong>。</li>
+<li><strong>不完全性</strong>：少数基因可逃避失活。</li>
+<li><strong>计数规则</strong>：细胞通常只保留一条活性X，故巴氏小体数 $= \text{X染色体数} - 1$。</li>
+<h3 id="例题">例题</h3>
+<p>三花猫的毛色中，橙色与黑色由X染色体上的一对等位基因控制（$X^O$ 为橙色，$X^B$ 为黑色），白斑由常染色体基因控制。解释 $X^OX^B$ 雌猫为何呈现橙黑斑块。</p>
+<p><strong>解答</strong>：胚胎早期，每个细胞随机失活一条X染色体。失活 $X^B$ 的细胞表达橙色，其后代形成橙色斑块；失活 $X^O$ 的细胞则形成黑色斑块。正常雄猫（XY）只有一条X染色体，因此不会同时出现两种颜色。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1</strong>：核型为 47,XXY（克氏综合征）和 45,X（特纳综合征）的个体，体细胞中各有几个巴氏小体？</p>
+<p><strong>思路</strong>：用"X数减1"。XXY有2条X，故有1个巴氏小体；45,X只有1条X，故为0个。注意：判断依据是X的数目，而不是个体的性别。这些个体仍可能出现症状，部分原因正是逃避失活的基因剂量异常。</p>
+<p><strong>问题2</strong>：一名女性是某X连锁隐性酶缺陷的杂合子。她的血细胞酶活性仅为正常值的10%，可能的原因是什么？</p>
+<p><strong>思路</strong>：若失活完全随机，预期约有一半细胞表达正常等位基因，酶活性约为50%。仅10%说明出现了<strong>偏倚失活</strong>：约90%的血细胞失活了携带正常等位基因的X染色体（假设酶活性与表达正常等位基因的细胞比例成正比）。偏倚可源于偶然，也可源于细胞间的生存竞争，这解释了为何部分女性携带者会表现出症状。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

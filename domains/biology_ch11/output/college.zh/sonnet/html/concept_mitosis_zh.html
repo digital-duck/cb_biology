@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitosis | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mitosis">Mitosis</h2>
+<h3 id="定义">定义</h3>
+<p><strong>有丝分裂</strong>是真核细胞的一种核分裂方式：已复制的染色体被平均分配，形成两个遗传信息通常完全相同的细胞核。DNA复制发生在此前的间期（S期），而细胞质的分开称为胞质分裂，两者都不属于有丝分裂。</p>
+<p>| 时期 | 主要事件 | |---|---| | 前期 | 染色质凝缩，纺锤体开始形成 | | 前中期 | 核膜解体，纺锤体微管连接着丝粒处的动粒 | | 中期 | 染色体排列在赤道面上 | | 后期 | 姐妹染色单体分开，移向两极 | | 末期 | 核膜重新形成，染色体解凝缩 |</p>
+<p>计数的关键规则是：<strong>染色体数等于着丝粒数</strong>。姐妹染色单体相连时算作一条染色体，分开后各算一条。</p>
+<h3 id="例题">例题</h3>
+<p>人类体细胞的 $2n=46$。求中期、后期和分裂完成后每个子细胞核中的染色体数与核DNA分子数。</p>
+<li><strong>中期</strong>：46条染色体，每条含2条染色单体，故有92个DNA分子。</li>
+<li><strong>后期</strong>：着丝粒处的连接解除，整个细胞暂时有92条染色体、92个DNA分子。</li>
+<li><strong>子细胞核</strong>：每个核有46条染色体、46个DNA分子。</li>
+<p>可见，染色体数在后期加倍，但DNA总量并未增加。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：估算分裂期时长。</strong> 在洋葱根尖中观察500个细胞，有40个处于有丝分裂期。若细胞周期为20小时，分裂期约为多长？</p>
+<p>若各细胞的分裂不同步，某时期的细胞比例可近似反映该时期占细胞周期的时间比例：</p>
+$$t_M \approx \frac{40}{500}\times 20\ \text{h} = 1.6\ \text{h}$$
+<p>注意，这一估算还假定所有被观察的细胞都在持续分裂。若计入大量已停止分裂的细胞，会低估活跃分裂细胞的分裂期时长。</p>
+<p><strong>问题二：预测药物作用。</strong> 秋水仙素阻止微管聚合。用它处理分裂中的细胞，会发生什么？</p>
+<p>推理链条是：纺锤体无法正常形成 → 染色体不能正确连接和排列 → 纺锤体组装检查点阻止细胞进入后期 → 细胞停滞在类似前中期的状态。此时染色体高度凝缩，适合制作核型。若细胞之后未经分离染色单体就退出分裂期，可能形成染色体数加倍的细胞，植物育种中常借此诱导多倍体。</p>
+<p><strong>自测：</strong> 某生物 $2n=8$，其细胞在有丝分裂后期有多少条染色体？（答案：16条。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

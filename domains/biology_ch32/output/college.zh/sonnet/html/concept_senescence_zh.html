@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Senescence | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="senescence">Senescence</h2>
+<p><strong>衰老</strong>（senescence）是植物组织在生命末期发生的、受遗传程序调控的退化过程。它并非被动的"坏掉"，而是主动、有序的拆解，细胞在此期间仍需呼吸供能和合成水解酶。其核心事件是叶绿体解体：叶绿素被降解，叶绿体蛋白（如 Rubisco）被分解为氨基酸，氮、磷、钾等可移动养分经韧皮部运往幼叶、种子或储藏器官。黄色的类胡萝卜素降解较慢，因而显露出来；有些植物还会新合成红色的花色素苷。</p>
+<p>激素参与调控这一过程：<strong>乙烯</strong>、<strong>脱落酸</strong>和<strong>茉莉酸</strong>通常促进衰老，<strong>细胞分裂素</strong>则延缓衰老。</p>
+<pre class="mermaid">flowchart LR
+    A["乙烯、脱落酸、茉莉酸"] -->|促进| C["叶片衰老启动"]
+    B["细胞分裂素"] -->|抑制| C
+    C --> D["叶绿体解体"]
+    D --> E["叶绿素降解，叶片变黄"]
+    D --> F["蛋白质分解为氨基酸"]
+    F --> G["经韧皮部运往种子与幼叶"]</pre>
+<p><em>图示：激素调控叶片衰老，并引发色素变化与养分回收。</em></p>
+<h3 id="例题">例题</h3>
+<p>一片叶在衰老前含氮 $40\ \text{mg}$，脱落时含氮 $12\ \text{mg}$。假设减少的氮全部被植株回收，求氮的再吸收效率。</p>
+<p><strong>解：</strong></p>
+$$\text{再吸收效率}=\frac{40-12}{40}\times 100\%=70\%$$
+<p>即回收了 $28\ \text{mg}$ 氮，可用于新组织生长。实际研究中叶片质量也会下降，因此应比较整片叶的氮总量（或单位叶面积含氮量），而不宜只比较质量百分比浓度。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 从同一植株取生理状态相同的离体叶片，分为三组，置于黑暗中：甲组用清水处理，乙组用细胞分裂素溶液处理，丙组用乙烯处理。数天后，哪组最绿、哪组最黄？如何检验结论？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>确定变量：</strong> 自变量是激素处理，因变量是叶绿素含量。</li>
+<li><strong>应用调控关系：</strong> 细胞分裂素延缓叶绿素降解；乙烯加速衰老。</li>
+<li><strong>作出预测：</strong> 保绿程度通常为乙组 > 甲组 > 丙组。</li>
+<li><strong>设计检验：</strong> 各组设多片重复叶，控制温度、时间和叶龄一致；乙烯组需密闭，其他组也应在相同的密闭条件下培养。用乙醇提取色素，以分光光度计测定叶绿素含量。</li>
+<p><strong>迁移思考：</strong> 若要让切花或叶菜保鲜更久，可从抑制乙烯作用、低温贮藏等方面入手。反之，若作物叶片过早衰老，光合作用时间缩短，籽粒产量可能下降；但衰老过迟又可能使养分滞留在叶中，降低籽粒蛋白质含量。育种时需在两者之间权衡。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

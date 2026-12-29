@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sister Taxa | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sister-taxa">Sister Taxa</h2>
+<p><strong>姐妹类群（sister taxa）</strong>是指系统发育树上从<strong>同一个分支点（节点）</strong>直接分出的两个支系。这个节点代表它们的<strong>最近共同祖先</strong>，因此二者彼此的亲缘关系，比任何一方与树上其他类群的关系都更近。姐妹类群可以是两个物种，也可以是两个包含许多物种的大类群。</p>
+<p>需要注意两点：</p>
+<li>姐妹关系<strong>不是</strong>祖先与后代的关系。两个现存物种互为姐妹类群，并不意味着其中一个由另一个演化而来。</li>
+<li>绕节点旋转分支不改变亲缘关系。判断依据是分支点，而不是树梢名称的左右或上下顺序。</li>
+<h3 id="例题">例题</h3>
+<p>已知某系统发育树可写成括号形式：（鲨鱼，（青蛙，（蜥蜴，（鳄鱼，鸟类））））。问：鳄鱼的姐妹类群是什么？蜥蜴的呢？</p>
+<p><strong>解：</strong></p>
+<li>找到鳄鱼向树根方向遇到的第一个节点。该节点的另一分支是鸟类，所以鳄鱼与鸟类互为姐妹类群。</li>
+<li>找到蜥蜴向树根方向遇到的第一个节点。该节点的另一分支是整个（鳄鱼 + 鸟类）支系，所以蜥蜴的姐妹类群是“鳄鱼和鸟类组成的类群”，而不是单独的鳄鱼。</li>
+<pre class="mermaid">graph LR
+    R(( )) --> S[鲨鱼]
+    R --> A(( ))
+    A --> F[青蛙]
+    A --> B(( ))
+    B --> L[蜥蜴]
+    B --> C(( ))
+    C --> X[鳄鱼]
+    C --> Y[鸟类]</pre>
+<p><em>图示：圆形节点表示共同祖先；鳄鱼与鸟类从同一节点分出，是一对姐妹类群。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一位学生认为：“在上述树中，蜥蜴画在鳄鱼旁边，所以蜥蜴与鳄鱼的亲缘关系比鸟类与鳄鱼更近。”这个说法对吗？</p>
+<p><strong>分析：</strong> 不对。应比较最近共同祖先出现的早晚。鳄鱼与鸟类的共同节点，比鳄鱼与蜥蜴的共同节点更靠近树梢，即出现得更晚，因此鳄鱼与鸟类关系更近。</p>
+<p><strong>解题步骤可归纳为：</strong></p>
+<li>锁定目标类群。</li>
+<li>沿其分支向树根回溯到第一个节点。</li>
+<li>该节点另一侧的<strong>全部成员</strong>就是它的姐妹类群。</li>
+<p>还要记住，结论依赖于所用的树。若新的 DNA 证据改变了分支结构，或树中加入了原先未取样的类群，姐妹关系的判断也可能随之改变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

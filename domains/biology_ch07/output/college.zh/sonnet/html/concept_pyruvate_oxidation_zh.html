@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pyruvate Oxidation | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pyruvate-oxidation">Pyruvate Oxidation</h2>
+<p><strong>丙酮酸氧化</strong>（pyruvate oxidation）是连接糖酵解与柠檬酸循环的步骤。在真核细胞中，丙酮酸先进入线粒体基质，再由<strong>丙酮酸脱氢酶复合体</strong>催化，经三步转化为乙酰辅酶A：</p>
+<li><strong>脱羧</strong>：丙酮酸的羧基以 $\text{CO}_2$ 形式脱去，剩下二碳片段。</li>
+<li><strong>氧化</strong>：二碳片段被氧化为乙酰基，释放的电子最终交给 $\text{NAD}^+$，生成 NADH。</li>
+<li><strong>连接辅酶A</strong>：乙酰基与辅酶A（CoA）结合，形成含高能硫酯键的乙酰辅酶A。</li>
+<p>每分子丙酮酸的总反应为：</p>
+$$\text{丙酮酸} + \text{NAD}^+ + \text{CoA-SH} \rightarrow \text{乙酰-CoA} + \text{CO}_2 + \text{NADH}$$
+<p>这一步不直接产生 ATP，且在细胞内实际上不可逆。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：1 分子葡萄糖经糖酵解后，丙酮酸氧化阶段产生哪些产物？碳原子去向如何？</p>
+<p><strong>解答</strong>：关键是 1 分子葡萄糖产生 <strong>2 分子</strong>丙酮酸，因此各产物都要乘以 2：得到 2 个乙酰辅酶A、2 个 $\text{CO}_2$ 和 2 个 NADH。</p>
+<p>碳原子守恒：葡萄糖的 6 个碳中，2 个以 $\text{CO}_2$ 释放，其余 4 个（$2 \times 2$）随乙酰基进入柠檬酸循环。若按每个线粒体 NADH 约生成 2.5 个 ATP 估算，这 2 个 NADH 经氧化磷酸化约可产生 5 个 ATP。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：同位素示踪。</strong> 若用 $^{14}\text{C}$ 标记葡萄糖的第 3 位碳，放射性会出现在哪里？</p>
+<p>思路：糖酵解中，葡萄糖的第 3、4 位碳成为两个丙酮酸的羧基碳，而羧基正是第一步脱去的部分。因此放射性出现在 $\text{CO}_2$ 中，而不是乙酰辅酶A中。</p>
+<p><strong>情境二：缺乏维生素 B₁。</strong> 丙酮酸脱氢酶复合体需要由维生素 B₁（硫胺素）衍生的辅因子焦磷酸硫胺素。患者血液中丙酮酸和乳酸为何升高？</p>
+<p>思路：按“酶受阻 → 底物堆积 → 分流”推理。复合体活性下降使丙酮酸无法顺利转为乙酰辅酶A而堆积，更多丙酮酸被还原为乳酸。神经组织高度依赖葡萄糖氧化供能，所以特别容易受损。</p>
+<p><strong>解题要点</strong>：先确认题目以 1 分子丙酮酸还是 1 分子葡萄糖为基准，再追踪碳原子和电子的去向。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

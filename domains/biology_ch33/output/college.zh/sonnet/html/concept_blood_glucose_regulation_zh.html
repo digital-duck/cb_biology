@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Glucose Regulation | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blood-glucose-regulation-血糖调节">Blood Glucose Regulation（血糖调节）</h2>
+<p><strong>定义</strong></p>
+<p>血糖调节是负反馈的典型应用：血糖偏离设定值（空腹约 $70$–$100\ \text{mg/dL}$）时，机体启动反应，把它推回正常范围。主要激素由胰腺的胰岛分泌：</p>
+<li><strong>胰岛素</strong>（β细胞）：血糖升高时分泌，促进肌肉和脂肪组织摄取葡萄糖，促进肝脏和肌肉合成糖原，使血糖<strong>下降</strong>。</li>
+<li><strong>胰高血糖素</strong>（α细胞）：血糖降低时分泌，主要促使肝脏分解糖原和进行糖异生，使血糖<strong>上升</strong>。</li>
+<p>关键在于，反应的结果会削弱引发它的刺激：血糖回落后，胰岛素分泌随之减少。</p>
+<pre class="mermaid">flowchart LR
+    S["血糖设定范围"] -->|进食后升高| H["血糖偏高"]
+    H --> B["β细胞分泌胰岛素"]
+    B --> D["摄取葡萄糖、合成糖原"]
+    D -->|血糖下降| S
+    S -->|禁食或运动| L["血糖偏低"]
+    L --> A["α细胞分泌胰高血糖素"]
+    A --> G["肝糖原分解、糖异生"]
+    G -->|血糖上升| S</pre>
+<p><em>图：胰岛素与胰高血糖素从两个方向将血糖拉回设定范围的负反馈回路。</em></p>
+<p><strong>例题</strong></p>
+<p>某人血液总量约 $5\ \text{L}$，空腹血糖为 $90\ \text{mg/dL}$，餐后升至 $140\ \text{mg/dL}$。要回到空腹水平，需从血液中净移除多少葡萄糖？</p>
+<p><strong>解：</strong> $5\ \text{L} = 50\ \text{dL}$，浓度差为 $140 - 90 = 50\ \text{mg/dL}$，因此</p>
+$$m = 50\ \text{mg/dL} \times 50\ \text{dL} = 2500\ \text{mg} = 2.5\ \text{g}$$
+<p>这只是简化估算：它仅考虑血液，忽略了组织液中的葡萄糖，以及肠道持续吸收和肝脏释放的葡萄糖。实际被组织处理的量远大于 $2.5\ \text{g}$。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境：</strong> 两名受试者空腹后饮用等量葡萄糖水，血糖（mg/dL）如下：</p>
+<p>| 时间 | 0 min | 60 min | 120 min | |---|---|---|---| | 甲 | 85 | 140 | 95 | | 乙 | 160 | 290 | 250 |</p>
+<p>乙的胰岛素浓度明显高于正常值。问题出在哪里？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>看基线：</strong> 乙空腹血糖已明显偏高。</li>
+<li><strong>看恢复：</strong> 甲在 2 小时接近基线；乙仍远高于 $200\ \text{mg/dL}$，说明负反馈纠偏失效。</li>
+<li><strong>定位环节：</strong> 回路依次为“感受器→激素→靶细胞”。乙的胰岛素充足甚至偏多，故主要缺陷不是缺乏胰岛素，而是靶细胞对它反应减弱，即<strong>胰岛素抵抗</strong>。</li>
+<li><strong>得出结论：</strong> 表现符合 2 型糖尿病。若胰岛素几乎测不到，则更提示 1 型糖尿病（β细胞被自身免疫破坏）。</li>
+<p><strong>自测：</strong> 长时间禁食时，若某药物阻断肝细胞的胰高血糖素受体，血糖会怎样变化？</p>
+<p><strong>答案：</strong> 倾向于下降，因为肝糖原分解和糖异生减弱；但胰岛素减少及其他升糖激素（如肾上腺素、皮质醇）可部分代偿。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

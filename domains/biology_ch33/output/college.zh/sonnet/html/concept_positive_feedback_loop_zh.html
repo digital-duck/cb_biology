@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Positive Feedback Loop | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="positive-feedback-loop">Positive Feedback Loop</h2>
+<p><strong>定义</strong></p>
+<p>正反馈回路（positive feedback loop，简称正反馈）是一种调节机制：系统对刺激作出的反应会<strong>进一步增强原刺激</strong>，使变化沿同一方向持续乃至加速。这里的"正"指方向一致，并不表示"有益"。与之相对，负反馈会抵消偏离，维持稳态。正反馈通常需要一个明确的<strong>终止事件</strong>，例如胎儿娩出、底物耗尽或刺激源被移除，否则会不断放大。</p>
+<p><strong>实例：分娩中的催产素回路</strong></p>
+<li>胎儿头部下压，牵拉子宫颈（初始刺激）。</li>
+<li>牵张感受器将信号传至下丘脑，神经垂体释放催产素。</li>
+<li>催产素使子宫平滑肌收缩增强，并促进前列腺素生成。</li>
+<li>收缩把胎儿推得更低，宫颈受到更强的牵拉，回到第1步。</li>
+<li><strong>终止</strong>：胎儿娩出，宫颈牵张消失，回路中断。</li>
+<pre class="mermaid">flowchart LR
+    A["宫颈受牵拉"] --> B["下丘脑接收信号"]
+    B --> C["神经垂体释放催产素"]
+    C --> D["子宫收缩增强"]
+    D -->|"胎儿下降，牵拉加剧"| A
+    D --> E["胎儿娩出"]
+    E -->|"牵张消失"| F["回路终止"]</pre>
+<p><em>图示：分娩时的催产素正反馈回路，以胎儿娩出作为终点。</em></p>
+<p><strong>解题应用</strong></p>
+<p>判断一个过程属于哪种反馈，可依次问三个问题：</p>
+<li>初始变化是什么？</li>
+<li>系统的反应使该变化<strong>增大</strong>还是<strong>减小</strong>？</li>
+<li>若为增大，什么使它停止？</li>
+<p><strong>题目</strong>：血管破损后，少量血小板黏附在伤口处，并释放ADP和血栓素A₂，吸引并激活更多血小板。这是哪种反馈？若某药物抑制血栓素A₂的合成，会有什么结果？</p>
+<p><strong>分析</strong>：</p>
+<li>初始变化是血小板在伤口处聚集。</li>
+<li>反应（释放信号分子）使聚集的血小板<strong>更多</strong>，因此是正反馈。</li>
+<li>终止条件是血栓封住破口，同时周围完整的内皮细胞释放前列环素和一氧化氮，限制血栓向外扩展。</li>
+<li>阿司匹林正是抑制血栓素A₂合成的药物。它削弱了放大环节，使血小板聚集减慢、出血时间延长。但血小板仍可通过ADP等其他信号被激活，所以凝血功能并未完全丧失。</li>
+<p><strong>易错提醒</strong>：整体功能与局部机制要分开看。凝血最终有助于维持血容量稳定，但血小板聚集这一步本身仍是正反馈。判断依据是回路中信号的<strong>作用方向</strong>，而不是最终结果对身体是否有利。</p>
+<p><strong>自测</strong>：果实成熟时释放乙烯，乙烯又促使该果实及邻近果实产生更多乙烯。请指出其中的刺激、放大环节和可能的终止条件。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcription | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transcription">Transcription</h2>
+<p><strong>Transcription</strong> is the copying of a stretch of DNA into RNA. The enzyme that does this, RNA polymerase, uses one DNA strand as a pattern, called the template strand. It is the first step in expressing a gene and proceeds in three stages:</p>
+<li><strong>Initiation:</strong> RNA polymerase, aided by other proteins, attaches at a specific DNA sequence near the start of the gene and locally unwinds the two strands.</li>
+<li><strong>Elongation:</strong> The polymerase reads the template strand $3' \to 5'$ and builds RNA $5' \to 3'$, adding one ribonucleotide at a time. A in the DNA pairs with U in the RNA, T with A, G with C, and C with G. No primer is needed to begin the chain.</li>
+<li><strong>Termination:</strong> A signal in the sequence causes the polymerase to release the finished RNA. The details differ between bacteria and eukaryotes.</li>
+<p>The other DNA strand, called the coding (nontemplate) strand, has the same sequence as the RNA, except with T in place of U.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A template strand reads $3'\text{-TACGGCATT-}5'$. Find the RNA.</p>
+<p>Pair each base in order, writing the RNA antiparallel to the template:</p>
+$$\text{RNA: } 5'\text{-AUGCCGUAA-}3'$$
+<p>Check: the coding strand is $5'\text{-ATGCCGTAA-}3'$, which matches the RNA with T replaced by U.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> One DNA strand reads $5'\text{-TTAGCTCCCCAT-}3'$. Laboratory analysis shows that the RNA made from this region begins $5'\text{-AUGG}$. Is the given strand the template or the coding strand, and what is the full RNA?</p>
+<p><strong>Strategy:</strong> Work out the RNA under each possibility, then compare each result with the observed beginning.</p>
+<li><strong>If it is the coding strand,</strong> replace T with U: $5'\text{-UUAGCUCCCCAU-}3'$. This begins with UUAG, which does not match.</li>
+<li><strong>If it is the template strand,</strong> pair the bases and reverse the result to read $5' \to 3'$: $5'\text{-AUGGGGAGCUAA-}3'$. This begins with AUGG, which matches.</li>
+<p>The given strand is therefore the <strong>template strand</strong>, and the full RNA is $5'\text{-AUGGGGAGCUAA-}3'$.</p>
+<p><strong>Common pitfall:</strong> Writing complements left to right without tracking direction can give a backward sequence. Always label the $5'$ and $3'$ ends before pairing.</p>
+<p><strong>Try it:</strong> A DNA coding strand is $5'\text{-ATGAAATGG-}3'$. Write both the template strand and the RNA, labeling all ends. (Answer: template $3'\text{-TACTTTACC-}5'$; RNA $5'\text{-AUGAAAUGG-}3'$.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

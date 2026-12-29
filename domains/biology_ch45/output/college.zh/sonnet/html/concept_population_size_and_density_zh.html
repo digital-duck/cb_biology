@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population Size And Density | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="种群大小与种群密度">种群大小与种群密度</h2>
+<p><strong>种群大小</strong>（$N$）是某一时刻、特定区域内同一物种的个体总数。<strong>种群密度</strong>（$D$）是单位面积或单位体积内的个体数：</p>
+$$D=\frac{N}{A}\quad\text{或}\quad D=\frac{N}{V}$$
+<p>$N$ 回答“一共有多少”，$D$ 回答“有多拥挤”。密度会影响资源竞争、疾病传播和求偶成功率。由于很难逐一清点，生态学家通常用抽样来估算。</p>
+<li><strong>样方法</strong>：适用于植物或移动缓慢的生物。随机设置若干样方，求出平均密度，再乘以总面积。</li>
+<li><strong>标志重捕法</strong>：适用于活动能力强的动物。先捕获 $M$ 只并标记后放回；待其充分混合后再捕获 $C$ 只，其中带标记的有 $R$ 只。若两次捕获中标记比例的关系成立，即 $\dfrac{R}{C}\approx\dfrac{M}{N}$，则</li>
+$$N\approx\frac{MC}{R}$$
+<p>该方法假设：研究期间没有明显的出生、死亡、迁入和迁出；标记不脱落，也不影响存活和被捕概率。</p>
+<h3 id="例题">例题</h3>
+<p>一块 $2$ 公顷（$20{,}000\ \text{m}^2$）的草地上随机设置了 10 个 $1\ \text{m}^2$ 的样方，蒲公英株数分别为 3、5、2、4、6、3、4、5、2、6。估算种群密度和种群大小。</p>
+<p><strong>解：</strong> 样方内共有 40 株，因此</p>
+$$D=\frac{40}{10\ \text{m}^2}=4\ \text{株/m}^2$$
+$$N=D\times A=4\times 20{,}000=80{,}000\ \text{株}$$
+<h3 id="解题应用">解题应用</h3>
+<p>研究者在一个 $5$ 公顷的池塘中捕获并标记了 60 只龟。一周后捕获 50 只，其中 12 只带有标记。</p>
+<p><strong>第一步：估算种群大小。</strong></p>
+$$N\approx\frac{60\times 50}{12}=250\ \text{只}$$
+<p><strong>第二步：换算为密度。</strong></p>
+$$D=\frac{250}{5}=50\ \text{只/公顷}$$
+<p><strong>第三步：检验假设。</strong> 假如被捕过的龟学会了躲避陷阱，结果会怎样？此时 $R$ 偏小，分母变小，$N$ 会被<strong>高估</strong>。反之，如果龟被诱饵吸引而更容易再次被捕，$N$ 就会被低估。</p>
+<p><strong>自测：</strong> 甲林地 $10\ \text{km}^2$ 内有 200 头鹿，乙林地 $3\ \text{km}^2$ 内有 90 头鹿。哪个种群更大？哪个更密？</p>
+<p><strong>答案：</strong> 甲的种群更大（$200>90$），但乙的密度更高（$30$ 头/$\text{km}^2$，甲为 $20$ 头/$\text{km}^2$）。可见比较种群时，必须分清总数与密度。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

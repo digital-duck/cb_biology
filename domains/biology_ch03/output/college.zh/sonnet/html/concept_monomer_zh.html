@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monomer | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="monomer-单体">Monomer（单体）</h2>
+<p><strong>单体</strong>是能够通过共价键彼此连接、形成更大分子（<strong>聚合物</strong>）的小分子结构单元。单体进入链中后，剩下的部分称为<strong>重复单元</strong>或<strong>残基</strong>。葡萄糖是淀粉和纤维素的单体，氨基酸是蛋白质的单体，核苷酸是DNA和RNA的单体。</p>
+<p>单体要连成长链，通常至少需要两个可成键的位点。常见的连接方式有两种：</p>
+<li><strong>加成聚合</strong>：单体的双键打开后直接相连，不脱去小分子，例如乙烯生成聚乙烯。</li>
+<li><strong>缩合聚合</strong>：单体的官能团相互反应，每形成一个键就脱去一个小分子（生物大分子中通常是水）。其逆过程是<strong>水解</strong>。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 100个葡萄糖分子（$\mathrm{C_6H_{12}O_6}$，摩尔质量 $180.16\ \mathrm{g/mol}$）缩合成一条直链，求产物的摩尔质量。</p>
+<p><strong>分析：</strong> 100个单体连成直链，只形成 $100-1=99$ 个键，因此脱去99个水分子。</p>
+$$M = 100(180.16) - 99(18.02) \approx 1.623\times10^4\ \mathrm{g/mol}$$
+<p>常见错误是直接用 $100 \times 180.16$，忽略了脱去的水。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某直链多肽只由甘氨酸（$75.07\ \mathrm{g/mol}$）组成，摩尔质量为 $5723\ \mathrm{g/mol}$。它含有多少个单体？完全水解需要多少个水分子？</p>
+<p><strong>第一步：判断反应类型。</strong> 氨基酸通过缩合形成肽键，$n$ 个单体脱去 $n-1$ 个水分子。</p>
+<p><strong>第二步：建立方程。</strong></p>
+$$5723 = 75.07n - 18.02(n-1)$$
+<p><strong>第三步：求解。</strong></p>
+$$5723 = 57.05n + 18.02 \quad\Rightarrow\quad n \approx 100$$
+<p><strong>第四步：分析水解。</strong> 链中有99个肽键，完全水解需要99个水分子。</p>
+<p><strong>解题要点：</strong> 先判断是加成还是缩合。加成聚合物的摩尔质量约为 $nM_{\text{单体}}$（忽略端基）；直链缩合产物则要再减去 $(n-1)M_{\text{小分子}}$。</p>
+<p><strong>自测：</strong> 一条聚氯乙烯链的摩尔质量为 $62500\ \mathrm{g/mol}$，单体氯乙烯（$\mathrm{C_2H_3Cl}$）为 $62.50\ \mathrm{g/mol}$。忽略端基，它含多少个单体？（答案：1000个）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

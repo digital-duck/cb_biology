@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritable Variation | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heritable-variation">Heritable Variation</h2>
+<p><strong>可遗传变异</strong>（heritable variation）是指种群中个体之间能够从亲代传给子代的遗传差异。其分子基础是 DNA 序列或染色体的差异。新的等位基因最终来源于<strong>突变</strong>；有性生殖中的<strong>交叉互换</strong>、<strong>自由组合</strong>和<strong>随机受精</strong>则把已有等位基因重新组合。只有发生在生殖细胞系（配子或其前体细胞）中的突变才能传给后代；皮肤细胞因日晒产生的突变不会遗传。</p>
+<p>可遗传变异是<strong>自然选择</strong>起作用的前提：如果个体间的差异不能遗传，即使它影响生存与繁殖，种群也不会因此发生进化。</p>
+<p>需要注意，表型差异往往同时来自基因和环境。定量遗传学用<strong>广义遗传率</strong>描述遗传差异所占的比例：</p>
+$$H^2=\frac{V_G}{V_P},\qquad V_P=V_G+V_E$$
+<p>其中 $V_P$ 为表型方差，$V_G$ 为遗传方差，$V_E$ 为环境方差（此式假设基因与环境之间没有相互作用和相关性）。遗传率描述的是特定环境下的特定种群，而不是某个个体的性状有多少由基因决定。</p>
+<h3 id="例题">例题</h3>
+<p>研究者在同一温室中种植某种植物。基因完全相同的克隆群体，株高方差为 $12\ \text{cm}^2$；遗传上多样的群体，株高方差为 $30\ \text{cm}^2$。求后者的广义遗传率。</p>
+<p><strong>解：</strong> 克隆个体之间没有遗传差异，因此其方差全部来自环境：$V_E=12$。假设两个群体经历的环境变异相同，则</p>
+$$V_G=V_P-V_E=30-12=18,\qquad H^2=\frac{18}{30}=0.60$$
+<p>即在该温室条件下，该群体株高方差的 60% 可归因于遗传差异。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 将上述多样群体中最高的植株留种。子代在相同条件下会更高吗？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断有无遗传差异。</strong> $V_G>0$，说明选择可能有效。</li>
+<li><strong>区分遗传来源。</strong> $H^2$ 包含加性、显性和上位效应。预测选择响应应使用只考虑加性效应的<strong>狭义遗传率</strong> $h^2$。</li>
+<li><strong>定量预测。</strong> 使用育种者方程 $R=h^2S$，其中选择差 $S$ 是入选亲本均值与原群体均值之差，$R$ 是子代均值的改变量。若 $h^2=0.40$、$S=10\ \text{cm}$，则 $R=4\ \text{cm}$。</li>
+<p>因此，子代平均株高预计比原群体高 4 cm，而不是 10 cm。</p>
+<p><strong>自测：</strong> 若对克隆群体做同样的选择，结果如何？由于 $V_G=0$，故 $h^2=0$、$R=0$：高个体只是碰巧处于较好的微环境中，这种优势不会遗传（此处忽略新突变和表观遗传）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

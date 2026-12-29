@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy Budget | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="energy-budget">Energy Budget</h2>
+<p><strong>能量预算</strong>（energy budget）描述生物如何分配有限的能量。能量用掉一份，就不能再用于别处，因此各项功能之间存在<strong>权衡</strong>（trade-off）。其基本收支式为：</p>
+$$I = F + U + R + P$$
+<p>其中 $I$ 是摄入能量，$F$ 是粪便中损失的能量，$U$ 是尿液等排泄物中损失的能量，$R$ 是呼吸代谢消耗（维持生命、体温调节、活动），$P$ 是生产量（生长、繁殖和储存）。亲代抚育要按形式归类：喂食、护巢等活动的耗能计入 $R$；乳汁等传给后代的物质，从亲代角度看属于生产量。</p>
+<h3 id="例题">例题</h3>
+<p>一只成年雌鸟每天摄入 100 kJ，其中粪便损失 20 kJ，尿液损失 5 kJ，呼吸消耗 60 kJ。求可用于生产的能量。</p>
+$$P = I - F - U - R = 100 - 20 - 5 - 60 = 15\ \text{kJ/天}$$
+<p>若形成一枚卵需要投入 30 kJ，且 $P$ 全部用于产卵，则积累一枚卵的能量需要 $30 / 15 = 2$ 天。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 寒潮使这只鸟的呼吸消耗增加 20%。假设摄入量不变，且 $F$、$U$ 占摄入量的比例不变。</p>
+<p><strong>问题 1：繁殖会受什么影响？</strong></p>
+<p>新的呼吸消耗为 $R = 60 \times 1.2 = 72$ kJ，所以 $P = 75 - 72 = 3$ kJ/天。积累一枚卵的能量现在需要 $30/3 = 10$ 天。呼吸消耗只增加了 20%，生产量却下降了 80%，因为 $P$ 是扣除各项支出后剩下的“余额”。</p>
+<p><strong>问题 2：要维持原来的产卵速度，每天需摄入多少？</strong></p>
+<p>可利用的能量占摄入量的 $75\%$，因此：</p>
+$$0.75I = 72 + 15 \quad\Rightarrow\quad I = 116\ \text{kJ/天}$$
+<p>即需要多摄食 16%。但觅食本身也耗能，实际所需摄入量可能更高。</p>
+<p><strong>自测：</strong> 若 $R$ 升至 80 kJ 而摄入量仍为 100 kJ，会发生什么？</p>
+<p><strong>解答：</strong> $P = 75 - 80 = -5$ kJ/天。出现能量赤字，这只鸟必须动用储存物质。按脂肪约 39 kJ/g 估算，并忽略转化损耗，每天约消耗 $5/39 \approx 0.13$ g 脂肪，繁殖很可能推迟或中止。</p>
+<p><strong>解题要点：</strong> 先列出收支式，再判断哪些项固定、哪些项改变，最后检查 $P$ 的正负：正值表示有能量可供生长、繁殖或储存，负值表示正在消耗体内储备。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

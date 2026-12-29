@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Cycle | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-cycle">Cell Cycle</h2>
+<p><strong>细胞周期</strong>（cell cycle）是指细胞从上一次分裂结束到下一次分裂结束所经历的有序过程，最终产生两个遗传上完全相同的子细胞。它分为两大阶段：</p>
+<li><strong>间期</strong>（interphase）：约占周期的 90%。包括 $G_1$ 期（细胞生长、合成蛋白质）、$S$ 期（DNA 复制）和 $G_2$ 期（继续生长，为分裂做准备）。</li>
+<li><strong>分裂期</strong>（M 期）：包括<strong>有丝分裂</strong>（前期、前中期、中期、后期、末期）和<strong>胞质分裂</strong>。</li>
+<p>记 $2n$ 为体细胞染色体数，$C$ 为单倍体基因组的 DNA 含量。$S$ 期使 DNA 含量从 $2C$ 增至 $4C$，但染色体数仍为 $2n$，因为两条姐妹染色单体由着丝粒相连，只算一条染色体。后期姐妹染色单体分开后，全细胞染色体数暂时变为 $4n$。$G_1$、$G_2$ 和 M 期的<strong>检查点</strong>负责确认条件合格后才放行。</p>
+<pre class="mermaid">flowchart LR
+    G1["G1期：生长"] --> S["S期：DNA复制"]
+    S --> G2["G2期：分裂准备"]
+    G2 --> M["有丝分裂"]
+    M --> C["胞质分裂"]
+    C --> D["两个子细胞"]
+    D -->|继续分裂| G1
+    D -->|退出周期| G0["G0期：静止"]</pre>
+<p><em>细胞周期的顺序：间期之后进入分裂期，子细胞可再次进入周期或转入静止状态。</em></p>
+<h3 id="例题">例题</h3>
+<p>某动物体细胞 $2n = 8$，$G_1$ 期 DNA 含量为 $6\ \text{pg}$。求中期和后期的染色体数、染色单体数与 DNA 含量。</p>
+<p><strong>解：</strong></p>
+<li>$S$ 期后 DNA 加倍，为 $12\ \text{pg}$。</li>
+<li>中期：染色体 8 条，染色单体 16 条，DNA 为 $12\ \text{pg}$。</li>
+<li>后期：着丝粒分开，染色体 16 条，染色单体记为 0；细胞尚未一分为二，DNA 仍为 $12\ \text{pg}$。</li>
+<li>胞质分裂后：每个子细胞有 8 条染色体、$6\ \text{pg}$ DNA。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 在一个不同步、持续分裂的细胞群体中，细胞周期总长 $20$ 小时。随机观察 $500$ 个细胞，其中 $40$ 个处于 M 期。M 期大约持续多久？</p>
+<p><strong>思路：</strong> 作为近似，某一时期的细胞比例正比于该时期的时长：</p>
+$$t_M \approx \frac{40}{500} \times 20\ \text{h} = 1.6\ \text{h}$$
+<p>（严格地说，指数增长群体中年轻细胞偏多，此式只是课程中常用的估算。）</p>
+<p><strong>进一步推理：</strong> 若加入阻止纺锤体微管形成的秋水仙素，纺锤体检查点无法通过，细胞会停滞在有丝分裂中期附近，因此 M 期细胞比例上升。制作核型时正是利用这一点来获得大量形态清晰的染色体。</p>
+<p><strong>自测：</strong> 若某药物抑制 DNA 聚合酶，细胞会主要阻滞在哪一阶段？（提示：已处于 $G_2$ 和 M 期的细胞仍可完成分裂，而需要复制 DNA 的细胞会停在 $S$ 期或其入口。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

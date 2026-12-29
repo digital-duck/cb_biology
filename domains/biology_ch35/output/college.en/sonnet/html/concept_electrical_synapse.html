@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electrical Synapse | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electrical-synapse">Electrical Synapse</h2>
+<p>An <strong>electrical synapse</strong> is a junction where two cells are directly linked by <strong>gap junctions</strong>, clusters of channels that span both plasma membranes. Each channel consists of two half-channels (<strong>connexons</strong>), one from each cell, and in vertebrates each connexon is built from six <strong>connexin</strong> proteins. Ions flow straight from one cytoplasm to the other, so a voltage change in one cell spreads to its neighbor with almost no delay.</p>
+<p>Unlike a chemical synapse, an electrical synapse needs no neurotransmitter or receptors. It usually conducts in both directions, passes both depolarizations and hyperpolarizations, and typically <em>weakens</em> the signal. It is especially useful where speed or synchrony matters, as in escape circuits and heart muscle.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>You inject current into neuron A, hyperpolarizing it by $20\ \text{mV}$. Neuron B, which receives no injected current, hyperpolarizes by $2\ \text{mV}$. How strongly are they coupled?</p>
+<p>The <strong>coupling coefficient</strong> $k$ is the fraction of the steady voltage change that reaches the second cell:</p>
+$$k = \frac{\Delta V_B}{\Delta V_A} = \frac{2\ \text{mV}}{20\ \text{mV}} = 0.10$$
+<p>So 10% of the change appears in B. A brief action potential in A would transfer even <em>less</em> than 10%, because B's membrane capacitance takes time to charge. Electrical synapses therefore filter out fast signals more than slow ones (<strong>low-pass filtering</strong>).</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> In two pairs of neurons, a spike in the first cell produces a response in the second. Pair 1 has a delay of $0.05\ \text{ms}$, and the response persists when extracellular $\text{Ca}^{2+}$ is removed. Pair 2 has a delay of $1.5\ \text{ms}$, and the response disappears without $\text{Ca}^{2+}$. Classify each connection.</p>
+<p><strong>Strategy:</strong> Ask what each mechanism requires. Chemical transmission depends on $\text{Ca}^{2+}$ entry to trigger vesicle release, followed by transmitter diffusion and receptor activation, which takes time. Current through gap junctions requires none of these steps.</p>
+<p><strong>Solution:</strong> Pair 1 is consistent with an electrical synapse: it has a negligible delay and does not depend on extracellular $\text{Ca}^{2+}$. Pair 2 is a chemical synapse.</p>
+<p><strong>Check your reasoning:</strong> To confirm Pair 1, hyperpolarize either cell. A matching hyperpolarization in the other supports direct electrical coupling. Be careful with one-way results, since some <strong>rectifying</strong> electrical synapses pass current preferentially in one direction.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

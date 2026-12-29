@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alternation Of Generations | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alternation-of-generations">Alternation Of Generations</h2>
+<p><strong>Alternation of generations</strong> is a life cycle in which an organism alternates between two <em>multicellular</em> stages: a haploid ($n$) <strong>gametophyte</strong> and a diploid ($2n$) <strong>sporophyte</strong>. It occurs in all land plants and some algae. Each stage produces the other:</p>
+<li>The sporophyte uses <strong>meiosis</strong> to make haploid <strong>spores</strong>.</li>
+<li>A spore divides by <strong>mitosis</strong> to grow into a gametophyte.</li>
+<li>The gametophyte uses <strong>mitosis</strong> to make <strong>gametes</strong>, since it is already haploid.</li>
+<li>Two gametes fuse (<strong>fertilization</strong>) to form a diploid <strong>zygote</strong>, which grows by mitosis into a sporophyte.</li>
+<p>The key contrast with animals is that in plants, meiosis produces spores, not gametes.</p>
+<pre class="mermaid">flowchart LR
+    S["Sporophyte (2n)"] -->|meiosis| P["Spores (n)"]
+    P -->|mitosis| G["Gametophyte (n)"]
+    G -->|mitosis| M["Gametes (n)"]
+    M -->|fertilization| Z["Zygote (2n)"]
+    Z -->|mitosis| S</pre>
+<p><em>The plant life cycle alternates between diploid and haploid multicellular stages.</em></p>
+<p>Which stage dominates varies. In mosses, the leafy green plant is the gametophyte. In ferns and seed plants, the familiar plant is the sporophyte. In flowering plants, gametophytes are tiny: the pollen grain (male) and embryo sac (female).</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A fern's leaf cells contain $2n = 44$ chromosomes. How many chromosomes are in a spore, a gametophyte cell, an egg, and a zygote?</p>
+<li>The leaf belongs to the sporophyte, so $2n = 44$ and $n = 22$.</li>
+<li>Spores come from meiosis, so each has $22$.</li>
+<li>Gametophyte cells arise from a spore by mitosis, so each has $22$.</li>
+<li>The egg is made by mitosis in the gametophyte, so it has $22$.</li>
+<li>The zygote combines egg and sperm: $22 + 22 = 44$.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher finds an unknown multicellular alga in two forms. Form A has 16 chromosomes per cell and releases swimming cells that fuse in pairs. Form B has 32 chromosomes per cell and releases cells that develop directly, without fusing. Identify each form and predict where meiosis occurs.</p>
+<p><strong>Strategy:</strong> Use both chromosome number and the behavior of the released cells.</p>
+<li>Form A's cells fuse, so they are gametes. Form A is the <strong>gametophyte</strong> ($n = 16$) and made them by mitosis.</li>
+<li>Form B has twice the chromosome number, so it is the <strong>sporophyte</strong> ($2n = 32$).</li>
+<li>Form B's released cells grow without fusing, so they behave as spores. If they grow into Form A, they must have 16 chromosomes, meaning <strong>meiosis occurs in Form B</strong> as the spores form.</li>
+<p><strong>Check:</strong> Culture Form B's spores and count chromosomes in the offspring. A count of 16 supports the prediction. A count of 32 would indicate asexual spores made by mitosis, which some algae also produce.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

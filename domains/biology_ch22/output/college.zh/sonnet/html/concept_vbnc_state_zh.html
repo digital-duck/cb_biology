@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vbnc State | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="活的但不可培养状态-vbnc-状态">活的但不可培养状态(VBNC 状态)</h2>
+<p><strong>定义。</strong> 活的但不可培养(viable but non-culturable,VBNC)状态是原核生物在环境胁迫(饥饿、低温、高盐、渗透压变化、氯消毒、氧化压力等)下进入的一种休眠式存活状态。处于该状态的细胞仍保持完整的细胞膜、较低水平的代谢活动和可检测的 mRNA,但在通常能让同种细胞形成菌落的常规培养基上不能生长。条件改善后,部分细胞可以<strong>复苏</strong>(resuscitation)并重新分裂。</p>
+<p>VBNC 与死亡的区别在于可逆性,与芽孢的区别在于不形成特化的休眠结构。已报道的 VBNC 细菌包括霍乱弧菌、大肠杆菌、幽门螺杆菌、单核细胞增生李斯特菌等。</p>
+<p><strong>判断依据。</strong> 要证明细胞处于 VBNC 状态,需要把"活性"和"可培养性"分开测量:</p>
+<li>总细胞数:DAPI 染色或显微镜直接计数。</li>
+<li>活细胞数:活/死染色(膜完整的细胞发绿,膜破损的细胞发红)、底物响应实验或 RT-PCR 检测 mRNA。</li>
+<li>可培养细胞数:平板计数,以菌落形成单位(CFU)表示。</li>
+<p>VBNC 细胞数可估算为:</p>
+$$N_{\text{VBNC}} \approx N_{\text{活}} - N_{\text{CFU}}$$
+<p><strong>例题。</strong> 研究人员把霍乱弧菌置于 4 °C 的人工海水中。第 0 天,平板计数为 $10^{8}$ CFU/mL。第 30 天,平板计数降到 $<1$ CFU/mL。同一天的活/死染色显示,有 $2\times10^{7}$ 个细胞/mL 发绿荧光。</p>
+<p>解:此时 $N_{\text{CFU}}\approx 0$,所以</p>
+$$N_{\text{VBNC}} \approx 2\times10^{7} - 0 = 2\times10^{7}\ \text{细胞/mL}$$
+<p>这些细胞膜完整,约占初始菌量的 20%。如果只看平板结果,会误以为细菌已全部死亡。</p>
+<p><strong>问题解决应用。</strong> 假设一份饮用水样品经氯消毒后,平板计数为零,但 PCR 和活/死染色仍检出信号。可按下列步骤判断:</p>
+<li><strong>排除污染和 DNA 残留。</strong> 单纯的 DNA 信号可能来自死细胞。应改用 RNA 检测(mRNA 半衰期很短)或 PMA 处理(它能阻止死细胞的 DNA 被扩增)。</li>
+<li><strong>尝试复苏。</strong> 把样品转移到营养丰富的培养基,适当升温,或加入丙酮酸等能清除过氧化氢的物质。如果细胞数量在短时间内上升,说明存在可复苏的 VBNC 细胞。</li>
+<li><strong>评估风险。</strong> 部分病原菌在 VBNC 状态下仍保持毒力基因,复苏后可能重新致病,所以"培养阴性"不等于"安全"。</li>
+<p>结论:公共卫生和食品检测不能只依赖平板计数,需要把可培养性与活性检测结合起来。</p>
+<pre class="mermaid">flowchart LR
+A[营养充足 可培养] -->|环境胁迫| B[VBNC 状态 活但不可培养]
+B -->|条件改善 复苏| A
+B -->|胁迫持续过久| C[细胞死亡]</pre>
+<p><em>图示:细胞在可培养状态与 VBNC 状态之间可逆转换;胁迫持续过久则走向死亡。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

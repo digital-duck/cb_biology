@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alveolar Ventilation | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alveolar-ventilation">Alveolar Ventilation</h2>
+<p><strong>Alveolar ventilation</strong> ($\dot V_A$) is the volume of fresh air that reaches the alveoli, the gas-exchanging sacs of the lungs, each minute. It is less than the total air you breathe because of one key idea: <strong>dead space</strong> ($V_D$), the part of each breath that takes no part in gas exchange. Air filling the nose, trachea, and bronchi never reaches the alveoli in time to be useful. In a typical adult, this volume is about 150 mL.</p>
+<p>To find alveolar ventilation, subtract dead space from each breath, then multiply by the number of breaths per minute:</p>
+$$\dot V_A = (V_T - V_D) \times f$$
+<p>Here $V_T$ is the familiar tidal volume (air per breath) and $f$ is breathing rate (breaths per minute).</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Three people each move a total of 6,000 mL of air per minute, with $V_D = 150$ mL.</p>
+<p>| Breathing pattern | $V_T$ (mL) | $f$ (/min) | $\dot V_A$ (mL/min) | |---|---|---|---| | Normal | 500 | 12 | $(500-150)\times 12 = 4200$ | | Rapid, shallow | 200 | 30 | $(200-150)\times 30 = 1500$ | | Slow, deep | 750 | 8 | $(750-150)\times 8 = 4800$ |</p>
+<p>The total air moved is identical, but the fresh air reaching the alveoli differs more than threefold. Dead space is a "cost" paid on every breath, so many small breaths waste more air than a few large ones.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> The normal breather above uses a snorkel that adds 100 mL of dead space. (a) What happens if the breathing pattern does not change? (b) What tidal volume would restore the original alveolar ventilation at 12 breaths per minute?</p>
+<p><strong>(a)</strong> The snorkel is an extension of the airway, so total dead space is now $150 + 100 = 250$ mL:</p>
+$$\dot V_A = (500-250)\times 12 = 3000 \text{ mL/min}$$
+<p>The alveoli receive 1,200 mL less fresh air each minute, a drop of nearly 29%, even though the person's breathing looks exactly the same. If this continued, carbon dioxide would build up in the blood because it would not be cleared as quickly as the body produces it.</p>
+<p><strong>(b)</strong> Set $\dot V_A$ to its original value of 4,200 mL/min and solve for $V_T$:</p>
+$$4200 = (V_T - 250)\times 12$$
+$$V_T = \frac{4200}{12} + 250 = 600 \text{ mL}$$
+<p>Each breath must grow by 100 mL, exactly the added dead space.</p>
+<p><strong>Strategy to remember:</strong> When a problem asks how much fresh air someone is getting, don't stop at breathing rate or total air moved. Subtract dead space from <em>each breath</em> first, then multiply by rate.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

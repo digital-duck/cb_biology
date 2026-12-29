@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Linkage | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="遗传连锁">遗传连锁</h2>
+<p><strong>遗传连锁</strong>是指位于同一条染色体上的基因倾向于一起传给后代，而不像孟德尔自由组合定律描述的那样独立分配。连锁通常并不完全：减数第一次分裂前期，同源染色体的非姐妹染色单体可发生<strong>交换</strong>（crossing over），产生新的等位基因组合，称为<strong>重组型</strong>配子。两基因相距越远，其间发生交换的机会越大。因此可用重组频率衡量距离：</p>
+$$RF=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>图距以厘摩（cM）为单位，短距离内 $1\%$ 重组频率约等于 $1\ \text{cM}$。$RF$ 最大约为 $50\%$，此时结果与独立分配无法区分，所以相距很远的同染色体基因也可能表现为不连锁。</p>
+<h3 id="例题">例题</h3>
+<p>果蝇灰身（$B$）对黑身（$b$）为显性，长翅（$V$）对残翅（$v$）为显性。将 F₁ 雌蝇（$BV/bv$）与黑身残翅雄蝇（$bv/bv$）测交，得到：</p>
+<p>| 后代表型 | 数量 | 类型 | |---|---|---| | 灰身长翅 | 965 | 亲本型 | | 黑身残翅 | 944 | 亲本型 | | 黑身长翅 | 206 | 重组型 | | 灰身残翅 | 185 | 重组型 |</p>
+<p>若两基因独立分配，四类后代应接近 $1:1:1:1$。实际上亲本型明显占多数，说明两基因连锁：</p>
+$$RF=\frac{206+185}{2300}\times100\%=17\%$$
+<p>即两基因相距约 $17\ \text{cM}$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：预测后代。</strong> 某植物基因型为 $Ab/aB$，两基因相距 $20\ \text{cM}$。测交后代中 $aabb$ 占多少？</p>
+<li><strong>判断相位</strong>：亲本型配子是 $Ab$ 和 $aB$，所以 $ab$ 属于重组型。</li>
+<li><strong>分配频率</strong>：重组型配子共占 $20\%$，$ab$ 占其中一半，即 $10\%$。</li>
+<li><strong>得出结果</strong>：测交亲本只提供 $ab$，故 $aabb$ 占 $10\%$。</li>
+<p>注意：如果基因型是 $AB/ab$，$ab$ 就是亲本型配子，答案变为 $40\%$。<strong>先定相位，再算比例。</strong></p>
+<p><strong>问题二：排列基因顺序。</strong> 已知图距 $A\text{–}B=17$、$A\text{–}C=8$、$C\text{–}B=9$（单位：cM），三个基因如何排列？</p>
+<p>最大的距离对应两端的基因，因此 $A$、$B$ 位于两端。又因 $8+9=17$，顺序为 $A\text{–}C\text{–}B$。实际数据中，远距离基因间的双交换会使部分染色体恢复亲本组合，导致直接测得的重组频率偏小。所以绘制遗传图谱时，应优先累加相邻基因间的短距离。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

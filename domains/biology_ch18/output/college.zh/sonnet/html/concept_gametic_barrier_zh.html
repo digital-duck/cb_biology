@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gametic Barrier | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gametic-barrier">Gametic Barrier</h2>
+<p><strong>配子屏障（gametic barrier）</strong>是一种合子前生殖隔离：两个物种的个体即使完成了交配，或把配子排到了同一处，精子与卵细胞也因不相容而无法完成受精，因此不会形成合子。</p>
+<p>常见原因有两类：</p>
+<li><strong>识别不匹配</strong>：精子表面蛋白无法与卵表面受体结合。例如海胆精子的结合蛋白（bindin）与卵表面受体的结合具有物种偏好。</li>
+<li><strong>环境不适宜</strong>：在体内受精的动物中，异种精子可能难以在雌性生殖道内存活或抵达卵细胞。</li>
+<p>对海胆、珊瑚等向水中排放配子的体外受精生物，这道屏障尤其重要，因为不同物种的配子很容易相遇。</p>
+<h3 id="例题">例题</h3>
+<p>研究者将两种海胆（A、B）的配子进行交叉组合，得到以下受精率（假设数据）：</p>
+<p>| 组合 | 受精率 | |---|---| | A卵 × A精 | 92% | | B卵 × B精 | 89% | | A卵 × B精 | 3% | | B卵 × A精 | 45% |</p>
+<p><strong>问题：</strong>两个方向的配子隔离强度是否相同？</p>
+<p><strong>解答：</strong>异种受精率要与<strong>同一种卵</strong>的同种受精率比较，以排除卵本身质量的影响。定义隔离指数：</p>
+$$RI = 1-\frac{\text{异种受精率}}{\text{同种受精率}}$$
+<li>A卵：$RI = 1 - 3/92 \approx 0.97$</li>
+<li>B卵：$RI = 1 - 45/89 \approx 0.49$</li>
+<p>$RI$ 越接近 1，隔离越强。可见A卵几乎完全排斥B精子，而B卵只能部分阻挡A精子。这种<strong>不对称隔离</strong>说明，若两种海胆之间发生基因交流，杂交合子更可能来自“B卵 × A精”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>两种珊瑚在同一夜晚、同一片海域排放配子，但野外几乎找不到杂交后代。能否直接断定存在配子屏障？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>排除相遇障碍</strong>：地点和时间重叠，说明栖息地隔离和时间隔离不是主要原因。但还应确认排放的具体时刻，相差几小时也可能使配子错过。</li>
+<li><strong>检验受精</strong>：在实验室中做同种与异种配子组合，并控制精子浓度和配子新鲜度。</li>
+<li><strong>判读结果</strong>：</li>
+<p>   - 异种组合很少受精：支持配子屏障。    - 能正常受精，但胚胎早期死亡：属于合子后屏障（杂种不活）。    - 能受精且后代健康，但后代不育：属于合子后屏障（杂种不育）。</p>
+<p><strong>关键判断点：</strong>问自己“合子形成了吗？”如果因为精卵不相容而没有形成，就是配子屏障；如果合子已经形成，问题就出在合子后阶段。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

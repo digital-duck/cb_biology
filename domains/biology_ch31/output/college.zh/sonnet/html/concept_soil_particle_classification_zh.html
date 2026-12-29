@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soil Particle Classification | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="soil-particle-classification-土壤颗粒分级">Soil Particle Classification（土壤颗粒分级）</h2>
+<h3 id="定义">定义</h3>
+<p>土壤中的无机颗粒按<strong>粒径</strong>分为三类（美国农业部 USDA 标准）：</p>
+<p>| 颗粒 | 粒径（mm） | 主要特性 | |---|---|---| | 砂粒（sand） | $0.05 \sim 2.0$ | 孔隙大，排水快，保水保肥能力弱 | | 粉粒（silt） | $0.002 \sim 0.05$ | 手感滑腻如面粉，保水较好，易被侵蚀 | | 黏粒（clay） | $< 0.002$ | 比表面积大，保水保肥强，排水和通气差 |</p>
+<p>大于 $2\ \text{mm}$ 的砾石不参与百分比计算。三类颗粒的质量百分比决定土壤<strong>质地</strong>。没有任何一类颗粒的性质占主导的土壤称为<strong>壤土</strong>（loam）。USDA 对壤土的界定是：黏粒 $7\%\sim27\%$，粉粒 $28\%\sim50\%$，砂粒不超过 $52\%$。注意三者比例并不相等：黏粒比表面积大，较少的含量就能显著影响土壤性质。</p>
+<h3 id="例题">例题</h3>
+<p>一份干土样重 $60.0\ \text{g}$，其中砾石 $10.0\ \text{g}$，砂粒 $21.0\ \text{g}$，粉粒 $19.0\ \text{g}$，黏粒 $10.0\ \text{g}$。它属于什么质地？</p>
+<p><strong>第一步：</strong> 扣除砾石，细土质量为 $60.0-10.0=50.0\ \text{g}$。</p>
+<p><strong>第二步：</strong> 计算各组分百分比：</p>
+$$\text{砂粒}=\frac{21.0}{50.0}=42\%,\quad \text{粉粒}=\frac{19.0}{50.0}=38\%,\quad \text{黏粒}=\frac{10.0}{50.0}=20\%$$
+<p><strong>第三步：</strong> 对照界限，三项均落在壤土范围内，因此该土样是<strong>壤土</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 土壤甲（砂 $65\%$、粉 $25\%$、黏 $10\%$）是砂质壤土，排水过快；土壤乙（砂 $20\%$、粉 $20\%$、黏 $60\%$）是黏土，容易积水。将两者按干重 $1:1$ 混合，能得到壤土吗？</p>
+<p><strong>分析：</strong> 等质量混合时，各组分百分比取平均值：</p>
+$$\text{砂}=\frac{65+20}{2}=42.5\%,\quad \text{粉}=\frac{25+20}{2}=22.5\%,\quad \text{黏}=\frac{10+60}{2}=35\%$$
+<p><strong>结论：</strong> 不能。黏粒超过 $27\%$，粉粒低于 $28\%$，混合土属于<strong>黏壤土</strong>。</p>
+<p><strong>进一步思考：</strong> 若只调整甲、乙的比例，设乙的质量分数为 $x$，则黏粒要求 $10+50x\le 27$，即 $x\le 0.34$；但粉粒含量为 $25-5x$，最高只有 $25\%$。所以无论怎样配比都得不到壤土，必须另外加入富含粉粒的材料。</p>
+<p><strong>解题要点：</strong> 先剔除砾石，再算百分比，最后<strong>同时</strong>检查三个组分，不能只看其中一项。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

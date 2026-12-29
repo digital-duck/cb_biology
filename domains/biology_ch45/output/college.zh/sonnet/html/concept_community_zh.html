@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="群落">群落</h2>
+<p><strong>群落</strong>（community）是指在特定时间内，生活在某一区域的所有<strong>种群</strong>的总和，这些种群之间通过捕食、竞争、共生等关系相互作用。判断时要分清三个层次：同一物种的个体组成<strong>种群</strong>；该区域内的所有生物种群组成<strong>群落</strong>；群落再加上阳光、水、土壤等非生物因素，构成<strong>生态系统</strong>。例如，池塘里的全部鲤鱼是一个种群；鱼、藻类、水草、昆虫和细菌合起来是群落；若再算上池水和底泥，就是生态系统。</p>
+<p>描述群落时常用两个指标：<strong>物种丰富度</strong>（物种的数目）和<strong>相对多度</strong>（各物种个体所占的比例）。两者可综合为辛普森多样性指数：</p>
+$$D = 1-\sum\left(\frac{n}{N}\right)^2$$
+<p>其中 $n$ 为某一物种的个体数，$N$ 为所有物种的个体总数。$D$ 越大，多样性越高。</p>
+<h3 id="例题">例题</h3>
+<p>两片林地各有 4 种树、共 100 棵。甲地每种各 25 棵；乙地分别为 85、5、5、5 棵。哪一片的多样性更高？</p>
+<p><strong>解：</strong></p>
+$$D_{甲}=1-4\times(0.25)^2=0.75$$
+$$D_{乙}=1-\left[(0.85)^2+3\times(0.05)^2\right]=0.27$$
+<p>两地的丰富度相同，但甲地各物种分布更均匀，因此多样性明显更高。可见，只数物种数目是不够的。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者在岩石海岸设置两块样地。实验样地持续移除海星，对照样地保持原状。一段时间后，实验样地的物种数从 15 种降至 8 种，贻贝占据了大部分岩面；对照样地基本不变。如何解释这一结果？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>比较对照：</strong> 对照样地基本稳定，说明变化主要不是季节或气候造成的。</li>
+<li><strong>追踪种间关系：</strong> 海星捕食贻贝，限制了贻贝的数量。</li>
+<li><strong>推断连锁效应：</strong> 失去捕食者后，贻贝大量繁殖，在空间竞争中排挤其他物种。</li>
+<li><strong>得出结论：</strong> 海星是<strong>关键种</strong>（keystone species），即对群落结构的影响远大于其数量占比的物种。</li>
+<p><strong>自测：</strong> 若移除海星后，再定期清除部分贻贝，物种数可能如何变化？（提示：被释放的岩面可供其他生物附着，物种数的下降应会减缓，甚至有所回升。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

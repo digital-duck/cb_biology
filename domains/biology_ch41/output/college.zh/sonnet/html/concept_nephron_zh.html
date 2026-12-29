@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nephron | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nephron">Nephron</h2>
+<p><strong>定义</strong>：肾单位（nephron）是肾脏结构与功能的基本单位。每个人肾约有一百万个肾单位。每个肾单位由<strong>肾小体</strong>（肾小球与肾小囊）和<strong>肾小管</strong>（近曲小管、髓袢、远曲小管）组成，周围缠绕着管周毛细血管网。远曲小管汇入多个肾单位共用的集合管。</p>
+<p>尿液形成依靠三个过程：</p>
+<li><strong>滤过</strong>：血压把水和小分子从肾小球压入肾小囊，血细胞和大部分蛋白质留在血中。</li>
+<li><strong>重吸收</strong>：有用物质从小管返回血液。葡萄糖和氨基酸主要在近曲小管回收。</li>
+<li><strong>分泌</strong>：血液中的 $H^+$、$K^+$ 和某些药物被主动排入小管。</li>
+<p>三者的关系为：</p>
+$$\text{排泄量} = \text{滤过量} - \text{重吸收量} + \text{分泌量}$$
+<pre class="mermaid">flowchart LR
+    A[肾小球] -->|滤过| B[肾小囊]
+    B --> C[近曲小管]
+    C --> D[髓袢]
+    D --> E[远曲小管]
+    E --> F[集合管]
+    F --> G[尿液]
+    C -->|重吸收| H[管周毛细血管]
+    H -->|分泌| E</pre>
+<p><em>图示：滤液依次流经肾单位各段与集合管，同时与周围毛细血管交换物质（仅标出主要交换部位）。</em></p>
+<h3 id="例题">例题</h3>
+<p>某人肾小球滤过率（GFR）为 $125\ \text{mL/min}$，血浆葡萄糖浓度为 $1.0\ \text{mg/mL}$，尿中无葡萄糖。求每分钟重吸收的葡萄糖量。</p>
+<p><strong>解</strong>：葡萄糖可自由滤过，因此</p>
+$$\text{滤过量} = 125 \times 1.0 = 125\ \text{mg/min}$$
+<p>排泄量为零，且葡萄糖不被分泌，所以重吸收量为 $125\ \text{mg/min}$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：一名糖尿病患者的血糖为 $4.0\ \text{mg/mL}$，GFR 仍为 $125\ \text{mL/min}$。设肾小管对葡萄糖的最大重吸收速率为 $375\ \text{mg/min}$。尿中每分钟排出多少葡萄糖？患者为什么多尿？</p>
+<p><strong>分析步骤</strong>：</p>
+<li>计算滤过量：$125 \times 4.0 = 500\ \text{mg/min}$。</li>
+<li>与转运上限比较：$500 > 375$，转运蛋白已饱和。</li>
+<li>计算排泄量：$500 - 375 = 125\ \text{mg/min}$。</li>
+<li>解释现象：滞留在小管内的葡萄糖提高了滤液渗透压，使水的重吸收减少，尿量因此增加，这称为<strong>渗透性利尿</strong>。</li>
+<p><strong>解题要点</strong>：遇到肾功能问题，先算滤过量，再判断该物质是否被重吸收或分泌，最后用上述关系式求未知量。实际人体中，由于各肾单位能力不同，血糖约达 $1.8$–$2.0\ \text{mg/mL}$ 时就开始出现尿糖，早于按理想上限推算的 $3.0\ \text{mg/mL}$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glomerular Filtration | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glomerular-filtration">Glomerular Filtration</h2>
+<p><strong>肾小球滤过</strong>是指血液流经肾小球毛细血管时，在血压推动下，水和小分子溶质穿过滤过膜进入<strong>肾小囊腔</strong>，形成原尿的过程。它是尿液生成的第一步，本身不直接消耗 ATP，属于被动过程。</p>
+<p>滤过膜由毛细血管内皮、基底膜和足细胞裂隙膜组成，按分子大小和电荷进行筛选。水、葡萄糖、氨基酸、尿素和离子容易通过；血细胞和绝大部分血浆蛋白则留在血液中。</p>
+<p>能否滤过以及滤过多快，取决于几种压力的对抗。<strong>净滤过压</strong>（NFP）为：</p>
+$$\text{NFP} = P_{GC} - (P_{BS} + \pi_{GC})$$
+<p>其中 $P_{GC}$ 是肾小球毛细血管血压（推动滤出），$P_{BS}$ 是肾小囊内压（阻碍滤出），$\pi_{GC}$ 是血浆胶体渗透压（由蛋白质产生，把水留在血管内）。<strong>肾小球滤过率</strong>（GFR）则为 $\text{GFR} = K_f \times \text{NFP}$，滤过系数 $K_f$ 反映滤过膜的通透性和面积。</p>
+<h3 id="例题">例题</h3>
+<p>已知 $P_{GC}=55$、$P_{BS}=15$、$\pi_{GC}=30$（单位均为 mmHg），$K_f=12.5\ \text{mL/(min·mmHg)}$。求 GFR 和每日滤液量。</p>
+<li>$\text{NFP}=55-(15+30)=10\ \text{mmHg}$</li>
+<li>$\text{GFR}=12.5\times10=125\ \text{mL/min}$</li>
+<li>每日滤液量：$125\times1440=180{,}000\ \text{mL}=180\ \text{L}$</li>
+<p>每天尿量通常只有 1–2 L，可见约 99% 的滤液被肾小管和集合管重吸收。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 结石堵塞输尿管，使该侧 $P_{BS}$ 升至 22 mmHg，其他条件不变。GFR 如何变化？</p>
+<p><strong>分析：</strong> $\text{NFP}=55-(22+30)=3\ \text{mmHg}$，故 $\text{GFR}=12.5\times3=37.5\ \text{mL/min}$，下降了 70%。这说明尿路梗阻若不及时解除，会严重影响肾功能。</p>
+<p><strong>解题思路：</strong> 先判断哪个量发生了改变，再看它是推动还是阻碍滤过。例如：</p>
+<li><strong>入球小动脉收缩</strong>：$P_{GC}$ 下降，GFR 降低。</li>
+<li><strong>出球小动脉轻中度收缩</strong>：血液流出受阻，$P_{GC}$ 升高，GFR 通常升高。</li>
+<li><strong>血浆蛋白减少</strong>（如严重肝病）：$\pi_{GC}$ 下降，GFR 倾向于升高。</li>
+<li><strong>滤过膜受损或面积减少</strong>：需分别考虑通透性与 $K_f$。膜的屏障受损可出现蛋白尿；有效滤过面积减少则使 $K_f$ 和 GFR 下降。</li>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parthenogenesis | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="parthenogenesis">Parthenogenesis</h2>
+<p><strong>Parthenogenesis</strong> is a form of asexual reproduction in which an unfertilized egg develops into a complete individual. It occurs naturally in animals such as aphids, water fleas (<em>Daphnia</em>), honeybees, and some lizards, sharks, and snakes. It is not known to produce viable offspring naturally in mammals, partly because some essential genes are expressed only from the copy inherited from the father.</p>
+<p>The genetics of the offspring depend on how the egg is made:</p>
+<li><strong>By mitosis:</strong> With no reductional division, a diploid offspring is essentially a clone of the mother, barring mutations.</li>
+<li><strong>By meiosis, then restoring diploidy:</strong> The egg may fuse with a polar body or duplicate its chromosomes. The offspring carries only maternal alleles but may not be identical to the mother.</li>
+<li><strong>By meiosis, without restoring diploidy:</strong> In honeybees, unfertilized eggs become haploid males (drones), while fertilized eggs become diploid females.</li>
+<pre class="mermaid">flowchart TD
+    A["Female germ cell (2n)"] -->|Mitosis| B["Egg (2n)"]
+    A -->|Meiosis| C["Egg (n)"]
+    B --> D["Clone of mother (2n)"]
+    C -->|Diploidy restored| E["Maternal alleles only (2n)"]
+    C -->|No restoration| F["Haploid male, as in bees (n)"]</pre>
+<p><em>Three routes by which an unfertilized egg can develop.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A female lizard has genotype $Aa$. Her eggs develop by parthenogenesis, duplicating their chromosomes after meiosis. What offspring are possible?</p>
+<li>Meiosis produces eggs carrying either $A$ or $a$, each with probability $\tfrac{1}{2}$.</li>
+<li>Duplication turns $A$ into $AA$ and $a$ into $aa$.</li>
+<li>The expected offspring are $\tfrac{1}{2}AA$ and $\tfrac{1}{2}aa$, with no $Aa$.</li>
+<p>This route therefore eliminates heterozygosity in a single generation. By the mitotic route, all offspring would instead be $Aa$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A female shark kept without males gives birth. Her genotype at three unlinked loci is $Aa\,Bb\,Dd$, and the pup's is $AA\,bb\,DD$. Could this be parthenogenesis, and by which route?</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Check for non-maternal alleles.</strong> All of the pup's alleles occur in the mother, so parthenogenesis is possible.</li>
+<li><strong>Test the mitotic route.</strong> A clone would be $Aa\,Bb\,Dd$. The pup is not, so this route is very unlikely.</li>
+<li><strong>Test the meiotic route.</strong> Homozygosity at all three loci is consistent with egg chromosome duplication. Under that mechanism, the probability of this particular genotype is $\left(\tfrac{1}{2}\right)^3 = \tfrac{1}{8}$.</li>
+<li><strong>Consider alternatives.</strong> A male carrying $A$, $b$, and $D$ could also have fathered the pup through stored sperm. Testing many more loci helps: consistent homozygosity and an absence of non-maternal alleles would strongly support parthenogenesis.</li>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

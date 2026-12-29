@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Applied Science | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="applied-science">Applied Science</h2>
+<p><strong>應用科學</strong>（applied science）是運用基礎科學的發現，以解決現實世界具體問題的科學。基礎科學問的是「自然界如何運作？」，應用科學問的則是「我們能用這些知識做到什麼？」。醫學、農業科學、工程學和環境科學都是常見例子。</p>
+<p>兩者的差別主要在<strong>研究目標</strong>，而不在方法：兩者都要提出假說、設計對照實驗、分析數據。兩者的關係也不是單行道。基礎研究提供原理，應用研究中遇到的難題又常常引出新的基礎問題。此外，一項基礎發現可能要經過很多年才找到用途，甚至研究之初根本沒人預料到它有何用處。</p>
+<h3 id="範例-從酵素研究到pcr">範例：從酵素研究到PCR</h3>
+<p>1960年代，科學家研究美國黃石公園熱泉中的細菌 <em>Thermus aquaticus</em>，目的是了解生物如何在高溫下生存。這屬於<strong>基礎科學</strong>。後續研究從這種細菌中分離出耐熱的DNA聚合酶（Taq聚合酶）。</p>
+<p>1980年代發展的聚合酶連鎖反應（PCR）需要反覆加熱以分開DNA雙股，一般聚合酶會因高溫變性，而Taq聚合酶能承受這種條件。把它用於PCR，使DNA擴增得以自動化，進而應用於疾病診斷和法醫鑑定，這就是<strong>應用科學</strong>。</p>
+<p>在理想條件下，每個循環使目標DNA的量加倍，因此 $n$ 個循環後約為 $N = N_0 \times 2^n$。若起始有10個分子，30個循環後約有 $10 \times 2^{30} \approx 1.1 \times 10^{10}$ 個。實際產量會因效率不足和試劑消耗而較低。</p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>問題：</strong> 某地農田因土壤鹽化而減產。下列研究中，哪些屬於基礎科學，哪些屬於應用科學？</p>
+<li>(甲) 探究植物細胞膜上的運輸蛋白如何運送鈉離子。</li>
+<li>(乙) 培育可在該地鹽化土壤中維持產量的水稻品種。</li>
+<li>(丙) 比較三種灌溉方式降低該農田土壤鹽分的效果。</li>
+<p><strong>解題步驟：</strong></p>
+<li><strong>找出直接目標：</strong> 是為了理解機制，還是解決特定問題？</li>
+<li><strong>逐項判斷：</strong> (甲)旨在理解機制，屬基礎科學；(乙)和(丙)針對明確的實際問題，屬應用科學。</li>
+<li><strong>找出連結：</strong> (甲)的成果可幫助(乙)挑選目標基因。</li>
+<li><strong>設計驗證：</strong> 以(丙)為例，應讓三種灌溉方式在土壤、作物和用水量相近的田區進行，設置重複組，並測量處理前後的土壤電導度（鹽分指標）與作物產量。</li>
+<p><strong>易錯提醒：</strong> 不能只因研究在實驗室進行，就判定它是基礎科學；也不能只因主題涉及植物或疾病，就判定它是應用科學。關鍵在於這項研究想回答什麼問題。</p>
+<pre class="mermaid">flowchart LR
+    A["基礎科學：理解自然原理"] -->|提供知識| B["應用科學：設計解決方案"]
+    B --> C["解決現實問題"]
+    B -->|引出新問題| A</pre>
+<p><em>圖：基礎科學與應用科學彼此促進，應用科學以解決現實問題為目標。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interphase | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="interphase">Interphase</h2>
+<p><strong>Interphase</strong> is the part of the cell cycle between one cell division and the next, when a cell grows, carries out its normal functions, and prepares to divide. A dividing human cell in culture with a 24-hour cycle spends about 23 hours in interphase. It has three phases:</p>
+<li><strong>G1 (first gap):</strong> The cell grows, makes proteins and organelles, and commits to dividing at the G1 checkpoint. Cells that stop dividing typically exit from G1 into a resting state called <strong>G0</strong>.</li>
+<li><strong>S (synthesis):</strong> The cell replicates its DNA. The centrosome is also duplicated in animal cells.</li>
+<li><strong>G2 (second gap):</strong> The cell continues to grow and prepares for mitosis. The G2 checkpoint blocks entry into mitosis if DNA is damaged or incompletely replicated.</li>
+<p>The key idea is that replication doubles the amount of DNA but <strong>not the number of chromosomes</strong>. Each chromosome goes from one chromatid to two identical <strong>sister chromatids</strong> joined at a centromere, and chromosomes are counted by centromeres.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A human body cell in G1 has 46 chromosomes and about 6.5 picograms (pg) of DNA. What does it contain in G2?</p>
+<li><strong>Chromosomes:</strong> still 46, because sister chromatids remain joined.</li>
+<li><strong>Chromatids:</strong> $46 \times 2 = 92$.</li>
+<li><strong>DNA mass:</strong> $6.5 \times 2 = 13$ pg.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>In a population of cells dividing out of step with one another, the fraction of cells seen in a phase approximates the fraction of the cycle spent there:</p>
+$$\text{phase duration} \approx \frac{\text{cells in phase}}{\text{total cells}} \times \text{cycle length}$$
+<p><strong>Problem:</strong> A culture has a 20-hour cell cycle. You measure the DNA content of 1,000 cells: 550 have the G1 amount, 250 have an intermediate amount, and 200 have double the G1 amount. Microscopy shows that 5% of all cells are in mitosis. How long is each phase?</p>
+<p><strong>Solution:</strong></p>
+<li><strong>G1:</strong> $(550/1000) \times 20 = 11$ h.</li>
+<li><strong>S:</strong> Intermediate DNA content means replication is underway, so $(250/1000) \times 20 = 5$ h.</li>
+<li><strong>M:</strong> $0.05 \times 20 = 1$ h.</li>
+<li><strong>G2:</strong> The 200 cells with doubled DNA include both G2 and mitotic cells. Since $0.05 \times 1000 = 50$ are in mitosis, 150 are in G2, giving $(150/1000) \times 20 = 3$ h.</li>
+<p><strong>Check:</strong> $11 + 5 + 3 + 1 = 20$ h. Interphase accounts for 19 of these hours.</p>
+<p><strong>Now predict:</strong> If a drug blocks DNA synthesis, cells cannot complete S phase. Cells in G2 or M can finish dividing, but they will then stall at the G1/S boundary. Cells already in S phase will arrest with intermediate DNA content. Researchers use this effect to synchronize cell cultures.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

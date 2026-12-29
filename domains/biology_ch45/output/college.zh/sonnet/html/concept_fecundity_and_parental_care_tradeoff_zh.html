@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fecundity And Parental Care Tradeoff | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fecundity-and-parental-care-tradeoff">Fecundity And Parental Care Tradeoff</h2>
+<p><strong>繁殖力与亲代抚育的权衡</strong>是指：亲代可用于繁殖的资源（能量、时间、营养）有限，后代数量越多，每个后代平均分到的投资通常就越少。一个极端是鳕鱼，产下数百万枚卵，几乎不抚育；另一个极端是大象，一胎通常只产一仔，抚育多年。自然选择青睐的并不是“生得最多”或“照顾得最好”，而是能让<strong>存活到繁殖年龄的后代数</strong>尽可能多的分配方式。</p>
+<p>若总投资为 $R$，每个后代获得的投资为 $c$，存活率为 $s(c)$，则后代数 $N = R/c$，预期存活后代数为：</p>
+$$W = N \times s(c) = \frac{R}{c}\,s(c)$$
+<h3 id="例题">例题</h3>
+<p>某种鱼的繁殖预算为 $R = 1000$ 个能量单位，有三种策略。哪种最有利？</p>
+<p>| 策略 | 单个投资 $c$ | 后代数 $N$ | 存活率 $s$ | 存活数 $W$ | |---|---|---|---|---| | 甲（不护幼） | 1 | 1000 | 0.002 | 2 | | 乙（适度护幼） | 10 | 100 | 0.05 | 5 | | 丙（高度护幼） | 100 | 10 | 0.35 | 3.5 |</p>
+<p><strong>解答：</strong> 乙最有利。甲的数量最多，丙的存活率最高，但两者的乘积都不如乙。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 若天敌减少，甲的存活率升至 0.008，乙和丙不变，选择方向如何变化？</p>
+<p>甲的 $W = 1000 \times 0.008 = 8$，超过乙的 5。如果这些策略差异可以遗传，种群将朝“多产、少抚育”的方向演化。可见，最优策略取决于环境，尤其取决于额外投资能使存活率提高多少。</p>
+<p><strong>问题2：</strong> 研究者人为调整鸟巢中的雏鸟数，测得每只雏鸟的存活率如下。最优窝雏数是多少？</p>
+<li>4只：0.90，故 $W=3.6$</li>
+<li>5只：0.80，故 $W=4.0$</li>
+<li>6只：0.60，故 $W=3.6$</li>
+<p>答案是5只。若亲鸟喂养大窝后自身越冬存活率下降，那么考虑一生的总繁殖成功率时，最优值可能更低。</p>
+<p><strong>分析提示：</strong> 在野外数据中，营养条件好的个体可能既产得多，又照顾得好，从而掩盖权衡关系。因此，仅凭相关性不足以下结论，操控窝卵数等实验更有说服力。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control Group | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="control-group">Control Group</h2>
+<p>A <strong>control group</strong> is the part of an experiment that contains every feature of the experimental group except the manipulation being tested. Its job is to show what would have happened without that manipulation. If both groups share the same conditions and differ in one factor, a difference in outcome (beyond chance variation) can be attributed to that factor.</p>
+<p>A <em>negative control</em> receives no active treatment and should show no effect. A <em>positive control</em> receives a treatment already known to work, confirming that the experiment can detect an effect at all. A control group also differs from <em>controlled variables</em>, which are the conditions held constant across all groups.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A student asks whether a nitrogen fertilizer increases the growth of bean plants. The experimental group is 20 seedlings, each given fertilizer dissolved in 50 mL of water daily.</p>
+<p>The control group is 20 seedlings of the same variety and age, in the same soil, pots, light, and temperature, each given <strong>50 mL of plain water</strong> daily. Giving the control no liquid would be a mistake, because the groups would then differ in both fertilizer <em>and</em> water.</p>
+<p>After three weeks, fertilized plants average 24 cm and control plants average 18 cm. The estimated effect of the fertilizer is $24 - 18 = 6$ cm, or $\frac{6}{18} \times 100\% \approx 33\%$ more height. The 24 cm figure alone would say nothing about the fertilizer, since the plants would have grown anyway.</p>
+<pre class="mermaid">flowchart TD
+    A["40 similar seedlings"] -->|random assignment| B["Experimental group: fertilizer + water"]
+    A -->|random assignment| C["Control group: water only"]
+    B --> D["Mean height: 24 cm"]
+    C --> E["Mean height: 18 cm"]
+    D --> F["Compare: 6 cm difference"]
+    E --> F</pre>
+<p><em>Both groups are treated identically except for the fertilizer.</em></p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Researchers test whether an antibiotic dissolved in ethanol stops bacterial growth. They place antibiotic-soaked paper disks on bacterial plates and observe clear zones around them. What controls are needed?</p>
+<p><strong>Solution:</strong></p>
+<li><strong>List everything the treatment includes:</strong> a paper disk, ethanol, and the antibiotic.</li>
+<li><strong>Isolate the tested factor:</strong> The negative control should be a paper disk soaked in the same volume of ethanol and dried the same way, without antibiotic. A clear zone around it would mean the disk or solvent contributes to the effect.</li>
+<li><strong>Check that detection works:</strong> Add a positive control, a disk with an antibiotic known to inhibit this bacterial strain. If it produces no zone, a negative result for the new drug cannot be trusted.</li>
+<p>When designing any control, ask: <em>"What else, besides my tested factor, could produce this result?"</em> Then make sure the control group experiences all of it.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

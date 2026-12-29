@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Helper T Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="helper-t-cell-辅助性t细胞">Helper T Cell(辅助性T细胞)</h2>
+<p><strong>定义</strong></p>
+<p>辅助性T细胞是一类表达 CD4 分子的 T 淋巴细胞($\text{CD4}^+$),在适应性免疫中起"指挥官"作用。它的 T 细胞受体(TCR)识别抗原呈递细胞(APC,如树突状细胞、巨噬细胞、B 细胞)表面由 <strong>MHC II 类分子</strong>呈递的抗原肽,CD4 同时与 MHC II 结合以稳定这一接触。</p>
+<p>完全活化通常需要三类信号:</p>
+<li>TCR 识别"抗原肽–MHC II"复合物;</li>
+<li>共刺激信号(T 细胞的 CD28 结合 APC 的 B7);</li>
+<li>细胞因子信号,决定分化方向。</li>
+<p>活化后的细胞增殖,并分化为不同亚群,例如:Th1 分泌 IFN-γ,增强巨噬细胞的杀菌能力;Th2 分泌 IL-4 等,参与抗蠕虫和过敏反应;Th17 招募中性粒细胞;Tfh 帮助 B 细胞产生高亲和力抗体。</p>
+<pre class="mermaid">flowchart LR
+    A["抗原呈递细胞"] -->|"MHC II 呈递抗原肽及共刺激"| T["初始 CD4 阳性 T 细胞"]
+    T --> H["活化并增殖的辅助性T细胞"]
+    H -->|"CD40L 与细胞因子"| B["B 细胞产生抗体"]
+    H -->|"IFN-γ"| M["巨噬细胞增强杀菌"]
+    H -->|"IL-2 等"| C["支持细胞毒性T细胞"]</pre>
+<p><em>图示:辅助性T细胞活化后协调多种免疫效应。</em></p>
+<p><strong>实例分析</strong></p>
+<p>接种破伤风类毒素疫苗后,树突状细胞摄取类毒素,将其降解为肽段,经 MHC II 呈递给淋巴结中特异性匹配的辅助性T细胞。与此同时,识别同一类毒素的 B 细胞也内吞抗原,并把肽段呈递在自身 MHC II 上。活化的辅助性T细胞识别后,通过 CD40L–CD40 结合和细胞因子向该 B 细胞"发放许可",使其增殖、发生抗体类别转换,并形成浆细胞和记忆 B 细胞。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题:</strong> 某患者 B 细胞数量正常,但 $\text{CD4}^+$ T 细胞极度减少。接种一种蛋白质疫苗后,抗体反应会怎样?为什么?</p>
+<p><strong>分析步骤:</strong></p>
+<li><strong>判断抗原类型:</strong> 蛋白质通常是"T 细胞依赖性抗原"。</li>
+<li><strong>找出缺失环节:</strong> B 细胞虽能结合抗原,却得不到 CD40L 和细胞因子的帮助。</li>
+<li><strong>推断结果:</strong> 抗体量少,类别转换和亲和力成熟严重受损,记忆反应很弱。</li>
+<p><strong>结论:</strong> B 细胞数量正常不代表体液免疫功能正常。这正是 HIV 感染(主要破坏 $\text{CD4}^+$ T 细胞)导致广泛免疫缺陷的重要原因。</p>
+<p><strong>迁移练习:</strong> 若患者的 CD4 细胞正常,但缺乏功能性 CD40L,结果如何?提示:典型表现为 IgM 正常或升高,而 IgG、IgA、IgE 明显降低(高 IgM 综合征)。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

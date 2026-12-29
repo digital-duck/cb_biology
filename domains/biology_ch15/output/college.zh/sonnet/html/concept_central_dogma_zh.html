@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Central Dogma | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="central-dogma">Central Dogma</h2>
+<p><strong>中心法则</strong>（central dogma）指出遗传信息的流动方向：基因（DNA）决定 mRNA 的序列，mRNA 的序列再决定蛋白质中氨基酸的序列，即 DNA → RNA → 蛋白质。</p>
+<li><strong>转录</strong>：RNA 聚合酶以 DNA 的一条链（模板链）为模板，按碱基配对合成 RNA：A→U，T→A，G→C，C→G。合成方向为 $5' \to 3'$。</li>
+<li><strong>翻译</strong>：核糖体从起始密码子 AUG 开始，每次读取三个核苷酸（一个密码子），由 tRNA 带来相应的氨基酸，直到遇到终止密码子（UAA、UAG、UGA）。</li>
+<p>Francis Crick 提出的中心法则强调：序列信息一旦进入蛋白质，就不能再传回核酸。逆转录（RNA → DNA，见于逆转录病毒）并不违反这一点。另外，真核生物的前体 mRNA 通常要经过剪接去除内含子，才能用于翻译。</p>
+<pre class="mermaid">flowchart LR
+    A[DNA] -->|转录| B[mRNA]
+    B -->|翻译| C[蛋白质]
+    B -->|逆转录| A</pre>
+<p><em>图：遗传信息的主要流向，以及逆转录这一特殊途径。</em></p>
+<h3 id="例题">例题</h3>
+<p>已知某基因的模板链为 $3'\text{-TACGGATTCACT-}5'$，求 mRNA 和肽链序列。</p>
+<li><strong>转录</strong>：逐一配对，得 $5'\text{-AUGCCUAAGUGA-}3'$。</li>
+<li><strong>划分密码子</strong>：AUG｜CCU｜AAG｜UGA。</li>
+<li><strong>翻译</strong>：甲硫氨酸 – 脯氨酸 – 赖氨酸 – 终止。</li>
+<p>产物是一个三肽：Met–Pro–Lys。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：若上述模板链从 $3'$ 端数起的第 7 个碱基 T 突变为 C，会有什么后果？若改为在第 3 个碱基后插入一个 A 呢？</p>
+<p><strong>分析思路</strong>：先写出突变后的 mRNA，再按密码子重新划分。</p>
+<li><strong>替换</strong>：第三个密码子由 AAG 变为 GAG，赖氨酸变为谷氨酸。这是<strong>错义突变</strong>，只改变一个氨基酸，但带电性质由正变负，可能影响蛋白质折叠或功能。</li>
+<li><strong>插入</strong>：模板链变为 $3'\text{-TACAGGATTCACT-}5'$，mRNA 为 AUG｜UCC｜UAA｜GUG｜A。第二个氨基酸变为丝氨酸，随后立即出现终止密码子，只生成二肽。这是<strong>移码突变</strong>。</li>
+<p><strong>解题要点</strong>：首先确认给出的是模板链还是编码链（编码链只需把 T 换成 U），并标清 $5'$ 和 $3'$ 方向；判断突变影响时，应检查阅读框是否改变，而不只是数改变了几个碱基。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

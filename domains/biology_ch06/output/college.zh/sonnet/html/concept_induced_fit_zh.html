@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Induced Fit | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="诱导契合-induced-fit">诱导契合（Induced Fit）</h2>
+<p><strong>定义</strong>：诱导契合模型认为，酶的活性部位在结合底物之前，并不与底物完全互补。底物结合时，酶的构象发生改变，底物本身也常被扭曲，使二者贴合得更紧密。这一过程把催化基团摆到正确位置，并促使底物趋向过渡态。</p>
+<p>它与“锁钥模型”的关键区别在于：锁钥模型把酶看作形状固定的“锁”，诱导契合则强调酶是柔性的。构象改变需要能量，这部分能量来自酶与底物之间形成的多个弱相互作用（氢键、离子键、疏水作用等）。</p>
+<p><strong>实例：己糖激酶</strong></p>
+<p>己糖激酶催化糖酵解的第一步：</p>
+$$\text{葡萄糖} + \text{ATP} \rightarrow \text{葡萄糖-6-磷酸} + \text{ADP}$$
+<p>这里有一个难题：水分子也带羟基，而且比葡萄糖小，完全能进入活性部位。为什么酶不会把 ATP 的磷酸基团大量转给水，白白浪费 ATP？</p>
+<p>答案是：葡萄糖结合后，酶的两个结构域像钳子一样合拢。这一闭合使催化基团与 ATP 正确对位，同时把大部分水排出活性部位。单独的水分子无法引发这种闭合，因此 ATP 水解的速率比葡萄糖磷酸化低数个数量级。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：木糖的结构与葡萄糖相似，但缺少第6位的 $\text{CH}_2\text{OH}$ 基团，因此不能在该位置被磷酸化。实验发现，加入木糖后，己糖激酶水解 ATP 的速率明显提高。请解释原因。</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>找出木糖保留了什么</strong>：它保留了糖环和多个羟基，仍能结合活性部位并引发结构域闭合。</li>
+<li><strong>找出木糖缺少了什么</strong>：原本 $\text{CH}_2\text{OH}$ 占据的位置出现空隙，一个水分子可以填入。</li>
+<li><strong>推断结果</strong>：酶已处于催化活性构象，于是把磷酸基团转给这个水分子，即水解 ATP。</li>
+<p><strong>结论</strong>：“能结合”“能激活酶”和“能作为底物生成产物”是三件不同的事。木糖能诱导活性构象，自身却不能在第6位接受磷酸基团。锁钥模型难以解释这一现象。</p>
+<p><strong>举一反三</strong>：若某突变使己糖激酶仍能结合葡萄糖，却无法完成结构域闭合，可以预测催化速率（$k_{\text{cat}}$）会大幅下降。因此分析突变时，不能只问“底物还能否结合”，还要问“酶能否完成必要的构象变化”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

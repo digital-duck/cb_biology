@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bird Evolution | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bird-evolution">Bird Evolution</h2>
+<p><strong>鸟类演化</strong>指现代鸟类起源于手盗龙类（Maniraptora）兽脚亚目恐龙的过程。手盗龙类还包括驰龙类（如伶盗龙）和伤齿龙类。按照系统发育分类，鸟类就是恐龙的一个现存分支。</p>
+<p>支持这一结论的关键是<strong>共有衍征</strong>，即某一类群与其共同祖先特有、可用于判断亲缘关系的新性状。例如半月形腕骨、叉骨、中空的骨骼和羽毛。<strong>过渡化石</strong>则同时保留祖先性状与衍生性状。最著名的是始祖鸟（<em>Archaeopteryx</em>），发现于德国约1.5亿年前的晚侏罗世地层。</p>
+<p>需要注意两点：过渡化石不一定是现代鸟类的直接祖先，它可能只是靠近主干的旁支；羽毛的出现早于飞行，最初可能用于保温或展示，后来才被用于飞行，这称为<strong>扩展适应</strong>（exaptation）。</p>
+<pre class="mermaid">graph TD
+    A["兽脚亚目恐龙"] --> B["手盗龙类"]
+    B --> C["窃蛋龙类"]
+    B --> D["近鸟类"]
+    D --> E["驰龙类与伤齿龙类"]
+    D --> F["鸟翼类"]
+    F --> G["始祖鸟"]
+    F --> H["现代鸟类"]</pre>
+<p><em>简化的系统发育树：始祖鸟是靠近鸟类主干基部的一个分支，并非现代鸟类的直系祖先。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 始祖鸟具有飞羽、叉骨、牙齿、带爪的三指和长骨质尾。哪些是祖先性状？哪些能说明它与鸟类的联系？</p>
+<p><strong>解答：</strong></p>
+<li>与现代鸟类比较：牙齿、分离且带爪的手指、长骨质尾在现代成年鸟类中基本消失，属于从恐龙祖先保留的性状。</li>
+<li>飞羽和叉骨见于现代鸟类，但某些非鸟类兽脚类也具有，因此它们并非鸟类独有。</li>
+<li>结论：这种“镶嵌”组合正说明恐龙与鸟类之间是连续过渡，而不是突然跳跃。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某化石X有羽毛、长骨质尾和牙齿；化石Y有羽毛、无牙的喙，尾椎末端愈合为尾综骨。能否断定X的年代一定比Y早，且X是Y的祖先？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>先判断性状状态：</strong> Y的无牙喙和尾综骨是衍生状态，X的牙齿和长尾是祖先状态。</li>
+<li><strong>再区分分支顺序与地质年代：</strong> 就这些性状而言，X所在支系可能分出得较早，但该支系可以长期存续，所以X的化石未必更古老。</li>
+<li><strong>最后检验祖先关系：</strong> 性状比较只能推断亲缘远近，不能证明直接祖先关系。还需更多性状做系统发育分析，并结合地层测年。</li>
+<li><strong>留意趋同演化：</strong> 无牙喙在兽脚类中独立出现过多次，单凭这一性状归类并不可靠。</li>
+<p>因此答案是<strong>不能断定</strong>。解此类问题时，应始终把“性状的原始与衍生”“化石的年代”和“祖先后代关系”当作三个独立问题来回答。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

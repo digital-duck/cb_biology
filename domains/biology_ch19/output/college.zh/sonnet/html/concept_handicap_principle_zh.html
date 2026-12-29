@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Handicap Principle | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="handicap-principle">Handicap Principle</h2>
+<p><strong>累赘原理</strong>（又称"不利条件原理"）由以色列生物学家阿莫茨·扎哈维（Amotz Zahavi）于1975年提出：某些夸张的装饰性状之所以能成为择偶时的<strong>诚实信号</strong>，正是因为它们代价高昂。孔雀的长尾耗费能量，也可能增加被捕食的风险，只有状况良好的个体才负担得起，雌性因此可据此判断雄性质量。</p>
+<p>这里的关键不只是"信号很贵"，而是<strong>代价因质量而异</strong>：同样增加一点装饰，低质量个体付出的代价必须高于高质量个体（或获益更少），否则弱者也能模仿，信号就会失去意义。</p>
+<h3 id="例题">例题</h3>
+<p>设雄鸟尾长增量为 $t$（任意单位），吸引配偶的收益为 $B=10t$。高质量雄鸟的代价为 $C_H=t^2$，低质量雄鸟为 $C_L=2t^2$。两类雄鸟的最优尾长各是多少？低质量者值得模仿高质量者吗？</p>
+<p><strong>解：</strong> 净收益为 $B-C$。</p>
+<li>高质量：$10t-t^2$，在 $t=5$ 时最大，净收益为 $25$。</li>
+<li>低质量：$10t-2t^2$，在 $t=2.5$ 时最大，净收益为 $12.5$。</li>
+<li>低质量者若强行长到 $t=5$：$50-50=0$，远低于 $12.5$。</li>
+<p>因此模仿并不划算，尾长能够可靠地反映质量。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某种鸟的雄性尾羽越长，越受雌性青睐。如何检验长尾是否符合累赘原理？</p>
+<p><strong>思路：</strong> 分别检验三个预测。</p>
+<li><strong>雌性是否偏好该性状？</strong> 随机将雄鸟分组，人为剪短或接长尾羽，比较配对成功率。</li>
+<li><strong>该性状是否有代价？</strong> 追踪接长组的捕食效率、存活率和下次换羽情况。</li>
+<li><strong>代价是否因质量而异？</strong> 比较不同体况的雄鸟接长尾羽后受损的程度。若体况差者受损明显更重，则支持该原理。</li>
+<p>安德斯·默勒（Anders Møller）对家燕的实验发现，尾羽被接长的雄鸟更快获得配偶，但捕食表现变差，下次换羽长出的尾羽也较短。这支持前两个预测；要确认第三个，还需比较不同质量个体所受的影响。</p>
+<p><strong>易错提醒：</strong> 仅凭"雌性喜欢"或"性状很浪费"，不能证明累赘原理成立。例如费希尔失控选择（Fisherian runaway）也能产生夸张性状：雌性偏好与雄性性状协同演化，而该性状未必指示个体的生存质量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

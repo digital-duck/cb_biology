@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Packaging | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-packaging">Dna Packaging</h2>
+<p><strong>DNA 包装</strong>是指细胞把很长的 DNA 分子逐级压缩进狭小空间，同时仍能复制和转录的组织方式。它主要依靠两种机制：</p>
+<li><strong>超螺旋</strong>：双螺旋自身再次扭转。细菌和真核细胞的 DNA 通常处于负超螺旋（略微欠旋）状态，这既有利于压缩，也有利于解链。拓扑异构酶负责调节超螺旋程度。</li>
+<li><strong>缠绕组蛋白</strong>：在真核细胞中，约 147 bp 的 DNA 在组蛋白八聚体（H2A、H2B、H3、H4 各两个）上缠绕约 1.65 圈，形成<strong>核小体</strong>。核小体之间由连接 DNA 相连，组蛋白 H1 结合在 DNA 进出核小体处。</li>
+<p>核小体串进一步折叠成<strong>染色质</strong>，在有丝分裂中期压缩成可见的染色体。教科书常描绘“30 nm 纤维”这一层级，但它在活细胞中是否普遍存在仍有争议。</p>
+<h3 id="例题">例题</h3>
+<p>人类二倍体细胞约含 $6.4\times10^9$ bp，相邻碱基对间距为 0.34 nm。设平均每 200 bp 形成一个核小体，求 DNA 总长度和核小体数目。</p>
+<p><strong>解：</strong></p>
+$$L = 6.4\times10^9 \times 0.34\ \text{nm} \approx 2.2\ \text{m}$$
+$$N = \frac{6.4\times10^9}{200} = 3.2\times10^7$$
+<p>约 2 米长的 DNA 要装进直径约 6 μm 的细胞核。每个核小体需要 8 个核心组蛋白，因此共需约 $2.6\times10^8$ 个。这说明为什么细胞在 S 期复制 DNA 时，必须同步大量合成组蛋白。</p>
+<h3 id="解题应用-从实验结果推断结构">解题应用：从实验结果推断结构</h3>
+<p><strong>问题：</strong> 用微球菌核酸酶（MNase）处理染色质，该酶优先切割没有蛋白质保护的 DNA。去除蛋白质后进行电泳。轻度消化得到约 200、400、600 bp 的条带；充分消化后主要剩下约 147 bp 的片段。如何解释？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找规律</strong>：条带呈 200 bp 的整数倍，说明可切位点有规律地重复出现。</li>
+<li><strong>解释梯状条带</strong>：轻度消化时只有部分连接 DNA 被切断，因此会得到含一个、两个或三个核小体的片段。</li>
+<li><strong>解释 147 bp</strong>：充分消化后连接 DNA 被降解，只留下受组蛋白八聚体保护的核心 DNA。</li>
+<li><strong>计算连接区长度</strong>：平均约为 $200-147=53$ bp。</li>
+<p><strong>迁移思考：</strong> 如果某基因的启动子区域比其他区域更容易被 MNase 切割，说明那里核小体较少或结构较松散，转录因子更容易结合。组蛋白乙酰化会中和赖氨酸的正电荷，削弱染色质的紧密堆积，因此通常与基因活化相关。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biogeography | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biogeography">Biogeography</h2>
+<p><strong>生物地理学</strong>（biogeography）研究生物在地球上的地理分布，以及造成这种分布的原因。它关注的问题是：某个物种为什么生活在这里，而不在那里？主要的非生物因素包括温度、降水、光照、土壤、海拔和纬度；地质历史（如板块漂移）和扩散障碍（海洋、山脉）同样重要。生物因素（竞争、捕食）也起作用，但在大尺度上，气候往往决定了主要生物群系的格局。</p>
+<p>分析分布问题时，可以区分两个层面：</p>
+<li><strong>生态学原因</strong>：当前环境是否在该物种的耐受范围内？</li>
+<li><strong>历史原因</strong>：该物种或其祖先是否有机会到达这里？</li>
+<h3 id="示例-山地的垂直分带">示例：山地的垂直分带</h3>
+<p>某山脉山脚（海拔 500 m）年均温为 $18\,^\circ\text{C}$，气温直减率约为每升高 1000 m 下降 $6\,^\circ\text{C}$。某种树只能在年均温 $6$–$12\,^\circ\text{C}$ 的地方生长（假设水分充足）。它应分布在什么海拔？</p>
+<p><strong>解：</strong> 海拔 $h$（单位：m）处的温度为</p>
+$$T(h) = 18 - 6\times\frac{h-500}{1000}$$
+<p>令 $T=12$，得 $h=1500$ m；令 $T=6$，得 $h=2500$ m。因此预测分布带为 <strong>1500–2500 m</strong>。</p>
+<p>实际观测可能有偏差：阳坡更暖更干，分布带常会上移；土壤贫瘠或竞争者的存在也可能使实际范围变窄。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境：</strong> 甲、乙两座岛屿气候几乎相同。甲岛靠近大陆，乙岛远离大陆，两岛面积相等。乙岛的鸟类种数明显较少，但有多个别处没有的特有种。如何解释？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>排除非生物差异：</strong> 气候相同、面积相等，所以温度、降水和面积不太可能是主因。</li>
+<li><strong>考虑扩散：</strong> 乙岛距大陆远，能成功抵达的个体少，迁入率低，因此物种数较少（岛屿生物地理学理论的核心预测）。</li>
+<li><strong>考虑演化：</strong> 隔离使基因交流减少，定居种群在自然选择和遗传漂变下独立分化，形成特有种。</li>
+<p><strong>可检验的预测：</strong> 若解释正确，乙岛特有种与大陆种群之间应有明显的遗传差异；在其他气候相似的岛群中，物种数也应随隔离距离增加而下降。</p>
+<p><strong>练习：</strong> 若气候变暖使示例中的山地各处升温 $3\,^\circ\text{C}$，该树种的适宜带会移到哪里？若山顶海拔为 2800 m，适宜面积会如何变化？（提示：适宜带上移 500 m，变为 2000–3000 m，但 2800 m 以上没有土地；同时山体越高处面积通常越小。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

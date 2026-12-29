@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Species Diversity | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="species-diversity">Species Diversity</h2>
+<p><strong>物种多样性</strong>（species diversity）描述一个群落的生物组成复杂程度，它包含两个要素：</p>
+<li><strong>物种丰富度</strong>（species richness, $S$）：群落中有多少个物种。</li>
+<li><strong>相对多度</strong>（relative abundance, $p_i$）：第 $i$ 个物种的个体数占总个体数的比例。各物种的比例越接近，<strong>均匀度</strong>（evenness）越高。</li>
+<p>生态学常用两个指数把这两个要素合成一个数值：</p>
+$$H' = -\sum_{i=1}^{S} p_i \ln p_i \qquad \text{（Shannon 指数）}$$
+$$1-D = 1-\sum_{i=1}^{S} p_i^2 \qquad \text{（Simpson 多样性指数）}$$
+<p>两者都是数值越大，多样性越高。$1-D$ 可以理解为：随机抽取两个个体（有放回），它们属于不同物种的概率。注意，有些教材用 $D$ 或 $1/D$ 表示 Simpson 指数，解题时要先确认定义。</p>
+<h3 id="例题">例题</h3>
+<p>两片林地各调查了 100 棵树，都有 4 个树种：</p>
+<p>| 群落 | 各树种个体数 | $H'$ | $1-D$ | |---|---|---|---| | 甲 | 25, 25, 25, 25 | 1.39 | 0.75 | | 乙 | 85, 5, 5, 5 | 0.59 | 0.27 |</p>
+<p>以乙群落为例：</p>
+$$H' = -[0.85\ln 0.85 + 3(0.05\ln 0.05)] \approx 0.59$$
+$$1-D = 1-[0.85^2 + 3(0.05^2)] = 0.27$$
+<p>两地丰富度相同，但乙群落由单一树种主导，因此多样性明显较低。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 丙群落有 6 个树种，个体数为 90, 2, 2, 2, 2, 2。它的多样性是否高于只有 4 个树种的甲群落？</p>
+<p><strong>第一步：</strong> 求比例，$p_1=0.90$，其余五种各为 $0.02$。</p>
+<p><strong>第二步：</strong> 代入公式。</p>
+$$H' = -[0.90\ln 0.90 + 5(0.02\ln 0.02)] \approx 0.49$$
+$$1-D = 1-[0.90^2 + 5(0.02^2)] \approx 0.19$$
+<p><strong>第三步：</strong> 比较并解释。丙的丰富度更高（6 > 4），但两个多样性指数都远低于甲。可见<strong>不能只凭物种数判断多样性</strong>。</p>
+<p><strong>进一步思考：</strong> 若某种病害专门侵染丙群落的优势树种，可能使多达 90% 的树木受到威胁；在甲群落中，只针对一个树种的病害最多直接影响 25%。因此在制定保护方案时，除了记录“有哪些物种”，还应监测各物种的比例变化。均匀度可用 $J = H'/\ln S$ 量化（最大值为 1）：甲为 1.00，丙仅约 0.27。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

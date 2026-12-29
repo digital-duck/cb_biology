@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Types And Function | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-types-and-function">Rna Types And Function</h2>
+<p><strong>RNA（核糖核酸）</strong>是由核糖核苷酸连成的核酸，通常为单链。它含核糖，碱基为 A、U、G、C。单链可以自身折叠配对，形成特定的立体结构。与蛋白质合成相关的主要类型有四种：</p>
+<p>| 类型 | 功能 | 判断线索 | |---|---|---| | mRNA（信使 RNA） | 把 DNA 的遗传信息带到核糖体 | 含密码子 | | tRNA（转运 RNA） | 运载特定氨基酸，并识别密码子 | 含反密码子 | | rRNA（核糖体 RNA） | 构成核糖体，催化肽键形成 | 是一种核酶 | | miRNA（微小 RNA） | 与蛋白质组成复合体，结合目标 mRNA，抑制翻译或促使其降解 | 长约 22 个核苷酸，不编码蛋白质 |</p>
+<h3 id="例题">例题</h3>
+<p>DNA 模板链为 3′-TAC GGC AAA ACT-5′，求所编码的肽链。</p>
+<li><strong>转录</strong>：按 A–U、T–A、G–C、C–G 配对，得到 mRNA：5′-AUG CCG UUU UGA-3′。</li>
+<li><strong>读密码子</strong>：AUG 为甲硫氨酸（起始），CCG 为脯氨酸，UUU 为苯丙氨酸，UGA 为终止密码子。</li>
+<li><strong>匹配 tRNA</strong>：识别 CCG 的反密码子是 3′-GGC-5′。</li>
+<li><strong>合成</strong>：rRNA 催化肽键形成，产物为“甲硫氨酸–脯氨酸–苯丙氨酸”。</li>
+<p>注意：终止密码子不编码氨基酸（此处由释放因子识别），所以 4 个密码子只得到 3 个氨基酸。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某细胞经处理后，基因 X 的 mRNA 含量基本不变，但蛋白质 X 明显减少。已知处理使一种小 RNA 增多。最可能的机制是什么？如何验证？</p>
+<p><strong>分析</strong>：</p>
+<li>mRNA 含量不变，说明转录和 mRNA 降解不太可能发生了大幅改变。</li>
+<li>蛋白质减少，原因可能是翻译减弱，也可能是蛋白质降解加快。</li>
+<li>结合“小 RNA 增多”，合理的假说是 miRNA 抑制了基因 X 的翻译。</li>
+<p><strong>验证</strong>：加入该 miRNA 的抑制物，观察蛋白质 X 是否回升；再突变 mRNA 上的预测结合位点（常位于 3′ 非翻译区）。如果突变后该 miRNA 不再降低蛋白质产量，就支持它直接作用于这个 mRNA。</p>
+<p><strong>解题要点</strong>：先确定变化发生在哪一层（DNA → RNA → 蛋白质），再根据各类 RNA 的功能缩小范围。</p>
+<p><strong>自测</strong>：若某突变使一种 tRNA 的反密码子改变，但它携带的氨基酸不变，会有什么后果？（提示：它会识别另一种密码子，从而可能在多种蛋白质的相应位置掺入错误的氨基酸。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

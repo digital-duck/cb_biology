@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golgi Apparatus | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="golgi-apparatus">Golgi Apparatus</h2>
+<p><strong>高尔基体</strong>（Golgi apparatus）是由一系列扁平膜囊（cisternae，潴泡）堆叠而成的细胞器，负责对来自内质网（ER）的蛋白质和脂质进行<strong>分选、标记、包装和运输</strong>。它有明确的极性：</p>
+<li><strong>顺面（cis）</strong>：朝向内质网，是接收端。</li>
+<li><strong>中间膜囊（medial）</strong>：主要的加工区，例如修剪和添加糖链。</li>
+<li><strong>反面（trans）及反面高尔基网</strong>：是发货端，将产物分送到溶酶体、细胞膜或分泌囊泡。</li>
+<p>关键在于"标记决定去向"。例如，溶酶体水解酶的糖链在高尔基体中被加上<strong>甘露糖-6-磷酸（M6P）</strong>，反面高尔基网的 M6P 受体识别它，再将酶装入开往溶酶体方向的囊泡。</p>
+<pre class="mermaid">flowchart LR
+    ER["内质网"] --> CIS["顺面膜囊"]
+    CIS --> MED["中间膜囊"]
+    MED --> TRANS["反面高尔基网"]
+    TRANS --> LYS["溶酶体"]
+    TRANS --> SEC["分泌囊泡"]
+    TRANS --> PM["细胞膜"]
+    SEC --> PM</pre>
+<p><em>图示：货物从内质网进入高尔基体，经加工后在反面高尔基网分选，送往不同目的地。</em></p>
+<h3 id="示例-追踪一种分泌蛋白">示例：追踪一种分泌蛋白</h3>
+<p>胰腺 β 细胞分泌胰岛素的路径如下：</p>
+<li>核糖体在粗面内质网上合成前胰岛素原，信号肽被切除后形成胰岛素原。</li>
+<li>胰岛素原在内质网中折叠，经运输囊泡到达高尔基体顺面。</li>
+<li>它穿过各层膜囊，在反面高尔基网被装入分泌囊泡。</li>
+<li>在逐渐成熟的囊泡中，胰岛素原被切割为胰岛素和 C 肽。</li>
+<li>血糖升高时，囊泡与细胞膜融合，以胞吐方式释放内容物。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某患者的细胞缺少给水解酶添加 M6P 标记的酶。请预测：这些水解酶会到哪里？细胞会出现什么现象？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>确定缺陷环节：</strong> 酶的合成和进入内质网都正常，出错的是高尔基体中的"贴标签"步骤。</li>
+<li><strong>推断默认路径：</strong> 没有 M6P，受体无法识别水解酶，它们便随一般分泌途径被排出细胞。</li>
+<li><strong>推断后果：</strong> 溶酶体缺少水解酶，无法降解底物，未消化物质在其中堆积；同时血液中这些酶的水平升高。</li>
+<p><strong>结论：</strong> 这正是 <strong>I 细胞病</strong>（黏脂贮积症 II 型）的机制。</p>
+<p><strong>解题策略：</strong> 遇到蛋白质运输问题时，依次追问：蛋白在哪里合成？经过哪些区室？带有什么分选信号？信号丢失后走哪条默认路线？</p>
+<p><strong>自测：</strong> 若用药物阻断内质网到高尔基体的囊泡运输，新合成的胰岛素原会积聚在何处？（答案：内质网。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

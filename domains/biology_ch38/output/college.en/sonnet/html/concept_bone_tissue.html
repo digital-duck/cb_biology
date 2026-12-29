@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bone Tissue | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bone-tissue">Bone Tissue</h2>
+<p><strong>Definition.</strong> Bone (osseous) tissue is a connective tissue in which specialized cells are embedded in a mineralized extracellular matrix. By dry mass, the matrix is roughly two-thirds mineral, mainly hydroxyapatite, $\mathrm{Ca_{10}(PO_4)_6(OH)_2}$, and one-third organic material, mostly type I collagen. Mineral resists compression, while collagen resists tension and adds toughness.</p>
+<p>Four cell types maintain it:</p>
+<li><strong>Osteogenic cells:</strong> stem cells that produce osteoblasts</li>
+<li><strong>Osteoblasts:</strong> build new, unmineralized matrix (osteoid)</li>
+<li><strong>Osteocytes:</strong> former osteoblasts trapped in cavities (lacunae) that sense mechanical strain</li>
+<li><strong>Osteoclasts:</strong> large, multinucleated cells, derived from the monocyte lineage, that resorb bone</li>
+<p><strong>Compact bone</strong> consists largely of cylindrical osteons, concentric layers around a central canal carrying blood vessels. <strong>Spongy bone</strong> is a lattice of struts (trabeculae) that saves weight and often houses marrow.</p>
+<pre class="mermaid">flowchart LR
+    A[Osteogenic cell] --> B[Osteoblast]
+    B --> C[Osteocyte]
+    B --> D[Osteoid]
+    D --> E[Mineralized matrix]
+    F[Monocyte lineage] --> G[Osteoclast]
+    G -->|resorbs| E
+    E -->|releases| H[Calcium and phosphate]
+    C -.->|signals| B
+    C -.->|signals| G</pre>
+<p><em>Bone remodeling: osteoblasts build matrix, osteoclasts remove it, and osteocytes help coordinate both.</em></p>
+<p><strong>Worked example.</strong> A dry bone sample has a mass of 12.0 g and is 65% hydroxyapatite (molar mass about 1004 g/mol). How much calcium does it store?</p>
+<li>Mineral mass: $0.65 \times 12.0 = 7.80\ \text{g}$</li>
+<li>Moles of hydroxyapatite: $7.80 / 1004 = 7.77 \times 10^{-3}\ \text{mol}$</li>
+<li>Moles of calcium: $10 \times 7.77 \times 10^{-3} = 7.77 \times 10^{-2}\ \text{mol}$</li>
+<li>Mass of calcium: $7.77 \times 10^{-2} \times 40.08 = 3.11\ \text{g}$</li>
+<p>Calcium is therefore about 26% of the sample's dry mass, which shows why the skeleton is the body's main calcium reservoir.</p>
+<p><strong>Problem-solving application.</strong> A patient has a tumor that secretes excess parathyroid hormone (PTH). Predict the effects on blood calcium and bone.</p>
+<p><em>Reasoning:</em> PTH raises blood calcium. In bone, it acts on osteoblast-lineage cells, which increase their RANKL signaling, promoting osteoclast formation and activity. Sustained excess therefore tips remodeling toward resorption. Expect high blood calcium, falling bone density, and greater fracture risk. PTH also increases calcium reabsorption in the kidneys and, through vitamin D activation, absorption in the intestine.</p>
+<p><strong>Try it:</strong> Why might an astronaut lose bone density despite eating enough calcium? <em>Hint:</em> consider what osteocytes sense, and what happens to the balance between building and resorption when mechanical loading falls.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

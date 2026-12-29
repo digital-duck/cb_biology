@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allele | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="allele">Allele</h2>
+<p><strong>Definition.</strong> An allele is one of the variant forms of a gene. A <em>gene</em> occupies a particular position (<em>locus</em>) on a chromosome and influences a <em>character</em>, such as flower color. Its alleles differ in DNA sequence and can produce different <em>traits</em>, such as purple or white flowers. A diploid organism inherits two alleles for each autosomal gene, one from each parent. Matching alleles make it <strong>homozygous</strong>; different alleles make it <strong>heterozygous</strong>. A <strong>dominant</strong> allele shows its effect in a heterozygote, while a <strong>recessive</strong> allele is masked there. Dominance does not mean an allele is more common or beneficial.</p>
+<p><strong>Worked example.</strong> In pea plants, let $P$ (purple) be dominant to $p$ (white). Cross two heterozygotes, $Pp \times Pp$. Each parent passes $P$ or $p$ to a gamete with probability $\tfrac{1}{2}$.</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The expected <em>genotype</em> ratio is $1\,PP : 2\,Pp : 1\,pp$. The expected <em>phenotype</em> ratio is 3 purple : 1 white. These are probabilities, so a small set of offspring may deviate from them.</p>
+<pre class="mermaid">flowchart TD
+    A["Parent: Pp"] --> C["Gametes: 1/2 P, 1/2 p"]
+    B["Parent: Pp"] --> D["Gametes: 1/2 P, 1/2 p"]
+    C --> E["Random fertilization"]
+    D --> E
+    E --> F["1/4 PP: purple"]
+    E --> G["1/2 Pp: purple"]
+    E --> H["1/4 pp: white"]</pre>
+<p><em>Alleles separate into gametes and recombine at fertilization.</em></p>
+<p><strong>Problem-solving application.</strong> A purple-flowered plant could be $PP$ or $Pp$. How can you find out which?</p>
+<li><strong>Choose a test cross.</strong> Mate it with a white plant ($pp$), which can contribute only $p$. Each offspring's color therefore reveals the allele received from the purple parent.</li>
+<li><strong>Predict each case.</strong> $PP \times pp$ gives all $Pp$ (purple). $Pp \times pp$ gives an expected 1 purple : 1 white.</li>
+<li><strong>Interpret the data.</strong> Even one white offspring ($pp$) shows that the purple parent carries $p$, so it is $Pp$.</li>
+<li><strong>Judge the uncertainty.</strong> If all offspring are purple, $PP$ is supported but not proven. A $Pp$ parent would produce 8 purple offspring in a row with probability $(\tfrac{1}{2})^8 = \tfrac{1}{256}$.</li>
+<p>Not every gene follows this simple pattern. In <em>incomplete dominance</em>, heterozygotes are intermediate; in <em>codominance</em>, both alleles are expressed, as in human AB blood type. A population can also have more than two alleles for a gene ($I^A$, $I^B$, and $i$), although each diploid individual carries at most two.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

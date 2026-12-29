@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Immunity | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="adaptive-immunity">Adaptive Immunity</h2>
+<p><strong>适应性免疫</strong>（adaptive immunity，又称获得性免疫）是机体接触抗原后产生的、针对该抗原的特异性防御，并能留下免疫记忆。抗原是能被淋巴细胞受体识别的分子或其片段。先天性免疫在数分钟至数小时内即可启动，识别的是多类病原体共有的特征；适应性免疫首次应答通常需要一到两周才达到高峰，但识别更精细。</p>
+<p>它主要依靠两类淋巴细胞：</p>
+<li><strong>B细胞</strong>：分化为浆细胞后分泌抗体，主要对付细胞外的病原体和毒素（体液免疫）。</li>
+<li><strong>T细胞</strong>：辅助性T细胞（CD4⁺）协调并增强免疫应答；细胞毒性T细胞（CD8⁺）杀伤被病毒感染的细胞等异常细胞（细胞免疫）。</li>
+<p>其核心机制是<strong>克隆选择</strong>：体内预先存在大量受体各异的淋巴细胞，抗原只“挑选”能与之结合的少数细胞，使其增殖并分化为效应细胞和记忆细胞。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一个被抗原选中的B细胞每12小时分裂一次。假设没有细胞死亡，5天后该克隆有多少个细胞？这说明了什么？</p>
+<p><strong>解答：</strong> 5天共120小时，分裂次数为 $120/12 = 10$，细胞数为</p>
+$$N = 2^{10} = 1024$$
+<p>这是理想化估算，但说明了首次应答为何较慢：特异性细胞起初极少，必须先扩增。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 第0天给小鼠注射抗原A；第28天同时注射抗原A和从未接触过的抗原B。请预测第28天之后两种抗体的变化。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断是否有记忆。</strong> 小鼠接触过A，体内有针对A的记忆细胞；对B则没有。</li>
+<li><strong>预测A的应答。</strong> 这是二次应答：抗A抗体上升更快、峰值更高、持续更久，且以亲和力较高的IgG为主。</li>
+<li><strong>预测B的应答。</strong> 这是初次应答：有数天的延迟期，抗体水平较低，早期以IgM为主。</li>
+<li><strong>得出结论。</strong> 同一只动物、同一天注射，反应却不同，说明免疫记忆具有<strong>抗原特异性</strong>，而非免疫系统整体“变强”。</li>
+<p><strong>迁移练习：</strong> 疫苗加强针利用的正是二次应答。若某人伤口可能被破伤风梭菌污染，且从未接种过疫苗，为什么医生除接种疫苗外，还会注射破伤风免疫球蛋白？</p>
+<p><strong>提示：</strong> 疫苗诱导的是主动免疫，能形成记忆，但起效慢；免疫球蛋白提供现成抗体，属于被动免疫，立即起效，但只能维持数周至数月，且不产生记忆。两者正好互补。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

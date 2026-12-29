@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life Cycle | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="life-cycle-生活史-生命周期">Life Cycle（生活史／生命周期）</h2>
+<p><strong>生活史</strong>是生物从一代的某个阶段到下一代同一阶段所经历的发育与繁殖事件序列。有性生殖生物的生活史由两个事件衔接单倍体（$n$，一套染色体）和二倍体（$2n$，两套染色体）：<strong>减数分裂</strong>（$2n \to n$）与<strong>受精</strong>（$n + n \to 2n$）。根据哪个阶段形成多细胞个体，可分为三类：</p>
+<p>| 类型 | 多细胞阶段 | 减数分裂产物 | 代表 | |---|---|---|---| | 配子型（二倍体型） | 仅 $2n$ | 配子 | 动物 | | 合子型（单倍体型） | 仅 $n$ | 单倍体细胞（常为孢子） | 多数真菌、部分藻类 | | 世代交替 | $n$ 与 $2n$ 都有 | 孢子 | 植物、部分藻类 |</p>
+<p>在世代交替中，二倍体的<strong>孢子体</strong>经减数分裂产生孢子；孢子通过有丝分裂长成单倍体的<strong>配子体</strong>；配子体再经<strong>有丝分裂</strong>产生配子；配子结合成合子，发育为新的孢子体。</p>
+<pre class="mermaid">flowchart LR
+    A["孢子体 (2n)"] -->|减数分裂| B["孢子 (n)"]
+    B -->|有丝分裂| C["配子体 (n)"]
+    C -->|有丝分裂| D["配子 (n)"]
+    D -->|受精| E["合子 (2n)"]
+    E -->|有丝分裂| A</pre>
+<p><em>植物的世代交替：减数分裂与受精是单倍体和二倍体阶段的两个分界点。</em></p>
+<h3 id="例题">例题</h3>
+<p>某种蕨类的孢子体细胞有 $2n = 44$ 条染色体。求孢子、配子体细胞、精子和合子的染色体数。</p>
+<p><strong>解：</strong></p>
+<li>孢子由减数分裂产生，染色体数减半：$22$。</li>
+<li>配子体由孢子经有丝分裂长成，数目不变：$22$。</li>
+<li>精子由配子体经有丝分裂产生：$22$。</li>
+<li>合子由精卵结合形成：$22 + 22 = 44$。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 研究者发现一种未知藻类：多细胞个体的细胞含 $8$ 条染色体；唯一观察到的含 $16$ 条染色体的细胞是合子，且合子分裂后得到含 $8$ 条染色体的细胞。它属于哪种生活史？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>确定倍性：</strong> $16$ 为 $2n$，$8$ 为 $n$。</li>
+<li><strong>找多细胞阶段：</strong> 只有单倍体形成多细胞个体。</li>
+<li><strong>定位减数分裂：</strong> 合子分裂后染色体减半，说明合子直接进行减数分裂。</li>
+<p><strong>结论：</strong> 属于合子型生活史。由此还可推断，其配子是由单倍体个体经有丝分裂产生的。</p>
+<p><strong>解题要诀：</strong> 不要默认“配子一定来自减数分裂”。先找出减数分裂和受精的位置，再看哪个阶段进行有丝分裂、形成多细胞体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

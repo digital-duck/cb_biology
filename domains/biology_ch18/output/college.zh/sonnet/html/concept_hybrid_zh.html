@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hybrid | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hybrid">Hybrid</h2>
+<p><strong>定义：</strong> 在本节中，杂交种（hybrid）指两个亲缘关系较近但彼此独立的物种交配产生的后代。（遗传学中，"杂交"一词也可指同一物种内不同品系或基因型之间的交配。）按照生物学物种概念，不同物种之间存在生殖隔离。如果杂交种能够形成，却不育或生存力低，就属于<strong>合子后隔离</strong>。不过，并非所有杂交种都不育，某些近缘物种的杂交后代仍能繁殖。</p>
+<p><strong>例题：</strong> 母马（$2n=64$）与公驴（$2n=62$）交配产生骡。求骡的体细胞染色体数，并解释它为何通常不育。</p>
+<p><strong>解：</strong></p>
+<li>配子含一组染色体：马的卵细胞为 $n=32$，驴的精子为 $n=31$。</li>
+<li>受精后，骡的染色体数为 $32+31=63$。</li>
+<li>减数分裂 I 要求同源染色体两两配对。骡的染色体总数为奇数，无法全部成对；更重要的是，马和驴的染色体在结构上有差异，许多染色体不能正常联会。</li>
+<li>因此减数分裂常常受阻，或产生染色体组合异常的配子，骡通常不育。</li>
+<p>注意，骡的体细胞仍能正常进行有丝分裂，因为有丝分裂不需要同源染色体配对。所以骡可以正常生长发育。</p>
+<p><strong>解题应用：</strong> 甘蓝（$2n=18$）与白菜型油菜（$2n=20$）杂交，得到的杂交种几乎不育。若该杂交种的染色体发生加倍，育性会怎样变化？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>第一步，求杂交种染色体数：</strong> $9+10=19$。两组染色体来源不同，难以正常配对。</li>
+<li><strong>第二步，考虑染色体加倍：</strong> $19\times 2=38$。此时每条染色体都有一条完全相同的"伙伴"。</li>
+<li><strong>第三步，判断减数分裂：</strong> 可形成 $19$ 对染色体，产生 $n=19$ 的配子，育性得以恢复。</li>
+<p>这种含有两个物种完整染色体组的生物称为<strong>异源多倍体</strong>。甘蓝型油菜（$2n=38$）正是这样起源的。它与两个亲本杂交时，后代通常育性很低，因此可视为一个新物种。这说明杂交加上染色体加倍，能在很短时间内形成新物种。</p>
+<p><strong>解题要诀：</strong> 遇到杂交育性问题，先分别求出两个亲本的配子染色体数，再相加，最后检查减数分裂时染色体能否正常配对。不要只凭总数的奇偶下结论：即使总数为偶数，来自不同物种的染色体也可能无法配对。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

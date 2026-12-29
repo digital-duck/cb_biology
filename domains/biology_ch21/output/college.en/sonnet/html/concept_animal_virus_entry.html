@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animal Virus Entry | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="animal-virus-entry">Animal Virus Entry</h2>
+<p><strong>Definition.</strong> Animal virus entry is the series of steps by which a virus crosses the host cell's plasma membrane and delivers its genome into the cytoplasm (or nucleus). Entry begins with <strong>attachment</strong>: a viral surface protein binds a specific host <strong>receptor</strong>. This binding explains <strong>tropism</strong>, the limited range of cells and species a virus can infect. After attachment, the virus uses one of two main routes:</p>
+<li><strong>Receptor-mediated endocytosis.</strong> Receptor binding triggers the cell to engulf the virus in a vesicle, often a clathrin-coated pit. The vesicle becomes an endosome, whose interior acidifies (pH about 5–6). Acid triggers a change in the viral proteins, which release the genome into the cytoplasm. Both enveloped and nonenveloped viruses use this route.</li>
+<li><strong>Membrane fusion (enveloped viruses).</strong> A viral fusion protein merges the envelope with a host membrane. This can happen at the plasma membrane, at neutral pH, or in the endosome, triggered by low pH. Fusion releases the <strong>nucleocapsid</strong> into the cytoplasm, and the envelope proteins become part of the host membrane.</li>
+<pre class="mermaid">flowchart TD
+    A[Virus attaches to host receptor] --> B{Entry route}
+    B -->|Endocytosis| C[Vesicle forms around virus]
+    C --> D[Endosome acidifies]
+    D --> E[Acid-triggered change in viral protein]
+    B -->|Direct fusion at plasma membrane| F[Fusion protein merges envelope with membrane]
+    E --> G[Fusion with endosomal membrane or capsid disruption]
+    F --> H[Genome or nucleocapsid released into cytoplasm]
+    G --> H</pre>
+<p><em>Two entry routes converge on release of the viral genome into the cell.</em></p>
+<p><strong>Worked example: influenza A.</strong> Influenza is enveloped. Its hemagglutinin (HA) protein binds sialic acid receptors on respiratory epithelial cells. The cell takes up the virus by endocytosis. As the endosome acidifies, HA changes shape and exposes a fusion peptide. The peptide anchors in the endosomal membrane and pulls the two membranes together until they fuse. The viral RNA segments then enter the cytoplasm and move to the nucleus, where influenza replicates.</p>
+<p>Notice the order: attachment, uptake, acid trigger, fusion, release. Each step is a point where entry can fail.</p>
+<p><strong>Problem-solving application.</strong> Entry mechanisms let you predict how a virus or a drug will behave.</p>
+<p><em>Problem 1.</em> A researcher treats cells with bafilomycin, a drug that blocks the endosomal proton pump. Will influenza infection be reduced? Will HIV infection? <em>Solution.</em> Influenza depends on low endosomal pH to trigger HA, so infection drops sharply. HIV fuses at the plasma membrane at neutral pH. It binds CD4 and a co-receptor (CCR5 or CXCR4), so it is largely unaffected.</p>
+<p><em>Problem 2.</em> A nonenveloped virus is grown in cells, and its infectivity is tested after the envelope-dissolving solvent ether is applied. Does the treatment help predict the entry route? <em>Solution.</em> Ether has no effect on a nonenveloped virus, because it has no lipid envelope to dissolve. Such a virus cannot use envelope fusion. It must use endocytosis and then break through the vesicle membrane, often by exposing a membrane-disrupting capsid protein.</p>
+<p><em>Problem 3.</em> A cell line lacks the receptor for a virus. Predict the outcome and a way to test it. <em>Solution.</em> The virus cannot attach, so the cells are resistant. Expressing the receptor gene in those cells should make them susceptible. This is a standard test of whether a molecule is the receptor.</p>
+<p><strong>Key idea.</strong> Identify the receptor, then ask whether the virus is enveloped and whether entry needs acid. Those answers predict where the virus enters, which drugs will block it, and which cells it can infect.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

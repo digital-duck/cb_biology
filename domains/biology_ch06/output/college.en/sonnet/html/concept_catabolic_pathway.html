@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catabolic Pathway | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="catabolic-pathway">Catabolic Pathway</h2>
+<p>A <strong>catabolic pathway</strong> is a series of enzyme-catalyzed reactions that breaks complex molecules into simpler ones, releasing energy. The product of one step is the substrate for the next. Cells capture part of the released energy in ATP and in reduced electron carriers (NADH and $\text{FADH}_2$), and lose the rest as heat. <strong>Anabolic pathways</strong> do the reverse, using energy to build complex molecules.</p>
+<p>To recognize a catabolic pathway, check for three signs: large molecules become smaller ones, the overall free energy change is negative ($\Delta G < 0$), and fuel molecules are usually oxidized (they lose electrons).</p>
+<h3 id="worked-example-how-much-energy-is-captured">Worked Example: How Much Energy Is Captured?</h3>
+<p>Cellular respiration breaks down glucose:</p>
+$$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \rightarrow 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} \qquad \Delta G^{\circ\prime} \approx -2870\ \text{kJ/mol}$$
+<p>A typical eukaryotic cell makes about 30 ATP per glucose. If forming each mole of ATP stores about 30.5 kJ under standard conditions, what fraction of the energy is captured?</p>
+<li>Energy stored: $30 \times 30.5 = 915$ kJ per mole of glucose.</li>
+<li>Efficiency: $915 / 2870 \approx 0.32$, or 32%.</li>
+<p>The remaining 68% or so is released as heat. Actual efficiency differs somewhat because cellular concentrations are not standard conditions.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> During a sprint, a muscle fiber cannot get enough oxygen to meet its ATP demand. It relies on lactic acid fermentation, which yields a net 2 ATP per glucose. How much faster must it consume glucose to make ATP at the same rate as with respiration (30 ATP per glucose)?</p>
+<p><strong>Reasoning:</strong> The rate of ATP production equals the rate of glucose use multiplied by the ATP yield. To keep ATP production constant:</p>
+$$r_{\text{ferm}} \times 2 = r_{\text{resp}} \times 30$$
+$$r_{\text{ferm}} = 15\, r_{\text{resp}}$$
+<p>The fiber must break down glucose <strong>15 times faster</strong>.</p>
+<p><strong>Interpretation:</strong> Both processes are catabolic, but fermentation leaves most of the chemical energy in lactate. This helps explain why an all-out sprint rapidly draws down muscle glycogen and cannot be sustained for long.</p>
+<p><strong>Try it:</strong> A drug blocks the mitochondrial electron transport chain. Predict what happens to oxygen consumption, lactate production, and glucose uptake. (Hint: the cell still needs ATP, and glycolysis needs a way to regenerate $\text{NAD}^+$.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

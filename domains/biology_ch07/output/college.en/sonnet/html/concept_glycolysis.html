@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glycolysis | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glycolysis">Glycolysis</h2>
+<p><strong>Glycolysis</strong> is the ten-step pathway in the cytoplasm that splits one six-carbon glucose into two three-carbon pyruvate molecules. It requires no oxygen, so it operates under both aerobic and anaerobic conditions. The net reaction is:</p>
+$$\text{Glucose} + 2\,\text{NAD}^+ + 2\,\text{ADP} + 2\,\text{P}_i \rightarrow 2\,\text{Pyruvate} + 2\,\text{NADH} + 2\,\text{H}^+ + 2\,\text{ATP} + 2\,\text{H}_2\text{O}$$
+<p>The pathway has two phases. In the <strong>investment phase</strong>, the cell spends 2 ATP to phosphorylate the sugar, which is then split into two three-carbon molecules. In the <strong>payoff phase</strong>, each three-carbon molecule is oxidized, reducing one $\text{NAD}^+$ to NADH and producing 2 ATP. ATP made this way, by direct transfer of a phosphate group from a substrate to ADP, is called <strong>substrate-level phosphorylation</strong>.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>How many ATP and NADH does a cell net from 3 glucose molecules?</strong></p>
+<li>ATP invested: $3 \times 2 = 6$</li>
+<li>Three-carbon molecules formed: $3 \times 2 = 6$</li>
+<li>ATP produced in payoff: $6 \times 2 = 12$</li>
+<li>Net ATP: $12 - 6 = 6$</li>
+<li>NADH produced: $6 \times 1 = 6$</li>
+<p>The most common mistake is forgetting that every payoff-phase step happens <strong>twice</strong> per glucose.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>A sprinting muscle cell has little available oxygen. It converts 100 glucose molecules to lactate. What is its net ATP yield, and why must it make lactate?</strong></p>
+<p><em>Yield:</em> Glycolysis nets $100 \times 2 = 200$ ATP. It also produces 200 pyruvate and 200 NADH.</p>
+<p><em>Why lactate:</em> A cell contains only a small pool of $\text{NAD}^+$. If NADH is not recycled, that pool runs out, the oxidation step in the payoff phase stops, and ATP production halts. Reducing pyruvate to lactate regenerates the $\text{NAD}^+$:</p>
+$$\text{Pyruvate} + \text{NADH} + \text{H}^+ \rightarrow \text{Lactate} + \text{NAD}^+$$
+<p>The cell therefore makes 200 lactate and consumes all 200 NADH. The lactate step yields no additional ATP; its value is that it keeps glycolysis running. Yeast solve the same problem by converting pyruvate to ethanol and $\text{CO}_2$.</p>
+<p><strong>Strategy for new problems:</strong> Track three quantities separately: carbon, ATP, and electron carriers. If a condition blocks $\text{NAD}^+$ regeneration, expect glycolysis to stall even when glucose is plentiful.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

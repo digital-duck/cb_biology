@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virus | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="virus">Virus</h2>
+<p><strong>病毒</strong>（virus）是一类非细胞结构的专性胞内寄生实体，基本结构是<strong>核酸基因组</strong>（DNA 或 RNA）外包<strong>蛋白质衣壳</strong>；有些病毒在衣壳外还有一层来自宿主细胞膜系统的<strong>包膜</strong>。病毒没有核糖体，也没有独立的代谢系统，离开活细胞便无法增殖。它不进行细胞分裂，而是让宿主细胞分别合成病毒的各种组分，再组装成大量子代病毒。</p>
+<p>增殖过程通常为：<strong>吸附 → 侵入（及脱壳）→ 生物合成 → 组装 → 释放</strong>。其中吸附依赖病毒表面蛋白与宿主受体的特异性结合，这决定了病毒能感染哪些细胞。</p>
+<h3 id="例题-鉴别未知病原体">例题：鉴别未知病原体</h3>
+<p><strong>问题：</strong> 某病原体能通过可截留细菌的滤膜；在营养丰富的无细胞培养基中不增殖，加入活细胞后数量大增；青霉素对它无效。它最可能是什么？</p>
+<p><strong>分析：</strong></p>
+<li>能通过除菌滤膜，说明颗粒很小，但仅凭这一点不能断定是病毒。</li>
+<li>只能在活细胞中增殖，符合专性胞内寄生的特点。</li>
+<li>青霉素抑制细菌细胞壁合成，而病毒没有细胞壁。</li>
+<p><strong>结论：</strong> 最可能是病毒。不过，衣原体等细菌也只能在细胞内增殖，要确诊还需用电镜观察结构，或检测是否存在核糖体和细胞结构。</p>
+<h3 id="解题应用-测定病毒数量">解题应用：测定病毒数量</h3>
+<p>病毒太小，常用<strong>噬斑法</strong>间接计数：一个有感染性的病毒颗粒在细菌平板上引发连续感染，形成一个透明的噬斑。浓度（滴度）以噬斑形成单位（PFU）表示：</p>
+$$\text{滴度（PFU/mL）}=\frac{\text{噬斑数}}{\text{稀释度}\times\text{接种体积（mL）}}$$
+<p><strong>问题 1：</strong> 将噬菌体原液稀释至 $10^{-7}$，取 $0.1\ \text{mL}$ 铺板，得到 52 个噬斑。原液滴度是多少？</p>
+$$\frac{52}{10^{-7}\times 0.1}=5.2\times 10^{9}\ \text{PFU/mL}$$
+<p><strong>问题 2：</strong> $2\times10^{5}$ 个受感染细菌裂解后，共释放 $3\times10^{7}$ 个子代噬菌体。平均每个细胞的<strong>裂解量</strong>是多少？</p>
+$$\frac{3\times10^{7}}{2\times10^{5}}=150$$
+<p>即每个受感染细胞平均释放 150 个子代噬菌体。</p>
+<p><strong>思考：</strong> 抗病毒药物为什么常以病毒特有的酶（如逆转录酶）为靶点？因为病毒大量借用宿主的代谢机器，打击病毒特有的步骤，才能在抑制病毒的同时尽量减少对宿主细胞的伤害。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

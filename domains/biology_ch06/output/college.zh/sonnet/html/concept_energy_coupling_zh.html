@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy Coupling | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="能量偶联">能量偶联</h2>
+<p><strong>能量偶联</strong>（energy coupling）是指细胞用放能反应（$\Delta G<0$，如 ATP 水解）释放的自由能，驱动吸能反应（$\Delta G>0$）。关键在于，两个反应必须通过<strong>共同中间体</strong>连接起来，通常是某个分子被磷酸化。如果 ATP 只是在旁边独自水解，能量主要以热的形式散失，无法推动目标反应。</p>
+<p>由于自由能是状态函数，偶联后总反应的 $\Delta G$ 等于各步之和。只要总和为负，整个过程就能自发进行。</p>
+<h3 id="例题-葡萄糖的磷酸化">例题：葡萄糖的磷酸化</h3>
+<p>糖酵解第一步需要给葡萄糖加上磷酸基团（$\Delta G^{\circ\prime}$ 为生化标准自由能变）：</p>
+<p>| 反应 | $\Delta G^{\circ\prime}$（kJ/mol） | |---|---| | 葡萄糖 + $\text{P}_i$ → 葡萄糖-6-磷酸 + $\text{H}_2\text{O}$ | $+13.8$ | | ATP + $\text{H}_2\text{O}$ → ADP + $\text{P}_i$ | $-30.5$ | | <strong>总反应：葡萄糖 + ATP → 葡萄糖-6-磷酸 + ADP</strong> | $\mathbf{-16.7}$ |</p>
+<p>总反应可以自发进行。实际上，己糖激酶把 ATP 的磷酸基团<strong>直接转移</strong>给葡萄糖，并没有先释放出游离的 $\text{P}_i$。上表的分步写法只是用于计算能量的“账本”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 谷氨酸 + $\text{NH}_3$ → 谷氨酰胺，$\Delta G^{\circ\prime}=+14.2$ kJ/mol。它与 ATP 水解偶联后能否自发进行？偶联如何实现？</p>
+<p><strong>第一步，求总和：</strong></p>
+$$\Delta G^{\circ\prime}_{\text{总}} = (+14.2)+(-30.5) = -16.3\ \text{kJ/mol}$$
+<p>结果为负，因此在标准条件下可以自发进行。</p>
+<p><strong>第二步，找共同中间体：</strong></p>
+<li>谷氨酸 + ATP → γ-谷氨酰磷酸 + ADP</li>
+<li>γ-谷氨酰磷酸 + $\text{NH}_3$ → 谷氨酰胺 + $\text{P}_i$</li>
+<p>磷酸化使谷氨酸变成高反应活性的中间体，$\text{NH}_3$ 随后即可取代磷酸基团。两步相加时，中间体被消去。</p>
+<p><strong>举一反三：</strong> 若某反应的 $\Delta G^{\circ\prime}=+40$ kJ/mol，偶联一个 ATP 得 $+9.5$ kJ/mol，仍不足以在标准条件下自发进行；偶联两个 ATP 得 $-21$ kJ/mol，在热力学上可行，但细胞还需要具备相应的酶促机制。</p>
+<p><strong>解题提醒：</strong> 判断细胞内反应的实际方向应使用 $\Delta G$ 而非 $\Delta G^{\circ\prime}$：</p>
+$$\Delta G=\Delta G^{\circ\prime}+RT\ln Q$$
+<p>细胞维持较高的 [ATP]/[ADP] 比值，因此 ATP 水解的实际 $\Delta G$ 通常约为 $-50$ kJ/mol，驱动力比标准值更大。另外，偶联和酶都不违反热力学定律：偶联改变的是总反应本身，而酶只加快反应速率，不改变 $\Delta G$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

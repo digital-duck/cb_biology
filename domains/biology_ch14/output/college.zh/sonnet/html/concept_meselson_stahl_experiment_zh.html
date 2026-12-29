@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meselson Stahl Experiment | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="meselson-stahl-experiment">Meselson Stahl Experiment</h2>
+<p><strong>定义</strong>：梅塞尔森–斯塔尔实验（1958年）利用氮同位素标记和氯化铯（CsCl）密度梯度离心，证明DNA采用<strong>半保留复制</strong>：每个子代DNA分子由一条亲代链和一条新合成链组成。</p>
+<p>实验先让大肠杆菌在以 $^{15}\text{NH}_4\text{Cl}$ 为唯一氮源的培养基中繁殖多代，使DNA几乎全部带上“重”氮；再将细菌转入只含 $^{14}\text{N}$ 的培养基，在不同代次取样、提取DNA并离心。DNA分子会停留在与自身浮力密度相等的位置，形成条带。</p>
+<p>当时有三种假说，它们的预测各不相同：</p>
+<p>| 复制模型 | 第1代 | 第2代 | |---|---|---| | 全保留 | 重带＋轻带 | 重带＋轻带 | | 半保留 | 一条中间带 | 中间带＋轻带 | | 弥散 | 一条中间带 | 一条偏轻的带 |</p>
+<p>实际结果是：第1代只有中间带，排除了全保留模型；第2代出现等量的中间带和轻带，排除了弥散模型。只有半保留模型与全部结果相符。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：一个 $^{15}\text{N}$ 标记的DNA分子在 $^{14}\text{N}$ 环境中复制4次，离心后各条带的比例是多少？</p>
+<p><strong>解答</strong>：</p>
+<li>分子总数为 $2^4=16$。</li>
+<li>两条原始重链不会消失，而是分别进入两个不同的子代分子，因此中间型分子恒为2个。</li>
+<li>其余 $16-2=14$ 个为轻型分子。</li>
+<p>所以中间带：轻带 $=2:14=1:7$，没有重带。</p>
+<p>推广到第 $n$ 代（$n\ge1$）：中间型比例为 $2^{1-n}$，轻型比例为 $1-2^{1-n}$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一（反推代数）</strong>：某样品中轻型DNA占96.875%，细菌约每20分钟分裂一次，转移培养基后大约过了多久？</p>
+<p>中间型比例为 $1-0.96875=\frac{1}{32}$。由 $2^{1-n}=2^{-5}$ 得 $n=6$，时间约为 $6\times20=120$ 分钟。这里假设细胞分裂与DNA复制都是同步的。</p>
+<p><strong>情境二（区分分子与单链）</strong>：将第1代DNA加热变性，使双链分开后再离心，会看到什么？</p>
+<p>半保留模型预测出现两条带：$^{15}\text{N}$ 单链和 $^{14}\text{N}$ 单链，各占一半。弥散模型则认为每条单链都是新旧片段混合，应只出现一条中间密度带。实验观察到两条带，进一步支持半保留复制。</p>
+<p><strong>解题提示</strong>：先确认题目问的是<strong>DNA分子</strong>还是<strong>单链</strong>。第4代有16个分子、32条单链，其中含 $^{15}\text{N}$ 的分子占 $\frac{2}{16}$，而 $^{15}\text{N}$ 单链只占 $\frac{2}{32}$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

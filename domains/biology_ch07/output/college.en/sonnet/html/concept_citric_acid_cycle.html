@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Citric Acid Cycle | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="citric-acid-cycle">Citric Acid Cycle</h2>
+<p>The <strong>citric acid cycle</strong> (also called the Krebs or TCA cycle) is a loop of eight enzyme-catalyzed reactions that oxidizes the two-carbon acetyl group of acetyl CoA. In eukaryotes it occurs in the mitochondrial matrix, although one enzyme, succinate dehydrogenase, is embedded in the inner membrane.</p>
+<p>The acetyl group joins four-carbon <strong>oxaloacetate</strong> to form six-carbon <strong>citrate</strong>. The remaining reactions convert citrate back into oxaloacetate:</p>
+$$\text{citrate (6C)} \rightarrow \text{isocitrate (6C)} \rightarrow \alpha\text{-ketoglutarate (5C)} \rightarrow \text{succinyl CoA (4C)}$$
+$$\rightarrow \text{succinate} \rightarrow \text{fumarate} \rightarrow \text{malate} \rightarrow \text{oxaloacetate (all 4C)}$$
+<p>Each turn releases 2 $\text{CO}_2$ and produces 3 NADH, 1 $\text{FADH}_2$, and 1 ATP or GTP. Most of the usable energy leaves as electrons carried by NADH and $\text{FADH}_2$ to the electron transport chain. The cycle uses no $\text{O}_2$ directly, but it stops without oxygen because the electron transport chain is needed to regenerate $\text{NAD}^+$ and FAD.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> How much ATP can the cycle account for per glucose molecule? Assume 2.5 ATP per NADH and 1.5 ATP per $\text{FADH}_2$.</p>
+<p><strong>Solution:</strong> For one turn:</p>
+$$3(2.5) + 1(1.5) + 1 = 10 \text{ ATP}$$
+<p>Glycolysis splits one glucose into two pyruvate, each of which becomes one acetyl CoA. Glucose therefore drives <strong>two turns</strong>, for about 20 ATP. Only 2 of these are made directly in the cycle. The other 18 depend on oxidative phosphorylation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Malonate blocks succinate dehydrogenase. You add malonate to respiring mitochondria that are supplied with pyruvate. What happens, and can adding fumarate restore the cycle?</p>
+<p><strong>Reasoning:</strong></p>
+<li><strong>Find the block.</strong> Succinate cannot be converted to fumarate, so succinate accumulates.</li>
+<li><strong>Trace what runs out.</strong> Fumarate, malate, and then oxaloacetate are no longer regenerated. Without oxaloacetate, acetyl CoA cannot enter the cycle, so $\text{CO}_2$ and NADH production fall.</li>
+<li><strong>Bypass the block.</strong> Added fumarate lies downstream of the inhibited step. It can be converted to malate and then oxaloacetate, allowing acetyl CoA to enter again.</li>
+<li><strong>Check the limit.</strong> The loop is still broken. Each added fumarate supports only one pass before ending up as succinate, so it cannot act catalytically as it normally would.</li>
+<p>The general strategy for any inhibitor problem is to identify the blocked step, predict accumulation upstream and depletion downstream, and then follow the consequences around the loop.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

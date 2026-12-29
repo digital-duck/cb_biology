@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Innate Immunity | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="innate-immunity">Innate Immunity</h2>
+<p><strong>固有免疫</strong>（innate immunity，又称先天免疫、天然免疫）是机体凭遗传和生理特性天然具备的防御能力，不需要先经感染或疫苗接种诱导。它主要包括：</p>
+<li><strong>屏障</strong>：皮肤、黏膜、纤毛、胃酸、溶菌酶。</li>
+<li><strong>细胞</strong>：中性粒细胞、巨噬细胞、自然杀伤（NK）细胞。</li>
+<li><strong>分子与反应</strong>：补体、干扰素、炎症、发热。</li>
+<p>固有免疫细胞用<strong>模式识别受体</strong>（如 Toll 样受体）识别病原体共有的分子特征，例如细菌的脂多糖。它反应快（数分钟至数小时），特异性较低，通常不形成经典的免疫记忆。适应性免疫则针对特定抗原，初次应答一般需数天，并能形成记忆。</p>
+<h3 id="例题-争取时间有多重要">例题：争取时间有多重要？</h3>
+<p>100 个细菌经伤口进入组织，每 30 分钟分裂一次。假设固有免疫在第 2 小时一次性清除其中 75%，问第 4 小时还剩多少？（这是理想化模型。）</p>
+<p><strong>解</strong>：细菌数为 $N(t)=N_0\cdot 2^{t/T}$，其中 $T=0.5\ \text{h}$。</p>
+<li>第 2 小时清除前：$100\times 2^{4}=1600$ 个。</li>
+<li>清除后：$1600\times 25\%=400$ 个。</li>
+<li>第 4 小时：$400\times 2^{4}=6400$ 个。</li>
+<p>若完全没有清除，则为 $100\times 2^{8}=25600$ 个。可见固有免疫未必能立即消灭病原体，但能压低其数量，为适应性免疫的启动争取时间。</p>
+<h3 id="解题应用-定位免疫缺陷">解题应用：定位免疫缺陷</h3>
+<p><strong>问题</strong>：一名儿童反复发生金黄色葡萄球菌和曲霉感染。检查显示中性粒细胞数量正常，能吞噬细菌，抗体水平也不低，但吞噬后几乎不产生活性氧。缺陷最可能在哪里？</p>
+<p><strong>分析思路</strong>：按防御步骤逐一排查。</p>
+<li>细胞数量正常，排除中性粒细胞减少。</li>
+<li>吞噬正常，说明识别和摄入环节基本完好。</li>
+<li>抗体水平不低，不支持以抗体缺乏为主因。</li>
+<li>活性氧缺失，说明问题出在<strong>胞内杀伤</strong>。</li>
+<p><strong>结论</strong>：最可能是<strong>慢性肉芽肿病</strong>，即 NADPH 氧化酶的遗传缺陷，属于固有免疫缺陷。可用二氢罗丹明（DHR）流式检测进一步确认。</p>
+<p><strong>方法总结</strong>：遇到反复感染的题目，依次检查“屏障 → 细胞数量 → 趋化与吞噬 → 杀伤 → 补体 → 适应性免疫”，找出最先出现异常的环节。同时注意，多个环节可能同时受损，两类免疫也彼此协作：例如树突状细胞负责把抗原呈递给 T 细胞，从而启动适应性免疫。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

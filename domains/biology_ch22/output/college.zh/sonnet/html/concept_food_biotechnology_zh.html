@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Biotechnology | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="food-biotechnology">Food Biotechnology</h2>
+<p><strong>定义</strong></p>
+<p>食品生物技术是利用生物体（主要是细菌、酵母和霉菌）或其酶，把原料转化为食品的技术。其中历史最悠久的方法是<strong>发酵</strong>：微生物分解糖类以获取能量，并排出对食品有用的代谢产物。常见的两类是：</p>
+<li><strong>乳酸发酵</strong>（乳酸菌）：$\mathrm{C_6H_{12}O_6 \rightarrow 2\,CH_3CH(OH)COOH}$。酸使牛奶中的酪蛋白凝固，这是制作酸奶和奶酪的基础。</li>
+<li><strong>酒精发酵</strong>（酿酒酵母）：$\mathrm{C_6H_{12}O_6 \rightarrow 2\,C_2H_5OH + 2\,CO_2}$。在葡萄酒和啤酒中，目标产物是乙醇；在面包中，$\mathrm{CO_2}$ 使面团膨胀，乙醇大多在烘烤时挥发。</li>
+<p>发酵产生的酸和乙醇还能抑制许多腐败菌，兼有防腐作用。</p>
+<pre class="mermaid">flowchart LR
+    A["原料中的糖"] --> B["乳酸菌"]
+    A --> C["酵母"]
+    B --> D["乳酸"]
+    C --> E["乙醇"]
+    C --> F["二氧化碳"]
+    D --> G["酸奶、奶酪"]
+    E --> H["葡萄酒、啤酒"]
+    F --> I["面包膨胀"]</pre>
+<p><em>两类主要发酵途径及其对应的食品。</em></p>
+<p><strong>例题</strong></p>
+<p>某葡萄汁含葡萄糖 $180\ \mathrm{g/L}$。若全部发酵为乙醇，每升最多生成多少克乙醇？</p>
+<p>葡萄糖的摩尔质量约为 $180\ \mathrm{g/mol}$，乙醇约为 $46\ \mathrm{g/mol}$。每升含葡萄糖 $1.0\ \mathrm{mol}$，按化学计量比生成 $2.0\ \mathrm{mol}$ 乙醇，即 $92\ \mathrm{g}$。乙醇密度约为 $0.789\ \mathrm{g/mL}$，体积约 $117\ \mathrm{mL}$，酒精度约为 $11.7\%$（体积分数，忽略总体积变化）。实际值会略低，因为部分糖用于酵母生长和生成其他副产物。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境：</strong> 一位同学自制酸奶，把菌种直接加入刚煮沸的牛奶，8 小时后牛奶仍未凝固。原因是什么？如何改进？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>明确所需生物：</strong> 常用菌种为嗜热链球菌和保加利亚乳杆菌，适宜温度约 $40\text{–}45\ ^\circ\mathrm{C}$。</li>
+<li><strong>寻找限制因素：</strong> 接近 $100\ ^\circ\mathrm{C}$ 的高温会杀死绝大部分菌体，乳酸产量不足，pH 无法降到酪蛋白的等电点（约 $4.6$），牛奶因而不凝固。</li>
+<li><strong>提出方案：</strong> 先加热牛奶以杀灭杂菌，冷却至约 $43\ ^\circ\mathrm{C}$ 后接种，并保温发酵。</li>
+<li><strong>设计验证：</strong> 设置 $25$、$43$、$60\ ^\circ\mathrm{C}$ 三组，保持奶量、菌量和时间相同，比较 pH 与凝固程度。预期 $43\ ^\circ\mathrm{C}$ 组凝固最好。</li>
+<p>解决发酵问题时，可依次检查：<strong>菌种是否存活、是否有可利用的底物、环境条件（温度、氧气、盐度、pH）是否合适、是否有杂菌污染</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

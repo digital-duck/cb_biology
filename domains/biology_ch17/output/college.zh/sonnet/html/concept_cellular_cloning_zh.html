@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cellular Cloning | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cellular-cloning">Cellular Cloning</h2>
+<p><strong>细胞克隆</strong>（cellular cloning）是指一个细胞经无性繁殖产生一群遗传上相同的后代细胞。在自然界中，细菌和古菌主要通过<strong>二分裂</strong>（binary fission）实现这一过程：亲代细胞复制其DNA，两份拷贝分别移向细胞两侧，随后细胞膜（通常连同细胞壁）向内缢缩，形成两个子细胞。裂殖酵母、变形虫等单细胞真核生物也能一分为二，但其细胞核的分裂依靠有丝分裂。</p>
+<p>“遗传上相同”是一种很好的近似，但并非绝对。DNA复制偶尔出错，因此大型克隆群体中会积累少量突变体。</p>
+<p>若每个细胞都存活并按固定的<strong>代时</strong> $g$ 分裂，则经过时间 $t$ 后：</p>
+$$N = N_0 \times 2^{n}, \qquad n = \frac{t}{g}$$
+<p>其中 $N_0$ 为初始细胞数，$N$ 为最终细胞数，$n$ 为分裂代数。该式只适用于营养充足、有害废物尚未大量积累的<strong>指数生长期</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>在适宜条件下，大肠杆菌的代时约为20分钟。100个细胞培养3小时后有多少个？</p>
+<li>求代数：$n = 180 / 20 = 9$</li>
+<li>代入公式：$N = 100 \times 2^{9} = 51\,200$</li>
+<p>即约 $5.1 \times 10^{4}$ 个细胞。</p>
+<h3 id="解题应用-食品能放多久">解题应用：食品能放多久？</h3>
+<p>某食品每克含细菌200个，该菌在室温下的代时为30分钟。若安全上限设为每克 $10^{5}$ 个，食品最多可在室温下放置多久？</p>
+<p><strong>思路</strong>：已知 $N_0$ 和 $N$，反求 $t$。</p>
+$$2^{n} = \frac{10^{5}}{200} = 500$$
+$$n = \log_2 500 = \frac{\log 500}{\log 2} \approx 8.97$$
+$$t = n \times g \approx 8.97 \times 0.5\ \text{h} \approx 4.5\ \text{h}$$
+<p><strong>检验模型的适用范围</strong>：若将公式直接外推到24小时（48代），每克食品将含约 $5.6 \times 10^{16}$ 个细菌。按每个细菌约 $10^{-12}$ g 计算，细菌总质量约为56 kg，竟来自1 g食品，这显然不可能。实际上，营养耗尽和废物积累会使群体进入<strong>稳定期</strong>。</p>
+<p><strong>练习</strong>：一个培养物在2小时内由 $3 \times 10^{3}$ 个细胞增至 $4.8 \times 10^{4}$ 个，求代时。（提示：先求增长倍数，再换算成代数。答案：30分钟。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

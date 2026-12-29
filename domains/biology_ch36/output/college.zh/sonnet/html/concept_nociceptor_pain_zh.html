@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nociceptor Pain | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nociceptor-pain">Nociceptor Pain</h2>
+<p><strong>定义</strong></p>
+<p>伤害感受器（nociceptor）是一类感觉神经元的游离末梢，专门检测可能或已经损伤组织的刺激，包括强机械力、极端温度和化学物质（如缓激肽、H⁺）。它将刺激转换为电信号的过程称为<strong>伤害感受</strong>（nociception）；信号到达大脑皮层并被主观体验到，才称为<strong>疼痛</strong>（pain）。两者并不等同。</p>
+<p>信号通路分为四步：</p>
+<li><strong>转导</strong>：离子通道（如感受热和辣椒素的 TRPV1）开放，阳离子内流，去极化达到阈值后产生动作电位。</li>
+<li><strong>传导</strong>：有髓鞘的 Aδ 纤维（约 5–30 m/s）传递尖锐、定位明确的“第一痛”；无髓鞘的 C 纤维（约 0.5–2 m/s）传递迟钝、灼烧样的“第二痛”。</li>
+<li><strong>传递与调制</strong>：在脊髓背角释放谷氨酸和 P 物质。下行通路和内啡肽可减弱信号。</li>
+<li><strong>感知</strong>：信号交叉到对侧，经丘脑到达躯体感觉皮层（定位与强度）及边缘系统（情绪反应）。</li>
+<p><strong>例题</strong></p>
+<p><em>你赤脚踢到桌腿，信号从脚趾到脊髓约 1.0 m。为什么会先后感到两次痛？两次相隔多久？</em></p>
+<p>取 Aδ 纤维速度 20 m/s，C 纤维速度 1 m/s：</p>
+$$t_{A\delta}=\frac{1.0}{20}=0.05\ \text{s},\qquad t_C=\frac{1.0}{1}=1.0\ \text{s}$$
+<p>时间差约为 $1.0-0.05=0.95\ \text{s}$。所以你先感到一下锐痛，约 1 秒后才涌来持续的钝痛。这里忽略了突触延搁和脑内传导时间。</p>
+<p><strong>解题应用</strong></p>
+<p>分析疼痛问题时，先问：<strong>干预作用在通路的哪一步？</strong></p>
+<p>| 情境 | 作用环节 | 机制 | |---|---|---| | 布洛芬缓解扭伤痛 | 转导 | 抑制环氧合酶，减少前列腺素，降低末梢敏化 | | 牙科注射利多卡因 | 传导 | 阻断电压门控 Na⁺ 通道，阻止动作电位 | | 揉搓撞到的手肘 | 脊髓调制 | 触觉纤维（Aβ）激活抑制性中间神经元（闸门控制理论） | | 吗啡镇痛 | 传递、调制与感知 | 激活阿片受体，抑制痛觉信号并改变痛感体验 |</p>
+<p><strong>练习</strong>：晒伤后，温水为何也让皮肤刺痛？</p>
+<p><strong>思路</strong>：炎症介质使伤害感受器阈值降低（外周敏化），原本无害的温度也足以激活它，这种现象称为<strong>异常性疼痛</strong>（allodynia）。</p>
+<pre class="mermaid">flowchart LR
+    A["伤害性刺激"] --> B["转导：伤害感受器末梢"]
+    B --> C["传导：Aδ 与 C 纤维"]
+    C --> D["传递：脊髓背角"]
+    D --> E["丘脑"]
+    E --> F["大脑皮层：感知疼痛"]
+    G["下行抑制通路"] -.抑制.-> D
+    H["Aβ 触觉纤维"] -.经中间神经元抑制.-> D</pre>
+<p><em>图：痛觉信号从刺激到感知的通路，虚线表示脊髓水平的抑制性调制。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

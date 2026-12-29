@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Law Of Independent Assortment | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="law-of-independent-assortment">Law Of Independent Assortment</h2>
+<p><strong>自由组合定律</strong>（孟德尔第二定律）指出：在形成配子时，控制不同性状的等位基因对彼此独立地分离。一对等位基因进入哪个配子，不影响另一对的去向。</p>
+<p>其细胞学基础是减数第一次分裂中期各对同源染色体在赤道板上<strong>随机排列</strong>。因此，该定律适用于位于<strong>非同源染色体</strong>上的基因；同一染色体上相距很近的基因往往一起遗传（连锁），不符合该定律。相距很远的基因由于频繁交换，也可表现得近似独立。</p>
+<pre class="mermaid">flowchart TD
+    A["亲本细胞 AaBb"] --> B["排列方式一"]
+    A --> C["排列方式二"]
+    B --> D["配子 AB"]
+    B --> E["配子 ab"]
+    C --> F["配子 Ab"]
+    C --> G["配子 aB"]</pre>
+<p><em>两种排列方式出现机会相等，所以四种配子的比例为 1:1:1:1。</em></p>
+<h3 id="例题">例题</h3>
+<p>豌豆中，黄色（$Y$）对绿色（$y$）为显性，圆粒（$R$）对皱粒（$r$）为显性。两株 $YyRr$ 杂交，后代出现黄色皱粒的概率是多少？</p>
+<p><strong>解：</strong> 把两对性状分开计算，再用乘法原理合并。</p>
+<li>$Yy \times Yy$：黄色（$Y\_$）的概率为 $\frac{3}{4}$</li>
+<li>$Rr \times Rr$：皱粒（$rr$）的概率为 $\frac{1}{4}$</li>
+$$P(\text{黄色皱粒}) = \frac{3}{4}\times\frac{1}{4} = \frac{3}{16}$$
+<p>同理可得四种表型之比为 $9:3:3:1$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> $AaBbCc \times aaBbcc$，三对基因独立遗传。求后代三种性状全为显性表型的概率。</p>
+<p><strong>思路：</strong> 逐对分析，再相乘，不必画庞大的棋盘格。</p>
+<p>| 基因对 | 杂交组合 | 显性表型概率 | |---|---|---| | A | $Aa \times aa$ | $\frac{1}{2}$ | | B | $Bb \times Bb$ | $\frac{3}{4}$ | | C | $Cc \times cc$ | $\frac{1}{2}$ |</p>
+$$P = \frac{1}{2}\times\frac{3}{4}\times\frac{1}{2} = \frac{3}{16}$$
+<p><strong>检验假设：</strong> 若对 $AaBb$ 进行测交（$\times\, aabb$），独立遗传时四种后代应接近 $1:1:1:1$。假如实际得到 $AaBb:aabb:Aabb:aaBb = 45:43:6:6$，亲本型远多于重组型，说明两基因很可能连锁。重组率为：</p>
+$$\frac{6+6}{100}=12\%$$
+<p><strong>练习：</strong> $AaBbDd$ 个体（三对基因独立遗传）能产生几种配子？其中 $abd$ 占多少？（答案：$2^3=8$ 种；$\frac{1}{8}$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

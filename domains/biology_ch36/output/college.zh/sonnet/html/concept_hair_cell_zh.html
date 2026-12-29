@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hair Cell | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hair-cell">Hair Cell</h2>
+<p><strong>毛细胞</strong>（hair cell）是一种机械感受器，顶端有一束按高矮排列的<strong>静纤毛</strong>（stereocilia），相邻纤毛之间由细丝状的<strong>顶端连接</strong>（tip link）相连。它把微小的机械弯曲转换成电信号，是听觉和前庭觉（平衡觉）的共同基础。</p>
+<p>转导过程如下：</p>
+<li><strong>向最高纤毛弯曲</strong>：顶端连接被拉紧，机械门控通道开放，K⁺内流，细胞<strong>去极化</strong>。基底部的 Ca²⁺ 通道随之打开，谷氨酸释放增多，传入神经放电加快。</li>
+<li><strong>向反方向弯曲</strong>：顶端连接松弛，通道关闭，细胞<strong>超极化</strong>，放电减慢。</li>
+<p>静息时已有部分通道开放，所以毛细胞能同时编码弯曲的<strong>方向</strong>和<strong>幅度</strong>。</p>
+<h3 id="例题-k-为什么流入细胞">例题：K⁺为什么流入细胞？</h3>
+<p>通常K⁺是流出细胞的。但耳蜗毛细胞的顶端浸在富含K⁺的<strong>内淋巴</strong>中。设内淋巴电位为 $+80\ \text{mV}$，细胞内电位为 $-60\ \text{mV}$，膜两侧K⁺浓度近似相等。</p>
+<p><strong>解：</strong> 浓度相近时，由能斯特方程得 $E_K \approx 0\ \text{mV}$。顶膜两侧的电位差为</p>
+$$V = V_{\text{内}} - V_{\text{外}} = -60 - (+80) = -140\ \text{mV}$$
+<p>驱动力 $V - E_K \approx -140\ \text{mV}$，负号表示阳离子内流。因此，通道一开，K⁺便在电位差推动下迅速进入细胞，无需依靠浓度梯度。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某药物损害了产生内淋巴电位的组织，使该电位从 $+80\ \text{mV}$ 降到 $0\ \text{mV}$。假设其他条件不变，转导电流如何变化？对听力有何影响？</p>
+<p><strong>分析：</strong> 电流 $I = g(V - E_K)$，其中 $g$ 为开放通道的总电导。驱动力的大小从 $140\ \text{mV}$ 降为 $60\ \text{mV}$：</p>
+$$\frac{I_{\text{后}}}{I_{\text{前}}} = \frac{60}{140} \approx 0.43$$
+<p><strong>结论：</strong> 同样的声音只能产生约43%的转导电流，感受器电位减小，听力下降。</p>
+<p><strong>解题思路：</strong> 遇到毛细胞问题，按“纤毛偏转方向 → 通道开闭 → 膜电位 → 递质释放 → 神经放电”的顺序推理。例如，头部转动时，半规管内的液体因惯性而滞后，使纤毛弯曲；若匀速旋转持续下去，液体逐渐跟上，纤毛回位，放电恢复到静息水平，转动感随之减弱。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

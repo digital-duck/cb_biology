@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signaling Pathway | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="signaling-pathway">Signaling Pathway</h2>
+<p><strong>信号通路</strong>（signaling pathway）是细胞内一连串蛋白质与第二信使的相互作用：受体接收到胞外信号后，上游分子依次改变下游分子的活性，最终引发细胞反应，如酶活性改变、基因表达改变或细胞分裂。常见的传递方式包括蛋白激酶催化的磷酸化、G 蛋白结合 GTP，以及 cAMP、Ca²⁺ 等小分子第二信使的扩散。通路既能传递信号，也能放大、整合和终止信号。</p>
+<h3 id="例题-肾上腺素如何促进肝糖原分解">例题：肾上腺素如何促进肝糖原分解</h3>
+<li>肾上腺素（第一信使）结合细胞膜上的 β 肾上腺素受体。</li>
+<li>受体激活 G 蛋白：Gα 亚基释放 GDP，结合 GTP。</li>
+<li>Gα-GTP 激活腺苷酸环化酶，将 ATP 转化为 cAMP（第二信使）。</li>
+<li>cAMP 激活蛋白激酶 A（PKA）。</li>
+<li>PKA 磷酸化并激活磷酸化酶激酶，后者再激活糖原磷酸化酶。</li>
+<li>糖原分解出葡萄糖-1-磷酸，经转化后，肝细胞向血液释放葡萄糖。</li>
+<p><strong>定量分析放大效应。</strong> 假设一个受体激活 10 个 G 蛋白，每个 G 蛋白激活 1 个环化酶，每个环化酶生成 100 个 cAMP；每 4 个 cAMP 释放 2 个有活性的 PKA 催化亚基；此后每个激酶分子激活 10 个下游酶分子。（这些数字仅为便于计算的假设。）</p>
+<li>cAMP：$10 \times 100 = 1000$</li>
+<li>PKA 催化亚基：$(1000 / 4) \times 2 = 500$</li>
+<li>磷酸化酶激酶：$500 \times 10 = 5000$</li>
+<li>糖原磷酸化酶：$5000 \times 10 = 50000$</li>
+<p>可见，一个受体的信号可以调动数万个酶分子。</p>
+<h3 id="解题应用-预测通路受扰动的结果">解题应用：预测通路受扰动的结果</h3>
+<p>分析时按三步进行：找出受影响的环节，判断该环节活性升高还是降低，再沿通路向下游推理。</p>
+<p><strong>问题 1：</strong> 某药物抑制分解 cAMP 的磷酸二酯酶，肾上腺素的作用会怎样变化？</p>
+<p><strong>解答：</strong> cAMP 降解减慢，PKA 保持活性的时间延长，因此糖原分解增强，持续时间也更长。</p>
+<p><strong>问题 2：</strong> 霍乱毒素使 Gα 无法水解 GTP。即使激素已经离开受体，已被激活的 Gα 会怎样？</p>
+<p><strong>解答：</strong> Gα 停留在 GTP 结合状态，持续激活环化酶，使 cAMP 不断积累。在肠上皮细胞中，这会导致大量氯离子和水进入肠腔，引起严重腹泻。</p>
+<p><strong>自测：</strong> 若细胞缺乏有功能的 PKA，直接加入 cAMP 能否恢复上述糖原分解反应？提示：判断 cAMP 作用于缺陷环节的上游还是下游。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heat Exchange Mechanisms | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heat-exchange-mechanisms">Heat Exchange Mechanisms</h2>
+<p><strong>热交换机制</strong>是指热量在动物与环境之间传递的四种物理途径。分析任何体温调节问题时，都要分别判断每条途径的<strong>方向</strong>（得热还是失热）和大小。</p>
+<p>| 机制 | 含义 | 方向取决于 | 实例 | |---|---|---|---| | <strong>辐射</strong> | 通过电磁波（主要是红外线）传热，无需接触 | 体表与周围物体表面的净辐射差 | 蜥蜴晒太阳 | | <strong>蒸发</strong> | 液态水汽化时带走热量 | 体表的水汽化即失热；环境越潮湿，蒸发越慢 | 出汗、喘息 | | <strong>对流</strong> | 热量随流经体表的空气或水传递 | 体表与流体的温差 | 风吹散体热 | | <strong>传导</strong> | 直接接触的物体之间传热 | 接触面两侧的温差 | 趴在凉石头上 |</p>
+<p>辐射、对流和传导都可使动物得热或失热，而汗液等体表水分的蒸发是散热手段。动物的热量收支可写为：</p>
+$$S = M + R + C + K - E$$
+<p>其中 $S$ 为体内储热速率，$M$ 为代谢产热，$R$、$C$、$K$ 分别为辐射、对流、传导的净得热（失热时取负值），$E$ 为蒸发散热。体温稳定时 $S=0$。</p>
+<h3 id="例题">例题</h3>
+<p>一名跑步者在晴天运动，$M=2400$ kJ/h，$R=+400$ kJ/h，$C=-300$ kJ/h，$K\approx 0$。要维持体温稳定，每小时需蒸发多少汗液？（每克汗液蒸发约吸热 2.4 kJ。）</p>
+<p><strong>解：</strong> 令 $S=0$：</p>
+$$E = 2400 + 400 - 300 = 2500\ \text{kJ/h}$$
+$$\text{汗液质量} = \frac{2500}{2.4} \approx 1040\ \text{g/h}$$
+<p>即每小时约需蒸发 1 升汗液。滴落的汗水没有汽化，几乎起不到降温作用，因此实际出汗量往往更多。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 若环境变得极度潮湿，汗液完全无法蒸发，其他条件不变，1 小时后体温会怎样？设体重 70 kg，身体比热容为 3.5 kJ/(kg·℃)。</p>
+<p><strong>分析：</strong> 此时 $E=0$，故 $S=2500$ kJ/h：</p>
+$$\Delta T = \frac{2500}{70 \times 3.5} \approx 10\ ℃$$
+<p>如此升温足以致命，实际中人会在此之前被迫停止运动或发生热射病。这说明闷热天气为何比同温度的干热天气更危险。</p>
+<p><strong>解题步骤：</strong></p>
+<li>列出动物接触的所有表面和流体。</li>
+<li>逐一比较温度，确定 $R$、$C$、$K$ 的正负号。</li>
+<li>根据湿度和体表水分判断 $E$。</li>
+<li>代入热量收支式。</li>
+<p><strong>自测：</strong> 若气温升至高于皮肤温度，风对这名跑步者有何影响？此时 $C$ 变为正值，风会通过对流向身体输入热量；但风也能加快汗液蒸发，因此净效果取决于两者的相对大小。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

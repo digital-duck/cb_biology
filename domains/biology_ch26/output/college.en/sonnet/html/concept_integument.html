@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Integument | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="integument">Integument</h2>
+<p><strong>Definition.</strong> An <strong>integument</strong> is a layer of diploid ($2n$) sporophyte tissue that surrounds the megasporangium (nucellus) of a seed plant. The megasporangium plus its integument(s) is an <strong>ovule</strong>. A small opening, the <strong>micropyle</strong>, usually remains at one end. After fertilization, the ovule matures into a seed, and the integument develops into the <strong>seed coat</strong>, which protects the embryo against drying, physical damage, and pathogens. Gymnosperms typically have one integument, while most flowering plants have two.</p>
+<p>The key idea is that a seed combines tissues from different generations. The integument belongs to the <em>parent</em> sporophyte, not to the embryo it protects.</p>
+<pre class="mermaid">flowchart LR
+    A["Integument (2n, maternal)"] --> B["Seed coat"]
+    C["Megasporangium (2n, maternal)"] --> D["Female gametophyte (n) forms inside"]
+    D --> E["Egg (n)"]
+    E -->|"fertilized by sperm (n)"| F["Embryo (2n, new sporophyte)"]</pre>
+<p><em>The fates of ovule tissues: the integument becomes the seed coat, while the embryo arises from the fertilized egg.</em></p>
+<p><strong>Worked example.</strong> A pine has a diploid number of $2n = 24$. How many chromosomes are in a cell of (a) the seed coat, (b) the food-storing tissue of the seed, and (c) the embryo?</p>
+<li>The seed coat comes from the integument, which is maternal sporophyte tissue: $2n = 24$.</li>
+<li>In gymnosperms, the food reserve is the female gametophyte, which is haploid: $n = 12$.</li>
+<li>The embryo comes from the fusion of egg and sperm: $12 + 12 = 24$.</li>
+<p>The seed coat and embryo have the same chromosome <em>number</em> but different <em>genotypes</em>, because the embryo received half its chromosomes from the pollen parent.</p>
+<p><strong>Problem-solving application.</strong> In a certain plant, a dominant allele $B$ gives a brown seed coat and $b$ gives a white one. A $bb$ plant is pollinated by a $BB$ plant. What color are the resulting seeds, and what happens in the next generation?</p>
+<p><em>Strategy:</em> Ask whose tissue shows the trait. The seed coat develops from the mother's integument, so its genotype is $bb$, and <strong>the seeds are white</strong>, even though each embryo inside is $Bb$.</p>
+<p>Now grow those seeds and let the $Bb$ plants self-pollinate. Their integuments are $Bb$, so <strong>all the seeds they produce have brown coats</strong>, even those containing $bb$ embryos. The expected $3:1$ brown-to-white ratio appears one generation later, among the seeds borne by the offspring of those embryos.</p>
+<p>This delay is called a <strong>maternal effect on seed phenotype</strong> (strictly, maternal inheritance of a tissue's traits through the mother's nuclear genotype). When solving seed genetics problems, first identify each tissue's origin, then assign its genotype.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

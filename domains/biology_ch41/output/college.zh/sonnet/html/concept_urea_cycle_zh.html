@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urea Cycle | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="urea-cycle">Urea Cycle</h2>
+<p><strong>尿素循环</strong>（鸟氨酸循环）是哺乳动物主要在肝细胞中把有毒的氨转化为尿素、再经肾脏排出的代谢途径。它跨越线粒体和细胞质两个区域，共有五步酶促反应：</p>
+<p>| 步骤 | 部位 | 酶 | 反应 | |---|---|---|---| | 1 | 线粒体 | 氨甲酰磷酸合成酶 I（CPS I） | $\mathrm{NH_4^+ + HCO_3^- + 2ATP}$ → 氨甲酰磷酸 | | 2 | 线粒体 | 鸟氨酸氨甲酰转移酶（OTC） | 氨甲酰磷酸 + 鸟氨酸 → 瓜氨酸 | | 3 | 细胞质 | 精氨琥珀酸合成酶 | 瓜氨酸 + 天冬氨酸 + ATP → 精氨琥珀酸 | | 4 | 细胞质 | 精氨琥珀酸裂解酶 | 精氨琥珀酸 → 精氨酸 + 延胡索酸 | | 5 | 细胞质 | 精氨酸酶 | 精氨酸 + $\mathrm{H_2O}$ → 尿素 + 鸟氨酸 |</p>
+<p>尿素 $\mathrm{CO(NH_2)_2}$ 的两个氮原子分别来自游离氨和天冬氨酸。鸟氨酸在循环末尾再生。CPS I 是主要调控点，需要 N-乙酰谷氨酸激活。</p>
+<p>总反应（省略 $\mathrm{H^+}$）：</p>
+$$\mathrm{NH_4^+ + HCO_3^- + Asp + 3ATP + H_2O \rightarrow urea + fumarate + 2ADP + 2P_i + AMP + PP_i}$$
+<p>由于 $\mathrm{AMP}$ 变回 $\mathrm{ATP}$ 需多耗一个高能磷酸键，每生成 1 分子尿素相当于消耗 <strong>4 个 ATP 当量</strong>。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> 某人代谢 100 g 蛋白质（含氮约 16%），假设氮全部以尿素排出，会生成多少尿素？消耗多少 ATP 当量？</p>
+<p><strong>解：</strong></p>
+<li>氮的物质的量：$16\ \mathrm{g} \div 14\ \mathrm{g/mol} \approx 1.14\ \mathrm{mol}$</li>
+<li>每分子尿素含 2 个氮，故尿素为 $0.57\ \mathrm{mol}$，约 $0.57 \times 60 \approx 34\ \mathrm{g}$</li>
+<li>耗能：$0.57 \times 4 \approx 2.3\ \mathrm{mol}$ ATP 当量</li>
+<p>可见高蛋白饮食会增加肝脏的能量负担和肾脏的排泄负荷。</p>
+<h3 id="解题应用-定位酶缺陷">解题应用：定位酶缺陷</h3>
+<p><strong>情境：</strong> 一名新生儿出现嗜睡、呕吐，血氨显著升高，血瓜氨酸很低，尿乳清酸明显升高。哪种酶可能有缺陷？</p>
+<p><strong>推理：</strong></p>
+<li>血氨高，提示尿素循环受阻。</li>
+<li>瓜氨酸低，说明阻断点在瓜氨酸生成之前，即 CPS I 或 OTC（N-乙酰谷氨酸合成缺陷也需考虑）。</li>
+<li>OTC 缺陷时，堆积的氨甲酰磷酸会进入细胞质，参与嘧啶合成，使乳清酸增多；CPS I 缺陷则不会。</li>
+<p><strong>结论：</strong> 最可能是 <strong>OTC 缺陷</strong>（X 连锁遗传）。</p>
+<p><strong>处理思路：</strong> 限制蛋白质摄入并保证热量供应，以减少氨的产生；用苯甲酸钠或苯丁酸盐开辟排氮旁路；补充瓜氨酸或精氨酸以维持循环下游；严重高血氨时需紧急透析。</p>
+<p><strong>解题要诀：</strong> 缺陷酶的上游底物堆积，下游产物减少；再结合旁路代谢物（如乳清酸），即可进一步缩小范围。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

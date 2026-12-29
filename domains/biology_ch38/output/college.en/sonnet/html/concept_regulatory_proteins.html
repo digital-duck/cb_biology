@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regulatory Proteins | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regulatory-proteins">Regulatory Proteins</h2>
+<p><strong>Regulatory proteins</strong> control <em>when</em> muscle contracts without generating force themselves. In skeletal and cardiac muscle, two of them sit on the actin (thin) filament. <strong>Tropomyosin</strong> is a long, rod-shaped protein that lies along actin and, at rest, covers the sites where myosin heads bind strongly. <strong>Troponin</strong> is a three-part complex attached to tropomyosin:</p>
+<li><strong>Troponin C</strong> binds calcium ions ($\text{Ca}^{2+}$).</li>
+<li><strong>Troponin I</strong> inhibits the actin–myosin interaction.</li>
+<li><strong>Troponin T</strong> anchors the complex to tropomyosin.</li>
+<p>An action potential triggers $\text{Ca}^{2+}$ release from the sarcoplasmic reticulum. Calcium binds troponin C, troponin changes shape and loosens troponin I's hold on actin, and tropomyosin shifts, exposing the binding sites. Cross-bridge cycling can then proceed as long as ATP is available. When calcium is pumped back into the sarcoplasmic reticulum, the sites are covered again and the muscle relaxes.</p>
+<pre class="mermaid">flowchart TD
+    A[Action potential] --> B[Calcium released from SR]
+    B --> C[Calcium binds troponin C]
+    C --> D[Troponin changes shape]
+    D --> E[Tropomyosin shifts]
+    E --> F[Myosin binds actin]
+    F --> G[Contraction]</pre>
+<p><em>How an electrical signal is converted into contraction through calcium-gated regulatory proteins.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A skinned muscle fiber (membrane removed) sits in a solution containing ATP but almost no $\text{Ca}^{2+}$. What happens when calcium is added?</p>
+<p><strong>Solution:</strong></p>
+<li>Before addition, tropomyosin blocks the binding sites, so the fiber is relaxed even though ATP is present.</li>
+<li>Added $\text{Ca}^{2+}$ diffuses directly to troponin C; no action potential is needed.</li>
+<li>Tropomyosin shifts, myosin heads bind actin, and the fiber develops force.</li>
+<p>The key insight is that ATP supplies the energy, while calcium grants access.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mutation reduces troponin C's affinity for $\text{Ca}^{2+}$. Predict the effect on force, and contrast it with a mutation that prevents troponin I from inhibiting.</p>
+<p><strong>Approach:</strong> Trace each defect through the chain of events.</p>
+<li><strong>Low affinity:</strong> At a given calcium level, fewer troponin C molecules have calcium bound. Fewer binding sites are exposed, fewer cross-bridges form, and force falls. A higher calcium concentration would be needed to reach normal force.</li>
+<li><strong>Failed inhibition:</strong> Tropomyosin is not held securely in the blocking position. Some cross-bridges form even at resting calcium levels, so relaxation is incomplete. In the heart, this would hinder filling between beats.</li>
+<p><strong>Strategy to reuse:</strong> For any perturbation, ask three questions: Can calcium rise? Can troponin detect it? Can tropomyosin move, and return? Locating the broken step tells you whether to expect weak contraction or impaired relaxation.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

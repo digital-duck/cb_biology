@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Type Groups | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blood-type-groups">Blood Type Groups</h2>
+<p><strong>血型系统</strong>是根据红细胞表面<strong>抗原</strong>的有无对血液进行分类的方法。临床上最重要的是 ABO 和 Rh 两个系统。</p>
+<li><strong>ABO 系统</strong>：红细胞带 A 抗原、B 抗原、两者都有（AB 型）或两者都没有（O 型）。血浆中天然存在针对自身所缺抗原的抗体。</li>
+<li><strong>Rh 系统</strong>：主要看 D 抗原，有则为 Rh 阳性（+），无则为阴性（−）。抗 D 抗体通常不是天然存在的，Rh 阴性者接触 Rh 阳性红细胞（输血或妊娠）后才可能产生。</li>
+<p>| 血型 | 红细胞抗原 | 血浆中的 ABO 抗体 | 可能的基因型 | |---|---|---|---| | A | A | 抗 B | $I^AI^A$、$I^Ai$ | | B | B | 抗 A | $I^BI^B$、$I^Bi$ | | AB | A、B | 无 | $I^AI^B$ | | O | 无 | 抗 A、抗 B | $ii$ |</p>
+<p>判断输血相容性的核心原则是：<strong>受血者的抗体不能攻击供血者红细胞上的抗原</strong>，否则可能引起危及生命的溶血反应。</p>
+<h3 id="例题">例题</h3>
+<p>某患者的血样加入抗 A 试剂后发生凝集，加入抗 B 和抗 D 试剂后均不凝集。他的血型是什么？可以接受哪些红细胞？</p>
+<p><strong>分析：</strong></p>
+<li>凝集表示相应抗原存在，因此有 A 抗原，无 B 抗原和 D 抗原，血型为 <strong>A−</strong>。</li>
+<li>血浆中有抗 B 抗体，所以不能接受含 B 抗原的红细胞。</li>
+<li>患者为 Rh 阴性，应避免输入 D 抗原。</li>
+<p><strong>结论：</strong>可接受 <strong>A−</strong> 和 <strong>O−</strong> 红细胞。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：急诊输血。</strong>伤者血型未知，来不及检测时，通常首选哪种红细胞？</p>
+<p>应选 <strong>O−</strong>，因为它没有 A、B、D 抗原。但血浆的规则正好相反：应选不含抗 A、抗 B 抗体的 <strong>AB 型血浆</strong>。解题时务必先分清输的是红细胞还是血浆。即使 ABO 和 Rh 相符，还存在其他血型抗原，因此常规输血前仍需做抗体筛查和交叉配血。</p>
+<p><strong>情境二：遗传推断。</strong>基因型为 $I^Ai$ 和 $I^Bi$ 的父母，子女可能是什么血型？</p>
+<p>父方和母方各传递一个等位基因，组合为 $I^AI^B$、$I^Ai$、$I^Bi$、$ii$。因此每个孩子为 AB、A、B、O 型的概率各为 $1/4$。这里 $I^A$ 与 $I^B$ 为共显性，二者对 $i$ 均为显性。</p>
+<p><strong>自测：</strong>B+ 患者可以接受哪些 ABO/Rh 类型的红细胞？（答案：B+、B−、O+、O−。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

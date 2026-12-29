@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuron Types | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="neuron-types">Neuron Types</h2>
+<p>A <strong>neuron type</strong>, in structural classification, is defined by how many processes (axons and dendrites) extend from the cell body, or <strong>soma</strong>, and how they are arranged.</p>
+<li><strong>Multipolar:</strong> one axon and two or more dendrites arise from the soma. This is the most common type in the human central nervous system and includes motor neurons and most interneurons.</li>
+<li><strong>Bipolar:</strong> two processes, one dendrite and one axon, leave from opposite sides of the soma. Examples include retinal bipolar cells and olfactory receptor neurons.</li>
+<li><strong>Unipolar:</strong> a single process leaves the soma. True unipolar neurons are common in invertebrates, especially insects.</li>
+<li><strong>Pseudounipolar:</strong> a single short stem leaves the soma and splits into a peripheral branch and a central branch. Most sensory neurons of the dorsal root ganglia are of this type. They begin development as bipolar cells, and their two processes then fuse near the soma. Many textbooks, particularly in human anatomy, call these "unipolar."</li>
+<pre class="mermaid">flowchart TD
+    A[How many processes leave the soma?] -->|Three or more| M[Multipolar]
+    A -->|Two| B[Bipolar]
+    A -->|One| C[Does it split into peripheral and central branches?]
+    C -->|Yes| P[Pseudounipolar]
+    C -->|No| U[Unipolar]</pre>
+<p><em>A decision path for classifying a neuron by the processes attached to its soma.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A micrograph shows a round soma in a dorsal root ganglion. One stem emerges and divides in a T shape: one branch runs to the skin and the other into the spinal cord. Classify the neuron.</p>
+<p><strong>Solution:</strong></p>
+<li>Count the processes <em>at the soma</em>, not the branches farther away. There is one.</li>
+<li>Check what that process does. It splits into peripheral and central branches.</li>
+<li>The neuron is <strong>pseudounipolar</strong>.</li>
+<p>Its function follows from its layout. A touch signal travels from the skin toward the spinal cord and can pass through the T-junction without first having to travel through the soma.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher finds two unlabeled cells. Cell X has one long axon and many branching dendrites. Cell Y has a spindle-shaped soma with one process at each end. Which is more likely a spinal motor neuron, and which a sensory cell from the retina or olfactory lining?</p>
+<p><strong>Reasoning:</strong> Cell X is multipolar. Its many dendrites provide a large surface for combining many incoming signals, which suits a motor neuron that must "decide" whether to activate a muscle. Cell Y is bipolar, with a more direct input-to-output path, consistent with a retinal or olfactory cell. Cell X is therefore the likely motor neuron, and Cell Y the sensory-pathway cell.</p>
+<p><strong>Caution:</strong> Shape suggests function but does not prove it. Structural classes (multipolar, bipolar, and so on) answer "What does it look like?" Functional classes (sensory, motor, interneuron) answer "Which way does information go?" Use location and connections to confirm function.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cancer Gene Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cancer-gene-regulation">Cancer Gene Regulation</h2>
+<p><strong>癌症基因调控</strong>是指：细胞在某个层次上对基因表达的控制发生异常，使促进增殖的<strong>原癌基因</strong>活性过高，或使限制增殖、修复DNA的<strong>抑癌基因</strong>活性丧失。异常可能源于DNA突变，也可能在基因编码序列完全正常时发生。癌变通常需要多个这类改变逐步累积。</p>
+<p>| 调控层次 | 典型异常 | 实例 | |---|---|---| | 表观遗传 | 抑癌基因启动子过度甲基化 | 部分结直肠癌中 <em>MLH1</em> 沉默 | | 转录 | 原癌基因转录过强 | 伯基特淋巴瘤中染色体易位使 <em>MYC</em> 紧邻强增强子 | | 转录后 | 微RNA（miRNA）缺失或过量 | 慢性淋巴细胞白血病中 miR-15a/16-1 缺失，使抗凋亡蛋白 BCL2 增多 | | 翻译 | 翻译起始失控 | mTOR 通路过度活跃，增强促增殖蛋白的合成 | | 翻译后 | 蛋白质的修饰或降解异常 | HPV 的 E6 蛋白促使 p53 降解 |</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某肿瘤中，抑癌基因 X 的 DNA 序列和拷贝数均正常，但其 mRNA 和蛋白质几乎检测不到，启动子区的 CpG 位点高度甲基化。异常最可能发生在哪个层次？如何验证？</p>
+<p><strong>分析：</strong></p>
+<li>序列和拷贝数正常，说明编码区突变或基因缺失不是主要原因。</li>
+<li>mRNA 缺乏，提示问题出在转录或 mRNA 稳定性上，蛋白质减少是其结果。</li>
+<li>启动子高度甲基化指向<strong>表观遗传沉默</strong>。</li>
+<p><strong>验证：</strong> 用 DNA 甲基转移酶抑制剂（如地西他滨）处理肿瘤细胞。若甲基化水平下降，且 X 的 mRNA 和蛋白质恢复，就支持上述判断。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>定位异常层次时，可沿“DNA → mRNA → 蛋白质 → 蛋白活性”逐步排查。</p>
+<p><strong>练习：</strong> 另一肿瘤中，p53 的基因序列和 mRNA 水平均正常，但 p53 蛋白很少。加入蛋白酶体抑制剂后，p53 蛋白明显回升。应如何解释？</p>
+<p><strong>解答：</strong> mRNA 正常，说明转录不是瓶颈。阻断蛋白酶体后蛋白回升，说明 p53 能够被合成，但降解过快，属于<strong>翻译后调控</strong>异常。可能的原因是负责给 p53 加泛素标记的 MDM2 过量，下一步应检测 MDM2 水平。若肿瘤由 HPV 引起，还应检测 E6。</p>
+<p>这一推理也关系到治疗：针对上例，可考虑阻断 MDM2 与 p53 结合的药物；而对启动子甲基化造成的沉默，则应考虑表观遗传药物。判断出异常层次，才能选对干预靶点。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

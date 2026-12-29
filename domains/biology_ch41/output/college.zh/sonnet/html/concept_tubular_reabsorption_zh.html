@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tubular Reabsorption | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tubular-reabsorption">Tubular Reabsorption</h2>
+<p><strong>肾小管重吸收</strong>（tubular reabsorption）是指肾小管和集合管将滤液中的水和溶质回收，经组织间液送回肾小管周围毛细血管（髓质中为直小血管）的过程。物质可穿过上皮细胞（跨细胞途径），也可经细胞间隙（旁细胞途径）转运。</p>
+<p>核心动力是基底侧膜上的 $\mathrm{Na^+/K^+}$ ATP 酶：它把 $\mathrm{Na^+}$ 泵出细胞，维持细胞内低钠。$\mathrm{Na^+}$ 顺浓度梯度从管腔进入细胞时，可带动葡萄糖和氨基酸同向转运（继发性主动转运），水则顺渗透梯度跟随。</p>
+<p>各段分工如下：</p>
+<li><strong>近端小管</strong>：回收约 65% 的 $\mathrm{Na^+}$ 和水，正常时回收几乎全部葡萄糖和氨基酸。</li>
+<li><strong>髓袢</strong>：降支主要透水；升支不透水，其中粗段主动回收 NaCl。</li>
+<li><strong>远端小管与集合管</strong>：精细调节。醛固酮促进保钠，抗利尿激素（ADH）增加集合管对水的通透性。</li>
+<h3 id="例题">例题</h3>
+<p>肾小球滤过率（GFR）为 125 mL/min，葡萄糖最大转运量 $T_m = 375$ mg/min。当血糖分别为 100 和 500 mg/dL 时，尿中是否有糖？</p>
+<p><strong>解：</strong> 滤过负荷 $= \text{GFR} \times \text{血浆浓度}$。注意单位换算：100 mg/dL $= 1$ mg/mL。</p>
+<li>血糖 100 mg/dL：滤过负荷为 $125 \times 1 = 125$ mg/min，低于 $T_m$，葡萄糖全部被重吸收，尿糖约为零。</li>
+<li>血糖 500 mg/dL：滤过负荷为 $125 \times 5 = 625$ mg/min，超过 $T_m$，排出量约为 $625 - 375 = 250$ mg/min。</li>
+<p>实际上，血糖约 180–200 mg/dL 时尿中就开始出现葡萄糖，低于按 $T_m$ 算出的 300 mg/dL。这是因为各肾单位的转运能力和滤过量并不一致。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> SGLT2 抑制剂可阻断近端小管的部分葡萄糖重吸收。假设某人血糖为 100 mg/dL，GFR 不变，用药后重吸收上限降至 75 mg/min。每天经尿丢失多少葡萄糖？尿量会如何变化？</p>
+<p><strong>分析步骤：</strong></p>
+<li>求滤过负荷：125 mg/min。</li>
+<li>求排出量：$125 - 75 = 50$ mg/min。</li>
+<li>换算为每日总量：$50 \times 1440 = 72{,}000$ mg，即 72 g。</li>
+<li>推断水的去向：留在管腔内的葡萄糖提高了滤液渗透压，使水的重吸收减少，因此尿量增加（渗透性利尿）。</li>
+<p><strong>解题要诀：</strong> 先算滤过了多少，再看能回收多少，二者之差就是排出量（忽略分泌时）；最后追问溶质的去留如何影响水的移动。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

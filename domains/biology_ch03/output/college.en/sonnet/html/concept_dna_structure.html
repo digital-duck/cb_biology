@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Structure | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-structure">Dna Structure</h2>
+<p><strong>Definition.</strong> DNA (deoxyribonucleic acid) is usually a double helix of two nucleotide strands. Each nucleotide has a deoxyribose sugar, a phosphate group, and one nitrogenous base: adenine (A), thymine (T), guanine (G), or cytosine (C). Covalent phosphodiester bonds link the 3′ carbon of one sugar to the 5′ carbon of the next, forming a sugar-phosphate backbone on the outside. The bases point inward and pair by hydrogen bonding: A with T (two bonds) and G with C (three bonds). Each pair joins a two-ringed purine (A, G) to a one-ringed pyrimidine (T, C), so the helix has a nearly uniform width of about 2 nm. The strands are <strong>antiparallel</strong>: one runs 5′→3′ while its partner runs 3′→5′. In the common B-form, one turn spans about 10.5 base pairs, and adjacent pairs are about 0.34 nm apart. Stacking between neighboring bases also contributes greatly to stability.</p>
+<pre class="mermaid">flowchart LR
+    subgraph S1["Strand 1 (5′ to 3′)"]
+        A["A"] --- G["G"] --- C["C"]
+    end
+    subgraph S2["Strand 2 (3′ to 5′)"]
+        T["T"] --- C2["C"] --- G2["G"]
+    end
+    A -. "2 H-bonds" .- T
+    G -. "3 H-bonds" .- C2
+    C -. "3 H-bonds" .- G2</pre>
+<p><em>A three-base-pair segment: solid lines show backbone connections, and dotted lines show hydrogen bonding between complementary bases.</em></p>
+<p><strong>Worked example.</strong> Find the complement of 5′-ATGCCGTA-3′.</p>
+<li>Pair each base in order: 3′-TACGGCAT-5′.</li>
+<li>Rewrite in the conventional 5′→3′ direction: 5′-TACGGCAT-3′.</li>
+<p>Forgetting to track direction is a common error. Simply swapping bases and labeling the result 5′→3′ from left to right would describe a different molecule.</p>
+<p><strong>Problem-solving application.</strong> A double-stranded DNA fragment is 2,000 base pairs long, and 30% of its bases are adenine. How many hydrogen bonds hold it together, and how long is it?</p>
+<li>Complementary pairing gives $\%A = \%T = 30\%$.</li>
+<li>The remaining 40% is split equally, so $\%G = \%C = 20\%$.</li>
+<li>The fragment has $4000$ bases: $1200$ A, $1200$ T, $800$ G, and $800$ C.</li>
+<li>That means $1200$ A–T pairs and $800$ G–C pairs.</li>
+$$\text{H-bonds} = 1200(2) + 800(3) = 4800$$
+$$\text{Length} \approx 2000 \times 0.34\ \text{nm} = 680\ \text{nm}$$
+<p>Now compare it with another 2,000-bp fragment that is 70% G–C. Under the same solution conditions, the G–C-rich fragment should have a higher melting temperature (the temperature at which half the DNA has separated into single strands), mainly because of stronger base stacking, with the extra hydrogen bonds also contributing. This reasoning helps when designing PCR primers, whose G–C content affects how tightly they bind their targets.</p>
+<p>Note that these base-percentage rules apply to double-stranded DNA. A single strand need not have equal amounts of A and T, so unequal values are a clue that a sample may be single-stranded.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

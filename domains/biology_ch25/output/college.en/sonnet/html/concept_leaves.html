@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaves | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="leaves">Leaves</h2>
+<p><strong>Leaves</strong> are lateral, usually flattened organs specialized for photosynthesis and supplied by <strong>veins</strong>, which are strands of vascular tissue. Xylem in the veins delivers water, and phloem exports sugars. Leaves come in two main types. <strong>Microphylls</strong>, found in lycophytes such as club mosses, are typically small and have a single unbranched vein. <strong>Megaphylls</strong>, found in ferns, gymnosperms, and angiosperms, typically have a branched vein system that can supply a much broader blade. The names describe evolutionary and structural types more than size: pine needles are small but are classified as megaphylls.</p>
+<p>A leaf faces a trade-off. A broad, thin blade intercepts more light and gives $\text{CO}_2$ a short diffusion path, but it also loses water. The waxy <strong>cuticle</strong> limits that loss, while adjustable pores called <strong>stomata</strong> regulate gas exchange.</p>
+<pre class="mermaid">flowchart LR
+    X[Xylem in veins] -->|water| M[Mesophyll cells]
+    A[Air] -->|CO2 through stomata| M
+    L[Light] --> M
+    M -->|sugars| P[Phloem in veins]
+    M -->|O2 and water vapor| O[Out through stomata]</pre>
+<p><em>Movement of materials and energy through a photosynthesizing leaf.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A leaf has a one-sided area of $50\ \text{cm}^2$ and a net photosynthetic rate of $10\ \mu\text{mol CO}_2\ \text{m}^{-2}\,\text{s}^{-1}$. How much $\text{CO}_2$ does it take up in one hour under constant conditions?</p>
+<p>Convert the area: $50\ \text{cm}^2 = 0.0050\ \text{m}^2$. Then multiply rate, area, and time:</p>
+$$10 \times 0.0050 \times 3600 = 180\ \mu\text{mol CO}_2$$
+<p>Since 6 mol of $\text{CO}_2$ yields the equivalent of 1 mol of glucose, this is a net gain of $30\ \mu\text{mol}$ of glucose equivalent, or about $5.4\ \text{mg}$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Two plants of the same species grow side by side, one in full sun and one in deep shade. Predict how their leaves differ and explain why.</p>
+<p><strong>Approach:</strong> Identify the limiting resource in each environment, then connect it to structure.</p>
+<li><strong>Sun leaves</strong> have abundant light but greater heat and water stress. Expect smaller, thicker blades with more layers of palisade mesophyll, which can use intense light, and often a thicker cuticle.</li>
+<li><strong>Shade leaves</strong> are limited mainly by light. Expect broader, thinner blades that capture more light per gram of leaf tissue.</li>
+<p><strong>Check your reasoning:</strong> A thick leaf in shade would spend energy building and maintaining lower cell layers that receive too little light to repay the cost.</p>
+<p><strong>Try it:</strong> A plant has a leaf with one unbranched midvein. Is that enough to call it a microphyll? No. Conifer needles can look this way, so you also need evidence of the plant's lineage, such as whether it is a lycophyte.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

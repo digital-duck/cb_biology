@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cross Bridge Cycle | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cross-bridge-cycle">Cross Bridge Cycle</h2>
+<p><strong>横桥周期</strong>（cross-bridge cycle）是肌球蛋白头部反复结合肌动蛋白、拉动细肌丝、脱离并重新"上膛"的循环。它由 ATP 水解供能，使粗、细肌丝相对滑动。肌丝本身的长度不变，缩短的是肌节。</p>
+<p>启动条件是胞质 $\mathrm{Ca^{2+}}$ 浓度升高：$\mathrm{Ca^{2+}}$ 与肌钙蛋白结合，使原肌球蛋白移位，暴露出肌动蛋白上的结合位点。随后循环分四步：</p>
+<li><strong>结合</strong>：携带 $\mathrm{ADP}$ 和 $\mathrm{P_i}$、处于高能构象的头部结合肌动蛋白，形成横桥。</li>
+<li><strong>动力冲程</strong>：$\mathrm{P_i}$ 释放，头部摆动，将细肌丝拉向肌节中央（M 线）；随后 $\mathrm{ADP}$ 释放。</li>
+<li><strong>脱离</strong>：新的 ATP 结合到头部，使它与肌动蛋白分开。</li>
+<li><strong>复位</strong>：ATP 水解为 $\mathrm{ADP + P_i}$，头部重新回到高能构象。</li>
+<p>注意：ATP 的<strong>结合</strong>导致脱离，ATP 的<strong>水解</strong>为下一次冲程储能。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一个肌节从 $2.4\ \mu m$ 缩短到 $2.0\ \mu m$。若每次动力冲程使细肌丝滑动约 $10\ nm$，需要多少次先后接续的冲程？</p>
+<p><strong>解：</strong> 肌节两端对称地向中央滑动，因此每个半肌节的滑动距离为</p>
+$$\frac{2.4-2.0}{2}\ \mu m = 0.2\ \mu m = 200\ nm$$
+<p>所需接续冲程数为</p>
+$$\frac{200\ nm}{10\ nm}=20$$
+<p>这<strong>不等于</strong>整个肌节只消耗 20 个 ATP。每根粗肌丝有数百个头部，它们各自循环、各自消耗 ATP。各头部交替工作，保证任一时刻总有一些头部抓住细肌丝，防止其滑回。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析此类问题时，先问：<strong>循环会停在哪一步？</strong></p>
+<p>| 条件 | 停滞位置 | 结果 | |---|---|---| | ATP 耗尽（$\mathrm{Ca^{2+}}$ 存在） | 第 3 步之前：无法脱离 | 僵直（尸僵的成因） | | $\mathrm{Ca^{2+}}$ 被移除（ATP 充足） | 第 1 步之前：无法结合 | 肌肉舒张 | | 加入不可水解的 ATP 类似物 | 第 4 步之前：能脱离，不能复位 | 无法继续产生冲程（理想化模型） |</p>
+<p><strong>练习：</strong> 某突变使肌球蛋白释放 $\mathrm{ADP}$ 的速度明显变慢，肌肉缩短速度会怎样？</p>
+<p><strong>推理：</strong> $\mathrm{ADP}$ 不释放，新的 ATP 就无法结合，头部附着在肌动蛋白上的时间随之延长。这些尚未脱离的横桥会阻碍细肌丝继续滑动，因此最大缩短速度<strong>下降</strong>。这说明收缩快慢不仅取决于 ATP 是否充足，也取决于循环中各步骤的速率。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

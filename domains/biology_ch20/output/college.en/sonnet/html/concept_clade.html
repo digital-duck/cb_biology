@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clade | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="clade">Clade</h2>
+<p>A <strong>clade</strong> is a group of organisms consisting of a single common ancestor and <em>all</em> of its descendants. Such a group is called <strong>monophyletic</strong>. Birds form a clade, and so do mammals. On a phylogenetic tree, a clade is any branch you could remove with one "cut," taking everything above the cut with it.</p>
+<p>Two other kinds of groups fail this test. A <strong>paraphyletic</strong> group includes an ancestor but leaves out some of its descendants. A <strong>polyphyletic</strong> group gathers organisms from separate lineages, usually because of a similar trait, without including their most recent common ancestor. "Warm-blooded animals" (birds and mammals) is an example.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Consider this simplified tree of some vertebrates.</p>
+<pre class="mermaid">graph TD
+    A["Amniote ancestor"] --> M["Mammals"]
+    A --> R["Reptile and bird ancestor"]
+    R --> L["Lizards and snakes"]
+    R --> X["Archosaur ancestor"]
+    X --> C["Crocodilians"]
+    X --> B["Birds"]</pre>
+<p><em>A simplified amniote phylogeny, with turtles omitted: crocodilians are more closely related to birds than to lizards.</em></p>
+<p>Is the traditional group "reptiles" (lizards, snakes, and crocodilians) a clade?</p>
+<li><strong>Find the most recent common ancestor</strong> of the group's members. For lizards and crocodilians, it is the reptile and bird ancestor.</li>
+<li><strong>List all descendants</strong> of that ancestor: lizards, snakes, crocodilians, and birds.</li>
+<li><strong>Compare the lists.</strong> Birds are descendants but are excluded, so traditional "reptiles" are paraphyletic. Adding birds makes the group a clade.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher proposes a group called "flying vertebrates," containing birds and bats. Is it a clade?</p>
+<p><strong>Solution:</strong> Bats are mammals, so the most recent common ancestor of birds and bats is the amniote ancestor. Its descendants also include lizards, snakes, crocodilians, and all other mammals. The proposed group omits these, as well as the common ancestor itself, so it is not a clade. Flight evolved independently in the two lineages (<strong>convergent evolution</strong>), making the group polyphyletic.</p>
+<p><strong>Strategy:</strong> To test any proposed group, trace its members back to where their lineages first meet, then follow <em>every</em> branch forward from that point. If you pick up any organism not on your list, the group is not a clade. Judge membership by ancestry, not appearance: a crocodile may look more like a lizard than like a sparrow, but it shares a more recent ancestor with the sparrow.</p>
+<p><strong>Try it:</strong> Using the tree, identify the smallest clade containing both crocodilians and birds. (<em>Answer:</em> the archosaur ancestor and all its descendants.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

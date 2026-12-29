@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antibody Function | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="抗体功能">抗体功能</h2>
+<p><strong>定义</strong>：抗体是浆细胞分泌的Y形蛋白。两个 <strong>Fab段</strong> 负责结合特定抗原，<strong>Fc段</strong>（Y的"柄"）决定结合之后调动哪些免疫机制。主要有三种：</p>
+<li><strong>中和</strong>：抗体结合毒素或病毒的关键部位，阻止其与宿主细胞受体结合。这一步主要依靠Fab段。</li>
+<li><strong>调理作用</strong>：IgG包被病原体后，其Fc段与巨噬细胞、中性粒细胞上的Fc受体结合，促进吞噬。</li>
+<li><strong>激活补体（经典途径）</strong>：C1q结合抗原表面的IgM，或彼此靠近的多个IgG，引发级联反应。产物C3b增强调理作用，C3a和C5a引发炎症，C5b–C9组成膜攻击复合物，裂解靶细胞。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：用胃蛋白酶处理抗毒素IgG，切除大部分Fc段，得到仍连在一起的两个抗原结合臂 $F(ab')_2$。它还保留哪些功能？</p>
+<p><strong>分析</strong>：逐项判断该功能需要抗体的哪一部分。</p>
+<p>| 功能 | 所需结构 | 是否保留 | |---|---|---| | 中和毒素 | 抗原结合位点 | 是 | | 交联抗原 | 至少两个结合位点 | 是 | | Fc受体介导的调理 | Fc段 | 否 | | 经典途径激活补体 | Fc段 | 否 |</p>
+<p><strong>结论</strong>：$F(ab')_2$ 仍能中和毒素，但不能通过Fc段调动吞噬细胞和补体。某些抗蛇毒血清正是利用这一点：保留中和能力，同时降低Fc段相关的不良反应风险。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>解题时可依次问三个问题：<strong>目标是什么？需要阻断还是清除？哪一步依赖Fc段或补体？</strong></p>
+<p><strong>情境一</strong>：要设计一种抗体药物，只阻断某种炎症因子，不希望引起细胞杀伤。 应保留高亲和力的Fab段，并选用效应功能弱的IgG4，或对Fc段进行改造，减少其与Fc受体和C1q的结合。</p>
+<p><strong>情境二</strong>：患者甲缺乏C3，患者乙缺乏C9。谁的免疫缺陷范围更广？ 患者甲。C3是各条补体途径的汇合点，缺乏后C3b调理以及下游的C5a生成和膜攻击复合物形成都会严重受损，易反复发生化脓性细菌感染。患者乙仍有C3b调理作用，主要是裂解能力下降，对奈瑟菌属的易感性增高。</p>
+<p><strong>自测</strong>：某细菌的荚膜能阻止吞噬细胞直接识别它。针对荚膜的抗体为何有效？ <strong>提示</strong>：抗体充当"接头"，Fab段结合荚膜，Fc段结合吞噬细胞；同时激活补体，使C3b沉积在菌体表面，形成双重调理。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

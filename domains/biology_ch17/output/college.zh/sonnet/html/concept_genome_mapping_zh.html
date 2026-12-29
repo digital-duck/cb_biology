@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genome Mapping | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="基因组作图">基因组作图</h2>
+<p><strong>基因组作图</strong>（genome mapping）是整合遗传图谱与物理图谱、确定各条染色体上基因位置的过程。</p>
+<li><strong>遗传图谱</strong>依据减数分裂中的重组频率排列基因和分子标记，单位为厘摩（cM）。1 cM 约对应 1% 的重组频率。</li>
+<li><strong>物理图谱</strong>依据 DNA 序列本身确定实际距离，单位为碱基对（bp、kb、Mb）。常用方法包括限制性酶切作图、荧光原位杂交（FISH）和全基因组测序。</li>
+<p>两种图谱中基因的<strong>顺序</strong>通常一致，但<strong>距离</strong>未必成比例：重组热点处很短的 DNA 可能对应很大的遗传距离，着丝粒附近则重组很少。整合时，需利用同时出现在两张图上的<strong>共同标记</strong>（如 SNP、微卫星）作为“锚点”。</p>
+<h3 id="例题">例题</h3>
+<p>某植物进行测交，得到 1000 个后代。基因 A 与 B 之间有 80 个重组型，B 与 C 之间有 120 个，A 与 C 之间有 200 个重组型（已计入双交换校正）。</p>
+<p><strong>第一步：计算遗传距离。</strong></p>
+$$RF=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>A–B 为 8 cM，B–C 为 12 cM，A–C 为 20 cM。</p>
+<p><strong>第二步：确定顺序。</strong> 距离最远的两个基因位于两端，且 $8+12=20$，因此顺序为 A–B–C。</p>
+<p><strong>第三步：对照物理图谱。</strong> 测序显示 A–B 相距 4 Mb，B–C 相距 1.5 Mb。两个区间的重组率分别为：</p>
+$$\text{A–B}:\ \frac{8}{4}=2\ \text{cM/Mb},\qquad \text{B–C}:\ \frac{12}{1.5}=8\ \text{cM/Mb}$$
+<p>可见 B–C 区间的重组率是 A–B 的 4 倍，可能含有重组热点。</p>
+<h3 id="解题应用-定位致病基因">解题应用：定位致病基因</h3>
+<p><strong>情境：</strong> 某遗传病基因 D 与标记 M1 的重组频率为 2%，与 M2 为 6%，M1 与 M2 相距 8 cM。物理图谱显示 M1 位于 10.0 Mb，M2 位于 14.0 Mb。应在哪里寻找 D？</p>
+<p><strong>分析：</strong></p>
+<li>因 $2+6=8$，D 位于 M1 与 M2 之间，且更靠近 M1。</li>
+<li>假设该区间重组率均匀，则 D 的估计位置为 $10.0+\frac{2}{8}\times 4.0=11.0$ Mb。</li>
+<li>由于重组率实际上并不均匀，11.0 Mb 只是起点。应在其附近检测更多标记，缩小候选区间，再分析区间内的基因，寻找与患病状态共分离的致病变异。</li>
+<p><strong>要点：</strong> 遗传图谱告诉我们“大致在哪两个标记之间”，物理图谱告诉我们“那段 DNA 里实际有什么”。</p>
+<pre class="mermaid">flowchart LR
+    A["杂交或家系数据"] --> B["遗传图谱（cM）"]
+    C["DNA 测序与杂交"] --> D["物理图谱（bp）"]
+    B --> E["用共同标记锚定"]
+    D --> E
+    E --> F["整合图谱"]
+    F --> G["定位基因"]</pre>
+<p><em>图示：遗传图谱与物理图谱通过共同标记整合，进而确定基因在染色体上的位置。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Speciation | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="speciation">Speciation</h2>
+<p><strong>物种形成</strong>（speciation）是指一个原始物种分化为两个或多个新物种的过程。按照常用的<strong>生物学物种概念</strong>，物种是能在自然条件下相互交配并产生可育后代的一群个体。因此，判断新物种是否形成，关键在于种群之间是否出现了<strong>生殖隔离</strong>。（这一标准不适用于无性生殖生物和化石。）</p>
+<p>典型过程是：基因交流受阻，各种群因突变、自然选择和遗传漂变而积累差异，最终形成生殖隔离。主要类型有：</p>
+<li><strong>异域物种形成</strong>：种群被山脉、海洋等地理屏障分开。</li>
+<li><strong>同域物种形成</strong>：没有地理隔离，由多倍化、栖息地或配偶选择分化等引起。</li>
+<p>生殖隔离可分为<strong>合子前隔离</strong>（如繁殖季节、求偶行为不同，阻止受精）和<strong>合子后隔离</strong>（如杂种不能存活或不育）。</p>
+<h3 id="例题-植物的多倍体物种形成">例题：植物的多倍体物种形成</h3>
+<p>两种婆罗门参 <em>Tragopogon dubius</em> 和 <em>T. porrifolius</em> 的染色体数均为 $2n=12$。它们杂交后，经染色体加倍产生了新种 <em>T. mirus</em>。求新种的染色体数，并解释它为何可育。</p>
+<p><strong>解：</strong></p>
+<li>两亲本的配子各含 $n=6$ 条染色体。</li>
+<li>杂种 $F_1$ 含 $6+6=12$ 条染色体。由于两套染色体来自不同物种，减数分裂时难以正常配对，因此 $F_1$ 通常高度不育。</li>
+<li>染色体加倍后，个体含 $2\times12=24$ 条染色体。此时每条染色体都有同源伙伴，可以正常配对，育性得以恢复。</li>
+<li>新种与亲本回交，后代含 $12+6=18$ 条染色体，其中有三套基因组，通常育性很低。可见新种与亲本之间已存在合子后隔离。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一条新河道将某甲虫种群一分为二。很多年后河流干涸，两群甲虫重新相遇。如何判断它们是否已成为两个物种？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>查合子前隔离</strong>：它们在自然条件下是否交配？繁殖期和求偶信号是否一致？</li>
+<li><strong>查合子后隔离</strong>：杂种能否存活？能否产生可育的 $F_2$ 或回交后代？</li>
+<li><strong>查基因流</strong>：利用DNA标记检测两群体之间是否仍有基因交换。</li>
+<p><strong>得出结论：</strong> 若两群甲虫自由交配、后代正常可育，它们仍属同一物种。若几乎不交配，或杂种不育，则支持异域物种形成已经完成。若只在狭窄的接触带偶尔杂交，且杂种适合度较低，则说明分化可能仍在进行中。注意，外形差异或地理分隔本身，都不足以证明新物种已经形成。</p>
+<p><strong>自测：</strong> 两种蛙生活在同一池塘，一种在春季繁殖，另一种在夏季繁殖。这属于哪类隔离？（答案：合子前隔离中的时间隔离。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

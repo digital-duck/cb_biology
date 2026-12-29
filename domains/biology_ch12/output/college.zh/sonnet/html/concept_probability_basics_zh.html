@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Probability Basics | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="概率基础">概率基础</h2>
+<p><strong>概率</strong>衡量某一事件发生的可能性，取值在 $0$（不可能发生）到 $1$（必然发生）之间。它有两种常用算法：</p>
+<li><strong>理论概率</strong>：当各种基本结果出现的可能性相等时，$P=\dfrac{\text{有利结果数}}{\text{全部结果数}}$。</li>
+<li><strong>经验概率</strong>：根据实际观察计算，$P\approx\dfrac{\text{事件发生次数}}{\text{总观察次数}}$。样本越大，经验概率通常越接近理论值。</li>
+<p>遗传学解题常用两条法则：</p>
+<li><strong>乘法法则</strong>：两个独立事件同时发生的概率为 $P(A\text{ 且 }B)=P(A)\times P(B)$。</li>
+<li><strong>加法法则</strong>：两个互斥事件（不能同时发生）中任一发生的概率为 $P(A\text{ 或 }B)=P(A)+P(B)$。</li>
+<h3 id="例题-孟德尔的豌豆">例题：孟德尔的豌豆</h3>
+<p>圆粒（$R$）对皱粒（$r$）为显性。杂合子自交 $Rr \times Rr$ 时，每个亲本产生 $R$ 或 $r$ 配子的概率都是 $\tfrac12$。</p>
+<li>$P(rr)=\tfrac12\times\tfrac12=\tfrac14$（乘法法则）</li>
+<li>$P(Rr)=\tfrac14+\tfrac14=\tfrac12$（$Rr$ 有两种互斥的形成方式）</li>
+<li>$P(\text{圆粒})=P(RR)+P(Rr)=\tfrac14+\tfrac12=\tfrac34$</li>
+<p>因此理论表型比为 $3:1$。孟德尔实际得到 5474 粒圆粒和 1850 粒皱粒，圆粒的经验概率为 $5474/7324\approx0.747$，比值约 $2.96:1$，与理论值非常接近。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> $AaBb \times AaBb$ 中，两对基因独立分配。后代表现为“A 显性、b 隐性”的概率是多少？</p>
+<p>把两对基因分开计算，再相乘：$P=\tfrac34\times\tfrac14=\tfrac{3}{16}$。这比画 16 格的棋盘格更快。</p>
+<p><strong>问题 2：</strong> 两位隐性遗传病携带者生育 3 个孩子，至少 1 个患病的概率是多少？</p>
+<p>遇到“至少一个”，先算其对立事件“全部不患病”：</p>
+$$P=1-\left(\tfrac34\right)^3=\tfrac{37}{64}\approx0.58$$
+<p>注意，每次生育相互独立。即使前两个孩子都患病，第三个孩子患病的概率仍是 $\tfrac14$。</p>
+<p><strong>问题 3：</strong> $Rr \times Rr$ 的一粒圆粒后代是杂合子的概率是多少？</p>
+<p>已知它是圆粒，$rr$ 已被排除，只需在圆粒范围内计算：</p>
+$$P=\frac{1/2}{3/4}=\frac23$$
+<p><strong>解题要点：</strong> 先明确已知条件，再判断事件之间的关系：“同时发生”且相互独立时用乘法，“任一发生”且互斥时用加法。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

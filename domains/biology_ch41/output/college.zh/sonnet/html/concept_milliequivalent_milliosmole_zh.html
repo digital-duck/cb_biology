@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milliequivalent Milliosmole | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="milliequivalent-milliosmole">Milliequivalent Milliosmole</h2>
+<h3 id="定义">定义</h3>
+<p>溶液中的电解质会解离成离子。只知道质量或物质的量，还不足以说明它带多少电荷、产生多少渗透活性粒子，因此临床和生理学常用以下两种单位。</p>
+<p><strong>毫当量（mEq）</strong>衡量离子所带电荷的量。$z$ 为离子价数：</p>
+$$\text{mEq}=\text{mmol}\times|z|$$
+<p><strong>毫渗量（mOsm）</strong>衡量溶解粒子的数目。$i$ 为每个化学式单位解离出的粒子数（理想情况）：</p>
+$$\text{mOsm}=\text{mmol}\times i$$
+<p>例如，1 mmol $\text{CaCl}_2$ 解离为 1 mmol $\text{Ca}^{2+}$ 和 2 mmol $\text{Cl}^-$：阳离子、阴离子各为 2 mEq，总渗量为 3 mOsm。葡萄糖不解离，1 mmol 即 1 mOsm，且不贡献 mEq。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong>0.9% 氯化钠溶液（每升含 9.0 g，$M=58.44\ \text{g/mol}$）的 $\text{Na}^+$ 浓度和渗量浓度是多少？</p>
+<p><strong>解：</strong></p>
+$$c=\frac{9000\ \text{mg/L}}{58.44\ \text{mg/mmol}}=154\ \text{mmol/L}$$
+<li>$\text{Na}^+$ 为一价，故浓度为 154 mEq/L，$\text{Cl}^-$ 同样为 154 mEq/L。</li>
+<li>$i=2$，故理想渗量浓度为 $308\ \text{mOsm/L}$。</li>
+<p>实际溶液中离子间存在相互作用，有效渗量略低于理想值（约 286 mOsm/L），与血浆接近。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问：</strong>10 mL 的 10% 氯化钙溶液（含 1.0 g $\text{CaCl}_2\cdot 2\text{H}_2\text{O}$，$M=147.0\ \text{g/mol}$）提供多少 mEq 钙？渗量浓度是多少？</p>
+<p><strong>第一步：换算为 mmol。</strong>摩尔质量须包含结晶水：</p>
+$$n=\frac{1000}{147.0}=6.80\ \text{mmol}$$
+<p><strong>第二步：计算电荷量。</strong></p>
+$$6.80\times 2=13.6\ \text{mEq}\ \text{Ca}^{2+}$$
+<p><strong>第三步：计算渗透粒子。</strong>结晶水溶解后成为溶剂的一部分，不计为溶质粒子，故 $i=3$：</p>
+$$\frac{6.80\times 3\ \text{mOsm}}{0.010\ \text{L}}\approx 2040\ \text{mOsm/L}$$
+<p><strong>判断：</strong>该值约为血浆渗量（约 290 mOsm/L）的 7 倍，属于高渗溶液，静脉给药时须注意给药速度和血管刺激。</p>
+<p><strong>解题要诀：</strong>先把质量换算为 mmol；问电荷就乘价数，问渗透效应就乘粒子数。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

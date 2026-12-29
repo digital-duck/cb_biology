@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semelparity And Iteroparity | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="semelparity-and-iteroparity">Semelparity And Iteroparity</h2>
+<p><strong>单次生殖</strong>（semelparity）指生物一生只繁殖一次，把积累的资源大量投入这一次生殖，随后死亡，如太平洋鲑鱼（大麻哈鱼属）和多种龙舌兰。<strong>多次生殖</strong>（iteroparity）指生物一生中可繁殖多次，如橡树和人类。两者的核心是<strong>权衡</strong>：当前生殖投入越多，留给自身生存和未来生殖的资源通常越少。</p>
+<p>哪种策略更有利？可以比较种群的年增长倍数 $\lambda$。考虑一个简化模型：两类生物都在1岁时成熟，幼体存活到成熟的概率为 $c$。</p>
+<li>单次生殖者产 $B_s$ 个后代后死亡：$\lambda_s = cB_s$</li>
+<li>多次生殖者每年产 $B_i$ 个后代，成体年存活率为 $s$：$\lambda_i = cB_i + s$</li>
+<p>因此，只有当 $\lambda_s > \lambda_i$，即 $B_s - B_i > s/c$ 时，单次生殖才占优势。也就是说，“孤注一掷”多生的后代，必须足以弥补放弃的成体存活机会。</p>
+<h3 id="例题">例题</h3>
+<p>某植物的幼体存活率 $c = 0.01$，成体存活率 $s = 0.6$。多年生型每年产 $B_i = 100$ 粒种子，一次结实型产 $B_s = 150$ 粒。哪一型增长更快？</p>
+<p><strong>解：</strong></p>
+$$\lambda_s = 0.01 \times 150 = 1.5$$
+$$\lambda_i = 0.01 \times 100 + 0.6 = 1.6$$
+<p>多次生殖型增长更快。单次生殖型要想胜出，种子数必须超过 $B_i + s/c = 160$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 食草动物增多，使上述多年生型的成体存活率降到 $s = 0.3$，其他条件不变。选择方向会改变吗？</p>
+<p><strong>分析步骤：</strong></p>
+<li>找出受影响的参数：只有 $s$ 下降。</li>
+<li>重新计算：$\lambda_i = 1.0 + 0.3 = 1.3$，低于 $\lambda_s = 1.5$。</li>
+<li>得出结论：自然选择转而有利于单次生殖型。</li>
+<p>由此可归纳出一般规律：<strong>成体存活率低、幼体存活率相对高</strong>时，倾向于单次生殖；<strong>成体存活率高、幼体存活率低或波动大</strong>时，倾向于多次生殖。其中“波动大”的作用超出了上述恒定参数模型：多次繁殖相当于分散风险，避免全部后代恰好遇上坏年份。</p>
+<p>解题时还要注意两点。第一，单次生殖不等于寿命短：有些龙舌兰生长十几年甚至数十年才开花。第二，不能只比较单次产子数，必须同时考虑成体和幼体的存活率。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

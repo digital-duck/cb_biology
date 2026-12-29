@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollination | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pollination-授粉">Pollination（授粉）</h2>
+<p><strong>定义</strong></p>
+<p>授粉是指花粉从花药（裸子植物为雄球花）转移到柱头（裸子植物为雌球花的胚珠）的过程。在被子植物中，相容的花粉落在柱头上后萌发出花粉管，穿过花柱到达胚珠，将两个精细胞送入胚囊，完成双受精。因此，<strong>授粉不等于受精</strong>：授粉是花粉的"运输与到达"，受精是配子的融合。裸子植物的花粉则通常经珠孔进入胚珠，没有柱头和花柱。</p>
+<p>按花粉来源，授粉可分为自花传粉（同一朵花）、同株异花传粉和异株异花传粉。前两者在遗传上都属于自交。按媒介，可分为风媒、水媒和动物媒。风媒花通常花被不显著、花粉量大而轻、柱头呈羽毛状；虫媒花常有鲜艳花瓣、气味或花蜜，花粉较黏。</p>
+<pre class="mermaid">flowchart LR
+    A["花药释放花粉"] --> B["媒介传粉：风、水或动物"]
+    B --> C["花粉落到柱头"]
+    C --> D{"是否相容"}
+    D -->|是| E["花粉管萌发并伸长"]
+    D -->|否| F["萌发或伸长受阻"]
+    E --> G["进入胚珠，双受精"]</pre>
+<p><em>图示：被子植物从授粉到受精的主要步骤。</em></p>
+<p><strong>例题</strong></p>
+<p>某植物花瓣退化，花丝细长并伸出花外，花粉干燥轻小，柱头呈羽毛状。它最可能如何传粉？</p>
+<p><strong>分析：</strong> 花丝外露便于花粉随气流散出；轻而干的花粉易于飘散；羽毛状柱头增大了捕获面积；花瓣退化说明它不依赖视觉信号吸引动物。因此最可能是<strong>风媒传粉</strong>，玉米和许多禾本科植物即属此类。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 学生想检验某种花能否不依靠外来花粉结实，应如何设计实验？</p>
+<p><strong>思路：</strong> 在开花前选取大量相似花蕾，随机分为三组：</p>
+<li><strong>套袋组</strong>：套防虫、防花粉的袋，不做其他处理，检验能否自动自花授粉。</li>
+<li><strong>人工异花授粉组</strong>：去雄、套袋，待柱头成熟时授以另一植株的花粉，再套袋，作为阳性对照。</li>
+<li><strong>自然组</strong>：不处理，反映自然条件下的结实水平。</li>
+<p>比较结实率（结实花数 ÷ 处理花数）和每个果实的种子数。若套袋组几乎不结实，而异花授粉组正常结实，说明该植物不能有效地自动自花授粉。但原因可能是自交不亲和，也可能只是花粉无法自行到达柱头。要区分两者，需增加<strong>人工自花授粉组</strong>：若人工授以自身花粉仍不结实，才支持自交不亲和；若能结实，则说明限制因素在于花粉传递。此外，还需排除无融合生殖：去雄并套袋、不授粉，若仍结出种子，说明种子可不经受精形成。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

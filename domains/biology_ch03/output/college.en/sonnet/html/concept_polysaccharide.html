@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polysaccharide | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="polysaccharide">Polysaccharide</h2>
+<p>A <strong>polysaccharide</strong> is a carbohydrate polymer made of many monosaccharides joined by <strong>glycosidic bonds</strong>. Each bond forms by a condensation (dehydration) reaction that releases one water molecule. Breaking it by hydrolysis consumes one water molecule.</p>
+<p>A polysaccharide's properties depend on its monomer, its linkage type, and its branching:</p>
+<p>| Polysaccharide | Monomer | Linkages | Shape | Role | |---|---|---|---|---| | Starch (amylose and amylopectin) | glucose | α-1,4; α-1,6 branches in amylopectin | coiled; amylopectin branched | energy storage in plants | | Glycogen | glucose | α-1,4 and α-1,6 | highly branched | energy storage in animals and fungi | | Cellulose | glucose | β-1,4 | straight | plant cell walls | | Chitin | N-acetylglucosamine | β-1,4 | straight | fungal walls, arthropod exoskeletons |</p>
+<p>The α/β difference matters. α-linked chains tend to coil, making compact stores. β-linked chains lie flat and hydrogen-bond into strong fibers. Human digestive enzymes hydrolyze the α-1,4 bonds of starch but not the β-1,4 bonds of cellulose.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>What is the molar mass of a polysaccharide built from 1,000 glucose units?</strong></p>
+<p>Linking $n$ monomers into one molecule, branched or unbranched but without rings, requires $n-1$ glycosidic bonds:</p>
+$$n\,\mathrm{C_6H_{12}O_6} \rightarrow \text{polysaccharide} + (n-1)\,\mathrm{H_2O}$$
+<p>Using 180.16 g/mol for glucose and 18.02 g/mol for water:</p>
+$$M = 1000(180.16) - 999(18.02) \approx 1.62 \times 10^5 \text{ g/mol}$$
+<p>Simply multiplying 1,000 by 180.16 would overestimate the mass by about 11%.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>An amylose molecule and a glycogen molecule each contain 1,000 glucose units. Glycogen has a branch point about every 10 units. Which can release glucose faster?</strong></p>
+<li><strong>Identify where the enzyme acts.</strong> Glycogen phosphorylase, and the plant enzyme starch phosphorylase, remove glucose units from <em>nonreducing ends</em>.</li>
+<li><strong>Count the ends.</strong> Unbranched amylose has one nonreducing end. Each branch adds another, so a molecule with $b$ branch points has $b+1$.</li>
+<li><strong>Apply the numbers.</strong> Glycogen has $b \approx 1000/10 = 100$, giving about 101 nonreducing ends.</li>
+<li><strong>Interpret.</strong> Glycogen offers about 100 times as many starting points, so it can release glucose much faster. The actual speedup also depends on how much enzyme is available and on a debranching enzyme, which is needed to get past the α-1,6 branch points.</li>
+<p>This explains why branching suits animals, which may need fuel within seconds during exercise. When solving similar problems, check the linkage (which enzymes can cut it?) and then the architecture (how many sites can they reach?).</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

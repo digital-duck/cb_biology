@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Founder Effect | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="founder-effect">Founder Effect</h2>
+<p><strong>奠基者效应</strong>（founder effect）是指：原种群中的一小部分个体迁出，建立起一个新的隔离种群，由于这些“奠基者”携带的基因不能代表原种群，新种群的等位基因频率因此与原种群不同。它是<strong>遗传漂变</strong>的一种特殊形式，变化来自随机抽样，而不是因为某个等位基因更有利于生存或繁殖。</p>
+<p>奠基者效应通常带来三种结果：原本罕见的等位基因可能变得常见；某些等位基因可能完全丢失；新种群的遗传多样性往往低于原种群。奠基者越少，出现明显偏差的可能性越大。</p>
+<h3 id="例题">例题</h3>
+<p>某大陆种群中，隐性等位基因 $a$ 的频率为 $q=0.01$。10 个二倍体个体迁到一座孤岛，其中恰好有 1 个杂合子 $Aa$，其余均为 $AA$。求奠基种群中 $a$ 的频率。</p>
+<p><strong>解：</strong> 10 个二倍体个体共有 $2\times10=20$ 个等位基因，其中只有 1 个是 $a$：</p>
+$$q'=\frac{1}{20}=0.05$$
+<p>频率一下子升至原来的 5 倍。如果该岛种群此后随机交配，且频率保持不变，则患病个体（$aa$）的预期比例为 $q'^2=0.0025$，而原种群中仅为 $q^2=0.0001$，相差 25 倍。</p>
+<p>现实中的例子是美国宾夕法尼亚州兰开斯特县的阿米什人：一种罕见的遗传病 Ellis–van Creveld 综合征（表现包括身材矮小和多指）在该群体中明显高发，其致病等位基因可追溯到少数早期移民。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 原种群中某中性等位基因的频率为 $0.10$。若随机抽取 5 个二倍体个体作为奠基者，该等位基因在新种群中一开始就丢失的概率是多少？若奠基者为 50 人呢？</p>
+<p><strong>思路：</strong> 假设原种群很大，每个等位基因的抽取相互独立。“丢失”意味着 $2N$ 个等位基因全都不是它：</p>
+$$P(\text{丢失})=(1-0.10)^{2N}$$
+<li>当 $N=5$ 时：$0.9^{10}\approx 0.35$</li>
+<li>当 $N=50$ 时：$0.9^{100}\approx 0.000027$</li>
+<p><strong>结论：</strong> 仅有 5 个奠基者时，约有三分之一的机会丢失该等位基因；有 50 个时则几乎不会丢失。</p>
+<p><strong>辨析提示：</strong> 奠基者效应与<strong>瓶颈效应</strong>都是小样本引起的漂变。判断时要看种群变小的原因：少数个体<strong>迁出并建立新种群</strong>，属于奠基者效应；原种群因灾害等原因<strong>数量骤减</strong>，属于瓶颈效应。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

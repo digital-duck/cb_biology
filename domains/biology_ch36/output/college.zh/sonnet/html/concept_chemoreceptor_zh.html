@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemoreceptor | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemoreceptor">Chemoreceptor</h2>
+<p><strong>化学感受器（chemoreceptor）</strong>是能把化学刺激转换为电信号的感受细胞或受体结构，这一过程称为<strong>信号转导</strong>。味觉和嗅觉都以它为基础：化学分子或离子先与细胞膜上的受体蛋白或离子通道作用，引起膜电位改变，信号最终传到脑。</p>
+<p>| 感觉 | 主要刺激 | 转导机制 | |---|---|---| | 嗅觉 | 气味分子 | G蛋白偶联受体（GPCR） | | 甜、鲜、苦 | 糖、氨基酸、苦味物质 | GPCR | | 咸、酸 | $\mathrm{Na^+}$、$\mathrm{H^+}$ | 离子通道 |</p>
+<p>嗅觉感受细胞本身就是神经元，可直接产生动作电位。味觉感受细胞则是特化的上皮细胞，需要释放化学信使来激活感觉神经纤维。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong>某药物能抑制嗅觉神经元中的腺苷酸环化酶。闻到气味时，该神经元的反应会怎样变化？</p>
+<p><strong>分析：</strong>沿信号通路逐步推理：</p>
+<li>气味分子结合GPCR；</li>
+<li>G蛋白被激活；</li>
+<li>腺苷酸环化酶把 ATP 转化为 cAMP；</li>
+<li>cAMP 打开阳离子通道，$\mathrm{Na^+}$ 和 $\mathrm{Ca^{2+}}$ 内流；</li>
+<li>$\mathrm{Ca^{2+}}$ 打开 $\mathrm{Cl^-}$ 通道，$\mathrm{Cl^-}$ 外流，进一步去极化；</li>
+<li>去极化达到阈值，产生动作电位。</li>
+<p>药物阻断了第3步。气味分子仍能结合受体，但 cAMP 无法正常增加，因此去极化减弱或消失，动作电位减少。<strong>结论：受体“结合”了刺激，不等于细胞一定产生信号。</strong></p>
+<h3 id="解题应用-组合编码">解题应用：组合编码</h3>
+<p><strong>问题：</strong>假设有3种嗅觉受体 A、B、C，每种只有“激活”和“未激活”两种状态。气味甲激活 A、B，气味乙激活 B、C。脑能否区分它们？这套系统最多能编码多少种气味模式？</p>
+<p><strong>解答：</strong>甲的模式为 $(1,1,0)$，乙为 $(0,1,1)$。两者虽然都激活 B，但整体模式不同，因此可以区分。排除三种受体全未激活的情况，最多有</p>
+$$2^3-1=7$$
+<p>种模式。</p>
+<p>这就是<strong>组合编码</strong>：一种气味分子可激活多种受体，一种受体也可识别多种分子。人类约有400种功能性嗅觉受体，因而能分辨的气味远多于受体种类。实际反应还有强弱之分，信息量比这个开关模型更丰富。</p>
+<p><strong>解题思路：</strong>遇到化学感受问题，依次追问：刺激是什么？作用于哪种受体或通道？哪一步改变了膜电位？信号如何传给神经系统？若涉及辨别多种物质，再比较各受体的整体激活模式。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

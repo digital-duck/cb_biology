@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meiosis Ii | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="meiosis-ii">Meiosis Ii</h2>
+<p><strong>减数第二次分裂（meiosis II）</strong>是减数分裂的第二次细胞分裂：姐妹染色单体彼此分离，使减数第一次分裂产生的两个单倍体细胞最终形成四个单倍体细胞。它与减数第一次分裂之间通常只有短暂间隔，且<strong>不再复制 DNA</strong>。</p>
+<p>其过程与有丝分裂相似：</p>
+<li><strong>前期 II</strong>：纺锤体重新形成。</li>
+<li><strong>中期 II</strong>：染色体单列排在赤道板上。</li>
+<li><strong>后期 II</strong>：着丝粒处的黏连蛋白被切断，姐妹染色单体分开，移向两极。</li>
+<li><strong>末期 II 与胞质分裂</strong>：核膜重建，细胞一分为二。</li>
+<p>与有丝分裂的关键区别在于：进行减数第二次分裂的细胞是单倍体；并且由于减数第一次分裂中发生过交叉互换，两条姐妹染色单体的遗传信息可能不完全相同。</p>
+<pre class="mermaid">flowchart TD
+    A["初级性母细胞 2n=4，DNA 为 4C"] -->|"减数第一次分裂：同源染色体分离"| B["细胞甲 n=2，2C"]
+    A --> C["细胞乙 n=2，2C"]
+    B -->|"减数第二次分裂：染色单体分离"| D["子细胞 n=2，1C"]
+    B --> E["子细胞 n=2，1C"]
+    C --> F["子细胞 n=2，1C"]
+    C --> G["子细胞 n=2，1C"]</pre>
+<p><em>图示：以 $2n=4$ 的细胞为例，两次分裂中染色体数与 DNA 含量的变化。</em></p>
+<h3 id="例题">例题</h3>
+<p>某动物 $2n=8$。求后期 II 时一个细胞中的染色体数，以及每个子细胞的染色体数。</p>
+<p><strong>解：</strong>减数第一次分裂后，每个细胞有 $n=4$ 条染色体，每条含两条染色单体。后期 II 着丝粒分开，每条染色单体成为独立的染色体，因此细胞中暂时有 $8$ 条染色体。胞质分裂后，每个子细胞得到 $4$ 条。注意：后期 II 的染色体数虽然等于 $2n$，细胞中却没有成对的两套同源染色体。</p>
+<h3 id="解题应用-判断不分离发生在哪一次分裂">解题应用：判断不分离发生在哪一次分裂</h3>
+<p>一个 $AaX^BY$ 的精原细胞产生了一个基因型为 $AX^BX^B$ 的精子（不考虑基因突变和交叉互换）。错误发生在何时？</p>
+<p><strong>分析步骤：</strong></p>
+<li>精子含两个 $X^B$，而正常情况下应只含一条性染色体。</li>
+<li>X 与 Y 是同源染色体，应在减数第一次分裂时分开。这里没有 Y，说明第一次分裂中 X、Y 分离正常。</li>
+<li>两个 $X^B$ 来自同一条染色体复制出的姐妹染色单体，它们应在后期 II 分开，却进入了同一个细胞。</li>
+<p><strong>结论：</strong>X 染色体在<strong>减数第二次分裂</strong>时发生不分离。同一次级精母细胞产生的另一个精子为 $A$，不含性染色体；另一个次级精母细胞产生的两个精子均为 $aY$。</p>
+<p><strong>解题要诀：</strong>异常配子中若含一对同源染色体（如 $XY$），错误在第一次分裂；若含两条来自姐妹染色单体的相同染色体（如 $X^BX^B$ 或 $YY$），在无交叉互换等干扰时，错误在第二次分裂。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

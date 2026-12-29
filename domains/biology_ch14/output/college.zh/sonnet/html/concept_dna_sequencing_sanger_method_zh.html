@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Sequencing Sanger Method | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-sequencing-sanger-method">Dna Sequencing Sanger Method</h2>
+<p><strong>Sanger 测序法</strong>（又称链终止法）是一种读取 DNA 碱基顺序的技术。它利用 DNA 聚合酶合成互补链，并在反应中掺入少量<strong>双脱氧核苷三磷酸（ddNTP）</strong>。普通的 dNTP 在脱氧核糖 3′ 位带有羟基（–OH），下一个核苷酸靠它形成磷酸二酯键；ddNTP 的 3′ 位只有氢（–H），一旦掺入，链的延伸立即终止。</p>
+<p>反应体系包括模板链、引物、DNA 聚合酶、四种 dNTP，以及分别带不同荧光标记的四种 ddNTP。由于 ddNTP 的掺入是随机的，最终会得到一系列长度各异的片段，每个片段末端的荧光颜色表明该位置的碱基。毛细管电泳按长度分离这些片段（短者先到达检测器），依次读出颜色，即得到新合成链的 5′→3′ 序列。</p>
+<pre class="mermaid">flowchart LR
+    A["模板链 + 引物"] --> B["聚合酶延伸<br>dNTP + 少量荧光 ddNTP"]
+    B --> C["随机终止<br>产生不同长度片段"]
+    C --> D["毛细管电泳<br>按长度分离"]
+    D --> E["激光检测末端颜色"]
+    E --> F["读出新链序列 5′→3′"]</pre>
+<p><em>图：Sanger 测序从链终止反应到读出序列的流程。</em></p>
+<h3 id="例题">例题</h3>
+<p>电泳检测到的片段（不计引物，长度从短到长）末端碱基如下：</p>
+<p>| 长度（nt） | 1 | 2 | 3 | 4 | 5 | 6 | |---|---|---|---|---|---|---| | 末端 ddNTP | G | A | T | T | C | A |</p>
+<p>求模板链序列。</p>
+<p><strong>解：</strong></p>
+<li>从短到长读取，得新合成链：5′-GATTCA-3′。</li>
+<li>模板链与它互补且反向平行：3′-CTAAGT-5′。</li>
+<li>按惯例写成 5′→3′ 方向：<strong>5′-TGAATC-3′</strong>。</li>
+<p>常见错误是把凝胶读出的序列直接当作模板序列。读到的始终是<strong>新合成链</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某学生做测序时，误将 ddNTP 的浓度调得远高于正常值。结果会怎样？</p>
+<p><strong>分析：</strong> 每一步掺入时，ddNTP 与相应的 dNTP 相互竞争。ddNTP 比例越高，链越早终止，因此短片段过多、长片段极少，只能读出靠近引物的一小段序列。反之，若 ddNTP 过少，短片段信号很弱，引物附近的序列难以读清。</p>
+<p><strong>练习：</strong> 若反应中完全没有 dATP（但有荧光 ddATP），新链会在何处停止？</p>
+<p><strong>答案：</strong> 在第一个需要掺入 A 的位置（即模板上第一个 T 处）全部终止。此时只能掺入 ddATP，而它不允许继续延伸，所以该位置之后的序列无法读出。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardiac Conduction System | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cardiac-conduction-system">Cardiac Conduction System</h2>
+<h3 id="定义">定义</h3>
+<p><strong>心脏传导系统</strong>是由特化心肌细胞构成的电信号网络。它能自发产生兴奋，并按固定顺序传遍心脏，使心房先收缩、心室后收缩。兴奋的传导路径为：</p>
+<p><strong>窦房结 → 心房肌 → 房室结 → 希氏束 → 左、右束支 → 浦肯野纤维 → 心室肌</strong></p>
+<li><strong>窦房结</strong>是正常起搏点，固有节律约 60–100 次/分。交感神经使其加快，迷走神经使其减慢。</li>
+<li><strong>房室结</strong>使信号延迟约 0.1 秒，让心室在收缩前充分充盈。</li>
+<li><strong>希氏束与浦肯野系统</strong>传导迅速，使心室近乎同步收缩。</li>
+<li>下级组织可作为“备用起搏点”：房室交界区约 40–60 次/分，心室约 20–40 次/分。</li>
+<p><strong>心电图（ECG）</strong>在体表记录心肌整体的电活动：P 波代表心房去极化，QRS 波群代表心室去极化，T 波代表心室复极化。</p>
+<h3 id="例题-读一段心电图">例题：读一段心电图</h3>
+<p><strong>已知：</strong>走纸速度 25 mm/s（每小格 1 mm = 0.04 s，每大格 = 0.20 s）。节律整齐，相邻 R 波相距 4 大格；PR 间期占 4 小格，QRS 波群占 2 小格；每个 P 波后都有 QRS 波群。</p>
+<p><strong>解：</strong></p>
+<li>心率：$\dfrac{60}{4 \times 0.20} = 75$ 次/分，在 60–100 的正常范围内。</li>
+<li>PR 间期：$4 \times 0.04 = 0.16$ s（正常为 0.12–0.20 s），房室传导正常。</li>
+<li>QRS 时限：$2 \times 0.04 = 0.08$ s（通常小于 0.12 s），心室内传导正常。</li>
+<p><strong>结论：</strong>在 P 波形态为窦性的前提下，这是正常窦性心律。</p>
+<h3 id="解题应用-定位传导故障">解题应用：定位传导故障</h3>
+<p>分析时依次提问：P 波是否规则出现？P 与 QRS 是否一一对应？PR 和 QRS 是否超出正常范围？</p>
+<p><strong>病例 A：</strong>PR 间期恒为 0.28 s，每个 P 波后都有 QRS。信号全部下传，只是延迟过长，属于<strong>一度房室传导阻滞</strong>。</p>
+<p><strong>病例 B：</strong>P 波频率 80 次/分，QRS 频率 35 次/分，两者毫无固定关系，QRS 宽大。这说明心房信号完全无法下传，心室由自身的备用起搏点驱动，属于<strong>三度（完全性）房室传导阻滞</strong>。心输出量可能严重不足，常需植入人工起搏器。</p>
+<p><strong>自测：</strong>若 QRS 时限为 0.14 s，但每个 QRS 前都有 P 波且 PR 间期正常，故障最可能在哪里？（提示：束支传导阻滞使一侧心室只能经较慢的心肌细胞间传导来激活。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

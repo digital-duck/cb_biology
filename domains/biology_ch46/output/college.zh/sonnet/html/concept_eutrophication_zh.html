@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eutrophication | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="eutrophication-富营养化">Eutrophication(富营养化)</h2>
+<p><strong>定义</strong>:富营养化是指水体因氮(N)、磷(P)等营养物质输入过多,导致藻类和蓝细菌等暴发性增殖,进而使水中溶解氧(DO)耗竭、鱼类及底栖动物死亡的过程。营养物质主要来自农田化肥径流、生活污水和畜禽粪便。</p>
+<p>其因果链的关键在于:藻类白天光合作用虽释放氧气,但表层藻华遮挡阳光,使水下植物死亡;死亡的藻类和植物沉入水底,被好氧细菌分解,大量消耗氧气。若水体分层(上暖下冷),底层得不到氧气补充,就会形成缺氧区(通常指 DO < 2 mg/L)。</p>
+<pre class="mermaid">flowchart TD
+    A[氮磷径流输入] --> B[藻类暴发性增殖]
+    B --> C[遮光导致水下植物死亡]
+    B --> D[藻类死亡沉降]
+    C --> E[细菌分解有机物]
+    D --> E
+    E --> F[溶解氧耗竭]
+    G[水体分层阻碍复氧] --> F
+    F --> H[鱼类与底栖动物死亡]</pre>
+<p><em>图:富营养化从营养输入到动物死亡的因果链。</em></p>
+<p><strong>例题</strong>:藻类的平均元素组成常用雷德菲尔德比(Redfield ratio)表示,即 C:N:P = 106:16:1(物质的量之比)。某湖泊中 N 浓度为 1.40 mg/L,P 浓度为 0.050 mg/L,哪种元素是限制性营养物?</p>
+<p>先换算为物质的量浓度:</p>
+$$
+c(\text{N})=\frac{1.40}{14.0}=0.100\ \text{mmol/L},\qquad c(\text{P})=\frac{0.050}{31.0}\approx 0.00161\ \text{mmol/L}
+$$
+<p>N:P ≈ 62:1,远大于 16:1,说明氮相对过剩,<strong>磷是限制性营养物</strong>。因此控制磷输入最能抑制藻华。</p>
+<p><strong>解题应用</strong>:一个农业流域下游的水库夏季频繁死鱼。请按以下思路分析:</p>
+<li><strong>诊断</strong>:分别测定清晨和午后、表层和底层的 DO。若表层午后 DO 很高,而清晨明显下降、底层接近零,则符合富营养化特征。</li>
+<li><strong>找限制因子</strong>:测定总氮与总磷,计算摩尔比。高于 16:1 提示磷限制,低于 16:1 提示氮限制。实际判断还应结合营养添加实验。</li>
+<li><strong>选择措施</strong>:在河岸种植植被缓冲带、按土壤检测结果精准施肥、升级污水处理厂的除磷工艺。曝气只能暂时缓解缺氧,不能消除根本原因。</li>
+<p><strong>自测</strong>:若另一水体的 N:P 摩尔比为 8:1,只削减磷是否足够?提示:此时氮更可能是限制因子,但某些蓝细菌能固定大气中的氮气,所以通常需要氮、磷协同控制。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

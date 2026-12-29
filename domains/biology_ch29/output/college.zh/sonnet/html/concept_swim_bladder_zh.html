@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swim Bladder | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="swim-bladder">Swim Bladder</h2>
+<p><strong>鱼鳔</strong>（swim bladder）是许多硬骨鱼体内的充气囊，胚胎期由消化管向外突出发育而成，主要功能是调节浮力。它与肺是<strong>同源器官</strong>：两者源自共同祖先的同一结构，现有证据表明该祖先器官更像肺。并非所有硬骨鱼都有鳔，例如许多底栖鱼类已将其丢失。</p>
+<p>鱼鳔分两类：</p>
+<li><strong>喉鳔类</strong>（如鲤鱼）：有鳔管与消化道相通，可经口吞气或排气。</li>
+<li><strong>闭鳔类</strong>（如鲈鱼）：无鳔管，靠<strong>气腺</strong>和逆流交换结构<strong>迷网</strong>（rete mirabile）向鳔内分泌气体，经卵圆区重吸收气体。气腺分泌乳酸使血液酸化，促使血红蛋白释放 $O_2$。</li>
+<p>鱼体平均密度等于周围水的密度时，即达到<strong>中性浮力</strong>，无需持续游动也能停留在某一深度。</p>
+<h3 id="例题">例题</h3>
+<p>一条鱼质量为 $1000\ \text{g}$，不计鳔时身体密度为 $1.07\ \text{g/cm}^3$，海水密度为 $1.026\ \text{g/cm}^3$。要达到中性浮力，鳔的体积应为多少？（忽略气体质量）</p>
+<p><strong>解：</strong></p>
+<p>身体组织体积：$V_b = 1000/1.07 \approx 934.6\ \text{cm}^3$</p>
+<p>中性浮力所需总体积：$V_t = 1000/1.026 \approx 974.7\ \text{cm}^3$</p>
+<p>鳔体积：$V_s = V_t - V_b \approx 40.1\ \text{cm}^3$，约占总体积的 $4\%$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 上述鱼在 $30\ \text{m}$ 深处（约 $4\ \text{atm}$）保持中性浮力，突然被带到 $10\ \text{m}$ 处（约 $2\ \text{atm}$）。若气体量和温度不变，且鳔可自由膨胀，会发生什么？</p>
+<p><strong>第一步：</strong> 由玻意耳定律 $P_1V_1 = P_2V_2$：</p>
+$$V_2 = \frac{4 \times 40.1}{2} = 80.2\ \text{cm}^3$$
+<p><strong>第二步：</strong> 求新的平均密度：</p>
+$$\rho = \frac{1000}{934.6 + 80.2} \approx 0.985\ \text{g/cm}^3$$
+<p><strong>第三步：</strong> 判断结果。$\rho < 1.026\ \text{g/cm}^3$，鱼受到向上的净力。越往上升，压强越小，鳔越膨胀，浮力越大，形成<strong>正反馈</strong>。因此中性浮力是一种不稳定平衡，鱼必须主动调节。</p>
+<p><strong>第四步：</strong> 提出对策。要在 $10\ \text{m}$ 处重新悬停，鳔体积须回到约 $40.1\ \text{cm}^3$，即排出或吸收约一半的气体。喉鳔鱼可较快地经鳔管排气；闭鳔鱼只能通过血液缓慢重吸收。所以深水闭鳔鱼被快速钓出水面时，常因鳔过度膨胀而受到<strong>气压伤</strong>，表现为眼球突出、胃被挤出口腔。</p>
+<p><strong>思考：</strong> 鲨鱼没有鳔。它们可以靠哪些方式减缓下沉？（提示：考虑富含油脂的肝脏，以及胸鳍在游动时产生的升力。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

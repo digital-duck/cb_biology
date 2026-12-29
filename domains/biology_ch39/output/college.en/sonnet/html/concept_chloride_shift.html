@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chloride Shift | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chloride-shift">Chloride Shift</h2>
+<p><strong>Definition.</strong> The <strong>chloride shift</strong> is the one-for-one exchange of bicarbonate ($\text{HCO}_3^-$) and chloride ($\text{Cl}^-$) ions across the red blood cell membrane, carried out by a transport protein called band 3 (anion exchanger 1).</p>
+<p>In systemic tissues, $\text{CO}_2$ diffuses into red cells, where the enzyme carbonic anhydrase speeds its reaction with water:</p>
+$$\text{CO}_2 + \text{H}_2\text{O} \rightleftharpoons \text{H}_2\text{CO}_3 \rightleftharpoons \text{H}^+ + \text{HCO}_3^-$$
+<p>Hemoglobin binds much of the $\text{H}^+$, while $\text{HCO}_3^-$ builds up and moves down its concentration gradient into the plasma. Because $\text{Cl}^-$ moves inward at the same time, no net charge crosses the membrane. In the lungs, the whole sequence reverses.</p>
+<pre class="mermaid">flowchart LR
+    A["Tissues release CO2"] --> B["Red cell forms HCO3- and H+"]
+    B --> C["HCO3- exits, Cl- enters"]
+    C --> D["Venous blood carries HCO3- in plasma"]
+    D --> E["Lungs: HCO3- enters, Cl- exits"]
+    E --> F["HCO3- + H+ form CO2 and water"]
+    F --> G["CO2 is exhaled"]</pre>
+<p><em>The chloride shift in the tissues and its reversal in the lungs.</em></p>
+<p><strong>Worked example.</strong> Suppose that as blood passes through a tissue, each liter gains 1.8 mmol of $\text{CO}_2$, and 70% of it is converted to bicarbonate that leaves the red cells. How much $\text{Cl}^-$ enters them?</p>
+<li>Bicarbonate exported: $0.70 \times 1.8 = 1.26$ mmol per liter of blood.</li>
+<li>The exchange is 1:1, so about <strong>1.26 mmol of $\text{Cl}^-$</strong> enters the red cells per liter of blood.</li>
+<p>As a result, plasma $\text{Cl}^-$ is slightly lower in venous blood than in arterial blood. The red cells also swell slightly, because they now hold more osmotically active particles and water follows.</p>
+<p><strong>Problem-solving application.</strong> A drug blocks band 3 but leaves carbonic anhydrase working. What happens to $\text{CO}_2$ transport?</p>
+<p><em>Reason through it step by step:</em></p>
+<li>$\text{CO}_2$ still enters red cells and begins converting to $\text{HCO}_3^-$ and $\text{H}^+$.</li>
+<li>$\text{HCO}_3^-$ cannot readily leave, so it accumulates inside.</li>
+<li>By Le Châtelier's principle, this buildup opposes further conversion of $\text{CO}_2$.</li>
+<li>The plasma, normally the main reservoir for bicarbonate, goes largely unused.</li>
+<p><strong>Conclusion:</strong> the blood picks up less $\text{CO}_2$ for a given rise in partial pressure, so $\text{CO}_2$ tends to accumulate in tissues. In the lungs, plasma bicarbonate also could not readily enter red cells to be converted back to $\text{CO}_2$.</p>
+<p>The key strategy for such problems is to follow the chain: $\text{CO}_2$ movement, then the reaction, then ion exchange. Check the direction (tissues or lungs) and confirm that charge stays balanced.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

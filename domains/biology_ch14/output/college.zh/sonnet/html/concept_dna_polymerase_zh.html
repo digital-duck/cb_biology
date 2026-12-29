@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Polymerase | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-polymerase">Dna Polymerase</h2>
+<p><strong>DNA聚合酶</strong>（DNA polymerase）是以一条DNA链为模板，按碱基互补配对原则（A–T、G–C）将脱氧核苷酸逐个连接到新链上的酶。解题时抓住三条规则：</p>
+<li><strong>只能沿 $5' \to 3'$ 方向合成</strong>：新核苷酸接在现有链的 $3'$-OH 上，因此模板是沿 $3' \to 5'$ 方向被读取的。</li>
+<li><strong>不能从头起始</strong>：必须先有引物提供 $3'$-OH，细胞内通常是一小段RNA。</li>
+<li><strong>多数复制用的聚合酶能校对</strong>：凭借 $3' \to 5'$ 外切酶活性切除刚加错的核苷酸。</li>
+<p>每加入一个核苷酸，底物dNTP会释放一分子焦磷酸（PPi），PPi随后水解，推动反应向合成方向进行。</p>
+<h3 id="例题">例题</h3>
+<p>模板链为 $3'\text{-TACGGATCCA-}5'$，RNA引物为 $5'\text{-AUG-}3'$。写出延伸产物，并计算消耗的dNTP数。</p>
+<p><strong>解：</strong> 引物与模板左端的TAC配对。聚合酶从引物的 $3'$ 端起，依次加入C、C、T、A、G、G、T，产物为</p>
+$$5'\text{-AUG}\,\text{CCTAGGT-}3'$$
+<p>其中AUG是RNA，其余是DNA。共消耗7个dNTP，释放7分子PPi。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 双脱氧核苷酸ddGTP缺少 $3'$-OH。若上述反应体系中同时含有dGTP和ddGTP（其他原料充足），可能得到多长的产物？</p>
+<p><strong>分析：</strong> ddGTP能被接入链中，但之后无法再连接下一个核苷酸。需要加G的位置是产物的第8、9位，所以会得到长 <strong>8 nt</strong> 或 <strong>9 nt</strong> 的终止产物，以及 <strong>10 nt</strong> 的全长产物（长度均含引物）。这正是Sanger测序的原理：由片段长度推断碱基位置。</p>
+<p><strong>问题2：</strong> 大肠杆菌基因组约 $4.6\times10^{6}$ bp，从单一起点双向复制，每个复制叉的速度约为1000 bp/s。复制一次需要多久？</p>
+<p><strong>分析：</strong> 两个复制叉同时推进，故</p>
+$$t=\frac{4.6\times10^{6}}{2\times1000}=2300\ \text{s}\approx38\ \text{min}$$
+<p>然而在营养丰富时，大肠杆菌约20分钟就能分裂一次。原因是上一轮复制尚未完成，起点处已开始新一轮复制。</p>
+<p><strong>易错提醒：</strong> 两条模板链方向相反，而聚合酶只能按 $5' \to 3'$ 合成。因此在每个复制叉处，<strong>前导链</strong>可连续合成，<strong>后随链</strong>只能分段合成冈崎片段，再经引物替换，由DNA连接酶连成完整的链。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

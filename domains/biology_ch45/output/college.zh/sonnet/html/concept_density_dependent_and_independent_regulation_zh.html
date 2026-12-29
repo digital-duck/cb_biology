@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Density Dependent And Independent Regulation | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="density-dependent-and-independent-regulation">Density Dependent And Independent Regulation</h2>
+<p><strong>定义</strong></p>
+<p>种群调节因素按其作用强度是否随种群密度变化，分为两类：</p>
+<li><strong>密度制约因素</strong>：种群密度越高，对<strong>每个个体</strong>的影响越大，表现为人均出生率下降或人均死亡率上升。常见例子有种内竞争、捕食、传染病、寄生和代谢废物积累。它构成负反馈，可使种群趋向环境容纳量 $K$。</li>
+<li><strong>非密度制约因素</strong>：对个体的影响比例与密度无关，例如寒潮、干旱、火灾、洪水。它可使种群骤减，但本身不会把种群拉回某个平衡密度。</li>
+<p>判断的关键是看<strong>死亡比例（或人均出生率）</strong>，而不是死亡总数。</p>
+<p>逻辑斯谛模型是描述密度制约的常用形式：</p>
+$$\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$$
+<p>其中 $N$ 为种群数量，$r$ 为内禀增长率。$N$ 越接近 $K$，人均增长率 $r(1-N/K)$ 越低。</p>
+<p><strong>例题</strong></p>
+<p>研究者在面积相同的两块样地中记录田鼠的死亡情况：</p>
+<p>| 事件 | 样地甲（原有100只） | 样地乙（原有400只） | |---|---|---| | 暴雪 | 死亡30只 | 死亡120只 | | 传染病 | 死亡10只 | 死亡160只 |</p>
+<p>问：两种事件各属哪类因素？</p>
+<p><strong>解</strong>：分别计算死亡率。</p>
+<li>暴雪：$30/100=30\%$，$120/400=30\%$。密度相差4倍而死亡率相同，符合<strong>非密度制约</strong>。</li>
+<li>传染病：$10/100=10\%$，$160/400=40\%$。死亡率随密度上升，属于<strong>密度制约</strong>。</li>
+<p>注意：暴雪在乙地致死更多，只是因为基数更大。</p>
+<p><strong>解题应用</strong></p>
+<p>某鱼塘中鱼群满足 $r=0.8\ \text{年}^{-1}$，$K=1000$ 条。</p>
+<p><strong>问题1</strong>：$N=200$ 和 $N=900$ 时，种群瞬时增长速率各是多少？</p>
+<li>$N=200$：$0.8\times200\times(1-0.2)=128$ 条/年</li>
+<li>$N=900$：$0.8\times900\times(1-0.9)=72$ 条/年</li>
+<p>后者鱼更多，增长却更慢，因为人均增长率从 $0.64$ 降到了 $0.08$。</p>
+<p><strong>问题2</strong>：$N=900$ 时，一次热浪杀死一半鱼。之后会怎样？</p>
+<p>热浪的致死比例与密度无关。此后 $N=450$，增长速率为 $0.8\times450\times0.55=198$ 条/年。密度降低使竞争缓解，种群回升加快。可见两类因素常常共同作用：非密度制约因素造成波动，密度制约过程影响其后的恢复。</p>
+<p><strong>分析提示</strong>：现实中的分类取决于作用机制。例如，寒冬通常是非密度制约的，但如果避寒洞穴数量有限，密度越高，无处藏身的个体比例越大，此时寒冷造成的死亡就表现出密度制约性。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

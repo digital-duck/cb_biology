@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scientific Paper Structure | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="scientific-paper-structure">Scientific Paper Structure</h2>
+<p><strong>Scientific paper structure</strong> is the standard organization of a peer-reviewed research article, often abbreviated <strong>IMRaD</strong>: Introduction, Methods, Results, and Discussion. Each section answers a different question:</p>
+<p>| Section | Question it answers | What belongs there | |---|---|---| | Introduction | Why was this studied? | Background, knowledge gap, hypothesis or aim | | Methods | What was done? | Materials, procedure, controls, sample size, statistics | | Results | What was found? | Data, figures, tables, test outcomes | | Discussion | What does it mean? | Interpretation, comparison with prior work, limitations, next steps |</p>
+<p>Most papers also open with an <strong>abstract</strong> (a short summary of all four parts) and close with references. Some journals move Methods to the end, but the role of each section stays the same.</p>
+<pre class="mermaid">flowchart LR
+    I["Introduction: broad topic to specific question"] --> M["Methods: how it was tested"]
+    M --> R["Results: what was observed"]
+    R --> D["Discussion: specific findings to broad meaning"]</pre>
+<p><em>The logical flow of an IMRaD paper, which narrows to a specific question and then widens to its implications.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A student investigates how temperature affects catalase, an enzyme that breaks down hydrogen peroxide. Here is where each statement belongs:</p>
+<li>"Catalase protects cells from peroxide damage, but its thermal sensitivity in potato tissue is unclear." This states a gap, so it goes in the <strong>Introduction</strong>.</li>
+<li>"Five 1 g potato samples were tested at each of 10, 25, 37, and 60 °C using 3% $\text{H}_2\text{O}_2$." This describes the procedure, so it goes in <strong>Methods</strong>.</li>
+<li>"Mean oxygen production was highest at 37 °C (12.4 mL/min) and lowest at 60 °C (1.8 mL/min)." This reports data, so it goes in <strong>Results</strong>.</li>
+<li>"The low rate at 60 °C is consistent with enzyme denaturation." This explains the data, so it goes in the <strong>Discussion</strong>.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose a draft Results section reads: "Plants given fertilizer grew 30% taller, proving that nitrogen is essential. We measured height weekly with a ruler."</p>
+<p>To revise it, test each clause against the four questions:</p>
+<li>"Grew 30% taller" is an observation. Keep it in Results, and add sample size and variability.</li>
+<li>"Proving that nitrogen is essential" is an interpretation. Move it to the Discussion and weaken it. If the fertilizer also contained phosphorus and potassium, the experiment cannot isolate nitrogen's effect.</li>
+<li>"Measured height weekly" is procedure. Move it to Methods.</li>
+<p>The same structure helps you read critically. To judge whether a conclusion is justified, compare the Discussion's claims with the Results, then check the Methods for controls and adequate replication. A claim that goes beyond what the design tested is a warning sign, even in a peer-reviewed paper.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

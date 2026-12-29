@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membrane Protein Types | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="membrane-protein-types">Membrane Protein Types</h2>
+<p><strong>Definition.</strong> Membrane proteins are proteins associated with a cell's phospholipid bilayer. They are classified by <em>how</em> they attach.</p>
+<li><strong>Integral proteins</strong> are anchored in the hydrophobic core of the bilayer. Most span it completely, often as one or more $\alpha$-helices of about 20 nonpolar amino acids each. Removing them requires disrupting the membrane, typically with detergent.</li>
+<li><strong>Peripheral proteins</strong> sit on a membrane surface, held by noncovalent interactions with lipid heads or integral proteins. A change in salt concentration or pH can often release them.</li>
+<pre class="mermaid">flowchart TD
+    A[Membrane protein] --> B[Integral: embedded in hydrophobic core]
+    A --> C[Peripheral: bound at surface]
+    B --> D[Released by detergent]
+    C --> E[Released by high salt or pH change]</pre>
+<p><em>Classification of membrane proteins by attachment and the treatment that typically releases them.</em></p>
+<p><strong>Worked example.</strong> A researcher washes red blood cell membranes with a concentrated salt solution. Protein X appears in the liquid, while protein Y stays with the membrane until detergent is added. Classify each.</p>
+<li>Salt disrupts ionic attractions but does not dissolve the bilayer.</li>
+<li>X was released by salt, so it was held at the surface: X is <strong>peripheral</strong>.</li>
+<li>Y required detergent, whose molecules surround hydrophobic regions and replace the lipids: Y is <strong>integral</strong>.</li>
+<p><strong>Problem-solving application.</strong> A newly discovered membrane protein has one stretch of 22 mostly nonpolar amino acids. A second protein, found in the same membrane, has no such stretch. Predict how each attaches, and design a test.</p>
+<li><em>First protein:</em> Its nonpolar stretch is long enough to cross the bilayer as an $\alpha$-helix, suggesting an integral protein.</li>
+<li><em>Second protein:</em> With no obvious membrane-spanning segment, it is likely peripheral.</li>
+<li><em>Test:</em> Wash the membranes with concentrated salt, collect the liquid, and then treat the remaining membranes with detergent. The second protein should appear in the salt wash, while the first should appear only after detergent treatment.</li>
+<li><em>Interpret a surprise:</em> If the second protein stays behind after the salt wash, do not immediately call it integral. Its surface interactions may resist salt, so try changing the pH.</li>
+<p>When solving similar problems, ask three questions: Does the protein have a long hydrophobic stretch? What treatment releases it? Do the sequence and the experimental evidence agree? Keep in mind that sequence alone gives only a prediction, and experiments are needed to confirm how a protein is attached.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

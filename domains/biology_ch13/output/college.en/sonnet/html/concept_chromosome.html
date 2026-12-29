@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromosome | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromosome">Chromosome</h2>
+<p>A <strong>chromosome</strong> is a structure made of a long DNA molecule packaged with proteins, carrying part or all of an organism's genetic information. Most prokaryotes have a single circular chromosome, compacted by twisting and by DNA-binding proteins into a region of the cell that has no surrounding membrane. Eukaryotes have multiple linear chromosomes in the nucleus. Their DNA wraps around proteins like thread around a series of spools, and this beaded strand folds further into more compact forms.</p>
+<p>The count can be confusing. Before DNA replication, a eukaryotic chromosome consists of one DNA molecule. After replication, it consists of two identical copies held together at a shared attachment region, and it still counts as <em>one</em> chromosome. When the copies separate during anaphase, each becomes its own chromosome. The ends of linear chromosomes have protective caps that guard them from degradation.</p>
+<pre class="mermaid">flowchart LR
+    A["Unreplicated chromosome<br/>1 DNA molecule"] -->|S phase| B["Replicated chromosome<br/>2 joined copies"]
+    B -->|Anaphase| C["Two chromosomes<br/>1 DNA molecule each"]</pre>
+<p><em>Counting chromosomes and DNA molecules through replication and separation.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>Human somatic cells are diploid, with $2n = 46$. How many chromosomes and DNA molecules are present in metaphase of mitosis?</p>
+<li>Replication has occurred, but the copies have not separated, so there are <strong>46 chromosomes</strong>.</li>
+<li>Each contains two double-stranded DNA molecules: $46 \times 2 = 92$ <strong>nuclear DNA molecules</strong> (mitochondrial DNA is excluded).</li>
+<p>In anaphase, the copies separate, so the cell briefly contains 92 chromosomes.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A diploid organism has $2n = 8$. How many chromosomes and DNA molecules are in the nuclear material of (a) a cell in metaphase I of meiosis and (b) each cell in metaphase II?</p>
+<p><strong>Strategy:</strong> Count each joined unit as one chromosome, then ask whether it contains one DNA copy or two.</p>
+<p><strong>Solution:</strong></p>
+<p>(a) Homologous chromosomes are paired but not yet separated: <strong>8 chromosomes</strong> and <strong>16 DNA molecules</strong>.</p>
+<p>(b) Meiosis I has sent one member of each homologous pair to each cell, while the copies remain joined: <strong>4 chromosomes</strong> and <strong>8 DNA molecules</strong>.</p>
+<p><strong>Check your reasoning:</strong> Suppose one homologous pair fails to separate in meiosis I. The two daughter cells receive 5 and 3 chromosomes instead of 4 and 4. If meiosis II proceeds normally, the gametes will contain 5, 5, 3, and 3. Fertilization with a normal gamete ($n = 4$) produces offspring with 9 chromosomes (one extra) or 7 (one missing).</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

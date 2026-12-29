@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biosphere | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biosphere-生物圈">Biosphere（生物圈）</h2>
+<p><strong>定义</strong>：生物圈是地球上所有生态系统的总和，包括所有生物及其生存的环境，范围涵盖大气圈下部、水圈和岩石圈表层，深海热液喷口和地下深处岩层中的微生物也属于其中。它是生态学中最大的组织层次：个体 → 种群 → 群落 → 生态系统 → 生物圈。</p>
+<p>分析生物圈时要抓住一个核心区别：</p>
+<li><strong>能量是流动的</strong>：主要由太阳输入，沿食物链传递，最终以热的形式散失。（热液喷口等处的生态系统则依靠化能合成。）</li>
+<li><strong>物质是循环的</strong>：地球与太空的物质交换很少，碳、氮、磷等元素在生物与环境之间反复利用。</li>
+<h3 id="例题-陆地和海洋-谁的生产效率更高">例题：陆地和海洋，谁的生产效率更高？</h3>
+<p>净初级生产量（NPP）是生产者固定的碳减去自身呼吸消耗后的剩余量。全球陆地每年约为 $56\ \text{Pg C}$，海洋约为 $49\ \text{Pg C}$（$1\ \text{Pg}=10^{15}\ \text{g}$）。陆地面积约 $1.5\times10^{14}\ \text{m}^2$，海洋约 $3.6\times10^{14}\ \text{m}^2$。</p>
+<p><strong>解</strong>：比较效率时，应计算单位面积的产量。</p>
+$$\text{陆地}：\frac{56\times10^{15}}{1.5\times10^{14}}\approx 373\ \text{g C·m}^{-2}\text{·年}^{-1}$$
+$$\text{海洋}：\frac{49\times10^{15}}{3.6\times10^{14}}\approx 136\ \text{g C·m}^{-2}\text{·年}^{-1}$$
+<p>两者总量接近，但陆地的单位面积产量约为海洋的 2.7 倍。开阔大洋常受氮、磷或铁等养分限制，它的总贡献大主要是因为面积广。</p>
+<h3 id="解题应用-排放的碳去哪了">解题应用：排放的碳去哪了？</h3>
+<p><strong>问题</strong>：假设人类每年排放 $10\ \text{Pg C}$，而大气 CO₂ 浓度每年上升 $2.5\ \text{ppm}$（$1\ \text{ppm}\approx2.13\ \text{Pg C}$）。有多少碳没有留在大气中？</p>
+<p><strong>思路</strong>：运用物质守恒，即“排放量 = 大气增量 + 其他碳库吸收量”。</p>
+<li>大气增量：$2.5\times2.13\approx5.3\ \text{Pg C}$</li>
+<li>其他碳库吸收量：$10-5.3=4.7\ \text{Pg C}$</li>
+<li>吸收比例：$4.7/10=47\%$</li>
+<p><strong>结论</strong>：近一半的排放被陆地和海洋吸收。注意不能把它全部归因于光合作用，因为海水溶解 CO₂ 这一物理化学过程也很重要，且会导致海洋酸化。</p>
+<p><strong>解题提示</strong>：遇到生物圈尺度的问题，先划定系统和碳库，再分清“总量”与“单位面积速率”，最后用守恒关系列式。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Culturing Prokaryotes | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="培养原核生物">培养原核生物</h2>
+<p><strong>定义。</strong> 培养原核生物是指在含有所需营养物质的培养基中，于适宜条件下使细菌或古菌生长繁殖的实验室技术。19世纪末，罗伯特·科赫（Robert Koch）建立了这一方法。他用固体培养基（先用土豆切片，后改用明胶，再改用琼脂）使单个细胞生长为肉眼可见的<strong>菌落</strong>（colony）。每个菌落通常来自一个细胞，其中的细胞遗传上基本一致，因此可以得到<strong>纯培养物</strong>。科赫据此证明特定细菌引起特定疾病，并提出了科赫法则。</p>
+<p>培养基按用途分为几类：</p>
+<li><strong>基础培养基</strong>：提供碳源、氮源、无机盐和生长因子，适合一般细菌。</li>
+<li><strong>选择培养基</strong>：抑制一类生物的生长，让目标生物生长。例如含高浓度盐的培养基选择耐盐的葡萄球菌。</li>
+<li><strong>鉴别培养基</strong>：不同生物产生不同外观。例如麦康凯琼脂中，发酵乳糖的细菌菌落呈粉红色，不发酵的则无色。</li>
+<p>培养条件还包括温度、pH、氧气浓度（需氧、厌氧或兼性）和渗透压。</p>
+<p><strong>例题。</strong> 一份污染的牛奶样品需要估算活菌数。取1 mL样品，依次做三次$1:10$稀释，即总稀释倍数为$10^{3}$。取0.1 mL稀释液涂布于营养琼脂平板，37 °C培养24小时后，数得平板上有42个菌落。每毫升原样品含多少<strong>菌落形成单位</strong>（CFU）？</p>
+<p>解：每个菌落代表原来的一个活的菌落形成单位，因此</p>
+$$
+\text{CFU/mL}=\frac{\text{菌落数}}{\text{涂布体积(mL)}\times\text{稀释倍数的倒数}}=\frac{42}{0.1\times 10^{-3}}=4.2\times10^{5}
+$$
+<p>所以原样品约含$4.2\times10^{5}$ CFU/mL。计数时一般选取30～300个菌落的平板，数目太少统计误差大，太多则菌落重叠，难以准确计数。</p>
+<p><strong>问题解决应用。</strong> 某实验室要从土壤中分离能分解石油的细菌，并确认分离出的菌是纯培养物，可按下列步骤设计：</p>
+<li><strong>富集与选择</strong>：以石油作为唯一碳源配制培养基。只有能利用石油的细菌才能生长，其余被淘汰。</li>
+<li><strong>分离单菌落</strong>：用接种环在固体平板上做<strong>划线分离</strong>，使细胞逐步稀释，最后形成互相分开的菌落。</li>
+<li><strong>纯化</strong>：挑取单菌落，重新划线，重复至少一次。若所有菌落外观一致，且显微镜下细胞形态相同，可初步认为是纯培养物。</li>
+<li><strong>鉴定</strong>：进行革兰氏染色、生化测试或基因测序，确定菌种。</li>
+<p>需要注意，自然界中的原核生物大多数（据估计超过99%）目前还不能在实验室培养，因为它们的生长依赖特殊的营养条件，或依赖其他生物。因此科学家也使用不经培养的方法，如直接对环境样品中的DNA测序（宏基因组学）来研究这些生物。</p>
+<p><strong>小结。</strong> 培养的核心是“营养加分离”：用合适的培养基满足目标生物的需求，用固体平板把单个细胞分开，从而获得纯培养物，进行鉴定和研究。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

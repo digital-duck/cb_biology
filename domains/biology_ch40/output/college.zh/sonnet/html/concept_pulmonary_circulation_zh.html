@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulmonary Circulation | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pulmonary-circulation">Pulmonary Circulation</h2>
+<p><strong>肺循环</strong>是血液从右心室出发，流经肺部完成气体交换，再返回左心房的通路：</p>
+<p>右心室 → 肺动脉瓣 → 肺动脉 → 肺毛细血管 → 肺静脉 → 左心房</p>
+<p>在肺泡周围的毛细血管中，$O_2$ 扩散进入血液，$CO_2$ 扩散进入肺泡，两者都顺着各自的分压梯度移动。注意：<strong>肺动脉运送含氧量低的血液，肺静脉运送含氧量高的血液</strong>。区分动脉与静脉的依据是血流方向（离开或返回心脏），而不是含氧量。</p>
+<p>肺循环是一个低压、低阻力系统。肺动脉平均压约 15 mmHg，远低于体循环的约 93 mmHg。因此右心室壁较薄，肺泡处也不易因压力过高而渗出液体。</p>
+<h3 id="例题-用-fick-原理求心输出量">例题：用 Fick 原理求心输出量</h3>
+<p>全部心输出量基本都要流经肺部，所以血液在肺部每分钟摄取的氧量，应等于全身的耗氧量。</p>
+<p>已知耗氧量 $\dot V_{O_2}=250$ mL/min，肺静脉血氧含量（可用体循环动脉血代替）为 200 mL/L，肺动脉血氧含量为 150 mL/L。</p>
+<p>每升血液流经肺部摄取的氧为 $200-150=50$ mL，因此心输出量为：</p>
+$$Q=\frac{250\ \text{mL/min}}{50\ \text{mL/L}}=5\ \text{L/min}$$
+<h3 id="解题应用-肺动脉压为什么升高">解题应用：肺动脉压为什么升高？</h3>
+<p>肺血管阻力（PVR）可按下式估算：</p>
+$$\text{PVR}=\frac{\text{mPAP}-\text{PAWP}}{Q}$$
+<p>其中 mPAP 是肺动脉平均压，PAWP 是肺动脉楔压（反映左心房压力），单位均为 mmHg；PVR 的单位为 Wood 单位。mPAP 超过 20 mmHg 即属肺动脉高压。</p>
+<p>| 患者 | mPAP | PAWP | $Q$（L/min） | PVR | |---|---|---|---|---| | 甲 | 40 | 10 | 5 | 6.0 | | 乙 | 35 | 28 | 4 | 1.75 |</p>
+<p><strong>分析思路：</strong> 两人的肺动脉压都升高，但原因不同。</p>
+<li><strong>甲</strong>：楔压正常，PVR 明显升高（大于 2），说明病变主要在肺血管本身，例如肺小动脉狭窄。</li>
+<li><strong>乙</strong>：楔压很高，PVR 未超过 2，说明压力主要是从左心“倒灌”回来的，常见于左心衰竭。</li>
+<p><strong>自测：</strong> 若大面积血栓堵塞肺动脉，右心室和左心室的负荷会怎样变化？</p>
+<p><strong>提示与答案：</strong> 阻塞使 PVR 急剧上升，右心室后负荷增大，可能扩张甚至衰竭；回到左心房的血量减少，左心室充盈不足，心输出量和体循环血压随之下降。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

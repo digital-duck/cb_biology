@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mycorrhizae | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mycorrhizae">Mycorrhizae</h2>
+<p><strong>菌根</strong>（mycorrhiza）是真菌与植物根形成的共生体。真菌的细丝（菌丝）伸入土壤，帮助植物吸收水分和矿质养分，尤其是移动缓慢的磷酸盐；植物则向真菌提供糖类和脂质等光合产物。大多数陆生植物都能形成菌根。苔类和角苔类也有类似的共生关系（没有真正的根），但藓类一般不形成。</p>
+<p>常见类型有两种：</p>
+<li><strong>丛枝菌根</strong>：菌丝穿过根皮层细胞壁，在细胞内形成树枝状的“丛枝”，但不穿破细胞膜。常见于小麦、玉米等。</li>
+<li><strong>外生菌根</strong>：菌丝包裹根尖，并在皮层细胞之间形成“哈氏网”，一般不进入细胞。常见于松、栎等树木。</li>
+<p>菌根通常是互利的，但收益取决于环境：当养分充足时，植物付出的碳可能超过获得的好处。</p>
+<h3 id="例题-为什么菌丝更-划算">例题：为什么菌丝更“划算”？</h3>
+<p><strong>问题：</strong> 植物用相同体积的组织，分别构建直径 300 μm 的细根和直径 3 μm 的菌丝。两者的吸收表面积相差多少？（均视为圆柱体，忽略两端。）</p>
+<p><strong>解：</strong> 圆柱体积 $V=\pi d^2L/4$，侧面积 $A=\pi dL$，因此</p>
+$$A=\frac{4V}{d}$$
+<p>体积相同时，表面积与直径成反比：</p>
+$$\frac{A_{\text{菌丝}}}{A_{\text{根}}}=\frac{300}{3}=100$$
+<p>菌丝的表面积是细根的 100 倍，总长度则是 $100^2=10{,}000$ 倍。因此菌丝能越过根周围的缺磷区，探索更大范围的土壤。</p>
+<h3 id="解题应用-分析实验数据">解题应用：分析实验数据</h3>
+<p>某假设实验将同种幼苗种在灭菌土壤中，测得平均干重如下：</p>
+<p>| 土壤条件 | 未接种真菌 | 接种菌根真菌 | |---|---|---| | 低磷 | 2.0 g | 5.0 g | | 高磷 | 8.0 g | 7.2 g |</p>
+<p><strong>问题：</strong> 菌根在两种条件下的作用有何不同？</p>
+<p><strong>第一步：</strong> 计算生长响应。</p>
+$$\text{生长响应}=\frac{m_{\text{接种}}-m_{\text{未接种}}}{m_{\text{未接种}}}\times100\%$$
+<p>低磷时为 $+150\%$，高磷时为 $-10\%$。</p>
+<p><strong>第二步：</strong> 解释机制。低磷时，磷限制生长，菌丝带来的磷收益超过碳成本。高磷时，根自身已能获得足够的磷，供养真菌的碳成本可能使生长略减。</p>
+<p><strong>第三步：</strong> 检查实验设计。灭菌可排除土壤中原有真菌的干扰；对照组应加入等量的灭活接种物，使两组仅在是否有活真菌上不同。要确认上述机制，还应测量植株含磷量和根系菌根定殖率，并通过重复实验检验差异是否显著。</p>
+<p><strong>迁移思考：</strong> 长期大量施用磷肥的农田，菌根定殖率往往下降。请从植物的“成本与收益”角度解释原因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

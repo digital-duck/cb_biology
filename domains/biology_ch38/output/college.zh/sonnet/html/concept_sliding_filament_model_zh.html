@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sliding Filament Model | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sliding-filament-model">Sliding Filament Model</h2>
+<p><strong>肌丝滑行模型</strong>(sliding filament model)认为:肌肉收缩时,肌节(sarcomere,相邻两条 Z 线之间的结构)缩短,是因为细肌丝(主要成分为肌动蛋白)沿粗肌丝(主要成分为肌球蛋白)向肌节中央的 M 线滑动。<strong>两种肌丝本身的长度都不变,改变的只是重叠程度。</strong></p>
+<p>滑动的动力来自<strong>横桥循环</strong>:</p>
+<li>ATP 结合到肌球蛋白头部,使它与肌动蛋白分离。</li>
+<li>ATP 水解,头部复位到高能构象。</li>
+<li>当 Ca²⁺ 与肌钙蛋白结合、原肌球蛋白移开后,头部与肌动蛋白结合。</li>
+<li>释放磷酸,产生动力冲程,拉动细肌丝,随后释放 ADP。</li>
+<h3 id="例题">例题</h3>
+<p>某肌节静息长度为 $2.4\ \mu m$,粗肌丝长 $1.6\ \mu m$,每条细肌丝长 $1.0\ \mu m$。求它收缩到 $2.0\ \mu m$ 前后各区带的宽度(忽略 Z 线厚度)。</p>
+<p><strong>思路:</strong></p>
+<li>A 带等于粗肌丝全长。</li>
+<li>I 带(只有细肌丝)的总宽度等于肌节长度 $L$ 减去 A 带。</li>
+<li>H 区(只有粗肌丝)等于 $L$ 减去两条细肌丝的长度。</li>
+<p>| 区域 | $L=2.4\ \mu m$ | $L=2.0\ \mu m$ | |---|---|---| | A 带 | $1.6\ \mu m$ | $1.6\ \mu m$(不变) | | I 带 | $0.8\ \mu m$ | $0.4\ \mu m$ | | H 区 | $0.4\ \mu m$ | $0\ \mu m$ | | 每侧重叠区 | $0.6\ \mu m$ | $0.8\ \mu m$ |</p>
+<p>结论:I 带和 H 区变窄,重叠区变宽,A 带不变。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1:</strong> 一条肌原纤维由 10,000 个肌节串联而成,每个肌节都按上例收缩,总共缩短多少?</p>
+<p>串联结构的缩短量可以累加:</p>
+$$10{,}000 \times 0.4\ \mu m = 4000\ \mu m = 4\ mm$$
+<p><strong>问题 2:</strong> 若一次动力冲程使细肌丝移动约 $10\ nm$,上例中每条细肌丝至少需要接力完成多少次冲程?</p>
+<p>肌节两端对称,每侧只需移动 $0.4/2 = 0.2\ \mu m = 200\ nm$,因此至少需要 $200/10 = 20$ 次。这些冲程由许多肌球蛋白头部交替完成,所以细肌丝不会在某个头部脱离时轻易滑回。</p>
+<p><strong>问题 3:</strong> 为什么死后会出现尸僵?</p>
+<p>ATP 耗尽后,肌球蛋白头部无法从肌动蛋白上脱离;同时 Ca²⁺ 漏入细胞质,使结合位点暴露。横桥因此被"锁住",肌肉变得僵硬。可见 ATP 不仅为做功供能,也是<strong>解除结合</strong>所必需的。</p>
+<p><strong>解题提示:</strong> 判断区带变化时,先问"这个区域由哪种肌丝界定"。只由单一肌丝全长决定的 A 带保持不变;与重叠程度有关的区域才会改变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal Transduction | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="signal-transduction-信号转导">Signal Transduction（信号转导）</h2>
+<p><strong>定义</strong>：信号转导是细胞把胞外信号转换为胞内反应的过程。胞外的<strong>配体</strong>（如激素、生长因子）通常并不进入细胞，而是结合细胞表面的<strong>受体</strong>，使受体的构象或聚集状态改变。这一变化跨过细胞膜，激活胞质侧的蛋白，再经级联反应逐级传递并放大。传递的是"信息"，而不是配体分子本身。</p>
+<p>常见的两类受体：</p>
+<li><strong>G蛋白偶联受体（GPCR）</strong>：结合配体后，促使G蛋白释放GDP、结合GTP。</li>
+<li><strong>受体酪氨酸激酶（RTK）</strong>：结合配体后形成二聚体（少数受体原本就是二聚体），胞内结构域相互磷酸化。</li>
+<p><strong>实例</strong>：肾上腺素促使肝细胞分解糖原。</p>
+<li>肾上腺素结合β肾上腺素受体（一种GPCR）。</li>
+<li>$G_s$ 蛋白的α亚基结合GTP，激活腺苷酸环化酶。</li>
+<li>该酶把ATP转化为第二信使cAMP。</li>
+<li>cAMP激活蛋白激酶A（PKA）。</li>
+<li>PKA激活磷酸化酶激酶，后者再激活糖原磷酸化酶，使糖原分解为葡萄糖-1-磷酸。</li>
+<pre class="mermaid">flowchart TD
+    A["肾上腺素（胞外）"] --> B["GPCR（跨膜）"]
+    B --> C["Gs蛋白结合GTP"]
+    C --> D["腺苷酸环化酶"]
+    D --> E["cAMP（第二信使）"]
+    E --> F["蛋白激酶A"]
+    F --> G["磷酸化酶激酶"]
+    G --> H["糖原磷酸化酶"]
+    H --> I["糖原分解"]</pre>
+<p><em>图：肾上腺素信号从细胞表面经细胞膜传入胞质的级联过程。</em></p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题1（放大效应）</strong>：假设1个活化受体激活20个G蛋白；每个G蛋白激活1个环化酶，每个环化酶生成500个cAMP。已知4个cAMP激活1个PKA全酶，释放2个催化亚基。最多产生多少个活性催化亚基？</p>
+<p><strong>解</strong>：cAMP总数为 $20 \times 1 \times 500 = 10^4$。活性催化亚基数为 $\frac{10^4}{4} \times 2 = 5000$。可见放大主要发生在"一个酶催化生成许多产物"的步骤；G蛋白与环化酶按1:1结合，这一步本身不放大。</p>
+<p><strong>问题2（定位故障）</strong>：某突变使 $G_s$ 的α亚基丧失GTP水解酶活性。撤去肾上腺素后，反应会怎样？</p>
+<p><strong>分析</strong>：GTP水解是G蛋白的"关闭开关"。开关失灵后，已结合GTP的α亚基持续激活环化酶，cAMP维持在高水平，即使没有配体，下游反应仍会继续。霍乱毒素正是以类似机制使肠上皮细胞的cAMP持续升高，引起严重腹泻。</p>
+<p><strong>解题思路</strong>：先按"配体→受体→转换蛋白→第二信使→激酶→效应"画出通路，再判断异常发生在哪一环。该环节<strong>下游</strong>会受影响，而<strong>上游</strong>的直接步骤通常不变（存在反馈调节时除外）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

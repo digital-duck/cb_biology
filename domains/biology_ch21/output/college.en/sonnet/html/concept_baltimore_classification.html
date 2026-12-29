@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baltimore Classification | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="baltimore-classification">Baltimore Classification</h2>
+<p>The <strong>Baltimore classification</strong>, proposed by David Baltimore in 1971, sorts viruses into seven groups according to their genome type and how they produce messenger RNA (mRNA). Every virus must make mRNA that host ribosomes can translate. By convention, mRNA is <strong>positive-sense</strong> $(+)$, and its complement is <strong>negative-sense</strong> $(-)$.</p>
+<p>| Group | Genome | Route to mRNA | Example | |---|---|---|---| | I | dsDNA | DNA → mRNA | Herpesvirus | | II | ssDNA | ssDNA → dsDNA → mRNA | Parvovirus | | III | dsRNA | dsRNA → mRNA | Rotavirus | | IV | $(+)$ssRNA | Genome serves directly as mRNA | Poliovirus | | V | $(-)$ssRNA | $(-)$RNA → mRNA | Influenza virus | | VI | $(+)$ssRNA with reverse transcriptase (RT) | RNA → DNA → mRNA | HIV | | VII | dsDNA with RT | DNA → mRNA (genome copied through an RNA intermediate) | Hepatitis B virus |</p>
+<p>The key to using this system is asking which enzymes the virus needs. Uninfected host cells generally cannot supply an enzyme that copies viral RNA into more RNA or into DNA, so the virus must encode it.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A new virus has a genome containing 31% A, 19% U, 28% G, and 22% C. Its virions carry an RNA-dependent RNA polymerase, purified genomes are not infectious, and no DNA intermediate forms. Which group is it?</p>
+<li>Uracil indicates an RNA genome.</li>
+<li>Because $\%A \neq \%U$ and $\%G \neq \%C$, the RNA is single-stranded.</li>
+<li>A $(+)$ genome could be translated directly and would usually be infectious on its own. This one needs a packaged polymerase first.</li>
+<li>No DNA intermediate rules out Group VI.</li>
+<p>The virus belongs to <strong>Group V</strong>. If part of its genome reads $3'\text{-UACGGAUUC-}5'$, the corresponding mRNA is $5'\text{-AUGCCUAAG-}3'$, which begins with a start codon.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Classification helps predict drug targets. Suppose a compound specifically blocks reverse transcriptase. Which groups could it affect?</p>
+<p>Only Groups VI and VII use this enzyme, so they are the candidates. The timing differs, however. In HIV, reverse transcription occurs early, before viral DNA integrates into the host chromosome, so the drug can prevent a new infection from becoming established. In hepatitis B, it occurs late, while new genomes are being made. The drug can reduce production of new virions but does not directly remove the viral DNA already in the nucleus.</p>
+<p><strong>Try it:</strong> A DNA virus has unequal percentages of A and T. Which group is the best prediction, and what must happen before transcription? <em>(Answer: Group II; the host must first convert the single-stranded genome into double-stranded DNA.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

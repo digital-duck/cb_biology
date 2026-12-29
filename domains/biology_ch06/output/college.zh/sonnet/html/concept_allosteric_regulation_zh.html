@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allosteric Regulation | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="allosteric-regulation-别构调节">Allosteric Regulation（别构调节）</h2>
+<p><strong>定义</strong>：别构调节是指效应物分子结合在酶活性位点<strong>以外</strong>的别构位点，引起酶构象改变，从而提高或降低酶活性。使活性升高的称为别构激活剂，使活性降低的称为别构抑制剂。结合通常是非共价、可逆的，因此细胞能随代谢状态快速“调节旋钮”。</p>
+<p>许多别构酶由多个亚基组成，常在两种状态间转换：低亲和力的 T 态（紧张态）和高亲和力的 R 态（松弛态）。激活剂稳定 R 态，抑制剂稳定 T 态。当底物结合一个亚基后促进其他亚基结合（正协同性）时，反应速率对底物浓度的曲线呈 S 形，而非米氏酶的双曲线。</p>
+<pre class="mermaid">flowchart LR
+    T["T态：低亲和力"] <--> R["R态：高亲和力"]
+    I["别构抑制剂"] -->|稳定| T
+    A["别构激活剂"] -->|稳定| R
+    S["底物"] -->|结合并稳定| R</pre>
+<p><em>别构效应物通过改变 T 态与 R 态之间的平衡来调节酶活性。</em></p>
+<p><strong>实例分析</strong>：磷酸果糖激酶-1（PFK-1）催化糖酵解中的关键限速步骤：</p>
+$$\text{果糖-6-磷酸} + \text{ATP} \rightarrow \text{果糖-1,6-二磷酸} + \text{ADP}$$
+<p>ATP 既是底物，又是别构抑制剂。ATP 充足时，它还会结合别构位点，降低酶对果糖-6-磷酸的亲和力，糖酵解随之减慢。能量不足时，AMP 浓度上升，结合别构位点并解除抑制，糖酵解加快。</p>
+<p><strong>解题应用</strong></p>
+<p><em>问题</em>：某细菌通过途径 $A \xrightarrow{E_1} B \xrightarrow{E_2} C \xrightarrow{E_3} D$ 合成氨基酸 D。加入 D 后，$E_1$ 活性下降；即使把 A 的浓度提高很多倍，最大反应速率仍明显偏低。D 的结构与 A 差异很大。请判断调节类型并说明生理意义。</p>
+<p><em>分析步骤</em>：</p>
+<li><strong>比较结构</strong>：D 与 A 差异大，D 不太可能与 A 争夺活性位点。</li>
+<li><strong>检验底物效应</strong>：经典竞争性抑制可被高浓度底物克服，$V_{max}$ 不变；此处不能恢复，说明不是竞争性抑制。</li>
+<li><strong>得出结论</strong>：证据支持 D 是 $E_1$ 的别构抑制剂。要进一步确证，可寻找独立的 D 结合位点，例如筛选出仍有催化活性但对 D 不敏感的 $E_1$ 突变体。</li>
+<li><strong>解释意义</strong>：这是<strong>反馈抑制</strong>。终产物过多时关闭途径第一步，避免浪费原料和能量，也避免中间产物 B、C 积累；D 被消耗后抑制解除。</li>
+<p>注意：别构抑制不一定降低 $V_{max}$，有些只改变酶对底物的表观亲和力（如使 $K_{0.5}$ 增大）。因此不能仅凭动力学曲线判断，应结合结合位点和结构证据。</p>
+<p><strong>自测</strong>：若某突变使 PFK-1 的别构位点无法结合 ATP，但活性位点正常，那么在高能量状态下糖酵解会怎样？（提示：ATP 的“刹车”失灵，糖酵解仍会较快进行。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

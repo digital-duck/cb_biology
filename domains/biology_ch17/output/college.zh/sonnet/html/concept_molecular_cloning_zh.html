@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molecular Cloning | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="molecular-cloning">Molecular Cloning</h2>
+<p><strong>分子克隆</strong>（molecular cloning）是指把目的DNA片段插入载体（常用质粒），再导入宿主细胞，让它随宿主增殖而大量复制的技术。基本步骤如下：</p>
+<li><strong>切割</strong>：用限制性内切酶切开目的DNA和质粒。例如 <em>Eco</em>RI 识别 $5'\text{-GAATTC-}3'$，在G与A之间切开，产生5′突出的黏性末端 AATT。</li>
+<li><strong>连接</strong>：DNA连接酶催化形成磷酸二酯键，得到重组质粒。</li>
+<li><strong>转化</strong>：将重组质粒导入大肠杆菌。</li>
+<li><strong>筛选与验证</strong>：用抗生素等标记挑选菌落，再通过酶切或测序确认。</li>
+<h3 id="例题">例题</h3>
+<p>一个 $3000\ \text{bp}$ 的环状质粒含有一个 <em>Eco</em>RI 位点和一个氨苄青霉素抗性基因。目的片段长 $1200\ \text{bp}$，两端均为 <em>Eco</em>RI 黏性末端，内部没有该位点。用 <em>Eco</em>RI 处理重组质粒后，电泳应出现哪些条带？</p>
+<p><strong>解</strong>：重组质粒长 $3000+1200=4200\ \text{bp}$。插入后，片段两端各重建一个 <em>Eco</em>RI 位点，因此环状分子被切两次，得到 $3000\ \text{bp}$ 和 $1200\ \text{bp}$ 两条带。若只出现 $3000\ \text{bp}$ 一条带，说明该菌落携带的是自身环化的空载体。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：上述连接产物转化后，许多菌落能在氨苄青霉素平板上生长，却不含插入片段。原因是什么？如何改进？</p>
+<p><strong>分析</strong>：抗性只能证明细菌获得了质粒，不能证明质粒带有插入片段。单一酶切产生的两个载体末端彼此互补，容易自身环化。此外，插入片段可能正向或反向连接。</p>
+<p><strong>对策</strong>：</p>
+<li>用碱性磷酸酶去除载体的5′磷酸，抑制载体自身连接；插入片段保留磷酸，仍可与载体连接。</li>
+<li>改用两种酶（如 <em>Eco</em>RI 和 <em>Hin</em>dIII）进行<strong>双酶切</strong>，使两端不互补，从而减少自身环化并固定插入方向。此时目的片段两端也须带有相应的两种位点。</li>
+<p>设计克隆方案时应依次检查：所选酶是否会切断目的基因内部？载体上的切点是否避开复制起点和筛选标记？插入方向是否影响表达？若要让基因表达蛋白，它还必须以正确方向置于启动子下游。</p>
+<pre class="mermaid">flowchart LR
+    A["目的DNA"] --> C["限制酶切割"]
+    B["质粒载体"] --> C
+    C --> D["DNA连接酶连接"]
+    D --> E["重组质粒"]
+    E --> F["转化大肠杆菌"]
+    F --> G["抗生素筛选"]
+    G --> H["酶切或测序验证"]</pre>
+<p><em>分子克隆的基本流程：从切割、连接到筛选与验证。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parthenogenesis | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="parthenogenesis-孤雌生殖">Parthenogenesis（孤雌生殖）</h2>
+<p><strong>孤雌生殖</strong>是一种无性生殖方式：卵细胞未经受精，直接发育为完整个体。蚜虫、水蚤、某些蜥蜴和鲨鱼都能如此。在蜜蜂中，未受精卵发育成单倍体雄蜂（$n$），受精卵发育成二倍体雌蜂（$2n$）。</p>
+<p>分析这类问题的关键是追踪<strong>染色体倍性</strong>。常见机制有两类：</p>
+<li><strong>无融合型</strong>：卵不经减数分裂，由有丝分裂产生，子代为 $2n$，基因型通常与母体相同。</li>
+<li><strong>自融合型</strong>：先进行减数分裂，再通过染色体加倍或与极体融合恢复 $2n$。由于发生了等位基因分离（及可能的交换），子代可能与母亲不同，纯合度往往升高。</li>
+<pre class="mermaid">flowchart TD
+    A["雌性生殖细胞 2n"] -->|有丝分裂| B["卵 2n"]
+    A -->|减数分裂| C["卵 n"]
+    B --> D["子代 2n：通常同母体"]
+    C -->|直接发育| E["子代 n：如雄蜂"]
+    C -->|加倍或与极体融合| F["子代 2n：纯合度升高"]</pre>
+<p><em>图：不同孤雌生殖途径决定子代的倍性与遗传组成。</em></p>
+<h3 id="例题">例题</h3>
+<p>蜜蜂 $2n=32$。蜂王基因型为 $Aa$，与一只 $a$ 雄蜂交配。求子代的染色体数与基因型。</p>
+<p><strong>解：</strong></p>
+<li>雄蜂来自未受精卵，染色体数为 $n=16$，基因型为 $A$ 或 $a$，各占 $1/2$。父本对雄蜂没有遗传贡献。</li>
+<li>雌蜂来自受精卵，染色体数为 $32$，基因型为 $Aa$ 或 $aa$，各占 $1/2$。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 水族馆中一条长期与雄性隔离的雌鲨产下幼鲨。如何判断原因是孤雌生殖，还是雌鲨体内储存了精子？</p>
+<p><strong>思路：</strong> 比较母亲与幼鲨的多个遗传标记（如微卫星）。</p>
+<li>若幼鲨带有母亲没有的父源等位基因，说明发生过受精，支持储精。</li>
+<li>若所有等位基因都来自母亲，且许多母亲的杂合位点在幼鲨中变为纯合，则支持自融合型孤雌生殖。</li>
+<p>只检测一个位点并不够：父亲可能恰好携带与母亲相同的等位基因，因此必须综合多个位点。</p>
+<p><strong>进一步思考：</strong> 孤雌生殖使单个雌性无需配偶即可繁殖，有利于快速扩张种群；代价是遗传多样性较低，自融合型还可能使有害隐性等位基因纯合而表现出来。所以蚜虫常在环境适宜时进行孤雌生殖，在季节转变时改行有性生殖。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

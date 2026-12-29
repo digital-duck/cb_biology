@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inducer | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="inducer-诱导物">Inducer（诱导物）</h2>
+<p><strong>诱导物</strong>是一类小分子，它与调节蛋白结合，改变该蛋白的构象和DNA结合能力，从而<strong>开启或增强</strong>特定基因的转录，使细胞只在需要时才合成相应的酶。它主要通过两种方式起作用：</p>
+<li><strong>解除阻遏</strong>：使阻遏蛋白失活，离开操纵基因。</li>
+<li><strong>促进激活</strong>：使激活蛋白能够结合DNA，帮助RNA聚合酶起始转录。</li>
+<p>需要注意，小分子既可能促进转录，也可能抑制转录，但严格来说，只有前者称为诱导物。与阻遏蛋白结合、使其能够关闭基因的小分子称为<strong>辅阻遏物</strong>（corepressor），例如色氨酸操纵子中的色氨酸。</p>
+<h3 id="实例-乳糖操纵子">实例：乳糖操纵子</h3>
+<p>大肠杆菌的 <em>lac</em> 操纵子编码利用乳糖所需的蛋白质。</p>
+<li><strong>无乳糖时</strong>：LacI阻遏蛋白结合操纵基因，转录基本关闭，仅有极低的本底表达。</li>
+<li><strong>有乳糖时</strong>：少量β-半乳糖苷酶把部分乳糖转变为<strong>别乳糖</strong>，它才是天然诱导物。</li>
+<li>别乳糖结合LacI，使其构象改变，从操纵基因上脱落，转录增强。</li>
+<li>乳糖耗尽后，别乳糖减少，LacI重新结合DNA，基因关闭。</li>
+<p>实验室常用的IPTG是人工诱导物。它能使LacI失活，却不被β-半乳糖苷酶分解，因此诱导信号较稳定。</p>
+<h3 id="解题应用-预测突变体的表型">解题应用：预测突变体的表型</h3>
+<p><strong>问题：</strong> 在无葡萄糖的条件下，下列菌株加入IPTG前后，β-半乳糖苷酶的表达有何不同？</p>
+<li>(a) 野生型</li>
+<li>(b) $lacI^-$：阻遏蛋白失去功能</li>
+<li>(c) $lacI^S$：阻遏蛋白能结合DNA，但不能结合诱导物</li>
+<p><strong>思路：</strong> 依次问两个问题：阻遏蛋白能否结合操纵基因？诱导物能否使它脱落？</p>
+<p>| 菌株 | 无IPTG | 有IPTG | 表型 | |---|---|---|---| | 野生型 | 低 | 高 | 可诱导 | | $lacI^-$ | 高 | 高 | 组成型表达 | | $lacI^S$ | 低 | 低 | 不可诱导 |</p>
+<p><strong>进一步思考：</strong> 如果培养基中同时有葡萄糖和IPTG，野生型会怎样？此时cAMP水平低，激活蛋白CAP难以结合DNA，所以即使阻遏蛋白已经脱落，转录水平仍然较低。可见，诱导物解除了“刹车”，但高水平表达还需要“油门”。分析基因调控题时，应分别判断阻遏与激活两个开关的状态。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

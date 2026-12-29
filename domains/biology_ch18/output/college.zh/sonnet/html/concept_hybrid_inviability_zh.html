@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hybrid Inviability | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hybrid-inviability">Hybrid Inviability</h2>
+<p><strong>杂种不活</strong>（hybrid inviability）是一种<strong>合子后隔离</strong>机制：两个物种能够交配并形成受精卵，但杂种个体无法正常发育，在性成熟前死亡。死亡可能发生在胚胎、幼体或更晚的阶段。</p>
+<p>常见原因是两套亲本基因组"配合失调"，可用 <strong>Dobzhansky–Muller 模型</strong>解释。设祖先种群基因型为 $aabb$，分成两个隔离种群后，一个固定了新等位基因 $A$（$AAbb$），另一个固定了 $B$（$aaBB$）。$A$ 和 $B$ 在各自种群中都无害，但从未在同一个体中经受过自然选择的检验。杂种 $AaBb$ 首次将两者组合，若它们的产物不兼容，发育就可能中断。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 黑腹果蝇（<em>Drosophila melanogaster</em>）雌蝇与拟果蝇（<em>D. simulans</em>）雄蝇杂交，雌性杂种能发育为成虫但不育，雄性杂种大多在幼虫到蛹的阶段死亡。这里涉及哪些隔离机制？</p>
+<p><strong>分析：</strong></p>
+<li>受精卵已经形成并开始发育，因此属于合子后隔离。</li>
+<li>雄性杂种未成熟即死亡，属于<strong>杂种不活</strong>。</li>
+<li>雌性杂种存活但不能繁殖，属于<strong>杂种不育</strong>。</li>
+<p>可见，同一杂交组合可以同时表现出多种隔离机制，并且两性受影响的程度可能不同。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>某研究者对物种甲、乙进行人工授精，并设置种内杂交作为对照（数据为假设）：</p>
+<p>| 组别 | 卵数 | 受精卵数 | 发育至成体数 | |---|---|---|---| | 甲 × 甲 | 200 | 180 | 144 | | 甲 × 乙 | 200 | 170 | 17 |</p>
+<p><strong>第一步：比较受精率。</strong> 对照组为 $180/200=90\%$，种间组为 $170/200=85\%$。两者接近，说明配子不亲和不是主要障碍。</p>
+<p><strong>第二步：比较受精后的存活率。</strong> 对照组为 $144/180=80\%$，杂种为 $17/170=10\%$。</p>
+<p><strong>第三步：计算杂种相对存活率。</strong></p>
+$$\frac{10\%}{80\%}=0.125$$
+<p>即杂种的存活率只有对照的 12.5%，相对下降了 87.5%，表明存在强烈但不完全的杂种不活。</p>
+<p><strong>判断要点：</strong> 先问"受精了吗"，再问"能活到成熟吗"，最后问"能生育吗"。若第二问的答案是否定的，就是杂种不活；若能存活但不育，则是杂种不育；若第一代正常而后代衰弱或不育，则是<strong>杂种衰败</strong>。</p>
+<p><strong>思考题：</strong> 如果那 17 个存活的杂种完全可育，能否断定甲、乙之间没有生殖隔离？提示：还应考虑自然条件下两者是否会交配，以及杂种后代的适合度。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

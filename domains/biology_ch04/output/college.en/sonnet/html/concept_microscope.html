@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microscope | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microscope">Microscope</h2>
+<p>A <strong>microscope</strong> is an instrument that produces an enlarged image of an object too small to see clearly with the naked eye, such as most cells. A <em>light microscope</em> does this by passing visible light through a specimen and then through glass lenses.</p>
+<p>The key to using one quantitatively is <strong>magnification</strong>, the number of times larger the image appears than the object. In a compound light microscope, two lenses work in sequence, the objective near the specimen and the eyepiece near your eye, so their magnifications multiply:</p>
+$$M_{\text{total}} = M_{\text{objective}} \times M_{\text{eyepiece}}$$
+<p>Magnification also determines how much of the specimen you can see. As magnification increases, the circle visible through the eyepiece (the field of view) covers a proportionally smaller width of the slide. This lets you estimate the sizes of objects without placing a ruler next to them.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>You view onion cells using a $10\times$ eyepiece and a $40\times$ objective. The total magnification is</p>
+$$M_{\text{total}} = 40 \times 10 = 400\times$$
+<p>At this power, the field of view is $0.45\ \text{mm}$ $(450\ \mu\text{m})$ across. If about 3 cells fit end to end across it, each cell's length is approximately</p>
+$$\frac{450\ \mu\text{m}}{3} = 150\ \mu\text{m}$$
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> At $100\times$ total magnification, your field of view is $1.8\ \text{mm}$ wide. You switch to $400\times$ and see a protist spanning one quarter of the field. How long is it? What fraction of the field did it span at $100\times$?</p>
+<p><strong>Step 1: Scale the field of view.</strong> Field diameter is inversely proportional to magnification. Magnification increased by a factor of 4, so the field shrinks to</p>
+$$\frac{1.8\ \text{mm}}{4} = 0.45\ \text{mm} = 450\ \mu\text{m}$$
+<p><strong>Step 2: Estimate the size.</strong></p>
+$$\frac{450\ \mu\text{m}}{4} \approx 113\ \mu\text{m}$$
+<p><strong>Step 3: Compare the two views.</strong> The protist's actual length does not change when you switch objectives. At $100\times$, the field is $1800\ \mu\text{m}$ wide, so the protist spans</p>
+$$\frac{113\ \mu\text{m}}{1800\ \mu\text{m}} \approx \frac{1}{16}$$
+<p>of the field. This makes sense: at one quarter of the magnification, it appears to fill one quarter as much of the view.</p>
+<p><strong>Strategy to remember:</strong> Find the total magnification, scale the field of view in the opposite direction, and convert to consistent units before estimating size. In the lab, center your specimen at low power before switching to high power, because the smaller field can easily leave an off-center organism out of view.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

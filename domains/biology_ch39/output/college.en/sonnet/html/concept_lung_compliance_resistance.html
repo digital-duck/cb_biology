@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lung Compliance Resistance | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lung-compliance-resistance">Lung Compliance Resistance</h2>
+<p><strong>Lung compliance</strong> measures how easily the lungs stretch: the change in volume produced by a change in transpulmonary pressure (alveolar minus pleural pressure).</p>
+$$C = \frac{\Delta V}{\Delta P}$$
+<p><strong>Airway resistance</strong> measures how strongly the airways oppose airflow: the driving pressure (mouth minus alveolar) needed per unit of flow, $\dot V$.</p>
+$$R = \frac{\Delta P}{\dot V}$$
+<p>Compliance depends on elastic tissue and on alveolar surface tension, which surfactant lowers. Resistance depends mostly on airway radius. For smooth (laminar) flow, $R \propto 1/r^4$, so small amounts of narrowing have large effects.</p>
+<p>In <strong>restrictive diseases</strong> such as pulmonary fibrosis, compliance falls and the lungs are hard to inflate. In <strong>obstructive diseases</strong> such as asthma and chronic bronchitis, resistance rises, especially during expiration. Emphysema is obstructive but <em>increases</em> compliance: destroyed elastic tissue means weaker recoil and less support holding small airways open.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>During a quiet breath, a person inhales 0.50 L as transpulmonary pressure rises by $2.5\ \text{cm H}_2\text{O}$. At one instant, a driving pressure of $1.0\ \text{cm H}_2\text{O}$ produces a flow of 0.50 L/s.</p>
+$$C = \frac{0.50\ \text{L}}{2.5\ \text{cm H}_2\text{O}} = 0.20\ \text{L/cm H}_2\text{O}$$
+$$R = \frac{1.0\ \text{cm H}_2\text{O}}{0.50\ \text{L/s}} = 2.0\ \text{cm H}_2\text{O·s/L}$$
+<p>Both values are typical of a healthy adult.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Patient A needs a $6.25\ \text{cm H}_2\text{O}$ rise in transpulmonary pressure to inhale 0.50 L. Patient B has normal compliance, but their effective airway radius has fallen to 80% of normal. Classify each pattern and predict the consequence.</p>
+<p><strong>Patient A:</strong> $C = 0.50/6.25 = 0.08\ \text{L/cm H}_2\text{O}$, well below normal. This suggests a restrictive pattern. Each breath costs more elastic work, so such patients tend to breathe rapidly and shallowly.</p>
+<p><strong>Patient B:</strong> Assuming laminar flow,</p>
+$$\frac{R_{\text{new}}}{R_{\text{normal}}} = \left(\frac{1}{0.80}\right)^4 \approx 2.4$$
+<p>A 20% narrowing raises resistance about 2.4-fold, an obstructive pattern. To keep the same flow, Patient B must generate 2.4 times the driving pressure. Slow, deep breaths help because lower flow requires less pressure and allows more time to exhale.</p>
+<p><strong>Strategy:</strong> Ask where the difficulty lies. A problem <em>stretching</em> the lung concerns compliance; a problem <em>moving air through tubes</em> concerns resistance. In the clinic, spirometry helps separate them: a reduced $\text{FEV}_1/\text{FVC}$ ratio indicates obstruction, while a reduced total lung capacity confirms restriction.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

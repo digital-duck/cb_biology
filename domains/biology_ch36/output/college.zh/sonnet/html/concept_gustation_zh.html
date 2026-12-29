@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gustation | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gustation-味觉">Gustation（味觉）</h2>
+<p><strong>定义</strong>：味觉是一种化学感觉。食物中的分子或离子（味质，tastant）必须先溶解于唾液，才能接触味蕾中的味觉受体细胞。味蕾主要位于舌乳头上，软腭和咽部也有分布。受体细胞被激活后释放神经递质，信号经面神经、舌咽神经和迷走神经传到脑干，再经丘脑到达味觉皮层。</p>
+<p>五种基本味觉的感受机制可分为两类：</p>
+<p>| 味觉 | 典型味质 | 主要机制 | |---|---|---| | 咸 | $\mathrm{Na^+}$ | 离子经通道（ENaC）进入细胞 | | 酸 | $\mathrm{H^+}$ | 质子经通道（OTOP1）进入细胞，弱酸分子也可穿膜后解离 | | 甜 | 糖、甜味剂 | G蛋白偶联受体（T1R2 + T1R3） | | 鲜 | 谷氨酸盐 | G蛋白偶联受体（T1R1 + T1R3） | | 苦 | 奎宁、咖啡因 | G蛋白偶联受体（T2R家族） |</p>
+<p>舌的各个区域都能感受这五种味觉，传统的“舌头味觉分区图”是错误的。</p>
+<pre class="mermaid">flowchart LR
+    A["味质溶于唾液"] --> B["味觉受体细胞"]
+    B --> C["离子通道：咸、酸"]
+    B --> D["G蛋白偶联受体：甜、苦、鲜"]
+    C --> E["释放神经递质"]
+    D --> E
+    E --> F["脑神经"]
+    F --> G["脑干与丘脑"]
+    G --> H["味觉皮层"]</pre>
+<p><em>味觉信号从味质溶解到大脑感知的传导路径。</em></p>
+<p><strong>实例分析</strong>：把一块干燥的饼干放在擦干的舌面上，起初几乎尝不出味道；唾液浸润后，甜味或咸味才逐渐明显。原因是固态晶体或大颗粒无法进入味孔，味质只有溶解后才能扩散到受体。咀嚼一方面增大食物表面积，另一方面使食物与唾液混合，从而加快溶解。</p>
+<p><strong>解题应用</strong></p>
+<p><em>问题</em>：某药物阻断了味觉细胞中G蛋白下游的关键通道TRPM5。患者对食盐、柠檬汁、蔗糖、奎宁和味精的感觉会如何变化？</p>
+<p><em>分析步骤</em>：</p>
+<li>按机制分类：食盐（咸）和柠檬汁（酸）依靠离子通道；蔗糖（甜）、奎宁（苦）和味精（鲜）依靠G蛋白偶联受体。</li>
+<li>定位阻断点：TRPM5位于后一类的信号通路中。</li>
+<li>推断结果：甜、苦、鲜明显减弱，咸和酸基本保留。</li>
+<p><em>延伸思考</em>：感冒鼻塞时“吃什么都没味道”，是味觉受损了吗？可让受试者捏住鼻子，分别品尝糖水和肉桂粉。糖水仍然是甜的，肉桂的特征风味却几乎消失。这说明日常所说的“风味”是味觉与嗅觉（尤其是鼻后嗅觉）等感觉的综合，鼻塞主要影响的是嗅觉。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

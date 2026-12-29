@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molecular Evidence | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="molecular-evidence-分子证据">Molecular Evidence（分子证据）</h2>
+<p><strong>定义：</strong> 分子证据是指不同生物的DNA（或RNA、蛋白质）序列之间的相似性，它反映了这些生物由共同祖先经<strong>带有变异的传衍</strong>而来。祖先的DNA在复制时发生突变，谱系分开后，各自独立积累差异。因此，在其他条件相近时，两个物种的同源序列差异越小，它们的最近共同祖先通常越晚。这里的“同源”指序列源自同一段祖先序列，比较前必须先将对应位点对齐。</p>
+<h3 id="例题">例题</h3>
+<p>三个假想物种的一段同源DNA（各20个碱基）如下：</p>
+<pre><code>位点   1     6     11    16
+甲     ATGGC TACGT TAGCC GATAA
+乙     ATGGC TACAT TAGCC GACAA
+丙     ATGAC TACAT TGGCT GATAG</code></pre>
+<p><strong>问：</strong> 哪两个物种亲缘关系最近？</p>
+<p><strong>解：</strong> 计算差异位点所占比例：</p>
+$$p=\frac{\text{差异位点数}}{\text{比较的总位点数}}$$
+<li>甲与乙：第9、18位不同，$p=2/20=0.10$</li>
+<li>甲与丙：第4、9、12、15、20位不同，$p=5/20=0.25$</li>
+<li>乙与丙：第4、12、15、18、20位不同，$p=5/20=0.25$</li>
+<p>甲与乙差异最小，所以它们亲缘关系最近，丙较早分出。系统发育关系可写作 ((甲, 乙), 丙)。</p>
+<h3 id="解题应用-分子钟">解题应用：分子钟</h3>
+<p><strong>问：</strong> 化石证据表明，丙的谱系与甲、乙的共同祖先在约5000万年前分开。甲和乙大约何时分开？</p>
+<p><strong>解：</strong> 若该序列的突变积累速率大致恒定，则在差异较小时，$p$ 与分开时间 $t$ 近似成正比：</p>
+$$t_{甲乙}\approx 5000\times\frac{0.10}{0.25}=2000\ \text{万年}$$
+<p><strong>检查假设：</strong> 这只是估计值，解题时应考虑以下限制：</p>
+<li><strong>速率并不总是相同。</strong> 不同基因、不同谱系的突变积累速率可能不同。功能重要的序列受自然选择约束，通常变化较慢。</li>
+<li><strong>多次突变会被掩盖。</strong> 同一位点可能反复改变，甚至变回原来的碱基，使观察到的 $p$ 低估实际变化量。分开时间很久时，这一问题尤其明显。</li>
+<li><strong>样本太短会带来较大误差。</strong> 本例只有20个位点，多一个差异就使 $p$ 改变0.05。实际研究会比较长得多的序列和多个基因。</li>
+<p>可靠的结论还应与化石、解剖结构和胚胎发育等独立证据相互印证。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

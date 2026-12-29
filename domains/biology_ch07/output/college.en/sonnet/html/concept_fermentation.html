@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fermentation | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fermentation">Fermentation</h2>
+<p><strong>Fermentation</strong> is an anaerobic process that regenerates NAD⁺ by passing electrons from NADH to an organic molecule, such as pyruvate or acetaldehyde. Glycolysis needs NAD⁺ to oxidize glyceraldehyde 3-phosphate, and a cell has only a small pool of it. Without regeneration, glycolysis stops within moments, and so does its ATP supply. Fermentation itself makes no additional ATP; its job is to keep glycolysis running, for a net yield of 2 ATP per glucose.</p>
+<p>The two most familiar pathways are:</p>
+<li><strong>Lactic acid fermentation</strong> (muscle cells, some bacteria): pyruvate accepts electrons directly and becomes lactate.</li>
+$$\text{Glucose} + 2\,\text{ADP} + 2\,\text{P}_i \rightarrow 2\,\text{lactate} + 2\,\text{ATP}$$
+<li><strong>Alcoholic fermentation</strong> (yeast): pyruvate first releases $\text{CO}_2$, forming acetaldehyde, which then accepts electrons to become ethanol.</li>
+$$\text{Glucose} + 2\,\text{ADP} + 2\,\text{P}_i \rightarrow 2\,\text{ethanol} + 2\,\text{CO}_2 + 2\,\text{ATP}$$
+<pre class="mermaid">flowchart LR
+    G[Glucose] -->|Glycolysis: net 2 ATP| P[2 Pyruvate]
+    N[2 NAD+] --> H[2 NADH]
+    P -->|accepts electrons from NADH| L[2 Lactate]
+    P -->|releases 2 CO2| A[2 Acetaldehyde]
+    A -->|accepts electrons from NADH| E[2 Ethanol]
+    H -->|oxidized in final step| R[2 NAD+ returns to glycolysis]</pre>
+<p><em>Both pathways reoxidize NADH so that glycolysis can continue.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>Yeast in a sealed flask ferments 0.50 mol of glucose completely to ethanol. How much $\text{CO}_2$ and net ATP result?</p>
+<p>The stoichiometry is 1 glucose : 2 $\text{CO}_2$ : 2 ATP.</p>
+<li>$\text{CO}_2$: $0.50 \times 2 = 1.0$ mol</li>
+<li>ATP: $0.50 \times 2 = 1.0$ mol</li>
+<p>Aerobic respiration yields about 30–32 ATP per glucose, so fermentation captures only about $2/31 \approx 6\%$ as much. Most of the usable energy remains in ethanol.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher adds a drug that blocks lactate dehydrogenase, the enzyme converting pyruvate to lactate, to red blood cells, which lack mitochondria. Predict the effect on ATP production.</p>
+<p><strong>Reasoning:</strong> Trace what each step needs.</p>
+<li>Without the enzyme, NADH cannot transfer its electrons to pyruvate.</li>
+<li>Red blood cells have no electron transport chain to reoxidize NADH instead.</li>
+<li>NADH accumulates and NAD⁺ runs out.</li>
+<li>Glycolysis stalls at glyceraldehyde 3-phosphate dehydrogenase.</li>
+<p><strong>Conclusion:</strong> ATP production falls sharply, even though glucose is plentiful. The cells can no longer power their ion pumps, so they swell or become damaged and may burst.</p>
+<p><strong>Strategy to reuse:</strong> When a question disrupts fermentation, follow the NAD⁺. Ask what consumes it, what regenerates it, and whether the cell has another route.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

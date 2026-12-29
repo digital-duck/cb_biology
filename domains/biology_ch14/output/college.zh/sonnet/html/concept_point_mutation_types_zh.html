@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Point Mutation Types | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="点突变类型">点突变类型</h2>
+<p><strong>点突变</strong>是指DNA中单个碱基对的改变，包括碱基替换，以及单个碱基对的插入或缺失。分析时可以从两个角度分类。</p>
+<p><strong>按碱基变化分类（针对替换）：</strong></p>
+<li><strong>转换</strong>：嘌呤换嘌呤（$A \leftrightarrow G$），或嘧啶换嘧啶（$C \leftrightarrow T$）。</li>
+<li><strong>颠换</strong>：嘌呤与嘧啶互换（如 $A \leftrightarrow C$、$G \leftrightarrow T$）。</li>
+<p><strong>按对蛋白质的影响分类：</strong></p>
+<li><strong>同义（沉默）突变</strong>：密码子改变，但氨基酸不变。</li>
+<li><strong>错义突变</strong>：换成另一种氨基酸。</li>
+<li><strong>无义突变</strong>：产生提前终止密码子。</li>
+<li><strong>移码突变</strong>：插入或缺失使下游阅读框整体错位。单碱基的插入或缺失会造成移码；若插缺长度是3的倍数，则不移码。</li>
+<h3 id="例题">例题</h3>
+<p>某基因编码链（$5' \to 3'$）为 <code>ATG GCT TAC GAA TGG TAA</code>，对应 Met–Ala–Tyr–Glu–Trp–终止。</p>
+<p>| 突变 | 碱基层面 | 蛋白质层面 | |---|---|---| | <code>GCT → GCC</code> | 转换 | 同义（仍为Ala） | | <code>GAA → AAA</code> | 转换 | 错义（Glu → Lys） | | <code>TAC → TAA</code> | 颠换 | 无义（Tyr → 终止） | | <code>ATG</code> 后插入 <code>A</code> | 插入 | 移码 |</p>
+<p>插入后的阅读框变为 <code>ATG AGC TTA CGA ATG GTA A</code>，即 Met–Ser–Leu–Arg–Met–Val…，起始密码子之后的氨基酸全部改变，原终止密码子也不再被读出。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断突变类型可按四步进行：①确认给出的是编码链、模板链还是mRNA；②按三联体划分密码子；③比较突变前后的碱基；④查密码子表，比较氨基酸序列。</p>
+<p><strong>练习：</strong> 色氨酸密码子 <code>TGG</code> 发生一次单碱基替换，可能产生哪些结果？</p>
+<p><strong>解：</strong> 3个位置各有3种替换，共 $3 \times 3 = 9$ 种。</p>
+<li>转换（3种）：<code>CGG</code>（Arg）为错义；<code>TAG</code>、<code>TGA</code> 为无义。</li>
+<li>颠换（6种）：<code>AGG</code>（Arg）、<code>GGG</code>（Gly）、<code>TCG</code>（Ser）、<code>TTG</code>（Leu）、<code>TGC</code>（Cys）、<code>TGT</code>（Cys），均为错义。</li>
+<p>因此有7种错义、2种无义、0种同义，这是因为标准密码子表中色氨酸只有一个密码子。</p>
+<p><strong>延伸思考：</strong> 每个碱基有1种转换和2种颠换方式，但实际观察到的转换通常多于颠换。所以估计突变后果的概率时，不能简单假设9种替换发生的机会均等。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

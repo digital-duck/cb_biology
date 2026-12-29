@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Targeted Cancer Therapy | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="targeted-cancer-therapy">Targeted Cancer Therapy</h2>
+<p><strong>靶向癌症治疗</strong>是指根据肿瘤特有的分子特征（如基因突变、基因扩增或异常的基因表达模式）设计或选用药物，使其作用于癌细胞赖以生长的特定分子。传统化疗主要攻击快速分裂的细胞，靶向治疗则瞄准特定的“分子开关”，通常对正常组织损伤较小，但并非没有副作用。</p>
+<p>常见药物有两类：<strong>单克隆抗体</strong>（名称以 -mab 结尾）分子大，一般作用于细胞表面或细胞外的目标；<strong>小分子抑制剂</strong>（如以 -nib 结尾的激酶抑制剂）可进入细胞，阻断胞内的酶活性。</p>
+<p>以表皮生长因子受体（EGFR）为例：生长因子与 EGFR 结合后，受体形成二聚体并发生磷酸化，再经下游的 RAS–RAF–MEK–ERK 等通路促进细胞增殖。西妥昔单抗（cetuximab）结合受体的胞外部分，阻止配体结合；吉非替尼（gefitinib）则在胞内阻断激酶活性。</p>
+<pre class="mermaid">flowchart TD
+    A["生长因子"] --> B["EGFR 受体"]
+    B --> C["RAS"]
+    C --> D["RAF–MEK–ERK"]
+    D --> E["细胞增殖"]
+    X["西妥昔单抗"] -. 阻止结合 .-> B
+    Y["吉非替尼"] -. 抑制激酶 .-> B</pre>
+<p><em>EGFR 信号通路及两类抗 EGFR 药物的作用位置。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一名转移性结直肠癌患者的肿瘤表达 EGFR，但基因检测发现 <em>KRAS</em> 激活突变。西妥昔单抗是否适用？</p>
+<p><strong>分析：</strong></p>
+<li>药物作用于通路上游的 EGFR。</li>
+<li>突变的 KRAS 蛋白持续处于激活状态，无需 EGFR 传来的信号。</li>
+<li>因此，即使阻断 EGFR，下游仍会驱动增殖。</li>
+<p><strong>结论：</strong> 不应使用。判断靶向药能否起效，不仅要看靶点是否存在，还要看下游是否另有“短路”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>一名肺腺癌患者携带 <em>EGFR</em> 敏感突变，用吉非替尼后肿瘤缩小，约一年后再次增大。活检发现 EGFR 出现新的 T790M 突变。应如何解释并应对？</p>
+<p><strong>思路：</strong> 治疗前的肿瘤并非完全均一。药物杀死敏感细胞后，带有耐药突变的细胞（原已少量存在或治疗中新产生）存活并扩增，这就是<strong>选择压力</strong>。T790M 使受体更偏好结合 ATP，削弱了第一代抑制剂的竞争优势。可换用能抑制 T790M 的第三代药物奥希替尼（osimertinib）。</p>
+<p><strong>练习：</strong> 若奥希替尼治疗后肿瘤再次进展，且检测发现 <em>MET</em> 基因扩增，请推断耐药机制，并说明为什么联合抑制两个靶点可能有效。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

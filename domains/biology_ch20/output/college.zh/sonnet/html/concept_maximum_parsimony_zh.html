@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maximum Parsimony | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="maximum-parsimony">Maximum Parsimony</h2>
+<p><strong>最大简约法</strong>（maximum parsimony）是构建系统发育树的一种准则：在所有可能的树中，优先选择解释观测性状所需<strong>演化改变次数最少</strong>的那一棵。其依据是简约原则，即在没有其他证据时，不假设多余的事件。某棵树所需的最少改变次数称为它的<strong>简约得分</strong>，得分越低越优。需要注意，最简约的树只是一个有待检验的假说，并不保证就是真实的演化历史。</p>
+<h3 id="例题">例题</h3>
+<p>有四个物种 W、X、Y、Z，外类群 O 用来确定祖先状态。下表中 0 表示祖先状态，1 表示衍生状态。</p>
+<p>| 性状 | O | W | X | Y | Z | |---|---|---|---|---|---| | ① | 0 | 1 | 1 | 1 | 1 | | ② | 0 | 0 | 1 | 1 | 1 | | ③ | 0 | 0 | 0 | 1 | 1 | | ④ | 0 | 1 | 0 | 0 | 1 |</p>
+<p>比较两棵候选树：</p>
+<li>树 A：(O,(W,(X,(Y,Z))))</li>
+<li>树 B：(O,(X,(Y,(W,Z))))</li>
+<p>逐一统计每个性状最少需要改变几次：</p>
+<p>| 性状 | ① | ② | ③ | ④ | 总分 | |---|---|---|---|---|---| | 树 A | 1 | 1 | 1 | 2 | <strong>5</strong> | | 树 B | 1 | 2 | 2 | 1 | <strong>6</strong> |</p>
+<p>树 A 得分更低，因此在两者中更受支持。性状④在树 A 上需要改变两次，可解释为 W 与 Z 独立获得该性状（趋同演化），或一次获得后又发生丢失。这种与树不一致的相似性称为<strong>同塑性</strong>。</p>
+<pre class="mermaid">flowchart LR
+    R(("根")) --> O["O"]
+    R -->|"①获得"| A(("　"))
+    A -->|"④获得"| W["W"]
+    A -->|"②获得"| B(("　"))
+    B --> X["X"]
+    B -->|"③获得"| C(("　"))
+    C --> Y["Y"]
+    C -->|"④获得"| Z["Z"]</pre>
+<p><em>树 A 上的性状变化：性状④出现两次，总改变次数为 5。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到简约法题目时，可按以下步骤操作：</p>
+<li>用外类群判定每个性状的祖先状态。</li>
+<li>找出<strong>简约信息位点</strong>：至少有两种状态，且每种状态至少出现在两个类群中。本例中①只能反映 W、X、Y、Z 与 O 的区分，无法帮助比较内类群关系。</li>
+<li>在每棵候选树上标出最少改变次数并求和。</li>
+<li>选择总分最低的树；若有并列，应一并报告。</li>
+<p><strong>练习：</strong> 若新增性状⑤，其在 O、W、X、Y、Z 中依次为 0、1、0、0、1，结论会改变吗？</p>
+<p><strong>解答：</strong> ⑤的分布与④相同，因此树 A 增加 2 分，得 7 分；树 B 增加 1 分，也得 7 分。两棵树并列，现有数据无法区分它们，需要收集更多性状。</p>
+<p>实际研究中，类群增多会使可能的树数量急剧增加，通常要借助计算机搜索。当某些支系演化速率很快时，简约法还可能把趋同改变误认为亲缘关系，这种现象称为<strong>长枝吸引</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

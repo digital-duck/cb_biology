@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna As Genetic Material | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-as-genetic-material">Dna As Genetic Material</h2>
+<p><strong>DNA as genetic material</strong> is the conclusion that hereditary information is stored in deoxyribonucleic acid, not in protein. Early biologists favored protein, since its 20 amino acids seemed able to encode far more than DNA's four nucleotides. Three lines of experimental work overturned that view.</p>
+<li><strong>Griffith (1928):</strong> Something in heat-killed disease-causing (S) bacteria could change harmless (R) bacteria into disease-causing ones, and the change was inherited.</li>
+<li><strong>Avery, MacLeod, and McCarty (1944):</strong> In extracts from S cells, destroying protein or RNA did not stop this change, but destroying DNA did.</li>
+<li><strong>Hershey and Chase (1952):</strong> When the virus T2 infected <em>E. coli</em> bacteria, its DNA entered the cells and most of its protein stayed outside.</li>
+<h3 id="worked-example">Worked example</h3>
+<p>Hershey and Chase grew one batch of T2 with radioactive phosphorus ($^{32}\text{P}$) and another with radioactive sulfur ($^{35}\text{S}$). DNA contains phosphorus in its backbone but no sulfur. Proteins contain sulfur (in the amino acids cysteine and methionine) but generally little phosphorus. Each radioactive tag therefore tracks one molecule.</p>
+<p>After allowing infection, they used a blender to shake the viral coats off the bacteria. They then spun the mixture at high speed, so the heavier bacteria sank to the bottom while the lighter coats stayed in the liquid above.</p>
+<li>$^{32}\text{P}$ was found largely with the bacteria, and some appeared in newly made viruses.</li>
+<li>$^{35}\text{S}$ was found largely in the liquid.</li>
+<p>The material that entered the bacteria and could direct production of new viruses was DNA.</p>
+<pre class="mermaid">flowchart LR
+    A["Virus with 32P-tagged DNA"] --> B["Infect, blend, spin"]
+    C["Virus with 35S-tagged protein"] --> D["Infect, blend, spin"]
+    B --> E["Tag mainly with bacteria (inside cells)"]
+    D --> F["Tag mainly in liquid (outside cells)"]</pre>
+<p><em>The two parallel Hershey–Chase experiments and where each tag ended up.</em></p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A newly discovered virus contains only protein and one type of nucleic acid (DNA or RNA). How would you determine which carries its genetic information?</p>
+<p><strong>Strategy:</strong></p>
+<li><strong>Separate the candidates.</strong> In separate tubes, treat purified virus extract with an enzyme that destroys protein, DNA, or RNA, then test whether each sample can still infect. This assumes the extracted genetic material can infect cells on its own.</li>
+<li><strong>Interpret loss of function.</strong> If only the RNA-destroying enzyme abolishes infection, RNA is required, so the genetic material is likely RNA.</li>
+<li><strong>Confirm by tracing.</strong> Tag protein and nucleic acid separately and see which enters cells.</li>
+<li><strong>Check controls.</strong> An untreated sample must remain infectious, and each enzyme should destroy only its intended target.</li>
+<p>Notice the logic: showing that a molecule is <em>present</em> is not enough. You must show that it <em>transmits</em> the trait, or that destroying it eliminates transmission. Also, DNA is the genetic material of all cellular organisms, but some viruses, such as influenza and HIV, use RNA.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mismatch Repair | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mismatch-repair">Mismatch Repair</h2>
+<p><strong>Mismatch repair (MMR)</strong> is a post-replication system that finds and corrects mispaired bases, and small insertion or deletion loops, that escaped DNA polymerase proofreading. Its central challenge is telling the two strands apart. In a G–T mismatch both bases are normal, so the cell must determine which one is in the newly synthesized (error-containing) strand.</p>
+<p>In <em>E. coli</em>, the answer is a temporary chemical tag. An enzyme called Dam methylase adds methyl groups to the adenine in GATC sequences, but it lags behind replication, so the new strand is briefly unmethylated. The repair protein MutS binds the mismatch, MutL links MutS to MutH, and MutH nicks the unmethylated strand at a nearby GATC. Helicase and exonucleases remove the stretch from the nick past the mismatch, DNA polymerase III fills the gap, and ligase seals it. Eukaryotes use relatives of MutS and MutL but generally identify the new strand by its nicks or gaps (such as those between Okazaki fragments) and the orientation of the sliding clamp loaded there.</p>
+<pre class="mermaid">flowchart TD
+    A[Mismatch after replication] --> B[MutS binds mismatch]
+    B --> C[MutL recruits and activates MutH]
+    C --> D[MutH nicks unmethylated new strand]
+    D --> E[Helicase and exonuclease remove segment]
+    E --> F[DNA polymerase III fills gap]
+    F --> G[DNA ligase seals nick]</pre>
+<p><em>Methyl-directed mismatch repair in</em> E. coli.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A newly replicated <em>E. coli</em> duplex has a G–T mismatch. The methylated template carries the G, and the unmethylated new strand carries the T. What is the repaired base pair?</p>
+<li>Methylation marks the G-containing strand as the original.</li>
+<li>The T-containing strand is therefore cut and partly removed.</li>
+<li>Polymerase uses G as the template and inserts C.</li>
+<p>The result is a <strong>G–C</strong> pair. Had the T strand been used as the template, the site would have become A–T, making the error a permanent mutation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose replication leaves about 1 error per $10^7$ nucleotides after proofreading, and MMR corrects 99% of these. A human diploid cell copying $6 \times 10^9$ base pairs makes $1.2 \times 10^{10}$ new nucleotides (two new strands).</p>
+$$\text{errors before MMR} = \frac{1.2 \times 10^{10}}{10^7} = 1200$$
+$$\text{errors after MMR} = 1200 \times 0.01 = 12$$
+<p>If MMR is lost, about 1,200 errors persist per division, a 100-fold increase. This explains why inherited defects in human MMR genes raise the risk of colorectal and other cancers. In affected tumors, short repeated sequences often change length because loops formed by polymerase slippage go unrepaired.</p>
+<p><strong>Try it:</strong> Predict the effect of an <em>E. coli</em> mutation that eliminates Dam methylase. Without methylation, MutH cannot reliably tell the strands apart, so it may "correct" the template to match the error, raising the mutation rate.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

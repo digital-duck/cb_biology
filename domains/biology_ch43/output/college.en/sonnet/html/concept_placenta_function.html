@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Placenta Function | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="placenta-function">Placenta Function</h2>
+<p>The <strong>placenta</strong> is a temporary organ, built from both fetal and maternal tissue, that exchanges materials between the two circulations. Fetal capillaries run inside branching <strong>chorionic villi</strong>, which are bathed in maternal blood. The two bloods normally do not mix; substances must cross a thin tissue barrier.</p>
+<p>The placenta acts as the fetus's lungs, digestive tract, and kidneys, using several transport routes:</p>
+<p>| Substance | Direction | Main mechanism | |---|---|---| | $O_2$ | to fetus | simple diffusion | | $CO_2$, urea | to parent | diffusion (urea aided by transporters) | | Glucose | to fetus | facilitated diffusion | | Amino acids | to fetus | active transport | | IgG antibodies | to fetus | receptor-mediated transcytosis |</p>
+<p>It is also an endocrine organ, secreting hCG, progesterone, estrogens, and human placental lactogen. Lactogen makes the parent's tissues more insulin-resistant, leaving more glucose available to the fetus.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Why can fetal blood load oxygen where the oxygen partial pressure is low?</strong> Compare hemoglobin saturation at $P_{O_2} = 30$ mmHg using the Hill equation:</p>
+$$S = \frac{(P_{O_2}/P_{50})^{n}}{1 + (P_{O_2}/P_{50})^{n}}, \quad n \approx 2.7$$
+<p>$P_{50}$ is the pressure giving 50% saturation: about 20 mmHg for fetal hemoglobin (HbF) and 27 mmHg for adult hemoglobin (HbA).</p>
+<li>HbF: $(30/20)^{2.7} \approx 3.0$, so $S \approx 3.0/4.0 = 75\%$</li>
+<li>HbA: $(30/27)^{2.7} \approx 1.33$, so $S \approx 1.33/2.33 = 57\%$</li>
+<p>HbF's higher affinity lets it pull oxygen from parental hemoglobin.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Disease reduces a placenta's exchange area by 25% and makes its barrier 1.5 times thicker. If the partial pressure gradient is unchanged, what happens to oxygen diffusion?</p>
+<p><strong>Strategy:</strong> Apply Fick's law, where rate is proportional to area $A$ and gradient $\Delta P$, and inversely proportional to thickness $T$:</p>
+$$\text{Rate} \propto \frac{A \, \Delta P}{T}$$
+<p><strong>Solution:</strong></p>
+$$\frac{\text{Rate}_{\text{new}}}{\text{Rate}_{\text{normal}}} = \frac{0.75}{1.5} = 0.50$$
+<p>Diffusion capacity falls by half, although neither change alone was that large. Clinically, such <em>placental insufficiency</em> can restrict fetal growth.</p>
+<p><strong>Check your reasoning:</strong> The placenta is not a perfect filter. Predict why alcohol reaches the fetus easily. It is a small molecule, soluble in both water and lipids, so it diffuses freely across the barrier, and fetal concentrations approach parental ones.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

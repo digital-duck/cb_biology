@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post Translational Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="post-translational-regulation">Post Translational Regulation</h2>
+<p><strong>翻译后调控</strong>（post-translational regulation）是指蛋白质合成之后，细胞通过化学修饰改变其<strong>活性、定位或寿命</strong>。它不需要重新转录和翻译，因此响应可快至数秒到数分钟，而且许多修饰是可逆的。</p>
+<p>常见方式包括：</p>
+<li><strong>磷酸化</strong>：激酶把磷酸基团加到丝氨酸、苏氨酸或酪氨酸上，磷酸酶将其移除。结果可能是激活，也可能是抑制。</li>
+<li><strong>泛素化</strong>：连接多聚泛素链（典型的是 K48 连接）常使蛋白质被蛋白酶体降解；单泛素化则多影响定位或功能。</li>
+<li><strong>其他修饰</strong>：乙酰化、甲基化、糖基化、脂化（帮助蛋白质锚定到膜上），以及蛋白酶切割（如胰蛋白酶原活化为胰蛋白酶，不可逆）。</li>
+<h3 id="例题">例题</h3>
+<p>转录因子 NF-κB 平时被抑制蛋白 IκB 扣留在细胞质中。细胞受炎症信号刺激后，几分钟内 NF-κB 就进入细胞核。请解释其机制。</p>
+<p><strong>分析：</strong></p>
+<li>信号激活激酶 IKK。</li>
+<li>IKK 使 IκB <strong>磷酸化</strong>。</li>
+<li>磷酸化的 IκB 被<strong>泛素化</strong>，随后由蛋白酶体降解（改变寿命）。</li>
+<li>NF-κB 的核定位信号暴露，进入细胞核启动转录（改变定位与活性）。</li>
+<p>关键在于，NF-κB 早已合成好，细胞只需移除“刹车”，所以反应迅速。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某细胞加入生长因子后，蛋白 X 的活性在 5 分钟内升高。研究者得到以下结果：</p>
+<p>| 处理 | X 总量 | X 活性 | |---|---|---| | 无生长因子 | 100% | 低 | | 生长因子 | 100% | 高 | | 生长因子 + 翻译抑制剂 | 100% | 高 | | 生长因子 + 激酶抑制剂 | 100% | 低 |</p>
+<p>这说明了什么？下一步如何验证？</p>
+<p><strong>推理：</strong></p>
+<li>X 总量不变，翻译抑制剂也不影响活化，说明活性升高不依赖新蛋白质合成。</li>
+<li>激酶抑制剂阻止了活化，说明该过程需要激酶活性。</li>
+<li>但这<strong>不能证明</strong> X 本身被直接磷酸化，激酶也可能作用于 X 的上游蛋白。</li>
+<p><strong>验证方案：</strong> 先用磷酸化特异性抗体或质谱确定 X 的磷酸化位点；再将该丝氨酸突变为丙氨酸（不能被磷酸化）。若突变体在生长因子刺激下不再活化，就支持该位点是活化所必需的。同时应确认突变体仍能正确折叠。若要证明激酶直接作用于 X，还需用纯化的激酶和 X 做体外激酶实验。</p>
+<p><strong>解题思路：</strong> 先问蛋白质的<strong>量</strong>是否改变，再问它的<strong>活性、位置或稳定性</strong>是否改变，最后用抑制剂和突变体区分相关性与因果性。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homologous Chromosomes | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="homologous-chromosomes">Homologous Chromosomes</h2>
+<p><strong>Homologous chromosomes</strong> (homologs) are the two members of a matched chromosome pair, one inherited from each parent. They have similar length and centromere position, and they carry the same genes at the same positions, called <strong>loci</strong>. They need not carry the same version, or <strong>allele</strong>, of each gene. Human body cells are diploid ($2n = 46$), with 22 pairs of autosomes plus one pair of sex chromosomes. X and Y are only partly homologous, sharing small regions where they can pair.</p>
+<p>Homologs differ from <strong>sister chromatids</strong>, which are the two copies of one chromosome made during DNA replication. Sister chromatids are normally identical, barring mutation or crossing over. Homologs pair and exchange segments in prophase I of meiosis, then separate in anaphase I. Sister chromatids separate in anaphase II.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A pea plant has a seed-shape gene with alleles $R$ (round, dominant) and $r$ (wrinkled). One homolog carries $R$ and the other carries $r$. What is present after DNA replication, and what do the gametes receive?</p>
+<li>Replication copies each homolog. The $R$ chromosome now has two $R$ chromatids, and the $r$ chromosome has two $r$ chromatids.</li>
+<li>Meiosis I separates the homologs into different cells.</li>
+<li>Meiosis II separates the sister chromatids.</li>
+<li>Assuming no crossover between this locus and the centromere, the four products are $R, R, r, r$.</li>
+<p>So half the gametes carry $R$ and half carry $r$. This is the chromosomal basis of Mendel's law of segregation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An organism has $2n = 8$. Ignoring crossing over, how many chromosomally distinct gametes can it produce through independent assortment?</p>
+<p><strong>Strategy:</strong> Find the number of homologous pairs, $n$. Each pair lines up independently at metaphase I and contributes one of two homologs to a gamete.</p>
+<p><strong>Solution:</strong> Here $n = 4$, so there are $2^4 = 16$ possible combinations. For humans, $2^{23} \approx 8.4$ million.</p>
+<p><strong>Check your reasoning:</strong> Crossing over creates new allele combinations on individual chromosomes, so the actual diversity is far greater than $2^n$.</p>
+<p><strong>Try it:</strong> A cell with $2n = 10$ has just finished DNA replication. How many homologous pairs, chromosomes, and chromatids does it contain? (Answer: 5 pairs, 10 chromosomes, 20 chromatids. Count chromosomes by centromeres.)</p>
+<pre class="mermaid">flowchart TD
+    A["Homologs: R and r"] -->|DNA replication| B["Replicated pair: RR and rr"]
+    B -->|Meiosis I| C["Cell with RR"]
+    B -->|Meiosis I| D["Cell with rr"]
+    C -->|Meiosis II| E["Two R gametes"]
+    D -->|Meiosis II| F["Two r gametes"]</pre>
+<p><em>Homologs separate in meiosis I, and sister chromatids separate in meiosis II (no crossing over shown).</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

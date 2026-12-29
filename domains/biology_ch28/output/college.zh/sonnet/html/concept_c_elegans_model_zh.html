@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>C Elegans Model | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="c-elegans-model">C Elegans Model</h2>
+<p><strong>定义。</strong> 秀丽隐杆线虫（<em>Caenorhabditis elegans</em>）是一种自由生活的线虫，也是研究发育、遗传和细胞生物学的经典<strong>模式生物</strong>。它适合做实验，主要有以下原因：</p>
+<li>成虫长约 1 mm，在培养皿上以大肠杆菌为食，易于大量饲养，还可冷冻保存。</li>
+<li>身体透明，可在活体中用显微镜追踪细胞分裂和荧光蛋白。</li>
+<li>在 20 °C 下约 3 天即可繁殖一代。</li>
+<li>有雌雄同体和雄虫两种性别。雌雄同体自体受精可产生约 300 个后代，便于获得纯合子；与雄虫交配则可组合不同突变。</li>
+<li>细胞谱系几乎固定不变：成年雌雄同体有 959 个体细胞核，其中神经元 302 个。</li>
+<li>基因组约 $1\times10^8$ 个碱基对，许多基因在人类中有同源基因；给线虫喂食表达双链 RNA 的细菌，即可通过 RNA 干扰（RNAi）降低特定基因的表达。</li>
+<p><strong>例题。</strong> 一条雌雄同体线虫是某隐性突变的杂合子（$m/+$）。让它自交，至少要随机挑选多少个后代，才能使“至少得到一个 $m/m$ 个体”的概率不低于 95%？</p>
+<p>自交后代的基因型比例为 $+/+ : m/+ : m/m = 1:2:1$，所以单个后代不是 $m/m$ 的概率为 $3/4$。挑选 $n$ 个后代时，要求</p>
+$$1-\left(\tfrac34\right)^n \ge 0.95 \quad\Rightarrow\quad n \ge \frac{\ln 0.05}{\ln 0.75}\approx 10.4$$
+<p>因此至少需要挑选 <strong>11 个</strong>。由于雌雄同体可以自交，无需安排交配就能得到纯合突变体，这正是线虫遗传筛选高效的关键。</p>
+<p><strong>解题应用：判断基因的作用顺序。</strong> 线虫发育中有 131 个体细胞按固定模式发生程序性死亡（凋亡）。已知：</p>
+<li><em>ced-3</em> 功能丧失突变体中，这些细胞存活下来。</li>
+<li><em>ced-9</em> 功能丧失突变体中，大量本应存活的细胞死亡，导致胚胎死亡。</li>
+<li><em>ced-9</em>、<em>ced-3</em> 双功能丧失突变体中，没有大量细胞死亡，胚胎可以存活。</li>
+<p><strong>分析思路：</strong> 先看单突变体，推断基因的正常功能：缺少 <em>ced-3</em> 时细胞不死，说明它<strong>促进</strong>凋亡；缺少 <em>ced-9</em> 时细胞过度死亡，说明它<strong>抑制</strong>凋亡。再看双突变体：其表型与 <em>ced-3</em> 单突变体一致，说明 <em>ced-9</em> 缺失引起的死亡必须依赖 <em>ced-3</em>。由此得出通路：</p>
+$$\textit{ced-9} \dashv \textit{ced-3} \rightarrow \text{细胞死亡}$$
+<p>这种方法称为<strong>上位性分析</strong>。这些基因在人类中有对应成员（<em>ced-9</em> 对应 <em>BCL2</em>，<em>ced-3</em> 对应半胱天冬酶基因），因此线虫研究为理解癌症等疾病中的细胞死亡异常提供了重要线索。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

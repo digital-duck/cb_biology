@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glycocalyx | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glycocalyx">Glycocalyx</h2>
+<p><strong>糖萼</strong>（glycocalyx，又称细胞外被）是覆盖在细胞膜外表面的一层富含糖类的结构，主要由<strong>糖蛋白</strong>和<strong>糖脂</strong>伸出的寡糖链构成，蛋白聚糖也参与其中。这些糖链只朝向细胞外，体现了细胞膜的不对称性。</p>
+<p>糖萼的功能可从两点理解：</p>
+<li><strong>亲水</strong>：糖链含大量羟基，部分带负电荷，能结合水分子，在细胞表面形成水合层，起润滑和保护作用。</li>
+<li><strong>识别</strong>：单糖的种类、连接方式和分支形式可组合出极多结构，如同细胞的“身份标签”，可被其他细胞、抗体或病原体的蛋白特异性识别。</li>
+<h3 id="例题-abo-血型">例题：ABO 血型</h3>
+<p><strong>问题：</strong> 为什么 A 型血的人不能接受 B 型红细胞？</p>
+<p><strong>分析：</strong></p>
+<li>红细胞表面的糖脂和糖蛋白带有一种基础糖链，称为 H 抗原。</li>
+<li>A 型个体的酶在其上添加 N-乙酰半乳糖胺；B 型个体的酶添加半乳糖；O 型个体缺乏有功能的此类酶，保留 H 抗原。</li>
+<li>A 型个体的血浆中含有抗 B 抗体。输入 B 型红细胞后，抗体与 B 抗原结合，引起凝集和补体介导的溶血。</li>
+<p><strong>结论：</strong> 仅仅一个单糖基团的差别，就足以决定免疫系统把细胞判定为“自己”还是“异己”。</p>
+<h3 id="解题应用-流感病毒">解题应用：流感病毒</h3>
+<p><strong>情境：</strong> 流感病毒靠血凝素（HA）结合宿主细胞糖萼中的唾液酸，从而进入细胞。子代病毒出芽后，靠神经氨酸酶（NA）切除唾液酸，才能脱离细胞。</p>
+<p><strong>问题：</strong> 若某药物抑制神经氨酸酶，病毒的入侵、复制和释放中，哪一步最直接受阻？</p>
+<p><strong>解题思路：</strong></p>
+<li>确定药物靶点：NA 的作用是“切断”，而不是“结合”。</li>
+<li>入侵依赖 HA 与唾液酸结合，复制发生在细胞内，两者都不直接需要 NA 切割。</li>
+<li>释放时若唾液酸未被切除，新病毒的 HA 会持续粘在细胞表面。</li>
+<p><strong>答案：</strong> <strong>释放</strong>最直接受阻，病毒扩散因此受限。奥司他韦（oseltamivir）正是按此原理发挥作用。</p>
+<p><strong>自测：</strong> 若用酶预先去除细胞表面的唾液酸，感染会怎样变化？（提示：HA 失去结合位点，病毒吸附和入侵应明显减少。）</p>
+<p>解这类题时，先问两个问题：<strong>哪种分子识别哪段糖链？干预改变的是结合、切割还是合成？</strong></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

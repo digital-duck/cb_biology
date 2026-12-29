@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genome Mapping | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genome-mapping">Genome Mapping</h2>
+<p><strong>Genome mapping</strong> is the process of finding where genes and other DNA sequences lie on each chromosome by integrating two kinds of maps. A <strong>genetic (linkage) map</strong> orders markers by how often crossing over separates them during meiosis, measured in centimorgans (cM). One cM corresponds to a 1% recombination frequency over short distances. A <strong>physical map</strong> gives actual distances in base pairs, using methods such as restriction mapping, fluorescence in situ hybridization (FISH), and DNA sequencing.</p>
+<p>The two maps usually agree on marker order but not on spacing, because crossover rates vary along a chromosome. Recombination "hotspots" stretch the genetic map, while regions near centromeres often compress it. Markers that appear on both maps serve as anchors linking them.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A testcross involving linked genes <em>A</em> and <em>B</em> produces 1,000 offspring, of which 80 are recombinant. The genetic distance is</p>
+$$\text{RF} = \frac{80}{1000} \times 100\% = 8\% \approx 8 \text{ cM}$$
+<p>Sequencing shows that <em>A</em> and <em>B</em> are 4,000,000 bp (4 Mb) apart. The local recombination rate is therefore $8 \text{ cM} / 4 \text{ Mb} = 2 \text{ cM/Mb}$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A disease allele is linked to marker <em>A</em>, with 3 recombinants among 100 informative meioses. It also shows 5% recombination with marker <em>B</em> from the example above. Where should researchers search for the gene?</p>
+<p><strong>Step 1: Convert to genetic distances.</strong> The disease locus is about 3 cM from <em>A</em> and 5 cM from <em>B</em>.</p>
+<p><strong>Step 2: Determine the order.</strong> Since $3 + 5 = 8$ cM, the data place the disease gene <em>between</em> <em>A</em> and <em>B</em>.</p>
+<p><strong>Step 3: Estimate the physical position.</strong> At 2 cM/Mb, 3 cM corresponds to about 1.5 Mb from <em>A</em>, toward <em>B</em>.</p>
+<p><strong>Step 4: Narrow the search.</strong> This is only an estimate, because recombination may not be uniform across the interval and 100 meioses give limited precision. Researchers would test additional markers around the 1.5 Mb point, find the closest flanking recombinations, and then examine sequenced genes in that smaller region for variants that are inherited with the disease.</p>
+<p>The key strategy is to use linkage to find the neighborhood and the physical map to identify the DNA within it.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hormone Receptor | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hormone-receptor">Hormone Receptor</h2>
+<p><strong>激素受体</strong>（hormone receptor）是细胞中能与特定激素结合并引发细胞反应的蛋白质。激素随血液到达全身，但只有带有相应受体的<strong>靶细胞</strong>才能对它作出反应。结合的特异性来自受体结合位点与激素在形状和化学性质上的互补。</p>
+<p>受体的位置通常取决于激素能否穿过细胞膜：</p>
+<p>| 类型 | 典型激素 | 作用方式 | |---|---|---| | 细胞膜受体 | 胰岛素、肾上腺素等水溶性激素 | 激素在膜外结合，信号经细胞内通路传递，常在数秒至数分钟内起效 | | 细胞内受体（胞质或细胞核） | 睾酮、皮质醇等类固醇激素，以及甲状腺激素 | 激素-受体复合物调节基因转录，通常需数小时起效 |</p>
+<p>同一种激素在不同细胞中可以产生不同效果，因为各类细胞的受体亚型或下游蛋白不同。</p>
+<h3 id="例题-有多少受体被占据">例题：有多少受体被占据？</h3>
+<p>若每个受体只有一个结合位点且结合达到平衡，则被占据受体的比例为</p>
+$$\theta=\frac{[H]}{[H]+K_d}$$
+<p>其中 $[H]$ 是游离激素浓度，$K_d$ 是解离常数。$K_d$ 越小，亲和力越高。</p>
+<p><strong>问题：</strong> 某受体的 $K_d = 1\ \text{nM}$。激素浓度从 $1\ \text{nM}$ 升至 $9\ \text{nM}$ 时，占据比例如何变化？</p>
+<p><strong>解答：</strong></p>
+$$\theta_1=\frac{1}{1+1}=50\%,\qquad \theta_2=\frac{9}{9+1}=90\%$$
+<p>浓度增至 9 倍，占据比例只增至 1.8 倍，说明受体结合会趋于<strong>饱和</strong>。</p>
+<h3 id="解题应用-激素正常-为何没有反应">解题应用：激素正常，为何没有反应？</h3>
+<p><strong>情境：</strong> 某人的染色体为 XY，体内睾酮水平正常或偏高，外表却呈女性特征。原因可能是什么？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>检查信号：</strong> 睾酮充足，因此问题不像是激素分泌不足。</li>
+<li><strong>检查接收：</strong> 靶细胞需要雄激素受体才能响应睾酮。</li>
+<li><strong>提出假设：</strong> 编码该受体的基因发生突变，使受体丧失功能。这就是<strong>完全型雄激素不敏感综合征</strong>。</li>
+<li><strong>预测结果：</strong> 额外补充睾酮也难以产生雄性化效果。</li>
+<p><strong>举一反三：</strong> 若突变只是使 $K_d$ 从 $1\ \text{nM}$ 升至 $9\ \text{nM}$，要恢复 50% 占据率，激素浓度须升至 $9\ \text{nM}$。若是功能受体的数量减半，提高浓度可以增加占据比例，却无法使被占据受体的总数超过新的上限。因此，判断内分泌异常时，应同时考虑<strong>激素浓度、受体亲和力、受体数量和下游信号通路</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

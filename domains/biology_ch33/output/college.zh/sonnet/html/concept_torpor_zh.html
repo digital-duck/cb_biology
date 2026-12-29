@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Torpor | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="torpor">Torpor</h2>
+<p><strong>蛰伏（torpor）</strong> 是动物主动、受调控地降低代谢率和活动水平的生理状态，通常伴随体温下降，用于度过寒冷、缺食或干旱等不利时期。它与意外失温的关键区别在于：蛰伏的动物能依靠自身产热或随环境回暖，恢复到正常状态。</p>
+<p>按持续时间和诱发条件，常见类型有：</p>
+<li><strong>日蛰伏</strong>：持续时间不足一天，如蜂鸟在夜间蛰伏。</li>
+<li><strong>冬眠（hibernation）</strong>：以持续数天以上的蛰伏期应对寒冷和食物短缺，如地松鼠。期间会周期性地短暂觉醒。</li>
+<li><strong>夏眠（estivation）</strong>：应对高温和干旱，如非洲肺鱼钻入泥中，分泌黏液形成保水的茧。</li>
+<p>蛰伏的核心是<strong>能量收支</strong>：降低支出，使有限的储备撑得更久。代价是反应迟钝、更易被捕食，而且复苏时需要消耗大量能量。</p>
+<h3 id="例题">例题</h3>
+<p>一只蜂鸟傍晚储有 $0.2\ \text{g}$ 脂肪（每克约供能 $39\ \text{kJ}$），需度过 $12\ \text{h}$ 的夜晚。假设正常静息时耗能 $1.0\ \text{kJ/h}$，蛰伏时耗能 $0.1\ \text{kJ/h}$，一次复苏额外耗能 $0.5\ \text{kJ}$。它能否撑到天亮？（以下为简化的示意数据。）</p>
+<p><strong>解：</strong> 可用能量为</p>
+$$0.2 \times 39 = 7.8\ \text{kJ}$$
+<p>若整夜保持正常静息，需要 $12 \times 1.0 = 12\ \text{kJ}$，能量不足。</p>
+<p>若其中 $10\ \text{h}$ 处于蛰伏，$2\ \text{h}$ 正常静息，则需要</p>
+$$2 \times 1.0 + 10 \times 0.1 + 0.5 = 3.5\ \text{kJ}$$
+<p>因此它可以撑到天亮，比不蛰伏节省 $8.5\ \text{kJ}$（约 $71\%$）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 沿用上述数据，蛰伏至少要持续多久才“划算”？</p>
+<p><strong>思路：</strong> 比较节省的能量与复苏成本。每蛰伏 $1\ \text{h}$ 节省 $1.0 - 0.1 = 0.9\ \text{kJ}$，设蛰伏时长为 $t$，净节能的条件是</p>
+$$0.9t > 0.5 \quad\Rightarrow\quad t > 0.56\ \text{h}\ (\text{约 }33\ \text{分钟})$$
+<p><strong>推广：</strong> 若环境更冷，复苏时需要升温的幅度更大，复苏成本随之上升；若每小时节省的能量不变，盈亏平衡时间就会延长。但寒冷同时会增加维持正常体温的耗能，使每小时节省量变大。所以判断净效果时，必须同时比较这两个量，不能只看气温。</p>
+<p>遇到此类题目，可按三步分析：先确定可用储备，再分别计算各阶段耗能（不要漏掉复苏），最后比较收益与生态风险。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

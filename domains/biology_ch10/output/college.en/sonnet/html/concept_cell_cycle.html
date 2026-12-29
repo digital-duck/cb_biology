@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Cycle | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-cycle">Cell Cycle</h2>
+<p><strong>Definition.</strong> The <strong>cell cycle</strong> is the ordered sequence of events by which a cell grows, copies its DNA, and divides into two genetically identical daughter cells. It has two main parts:</p>
+<li><strong>Interphase</strong> (usually most of the cycle): $G_1$ (growth and normal function), $S$ (DNA replication), and $G_2$ (further growth and preparation for division).</li>
+<li><strong>Mitotic (M) phase</strong>: <strong>mitosis</strong>, which separates the copied chromosomes, followed by <strong>cytokinesis</strong>, which divides the cytoplasm. Mitosis proceeds through prophase, prometaphase, metaphase, anaphase, and telophase.</li>
+<p>The order matters. DNA must be copied before the copies can be separated, and every chromosome must be properly attached to the spindle (the fibers that pull chromosomes apart) before anaphase begins.</p>
+<pre class="mermaid">flowchart LR
+    G1["G1: growth"] --> S["S: DNA replication"]
+    S --> G2["G2: preparation"]
+    G2 --> M["Mitosis"]
+    M --> C["Cytokinesis"]
+    C --> G1</pre>
+<p><em>The cell cycle: interphase (G1, S, G2), then mitosis and cytokinesis.</em></p>
+<p><strong>Worked example.</strong> A human body cell in $G_1$ has 46 chromosomes. How many chromosomes and chromatids does it have at later stages?</p>
+<li><strong>After $S$:</strong> There are still 46 chromosomes, because two identical copies (sister chromatids) joined together count as one chromosome. There are now $46 \times 2 = 92$ chromatids.</li>
+<li><strong>Anaphase:</strong> Sister chromatids separate, and each now counts as a chromosome, giving 92 chromosomes in the cell.</li>
+<li><strong>After cytokinesis:</strong> Each daughter cell has 46 chromosomes.</li>
+<p>DNA content follows a different pattern: it doubles during $S$ and stays doubled until cytokinesis divides it equally between the daughter cells.</p>
+<p><strong>Problem-solving application.</strong> In a culture where cells are dividing out of step with one another, the fraction of cells seen in a phase approximates the fraction of time spent in it. (This assumes all cells are cycling, and it ignores the slight excess of younger cells in a growing population.)</p>
+<p>Suppose the cycle lasts 24 hours, and you count 500 cells: 280 in $G_1$, 130 in $S$, 70 in $G_2$, and 20 in M. To estimate the time spent in each phase, divide its cell count by 500 and multiply by 24 hours. For $G_1$, this is $(280/500) \times 24 \approx 13.4$ h. The same method gives $S \approx 6.2$ h, $G_2 \approx 3.4$ h, and M $\approx 1.0$ h.</p>
+<p>Now suppose a drug blocks spindle fiber formation. Which fraction should rise? Without a functional spindle, chromosomes cannot attach properly, so cells cannot begin anaphase. They accumulate in M phase. This is why spindle-targeting drugs are used against rapidly dividing cancer cells, and why they also harm healthy dividing tissues such as bone marrow.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endergonic Reaction | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endergonic-reaction">Endergonic Reaction</h2>
+<p><strong>吸能反应</strong>（endergonic reaction）是指吉布斯自由能变为正值（$\Delta G > 0$）的反应。它在给定条件下是<strong>非自发</strong>的，必须持续输入能量才能净向生成物方向进行。判断依据为</p>
+$$\Delta G = \Delta H - T\Delta S$$
+<p>其中 $\Delta H$ 为焓变，$T$ 为热力学温度，$\Delta S$ 为熵变。注意“吸能”不等于“吸热”：吸热只看 $\Delta H > 0$，吸能看的是 $\Delta G > 0$。另外，非自发也不表示完全没有产物，而是平衡偏向反应物（标准状态下 $\Delta G^\circ > 0$ 对应 $K < 1$）。</p>
+<h3 id="例题">例题</h3>
+<p>某反应的 $\Delta H = +50\ \text{kJ/mol}$，$\Delta S = +100\ \text{J/(mol·K)}$。它在 298 K 时是否为吸能反应？</p>
+<p><strong>解</strong>：先统一单位，$\Delta S = 0.100\ \text{kJ/(mol·K)}$，于是</p>
+$$\Delta G = 50 - (298)(0.100) = +20.2\ \text{kJ/mol}$$
+<p>$\Delta G > 0$，因此是吸能反应。</p>
+<p><strong>延伸</strong>：温度多高时它会变为自发？假设 $\Delta H$ 和 $\Delta S$ 不随温度变化，令 $\Delta G = 0$，得 $T = 50/0.100 = 500\ \text{K}$。高于 500 K 时 $\Delta G < 0$。可见一个反应是否吸能，可能取决于温度。</p>
+<h3 id="解题应用-反应偶联">解题应用：反应偶联</h3>
+<p>细胞如何完成吸能反应？常见策略是让它与一个放能反应（$\Delta G < 0$）通过<strong>共同中间体</strong>偶联。总反应的自由能变等于各步之和。</p>
+<p>以谷氨酰胺的合成为例（生化标准状态，数值为近似值）：</p>
+<p>| 反应 | $\Delta G^{\circ\prime}$（kJ/mol） | |---|---| | 谷氨酸 + NH₃ → 谷氨酰胺 + H₂O | $+14.2$ | | ATP + H₂O → ADP + Pᵢ | $-30.5$ | | 总反应：谷氨酸 + NH₃ + ATP → 谷氨酰胺 + ADP + Pᵢ | $-16.3$ |</p>
+<p>总值为负，偶联后的过程在标准状态下自发。实际机制是 ATP 先将磷酸基团转给谷氨酸，生成高活性的谷氨酰磷酸，再由 NH₃ 取代磷酸基团。如果两个反应只是在同一容器中各自进行，ATP 水解释放的能量大多以热的形式散失，无法推动合成。</p>
+<p><strong>解题步骤</strong>：遇到偶联问题时，先写出各步反应并确认中间体能够相消，再将 $\Delta G$ 相加，最后根据总值的符号判断方向。</p>
+<p><strong>自测</strong>：某吸能反应的 $\Delta G^{\circ\prime} = +35\ \text{kJ/mol}$，偶联一分子 ATP 够吗？由于 $35 - 30.5 = +4.5\ \text{kJ/mol} > 0$，在标准状态下不够；需要更多能量输入，或通过移走产物降低实际的 $\Delta G$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

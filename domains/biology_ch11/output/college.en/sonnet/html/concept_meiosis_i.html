@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meiosis I | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="meiosis-i">Meiosis I</h2>
+<p><strong>Meiosis I</strong> is the first division of meiosis. In it, homologous chromosomes (one maternal, one paternal) separate into two cells. Because each daughter cell receives only one member of each pair, ploidy drops from diploid ($2n$) to haploid ($n$). Each chromosome still consists of two sister chromatids.</p>
+<p>The stages are:</p>
+<li><strong>Prophase I:</strong> Homologs pair up closely, and non-sister chromatids exchange segments. The points of exchange hold the partners together.</li>
+<li><strong>Metaphase I:</strong> Homologous pairs line up at the cell's equator. Each pair's orientation is random and independent of the other pairs.</li>
+<li><strong>Anaphase I:</strong> Homologs move to opposite poles. Sister chromatids stay joined at their centromeres.</li>
+<li><strong>Telophase I and cytokinesis:</strong> Two haploid cells form.</li>
+<pre class="mermaid">flowchart LR
+    A["Diploid cell after S phase"] --> B["Prophase I: homologs pair and exchange segments"]
+    B --> C["Metaphase I: homolog pairs align"]
+    C --> D["Anaphase I: homologs separate"]
+    D --> E["Two haploid cells, chromatids still paired"]</pre>
+<p><em>The sequence of meiosis I, from a replicated diploid cell to two haploid cells.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A fruit fly has $2n = 8$. How many chromosomes and chromatids are in each cell before and after meiosis I?</p>
+<p><strong>Before:</strong> After S phase there are 8 chromosomes, each with 2 chromatids, for 16 chromatids. These form $n = 4$ homologous pairs.</p>
+<p><strong>After:</strong> Each daughter cell has 4 chromosomes and 8 chromatids.</p>
+<p>Count chromosomes by counting centromeres. The number is halved even though each chromosome remains duplicated.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Ignoring segment exchange, how many chromosome combinations can a human ($n = 23$) produce through the random orientation of pairs?</p>
+<p>Each homologous pair can orient two ways, independently of the others, so the number is</p>
+$$2^{23} = 8{,}388{,}608$$
+<p>Segment exchange raises this number enormously by creating new allele combinations within chromosomes.</p>
+<p><strong>Problem:</strong> In a fruit fly, one homologous pair fails to separate during anaphase I, and meiosis II proceeds normally. What gametes result?</p>
+<p>One cell from meiosis I receives both homologs, giving it 5 chromosomes, while the other receives 3. Meiosis II separates sister chromatids, so the four gametes contain 5, 5, 3, and 3 chromosomes. All four are abnormal.</p>
+<p><strong>Strategy:</strong> For any meiosis problem, track homologs and sister chromatids separately. Homologs part in meiosis I; sister chromatids part in meiosis II.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

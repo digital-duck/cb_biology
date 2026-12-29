@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oxygen Dissociation Curve | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="oxygen-dissociation-curve">Oxygen Dissociation Curve</h2>
+<p><strong>氧解离曲线</strong>（氧离曲线）表示血红蛋白氧饱和度 $S_{O_2}$（已结合氧的位点占全部结合位点的百分比）随氧分压 $P_{O_2}$ 的变化。曲线呈 <strong>S 形</strong>，原因是<strong>协同结合</strong>：血红蛋白有四个血红素，一个结合 O₂ 后，构象改变使其余位点更容易结合。</p>
+<li><strong>平台段</strong>（约 60–100 mmHg）：即使肺部氧分压有所下降，饱和度仍能保持在约 90% 以上。</li>
+<li><strong>陡峭段</strong>（约 10–40 mmHg）：组织氧分压稍有降低，就能释放大量氧气。</li>
+<p>$P_{50}$ 是饱和度为 50% 时的氧分压，正常约 26–27 mmHg。$P_{50}$ 越大，亲和力越低。CO₂ 增多、pH 降低、温度升高或 2,3-二磷酸甘油酸（2,3-BPG）增多，都使曲线<strong>右移</strong>，促进释氧；反向变化则使曲线<strong>左移</strong>。CO₂ 和 pH 对亲和力的影响称为<strong>波尔效应</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>血红蛋白浓度为 15 g/dL，每克最多结合 1.34 mL O₂。动脉血饱和度为 98%，静息时静脉血为 75%。每 100 mL 血液向组织释放多少氧？（忽略溶解氧）</p>
+<p><strong>解：</strong> 氧容量为</p>
+$$15 \times 1.34 = 20.1\ \text{mL/dL}$$
+<p>释放量为</p>
+$$20.1 \times (0.98 - 0.75) \approx 4.6\ \text{mL/dL}$$
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 剧烈运动时，肌肉的 $P_{O_2}$ 降至 20 mmHg，局部血液变热、变酸，该处静脉血饱和度降至 25%。释氧量是静息时的几倍？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>沿曲线移动</strong>：$P_{O_2}$ 下降，工作点进入陡峭段。</li>
+<li><strong>曲线本身移动</strong>：温度升高、pH 降低使曲线右移，同一 $P_{O_2}$ 下饱和度更低。</li>
+<li><strong>计算</strong>：</li>
+$$20.1 \times (0.98 - 0.25) \approx 14.7\ \text{mL/dL}$$
+<p>即约为静息时的 <strong>3.2 倍</strong>。这还未计入血流量增加，因此肌肉实际获得的氧增幅更大。</p>
+<p><strong>思考：</strong> 右移会不会严重妨碍肺部载氧？通常不会。肺部处于平台段，饱和度只略有下降；组织处于陡峭段，释氧量则明显增加。但在高原等肺泡氧分压很低的环境中，工作点靠近陡峭段，右移对载氧的不利影响就不可忽视了。</p>
+<p><strong>易错提醒：</strong> 饱和度不等于血氧含量。贫血者的 $S_{O_2}$ 可以正常，但血红蛋白少，血液携带的氧总量仍然偏低。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

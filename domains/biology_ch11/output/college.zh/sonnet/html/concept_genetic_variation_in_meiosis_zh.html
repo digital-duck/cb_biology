@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Variation In Meiosis | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-variation-in-meiosis">Genetic Variation In Meiosis</h2>
+<p><strong>减数分裂中的遗传变异</strong>，是指同一个体产生的配子携带不同的等位基因组合。它主要有两个来源：</p>
+<li><strong>交叉互换</strong>：发生在减数第一次分裂前期。同源染色体联会后，非姐妹染色单体交换对应片段，使原本位于同一条染色体上的等位基因重新组合。</li>
+<li><strong>独立分配</strong>：发生在减数第一次分裂中期和后期。每对同源染色体在赤道板上的朝向是随机的，且各对之间互不影响，随后同源染色体分离。</li>
+<p>若某生物有 $n$ 对同源染色体，且每对都是杂合的，那么仅靠独立分配就能产生 $2^n$ 种染色体组合。交叉互换会使实际种类远多于此。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 人类有 $n=23$ 对染色体。不考虑交叉互换和突变，一对父母的受精卵可能有多少种染色体组合？</p>
+<p><strong>解答：</strong> 每位亲本可产生的配子种类为</p>
+$$2^{23}=8{,}388{,}608\approx 8.4\times10^6$$
+<p>受精时精子与卵细胞随机结合，因此组合数为</p>
+$$2^{23}\times 2^{23}=2^{46}\approx 7.0\times10^{13}$$
+<p>注意：随机受精发生在减数分裂之后，它进一步放大了减数分裂产生的变异。</p>
+<h3 id="解题应用-判断基因是否连锁">解题应用：判断基因是否连锁</h3>
+<p><strong>问题：</strong> 基因型为 $AaBb$ 的个体与 $aabb$ 测交，得到100个后代：$AaBb$ 42个，$aabb$ 38个，$Aabb$ 11个，$aaBb$ 9个。两个基因是否连锁？重组率是多少？</p>
+<p><strong>第一步：确定预期值。</strong> 测交亲本只提供 $ab$ 配子，所以后代表型直接反映 $AaBb$ 亲本的配子类型。若两基因独立分配，四类后代应各约25个。</p>
+<p><strong>第二步：比较数据。</strong> 实际结果明显偏离 $1:1:1:1$，说明两基因连锁。数量多的 $AaBb$ 和 $aabb$ 为亲本型，可推知杂合亲本的染色体组成为 $AB/ab$。数量少的两类为重组型，来自交叉互换。</p>
+<p><strong>第三步：计算重组率。</strong></p>
+$$\text{重组率}=\frac{11+9}{100}\times100\%=20\%$$
+<p>两基因的图距约为20 cM（厘摩）。</p>
+<p><strong>解题要点：</strong> 重组率接近50%时，两个基因可能位于不同染色体上，也可能在同一条染色体上但相距很远，仅凭这一次测交无法区分。另外，图距较大时，两基因间的双交换会恢复亲本组合，使重组率低估实际距离。</p>
+<p><strong>自测：</strong> 若另一个体的染色体组成为 $Ab/aB$，两基因的重组率同样为20%，它的 $AB$ 配子占多少？（答案：10%，因为此时 $AB$ 是重组型，占全部重组配子的一半。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

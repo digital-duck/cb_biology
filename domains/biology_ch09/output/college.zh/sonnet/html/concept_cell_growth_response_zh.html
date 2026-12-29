@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Growth Response | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-growth-response">Cell Growth Response</h2>
+<p><strong>细胞生长反应</strong>（cell growth response）是指细胞接收到生长因子信号后，启动基因表达、进入细胞周期并最终分裂的过程。其核心通路如下：</p>
+<li><strong>接收信号</strong>：生长因子（如表皮生长因子 EGF）结合受体酪氨酸激酶（RTK），使受体形成二聚体并相互磷酸化酪氨酸残基。</li>
+<li><strong>激活 RAS</strong>：接头蛋白 GRB2 结合磷酸化位点，招募 SOS。SOS 促使 RAS 释放 GDP、结合 GTP，RAS 由“关”变为“开”。</li>
+<li><strong>激酶级联</strong>：RAS-GTP 激活 RAF，RAF 磷酸化 MEK，MEK 再磷酸化 ERK（一种 MAP 激酶）。</li>
+<li><strong>细胞应答</strong>：ERK 进入细胞核，激活转录因子，促进细胞周期蛋白 D（cyclin D）表达。cyclin D 与 CDK4/6 结合，使 Rb 蛋白磷酸化并释放转录因子 E2F，推动细胞从 G1 期进入 S 期。</li>
+<p>正常细胞中，这一信号是<strong>暂时的</strong>：GAP 蛋白促进 RAS 水解 GTP，磷酸酶则去除通路蛋白上的磷酸基团。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题</strong>：某突变使 RAS 丧失水解 GTP 的能力。如果撤去生长因子，细胞会怎样？</p>
+<p><strong>分析</strong>：</p>
+<li>撤去生长因子后，RTK 停止发出新信号。</li>
+<li>但突变的 RAS 无法把 GTP 水解为 GDP，一旦被激活便持续处于“开”状态。</li>
+<li>下游的 RAF、MEK、ERK 因而持续活化。</li>
+<p><strong>结论</strong>：细胞在没有外部指令时仍可能继续增殖，这是癌变的重要一步。因此 <em>RAS</em> 属于<strong>原癌基因</strong>，单个等位基因发生激活突变即可产生显性效应。不过，癌症的形成通常还需要其他突变累积。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断药物是否有效时，关键是比较<strong>药物靶点</strong>与<strong>突变位置</strong>的上下游关系：抑制突变点上游，通常无法阻断信号；抑制突变点下游，才可能奏效。</p>
+<p><strong>练习</strong>：某肿瘤携带持续激活的 RAS 突变。下列哪种药物更可能抑制其增殖：（甲）阻断 EGF 受体的抗体，还是（乙）MEK 抑制剂？</p>
+<p><strong>解答</strong>：选乙。突变的 RAS 不依赖受体即可发信号，阻断上游受体难以奏效；MEK 位于 RAS 下游，抑制它可切断 RAF→MEK→ERK 的信号传递。</p>
+<p><strong>进一步思考</strong>：实际治疗中，单用 MEK 抑制剂的效果常常有限，因为 ERK 活性下降会解除负反馈，使通路重新活化，RAS 还能激活 PI3K 等其他通路。由此可以理解，为什么研究者常尝试<strong>联合用药</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

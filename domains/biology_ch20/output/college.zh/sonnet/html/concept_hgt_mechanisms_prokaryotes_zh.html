@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hgt Mechanisms Prokaryotes | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="原核生物的水平基因转移机制">原核生物的水平基因转移机制</h2>
+<p><strong>水平基因转移</strong>（horizontal gene transfer, HGT）是指细胞不经由亲代到子代的传递，而从其他细胞或环境中获得遗传物质。原核生物主要有三种机制：</p>
+<p>| 机制 | DNA 的传递方式 | 需要细胞接触？ | 胞外 DNase 能否阻断？ | |---|---|---|---| | <strong>转化</strong> | 感受态细胞摄取环境中的游离 DNA | 否 | 能 | | <strong>转导</strong> | 噬菌体将细菌 DNA 从一个细胞带到另一个细胞 | 否 | 通常不能（蛋白衣壳保护） | | <strong>接合</strong> | 供体通过接合装置（如性菌毛及转移通道）传递质粒等 DNA | 是 | 通常不能 |</p>
+<p>转导分为两类：<strong>普遍性转导</strong>可携带细菌基因组的几乎任何片段；<strong>局限性转导</strong>由温和噬菌体切离出错引起，只携带原噬菌体插入位点附近的基因。进入细胞的 DNA 需要能自主复制（如质粒），或整合进基因组，才能稳定遗传。</p>
+<h3 id="例题-判断转移机制">例题：判断转移机制</h3>
+<p>菌株 A 抗氨苄青霉素、对链霉素敏感；菌株 B 则相反。两者混合培养后，出现了能在<strong>同时含两种抗生素</strong>的平板上生长的菌落。追加实验结果如下：</p>
+<li>培养液中加入 DNase，双抗菌落仍然出现。</li>
+<li>用 0.22 μm 滤膜隔开两菌株（DNA 和噬菌体可通过，细菌不能），双抗菌落消失。</li>
+<p><strong>分析：</strong> 结果 1 基本排除了转化；结果 2 表明转移依赖细胞接触，从而排除了经滤膜扩散的转导。因此最合理的解释是<strong>接合</strong>。严谨的实验还应将 A、B 分别单独涂布在双抗平板上，以排除自发突变。</p>
+<h3 id="解题应用-追踪耐药性传播">解题应用：追踪耐药性传播</h3>
+<p>某医院分离到一株耐药菌。将其培养液过滤除菌后，滤液仍能使敏感菌获得耐药性，且加入 DNase 后效果不变。滤液中没有供体细胞，故不是典型的接合；DNA 未被降解，故不太可能是游离 DNA 的转化。首选假设是<strong>转导</strong>，下一步可检测滤液中的噬菌体。（膜囊泡也能保护 DNA，需一并排除。）</p>
+<p>转移效率常用频率表示。若某接合实验结束时，每毫升有 $2\times10^{8}$ 个受体菌，其中 $4\times10^{3}$ 个是获得耐药性的接合子，则：</p>
+$$\text{接合频率}=\frac{\text{接合子数}}{\text{受体菌数}}=\frac{4\times10^{3}}{2\times10^{8}}=2\times10^{-5}$$
+<p>即平均每 $5\times10^{4}$ 个受体菌中有 1 个接合子。注意，接合子本身的分裂也会抬高这一数值，因此比较不同条件时，应固定培养时间和供受体比例。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

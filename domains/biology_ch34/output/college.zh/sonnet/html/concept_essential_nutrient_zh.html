@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essential Nutrient | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="essential-nutrient">Essential Nutrient</h2>
+<p><strong>必需营养元素</strong>（essential nutrient）是植物完成生命周期不可缺少的化学元素。判定一种元素是否“必需”，通常采用 Arnon 与 Stout 提出的三条标准：</p>
+<li><strong>不可缺少</strong>：缺乏该元素时，植物无法完成生命周期（从种子萌发到产生有活力的种子）。</li>
+<li><strong>不可替代</strong>：其他元素不能代替它的功能。</li>
+<li><strong>直接参与</strong>：它直接参与植物的营养代谢，例如构成分子结构或充当酶的辅助因子，而不只是改善土壤或抵消某种毒性。</li>
+<p>高等植物约有 17 种公认的必需元素（有些教材计为约 20 种，差别在于是否计入某些仅对部分植物必需的元素）。按需求量可分为：</p>
+<li><strong>大量元素</strong>：C、H、O、N、P、K、Ca、Mg、S</li>
+<li><strong>微量元素</strong>：Fe、Mn、Zn、Cu、B、Mo、Cl、Ni</li>
+<p>“微量”只表示需求量少，并不表示次要。C、H、O 主要来自 $\mathrm{CO_2}$ 和水，其余元素主要以离子等形式从土壤溶液中吸收。</p>
+<pre class="mermaid">flowchart TD
+    A["某元素 X"] --> B{"缺少它能否完成生命周期？"}
+    B -- "能" --> N["不属于必需元素"]
+    B -- "不能" --> C{"能否被其他元素替代？"}
+    C -- "能" --> N
+    C -- "不能" --> D{"是否直接参与植物营养？"}
+    D -- "否" --> N
+    D -- "是" --> E["必需营养元素"]</pre>
+<p><em>图：判定某元素是否为必需营养元素的流程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：研究者用水培法检验镍（Ni）是否为某种植物的必需元素。完全培养液中的植株结出可萌发的种子；去除 Ni 的培养液中，植株所结种子大多不能萌发；改加化学性质相近的钴（Co），症状仍未消除；重新加入 Ni 后恢复正常。已知 Ni 是脲酶的组成成分。能得出什么结论？</p>
+<p><strong>分析</strong>：</p>
+<li>缺 Ni 时不能产生有活力的种子，满足标准 1。</li>
+<li>Co 不能替代 Ni，支持标准 2（严格来说还应检验其他可能的替代元素）。</li>
+<li>Ni 是脲酶的组成成分，直接参与氮代谢，满足标准 3。</li>
+<p><strong>结论</strong>：实验支持 Ni 是该植物的必需元素。</p>
+<h3 id="解题应用-诊断缺素症">解题应用：诊断缺素症</h3>
+<p>判断缺素症时，先看症状出现在<strong>老叶</strong>还是<strong>新叶</strong>：</p>
+<li><strong>可移动元素</strong>（如 N、P、K、Mg）能从老叶转运到新生组织，缺乏时<strong>老叶</strong>先出现症状。</li>
+<li><strong>难移动元素</strong>（如 Ca、Fe、B）难以再利用，缺乏时<strong>新叶或顶芽</strong>先出现症状。</li>
+<p><strong>情境</strong>：番茄的新叶叶脉间发黄、叶脉仍绿，老叶正常；土壤检测显示含铁量充足，但 pH 为 8.2。</p>
+<p><strong>推理</strong>：症状在新叶，指向难移动元素；脉间失绿是缺铁的典型表现。碱性条件下，$\mathrm{Fe^{3+}}$ 易形成难溶的氢氧化物，因此土壤“有铁”不等于植物“能吸收铁”。</p>
+<p><strong>对策</strong>：施用在高 pH 下仍稳定的螯合铁（如 Fe-EDDHA），或逐步降低土壤 pH。随后观察之后长出的新叶是否转绿，以验证诊断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

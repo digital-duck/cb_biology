@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytical Model | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="analytical-model">Analytical Model</h2>
+<p><strong>解析模型</strong>（analytical model）是用少量数学公式描述生态系统关键过程的模型，它能直接解出结果（如平衡值），从而预测环境干扰如何改变生态系统的结构与动态。它的优点是因果关系清晰：改变一个参数，就能看出结果怎样变化。代价是必须做简化，例如忽略年龄结构、空间差异和随机波动。因此，它给出的是在特定假设下的预测，需要用实测数据检验。</p>
+<p>常见的例子是带收获干扰的逻辑斯谛模型：</p>
+$$\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)-hN$$
+<p>其中 $N$ 为种群生物量，$r$ 为内禀增长率，$K$ 为环境容纳量，$h$ 为单位时间的收获率（如捕捞强度）。</p>
+<p>令 $dN/dt=0$，可得非零平衡值：</p>
+$$N^*=K\left(1-\frac{h}{r}\right)\quad (h<r)$$
+<p>若 $h\ge r$，种群将持续衰退，趋向于零。</p>
+<h3 id="例题">例题</h3>
+<p>某湖泊鱼群的 $r=0.6\ \text{年}^{-1}$，$K=1000$ 吨，$h=0.2\ \text{年}^{-1}$。求平衡生物量和年渔获量。</p>
+<p><strong>解：</strong></p>
+$$N^*=1000\times\left(1-\frac{0.2}{0.6}\right)\approx 667\ \text{吨}$$
+<p>年渔获量 $Y=hN^*\approx 133$ 吨。这表明持续捕捞使鱼群稳定在低于 $K$ 的水平，而不一定导致崩溃。</p>
+<h3 id="解题应用-叠加污染干扰">解题应用：叠加污染干扰</h3>
+<p><strong>问题：</strong> 污染使该湖的 $r$ 降至 $0.4$，$K$ 降至 $800$ 吨。原来的捕捞强度是否仍然安全？管理上应注意什么？</p>
+<p><strong>第一步：把干扰转化为参数变化。</strong> 污染影响繁殖，对应 $r$ 下降；栖息地退化，对应 $K$ 下降。</p>
+<p><strong>第二步：重新计算。</strong> 当 $h=0.2$ 时：</p>
+$$N^*=800\times\left(1-\frac{0.2}{0.4}\right)=400\ \text{吨},\quad Y=80\ \text{吨}$$
+<p>鱼群和渔获量都下降约 40%。</p>
+<p><strong>第三步：判断风险。</strong> 崩溃阈值 $h=r$ 从 $0.6$ 降到了 $0.4$。假如原先取 $h=0.45$，污染前鱼群可稳定在 $250$ 吨，污染后却会持续衰退。</p>
+<p><strong>第四步：提出对策。</strong> 该模型的最大可持续产量出现在 $h=r/2$ 处，其值为 $rK/4$。污染使它从 $150$ 吨降至 $80$ 吨，因此渔获配额必须下调。实际管理中还应留出安全余量，因为参数估计存在误差，模型也没有考虑突发事件。</p>
+<p><strong>练习：</strong> 若治理后 $r$ 恢复到 $0.5$，而 $K$ 仍为 $800$ 吨，求 $h=0.2$ 时的 $N^*$ 和 $Y$。（答案：$480$ 吨，$96$ 吨。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

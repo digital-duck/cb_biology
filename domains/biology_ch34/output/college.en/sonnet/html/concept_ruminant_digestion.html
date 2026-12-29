@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruminant Digestion | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ruminant-digestion">Ruminant Digestion</h2>
+<p><strong>Ruminant digestion</strong> is a form of foregut fermentation in which herbivores such as cattle, sheep, goats and deer rely on symbiotic microbes to break down cellulose in a four-chambered stomach. No vertebrate makes its own cellulase, the enzyme that cleaves the $\beta$-1,4 links between glucose units in cellulose, but certain bacteria, fungi and protozoa do.</p>
+<p>The four chambers act in sequence:</p>
+<li><strong>Rumen:</strong> a large anaerobic fermentation vat where microbes convert carbohydrates into volatile fatty acids (VFAs: mainly acetate, propionate and butyrate). VFAs are absorbed through the rumen wall and supply most of the animal's energy.</li>
+<li><strong>Reticulum:</strong> works with the rumen, trapping coarse material that is regurgitated as <em>cud</em>, rechewed to increase surface area, and swallowed again.</li>
+<li><strong>Omasum:</strong> absorbs water and some remaining VFAs.</li>
+<li><strong>Abomasum:</strong> the "true stomach," which secretes acid and enzymes that digest food and microbes.</li>
+<pre class="mermaid">flowchart LR
+    A[Forage] --> B[Rumen and reticulum]
+    B -->|cud| C[Mouth: rechewing]
+    C --> B
+    B --> D[Omasum]
+    D --> E[Abomasum]
+    E --> F[Small intestine]
+    B -->|VFAs absorbed| G[Bloodstream]
+    B -->|CO2 and CH4| H[Belching]</pre>
+<p><em>Path of food and fermentation products through a ruminant.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A cow eats grass containing protein and cellulose. Where does its amino acid supply come from?</p>
+<li>Rumen microbes degrade much of the plant protein, often to ammonia.</li>
+<li>They use that nitrogen, plus energy from carbohydrate fermentation, to build their own protein and multiply.</li>
+<li>Microbes flow onward to the abomasum, where acid and enzymes kill and begin digesting them.</li>
+<li>The small intestine absorbs the resulting amino acids.</li>
+<p>The cow therefore feeds its microbes and then digests many of them. Its protein supply is a mix of microbial protein and plant protein that escaped fermentation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A farmer abruptly switches cattle from hay to a grain-rich diet. Several become sluggish and stop chewing cud. Explain why.</p>
+<p><strong>Approach:</strong> Trace the effect through the microbes.</p>
+<li>Grain starch ferments much faster than cellulose, so VFAs and lactate accumulate quickly.</li>
+<li>Less coarse fiber means less cud chewing, and therefore less saliva, which carries the bicarbonate that buffers the rumen.</li>
+<li>Rumen pH falls. Lactate producers thrive, while cellulose digesters are inhibited.</li>
+<p><strong>Conclusion:</strong> The cattle likely have <strong>ruminal acidosis</strong>. Prevention involves introducing grain gradually over a few weeks and keeping enough roughage in the diet, giving microbial populations time to adjust and maintaining saliva flow. Sick animals need prompt veterinary care.</p>
+<p><strong>Check your reasoning:</strong> Why might a long course of oral antibiotics harm a cow more directly than you would expect from its effect on the cow's own cells? Consider which organisms actually digest the cellulose.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

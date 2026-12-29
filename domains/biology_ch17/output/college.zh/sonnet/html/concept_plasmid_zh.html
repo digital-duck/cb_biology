@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plasmid | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plasmid-质粒">Plasmid（质粒）</h2>
+<p><strong>定义</strong>：质粒是独立于染色体DNA、能自主复制的小型环状DNA分子，常见于细菌。它通常携带非生存必需但在特定环境下有利的基因，例如抗生素抗性基因。基因工程中常用它作<strong>载体</strong>，把外源DNA带入宿主细胞。一个实用的克隆载体通常具备三个要素：</p>
+<li><strong>复制起点（ori）</strong>：使质粒能在宿主内复制。</li>
+<li><strong>选择标记</strong>：如氨苄青霉素抗性基因 $amp^R$，用于筛出获得质粒的细胞。</li>
+<li><strong>多克隆位点（MCS）</strong>：集中了多种限制酶切位点，便于插入目的基因。</li>
+<p><strong>例题：酶切图谱分析</strong></p>
+<p>某质粒长 $4000\ \text{bp}$。以某点为起点，EcoRI的切点位于 $500$，BamHI的切点位于 $1500$ 和 $3000$。求各种酶切后的片段长度。</p>
+<p>关键在于：<strong>环状DNA被切 $n$ 次，得到 $n$ 个片段</strong>（线状DNA则得到 $n+1$ 个）。</p>
+<li>仅用EcoRI：切1次，得到一条 $4000\ \text{bp}$ 的线状DNA。</li>
+<li>仅用BamHI：$3000-1500=1500\ \text{bp}$，另一段为 $4000-1500=2500\ \text{bp}$。</li>
+<li>双酶切：三段分别为 $1500-500=1000$、$3000-1500=1500$、$(4000-3000)+500=1500\ \text{bp}$。</li>
+<p>电泳时，两条 $1500\ \text{bp}$ 片段会重叠，因此只看到两条带，其中 $1500\ \text{bp}$ 带较亮。检验方法是确认各片段之和等于 $4000\ \text{bp}$。</p>
+<p><strong>解题应用：筛选重组质粒</strong></p>
+<p>你把目的基因插入一个含 $amp^R$ 和 $lacZ\alpha$ 的质粒，MCS位于 $lacZ\alpha$ 内部。随后转化对氨苄青霉素敏感、且能与 $lacZ\alpha$ 互补的大肠杆菌，涂布在含氨苄青霉素、IPTG和X-gal的平板上。如何判断结果？</p>
+<li><strong>不长菌落的细胞</strong>：没有获得质粒，被抗生素杀死或抑制。</li>
+<li><strong>蓝色菌落</strong>：获得了质粒，但 $lacZ\alpha$ 完整，通常是空载体自身环化所致。</li>
+<li><strong>白色菌落</strong>：$lacZ\alpha$ 被插入片段打断，很可能是重组质粒。</li>
+<p>注意，白色只是初步证据，还应通过酶切、PCR或测序确认插入片段。</p>
+<p><strong>进一步思考</strong>：若蓝色菌落过多，可改用两种产生不同黏性末端的限制酶。这样载体不易自身环化，目的基因也只能按一个方向插入（定向克隆）。选酶时须确保目的基因内部没有这两种酶的切点。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolic Rate Regulation | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="代谢率调节">代谢率调节</h2>
+<h3 id="定义">定义</h3>
+<p><strong>基础代谢率</strong>（BMR）是人在清醒、静卧、空腹、环境温度适中时，维持生命活动所消耗能量的速率。甲状腺激素是长期调节BMR的主要激素，其控制链为：</p>
+<p>下丘脑分泌TRH → 垂体前叶分泌TSH（促甲状腺激素） → 甲状腺分泌T₄和少量T₃</p>
+<p>T₄在靶组织中脱碘，转化为活性更强的T₃。T₃与细胞核内受体结合，改变基因表达，使线粒体活动和Na⁺/K⁺-ATP酶数量增加，耗氧量和产热随之上升。</p>
+<p>当血中甲状腺激素过多时，它会抑制TRH和TSH的分泌；过少时抑制减弱，TSH升高。这就是<strong>负反馈</strong>。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某患者怕冷、乏力、体重增加。预计BMR为 $1500\ \text{kcal/d}$，实测为 $1125\ \text{kcal/d}$；TSH明显偏高，游离T₄偏低。病变最可能在哪里？</p>
+<p><strong>解答：</strong></p>
+<li>计算BMR变化：</li>
+$$\frac{1125-1500}{1500}\times 100\%=-25\%$$
+<li>游离T₄偏低，与代谢率下降相符。</li>
+<li>TSH偏高，说明垂体正在加强“催促”，但甲状腺无法充分响应。</li>
+<p><strong>结论：</strong> 最可能是<strong>原发性甲状腺功能减退</strong>，即病变在甲状腺本身。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断此类问题时，先看T₄的高低，再看TSH是否与它反向变化。</p>
+<p>| 游离T₄ | TSH | 最可能的情况 | |---|---|---| | 低 | 高 | 甲状腺本身功能不足 | | 低 | 低或不相称地正常 | 垂体或下丘脑功能不足 | | 高 | 低 | 甲状腺功能亢进（如Graves病）或外源激素过量 | | 高 | 高或不相称地正常 | 垂体TSH瘤或甲状腺激素抵抗等 |</p>
+<p>注意，Graves病中的自身抗体会模拟TSH，持续激活TSH受体。因此患者BMR升高，自身TSH反而很低。</p>
+<p><strong>进阶练习：</strong> 甲减患者开始服用左甲状腺素（人工合成的T₄）。已知其半衰期约为7天，为什么通常约6周后才复查并调整剂量？</p>
+<p><strong>分析：</strong> 6周相当于6个半衰期。在每日剂量固定时，血药浓度达到稳态值的比例约为</p>
+$$1-\left(\frac{1}{2}\right)^{6}\approx 98.4\%$$
+<p>此时T₄浓度已基本稳定，TSH也有了较充分的时间作出反应。若几天后就依据化验结果加量，容易造成用药过量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

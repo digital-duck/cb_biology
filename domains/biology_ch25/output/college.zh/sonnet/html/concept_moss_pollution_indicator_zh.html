@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moss Pollution Indicator | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="moss-pollution-indicator">Moss Pollution Indicator</h2>
+<p><strong>苔藓污染指示物</strong>是指利用苔藓对空气污染物的敏感性和富集能力来评估环境污染状况。苔藓没有真正的根，叶片多数只有一层细胞厚，角质层很薄或缺失，水分和溶解物可直接进入暴露的组织；其细胞壁带负电荷，能通过离子交换结合 $\mathrm{Pb^{2+}}$、$\mathrm{Cd^{2+}}$ 等重金属离子。</p>
+<p>监测时通常读取两类信号：</p>
+<li><strong>群落变化</strong>：二氧化硫等污染加重时，敏感种减少或消失，耐污种相对增多。</li>
+<li><strong>体内富集</strong>：测定组织中的污染物含量。可采集原地生长的苔藓（被动监测），也可悬挂装有洁净苔藓的"苔袋"（主动监测）。</li>
+<h3 id="例题">例题</h3>
+<p>将同一批苔袋分别挂在路边和公园，8 周后测铅含量。初始值 $C_0=2.0\ \mu g/g$，路边为 $26.0\ \mu g/g$，公园为 $5.0\ \mu g/g$。比较两地的铅污染。</p>
+<p>用相对富集因子表示增量是初始值的多少倍：</p>
+$$\mathrm{RAF}=\frac{C_{\text{暴露后}}-C_0}{C_0}$$
+<p>路边 $\mathrm{RAF}=(26-2)/2=12$，公园 $\mathrm{RAF}=(5-2)/2=1.5$。路边的净富集量是公园的 $12/1.5=8$ 倍，说明路边的铅沉降明显更强。但这<strong>不等于</strong>路边空气中的铅浓度恰好是公园的 8 倍，因为富集还受降雨、风速和扬尘影响。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某冶炼厂下风向 0.5、1、2、4 km 处，苔袋的镉含量依次为 42、23、13、8（单位均为 $\mu g/g$），初始值为 3。冶炼厂是否可能是污染源？</p>
+<p><strong>第一步，扣除初始值</strong>：净富集量为 39、20、10、5。</p>
+<p><strong>第二步，寻找规律</strong>：距离每增加一倍，净富集量约减半，即大致与距离成反比。</p>
+<p><strong>第三步，判断</strong>：这一梯度支持"冶炼厂是污染源"的假设，但还不足以证明因果关系。应补充以下设计：</p>
+<li>在上风向等距离处设置对照点；</li>
+<li>各点使用同一苔种、相同的悬挂高度和暴露时间；</li>
+<li>每点设置重复样本，并让苔袋远离地面，减少土壤飞溅的干扰；</li>
+<li>排查沿线是否有道路等其他镉排放源。</li>
+<p>如果上风向各点的含量接近初始值，冶炼厂来源的解释就更有说服力；如果上风向同样偏高，则需要寻找其他来源或区域性背景污染。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

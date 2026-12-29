@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Replication Fork | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="replication-fork">Replication Fork</h2>
+<p>A <strong>replication fork</strong> is the Y-shaped structure where double-stranded DNA is unwound so that each parental strand can serve as a template. At an origin of replication, the helix opens into a "bubble" containing two forks that usually move in opposite directions (bidirectional replication). The fork is the central idea here: everything below follows from how DNA is copied at this moving junction.</p>
+<p>At each fork, one protein (helicase) separates the strands, others (single-strand binding proteins) keep them apart, and another (topoisomerase) relieves the overwinding that builds up ahead. Because DNA polymerase can only extend an existing 3′ end, an enzyme called primase first lays down short RNA primers.</p>
+<p>This also means new DNA grows only 5′→3′. Since the parental strands are antiparallel, the two new strands must be made differently:</p>
+<li>One, the leading strand, is synthesized continuously, <em>toward</em> the moving fork.</li>
+<li>The other, the lagging strand, is synthesized <em>away</em> from the fork in short pieces called Okazaki fragments. Their RNA primers are later replaced with DNA, and the enzyme DNA ligase seals the remaining nicks.</li>
+<pre class="mermaid">flowchart LR
+    T[Topoisomerase relieves strain] --> H[Helicase unwinds DNA]
+    H --> A[Template read 3' to 5' toward fork]
+    H --> B[Template read 5' to 3' toward fork]
+    A --> L[Leading strand: continuous]
+    B --> O[Lagging strand: Okazaki fragments]
+    O --> G[Primer replacement and ligation]</pre>
+<p><em>Events at one replication fork, showing how the two templates are copied differently.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A bacterial chromosome of $4.6 \times 10^6$ base pairs has one origin, and each fork moves at about 1,000 bp per second. How long does replication take?</p>
+<p>Two forks work simultaneously, so the combined rate is 2,000 bp/s:</p>
+$$t = \frac{4.6 \times 10^6 \text{ bp}}{2000 \text{ bp/s}} = 2300 \text{ s} \approx 38 \text{ min}$$
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A temperature-sensitive mutant has defective DNA ligase. After shifting to the high temperature, what would you observe in newly made DNA?</p>
+<p><strong>Reasoning:</strong> Ligase joins adjacent DNA segments. The leading strand is largely continuous, but the lagging strand consists of many separate pieces, so it depends heavily on ligase. Helicase and polymerase still function, so the fork can advance.</p>
+<p><strong>Prediction:</strong> Short DNA fragments would accumulate. If you denatured the DNA and separated it by size, you would see an unusually large population of small pieces, about 1,000–2,000 nucleotides long in bacteria.</p>
+<p><strong>Try it:</strong> How would a helicase defect differ? Consider whether the fork could move at all, and therefore whether <em>either</em> strand could continue to be synthesized.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

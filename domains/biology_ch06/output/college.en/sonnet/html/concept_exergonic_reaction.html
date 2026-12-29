@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exergonic Reaction | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="exergonic-reaction">Exergonic Reaction</h2>
+<p>An <strong>exergonic reaction</strong> is a chemical reaction that releases free energy, meaning its change in Gibbs free energy is negative ($\Delta G < 0$). Such a reaction is <strong>spontaneous</strong>: it can proceed in the forward direction without a net input of energy. At constant temperature and pressure,</p>
+$$\Delta G = \Delta H - T\Delta S$$
+<p>where $\Delta H$ is the enthalpy change, $T$ is the temperature in kelvin, and $\Delta S$ is the entropy change.</p>
+<p>Two distinctions matter. First, <em>spontaneous</em> does not mean <em>fast</em>. Glucose reacting with oxygen is strongly exergonic, yet sugar sits unchanged in a jar because the activation energy is high. Second, <em>exergonic</em> is not the same as <em>exothermic</em>. "Exothermic" describes heat release ($\Delta H < 0$), while "exergonic" depends on both enthalpy and entropy.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Is ammonia synthesis exergonic under standard conditions at 298 K?</p>
+$$\text{N}_2(g) + 3\text{H}_2(g) \rightarrow 2\text{NH}_3(g)$$
+<p>Given $\Delta H^\circ = -92.2$ kJ and $\Delta S^\circ = -198.7$ J/K, first convert entropy to $-0.1987$ kJ/K so the units match. Then:</p>
+$$\Delta G^\circ = -92.2 - (298)(-0.1987) = -33.0 \text{ kJ}$$
+<p>Because $\Delta G^\circ$ is negative, the reaction is exergonic. The favorable enthalpy term outweighs the unfavorable decrease in entropy (4 moles of gas become 2).</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem 1: At what temperature does ammonia synthesis stop being exergonic?</strong> Set $\Delta G^\circ = 0$ and solve, assuming $\Delta H^\circ$ and $\Delta S^\circ$ stay roughly constant:</p>
+$$T = \frac{\Delta H^\circ}{\Delta S^\circ} = \frac{-92.2}{-0.1987} \approx 464 \text{ K}$$
+<p>Above this temperature, the standard reaction is no longer exergonic. Industrial reactors run hotter to gain speed, then use high pressure to recover yield.</p>
+<p><strong>Problem 2: How can a cell make glutamine if the reaction requires energy?</strong> Cells couple it to ATP hydrolysis. Using biochemical standard values:</p>
+<p>| Reaction | $\Delta G^{\circ\prime}$ (kJ/mol) | |---|---| | Glutamate + NH₃ → glutamine | $+14.2$ | | ATP + H₂O → ADP + Pᵢ | $-30.5$ | | <strong>Coupled total</strong> | $\mathbf{-16.3}$ |</p>
+<p>The overall process is exergonic. The coupling works because an enzyme links the two through a shared intermediate, glutamyl phosphate. Simply running both reactions in the same container would not be enough.</p>
+<p><strong>Strategy:</strong> find the sign of $\Delta G$ for the <em>actual conditions or overall process</em>. Standard values are a starting point, since concentrations and pressures can change the result.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

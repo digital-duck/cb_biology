@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membrane Fluidity | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="membrane-fluidity">Membrane Fluidity</h2>
+<p><strong>膜流动性</strong>（membrane fluidity）是指膜内脂质和蛋白质能够在膜平面内移动的特性。根据<strong>流动镶嵌模型</strong>，蛋白质镶嵌在磷脂双分子层中，各组分主要靠疏水作用等非共价作用聚在一起，因此磷脂可以旋转，并频繁地侧向扩散；但从一层翻到另一层（翻转）很少自发发生。部分膜蛋白因锚定在细胞骨架上，移动受限。</p>
+<p>影响流动性的主要因素如下：</p>
+<p>| 因素 | 对流动性的影响 | 原因 | |---|---|---| | 温度升高 | 增大 | 分子热运动加剧 | | 不饱和脂肪酸增多 | 增大 | 顺式双键使碳链弯折，难以紧密排列 | | 脂肪酸链变长 | 减小 | 链间范德华力增强 | | 胆固醇（动物细胞） | 双向缓冲 | 高温时限制磷脂运动，低温时阻碍紧密堆积 |</p>
+<h3 id="例题">例题</h3>
+<p>三种膜的磷脂分别主要含以下 18 碳脂肪酸，其他条件相同。请按流动性从高到低排序。</p>
+<li>甲：硬脂酸（0 个双键）</li>
+<li>乙：油酸（1 个顺式双键）</li>
+<li>丙：亚油酸（2 个顺式双键）</li>
+<p><strong>解析：</strong> 链长相同，所以只需比较双键数。顺式双键越多，碳链越难整齐堆积，链间作用越弱，因此流动性为<strong>丙 > 乙 > 甲</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 某细菌从 37 °C 转移到 15 °C 后仍能生长。它的膜脂组成可能发生什么变化？</p>
+<p><strong>思路：</strong> 先判断环境的影响：降温使膜趋于僵硬，可能妨碍物质运输和膜蛋白功能。再推断补偿方式：细胞需要提高流动性，例如增加不饱和脂肪酸比例，或缩短脂肪酸链。这种调节称为<strong>稳黏适应</strong>（homeoviscous adaptation）。</p>
+<p><strong>问题 2：</strong> 用不同荧光染料分别标记小鼠细胞和人细胞的膜蛋白，再将两种细胞融合。37 °C 下，两种颜色约 40 分钟后基本混匀；若融合后立即降至接近 0 °C，预期结果如何？</p>
+<p><strong>思路：</strong> 颜色混匀依赖膜蛋白的侧向扩散。低温使膜流动性显著下降，因此两种颜色会长时间大致分处融合细胞的两侧。要进一步确认这是温度造成的可逆限制，可将细胞重新升温至 37 °C，观察颜色是否恢复混合。</p>
+<p><strong>解题要点：</strong> 遇到膜流动性问题，依次检查<strong>温度、饱和度、链长和胆固醇</strong>；比较某一因素时，应保持其他条件相同。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

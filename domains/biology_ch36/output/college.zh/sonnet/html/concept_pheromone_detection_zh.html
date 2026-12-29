@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pheromone Detection | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pheromone-detection">Pheromone Detection</h2>
+<p><strong>信息素探测</strong>（pheromone detection）是动物感知同种个体释放的化学信号，并由此产生行为或生理变化的过程。在许多哺乳动物和爬行动物中，<strong>犁鼻器</strong>（vomeronasal organ, VNO）是重要的探测器官，它与负责一般嗅觉的主嗅上皮在结构和神经通路上相对独立。</p>
+<p>| 比较项目 | 主嗅觉系统 | 犁鼻系统 | |---|---|---| | 典型刺激 | 挥发性气味分子 | 多种信息素，包括不易挥发的肽和蛋白质 | | 主要受体 | 嗅觉受体（OR） | V1R、V2R 等 | | 关键离子通道 | CNG 通道（依赖 cAMP） | TRPC2 通道（依赖磷脂酶 C 通路） | | 第一级脑区 | 主嗅球 | 副嗅球 |</p>
+<p>犁鼻系统的信号经副嗅球传至杏仁核和下丘脑，影响交配、攻击等行为。但两套系统并非严格分工：有些信息素由主嗅觉系统探测，昆虫则没有犁鼻器，主要靠触角。成年人类通常被认为没有功能性的犁鼻系统。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> 雄性小鼠通常会攻击闯入的陌生雄鼠。敲除 <em>Trpc2</em> 基因后，它们的攻击行为明显减少，还会试图与雄鼠交配。这说明什么？</p>
+<p><strong>分析：</strong></p>
+<li>TRPC2 是犁鼻感觉神经元信号转导的关键通道，缺失后犁鼻信号严重受损。</li>
+<li>攻击减少，说明正常的雄性间攻击依赖犁鼻输入。</li>
+<li>小鼠仍能交配，说明启动交配行为不一定需要 TRPC2。</li>
+<li>对雄鼠也出现交配行为，提示犁鼻信号参与性别识别。</li>
+<p><strong>结论：</strong> TRPC2 依赖的信号对区分性别、触发恰当的社会行为十分重要。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某种雌鼠接触雄鼠尿垫后发情加快。如何判断起作用的信号是否经由犁鼻器？</p>
+<p><strong>思路：</strong></p>
+<li><strong>控制接触方式：</strong> 一组可直接用鼻接触尿垫，另一组用带孔隔板阻止接触、只允许闻到气味。若仅直接接触组有反应，提示有效成分可能不易挥发。</li>
+<li><strong>阻断通路：</strong> 比较手术切除犁鼻器与假手术的雌鼠。若切除后反应消失，说明犁鼻器是必需的。</li>
+<li><strong>排除干扰：</strong> 另设主嗅上皮受损组，检验主嗅觉系统是否也有贡献。</li>
+<p><strong>易错点：</strong> “不易挥发”只是线索，不能单独证明信号经由犁鼻器；“是信息素”也不等于“一定由犁鼻器探测”。判断通路要依靠阻断实验的证据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intracellular Hormone Receptor | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intracellular-hormone-receptor">Intracellular Hormone Receptor</h2>
+<p>An <strong>intracellular hormone receptor</strong> is a protein in the cytoplasm or nucleus that binds a lipid-soluble hormone and then regulates the transcription of specific genes. Its ligands include steroid hormones (cortisol, estrogen, testosterone), thyroid hormones, and the related signaling molecules vitamin D and retinoic acid. Lipid-soluble hormones travel in blood mostly bound to carrier proteins. The free hormone enters cells, by diffusion across the plasma membrane or, for thyroid hormone, largely through transporter proteins.</p>
+<p>The hormone–receptor complex acts as a <strong>transcription factor</strong>. Its DNA-binding domain, containing zinc fingers, recognizes short DNA sequences called <strong>hormone response elements</strong>. A cell responds only if it has the right receptor, and <em>which</em> genes change depends also on that cell's chromatin and coregulator proteins.</p>
+<pre class="mermaid">flowchart TD
+    A[Lipid-soluble hormone] --> B[Crosses plasma membrane]
+    B --> C[Binds intracellular receptor]
+    C --> D[Complex binds hormone response element in nucleus]
+    D --> E[Transcription rate changes]
+    E --> F[mRNA translated into protein]
+    F --> G[Cellular response]</pre>
+<p><em>Signaling pathway from hormone entry to cellular response. Some receptors bind hormone in the cytoplasm and then move into the nucleus; others are already on DNA.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> Cortisol causes liver cells to make more of the enzyme PEPCK, which helps synthesize glucose. Trace the steps and explain why the response takes hours.</p>
+<p><strong>Solution:</strong></p>
+<li>Cortisol enters a liver cell and binds the glucocorticoid receptor in the cytoplasm.</li>
+<li>The receptor releases its chaperone proteins (such as Hsp90), pairs with a second receptor, and enters the nucleus.</li>
+<li>The pair binds response elements and recruits coactivators, increasing transcription of the PEPCK gene.</li>
+<li>The mRNA is processed, exported, and translated.</li>
+<p>The delay reflects the time needed for transcription, translation, and accumulation of enough enzyme. In contrast, a membrane receptor pathway can activate <em>existing</em> enzymes within seconds to minutes.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> Researchers treat cultured cells with estrogen, and protein X increases after several hours. How could they test whether this requires new transcription?</p>
+<p><strong>Approach:</strong> Compare four groups: no treatment, estrogen alone, estrogen plus actinomycin D (a transcription inhibitor), and actinomycin D alone. Measure protein X and its mRNA.</p>
+<p><strong>Interpretation:</strong> If estrogen raises both, and actinomycin D blocks the increases, the response depends on transcription. This alone does not prove that the receptor binds the gene for X directly; another newly made protein could be responsible. To test this, add estrogen with cycloheximide, which blocks protein synthesis, and compare with cycloheximide alone. If X mRNA still rises, X is likely a direct (primary-response) target.</p>
+<p><strong>Try it:</strong> A mutant receptor binds estrogen normally but has a damaged DNA-binding domain. Predict the result. <em>Answer:</em> Hormone binding occurs, but genes requiring direct receptor–DNA contact are not activated. Genes the receptor controls by attaching to other transcription factors may still respond.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proto Oncogene Oncogene | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="proto-oncogene-oncogene">Proto Oncogene Oncogene</h2>
+<p><strong>原癌基因</strong>（proto-oncogene）是细胞中的正常基因，编码细胞周期的正调控因子，例如生长因子、生长因子受体、信号转导蛋白、转录因子和周期蛋白。它们像汽车的油门，只在需要时推动细胞分裂。当原癌基因发生突变，使产物活性过强、数量过多或在不该表达时表达，它就成为促进癌变的<strong>癌基因</strong>（oncogene）。</p>
+<p>这类突变属于<strong>功能获得性突变</strong>，通常呈显性：两个等位基因中只要有一个改变，就足以增强增殖信号。不过，单个癌基因一般不足以致癌，癌症通常需要多个突变逐步积累。</p>
+<p>常见的激活方式有：</p>
+<li><strong>点突变</strong>：改变蛋白质的结构与活性。</li>
+<li><strong>基因扩增</strong>：基因拷贝数增加，产物过量。</li>
+<li><strong>染色体易位</strong>：形成融合基因，或把基因移到强启动子或增强子附近。</li>
+<h3 id="实例分析-ras-蛋白">实例分析：Ras 蛋白</h3>
+<p>Ras 是传递生长信号的开关蛋白：结合 GTP 时“开启”，将 GTP 水解为 GDP 后“关闭”。</p>
+<p>在某些膀胱癌细胞中，<em>HRAS</em> 基因第 12 位密码子由 GGC 突变为 GTC，使甘氨酸变为缬氨酸。分析思路如下：</p>
+<li><strong>分子变化</strong>：缬氨酸的侧链较大，妨碍 GTP 水解。</li>
+<li><strong>蛋白功能</strong>：Ras 长时间停留在结合 GTP 的活化状态。</li>
+<li><strong>细胞结果</strong>：即使没有生长因子，下游信号仍持续传递，推动细胞越过 G₁ 检查点。</li>
+<p>可见，一个碱基的替换就能让“油门”卡住。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某肿瘤细胞的生长因子受体基因序列正常，但拷贝数多达几十个。另外，研究者用药物完全阻断该受体后，细胞仍快速分裂。请问：（1）该基因是否可能已成为癌基因？（2）为什么阻断受体无效？</p>
+<p><strong>解答</strong>：</p>
+<p>（1）可能。判断依据不只是序列是否改变，还要看表达量。基因扩增会使受体过量，即使每个受体结构正常，增殖信号也可能过强。要确认这一点，应检测受体蛋白水平，并观察降低其表达能否减缓分裂。</p>
+<p>（2）信号通路具有上下游关系：受体 → Ras → 激酶级联 → 转录因子。如果下游的 Ras 同时发生了持续激活突变，阻断上游受体就无法切断信号。因此，下一步应检测 <em>RAS</em> 等下游基因。</p>
+<p><strong>解题要诀</strong>：先判断突变是“增强”还是“丧失”功能，再确定它在通路中的位置。若是正调控因子功能增强，应考虑癌基因；若是抑制细胞分裂的基因功能丧失，则应考虑<strong>抑癌基因</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

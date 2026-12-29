@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lignin | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lignin">Lignin</h2>
+<p><strong>木质素（lignin）</strong>是一种由苯丙烷类单体聚合而成的复杂芳香族聚合物，沉积于植物次生细胞壁中，填充在纤维素微纤丝与半纤维素之间。它主要有三种单体：对香豆醇、松柏醇和芥子醇，在聚合物中分别形成 H、G、S 单元。过氧化物酶和漆酶将单体氧化成自由基，自由基再随机偶联，因此木质素没有固定的重复序列。</p>
+<p>它有两大功能：</p>
+<li><strong>机械支撑</strong>：把细胞壁各组分黏合成刚性整体，使植物能长得高大，并使导管在蒸腾产生的负压下不塌陷。</li>
+<li><strong>防水</strong>：木质素疏水，能减少水分从输导组织壁渗漏。</li>
+<p>它还因结构复杂、难以降解而能抵御病原体。</p>
+<pre class="mermaid">flowchart LR
+    A["苯丙氨酸"] --> B["苯丙烷代谢途径"]
+    B --> C["三种单体"]
+    C --> D["运出至细胞壁"]
+    D --> E["氧化生成自由基"]
+    E --> F["随机偶联成木质素"]
+    F --> G["支撑、防水、抗病"]</pre>
+<p><em>木质素的合成过程及其功能。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某干木材样品重 $5.00\ \text{g}$。经浓硫酸水解处理后，剩余不溶残渣干重 $1.40\ \text{g}$，其中灰分 $0.05\ \text{g}$。求酸不溶木质素的质量分数。</p>
+<p><strong>解</strong>：浓硫酸使纤维素和半纤维素水解溶出，木质素大部分留在残渣中。扣除无机灰分：</p>
+$$w=\frac{1.40-0.05}{5.00}\times 100\%=27.0\%$$
+<p>这一方法称为 Klason 法。少量木质素会溶于酸，因此总木质素含量略高于此值。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：造纸需要除去木质素。树种甲与树种乙的木质素总量相同，但甲的 S/G 比值为 3，乙为 1。哪种更容易制浆？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>看结构</strong>：S 单元苯环上有两个甲氧基，G 单元只有一个。</li>
+<li><strong>推连接方式</strong>：甲氧基占据了苯环的 5 位，使 S 单元无法在此形成碳–碳键。</li>
+<li><strong>判断降解难度</strong>：S 单元比例高，则较易断裂的 β-O-4 醚键较多，交联较少。</li>
+<li><strong>结论</strong>：甲通常更容易脱木质素，所需化学药剂更少或蒸煮时间更短。</li>
+<p><strong>迁移练习</strong>：若用基因工程降低牧草的木质素含量，对牛的消化和植株本身各有什么影响？提示：牛瘤胃微生物更容易接触到多糖，消化率提高；但植株可能更易倒伏，输水和抗病能力也可能下降。可见育种需要在利用价值与植物生存能力之间权衡。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Ecology | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="community-ecology">Community Ecology</h2>
+<p><strong>群落生态学（community ecology）</strong>研究同一区域内不同物种的种群如何相互作用，以及这些作用如何决定群落的组成、多样性和稳定性。</p>
+<p>种间关系可按对双方的影响来分类（+ 受益，− 受害，0 基本无影响）：</p>
+<p>| 关系 | 影响 | 实例 | |---|---|---| | 竞争 | −/− | 两种植物争夺光照 | | 捕食、植食、寄生 | +/− | 狼捕食鹿 | | 互利共生 | +/+ | 蜜蜂为花传粉 | | 偏利共生 | +/0 | 藤壶附着在鲸体表 |</p>
+<p>有些物种数量不多，影响却极大，称为<strong>关键种（keystone species）</strong>。例如海星捕食贻贝，能阻止贻贝独占岩石表面，从而让其他物种得以生存。</p>
+<h3 id="例题-比较群落多样性">例题：比较群落多样性</h3>
+<p>多样性同时取决于<strong>物种丰富度</strong>（有多少种）和<strong>均匀度</strong>（各种的个体数是否接近）。常用香农指数衡量：</p>
+$$H=-\sum_i p_i\ln p_i$$
+<p>其中 $p_i$ 是第 $i$ 个物种的个体比例。</p>
+<p>两个群落各有 100 个个体、4 个物种。甲群落每种 25 个，乙群落为 85、5、5、5 个。</p>
+<li>甲：$H=-4(0.25\ln 0.25)\approx 1.39$</li>
+<li>乙：$H=-[0.85\ln 0.85+3(0.05\ln 0.05)]\approx 0.59$</li>
+<p><strong>结论</strong>：两者丰富度相同，但甲更均匀，因此多样性更高。只数物种数目会漏掉这一差别。</p>
+<h3 id="问题解决-分布界限由什么决定">问题解决：分布界限由什么决定？</h3>
+<p><strong>情境</strong>：岩石海岸上，小藤壶只分布在潮间带上部，大藤壶分布在下部。如何判断造成这种格局的原因？</p>
+<p><strong>思路</strong>：提出假设，再每次只改变一个因素。</p>
+<li>移除下部的大藤壶，观察小藤壶能否在下部存活。</li>
+<li>把大藤壶移到上部，观察它能否存活。</li>
+<li>两组都设置不做处理的对照区。</li>
+<p><strong>结果与推理</strong>：康奈尔（Connell）的经典实验发现，移除大藤壶后，小藤壶可以向下扩展；而大藤壶在上部难以耐受干燥。因此，小藤壶的下界主要由<strong>竞争</strong>决定，大藤壶的上界主要由<strong>非生物因素</strong>决定。</p>
+<p>这说明一个物种的<strong>基础生态位</strong>（没有竞争等限制时可利用的条件范围）往往大于它的<strong>实际生态位</strong>。</p>
+<p><strong>自测</strong>：若移除大藤壶后，小藤壶在下部仍无法存活，你会接着检验哪些因素？（提示：考虑捕食者和浸水时间。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

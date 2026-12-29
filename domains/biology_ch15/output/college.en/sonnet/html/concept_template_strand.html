@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Template Strand | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="template-strand">Template Strand</h2>
+<p><strong>Definition.</strong> The <strong>template strand</strong> is the DNA strand that RNA polymerase reads to build mRNA. The enzyme locally unwinds the double helix, forming a <strong>transcription bubble</strong>, and pairs incoming ribonucleotides with the exposed template bases: A with U, T with A, G with C, and C with G. RNA polymerase reads the template $3' \to 5'$ and synthesizes RNA $5' \to 3'$, so the two are antiparallel.</p>
+<p>The other strand is the <strong>coding (nontemplate) strand</strong>. Its sequence matches the mRNA, except that it has T where the mRNA has U. Which strand serves as template depends on the gene: the promoter's orientation sets the direction of the polymerase, so one strand can be the template for one gene and the coding strand for another.</p>
+<pre class="mermaid">flowchart LR
+    P["Promoter orientation"] --> R["RNA polymerase"]
+    R --> B["Transcription bubble opens"]
+    B --> T["Template strand read 3' to 5'"]
+    B --> C["Coding strand left unpaired"]
+    T --> M["mRNA built 5' to 3'"]</pre>
+<p><em>How the template strand directs mRNA synthesis inside the transcription bubble.</em></p>
+<p><strong>Worked example.</strong> A template strand reads $3'\text{-TACGGCATT-}5'$. Find the mRNA.</p>
+<li>Check orientation. The template is already written $3' \to 5'$, so the mRNA can be written left to right as $5' \to 3'$.</li>
+<li>Pair each base, using U opposite A: $5'\text{-AUGCCGUAA-}3'$.</li>
+<li>Check against the coding strand, $5'\text{-ATGCCGTAA-}3'$. It matches the mRNA with T in place of U.</li>
+<p>The mRNA contains a start codon (AUG), a proline codon (CCG), and a stop codon (UAA).</p>
+<p><strong>Problem-solving application.</strong> You are given one strand of a short gene region, but it is not labeled:</p>
+$$5'\text{-GGTTAAGCCCATGG-}3'$$
+<p>The mRNA is known to include a start codon followed by at least two more codons. Is this the template or the coding strand?</p>
+<p><em>Test it as the coding strand:</em> the mRNA would be $5'\text{-GGUUAAGCCCAUGG-}3'$. The only AUG is near the end, followed by just one base, so this fails.</p>
+<p><em>Test it as the template:</em> take the reverse complement, writing the result $5' \to 3'$: $5'\text{-CCAUGGGCUUAACC-}3'$. Reading from AUG gives AUG–GGC–UUA–ACC, which satisfies the condition. The given strand is therefore the <strong>template</strong>.</p>
+<p><strong>Strategy:</strong> label the $5'$ and $3'$ ends first, then pair bases, then check the reading frame. A common error is to complement a $5' \to 3'$ template without reversing it, which produces an mRNA written backward.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

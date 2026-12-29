@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>True Breeding | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="true-breeding">True Breeding</h2>
+<p><strong>定义</strong>：<strong>纯育（true breeding，又称纯种繁育）</strong>指某一生物在自交，或与基因型相同的个体交配时，就某一性状而言，后代总是与亲本表现一致。从遗传学上看，纯育个体通常在控制该性状的基因座上是<strong>纯合的</strong>（如 $AA$ 或 $aa$），因此只能产生一种配子。长期近亲繁殖或连续自交会提高纯合度，从而得到纯育品系。需要注意，"纯育"是针对特定性状而言的，并不表示该个体的所有基因都纯合；它也不等于"显性"，隐性纯合体同样可以纯育。</p>
+<p><strong>例题</strong>：豌豆中，紫花（$P$）对白花（$p$）为显性。某紫花植株可能是 $PP$ 或 $Pp$，如何判断它是否纯育？</p>
+<p>让它自交：</p>
+<li>若为 $PP$：$PP \times PP \rightarrow$ 全部为 $PP$，后代全开紫花，是纯育。</li>
+<li>若为 $Pp$：$Pp \times Pp \rightarrow 1\,PP : 2\,Pp : 1\,pp$，后代紫花与白花约为 $3:1$，不是纯育。</li>
+<p>只要出现一株白花后代，就能断定亲本是杂合子。反之，若后代全为紫花，只能说明亲本<strong>很可能</strong>纯育，后代数量越多，结论越可靠。</p>
+<p><strong>解题应用</strong>：一株紫花豌豆自交，得到的 10 株后代全开紫花。如果它实际上是 $Pp$，出现这一结果的概率有多大？</p>
+<p>每个后代开紫花的概率为 $\frac{3}{4}$，各后代相互独立，因此</p>
+$$\left(\frac{3}{4}\right)^{10} \approx 0.056$$
+<p>即杂合子仍有约 5.6% 的机会"伪装"成纯育植株。若观察 20 株且全为紫花，该概率降至约 0.3%。</p>
+<p>另一种方法是<strong>测交</strong>：让待测植株与隐性纯合体 $pp$ 杂交。若待测植株为 $Pp$，每个后代开紫花的概率只有 $\frac{1}{2}$；10 株全为紫花的概率仅为 $\left(\frac{1}{2}\right)^{10} \approx 0.001$。可见在后代数量相同时，测交识别杂合子的能力比自交更强。</p>
+<p><strong>练习思路</strong>：孟德尔实验的亲代（P 代）选用纯育的紫花与白花植株。由于亲本基因型确定为 $PP$ 和 $pp$，F₁ 必然全是 $Pp$，这样后续出现的性状分离比才能得到明确解释。遇到遗传题时，看到"纯育"二字，应立即写出纯合基因型，再推导配子与后代。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population Ecology | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="种群生态学">种群生态学</h2>
+<p><strong>种群生态学</strong>研究同一区域内同种个体的数量如何随时间变化，以及为什么变化。数量变化来自四个过程：</p>
+$$\Delta N = (B - D) + (I - E)$$
+<p>其中 $B$ 为出生数，$D$ 为死亡数，$I$ 为迁入数，$E$ 为迁出数。</p>
+<p>两个基本增长模型如下（$N$ 为种群数量，$r$ 为内禀增长率）：</p>
+<li><strong>指数增长</strong>：$\dfrac{dN}{dt} = rN$，适用于资源充足的情形，曲线呈 J 形。</li>
+<li><strong>逻辑斯谛增长</strong>：$\dfrac{dN}{dt} = rN\left(1-\dfrac{N}{K}\right)$，$K$ 为环境容纳量。数量越接近 $K$，增长越慢，曲线呈 S 形。</li>
+<h3 id="例题">例题</h3>
+<p>某湖泊中鱼的 $r = 0.5\ \text{年}^{-1}$，$K = 1000$ 条。求 $N = 200$、$500$、$900$ 时的瞬时增长速率。</p>
+<p>代入逻辑斯谛方程：</p>
+<li>$N=200$：$0.5 \times 200 \times 0.8 = 80$ 条/年</li>
+<li>$N=500$：$0.5 \times 500 \times 0.5 = 125$ 条/年</li>
+<li>$N=900$：$0.5 \times 900 \times 0.1 = 45$ 条/年</li>
+<p>可见增长最快时并不是鱼最多时，而是 $N = K/2$ 时。$N$ 较小时，繁殖个体少；$N$ 较大时，食物、空间等限制增强。这类作用随密度升高而加强的因素称为<strong>密度制约因素</strong>。寒潮、洪水等的影响强度通常与密度无关，称为<strong>非密度制约因素</strong>。</p>
+<h3 id="解题应用-可以捕多少鱼">解题应用：可以捕多少鱼？</h3>
+<p><strong>问题</strong>：管理者计划每年固定捕捞 100 条鱼，这一方案安全吗？</p>
+<p><strong>第一步：建立模型。</strong> 净变化率等于自然增长减去捕捞量：</p>
+$$\frac{dN}{dt} = 0.5N\left(1-\frac{N}{1000}\right) - 100$$
+<p><strong>第二步：求平衡点。</strong> 令 $dN/dt = 0$，得 $N^2 - 1000N + 200000 = 0$，解得 $N \approx 276$ 或 $724$。</p>
+<p><strong>第三步：判断稳定性。</strong></p>
+<li>$N > 724$：变化率为负，数量下降并趋向 724。</li>
+<li>$276 < N < 724$：变化率为正，数量回升至 724。</li>
+<li>$N < 276$：变化率为负，数量持续下降，种群最终崩溃。</li>
+<p><strong>结论</strong>：只有当现有鱼量明显高于 276 条时，该方案才可持续。理论上的<strong>最大持续产量</strong>为 $rK/4 = 125$ 条/年，但若按此定额捕捞，一旦干旱或统计误差使数量低于 500 条，种群就会持续减少。因此实际管理应留出安全余量，并根据监测结果调整捕捞量。</p>
+<p><strong>练习</strong>：若污染使 $K$ 降至 700 条，每年捕捞 100 条还可行吗？（提示：先计算新的最大持续产量 $rK/4$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

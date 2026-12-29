@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptor Potential | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="receptor-potential">Receptor Potential</h2>
+<p><strong>感受器电位</strong>（receptor potential）是感受器细胞在<strong>换能</strong>（transduction）过程中产生的膜电位分级变化。机械力、化学物质、光或温度等刺激，直接或间接地改变离子通道的开闭，使跨膜离子流发生变化。</p>
+<p>它有以下特点：</p>
+<li><strong>分级性</strong>：在一定范围内，刺激越强，电位变化幅度越大，不遵循"全或无"定律。</li>
+<li><strong>局部性</strong>：随传播距离增加而衰减。</li>
+<li><strong>可总和</strong>：间隔很短的多次刺激，其效应可以叠加。</li>
+<li><strong>方向不一定是去极化</strong>：例如脊椎动物的视杆细胞受光照时发生超极化。</li>
+<p>如果感受器本身就是感觉神经元的末梢，这种电位常称为<strong>发生器电位</strong>，可直接引发动作电位。如果感受器是独立的细胞（如内耳毛细胞），感受器电位则通过改变神经递质的释放量来影响下一级神经元。</p>
+<h3 id="例题">例题</h3>
+<p>某牵张感受器的静息电位为 $-70\ \text{mV}$，触发动作电位的阈值为 $-55\ \text{mV}$（数值仅作示意）。三种牵拉分别使其末梢去极化 $8$、$20$ 和 $30\ \text{mV}$。假设电位传到触发区时衰减可忽略，各会出现什么结果？</p>
+<p><strong>解：</strong> 膜电位等于静息电位加上去极化幅度。</p>
+<p>| 刺激 | 膜电位 | 是否达到阈值 | 结果 | |---|---|---|---| | 弱 | $-70+8=-62\ \text{mV}$ | 否 | 无动作电位 | | 中 | $-70+20=-50\ \text{mV}$ | 是 | 产生动作电位 | | 强 | $-70+30=-40\ \text{mV}$ | 是 | 动作电位频率更高 |</p>
+<p>关键在于：刺激强度先编码为感受器电位的<strong>幅度</strong>，再转换为动作电位的<strong>频率</strong>。更强的刺激并不会使单个动作电位明显变大。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 用河豚毒素（TTX）处理上述神经元，再施加强牵拉。假设其动作电位完全依赖对TTX敏感的电压门控钠通道，而牵张敏感通道不受TTX影响。记录结果会怎样？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>区分通道</strong>：感受器电位依赖牵张敏感通道，动作电位依赖电压门控钠通道。</li>
+<li><strong>判断感受器电位</strong>：换能过程未受影响，末梢仍去极化约 $30\ \text{mV}$。</li>
+<li><strong>判断动作电位</strong>：电压门控钠通道被阻断，即使超过原阈值，也无法产生动作电位。</li>
+<li><strong>推断功能</strong>：信号无法有效传到中枢，动物不能通过该神经元感知这次牵拉。</li>
+<p><strong>举一反三：</strong> 遇到"某药物或突变影响感觉"的题目，应依次检查换能、感受器电位、动作电位和突触传递，找出信号在哪一步中断。如果感受器电位正常而动作电位消失，问题就出在换能之后。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mrna Processing | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mrna-加工">mRNA 加工</h2>
+<p><strong>定义</strong>　真核生物的基因转录后，先得到前体 mRNA（pre-mRNA），它须经加工成为成熟 mRNA，才能正常出核并高效翻译。加工主要有三步，且大多与转录同时进行：</p>
+<li><strong>5′ 端加帽</strong>：新生 RNA 长约 20–30 个核苷酸时，其 5′ 端被接上一个 7-甲基鸟苷（以 5′–5′ 三磷酸键相连）。帽子可防止降解，并帮助核糖体识别 mRNA。</li>
+<li><strong>3′ 端加尾</strong>：RNA 在加尾信号（常为 AAUAAA）下游被切断，再由 poly(A) 聚合酶添加约 200 个腺苷酸。这段尾巴不由 DNA 模板编码，能增强稳定性，促进出核和翻译。</li>
+<li><strong>RNA 剪接</strong>：剪接体切除内含子，连接外显子。内含子通常以 GU 开头、以 AG 结尾。同一前体 mRNA 还可通过<strong>可变剪接</strong>保留不同的外显子组合，产生多种蛋白质。</li>
+<p><strong>例题</strong>　某前体 mRNA 从转录起点到切割位点的结构如下（单位：nt，即核苷酸）：</p>
+<p>| 外显子1 | 内含子1 | 外显子2 | 内含子2 | 外显子3 | |---|---|---|---|---| | 150 | 1200 | 90 | 800 | 300 |</p>
+<p>若 poly(A) 尾长 200 nt，求成熟 mRNA 的长度（帽子不计）。</p>
+<p><strong>解</strong>：切除内含子，保留外显子，再加上尾巴：</p>
+$$150+90+300+200=740\ \text{nt}$$
+<p>注意：外显子不等于编码区。首尾外显子常含非翻译区（UTR），因此不能用 $740 \div 3$ 估算氨基酸数目。</p>
+<p><strong>解题应用</strong>　假设内含子2开头的 GU 突变为 AU，会发生什么？</p>
+<p><strong>分析思路</strong>：先确定被破坏的元件，这里是内含子2的 5′ 剪接位点；再推测剪接结果；最后检查阅读框。</p>
+<li><strong>外显子2跳跃</strong>：成熟 mRNA 变为 $740-90=650$ nt。若外显子2全部为编码序列，由于 $90$ 是 $3$ 的倍数，下游阅读框不变，蛋白质约缺少 30 个氨基酸。</li>
+<li><strong>内含子2保留</strong>：长度变为 $740+800=1540$ nt。内含子序列进入阅读框后，很可能提前出现终止密码子。</li>
+<p>实际结果还可能是启用附近的“隐蔽剪接位点”，因此需要实验验证。例如做 RT-PCR，将引物分别设在外显子1和外显子3上：与正常产物相比，条带短 90 bp 提示外显子跳跃，长 800 bp 提示内含子保留。</p>
+<p><strong>自测</strong>：若跳跃的外显子长 100 nt 且全部为编码序列，后果有何不同？（答：$100$ 除以 $3$ 余 $1$，会造成移码，下游氨基酸序列改变，并常提前终止。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Systemic Circulation | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="体循环">体循环</h2>
+<p><strong>定义</strong>：体循环是血液从<strong>左心室</strong>泵出，经全身器官和组织，再返回<strong>右心房</strong>的循环路径。其顺序为：左心室 → 主动脉 → 动脉 → 小动脉 → 毛细血管 → 小静脉 → 静脉 → 上、下腔静脉 → 右心房（心脏自身的静脉血主要经冠状窦回到右心房）。</p>
+<p>在毛细血管处，血液向组织供给 O₂ 和营养物质，并带走 CO₂ 和代谢废物，因此动脉血在这里变为静脉血。小动脉管径可以调节，是外周阻力的主要来源，决定血液在各器官间如何分配。</p>
+<pre class="mermaid">flowchart LR
+    A["左心室"] --> B["主动脉"]
+    B --> C["动脉与小动脉"]
+    C --> D["全身毛细血管"]
+    D --> E["小静脉与静脉"]
+    E --> F["上、下腔静脉"]
+    F --> G["右心房"]
+    G -. "经右心室、肺循环、左心房" .-> A</pre>
+<p><em>体循环的血流路径；虚线表示血液经肺循环返回左心室。</em></p>
+<p><strong>例题</strong>：某人静息心率为 70 次/分，每搏输出量为 70 mL，血压为 120/80 mmHg，中心静脉压为 3 mmHg。求心输出量和总外周阻力。</p>
+<li>心输出量：$CO = 70 \times 70 = 4900\ \text{mL/min} = 4.9\ \text{L/min}$</li>
+<li>平均动脉压（静息时的估算式）：$MAP \approx 80 + \frac{1}{3}(120-80) \approx 93\ \text{mmHg}$</li>
+<li>总外周阻力：$TPR = \dfrac{MAP - CVP}{CO} = \dfrac{93-3}{4.9} \approx 18\ \text{mmHg·min/L}$</li>
+<p><strong>应用一：失血时如何维持血压？</strong> 假设失血使每搏输出量降至 50 mL，心率代偿性升至 90 次/分，则 $CO = 4.5\ \text{L/min}$。若要维持 MAP 为 93 mmHg，且中心静脉压仍按 3 mmHg 计：</p>
+$$TPR = \frac{93-3}{4.5} = 20\ \text{mmHg·min/L}$$
+<p>可见单靠心率加快还不够，小动脉还须收缩以增大外周阻力。这解释了失血者为何常出现皮肤苍白、四肢发冷：流向皮肤的血液减少，以优先保证脑和心脏的供血。</p>
+<p><strong>应用二：追踪药物路径。</strong> 从手臂静脉注射的药物，怎样到达肾脏？</p>
+<p>药物不能从静脉直接流向肾脏，而要依次经过：手臂静脉 → 上腔静脉 → 右心房 → 右心室 → 肺循环 → 左心房 → 左心室 → 主动脉 → 肾动脉 → 肾脏。</p>
+<p><strong>解题要点</strong>：沿瓣膜允许的单一方向追踪血流；凡是从体静脉到另一器官的问题，通常都要先经过心脏和肺。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

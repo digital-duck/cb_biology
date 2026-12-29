@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interphase | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="interphase">Interphase</h2>
+<p><strong>间期</strong>（interphase）是细胞周期中两次分裂之间的准备阶段，细胞在此期间生长、合成蛋白质并复制 DNA。它分为三个时期：</p>
+<li><strong>G1 期</strong>：细胞长大，合成 RNA 和蛋白质。G1/S 检查点决定细胞是否进入 DNA 复制；暂停分裂的细胞可退出周期进入 G0 期。</li>
+<li><strong>S 期</strong>：DNA 复制，动物细胞的中心体也在此时开始复制。</li>
+<li><strong>G2 期</strong>：细胞继续生长，为分裂做准备。G2/M 检查点确认 DNA 复制完整且损伤已修复。</li>
+<p>注意区分<strong>染色体数</strong>与 <strong>DNA 含量</strong>。复制后每条染色体含两条姐妹染色单体，它们由着丝粒相连，仍算作一条染色体。因此人体体细胞在 G1 期有 46 条染色体、46 个 DNA 分子；到 G2 期仍是 46 条染色体，但有 92 个 DNA 分子，DNA 含量由 $2C$ 变为 $4C$。</p>
+<h3 id="例题">例题</h3>
+<p>某细胞群的周期为 $24$ 小时，其中 G1 期 $11$ 小时，S 期 $8$ 小时，G2 期 $4$ 小时，M 期 $1$ 小时。随机观察一个细胞，它处于间期的概率约为多少？</p>
+<p><strong>解</strong>：若细胞分裂不同步，可用某时期的时长占比近似该时期的细胞比例：</p>
+$$\frac{11+8+4}{24}=\frac{23}{24}\approx 95.8\%$$
+<p>所以显微镜下绝大多数细胞处于间期。间期细胞看似“静止”，实际上代谢十分活跃。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>用流式细胞术测量 $1000$ 个细胞的 DNA 含量，得到：$2C$ 细胞 $550$ 个，介于 $2C$ 与 $4C$ 之间的 $300$ 个，$4C$ 细胞 $150$ 个。已知周期为 $20$ 小时，镜检有 $5\%$ 的细胞处于分裂期。求各时期时长。</p>
+<p><strong>思路</strong>：先把 DNA 含量对应到时期，再按比例换算时间（这里采用上述近似）。</p>
+<li>G1 期（$2C$）：$0.55\times 20=11$ 小时</li>
+<li>S 期（介于两者之间）：$0.30\times 20=6$ 小时</li>
+<li>G2 期与 M 期（$4C$）：$0.15\times 20=3$ 小时</li>
+<li>M 期：$0.05\times 20=1$ 小时，故 G2 期为 $3-1=2$ 小时</li>
+<p><strong>延伸思考</strong>：若加入抑制 DNA 合成的药物（如羟基脲），DNA 含量分布会怎样变化？原处于 S 期的细胞会停滞；G2 期和 M 期细胞可继续完成分裂，进入 G1 期，随后阻滞在 G1/S 交界附近。因此 $4C$ 细胞会逐渐减少，细胞集中在 $2C$ 至 $4C$ 之间（停滞的 S 期细胞）和 $2C$ 处。解这类题的关键是追问：<strong>药物阻断了哪一步？其他时期的细胞还能走到哪里？</strong></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

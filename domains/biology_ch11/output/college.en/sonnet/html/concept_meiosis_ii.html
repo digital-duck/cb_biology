@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meiosis Ii | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="meiosis-ii">Meiosis II</h2>
+<p><strong>Meiosis II</strong> is the second division of meiosis. The sister chromatids of each chromosome separate, so the two haploid cells from meiosis I yield four haploid cells. Mechanically it resembles mitosis, with no DNA replication beforehand.</p>
+<li><strong>Prophase II:</strong> A new spindle forms, and any reformed nuclear envelope breaks down.</li>
+<li><strong>Metaphase II:</strong> Chromosomes line up singly at the metaphase plate, with sister kinetochores attached to opposite poles.</li>
+<li><strong>Anaphase II:</strong> Centromeric cohesin is cleaved, and sister chromatids move apart. Each is now counted as a chromosome.</li>
+<li><strong>Telophase II and cytokinesis:</strong> Nuclei reform and the cytoplasm divides.</li>
+<p>Because of crossing over in meiosis I, sister chromatids are often no longer identical, so the four products can all differ genetically.</p>
+<pre class="mermaid">flowchart TD
+    A["Cell from meiosis I: n = 2, 4 chromatids"] --> B["Metaphase II: chromosomes line up singly"]
+    B --> C["Anaphase II: sister chromatids separate"]
+    C --> D["Daughter cell: n = 2, 2 chromosomes"]
+    C --> E["Daughter cell: n = 2, 2 chromosomes"]</pre>
+<p><em>Meiosis II in one of the two cells produced by meiosis I, for an organism with 2n = 4.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Human cells have $2n = 46$, and a G1 cell has DNA content $2c$. Track one cell entering meiosis II.</p>
+<li>After meiosis I, it has $n = 23$ chromosomes, each with two chromatids: 46 DNA molecules, content $2c$.</li>
+<li>During anaphase II, the centromeres separate, so the cell temporarily holds 46 chromosomes, 23 moving to each pole.</li>
+<li>After cytokinesis, each daughter cell has 23 unreplicated chromosomes and content $1c$.</li>
+<p>Meiosis II halves the DNA content but leaves the ploidy at $n$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In one of the two cells entering meiosis II, the sister chromatids of chromosome 21 fail to separate. The other cell divides normally. What gametes result, and what happens if each is fertilized by a normal sperm or egg?</p>
+<p><strong>Strategy:</strong> Follow each cell separately, counting copies of chromosome 21.</p>
+<li>The faulty cell produces one gamete with two copies (24 chromosomes) and one with none (22).</li>
+<li>The normal cell produces two gametes with one copy each (23).</li>
+<p>After fertilization, the expected zygotes are one with three copies of chromosome 21 (47 chromosomes, the cause of Down syndrome), one with a single copy (45, typically not viable), and two normal (46).</p>
+<p><strong>Check yourself:</strong> If instead the homologous copies of chromosome 21 failed to separate in meiosis I, <em>all four</em> gametes would be abnormal: two with 24 chromosomes and two with 22. Also, an extra pair from a meiosis I error contains homologs, whereas a pair from a meiosis II error contains sisters. Genetic markers near the centromere, where crossing over is rare, can therefore indicate which division failed.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

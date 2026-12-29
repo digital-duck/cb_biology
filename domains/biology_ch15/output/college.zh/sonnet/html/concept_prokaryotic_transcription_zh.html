@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryotic Transcription | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prokaryotic-transcription">Prokaryotic Transcription</h2>
+<p><strong>原核转录</strong>是细菌和古菌以DNA的一条链为模板、由RNA聚合酶沿5′→3′方向合成RNA的过程。细菌只用一种RNA聚合酶：<strong>核心酶</strong>含五个亚基（$\alpha_2\beta\beta'\omega$），结合 σ 因子后成为能识别启动子的<strong>全酶</strong>（共六个亚基）。古菌同样只有一种RNA聚合酶，但亚基更多，结构类似真核生物的RNA聚合酶Ⅱ，并依靠TBP、TFB等因子识别启动子。</p>
+<p>细菌转录分三步：</p>
+<li><strong>起始</strong>：σ 因子识别启动子的 −35 区（共有序列TTGACA）和 −10 区（TATAAT），DNA局部解链。</li>
+<li><strong>延伸</strong>：σ 因子通常随后脱离，核心酶继续合成RNA。</li>
+<li><strong>终止</strong>：或依靠RNA自身形成的发夹结构及其后的连续U（内在终止），或依靠 Rho 蛋白。</li>
+<p>原核细胞没有细胞核，因此mRNA尚未合成完毕，核糖体就能结合上去开始翻译，称为<strong>转录–翻译偶联</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>模板链为 3′-TAC GGA TTC ACT-5′，求mRNA序列及其编码的肽链。</p>
+<p><strong>解：</strong> 按碱基互补配对（A对U，T对A，G与C互配），且两链反向平行：</p>
+<p>mRNA：5′-AUG CCU AAG UGA-3′</p>
+<p>AUG编码甲硫氨酸（细菌起始时为甲酰甲硫氨酸），CCU编码脯氨酸，AAG编码赖氨酸，UGA为终止密码子。产物是三肽 fMet–Pro–Lys。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某细菌基因长 1200 个核苷酸，转录速度为 40 nt/s。 (a) 合成完整mRNA需多长时间？ (b) 若核糖体结合位点和起始密码子在前 40 个核苷酸内已完全露出，翻译最早何时可以开始？</p>
+<p><strong>分析：</strong></p>
+<p>(a) $t = \dfrac{1200\ \text{nt}}{40\ \text{nt/s}} = 30\ \text{s}$</p>
+<p>(b) 约在 $40/40 = 1\ \text{s}$ 时即可开始（忽略核糖体组装时间），比转录完成早约 29 秒。真核细胞中，mRNA须先在核内加工并运出细胞核，无法这样偶联。</p>
+<p><strong>进一步思考：</strong> 利福平结合细菌RNA聚合酶的 β 亚基，阻止新生RNA延伸到 2–3 个核苷酸以上。若在转录进行中加入利福平，已进入延伸阶段的聚合酶会怎样？</p>
+<p><strong>推理：</strong> 它们大多能完成当前的转录，因为较长的RNA已越过药物的阻挡位置；但新的转录无法有效起始。因此，细胞内的RNA合成不会瞬间停止，而是逐渐减少。解这类题的关键，是先判断抑制剂作用于<strong>起始、延伸还是终止</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nucleoid | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nucleoid">Nucleoid</h2>
+<p><strong>定义</strong>:类核(nucleoid,又称拟核)是原核细胞中染色体 DNA 集中存在的区域,通常位于细胞中央,<strong>没有核膜包围</strong>。它不是细胞器,而是由 DNA、RNA 和蛋白质共同形成的高度压缩结构。细菌染色体多为单个环状双链 DNA(也有例外,例如某些细菌具有线性或多条染色体)。DNA 依靠超螺旋(主要由 DNA 促旋酶等拓扑异构酶调节)和类核相关蛋白(如 HU、H-NS)折叠压缩。由于没有核膜,转录和翻译可以在时间和空间上偶联:mRNA 尚未合成完毕,核糖体就能开始翻译。</p>
+<p><strong>例题</strong>:大肠杆菌染色体约有 $4.6\times10^{6}$ 个碱基对(bp),细胞长约 $2\ \mu\text{m}$。B 型 DNA 每个碱基对长约 $0.34\ \text{nm}$。如果把染色体完全展开成一个圆环,周长是多少?</p>
+$$L = 4.6\times10^{6}\times 0.34\ \text{nm}\approx 1.6\times10^{6}\ \text{nm}=1.6\ \text{mm}$$
+<p>周长约为细胞长度的 800 倍。即使考虑到环状分子拉成细长形时跨度约为周长的一半(约 $0.8\ \text{mm}$),它仍远大于细胞。因此,DNA 必须经过高度折叠和超螺旋化,才能装进类核。</p>
+<p><strong>解题应用</strong>:研究者用药物抑制 DNA 促旋酶。请预测类核结构和细胞功能会发生什么变化。</p>
+<p>分析可分三步:</p>
+<li><strong>明确功能</strong>:促旋酶消耗 ATP,向 DNA 引入负超螺旋,并消除复制时复制叉前方积累的正超螺旋。</li>
+<li><strong>推断结构变化</strong>:负超螺旋无法得到补充,类核的压缩状态和正常组织会被打乱。</li>
+<li><strong>推断功能后果</strong>:正超螺旋不断积累,复制叉难以前进;许多基因的转录水平也会改变。细胞分裂因此受阻,甚至死亡。</li>
+<p>喹诺酮类抗生素(如环丙沙星)正是以促旋酶和拓扑异构酶 IV 为靶点。它们不只是让酶失活,还会稳定酶与断裂 DNA 形成的复合物,造成 DNA 损伤。</p>
+<p><strong>自测</strong>:某细胞的 DNA 外有双层膜包围,这个 DNA 所在区域能称为类核吗?若指细胞的主要染色体,答案是不能,那是真核细胞的细胞核。但要注意,线粒体和叶绿体内部的 DNA–蛋白质复合体也常称为类核,尽管细胞器本身有双层膜。判断时应看 DNA 聚集区<strong>自身</strong>是否有膜直接包裹。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

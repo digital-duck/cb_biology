@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frequency Dependent Selection | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="frequency-dependent-selection">Frequency Dependent Selection</h2>
+<p><strong>频率依赖选择</strong>(frequency-dependent selection)是指某一表型的适合度取决于它在种群中的频率。它分为两类:</p>
+<li><strong>正频率依赖选择</strong>:表型越常见,适合度越高。结果往往是某一类型被固定,多样性降低。例如,有毒蝴蝶的常见警戒色更容易被捕食者识别并回避。</li>
+<li><strong>负频率依赖选择</strong>:表型越稀有,适合度越高。它能维持多态性。例如,坦噶尼喀湖的食鳞慈鲷有"左嘴型"和"右嘴型",猎物更常防备多数型攻击的那一侧,使少数型占优,两者比例因此在 1:1 附近波动。</li>
+<h3 id="例题">例题</h3>
+<p>某无性繁殖种群有 A、B 两种可遗传表型,设 A 的频率为 $p$,相对适合度为:</p>
+$$w_A = 1.4 - 1.0p,\qquad w_B = 0.8 + 0.5p$$
+<p><strong>问:</strong> 若当前 $p=0.2$,下一代频率是多少?平衡频率是多少?</p>
+<p><strong>解:</strong> 代入得 $w_A=1.2$,$w_B=0.9$。种群平均适合度为</p>
+$$\bar{w} = p\,w_A + (1-p)\,w_B = 0.2(1.2)+0.8(0.9)=0.96$$
+<p>下一代频率为</p>
+$$p' = \frac{p\,w_A}{\bar{w}} = \frac{0.24}{0.96} = 0.25$$
+<p>稀有的 A 频率上升。平衡时两种表型适合度相等:$1.4-1.0p = 0.8+0.5p$,解得 $p^*=0.4$。当 $p<0.4$ 时 A 占优,当 $p>0.4$ 时 B 占优,所以这是<strong>稳定平衡</strong>,属于负频率依赖选择。注意平衡点不一定是 0.5。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题:</strong> 另一种群中 $w_A = 0.6+0.4p$,$w_B = 1.0-0.4p$。初始 $p=0.6$ 和 $p=0.4$ 的两个种群,结局有何不同?</p>
+<p><strong>分析步骤:</strong></p>
+<li><strong>判断类型</strong>:$w_A$ 随 $p$ 增大而升高;B 的频率为 $1-p$,$w_B$ 也随自身频率增大而升高。因此这是正频率依赖选择。</li>
+<li><strong>求平衡点</strong>:令 $w_A=w_B$,得 $p^*=0.5$。</li>
+<li><strong>检验稳定性</strong>:$p=0.6$ 时,$w_A=0.84>w_B=0.76$,A 继续增加,趋向固定;$p=0.4$ 时,$w_A=0.76<w_B=0.84$,A 趋向消失。</li>
+<p><strong>结论:</strong> $p^*=0.5$ 是<strong>不稳定平衡</strong>,种群的最终结局取决于起始频率。解这类题时,不能只求出平衡点,还必须检查平衡点两侧的频率变化方向。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

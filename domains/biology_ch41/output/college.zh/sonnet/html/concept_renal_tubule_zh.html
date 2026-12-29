@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renal Tubule | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="肾小管-renal-tubule">肾小管（Renal Tubule）</h2>
+<p><strong>肾小管</strong>是与肾小囊相连的细长上皮管道。肾小球滤出的原尿进入肾小囊后，依次流经<strong>近端小管</strong>（起始段高度弯曲）、<strong>髓袢</strong>和<strong>远端小管</strong>，再汇入集合管。它的核心任务是通过<strong>重吸收</strong>（小管液→血液）和<strong>分泌</strong>（血液→小管液）把原尿加工成尿液。</p>
+<p>| 节段 | 主要功能 | 关键特点 | |---|---|---| | 近端小管 | 重吸收约 65% 的 Na⁺ 和水，以及几乎全部葡萄糖、氨基酸 | 有刷状缘，线粒体丰富 | | 髓袢降支细段 | 水被重吸收 | 对水通透，小管液浓缩 | | 髓袢升支 | 重吸收 NaCl（粗段靠主动转运） | 几乎不透水，小管液被稀释 | | 远端小管 | 精细调节 Na⁺、K⁺、Ca²⁺ 和酸碱平衡 | 受醛固酮（主要在末段）、甲状旁腺激素等调控 |</p>
+<h3 id="例题-肾小管回收了多少水">例题：肾小管回收了多少水？</h3>
+<p>某成人肾小球滤过率（GFR）为 $125\ \text{mL/min}$，每日排尿 $1.5\ \text{L}$。求水的重吸收率。</p>
+<p><strong>第一步</strong>，计算每日滤过量：</p>
+$$125\ \text{mL/min}\times1440\ \text{min}=180{,}000\ \text{mL}=180\ \text{L}$$
+<p><strong>第二步</strong>，计算重吸收率：</p>
+$$\frac{180-1.5}{180}\times100\%\approx99.2\%$$
+<p>可见重吸收率只要略微下降，例如从约 99% 降到 98%，尿量就几乎增加一倍。</p>
+<h3 id="解题应用-糖尿病患者为何出现尿糖">解题应用：糖尿病患者为何出现尿糖？</h3>
+<p>葡萄糖靠近端小管的转运蛋白重吸收，转运能力有上限，称为<strong>葡萄糖最大转运量</strong> $T_m$，这里取 $375\ \text{mg/min}$。设某患者血糖为 $400\ \text{mg/dL}$（即 $4\ \text{mg/mL}$），GFR 仍为 $125\ \text{mL/min}$。</p>
+<p><strong>滤过量</strong> = GFR × 血糖浓度：</p>
+$$125\ \text{mL/min}\times4\ \text{mg/mL}=500\ \text{mg/min}$$
+<p><strong>排泄量</strong>（忽略葡萄糖分泌）：</p>
+$$500-375=125\ \text{mg/min}$$
+<p>滤过量超过了 $T_m$，多余的葡萄糖随尿排出。它还使小管液渗透压升高，把水“留”在管内，引起<strong>渗透性利尿</strong>，这就是患者多尿、口渴的原因。注意：由于各肾单位的转运能力不完全相同，实际上血糖约达 $180\text{–}200\ \text{mg/dL}$ 时就开始出现尿糖。</p>
+<p><strong>举一反三：</strong> 呋塞米抑制髓袢升支粗段的 Na⁺-K⁺-2Cl⁻ 同向转运体，会怎样影响尿量？分析思路是：NaCl 重吸收减少 → 小管液溶质增多，同时髓质渗透梯度减弱 → 水重吸收减少 → 尿量增加。遇到类似问题，先定位<strong>节段</strong>，再找<strong>转运对象</strong>，最后追踪<strong>水的去向</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

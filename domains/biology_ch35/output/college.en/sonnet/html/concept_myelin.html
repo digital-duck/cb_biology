@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myelin | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="myelin">Myelin</h2>
+<p><strong>Myelin</strong> is a fatty sheath formed when glial cells wrap their plasma membranes many times around an axon. <strong>Schwann cells</strong> do this in the peripheral nervous system, each forming one segment. <strong>Oligodendrocytes</strong> do it in the central nervous system, each forming segments on several axons. Between segments are short bare gaps called <strong>nodes of Ranvier</strong>, where voltage-gated sodium channels are concentrated.</p>
+<p>The lipid-rich layers act as electrical insulation in two ways. They <em>reduce current leakage</em> across the membrane, and they <em>lower membrane capacitance</em>, so less charge is needed to change the voltage. Current from an action potential at one node can therefore spread quickly down the axon and bring the next node to threshold. Because the action potential is regenerated only at the nodes, it appears to jump between them, a process called <strong>saltatory conduction</strong>.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A signal travels $1.0\ \text{m}$ from your spinal cord to your foot. Compare a myelinated axon conducting at $100\ \text{m/s}$ with an unmyelinated axon conducting at $1.0\ \text{m/s}$.</p>
+<p>Use $t = d/v$:</p>
+$$t_{\text{myelinated}} = \frac{1.0\ \text{m}}{100\ \text{m/s}} = 0.010\ \text{s} = 10\ \text{ms}$$
+$$t_{\text{unmyelinated}} = \frac{1.0\ \text{m}}{1.0\ \text{m/s}} = 1.0\ \text{s}$$
+<p>The myelinated axon is 100 times faster. A one-second delay would make balance and rapid withdrawal from injury far more difficult.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> In a demyelinating disease, a $5.0\ \text{cm}$ stretch of the myelinated axon above loses its sheath. Conduction in that stretch falls to $5.0\ \text{m/s}$. What is the new travel time?</p>
+<p><strong>Strategy:</strong> The segments are traveled one after another, so calculate each time and add them.</p>
+$$t = \frac{0.95\ \text{m}}{100\ \text{m/s}} + \frac{0.050\ \text{m}}{5.0\ \text{m/s}} = 9.5\ \text{ms} + 10\ \text{ms} = 19.5\ \text{ms}$$
+<p><strong>Interpretation:</strong> Damage to only 5% of the length nearly doubles the travel time. In real axons, the effect can be worse: exposed membrane leaks current and initially has few sodium channels, so the signal may fail to reach threshold and stop entirely.</p>
+<p>This explains why <strong>multiple sclerosis</strong>, which damages central nervous system myelin, can cause weakness, numbness, or vision problems depending on which pathways are affected. <strong>Guillain-Barré syndrome</strong> often attacks peripheral myelin instead. When reasoning about such cases, ask two questions: <em>Which pathway is damaged</em>, and <em>is its signal delayed or blocked?</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

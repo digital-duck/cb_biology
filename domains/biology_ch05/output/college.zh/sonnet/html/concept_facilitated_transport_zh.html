@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilitated Transport | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="facilitated-transport">Facilitated Transport</h2>
+<p><strong>易化扩散</strong>(facilitated transport,又称协助扩散)是指极性分子或带电离子借助膜上的<strong>通道蛋白</strong>或<strong>载体蛋白</strong>,顺浓度梯度(离子则顺电化学梯度)跨膜的被动运输。它不直接消耗 ATP。由于磷脂双分子层内部是疏水的,$\mathrm{Na^+}$、葡萄糖等物质很难自行穿过,需要蛋白质提供通路。</p>
+<p>两类蛋白的工作方式不同:</p>
+<li><strong>通道蛋白</strong>形成亲水孔道,有选择性,常可“门控”开闭,速率很快。例如水通道蛋白和钾离子通道。</li>
+<li><strong>载体蛋白</strong>结合特定分子后改变构象,将其送到膜另一侧,速率较慢。例如葡萄糖转运蛋白 GLUT。</li>
+<p>蛋白数量有限,因此溶质浓度升高时,运输速率会趋于<strong>饱和</strong>,达到最大值 $V_{\max}$;简单扩散的速率则大致随浓度差线性增加。载体介导的运输常可用下式近似描述:</p>
+$$v=\frac{V_{\max}[S]}{K_t+[S]}$$
+<p>其中 $[S]$ 为膜外底物浓度(假设胞内浓度很低),$K_t$ 是速率达到 $V_{\max}$ 一半时的浓度。</p>
+<h3 id="例题">例题</h3>
+<p>某细胞摄取葡萄糖的 $V_{\max}=100$(任意单位),$K_t=2\ \mathrm{mM}$。求 $[S]=2\ \mathrm{mM}$ 和 $18\ \mathrm{mM}$ 时的速率。</p>
+<p><strong>解:</strong></p>
+$$v_1=\frac{100\times 2}{2+2}=50,\qquad v_2=\frac{100\times 18}{2+18}=90$$
+<p>浓度提高到原来的 9 倍,速率只提高到 1.8 倍,说明载体正接近饱和。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境:</strong>研究者测量物质 X 进入细胞的速率。胞外浓度为 1、10、100 mM 时,速率依次为 9、50、91;加入呼吸抑制剂使 ATP 耗尽后,结果基本不变;当胞内外浓度相等时,净摄入为零。X 以何种方式进入细胞?</p>
+<p><strong>分析步骤:</strong></p>
+<li><strong>是否饱和?</strong>浓度从 10 增至 100 mM(10 倍),速率仅从 50 增至 91,说明有数量有限的蛋白参与,不符合简单扩散。</li>
+<li><strong>是否依赖 ATP?</strong>耗尽 ATP 无影响,不支持直接耗能的主动运输。</li>
+<li><strong>能否逆梯度积累?</strong>浓度相等时净摄入为零,没有逆梯度运输的迹象。</li>
+<p><strong>结论:</strong>X 通过易化扩散进入细胞。</p>
+<p><strong>易错提醒:</strong>“需要膜蛋白”不等于“主动运输”。判断时应看物质能否逆梯度移动、是否依赖某种能量来源。注意,继发性主动运输不直接水解 ATP,但会利用离子梯度的能量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

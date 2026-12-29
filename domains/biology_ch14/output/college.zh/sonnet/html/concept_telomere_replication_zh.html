@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telomere Replication | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="telomere-replication">Telomere Replication</h2>
+<p><strong>端粒复制</strong>是指细胞利用端粒酶延长线性真核染色体末端重复序列，以补偿后随链复制不完全的过程。</p>
+<p><strong>末端复制问题</strong>的根源在于：DNA 聚合酶只能沿 $5'\to3'$ 方向合成，并且需要引物提供 $3'$ 羟基。后随链最末端的 RNA 引物被切除后，没有上游的 $3'$ 端可供填补，因此新链的 $5'$ 端会出现缺口，染色体随分裂逐渐缩短。</p>
+<p><strong>端粒</strong>由串联重复序列构成（人类为 $5'$-TTAGGG-$3'$），末端带有一段单链 $3'$ 突出。<strong>端粒酶</strong>是一种核糖核蛋白，包含逆转录酶亚基（TERT）和 RNA 组分（TERC）。它按以下步骤工作：</p>
+<li><strong>结合</strong>：TERC 的模板区与 $3'$ 突出端碱基配对；</li>
+<li><strong>延伸</strong>：TERT 以 RNA 为模板，向 $3'$ 端添加脱氧核苷酸；</li>
+<li><strong>移位</strong>：端粒酶前移，重复上述延伸；</li>
+<li><strong>补齐互补链</strong>：引物酶–DNA 聚合酶 α 在延长后的链上合成引物和 DNA。</li>
+<p>最后一个引物移除后仍会留下突出端，但由于模板链已被加长，编码信息得以保护。</p>
+<pre class="mermaid">flowchart LR
+    A["染色体末端的 3′ 突出"] --> B["端粒酶 RNA 模板配对"]
+    B --> C["逆转录延伸 3′ 端"]
+    C --> D["移位"]
+    D -->|"重复多轮"| E["加长的 3′ 端"]
+    E --> F["聚合酶 α 合成互补链"]
+    F --> G["引物切除，保留 3′ 突出"]</pre>
+<p><em>图：端粒酶延长端粒及互补链补齐的流程。</em></p>
+<h3 id="例题">例题</h3>
+<p>某人类细胞的端粒长 $8000$ bp，每次分裂缩短 $80$ bp，缩短到 $4000$ bp 时细胞停止分裂。在没有端粒酶活性的情况下，它最多能分裂几次？</p>
+<p><strong>解：</strong> 可损耗长度为 $8000-4000=4000$ bp，因此分裂次数为</p>
+$$n=\frac{4000}{80}=50$$
+<p>这与体细胞有限的分裂能力（海弗利克极限）相符。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 若上述细胞激活端粒酶，每个细胞周期平均添加 $60$ bp，结果如何？若完全补偿损耗，至少需添加多少个重复单位？</p>
+<p><strong>分析：</strong> 净缩短量为 $80-60=20$ bp，故</p>
+$$n=\frac{4000}{20}=200$$
+<p>要完全补偿，每周期需添加 $80$ bp。每个重复单位为 $6$ bp，$80/6\approx13.3$，按整数计至少需要 $14$ 个。</p>
+<p><strong>迁移思考：</strong> 多数癌细胞会重新激活端粒酶，因此端粒酶抑制剂是一种潜在的抗癌策略。但它未必立即见效，因为细胞需经多次分裂，端粒才会缩短到临界长度；生殖细胞和干细胞也依赖端粒酶，可能受到影响。此外，部分癌细胞可通过基于重组的 ALT 途径维持端粒，从而绕过抑制剂。解答此类问题时，应同时考虑<strong>起效时间、正常细胞副作用和替代途径</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

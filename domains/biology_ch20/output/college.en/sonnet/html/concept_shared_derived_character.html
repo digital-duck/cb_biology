@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shared Derived Character | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="shared-derived-character">Shared Derived Character</h2>
+<p><strong>Definition.</strong> A shared derived character, or <em>synapomorphy</em>, is a trait that originated in the common ancestor of a particular group and was inherited by its descendants, setting that group apart within a larger clade. It contrasts with a <em>shared ancestral character</em> (<em>symplesiomorphy</em>), which arose earlier and so cannot identify the smaller group. The labels are relative. Hair is derived for mammals among vertebrates, but ancestral when you are sorting out relationships among primates. Descendants may later modify or lose the trait, as snakes lost the limbs of their tetrapod ancestors.</p>
+<p><strong>Worked example.</strong> Score five animals for four traits (1 = present, 0 = absent). The lamprey is the <em>outgroup</em>, a lineage outside the group being studied that helps show which state is ancestral.</p>
+<p>| Taxon | Jaws | Four limbs | Amniotic egg | Hair | |---|---|---|---|---| | Lamprey | 0 | 0 | 0 | 0 | | Tuna | 1 | 0 | 0 | 0 | | Frog | 1 | 1 | 0 | 0 | | Lizard | 1 | 1 | 1 | 0 | | Mouse | 1 | 1 | 1 | 1 |</p>
+<p>Because the lamprey lacks all four traits, state 0 is taken as ancestral and state 1 as derived. Traits shared by more taxa mark older, more inclusive branches. Jaws unite tuna, frog, lizard and mouse; four limbs unite the last three; the amniotic egg unites lizard and mouse. (Mice retain the amniotic membranes even though they do not lay shelled eggs.) Hair, found only in the mouse here, is an <em>autapomorphy</em> in this data set: it distinguishes the mouse but groups it with no other listed taxon.</p>
+<pre class="mermaid">flowchart LR
+    R(( )) --> L[Lamprey]
+    R -->|jaws| A(( ))
+    A --> T[Tuna]
+    A -->|four limbs| B(( ))
+    B --> F[Frog]
+    B -->|amniotic egg| C(( ))
+    C --> Z[Lizard]
+    C -->|hair| M[Mouse]</pre>
+<p><em>Cladogram with each derived character marked on the branch where it arose.</em></p>
+<p><strong>Problem-solving application.</strong> <em>Is a lizard more closely related to a frog or to a mouse? A student answers "frog" because both lack hair.</em></p>
+<li><strong>Check polarity.</strong> The outgroup also lacks hair, so hairlessness is ancestral.</li>
+<li><strong>Discard ancestral similarities.</strong> They cannot show that lizard and frog share a more recent ancestor.</li>
+<li><strong>Find derived traits.</strong> Lizard and mouse share the amniotic egg, which frogs lack.</li>
+<li><strong>Conclude.</strong> The lizard is more closely related to the mouse.</li>
+<p>When traits conflict, biologists usually compare many characters and may prefer the tree requiring the fewest evolutionary changes (<em>parsimony</em>). A resemblance that evolved independently, such as wings in birds and bats, is <em>analogous</em> and should not be counted as a synapomorphy of "winged animals."</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

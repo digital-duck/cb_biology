@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodborne Disease | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="foodborne-disease">Foodborne Disease</h2>
+<p><strong>食源性疾病</strong>（foodborne disease）是指摄入受致病因子污染的食物后引起的疾病。致病因子包括细菌（如沙门氏菌）、病毒（如诺如病毒）和寄生虫（如旋毛虫），也包括细菌毒素。按发病机制可分为三类：</p>
+<li><strong>感染型</strong>：摄入活病原体，病原体在体内增殖并造成损害，潜伏期通常较长（数小时至数天），常伴发热。</li>
+<li><strong>毒素型（中毒型）</strong>：摄入食物中已形成的毒素，起病快（常在数小时内），以呕吐为突出表现，多无发热。</li>
+<li><strong>毒素介导感染</strong>：摄入活菌，细菌在肠道内产生毒素，如产气荚膜梭菌。</li>
+<p>细菌在适宜温度（约 5–60 °C，即"危险温度带"）下可快速繁殖。理想条件下的指数增长为 $N = N_0 \times 2^{t/g}$，其中 $g$ 为代时。需要注意，加热能杀死多数细菌营养体，却未必能破坏耐热毒素或芽孢。</p>
+<h3 id="例题">例题</h3>
+<p>某熟食含金黄色葡萄球菌 $10^2$ CFU/g，在室温下放置 4 小时。设代时为 30 分钟，忽略迟缓期，求最终菌量。</p>
+<p><strong>解</strong>：繁殖代数 $n = 240/30 = 8$，故</p>
+$$N = 10^2 \times 2^8 = 2.56 \times 10^4 \ \text{CFU/g}$$
+<p>若放置 8 小时，则 $n = 16$，$N \approx 6.6 \times 10^6$ CFU/g。该菌量通常超过 $10^5$ CFU/g，已可能产生足以致病的肠毒素。时间只增加一倍，菌量却增至原来的 256 倍。</p>
+<h3 id="解题应用-暴发调查">解题应用：暴发调查</h3>
+<p><strong>情境</strong>：聚餐后 2–4 小时，多人剧烈呕吐，少有发热。食物中有米饭沙拉（室温放置过夜）和现烤鸡肉。</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>看潜伏期</strong>：仅 2–4 小时，提示毒素型。</li>
+<li><strong>看症状</strong>：以呕吐为主、无发热，支持金黄色葡萄球菌或蜡样芽孢杆菌（呕吐型）。</li>
+<li><strong>看食物</strong>：米饭长时间室温放置，是蜡样芽孢杆菌的典型风险：芽孢在烹煮中存活，随后萌发、繁殖并产生耐热毒素。</li>
+<li><strong>验证假设</strong>：比较进食者与未进食者的<strong>罹患率</strong>。假设吃沙拉的 40 人中 30 人发病（75%），未吃的 20 人中 1 人发病（5%），则相对危险度 $RR = 75\%/5\% = 15$，强烈提示沙拉是可疑食物。最终确认需对剩余食物和患者标本做病原学检测。</li>
+<p><strong>预防结论</strong>：重新加热不能可靠消除该毒素，关键是熟食尽快冷藏（5 °C 以下）或保持在 60 °C 以上。</p>
+<p><strong>自测</strong>：若潜伏期为 24 小时，且伴发热和腹泻，应优先考虑哪一类机制？（答：感染型，如沙门氏菌感染。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

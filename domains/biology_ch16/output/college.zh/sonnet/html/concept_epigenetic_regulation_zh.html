@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Epigenetic Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="epigenetic-regulation">Epigenetic Regulation</h2>
+<p><strong>表观遗传调控</strong>（epigenetic regulation）是指在<strong>不改变DNA碱基序列</strong>的情况下改变基因表达，且这种状态可随细胞分裂传递给子细胞。它主要控制转录机器能否接触到基因：</p>
+<li><strong>DNA甲基化</strong>：在胞嘧啶上添加甲基，多发生于CpG位点（C后紧接G）。启动子区的CpG岛高度甲基化时，基因通常被沉默。</li>
+<li><strong>组蛋白修饰</strong>：乙酰化会中和赖氨酸的正电荷，使染色质变松散，一般促进转录；组蛋白甲基化则可能激活或抑制转录，取决于修饰位点和程度。</li>
+<p>DNA复制后，新链起初没有甲基。维持性甲基转移酶DNMT1能识别这种“半甲基化”DNA，并按照旧链的模式给新链加上甲基，使沉默状态得以延续。</p>
+<h3 id="例题-读取甲基化模式">例题：读取甲基化模式</h3>
+<p>亚硫酸氢盐处理会使未甲基化的C变为U（PCR后读作T），而甲基化的C保持不变。某DNA单链处理前后的序列如下：</p>
+<li>原序列：5′-ACGTCGACCG-3′</li>
+<li>处理后读数：5′-ACGTTGATCG-3′</li>
+<p><strong>问：CpG位点的甲基化比例是多少？</strong></p>
+<li>找出CpG位点：第2、5、9位的C。第8位的C后面是C，不属于CpG。</li>
+<li>比较读数：第2、9位仍为C，说明已甲基化；第5位变为T，说明未甲基化。</li>
+<li>计算：$\frac{2}{3}\approx 67\%$。</li>
+<p>注意，这只代表一个DNA分子。实际研究需统计大量读数，才能反映细胞群体的甲基化水平。</p>
+<h3 id="解题应用-能否重新唤醒沉默的基因">解题应用：能否重新唤醒沉默的基因？</h3>
+<p><strong>情境</strong>：某癌细胞的一个抑癌基因序列完全正常，却不表达，其启动子高度甲基化。研究者用DNA甲基化抑制剂地西他滨处理细胞。</p>
+<p><strong>分析思路</strong>：问题不在序列，而在“开关状态”。抑制DNMT后，细胞每复制一次DNA，原有甲基就被稀释一次。假设起始时两条链均甲基化，抑制完全，且没有主动去甲基化，则 $n$ 次复制后，仍带甲基的DNA链比例为：</p>
+$$f=\left(\frac{1}{2}\right)^{n}$$
+<p>复制3次后，$f = 1/8 = 12.5\%$。</p>
+<p><strong>预测与验证</strong>：分裂中的细胞可能重新表达该基因，不分裂的细胞则难以通过这种稀释机制去甲基化。实验应设置未处理对照组，同时检测启动子甲基化水平和mRNA量。如果甲基化下降而基因仍未表达，应进一步考虑抑制性组蛋白修饰、缺少转录因子等原因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proteome | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="proteome">Proteome</h2>
+<p><strong>Definition.</strong> The <strong>proteome</strong> is the entire set of proteins that a given cell type (or tissue or organism) produces under a particular set of conditions. The genome is essentially the same in nearly every cell of your body and stays largely constant over your life. The proteome, by contrast, differs between cell types and changes with time, signals, stress, and disease. A liver cell and a neuron carry the same instructions but build different protein collections.</p>
+<p>Three processes make the proteome more complex than the gene list:</p>
+<li><strong>Regulated expression:</strong> which genes are transcribed and translated, and how strongly</li>
+<li><strong>Alternative splicing:</strong> one gene yielding several protein variants</li>
+<li><strong>Post-translational modification:</strong> changes such as phosphorylation or cleavage after synthesis</li>
+<p>Protein degradation also matters, because the amount of a protein present reflects both how fast it is made and how fast it is destroyed.</p>
+<pre class="mermaid">flowchart LR
+    A[Genome: same DNA] --> B[Gene regulation]
+    S[Signals and environment] --> B
+    B --> C[mRNA and alternative splicing]
+    C --> D[Translation]
+    D --> E[Protein modification and degradation]
+    S --> E
+    E --> F[Proteome: cell-specific and changing]</pre>
+<p><em>How one constant genome can give rise to different, changing proteomes.</em></p>
+<p><strong>Worked example.</strong> A gene has two optional exons, each of which can be independently included or skipped. Splicing can therefore produce $2 \times 2 = 4$ distinct mRNAs. If each resulting protein can be either phosphorylated or unphosphorylated at one site, there are up to $4 \times 2 = 8$ protein forms from a single gene. This is an upper limit: a particular cell may make only a few of them.</p>
+<p><strong>Problem-solving application.</strong> A researcher treats cells with a hormone. After 10 minutes, the mRNA level for enzyme X is unchanged, and so is the total amount of protein X, yet enzyme activity has risen fivefold. What happened?</p>
+<li><strong>Check transcription.</strong> Unchanged mRNA argues against increased gene expression.</li>
+<li><strong>Check protein quantity.</strong> Unchanged total protein argues against faster translation or slower degradation having a net effect.</li>
+<li><strong>Infer the remaining explanations.</strong> The existing enzyme molecules were probably activated, for example by phosphorylation, binding of a regulator, or relocation within the cell.</li>
+<li><strong>Design a test.</strong> Use mass spectrometry or a phosphorylation-specific antibody to compare treated and untreated cells. If phosphorylation increases, block the responsible kinase and see whether the activity increase disappears.</li>
+<p>The key lesson is that DNA or mRNA data alone cannot tell you what a cell's proteins are doing. To answer that, you must examine the proteome, including protein amounts, modified forms, and the conditions under which they were sampled.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membrane Protein Types | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="membrane-protein-types">Membrane Protein Types</h2>
+<p><strong>定义</strong></p>
+<p>膜蛋白是与生物膜结合的蛋白质。按照与磷脂双分子层的结合方式，主要分为两类：</p>
+<li><strong>整合蛋白（integral protein）</strong>：嵌入磷脂双分子层，其中横跨整个膜的称为跨膜蛋白。其埋在膜内的区域富含疏水氨基酸，与脂肪酸尾部相互作用；暴露于水环境的区域则富含亲水氨基酸。通常需用去垢剂破坏脂双层才能将其分离。</li>
+<li><strong>外周蛋白（peripheral protein）</strong>：附着在膜表面，不插入疏水核心，主要通过离子键、氢键等非共价作用与膜脂头部或整合蛋白结合。改变盐浓度或 pH 常可将其洗脱。</li>
+<p>功能上，膜蛋白可承担<strong>结构</strong>（连接细胞骨架、维持细胞形状）、<strong>酶</strong>（催化膜表面反应）、<strong>识别</strong>（如糖蛋白作为细胞身份标记）以及运输和信号接收等作用。注意："整合／外周"描述的是<strong>位置与结合方式</strong>，而非功能，两类蛋白都可能是酶。</p>
+<pre class="mermaid">flowchart TD
+    A["膜蛋白"] --> B["整合蛋白：嵌入脂双层"]
+    A --> C["外周蛋白：附着于膜表面"]
+    B --> D["分离方法：去垢剂"]
+    C --> E["分离方法：高盐或改变 pH"]</pre>
+<p><em>图：两类膜蛋白的结合方式与典型分离方法。</em></p>
+<p><strong>例题</strong></p>
+<p>研究者用高浓度 NaCl 溶液处理红细胞膜，离心后发现蛋白 X 进入上清液，蛋白 Y 仍留在膜沉淀中；再加入去垢剂后，Y 才被溶解。判断 X 和 Y 的类型。</p>
+<p><strong>分析</strong>：高盐会屏蔽电荷间的吸引力，但不破坏脂双层。X 能被高盐洗下，说明它靠静电作用附着于表面，是<strong>外周蛋白</strong>。Y 必须在脂双层被去垢剂瓦解后才释放，说明它与疏水核心结合，是<strong>整合蛋白</strong>。</p>
+<p><strong>解题应用</strong></p>
+<p>某蛋白的氨基酸序列中有 7 段各约 20 个连续疏水氨基酸。请推测其结构。</p>
+<p><strong>思路</strong>：</p>
+<li>一段约 20 个氨基酸的 α 螺旋长约 $20 \times 0.15\ \text{nm} = 3\ \text{nm}$，恰好能跨越膜的疏水核心。</li>
+<li>因此该蛋白很可能是<strong>跨膜 7 次的整合蛋白</strong>，G 蛋白偶联受体就具有这一典型结构。</li>
+<li>每跨膜一次，肽链就换到膜的另一侧。跨膜次数为奇数，所以 N 端和 C 端位于膜的<strong>两侧</strong>。</li>
+<p><strong>自测</strong>：若一种蛋白跨膜 4 次，且 N 端位于细胞质内，C 端在哪一侧？（答案：仍在细胞质侧，因为跨膜次数为偶数。）</p>
+<p><strong>易错提醒</strong>：疏水性分析只能提供预测，最终结论还需实验验证。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

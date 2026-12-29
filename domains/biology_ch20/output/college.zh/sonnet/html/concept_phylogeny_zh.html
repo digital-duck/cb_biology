@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phylogeny | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phylogeny">Phylogeny</h2>
+<p><strong>系统发育</strong>（phylogeny）是指一个生物或一类生物的演化历史及其亲缘关系，通常用<strong>系统发育树</strong>表示。树的末端是现存或已灭绝的类群，每个分支点（节点）代表它们的一个共同祖先。判断亲缘远近要看<strong>最近共同祖先</strong>：共同祖先越晚出现，关系越近。末端的左右排列顺序并不代表亲疏。</p>
+<p>建树的关键证据是<strong>共有衍征</strong>，即某一类群从共同祖先那里继承的新性状。一个包含某祖先及其全部后代的类群称为<strong>单系群</strong>（演化支）。</p>
+<h3 id="例题-用性状推断亲缘关系">例题：用性状推断亲缘关系</h3>
+<p>下表中 1 表示具有该性状，0 表示没有，七鳃鳗作为<strong>外类群</strong>（用来判断哪种状态是原始的）。</p>
+<p>| 物种 | 颌 | 四肢 | 羊膜卵 | 毛发 | |---|---|---|---|---| | 七鳃鳗 | 0 | 0 | 0 | 0 | | 鲨鱼 | 1 | 0 | 0 | 0 | | 青蛙 | 1 | 1 | 0 | 0 | | 蜥蜴 | 1 | 1 | 1 | 0 | | 小鼠 | 1 | 1 | 1 | 1 |</p>
+<p>性状呈嵌套分布：拥有颌的类群最大，其内依次是有四肢、有羊膜卵和有毛发的类群。因此树的结构为：</p>
+<p>（七鳃鳗，（鲨鱼，（青蛙，（蜥蜴，小鼠））））</p>
+<p>由此可知，蜥蜴与小鼠的关系比它与青蛙的关系更近，尽管蜥蜴和青蛙外形更相似。</p>
+<h3 id="解题应用-最简约法">解题应用：最简约法</h3>
+<p><strong>问题：</strong> O 为外类群，根据四个 DNA 位点判断 A、B、C 的关系。</p>
+<p>| 位点 | O | A | B | C | |---|---|---|---|---| | 1 | A | G | G | A | | 2 | C | T | T | C | | 3 | G | G | A | A | | 4 | T | C | C | T |</p>
+<p><strong>思路：</strong> 最简约法选择所需碱基改变次数最少的树。分别计算三种可能的分组：</p>
+<p>| 最近缘的一对 | 位点 1–4 的改变次数 | 总计 | |---|---|---| | A 与 B | 1, 1, 2, 1 | <strong>5</strong> | | B 与 C | 2, 2, 1, 2 | 7 | | A 与 C | 2, 2, 2, 2 | 8 |</p>
+<p><strong>结论：</strong> A 与 B 互为最近缘类群。位点 3 与这棵树冲突，可能源于<strong>同塑性</strong>（趋同演化或回复突变造成的相似）。可见，单个性状可能误导判断，应综合多项证据。系统发育树是一种科学假说，出现新数据时可以修订。</p>
+<p><strong>自测：</strong> 鸟和蝙蝠都有翅膀，能否据此把它们归为一个演化支？（提示：蝙蝠有毛发并分泌乳汁；两者的翅膀是各自独立演化出来的。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

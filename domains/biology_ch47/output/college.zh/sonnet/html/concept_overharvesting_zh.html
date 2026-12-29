@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Overharvesting | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="overharvesting">Overharvesting</h2>
+<p><strong>过度捕获</strong>（overharvesting）指人类从种群中移走个体的速度超过了种群通过繁殖和生长补充的速度，使种群持续下降，甚至崩溃。海洋鱼类和野味（bushmeat，为食用而猎捕的野生动物）是典型受害者。一个重要成因是<strong>公地悲剧</strong>：当资源无人专有、人人可取时，多捕一份的收益归自己，资源减少的代价却由所有人分担。于是每个人的"理性"选择加在一起，反而毁掉了共同的资源。1992年纽芬兰鳕鱼渔业的崩溃就是著名案例。</p>
+<p>判断捕获是否可持续，常用逻辑斯谛增长模型。种群每年的自然增量为</p>
+$$G(N)=rN\left(1-\frac{N}{K}\right)$$
+<p>其中 $N$ 为种群数量，$r$ 为内禀增长率，$K$ 为环境容纳量。当 $N=K/2$ 时增量最大，称为<strong>最大可持续产量</strong>（MSY），其值为 $rK/4$。</p>
+<h3 id="例题">例题</h3>
+<p>某湖泊鱼群的 $K=10{,}000$ 条，$r=0.4$/年。求 MSY。若种群已降至2000条，每年仍捕捞800条，会怎样？</p>
+<p><strong>解：</strong></p>
+$$\text{MSY}=\frac{0.4\times 10{,}000}{4}=1000\ \text{条/年}$$
+<p>当 $N=2000$ 时：</p>
+$$G=0.4\times2000\times(1-0.2)=640\ \text{条/年}$$
+<p>捕捞量800大于增量640，种群第一年约净减少160条。数量越少，增量也越低，缺口会不断扩大。可见，<strong>低于 MSY 的配额也可能造成过度捕获</strong>，关键要看当前种群数量。</p>
+<h3 id="解决问题-制定恢复方案">解决问题：制定恢复方案</h3>
+<p>假设上述湖泊由10户渔民共用，目标是让鱼群从2000条开始恢复。</p>
+<li><strong>确定上限</strong>：总捕捞量必须小于当前增量640条。</li>
+<li><strong>留出恢复空间</strong>：若总配额定为240条（每户24条），第一年约净增 $640-240=400$ 条。</li>
+<li><strong>应对公地悲剧</strong>：某户多捕20条，可独享这20条的收益，种群损失却由10户共担。因此配额需要配合渔获监测、违规处罚，并让渔民参与管理。</li>
+<li><strong>动态调整</strong>：定期调查种群数量，恢复后再逐步提高配额。</li>
+<p>模型忽略了年龄结构、环境波动和调查误差，所以实际管理中通常把配额定在 MSY 以下。同样的思路也适用于野味狩猎：繁殖慢的动物（如大型灵长类）$r$ 很小，即使少量猎捕也可能超过其补充能力。</p>
+<p><strong>练习</strong>：若 $N=5000$，每年固定捕捞1200条，种群将如何变化？（提示：比较 $G(5000)$ 与捕捞量。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

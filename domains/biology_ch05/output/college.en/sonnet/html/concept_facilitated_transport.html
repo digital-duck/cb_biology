@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilitated Transport | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="facilitated-transport">Facilitated Transport</h2>
+<p><strong>Facilitated transport</strong> (facilitated diffusion) is the passive movement of polar or charged substances across a membrane, down their concentration or electrochemical gradient, through a specific membrane protein. It uses no ATP. The protein simply provides a route around the hydrophobic core of the lipid bilayer.</p>
+<p>Two kinds of protein do this:</p>
+<li><strong>Channel proteins</strong> form water-filled pores. Examples include aquaporins (water) and $\mathrm{K^+}$ channels. Many are gated, and flow can be extremely fast.</li>
+<li><strong>Carrier proteins</strong> bind the solute and change shape to release it on the other side. The GLUT family of glucose transporters is a classic example. Carriers are generally much slower than channels.</li>
+<p>Because there are a limited number of carriers, and each needs time to cycle, transport <strong>saturates</strong>. As solute concentration rises, the rate levels off at a maximum, $V_{max}$. Simple diffusion, by contrast, keeps increasing in proportion to the concentration difference.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A cell takes up glucose through a carrier with $V_{max} = 100$ units/min and $K_t = 2$ mM (the concentration giving half-maximal rate). Assume intracellular glucose is near zero, so the rate follows</p>
+$$v = \frac{V_{max}[S]}{K_t + [S]}$$
+<p>At $[S] = 2$ mM: $v = \dfrac{100(2)}{2+2} = 50$ units/min.</p>
+<p>At $[S] = 18$ mM: $v = \dfrac{100(18)}{2+18} = 90$ units/min.</p>
+<p>A ninefold increase in glucose raises uptake only 1.8-fold, because most carriers are already occupied.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher measures uptake of an unknown polar molecule into cells:</p>
+<p>| Outside concentration (mM) | 1 | 5 | 20 | 40 | |---|---|---|---|---| | Uptake rate (units/min) | 20 | 50 | 80 | 89 |</p>
+<p>Adding a metabolic poison that blocks ATP production has no immediate effect. How does the molecule enter?</p>
+<p><strong>Reasoning:</strong></p>
+<li><strong>Check for saturation.</strong> Doubling the concentration from 20 to 40 mM raises the rate only from 80 to 89. A protein is likely involved, which argues against simple diffusion.</li>
+<li><strong>Check energy use.</strong> Blocking ATP production changes nothing, so uptake does not directly depend on ATP.</li>
+<li><strong>Conclude.</strong> The data support facilitated transport, probably by a carrier.</li>
+<p>One caution: secondary active transport also saturates and uses no ATP directly. It relies on ion gradients that may persist briefly after poisoning. To rule it out, test whether the molecule can accumulate <em>against</em> its gradient. Facilitated transport can only move it toward equilibrium.</p>
+<pre class="mermaid">flowchart LR
+    A[High solute concentration] --> B[Channel protein: open pore]
+    A --> C[Carrier protein: binds and changes shape]
+    B --> D[Low solute concentration]
+    C --> D</pre>
+<p><em>Both protein types move solutes down their gradient without using ATP.</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

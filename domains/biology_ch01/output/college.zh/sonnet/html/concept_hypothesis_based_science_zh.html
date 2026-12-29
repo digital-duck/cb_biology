@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hypothesis Based Science | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hypothesis-based-science">Hypothesis Based Science</h2>
+<p><strong>假说驱动的科学</strong>（hypothesis-based science）是一种从具体问题出发、先提出可检验的候选答案，再收集证据加以检验的研究方法。这个候选答案称为<strong>假说</strong>。它通常采用<strong>演绎推理</strong>，即从一般性前提推出具体预测：“如果假说成立，那么在某种条件下，应当观察到某种结果。”相比之下，发现型科学主要通过观察和归纳总结规律。</p>
+<p>一个好的假说必须<strong>可检验</strong>且<strong>可证伪</strong>，也就是说，必须存在某种可能的观察结果能够否定它。实验结果与预测一致，只能说明假说得到<strong>支持</strong>，不能说明它被永久证明，因为其他解释可能给出同样的预测。</p>
+<h3 id="例题-酵母为什么不产气了">例题：酵母为什么不产气了？</h3>
+<p><strong>观察：</strong> 用温水和糖活化酵母时会产生大量气泡，改用沸水后几乎没有气泡。</p>
+<p><strong>问题：</strong> 水温过高是否使酵母失去了发酵能力？</p>
+<p><strong>假说：</strong> 沸水处理会杀死酵母细胞，使其无法发酵产生 $\mathrm{CO_2}$。</p>
+<p><strong>预测：</strong> 如果假说成立，那么经沸水处理的酵母即使冷却到适宜温度并供给糖，产气量也应远低于未经处理的酵母。</p>
+<p><strong>实验设计：</strong></p>
+<li><strong>自变量：</strong> 酵母是否经过沸水处理</li>
+<li><strong>因变量：</strong> 30分钟内收集到的气体体积</li>
+<li><strong>控制变量：</strong> 酵母质量、糖浓度、液体体积、培养温度（如35 °C）</li>
+<li><strong>对照组：</strong> 未经沸水处理的酵母；每组至少重复3次</li>
+<p><strong>结果与结论：</strong> 假设对照组平均产气 $42\ \mathrm{mL}$，处理组平均产气 $1\ \mathrm{mL}$，结果就支持该假说。注意，让处理组冷却后再培养很关键，这样才能区分“高温造成持久损伤”与“培养时温度不适宜”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>题目：</strong> 一名学生发现窗边的植物比室内角落的长得高，于是断言“光照越强，植物长得越高”。这个结论可靠吗？应如何检验？</p>
+<p><strong>分析：</strong></p>
+<li><strong>找混杂因素：</strong> 两处的温度、湿度、浇水量可能都不同，因此不能把差异只归因于光照。</li>
+<li><strong>写出可检验的假说：</strong> 在实验设定的光照范围内，增强光照会增加幼苗株高。</li>
+<li><strong>控制变量：</strong> 选同一品种、大小相近的幼苗，随机分组，只改变光照强度，两周后比较平均株高。</li>
+<li><strong>预先明确何种结果不支持假说：</strong> 若强光组并不比弱光组高，假说就不受支持。</li>
+<p>实际上，弱光下的幼苗常会<strong>徒长</strong>，茎细长而颜色发黄，反而可能更高。如果出现这一结果，应修改假说，并考虑用干重等指标衡量“生长”。解题时可依次自问：预测是什么？只改变了哪个因素？拿什么作比较？什么结果会推翻假说？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

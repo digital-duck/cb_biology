@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Codominance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="codominance">Codominance</h2>
+<p><strong>共显性</strong>（codominance）是指杂合子中的两个等位基因<strong>同时且完全表达</strong>，两种表型特征都能被分别检测出来。它不同于<strong>完全显性</strong>（一个等位基因掩盖另一个），也不同于<strong>不完全显性</strong>（杂合子呈现中间表型，如红花与白花杂交得到粉花）。短角牛的沙毛（roan）是典型例子：杂合牛身上红毛与白毛混杂分布，每根毛仍是红色或白色，而不是粉色。</p>
+<p>书写共显性基因型时，通常用带上标的大写字母表示不同等位基因，避免用大小写暗示显隐关系。例如人类 MN 血型的两个等位基因记作 $L^M$ 和 $L^N$。</p>
+<h3 id="例题">例题</h3>
+<p>MN 血型由红细胞表面抗原决定。两位 MN 型（$L^M L^N$）的父母，子女可能是什么血型？</p>
+<p>每位亲本产生 $L^M$ 和 $L^N$ 两种配子，比例各为 $\tfrac12$：</p>
+<p>| | $L^M$ | $L^N$ | |---|---|---| | $L^M$ | $L^M L^M$ | $L^M L^N$ | | $L^N$ | $L^M L^N$ | $L^N L^N$ |</p>
+<p>子女中 M 型 : MN 型 : N 型 $= 1:2:1$。由于杂合子有独立可辨的表型，<strong>表型比例与基因型比例完全一致</strong>，这是解题时的重要线索。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>ABO 血型同时体现了多种显隐关系：$I^A$ 与 $I^B$ 互为共显性，二者对 $i$ 都是完全显性。</p>
+<p><strong>问题：</strong> 一位 A 型血女性（其父为 O 型）与一位 AB 型血男性结婚。他们生出 B 型血孩子的概率是多少？</p>
+<p><strong>第一步，推断基因型。</strong> 女性从 O 型父亲（$ii$）处必然得到一个 $i$，所以她是 $I^A i$。AB 型男性是 $I^A I^B$。</p>
+<p><strong>第二步，列出配子组合。</strong> $I^A i \times I^A I^B$ 产生四种等概率后代：$I^A I^A$、$I^A I^B$、$I^A i$、$I^B i$。</p>
+<p><strong>第三步，转换为表型。</strong> A 型占 $\tfrac12$，AB 型占 $\tfrac14$，B 型占 $\tfrac14$。因此生出 B 型血孩子的概率为 $\tfrac14$。</p>
+<p><strong>举一反三：</strong> 若母亲为 M 型，孩子为 MN 型，一位 M 型男性能否是生父？孩子的 $L^N$ 不可能来自母亲，只能来自生父，而 M 型男性（$L^M L^M$）没有 $L^N$，因此在不考虑罕见突变的情况下可以排除。注意，血型只能用于<strong>排除</strong>亲子关系，不能单独证明亲子关系。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

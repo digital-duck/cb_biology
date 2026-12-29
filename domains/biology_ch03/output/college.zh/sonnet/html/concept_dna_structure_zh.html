@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Structure | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-structure">Dna Structure</h2>
+<p><strong>定义</strong>：DNA（脱氧核糖核酸）是由两条多核苷酸链组成的双螺旋。每个核苷酸包含一个磷酸基团、一个脱氧核糖和一个含氮碱基。糖与磷酸交替连接成位于外侧的骨架，碱基朝向内侧，按互补原则以氢键配对：腺嘌呤（A）与胸腺嘧啶（T）形成 2 个氢键，鸟嘌呤（G）与胞嘧啶（C）形成 3 个。两条链<strong>反向平行</strong>：一条沿 $5' \to 3'$ 方向，另一条沿 $3' \to 5'$ 方向。常见的 B 型 DNA 中，每圈约 10.5 个碱基对，相邻碱基对间距约 0.34 nm。每个碱基对都由一个嘌呤（A、G）和一个嘧啶（T、C）组成，所以螺旋直径基本恒定，约 2 nm。</p>
+<pre class="mermaid">flowchart LR
+    subgraph S1["链一：从上到下为 5′→3′"]
+        A["腺嘌呤 A"] ---|糖-磷酸骨架| G["鸟嘌呤 G"]
+    end
+    subgraph S2["链二：从上到下为 3′→5′"]
+        T["胸腺嘧啶 T"] ---|糖-磷酸骨架| C["胞嘧啶 C"]
+    end
+    A -.2个氢键.- T
+    G -.3个氢键.- C</pre>
+<p><em>图示：两条反向平行的骨架位于两侧，互补碱基在中间以氢键配对（螺旋扭转未画出）。</em></p>
+<p><strong>例题</strong>：已知一条链为 $5'\text{-ATGCCGTA-}3'$，求互补链。</p>
+<li>逐一配对得 $3'\text{-TACGGCAT-}5'$。</li>
+<li>按惯例改写为 $5' \to 3'$ 方向：$5'\text{-TACGGCAT-}3'$。</li>
+<p>本例中改写前后字母顺序恰好读来相同，这是该序列的特殊巧合。一般情况下必须将序列倒转，例如 $5'\text{-AAGC-}3'$ 的互补链是 $5'\text{-GCTT-}3'$，而不是 $5'\text{-TTCG-}3'$。</p>
+<p><strong>解题应用</strong>：某双链 DNA 长 1000 bp，其中 A 占全部碱基的 22%。求各碱基数目、氢键总数和长度。</p>
+<li><strong>碱基组成</strong>：碱基总数为 2000。由配对规则知 $A=T=22\%$，故 $G=C=(100\%-44\%)/2=28\%$。即 A、T 各 440 个，G、C 各 560 个。</li>
+<li><strong>氢键总数</strong>：A–T 对有 440 个，G–C 对有 560 个，因此氢键数为 $440\times2+560\times3=2560$。</li>
+<li><strong>长度</strong>：$1000\times0.34\ \text{nm}=340\ \text{nm}$。</li>
+<li><strong>圈数</strong>：$1000/10.5\approx95$ 圈。</li>
+<p><strong>易错提醒</strong>：$A=T$、$G=C$（查加夫法则）适用于双链 DNA，不能直接套用于单链。另外，G–C 含量越高，DNA 的解链温度通常越高。原因不仅是多一个氢键，相邻碱基对之间的堆积作用也有重要贡献。</p>
+<p><strong>练习</strong>：某双链 DNA 中 G 占 30%，则 A 占多少？（答案：20%）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

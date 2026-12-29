@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biomass | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biomass">Biomass</h2>
+<p><strong>定义</strong></p>
+<p>生物量（biomass）是指在测定时刻，单位面积内某一营养级中所有生物体的总质量，包括活的生物体，也包括曾经活着的生物材料（如枯枝）。它通常以干重表示（因为含水量波动很大），常用单位为 $\mathrm{g/m^2}$ 或 $\mathrm{kg/m^2}$。</p>
+<p>生物量是某一瞬间的“存量”，而不是单位时间内新增有机物的“速率”（后者称为生产力，单位如 $\mathrm{g\,m^{-2}\,yr^{-1}}$）。</p>
+<p><strong>例题</strong></p>
+<p>研究者在一片草地上随机设置 5 个 $1\,\mathrm{m^2}$ 的样方，剪下全部地上植物，烘干至恒重，得到干重分别为 420、380、450、400、350 g。求生产者的地上生物量；若样地面积为 $2000\,\mathrm{m^2}$，估算其总量。</p>
+<p><strong>解：</strong> 先求单位面积的平均值：</p>
+$$B=\frac{420+380+450+400+350}{5\times 1\,\mathrm{m^2}}=400\,\mathrm{g/m^2}$$
+<p>再乘以总面积：</p>
+$$400\,\mathrm{g/m^2}\times 2000\,\mathrm{m^2}=8\times10^5\,\mathrm{g}=800\,\mathrm{kg}$$
+<p>注意，该结果不包括根系，因此低估了生产者的全部生物量。</p>
+<p><strong>解题应用</strong></p>
+<p>某海域中，浮游植物的生物量为 $4\,\mathrm{g/m^2}$，浮游动物为 $20\,\mathrm{g/m^2}$。消费者的生物量竟是生产者的 5 倍，这是否违背了能量守恒？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>区分存量与速率。</strong> 题给数据只是某一时刻的存量，不能反映能量流动的快慢。</li>
+<li><strong>引入更新速度。</strong> 假设浮游植物的净生产力为 $2\,\mathrm{g\,m^{-2}\,d^{-1}}$，则其平均周转时间为</li>
+$$\frac{4\,\mathrm{g/m^2}}{2\,\mathrm{g\,m^{-2}\,d^{-1}}}=2\,\mathrm{d}$$
+<li><strong>得出结论。</strong> 浮游植物繁殖快，又不断被摄食，少量存量就能持续供养更多的浮游动物。因此生物量金字塔可以倒置，而按单位时间能量绘制的能量金字塔不会倒置。</li>
+<p><strong>解题提示：</strong> 遇到生物量问题，先检查三点：是干重还是湿重？是否已换算为单位面积？题目问的是存量还是生产速率？比较不同生态系统时，这三项口径必须一致。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

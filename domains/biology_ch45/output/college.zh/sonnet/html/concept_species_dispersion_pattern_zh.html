@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Species Dispersion Pattern | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="species-dispersion-pattern">Species Dispersion Pattern</h2>
+<p><strong>种群分布格局</strong>（species dispersion pattern）是指种群中个体在其栖息地内的空间排列方式。它描述个体之间的相对位置，与种群密度不同：密度相同的两个种群，分布格局可能完全不同。基本类型有三种：</p>
+<li><strong>集群分布</strong>（clumped）：个体聚集成团。常见原因是资源呈斑块状、群居行为或后代就近扩散。这是自然界中最常见的类型。</li>
+<li><strong>均匀分布</strong>（uniform）：个体间距大致相等，常源于领域行为或对水分、养分的竞争。</li>
+<li><strong>随机分布</strong>（random）：每个个体的位置与其他个体无关，多见于环境条件均一且个体间相互作用很弱的情况。</li>
+<p>生态学中常用样方法取样，再计算<strong>方差均值比</strong>：</p>
+$$I=\frac{s^2}{\bar{x}},\qquad s^2=\frac{\sum (x_i-\bar{x})^2}{n-1}$$
+<p>其中 $x_i$ 是各样方的个体数，$n$ 是样方数。$I\approx 1$ 表示随机分布，$I>1$ 倾向集群分布，$I<1$ 倾向均匀分布。</p>
+<h3 id="例题">例题</h3>
+<p>在草地上调查 10 个样方，某植物的株数为：0, 0, 0, 8, 0, 0, 9, 0, 3, 0。</p>
+<li>均值：$\bar{x}=20/10=2$</li>
+<li>离差平方和：$7\times(0-2)^2+(8-2)^2+(9-2)^2+(3-2)^2=114$</li>
+<li>方差：$s^2=114/9\approx 12.67$</li>
+<li>比值：$I=12.67/2\approx 6.3$</li>
+<p>$I$ 远大于 1，说明该植物呈<strong>集群分布</strong>。可能的原因包括土壤湿度呈斑块状，或该植物通过匍匐茎进行无性繁殖。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某荒漠灌木在 10 个样方中的株数为 4, 5, 4, 4, 3, 5, 4, 4, 3, 4。请判断其分布格局，提出一种解释，并设计检验方法。</p>
+<p><strong>分析：</strong> $\bar{x}=4$，离差平方和为 4，故 $s^2=4/9\approx 0.44$，$I\approx 0.11$。该值远小于 1，属于<strong>均匀分布</strong>。</p>
+<p><strong>假设：</strong> 相邻植株的根系争夺水分，使距离过近的幼苗难以存活。</p>
+<p><strong>检验：</strong> 设置若干条件相似的地块，随机选一部分进行灌溉，长期记录幼苗在成株附近的存活率。若水分竞争是主因，灌溉组中靠近成株的幼苗存活率应明显高于对照组。</p>
+<p><strong>注意：</strong> 分布格局取决于观察尺度。灌木在几米范围内可能均匀分布，在整个山谷中却因集中于湿润地带而呈集群分布。因此，样方大小应与所研究的生态过程相匹配，结论中也应注明调查尺度。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

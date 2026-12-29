@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toll Like Receptor | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="toll-like-receptor">Toll Like Receptor</h2>
+<p>A <strong>toll-like receptor (TLR)</strong> is a protein that innate immune cells, such as macrophages and dendritic cells, use to detect molecular signatures of microbes. These signatures are shared by many microbes but distinguishable from the host's molecules in their structure or location. TLRs sit on the cell surface or in endosomes (internal compartments that receive engulfed material). When a TLR binds its target, it pairs with a second receptor and sends a signal that switches on defensive genes. The signal can travel by two routes, named for the relay proteins MyD88 and TRIF. The MyD88 route mainly triggers inflammatory cytokines, while the TRIF route can trigger antiviral type I interferons.</p>
+<p>| TLR (human) | Location | Recognizes | Typical source | |---|---|---|---| | TLR2 (with TLR1 or TLR6) | Surface | Lipoproteins | Many bacteria | | TLR3 | Endosome | Double-stranded RNA | Viruses | | TLR4 | Surface (also endosome) | Lipopolysaccharide (LPS) | Gram-negative bacteria | | TLR5 | Surface | Flagellin | Flagellated bacteria | | TLR7/8 | Endosome | Single-stranded RNA | Viruses | | TLR9 | Endosome | Unmethylated CpG DNA | Bacteria, DNA viruses |</p>
+<p>Location helps separate self from nonself. Host cells also contain RNA and DNA, but these normally do not accumulate in endosomes.</p>
+<pre class="mermaid">flowchart LR
+    A[LPS] --> B[TLR4 pair]
+    B --> C[MyD88 route from cell surface]
+    B --> D[TRIF route from endosome]
+    C --> E[Inflammatory cytokines]
+    D --> F[Type I interferons]</pre>
+<p><em>TLR4 signals through two routes, producing different responses (simplified).</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A macrophage engulfs a flagellated, Gram-negative bacterium. Which TLRs could detect it?</p>
+<p><strong>Solution:</strong> Match each microbial part to its receptor. LPS in the outer membrane engages TLR4, flagellin engages TLR5 (on cells that express it), and lipoproteins engage TLR2. After the bacterium is digested, exposed unmethylated CpG DNA can engage TLR9. Using several receptors makes detection harder to evade.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A patient has recurrent herpes simplex encephalitis (a viral brain infection) but handles most other infections normally. Testing shows that cells respond to LPS and flagellin but produce little interferon when exposed to synthetic double-stranded RNA. What is the likely defect?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Normal LPS and flagellin responses indicate that TLR4 and TLR5 can signal.</li>
+<li>Double-stranded RNA is the target of TLR3.</li>
+<li>TLR3 signals through TRIF, not MyD88, to induce interferon.</li>
+<li>TLR4 also uses TRIF, so check how much interferon LPS induces. If the amount is normal, the fault likely lies in TLR3 or a TLR3-specific step. If it is reduced, suspect TRIF or a later step that both receptors share.</li>
+<p><strong>Conclusion:</strong> A TLR3 pathway deficiency fits best. Inherited TLR3 defects are a known cause of susceptibility to this encephalitis.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

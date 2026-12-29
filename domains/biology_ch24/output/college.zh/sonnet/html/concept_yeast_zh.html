@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yeast | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="酵母-yeast">酵母（Yeast）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>酵母</strong>是以单细胞形态生长的真菌。它是一种生活形式，而非单一的分类群：子囊菌和担子菌中都有酵母。最常见的是酿酒酵母（<em>Saccharomyces cerevisiae</em>）。</p>
+<li><strong>出芽生殖</strong>：母细胞表面长出小芽，细胞核经有丝分裂后，一个子核进入芽体，芽体随后脱落。这是无性生殖，子细胞与母细胞的遗传物质基本相同。并非所有酵母都出芽，例如裂殖酵母以均等分裂繁殖。</li>
+<li><strong>二态性</strong>：某些种类可在单细胞酵母型与多细胞丝状型（菌丝或假菌丝）之间转换。例如白色念珠菌（<em>Candida albicans</em>）在 37 °C、含血清等条件下倾向于形成菌丝，这与其侵袭组织的能力有关。</li>
+<li><strong>代谢</strong>：酿酒酵母是兼性厌氧生物，可进行有氧呼吸或酒精发酵。发酵的总反应为：</li>
+$$\mathrm{C_6H_{12}O_6 \rightarrow 2\,C_2H_5OH + 2\,CO_2}$$
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某培养液初始有 $2.0\times10^5$ 个酵母细胞/mL，处于指数生长期，倍增时间为 90 分钟。6 小时后细胞密度是多少？</p>
+<p><strong>解</strong>：</p>
+<li>倍增次数：$n = 360/90 = 4$</li>
+<li>细胞密度：$N = N_0 \times 2^n = 2.0\times10^5 \times 16 = 3.2\times10^6$ 个/mL</li>
+<p>注意：该计算假设营养充足且几乎没有细胞死亡。营养耗尽或乙醇积累后，生长会进入稳定期，不能继续套用此式。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：面包师将 18 g 葡萄糖完全用于酒精发酵。在 25 °C、1 atm 下，理论上能产生多少升 $\mathrm{CO_2}$？（气体摩尔体积取 24.5 L/mol）</p>
+<p><strong>思路</strong>：质量 → 葡萄糖物质的量 → 按化学计量比求 $\mathrm{CO_2}$ → 换算体积。</p>
+$$n_{葡萄糖}=\frac{18}{180}=0.10\ \text{mol}$$
+$$n_{\mathrm{CO_2}}=2\times0.10=0.20\ \text{mol}$$
+$$V=0.20\times24.5=4.9\ \text{L}$$
+<p><strong>解释结果</strong>：实际进入面团的气体通常少于此值，因为部分葡萄糖用于细胞生长或有氧呼吸，部分气体会逸出。烘烤时，气体受热膨胀使面包蓬松，大部分乙醇则挥发。</p>
+<p><strong>迁移练习</strong>：研究者发现某念珠菌在 25 °C 时呈卵圆形单细胞，在 37 °C 加血清后长出细长丝状体。这是否说明它发生了基因突变？</p>
+<p><strong>分析</strong>：不一定。同一菌株随环境快速改变形态，更可能是基因表达调控引起的二态转换。可将丝状细胞移回原条件培养：若后代恢复酵母型，就支持“可逆的环境响应”这一解释。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

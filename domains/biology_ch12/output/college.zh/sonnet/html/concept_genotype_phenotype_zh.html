@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genotype Phenotype | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="基因型与表型">基因型与表型</h2>
+<p><strong>基因型</strong>（genotype）是生物体的遗传组成，通常指它在某个或某些基因上携带的等位基因组合，如 $PP$、$Pp$ 或 $pp$。<strong>表型</strong>（phenotype）是实际表现出来、可观察或可测量的性状，如花色、血型或酶活性。</p>
+<p>两者并非一一对应。在完全显性的情况下，显性纯合子 $PP$ 与杂合子 $Pp$ 表型相同。环境也会影响表型，例如绣球花的花色受土壤酸碱度影响。因此，表型是基因型与环境共同作用的结果。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆的紫花等位基因 $P$ 对白花等位基因 $p$ 为完全显性。两株杂合紫花豌豆（$Pp$）杂交，后代的基因型和表型比例各是多少？</p>
+<p><strong>第一步：写出配子。</strong> 每个亲本产生 $P$ 和 $p$ 两种配子，概率各为 $\tfrac12$。</p>
+<p><strong>第二步：列出棋盘格。</strong></p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p><strong>第三步：分别统计。</strong></p>
+<li>基因型比例：$PP:Pp:pp=1:2:1$</li>
+<li>表型比例：紫花 $:$ 白花 $=3:1$</li>
+<p><strong>追问：</strong> 随机选一株紫花后代，它是杂合子的概率是多少？已知它开紫花，即可排除 $pp$。剩下三种等可能的结果中有两种是 $Pp$，所以概率为 $\tfrac23$，而不是 $\tfrac12$。</p>
+<h3 id="解题应用-测交">解题应用：测交</h3>
+<p><strong>问题：</strong> 一株紫花豌豆的基因型可能是 $PP$ 或 $Pp$，如何判断？</p>
+<p><strong>思路：</strong> 让它与白花植株（$pp$）杂交。白花亲本只提供 $p$，所以后代的表型能直接反映待测植株给出了哪种配子。</p>
+<li>若待测植株为 $PP$：后代全部为 $Pp$，都开紫花。</li>
+<li>若待测植株为 $Pp$：每个后代开紫花或白花的概率各为 $\tfrac12$。</li>
+<p><strong>判断：</strong> 只要出现一株白花后代，就可确定待测植株为 $Pp$（不考虑突变等例外）。若后代全是紫花，则支持 $PP$，但不能绝对证明。例如，$Pp$ 亲本连续产生 $8$ 个紫花后代的概率为 $\left(\tfrac12\right)^8=\tfrac{1}{256}$。后代越多且全为紫花，结论越可靠。</p>
+<p><strong>解题要诀：</strong> 先确认显隐性关系，再从隐性表型（基因型可直接确定）入手推断亲代，最后用配子概率预测后代。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

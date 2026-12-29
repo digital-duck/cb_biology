@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecosystem Diversity | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecosystem-diversity-生态系统多样性">Ecosystem Diversity（生态系统多样性）</h2>
+<p><strong>定义</strong></p>
+<p>生态系统多样性是指地球上或某一地理区域内不同生态系统的数量与种类。生态系统由生物群落及其非生物环境（水、土壤、气候等）相互作用构成，例如森林、湿地、草原和珊瑚礁。它与遗传多样性、物种多样性一起，构成生物多样性的三个层次。</p>
+<p>评估时不能只数类型，还要看各类型所占面积是否均衡。常用香农多样性指数：</p>
+$$H' = -\sum_{i=1}^{S} p_i \ln p_i$$
+<p>其中 $S$ 为生态系统类型数，$p_i$ 为第 $i$ 类占总面积的比例。$H'$ 越大，多样性越高；当各类面积完全相等时，$H'$ 达到最大值 $\ln S$。</p>
+<p><strong>实例演算</strong></p>
+<p>两个面积均为 100 km² 的地区，各有 4 类生态系统（森林、湿地、草原、湖泊）：</p>
+<li>甲区：各占 25 km²</li>
+<li>乙区：森林 85 km²，其余三类各 5 km²</li>
+<p>甲区：$H' = -4(0.25\ln 0.25) = \ln 4 \approx 1.39$</p>
+<p>乙区：$H' = -(0.85\ln 0.85 + 3 \times 0.05\ln 0.05) \approx 0.14 + 0.45 = 0.59$</p>
+<p>两区的类型数相同，但甲区的生态系统多样性明显更高，因为乙区几乎被森林单一主导。</p>
+<pre class="mermaid">flowchart TD
+    A["生物多样性"] --> B["遗传多样性"]
+    A --> C["物种多样性"]
+    A --> D["生态系统多样性"]
+    D --> E["类型数量"]
+    D --> F["面积均匀度"]</pre>
+<p><em>图示：生态系统多样性在生物多样性中的位置及其两个衡量维度。</em></p>
+<p><strong>解决问题的应用</strong></p>
+<p>某县计划开发 20 km² 土地，该县现有森林 60 km²、农田 30 km²、湿地 10 km²。方案一填掉全部湿地，再占用 10 km² 森林；方案二只占用 20 km² 森林。开发后的土地记为“建设用地”。哪个方案更有利于保护生态系统多样性？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>列出开发后的比例。</strong> 方案一：森林 0.5、农田 0.3、建设用地 0.2。方案二：森林 0.4、农田 0.3、湿地 0.1、建设用地 0.2。</li>
+<li><strong>只统计自然或半自然生态系统。</strong> 建设用地增加会虚高指数，因此将其剔除，再按剩余的 80 km² 重新计算比例。</li>
+<li><strong>计算。</strong> 方案一（0.625、0.375）：$H' \approx 0.66$。方案二（0.5、0.375、0.125）：$H' \approx 0.97$。</li>
+<li><strong>得出结论。</strong> 方案二更优：它保留了湿地这一稀有类型及其蓄洪、净水功能。</li>
+<p><strong>要点：</strong> 指数只是决策工具。实际判断还应考虑稀有性、连通性和生态功能；同时要先明确研究范围与分类标准，否则不同地区的数值无法直接比较。</p>
+<p><strong>自测：</strong> 若方案二改为占用 20 km² 农田，$H'$ 会如何变化？（提示：剩余比例为 0.75、0.125、0.125。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

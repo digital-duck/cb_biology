@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vision | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="vision">Vision</h2>
+<p><strong>视觉</strong>（vision）是机体检测环境中的光，并由神经系统将其解释为图像的过程。它包括三个环节：</p>
+<li><strong>成像</strong>：角膜和晶状体折射光线，在视网膜上形成倒立的实像。角膜提供大部分屈光力，晶状体负责调节焦距。</li>
+<li><strong>光转导</strong>：视杆细胞负责弱光视觉，视锥细胞负责明亮环境下的视觉和色觉。光使视色素中的11-顺式视黄醛变为全反式，引发级联反应：cGMP减少，钠通道关闭，细胞<strong>超极化</strong>，谷氨酸释放减少。</li>
+<li><strong>神经处理</strong>：信号经双极细胞传至神经节细胞，再沿视神经、外侧膝状体到达枕叶视皮层。</li>
+<p>注意：感光细胞在黑暗中反而更“活跃”，光照会减少它释放的神经递质。</p>
+<h3 id="例题-看近处时眼睛如何调节">例题：看近处时眼睛如何调节？</h3>
+<p>将眼睛简化为一个薄透镜，等效像距固定为 $d_i = 0.017\ \text{m}$。屈光力（单位为屈光度D）满足：</p>
+$$P=\frac{1}{f}=\frac{1}{d_o}+\frac{1}{d_i}$$
+<p><strong>看远处</strong>（$d_o \to \infty$）：</p>
+$$P_{远}=0+\frac{1}{0.017}\approx 58.8\ \text{D}$$
+<p><strong>看25 cm处的书</strong>：</p>
+$$P_{近}=\frac{1}{0.25}+\frac{1}{0.017}\approx 62.8\ \text{D}$$
+<p>因此眼睛需增加约 $4.0\ \text{D}$。实现方式是睫状肌<strong>收缩</strong>，悬韧带松弛，晶状体变凸。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 某近视者不加调节时，最远只能看清0.50 m处的物体。应配什么镜片？（忽略镜片与眼的距离）</p>
+<p><strong>思路：</strong> 镜片要把无穷远的物体成虚像于眼前0.50 m处，即 $d_i=-0.50\ \text{m}$：</p>
+$$P=\frac{1}{\infty}+\frac{1}{-0.50}=-2.0\ \text{D}$$
+<p>应配 $-2.0\ \text{D}$ 的凹透镜。</p>
+<p><strong>问题二：</strong> 某患者双眼颞侧（外侧）视野缺失，病变可能在哪里？</p>
+<p><strong>思路：</strong></p>
+<li>颞侧视野的光落在<strong>鼻侧视网膜</strong>上。</li>
+<li>来自鼻侧视网膜的神经纤维在<strong>视交叉</strong>处交叉到对侧。</li>
+<li>因此病变很可能在视交叉中部，常见原因是垂体肿瘤向上压迫。</li>
+<p><strong>解题要诀：</strong> 成像问题先确定物距和像距的正负号；视野缺损问题则按“视野→视网膜位置→纤维是否交叉”的顺序逐步追踪。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxis | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="taxis">Taxis</h2>
+<p><strong>定义</strong></p>
+<p>趋性（taxis）是指能运动的生物（如原生生物）根据外界刺激的<strong>方向</strong>，朝向或背离刺激源做定向运动。朝向刺激源称为<strong>正趋性</strong>，背离则称为<strong>负趋性</strong>。</p>
+<p>趋性按刺激类型命名：</p>
+<li><strong>趋光性</strong>（phototaxis）：刺激为光</li>
+<li><strong>趋化性</strong>（chemotaxis）：刺激为化学物质</li>
+<li><strong>趋地性</strong>（geotaxis）：刺激为重力</li>
+<li><strong>趋氧性</strong>（aerotaxis）：刺激为氧气</li>
+<p>判断时抓住两点：生物体是否<strong>整体移动</strong>，移动方向是否<strong>与刺激方向有关</strong>。植物茎向光弯曲是生长反应，属于向性（tropism），不是趋性。如果刺激只改变运动快慢或转向频率，而运动方向与刺激来向无关，经典分类称之为动性（kinesis）。</p>
+<p><strong>例题</strong></p>
+<p>眼虫（<em>Euglena</em>）是一种有鞭毛、能进行光合作用的原生生物。将眼虫培养液放入培养皿，用黑纸遮住一半，另一半给予适度光照。10 分钟后取样计数：光照区每滴有 90 个，遮光区每滴有 10 个（两区取样体积相同）。这说明什么？</p>
+<p><strong>解析：</strong> 可用趋性指数描述偏好程度：</p>
+$$I=\frac{N_{\text{光}}-N_{\text{暗}}}{N_{\text{光}}+N_{\text{暗}}}=\frac{90-10}{90+10}=0.8$$
+<p>$I$ 的范围是 $-1$ 到 $+1$。正值表示偏向光照区，负值表示偏向遮光区，接近 0 表示无明显偏好。这里 $I=0.8$，说明眼虫表现出较强的正趋光性。眼虫靠鞭毛运动，借助鞭毛基部的光感受器和起遮光作用的眼点辨别光的方向。趋光使它更容易获得光合作用所需的光能。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 某同学发现，把光强调得很高后，$I$ 变为 $-0.6$。他认为“眼虫失去了感光能力”。这个结论对吗？应如何检验？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>读数据：</strong> 若失去感光能力，两区个体数应大致相等，$I\approx 0$。$I=-0.6$ 表明眼虫仍在对光作出反应，只是方向反了，即出现负趋光性。</li>
+<li><strong>解释意义：</strong> 强光可能损伤光合色素和细胞结构，避开强光有利于生存。</li>
+<li><strong>排除干扰：</strong> 强光灯会发热，眼虫也可能是在躲避高温。可在灯与培养皿之间放置隔热水槽，并监测两区温度。</li>
+<li><strong>设计对照：</strong> 设置多个光强梯度和一个两区均黑暗的对照组，每组重复至少三次，观察 $I$ 在什么光强下由正变负。</li>
+<p><strong>解题要诀：</strong> 遇到趋性题目，依次确认“刺激是什么、朝向还是背离、有何适应意义、是否控制了其他变量”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

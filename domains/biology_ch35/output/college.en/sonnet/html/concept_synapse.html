@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synapse | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="synapse">Synapse</h2>
+<p>A <strong>synapse</strong> is a specialized junction where a neuron passes a signal to another cell, usually a second neuron. The sending cell is <strong>presynaptic</strong> and the receiving cell is <strong>postsynaptic</strong>.</p>
+<p>In a <strong>chemical synapse</strong>, a narrow synaptic cleft (about 20–40 nm) separates the cells. An action potential reaching the axon terminal opens voltage-gated $\text{Ca}^{2+}$ channels. The entering $\text{Ca}^{2+}$ triggers vesicles to release neurotransmitter, which diffuses across the cleft and binds postsynaptic receptors. The result may be <strong>excitatory</strong> (moving the membrane toward firing threshold) or <strong>inhibitory</strong> (opposing firing). The signal ends when transmitter is broken down, taken back up, or diffuses away.</p>
+<p>In an <strong>electrical synapse</strong>, <strong>gap junctions</strong> connect the two cytoplasms, so ions flow directly between cells. Transmission is extremely fast and often bidirectional, which helps synchronize groups of neurons, but it offers less opportunity to amplify or invert a signal.</p>
+<pre class="mermaid">flowchart LR
+    A[Action potential arrives] --> B[Calcium enters terminal]
+    B --> C[Vesicles release transmitter]
+    C --> D[Transmitter crosses cleft]
+    D --> E[Receptors bind transmitter]
+    E --> F[Postsynaptic potential]
+    D --> G[Signal cleared]</pre>
+<p><em>Sequence of events at a chemical synapse.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A neuron rests at $-70$ mV and has a threshold of $-55$ mV. Each active excitatory synapse adds $+4$ mV at the trigger zone, and each inhibitory synapse adds $-3$ mV. Six excitatory and two inhibitory synapses act simultaneously. Does the neuron fire? Assume the effects add linearly, a useful simplification.</p>
+<li>Net change: $6(+4) + 2(-3) = +18$ mV.</li>
+<li>New potential: $-70 + 18 = -52$ mV.</li>
+<li>Compare with threshold: $-52$ mV is above $-55$ mV, so the neuron <strong>fires</strong>.</li>
+<p>This combining of inputs from different locations is <strong>spatial summation</strong>. Repeated inputs from one synapse in quick succession can also add, called <strong>temporal summation</strong>.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A drug blocks acetylcholinesterase, the enzyme that breaks down acetylcholine at the neuromuscular junction (a synapse between a neuron and a muscle fiber). Predict the effect.</p>
+<p>Reason through the steps in order. Release is unchanged, but clearance is impaired, so acetylcholine stays in the cleft longer and repeatedly activates receptors. Muscle stimulation is therefore prolonged. This can help in myasthenia gravis, where antibodies reduce the number of functional receptors. Excessive blockade, as in nerve agent poisoning, causes spasms and then paralysis, including of the breathing muscles.</p>
+<p><strong>Try it:</strong> How would blocking presynaptic $\text{Ca}^{2+}$ channels affect a chemical synapse? Would it directly stop an electrical synapse? Trace each pathway to find where $\text{Ca}^{2+}$ entry is required.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

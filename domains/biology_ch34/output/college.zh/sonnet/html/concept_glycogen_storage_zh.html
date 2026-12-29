@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glycogen Storage | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="糖原储存">糖原储存</h2>
+<p><strong>糖原储存</strong>（糖原合成）是指血糖和能量充足时，细胞把多余的葡萄糖连接成高度分支的多聚体（糖原），主要储存在肝脏和骨骼肌中。直链部分以 α-1,4 糖苷键相连，分支点为 α-1,6 糖苷键。分支越多，链末端越多，可供酶同时添加或切下葡萄糖的位点也越多。</p>
+<p>合成路径如下：</p>
+$$\text{葡萄糖}\xrightarrow{\text{ATP}}\text{葡萄糖-6-磷酸}\rightarrow\text{葡萄糖-1-磷酸}\xrightarrow{\text{UTP}}\text{UDP-葡萄糖}\rightarrow\text{糖原}$$
+<p>最后一步由<strong>糖原合酶</strong>催化，分支则由分支酶形成。胰岛素促进合成；血糖下降时，胰高血糖素促使肝糖原分解。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 肝脏将 $81\ \text{g}$ 葡萄糖残基存入糖原，需消耗多少 ATP？</p>
+<p><strong>解：</strong> 糖原中每个葡萄糖残基脱去了一分子水，摩尔质量约为 $162\ \text{g/mol}$（而非 $180\ \text{g/mol}$）：</p>
+$$n=\frac{81\ \text{g}}{162\ \text{g/mol}}=0.50\ \text{mol}$$
+<p>每存入一个葡萄糖，需 1 个 ATP 用于磷酸化，1 个 UTP 用于活化（再生 UTP 又需 1 个 ATP）。因此共需 $0.50\times 2=1.0\ \text{mol}$ ATP。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 肌肉先把血糖存为糖原，运动时再经无氧糖酵解利用。与直接分解葡萄糖相比，净获得的 ATP 有何不同？（忽略分支点。）</p>
+<p><strong>分析：</strong></p>
+<li>储存阶段：每个葡萄糖消耗 2 个 ATP。</li>
+<li>动员阶段：<strong>糖原磷酸化酶</strong>用无机磷酸切下葡萄糖-1-磷酸，不消耗 ATP。因此后续糖酵解每个残基净得 3 个 ATP。</li>
+<li>全程净得：$3-2=1$ 个 ATP；直接分解葡萄糖则净得 2 个。</li>
+<p><strong>结论：</strong> 储存的代价是总共少得 1 个 ATP。好处是能量可以提前备好，运动时每个残基能产出 3 个 ATP，比临时利用葡萄糖更高效。</p>
+<p><strong>进一步思考：</strong> 为什么肌糖原不能直接升高血糖？肌细胞缺少<strong>葡萄糖-6-磷酸酶</strong>，无法去掉磷酸基团，带电荷的葡萄糖-6-磷酸难以离开细胞。肝细胞具有这种酶，能向血液释放葡萄糖。所以判断糖原的功能时，要先看它在哪个器官：肝糖原主要维持全身血糖，肌糖原主要供肌肉自身使用。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

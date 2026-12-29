@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osmolarity | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="osmolarity">Osmolarity</h2>
+<p><strong>渗透浓度（osmolarity）</strong>是指每升溶液中所含溶质粒子的总物质的量，单位为 Osm/L（渗透摩尔每升），生理学中常用 mOsm/L。关键在于它计算的是<strong>粒子数</strong>，而不是"加入了多少种物质"或"多少摩尔化合物"。</p>
+<p>计算公式为：</p>
+$$\text{渗透浓度} = \sum_k i_k c_k$$
+<p>其中 $c_k$ 是第 $k$ 种溶质的摩尔浓度，$i_k$ 是每个化学式单位在溶液中解离出的粒子数。葡萄糖不解离，$i=1$；NaCl 解离为 Na⁺ 和 Cl⁻，理想情况下 $i=2$；CaCl₂ 则 $i=3$。实际溶液中离子间存在相互作用，有效值略低于理想值（如 NaCl 约为 1.86），入门计算通常取整数。</p>
+<h3 id="例题">例题</h3>
+<p>某溶液含 0.15 mol/L NaCl 和 0.05 mol/L 葡萄糖，求其渗透浓度。</p>
+<li>NaCl：$2 \times 0.15 = 0.30$ Osm/L</li>
+<li>葡萄糖：$1 \times 0.05 = 0.05$ Osm/L</li>
+<li>总计：$0.35$ Osm/L，即 <strong>350 mOsm/L</strong></li>
+<p>注意：虽然总摩尔浓度只有 0.20 mol/L，渗透浓度却是 0.35 Osm/L。</p>
+<h3 id="解题应用-细胞会膨胀还是皱缩">解题应用：细胞会膨胀还是皱缩？</h3>
+<p>人体细胞内液的渗透浓度约为 300 mOsm/L。水会穿过细胞膜，从渗透浓度低的一侧向高的一侧净移动。</p>
+<p><strong>问题：</strong>把红细胞分别放入下列溶液，会发生什么？(a) 0.45% NaCl；(b) 300 mmol/L 尿素。</p>
+<p><strong>(a)</strong> 0.45% 表示每 100 mL 含 0.45 g，即 4.5 g/L。NaCl 摩尔质量为 58.44 g/mol：</p>
+$$c = \frac{4.5}{58.44} \approx 0.077\ \text{mol/L},\quad \text{渗透浓度} \approx 154\ \text{mOsm/L}$$
+<p>它低于细胞内液，且 Na⁺、Cl⁻ 基本不能自由进入细胞，因此水进入细胞，细胞<strong>膨胀</strong>。</p>
+<p><strong>(b)</strong> 尿素溶液的渗透浓度为 300 mOsm/L，与细胞内液<strong>等渗</strong>。但尿素能穿过红细胞膜，进入细胞后使胞内粒子增多，水随之流入，细胞最终膨胀破裂（溶血）。</p>
+<p>这说明要区分两个概念：<strong>渗透浓度</strong>计算所有溶质粒子；<strong>张力（tonicity）</strong>只取决于不能穿膜的溶质，它才决定细胞体积的最终变化。因此，该尿素溶液虽然等渗，却是<strong>低张</strong>的。</p>
+<p><strong>解题步骤小结：</strong>先换算为 mol/L，再乘以粒子数并求和；判断细胞变化时，还要追问哪些溶质能够穿膜。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Punnett Square | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="punnett-square">Punnett Square</h2>
+<p><strong>Punnett square</strong>（庞尼特方格，又称棋盘格法）是一种用网格预测遗传杂交结果的工具。将一个亲本可能产生的配子写在顶端，另一个亲本的配子写在左侧，每个格子内组合出一种后代基因型。当各类配子形成的机会相等、受精随机时，每个格子代表一个等可能的结果。它的本质是概率的乘法法则与加法法则：某种配子组合的概率等于两个配子概率之积；同一基因型若出现在多个格子中，则将概率相加。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆紫花等位基因 $A$ 对白花等位基因 $a$ 为完全显性。两株杂合体 $Aa \times Aa$ 杂交，后代情况如何？</p>
+<p>每个亲本产生 $A$ 和 $a$ 两种配子，概率各为 $\tfrac{1}{2}$：</p>
+<p>| | $A$ | $a$ | |---|---|---| | $A$ | $AA$ | $Aa$ | | $a$ | $Aa$ | $aa$ |</p>
+<li><strong>基因型比例</strong>：$AA : Aa : aa = 1 : 2 : 1$</li>
+<li><strong>表型比例</strong>：紫花 : 白花 $= 3 : 1$</li>
+<p>注意，这些比例是概率预期，而非保证。即使只得到4株后代，也不一定恰好是3紫1白。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>1. 反推亲本基因型（测交）</strong></p>
+<p>一株紫花豌豆的基因型可能是 $AA$ 或 $Aa$。让它与 $aa$ 杂交：若亲本为 $AA$，后代全部为紫花；若为 $Aa$，每个后代开白花的概率为 $\tfrac{1}{2}$。因此，只要出现一株白花，就可判定亲本为 $Aa$（不考虑突变）。反之，后代全为紫花只能支持 $AA$，不能绝对证明。例如，$Aa$ 亲本连续产生10株紫花后代的概率为 $(\tfrac{1}{2})^{10} = \tfrac{1}{1024}$。</p>
+<p><strong>2. 处理两对基因</strong></p>
+<p>求 $AaBb \times Aabb$ 产生“显性A、显性B”表型后代的概率。假设两对基因独立分配且均为完全显性，无需画出大方格，可拆成两个单基因杂交：</p>
+<li>$Aa \times Aa$：显性表型概率为 $\tfrac{3}{4}$</li>
+<li>$Bb \times bb$：显性表型概率为 $\tfrac{1}{2}$</li>
+<p>所以所求概率为 $\tfrac{3}{4} \times \tfrac{1}{2} = \tfrac{3}{8}$。</p>
+<p><strong>解题步骤</strong>：先确定显隐性关系和亲本基因型，再写出配子、填格并统计。若基因连锁，各类配子的概率通常不相等，不能直接套用等概率方格。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Structure | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-structure">Genetic Structure</h2>
+<p>The <strong>genetic structure</strong> of a population is the distribution of its genetic variation, described here by the proportion of individuals with each genotype. For a gene with two alleles, $A$ and $a$, let $p$ be the frequency of $A$ and $q$ the frequency of $a$, where $p + q = 1$.</p>
+<p>If mating is random, forming a zygote is like drawing two alleles independently from the population's gene pool. The expected genotype frequencies are therefore</p>
+$$(p+q)^2 = p^2 + 2pq + q^2 = 1$$
+<p>Here $p^2$ is the frequency of $AA$, $2pq$ of $Aa$, and $q^2$ of $aa$. The term $2pq$ has a factor of 2 because a heterozygote can form in two ways, depending on which parent contributes $A$.</p>
+<p>These are <strong>Hardy-Weinberg</strong> proportions. They assume random mating, a very large population, and no selection, mutation, or migration affecting the gene. A real population's genetic structure may differ, which makes the equation a useful baseline.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A recessive disorder affects 1 in 2,500 newborns. Assuming Hardy-Weinberg proportions, what fraction of people are carriers?</p>
+<li>Affected individuals are $aa$, so $q^2 = 1/2500 = 0.0004$.</li>
+<li>Take the square root: $q = 0.02$.</li>
+<li>Find the other allele frequency: $p = 1 - q = 0.98$.</li>
+<li>Calculate carriers: $2pq = 2(0.98)(0.02) \approx 0.039$.</li>
+<p>About 3.9%, or 1 in 26 people, are carriers, far more than the 0.04% who are affected.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A sample of 500 plants contains 320 $AA$, 100 $Aa$, and 80 $aa$. Is it in Hardy-Weinberg proportions?</p>
+<p>Count alleles directly, without assuming equilibrium:</p>
+$$p = \frac{2(320) + 100}{2(500)} = 0.74, \qquad q = 0.26$$
+<p>| Genotype | Observed | Expected | |---|---|---| | $AA$ | 320 | $500p^2 = 273.8$ | | $Aa$ | 100 | $500(2pq) = 192.4$ | | $aa$ | 80 | $500q^2 = 33.8$ |</p>
+<p>A chi-square test measures the mismatch:</p>
+$$\chi^2 = \sum \frac{(O-E)^2}{E} \approx 115$$
+<p>This far exceeds 3.84, the critical value at the 0.05 level with 1 degree of freedom, so the population is not in Hardy-Weinberg proportions.</p>
+<p>The pattern suggests why: there are too few heterozygotes and too many homozygotes. Self-fertilization or other inbreeding could cause this, as could pooling separate subpopulations with different allele frequencies. The test alone cannot identify the cause, so your next step would be to investigate how these plants mate and where they were sampled.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

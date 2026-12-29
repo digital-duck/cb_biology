@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Diversity | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-diversity">Chemical Diversity</h2>
+<p><strong>化学多样性（chemical diversity）</strong>是指不同物种产生的代谢化合物在种类和结构上的丰富程度。其中许多是<strong>次生代谢物</strong>（如生物碱、萜类、多酚、抗生素），它们通常不直接参与生长，却帮助生物防御天敌、抑制竞争者或传递信号。这些化合物的合成依赖特定的酶，而酶由基因编码，因此化学多样性可以作为遗传多样性的一个<strong>可测量的间接指标</strong>。它对医学也很重要：青霉素来自青霉菌，紫杉醇最初分离自太平洋红豆杉。</p>
+<p>需要注意，“间接”意味着两者并不完全对应：环境胁迫、发育阶段和组织部位都会改变基因表达，进而改变检测到的化合物。</p>
+<pre class="mermaid">flowchart LR
+    A["遗传多样性"] --> B["酶的多样性"]
+    B --> C["代谢途径多样性"]
+    C --> D["化学多样性"]
+    E["环境与发育阶段"] --> D
+    D --> F["药物先导化合物"]</pre>
+<p><em>图示：基因通过酶和代谢途径影响化学多样性，环境与发育阶段也会调节它，其产物可为药物研发提供线索。</em></p>
+<h3 id="实例分析">实例分析</h3>
+<p>研究者在相同条件下培养三种海绵共生细菌，用液相色谱–质谱（LC-MS）检测代谢物：</p>
+<p>| 菌株 | 检出的化合物（以字母代表） | |---|---| | 甲 | a, b, c, d, e | | 乙 | a, b, c, d, f | | 丙 | a, g, h, i |</p>
+<p>可用 Jaccard 相似度比较两个菌株，即共有化合物数除以两者化合物总种数：</p>
+$$J=\frac{|X\cap Y|}{|X\cup Y|}$$
+<p>甲与乙：$J=4/6\approx0.67$；甲与丙：$J=1/8=0.125$；乙与丙：$J=1/8=0.125$。</p>
+<p>结论：甲、乙的化学组成相近，丙则明显不同。丙可能拥有独特的合成基因，但仅凭代谢物数据还不能断定，需用基因组测序验证。</p>
+<h3 id="解决问题-应优先保留哪些菌株">解决问题：应优先保留哪些菌株？</h3>
+<p>假设经费只够对两个菌株做抗菌药物筛选，目标是覆盖尽可能多的化合物。</p>
+<li><strong>甲 + 乙</strong>：$\{a,b,c,d,e,f\}$，共 6 种。</li>
+<li><strong>甲 + 丙</strong>：$\{a,b,c,d,e,g,h,i\}$，共 8 种。</li>
+<li><strong>乙 + 丙</strong>：$\{a,b,c,d,f,g,h,i\}$，共 8 种。</li>
+<p>因此应选丙，再从甲、乙中选一个。这说明筛选时不能只看单个菌株的化合物数量，还要看它能带来多少<strong>新</strong>化合物。</p>
+<p><strong>练习：</strong>若化合物 e 表现出强抗菌活性，你的选择会怎样改变？（提示：应选甲 + 丙，既保留已知活性，又覆盖 8 种化合物。）还应注意，种类多不等于药效强，候选物仍需经过活性与毒性测试。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

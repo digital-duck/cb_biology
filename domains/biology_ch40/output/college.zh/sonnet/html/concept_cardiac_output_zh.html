@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardiac Output | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cardiac-output">Cardiac Output</h2>
+<p><strong>心输出量</strong>（cardiac output，$CO$）是指<strong>一侧心室</strong>每分钟泵出的血液体积。它等于<strong>心率</strong>（$HR$，每分钟心跳次数）乘以<strong>每搏输出量</strong>（$SV$，每次心跳泵出的血量）：</p>
+$$CO = HR \times SV$$
+<p>每搏输出量又等于心室舒张末期容积（$EDV$，收缩前的血量）减去收缩末期容积（$ESV$，收缩后剩余的血量）：$SV = EDV - ESV$。射血分数 $EF = SV/EDV$ 表示心室每次排出血液的比例。</p>
+<p>影响每搏输出量的主要因素有三个：</p>
+<li><strong>前负荷</strong>：心室充盈时心肌被拉伸的程度。在生理范围内，回心血量越多，收缩越有力（Frank–Starling 机制）。</li>
+<li><strong>收缩力</strong>：心肌自身的收缩强度，交感神经兴奋可使其增强。</li>
+<li><strong>后负荷</strong>：心室射血时需要克服的阻力，阻力增大往往使 $SV$ 减小。</li>
+<h3 id="例题">例题</h3>
+<p>某成人静息时心率为 70 次/分，$EDV = 120\ \text{mL}$，$ESV = 50\ \text{mL}$。求心输出量和射血分数。</p>
+<li>$SV = 120 - 50 = 70\ \text{mL}$</li>
+<li>$CO = 70 \times 70 = 4900\ \text{mL/min} = 4.9\ \text{L/min}$</li>
+<li>$EF = 70/120 \approx 58\%$</li>
+<p>成人全身血量约为 5 L，可见静息时每分钟泵出的血量大致相当于全身血量。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 患者甲的心率为 90 次/分，$EDV = 180\ \text{mL}$，$ESV = 126\ \text{mL}$。其心输出量接近上例，能否据此认为心脏功能正常？</p>
+<p><strong>分析：</strong></p>
+<li>$SV = 180 - 126 = 54\ \text{mL}$</li>
+<li>$CO = 90 \times 54 = 4860\ \text{mL/min} \approx 4.9\ \text{L/min}$</li>
+<li>$EF = 54/180 = 30\%$</li>
+<p><strong>结论：</strong> 不能。射血分数明显偏低，提示心室收缩功能减弱。患者依靠较快的心率和扩大的心室容积，才勉强维持心输出量。这种代偿会增加心脏负担，活动时可进一步提升的余量（心力储备）也更小。</p>
+<p><strong>解题要点：</strong> 不要只看 $CO$ 这一个数值，应分别检查 $HR$、$SV$ 和 $EF$。</p>
+<p><strong>练一练：</strong> 一名耐力运动员静息心输出量为 5.0 L/min，心率为 50 次/分，其 $SV$ 是多少？若运动时心率升至 180 次/分、$SV$ 升至 150 mL，$CO$ 又是多少？（答案：100 mL；27 L/min。）进一步思考：心率过快时，舒张期明显缩短，这会怎样影响 $EDV$ 和 $SV$？（提示：充盈时间不足会使两者下降。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

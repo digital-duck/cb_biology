@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ingestion | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ingestion-摄食">Ingestion（摄食）</h2>
+<p><strong>定义</strong></p>
+<p>摄食（ingestion）是指通过口腔将食物或液体摄入体内的过程，是消化系统处理食物的第一步，其后依次为推进、机械性消化、化学性消化、吸收和排便。需要区分的是，摄食只是让物质进入消化道。消化道是一条贯穿身体的管道，管腔内的食物严格来说仍处于"体外环境"，只有当营养物质穿过肠上皮进入血液或淋巴，才算被<strong>吸收</strong>。</p>
+<p>摄食主要是随意（自主控制）的动作，涉及嘴唇、牙齿、舌和颌部肌肉。是否进食则受下丘脑调节：胃排空时分泌的胃饥饿素（ghrelin）促进食欲，脂肪组织分泌的瘦素（leptin）抑制食欲。</p>
+<pre class="mermaid">flowchart LR
+    A["摄食：食物进入口腔"] --> B["咀嚼与唾液混合"]
+    B --> C["吞咽"]
+    C --> D["胃和小肠内消化"]
+    D --> E["吸收进入血液或淋巴"]
+    D --> F["未吸收残渣排出"]</pre>
+<p><em>图示：摄食是消化过程的起点，与吸收是两个不同的阶段。</em></p>
+<p><strong>例题</strong></p>
+<p>某学生午餐吃了一个含 $40\ \text{g}$ 碳水化合物、$15\ \text{g}$ 蛋白质和 $10\ \text{g}$ 脂肪的三明治。她摄入了多少能量？这些能量是否都已进入她的细胞？</p>
+<p><strong>解</strong>：按标准换算值，碳水化合物和蛋白质约为 $4\ \text{kcal/g}$，脂肪约为 $9\ \text{kcal/g}$：</p>
+$$E = 40\times4 + 15\times4 + 10\times9 = 310\ \text{kcal}$$
+<p>因此摄入量约为 $310\ \text{kcal}$。但刚吃完时，这些能量尚未到达细胞，因为食物还需经过消化和吸收；膳食纤维等成分也不会被完全消化利用。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境</strong>：一位患者中风后吞咽困难（dysphagia），喝水时常呛咳，但胃肠功能正常。应如何保证其营养供给？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>定位受损环节</strong>：问题出在经口进食与吞咽，而非消化或吸收。</li>
+<li><strong>评估风险</strong>：食物或液体误入气道，可能引起吸入性肺炎。</li>
+<li><strong>选择方案</strong>：若经评估可安全经口进食，可调整食物质地与液体稠度，并进行吞咽训练；若风险过高，可用鼻胃管将营养液直接送入胃内，绕过口腔和咽部。</li>
+<li><strong>得出结论</strong>：由于胃肠功能完好，应优先利用消化道（肠内营养），而不是静脉输注（肠外营养）。</li>
+<p><strong>自测</strong>：如果另一位患者能正常吞咽，但小肠大部分已被切除，问题出在哪个阶段？（提示：主要是吸收，而非摄食，因此仅改变进食途径无法解决问题。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mass Extinction | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mass-extinction-大灭绝">Mass Extinction（大灭绝）</h2>
+<p><strong>定义</strong>：大灭绝是指在地质学上很短的时间内，全球大量、多类群的生物同时消失的事件。常用的操作标准是：在不到约200万年内，<strong>约75%以上的物种</strong>灭绝。与之相对的是持续发生、速率较低的<strong>背景灭绝</strong>。</p>
+<p>显生宙有公认的“五次大灭绝”：奥陶纪末、泥盆纪晚期、二叠纪末、三叠纪末和白垩纪末。其中二叠纪末（约2.52亿年前）最严重，海洋物种损失超过80%。大灭绝不只减少物种数量，还会改变演化方向：优势类群消失后生态位空出，幸存者可能发生<strong>适应辐射</strong>。例如，非鸟恐龙在6600万年前灭绝后，哺乳动物迅速多样化。</p>
+<h3 id="例题-现在的灭绝速率有多快">例题：现在的灭绝速率有多快？</h3>
+<p>灭绝速率常用单位 E/MSY，即每百万“物种·年”中的灭绝数。假设哺乳动物约有5500种，近500年灭绝了约80种，背景速率取 2 E/MSY。</p>
+<p><strong>第一步</strong>：计算当前速率。</p>
+$$\text{速率}=\frac{80}{5500\times 500}\times 10^6\approx 29\ \text{E/MSY}$$
+<p><strong>第二步</strong>：与背景值比较。$29/2\approx 15$，即约为背景速率的15倍。</p>
+<p><strong>结论</strong>：速率明显升高，但累计损失仅为 $80/5500\approx 1.5\%$，远未达到75%。判断时必须区分<strong>速率</strong>与<strong>累计幅度</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1</strong>：若上述速率保持不变，多久会损失75%的哺乳动物物种？</p>
+<p>每年的灭绝概率 $r\approx 2.9\times10^{-5}$，存活比例为 $e^{-rt}$。令其等于0.25：</p>
+$$t=\frac{\ln 4}{r}\approx 4.8\times10^4\ \text{年}$$
+<p>这远短于200万年，因此若趋势持续，将达到大灭绝标准。需要注意，这里假设速率恒定；栖息地破坏和气候变化可能使它加快，保护行动则可能使它减慢。</p>
+<p><strong>问题2</strong>：某地层中，多个物种的最后化石记录分散在灭绝界线以下的不同层位。能否断定它们是逐渐灭绝的？</p>
+<p><strong>分析</strong>：不能。化石保存和采样都不完整，稀有物种的“最后出现”往往早于其真正灭绝的时间，使突然灭绝看起来像逐渐消亡，这称为<strong>西尼奥尔–利普斯效应</strong>（Signor–Lipps effect）。应扩大采样量，为各物种的灭绝层位估计置信区间，并结合地球化学证据（如铱异常、碳同位素突变）综合判断。</p>
+<p><strong>解题要点</strong>：遇到灭绝问题时，依次检查四点：损失比例、持续时间、波及的类群与地域范围，以及化石记录可能存在的偏差。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

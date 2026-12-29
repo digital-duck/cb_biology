@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eukaryotic Transcription | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="eukaryotic-transcription">Eukaryotic Transcription</h2>
+<p><strong>真核转录</strong>是真核细胞以 DNA 为模板合成 RNA 的过程，由三种 RNA 聚合酶分工完成：</p>
+<p>| 聚合酶 | 主要产物 | 位置 | |---|---|---| | RNA Pol I | 45S 前体 rRNA（加工为 18S、5.8S、28S rRNA） | 核仁 | | RNA Pol II | mRNA、多数 snRNA、miRNA 前体 | 核质 | | RNA Pol III | tRNA、5S rRNA、U6 snRNA | 核质 |</p>
+<p>三种聚合酶都需要<strong>转录因子</strong>帮助识别启动子。以 Pol II 为例，TFIID 中的 TBP 亚基结合 TATA 框（许多启动子并无此序列），随后其他通用转录因子与聚合酶组装成前起始复合物。TFIIH 解开 DNA 双链，并磷酸化 Pol II 羧基末端结构域（CTD）的第 5 位丝氨酸，促使聚合酶离开启动子。</p>
+<p>DNA 缠绕在组蛋白上形成核小体，可能遮挡启动子。因此转录常需<strong>染色质重塑</strong>配合：组蛋白乙酰转移酶（HAT）使染色质结构松弛，SWI/SNF 等复合物则利用 ATP 移动或移除核小体。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 向动物细胞提取物中加入低浓度 α-鹅膏蕈碱后，哪类 RNA 的合成最先受到明显抑制？</p>
+<p><strong>分析：</strong> 三种聚合酶对该毒素的敏感性不同：Pol II 高度敏感，Pol III 仅在高浓度下受抑制，Pol I 基本不敏感。</p>
+<p><strong>结论：</strong> mRNA 等 Pol II 产物的合成最先下降，而 rRNA 前体和 tRNA 的合成基本不受影响。注意，细胞中已有的 mRNA 不会立即消失，所以应检测<strong>新合成</strong>的 RNA。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某基因的启动子序列完全正常，所需激活因子也存在，但在某类细胞中几乎不转录。如何查找原因？</p>
+<p><strong>思路：</strong></p>
+<li><strong>检查染色质可及性。</strong> 若 DNase I 难以切割该启动子，说明它可能被核小体紧密包裹。</li>
+<li><strong>检查组蛋白修饰。</strong> 乙酰化水平偏低，提示 HAT 未被招募或组蛋白去乙酰化酶（HDAC）活性占优势。</li>
+<li><strong>验证假设。</strong> 用 HDAC 抑制剂处理细胞。若转录恢复，则支持“去乙酰化参与沉默”的解释，但仍需排除药物的间接效应。</li>
+<p><strong>定量练习：</strong> 若 Pol II 的延伸速率约为 2 kb/min，转录一个 100 kb 的基因需要多久？</p>
+$$t=\frac{100\ \text{kb}}{2\ \text{kb/min}}=50\ \text{min}$$
+<p>因此，即使启动子立即被激活，长基因的完整转录本也要经过相当长的时间才会出现。分析基因表达的时间进程时，必须考虑这一延迟。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

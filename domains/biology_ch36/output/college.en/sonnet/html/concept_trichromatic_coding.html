@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trichromatic Coding | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="trichromatic-coding">Trichromatic Coding</h2>
+<p><strong>Trichromatic coding</strong> is the visual system's way of representing color through the relative activity of three types of cone photoreceptors. Each type responds to a broad, overlapping range of wavelengths but peaks at a different one: S (short, about 420 nm), M (medium, about 530 nm), and L (long, about 560 nm).</p>
+<p>A single cone cannot identify wavelength. It signals only how many photons it absorbs, so a dim light near its peak can produce the same response as a bright light far from it (the <em>principle of univariance</em>). The brain therefore compares cone types. The <strong>ratio</strong> of S:M:L activity mainly indicates hue, while the overall level of activity relates largely to intensity.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Suppose lights produce these cone responses (illustrative values, 0–100 scale):</p>
+<p>| Light | S | M | L | |---|---|---|---| | A: pure 580 nm | 0 | 40 | 80 | | B: same 580 nm, half intensity | 0 | 20 | 40 | | C: red + green mixture | 0 | 40 | 80 |</p>
+<p><strong>A vs. B:</strong> The M:L ratio is 1:2 in both, so both have essentially the same hue, but B is dimmer. (This assumes responses scale linearly with intensity.)</p>
+<p><strong>A vs. C:</strong> The cone responses are identical, so the two lights look the same, even though C contains no 580 nm light. Such physically different but visually matching lights are called <strong>metamers</strong>. This is why a screen can produce yellow using only red and green subpixels.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A person lacks functional M cones. Can they distinguish light A from a light D with responses S = 0, M = 10, L = 80?</p>
+<p><strong>Approach:</strong></p>
+<li>Remove the missing channel from both lights.</li>
+<li>A becomes (S, L) = (0, 80).</li>
+<li>D becomes (S, L) = (0, 80).</li>
+<li>Compare: the remaining signals are identical.</li>
+<p><strong>Conclusion:</strong> This person cannot distinguish A from D, although someone with all three cone types could, because their M responses differ (40 vs. 10). This form of dichromacy is called <strong>deuteranopia</strong>, a type of red–green color blindness.</p>
+<p><strong>General strategy:</strong> To predict whether two lights will match, compare the responses of every functional cone type. If all are equal, the lights match under the same viewing conditions; wavelength composition alone does not decide it.</p>
+<p>Trichromatic coding explains the receptor stage of color vision. Later neurons compare cone signals in <em>opponent channels</em> (red–green, blue–yellow), which helps explain effects such as colored afterimages.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

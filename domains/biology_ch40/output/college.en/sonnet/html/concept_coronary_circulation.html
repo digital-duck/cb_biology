@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coronary Circulation | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="coronary-circulation">Coronary Circulation</h2>
+<p><strong>Coronary circulation</strong> is the circuit of blood vessels that supplies the heart muscle (myocardium) itself. Blood inside the chambers cannot nourish most of the thick heart wall by diffusion. Instead, the <strong>left and right coronary arteries</strong> branch from the aorta just above the aortic valve. The left artery divides into the <strong>left anterior descending (LAD)</strong> and <strong>circumflex</strong> branches. After passing through capillaries, most venous blood drains through the <strong>coronary sinus</strong> into the right atrium.</p>
+<p>Two features make this circuit unusual. First, the left ventricle receives most of its blood during <strong>diastole</strong> (relaxation), because contraction squeezes the vessels within its wall. Second, the resting heart already extracts about 70% of the oxygen delivered to it. To get substantially more oxygen, it must mainly increase blood <em>flow</em>, largely by dilating its arterioles.</p>
+<pre class="mermaid">flowchart LR
+    A[Aorta] --> L[Left coronary artery]
+    A --> R[Right coronary artery]
+    L --> D[LAD]
+    L --> C[Circumflex]
+    D --> K[Myocardial capillaries]
+    C --> K
+    R --> K
+    K --> V[Cardiac veins]
+    V --> S[Coronary sinus]
+    S --> RA[Right atrium]</pre>
+<p><em>Main route of blood from the aorta through the heart wall to the right atrium.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>At rest, coronary blood flow is 250 mL/min, arterial blood holds 20 mL O₂ per 100 mL, and 70% is extracted. How much oxygen does the heart consume?</p>
+<p>Oxygen consumption equals flow × arterial content × extraction fraction:</p>
+$$250 \times \frac{20}{100} \times 0.70 = 35 \text{ mL O}_2/\text{min}$$
+<p>During exercise, demand rises to 120 mL O₂/min and extraction rises to 80%. The required flow $Q$ is:</p>
+$$Q = \frac{120}{0.20 \times 0.80} = 750 \text{ mL/min}$$
+<p>Flow must triple, since higher extraction covers only a small part of the increased demand.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A patient with a narrowed LAD feels chest pain when climbing stairs, but not at rest. Explain why.</p>
+<p><strong>Reasoning:</strong></p>
+<li><strong>Supply:</strong> The narrowing adds resistance. Downstream arterioles dilate to compensate, which can maintain adequate flow at rest but uses up part of the reserve.</li>
+<li><strong>Demand:</strong> Climbing raises heart rate and contraction force, so oxygen consumption increases.</li>
+<li><strong>Timing:</strong> A faster heart rate shortens diastole more than systole, reducing the time available for filling the left coronary vessels.</li>
+<li><strong>Mismatch:</strong> Demand exceeds supply, causing <strong>ischemia</strong> (inadequate blood flow), felt as <em>angina</em>.</li>
+<p>Rest relieves the pain by lowering demand. A complete, sustained blockage is different: tissue lacking enough alternative (collateral) flow begins to die, producing a <strong>myocardial infarction</strong>.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

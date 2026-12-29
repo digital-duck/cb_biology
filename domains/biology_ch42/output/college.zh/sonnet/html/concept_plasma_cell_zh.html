@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plasma Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plasma-cell">Plasma Cell</h2>
+<p><strong>定义</strong>：浆细胞（plasma cell）是由B细胞分化而来、专门分泌抗体的免疫细胞。典型过程是：B细胞的受体结合抗原，同时接受辅助性T细胞（如 $T_H2$ 细胞）提供的接触信号和细胞因子（如IL-4、IL-5、IL-6），随后增殖，部分后代分化为浆细胞，另一些成为记忆B细胞。</p>
+<p>浆细胞的结构与功能高度匹配：粗面内质网和高尔基体极为发达，适合大量合成、加工和分泌蛋白质。它一般不再分裂，表面抗原受体很少或缺失。多数浆细胞只存活数天到数周，少数可在骨髓中存活数年甚至更久。同一浆细胞分泌的抗体具有相同的抗原特异性。</p>
+<p><strong>例题</strong>：一个活化的B细胞连续分裂8次，假设细胞无死亡，且后代中一半分化为浆细胞。若每个浆细胞每秒分泌2000个抗体分子，这些浆细胞一天能分泌多少抗体？</p>
+<p><strong>解</strong>：</p>
+<li>后代总数为 $2^8=256$，其中浆细胞有128个。</li>
+<li>一天有 $86400$ 秒。</li>
+<li>抗体总数为 $128 \times 2000 \times 86400 \approx 2.2\times10^{10}$ 个。</li>
+<p>可见，单个B细胞经过<strong>克隆扩增</strong>和<strong>分化</strong>，就能在短时间内产生数百亿个特异性抗体。这也解释了为什么初次免疫应答中抗体水平要过几天才明显上升：细胞需要先完成活化、增殖和分化。</p>
+<p><strong>解题应用</strong>：某患者接受抗CD20单克隆抗体治疗，该药能清除表达CD20的B细胞。为什么治疗后血液中原有的抗体不会立刻消失，但对新抗原的抗体应答明显减弱？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>确定药物靶点</strong>：多数B细胞表达CD20，而浆细胞通常不表达，因此已有的浆细胞基本不受影响。</li>
+<li><strong>判断原有抗体</strong>：存活的浆细胞，尤其是长寿浆细胞，可继续分泌抗体。</li>
+<li><strong>判断新应答</strong>：针对新抗原需要B细胞活化并分化出新的浆细胞，而这一“来源”已大量减少。</li>
+<p><strong>延伸思考</strong>：假设某种处理使IgG的生成完全停止，IgG半衰期约为21天，那么63天（3个半衰期）后，原有IgG大约剩余 $(1/2)^3=1/8$。因此，分析抗体水平时，要同时考虑<strong>生成速率</strong>（浆细胞的数量与活性）和<strong>清除速率</strong>（抗体半衰期）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

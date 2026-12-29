@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G0 Phase | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="g0-期">G0 期</h2>
+<p><strong>G0 期</strong>是指细胞退出细胞周期、不再为分裂做准备的状态。细胞通常在 G1 期“决定”去向：若有充足的生长因子，就继续进入 S 期；若缺乏这类信号，则可进入 G0 期。</p>
+<p>G0 并不等于“休眠”或“死亡”，G0 细胞仍在代谢、执行功能。不同细胞停留在 G0 的情况不同：</p>
+<li><strong>可以返回</strong>：如肝细胞、记忆 T 细胞和部分干细胞，受到刺激后可重新进入细胞周期。</li>
+<li><strong>一般不返回</strong>：如大多数神经元和骨骼肌纤维，成熟后通常不再分裂。</li>
+<li><strong>因损伤而长期停滞</strong>：如 DNA 严重受损或端粒过短的细胞，会稳定地停止分裂（这类情况常单独归类）。</li>
+<pre class="mermaid">flowchart LR
+    M["M期"] --> G1["G1期"]
+    G1 -->|"有生长因子"| S["S期"]
+    S --> G2["G2期"]
+    G2 --> M
+    G1 -->|"缺乏生长因子"| Q["G0期"]
+    Q -->|"部分细胞受到刺激"| G1
+    Q --> D["长期不返回周期"]</pre>
+<p><em>图示：细胞可从 G1 期进入 G0 期，其中一部分受刺激后能重新进入 G1 期。</em></p>
+<h3 id="例题">例题</h3>
+<p>培养的成纤维细胞在去除血清（生长因子的来源）48 小时后，多数细胞的 DNA 含量为 $2n$。能否仅凭这一点断定它们处于 G0 期？</p>
+<p><strong>分析：</strong> 不能。G0 与 G1 细胞的 DNA 含量都是 $2n$，单凭 DNA 含量无法区分。可以重新加入血清，记录细胞多久后开始复制 DNA，并与正常增殖培养物中的 G1 细胞比较。若这些细胞明显需要更长时间才进入 S 期，就支持它们此前处于 G0 期：它们要先返回 G1 期，再为 DNA 复制做准备。它们能够重新复制 DNA，也说明这种停滞是可逆的。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>某药物只杀伤正在进行 DNA 复制的细胞。肿瘤中有 30% 的细胞处于 G0 期，为什么治疗后肿瘤可能复发？</p>
+<p><strong>思路：</strong></p>
+<li>确定药物作用对象：只杀伤 S 期细胞。</li>
+<li>判断 G0 细胞状态：不复制 DNA，因此能在药物作用期间存活。</li>
+<li>推断后果：停药后，部分 G0 细胞可能重返周期，重新增殖。</li>
+<li>提出对策：分多个疗程给药，杀伤重新进入周期并开始复制 DNA 的细胞；或研究如何先唤醒 G0 细胞再用药（需权衡促进肿瘤生长的风险）。</li>
+<p>注意：30% 处于 G0 期并不表示其余 70% 都在 S 期，其中还包括 G1、G2 和 M 期细胞，所以单次短时间给药能杀伤的比例往往远低于 70%。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

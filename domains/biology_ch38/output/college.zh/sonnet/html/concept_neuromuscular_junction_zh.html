@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuromuscular Junction | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="neuromuscular-junction">Neuromuscular Junction</h2>
+<p><strong>神经肌肉接头</strong>是运动神经元轴突末梢与骨骼肌纤维<strong>运动终板</strong>之间的化学突触，以<strong>乙酰胆碱</strong>（ACh）为神经递质。信号传递按以下顺序进行：</p>
+<li>动作电位到达轴突末梢，电压门控 $\text{Ca}^{2+}$ 通道开放，$\text{Ca}^{2+}$ 内流。</li>
+<li>突触小泡与突触前膜融合，通过胞吐释放 ACh。</li>
+<li>ACh 扩散过突触间隙，与终板上的烟碱型受体结合（每个受体需结合 2 个 ACh 分子）。</li>
+<li>受体通道开放，$\text{Na}^+$ 内流多于 $\text{K}^+$ 外流，产生去极化的<strong>终板电位</strong>（EPP）。</li>
+<li>EPP 使邻近肌膜达到阈值，引发肌纤维动作电位，进而引起收缩。</li>
+<li><strong>乙酰胆碱酯酶</strong>迅速将 ACh 分解为乙酸和胆碱，终止信号；胆碱被神经末梢回收再利用。</li>
+<h3 id="例题">例题</h3>
+<p>一个小泡释放的 ACh 产生约 $0.5\text{ mV}$ 的微终板电位。一次神经冲动释放 100 个小泡。肌膜静息电位为 $-90\text{ mV}$，阈值为 $-60\text{ mV}$。肌纤维能否兴奋？（假设各小泡的效应可线性相加。）</p>
+<p><strong>解：</strong></p>
+$$\text{EPP} \approx 100 \times 0.5 = 50\text{ mV}$$
+<p>达到阈值只需 $(-60) - (-90) = 30\text{ mV}$，因此肌纤维会兴奋。两者之比 $50/30 \approx 1.7$ 称为<strong>安全系数</strong>，表示传递能力留有余量。实际的电位叠加并非严格线性，此处是简化估算。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 重症肌无力患者的自身抗体使功能性 ACh 受体减少。假设每个小泡的效应降为 $0.25\text{ mV}$，其他条件同上。(a) 会发生什么？(b) 为什么胆碱酯酶抑制剂能缓解症状？</p>
+<p><strong>分析：</strong></p>
+<p>(a) $\text{EPP} \approx 100 \times 0.25 = 25\text{ mV} < 30\text{ mV}$，未达阈值，该肌纤维不收缩。失效的纤维越多，肌力越弱。连续活动时每次释放的小泡数会减少，因此症状常随疲劳加重。</p>
+<p>(b) 抑制酶的活性后，ACh 在间隙中停留更久，有更多机会结合剩余受体。若 EPP 因此提高到 $35\text{ mV}$，就能重新越过阈值。注意，该药并没有增加受体数量。</p>
+<p><strong>解题思路：</strong> 遇到接头故障题，先定位受影响的环节：</p>
+<p>| 环节 | 实例 | 结果 | |---|---|---| | ACh 释放 | 肉毒毒素 | 释放受阻，肌肉弛缓性麻痹 | | 受体结合 | 箭毒 | 竞争性阻断受体，肌肉麻痹 | | ACh 清除 | 有机磷农药 | ACh 堆积，先引起肌肉颤动，继而因持续去极化而麻痹 |</p>
+<p>然后依次推断 EPP 如何变化、能否达到阈值、肌肉最终有何表现。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

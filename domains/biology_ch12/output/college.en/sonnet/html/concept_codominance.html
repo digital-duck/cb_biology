@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Codominance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="codominance">Codominance</h2>
+<p><strong>Codominance</strong> is an inheritance pattern in which both alleles in a heterozygote are fully and simultaneously expressed. Neither allele masks the other, and the phenotype is not an intermediate blend. You see <em>both</em> traits, distinctly. This differs from <strong>incomplete dominance</strong>, where the heterozygote looks in between (red and white parents giving pink flowers).</p>
+<p>Because neither allele is recessive to the other, codominant alleles are usually written as superscripts on a shared letter. In the human ABO blood group, $I^A$ and $I^B$ are codominant. Each encodes an enzyme that adds a different sugar to a precursor on red blood cells, so an $I^A I^B$ person carries both A and B antigens: type AB. A third allele, $i$, produces no functional enzyme and is recessive to both.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>In some cattle, coat color is controlled by $C^R$ (red hair) and $C^W$ (white hair). Heterozygotes are <strong>roan</strong>, with a mix of fully red and fully white hairs. What offspring result from crossing two roan cattle?</p>
+<p>Each parent ($C^R C^W$) makes $C^R$ and $C^W$ gametes in equal proportions:</p>
+<p>| | $C^R$ | $C^W$ | |---|---|---| | $C^R$ | $C^R C^R$ | $C^R C^W$ | | $C^W$ | $C^R C^W$ | $C^W C^W$ |</p>
+<p>The expected ratio is <strong>1 red : 2 roan : 1 white</strong>. The genotype and phenotype ratios match because every genotype looks different.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A woman with type A blood has a child with type O blood. The alleged father has type AB. Could he be the biological father, assuming typical ABO inheritance?</p>
+<p><strong>Strategy:</strong> Work backward from the child.</p>
+<li>A type O child must be $ii$, so each biological parent contributed an $i$ allele.</li>
+<li>The mother is type A, so her genotype must be $I^A i$.</li>
+<li>A type AB man is $I^A I^B$. He has no $i$ allele to pass on.</li>
+<p><strong>Conclusion:</strong> He is excluded as the father. (Rare exceptions, such as the <em>cis</em>-AB allele or the Bombay phenotype, can break this rule, so modern paternity testing relies on DNA analysis.)</p>
+<p><strong>Try it yourself:</strong> A type AB parent and a type O parent have children. Which blood types are possible? Crossing $I^A I^B \times ii$ gives $\frac{1}{2} I^A i$ (type A) and $\frac{1}{2} I^B i$ (type B). Neither parent's blood type is expected to appear in the children.</p>
+<p>When solving genetics problems, ask what the heterozygote looks like. If it shows both parental traits side by side, treat the alleles as codominant.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

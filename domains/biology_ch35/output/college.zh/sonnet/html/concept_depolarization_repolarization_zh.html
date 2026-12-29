@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Depolarization Repolarization | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="去极化与复极化">去极化与复极化</h2>
+<p><strong>去极化</strong>是膜电位由静息值（神经元约 $-70\ \text{mV}$）向正方向变化；<strong>复极化</strong>是膜电位从峰值返回静息水平。二者是动作电位的两个主要时相，由离子通道按先后顺序开闭形成：</p>
+<li><strong>去极化</strong>：刺激使膜电位达到阈值（约 $-55\ \text{mV}$），电压门控 $\text{Na}^+$ 通道大量开放，$\text{Na}^+$ 内流；内流使膜电位更正，又促使更多通道开放（正反馈）。膜电位可升至约 $+35\ \text{mV}$。</li>
+<li><strong>复极化</strong>：$\text{Na}^+$ 通道失活，较慢开放的电压门控 $\text{K}^+$ 通道让 $\text{K}^+$ 外流。</li>
+<li><strong>超极化</strong>：$\text{K}^+$ 通道关闭较慢，膜电位短暂低于静息值（约 $-80\ \text{mV}$），随后恢复。</li>
+<p>单次动作电位中跨膜移动的离子极少，浓度梯度几乎不变。$\text{Na}^+/\text{K}^+$ 泵负责长期维持梯度，<strong>并不直接造成复极化</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>某神经元的记录如下。求去极化和复极化的平均速率。</p>
+<p>| 时间 (ms) | 0 | 0.5 | 1.5 | |---|---|---|---| | 膜电位 (mV) | $-55$ | $+35$ | $-70$ |</p>
+<p><strong>解：</strong></p>
+$$\text{去极化速率}=\frac{35-(-55)}{0.5}=+180\ \text{mV/ms}$$
+$$\text{复极化速率}=\frac{-70-35}{1.0}=-105\ \text{mV/ms}$$
+<p>正负号表示变化方向。复极化较慢，与 $\text{K}^+$ 通道开放较迟缓相符。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析药物或离子浓度问题时，依次问三点：<strong>哪种离子或通道受影响？它主导哪个时相？曲线会怎样变化？</strong></p>
+<p>| 处理 | 推理 | 预测结果 | |---|---|---| | 河豚毒素（阻断 $\text{Na}^+$ 通道） | $\text{Na}^+$ 无法快速内流 | 去极化受阻，动作电位不能产生 | | 四乙铵（阻断 $\text{K}^+$ 通道） | $\text{K}^+$ 外流减少 | 复极化变慢，动作电位变宽 | | 降低细胞外 $\text{Na}^+$ 浓度 | $\text{Na}^+$ 内流驱动力减小 | 上升变慢，峰值降低 |</p>
+<p><strong>自测：</strong> 细胞外 $\text{K}^+$ 浓度轻度升高时，静息膜电位如何变化？</p>
+<p><strong>分析：</strong> 膜内外 $\text{K}^+$ 浓度差减小，$\text{K}^+$ 外流倾向减弱，静息膜电位变得不那么负（去极化），更接近阈值，细胞起初更易兴奋。但若血钾显著且持续升高，部分 $\text{Na}^+$ 通道会保持失活，兴奋性反而下降。因此，判断兴奋性时不能只看膜电位与阈值的距离，还要看有多少 $\text{Na}^+$ 通道可以开放。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

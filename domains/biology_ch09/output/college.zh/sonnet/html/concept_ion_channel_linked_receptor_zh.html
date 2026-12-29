@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ion Channel Linked Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ion-channel-linked-receptor">Ion Channel Linked Receptor</h2>
+<p><strong>离子通道偶联受体</strong>（又称配体门控离子通道）是一类细胞表面受体，受体本身就是一条跨膜通道。信号分子（配体）结合后，受体构象改变，通道打开，特定离子顺<strong>电化学梯度</strong>流过膜。这一过程不消耗 ATP，也不需要第二信使，因此能在毫秒级内把化学信号转为电信号，常见于神经元和肌细胞。</p>
+<p>分析这类问题可按三步进行：<strong>哪种离子可以通过？它往哪个方向流？膜电位如何变化？</strong></p>
+<h3 id="例题-神经肌肉接头">例题：神经肌肉接头</h3>
+<p>烟碱型乙酰胆碱受体由五个亚基组成。两分子乙酰胆碱（ACh）结合后，通道打开，允许 $\text{Na}^+$ 和 $\text{K}^+$ 通过。</p>
+<p><strong>问：</strong> 静息膜电位约为 $-90\ \text{mV}$ 时，通道开放有何效果？若单通道电流为 $4\ \text{pA}$，开放 $1\ \text{ms}$ 约有多少个离子净流入？</p>
+<p><strong>解：</strong> 此时膜电位接近 $\text{K}^+$ 的平衡电位（约 $-90\ \text{mV}$），远离 $\text{Na}^+$ 的平衡电位（约 $+60\ \text{mV}$）。因此 $\text{Na}^+$ 内流的驱动力很大，$\text{K}^+$ 几乎没有净流动，膜发生<strong>去极化</strong>。</p>
+<p>转移的电荷量为：</p>
+$$Q = It = (4\times10^{-12}\ \text{A})(1\times10^{-3}\ \text{s}) = 4\times10^{-15}\ \text{C}$$
+<p>离子数为：</p>
+$$N = \frac{Q}{e} = \frac{4\times10^{-15}}{1.6\times10^{-19}} = 2.5\times10^{4}$$
+<p>可见单个通道在极短时间内就能让数万个离子通过，信号因而迅速而强烈。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：</strong> 某神经元静息电位为 $-65\ \text{mV}$，$\text{Cl}^-$ 平衡电位为 $-75\ \text{mV}$。GABA 与 $\text{GABA}_A$ 受体结合后会怎样？</p>
+<p><strong>分析：</strong> 通道开放使膜电位向 $-75\ \text{mV}$ 靠近，即 $\text{Cl}^-$ 内流，膜<strong>超极化</strong>，神经元更难产生动作电位，所以这是抑制性信号。注意：判断兴奋或抑制，不能只看配体名称，要看通道通透的离子及其平衡电位。</p>
+<p><strong>情境二：</strong> 箭毒能与 ACh 受体结合，但不使通道打开。患者为何会肌肉麻痹？增加 ACh 浓度有帮助吗？</p>
+<p><strong>分析：</strong> 箭毒占据结合位点，阻止 ACh 激活受体，肌细胞无法充分去极化，因而不能收缩。箭毒是<strong>竞争性拮抗剂</strong>，提高突触间隙的 ACh 浓度可增加 ACh 抢占结合位点的机会。因此临床上常用乙酰胆碱酯酶抑制剂（如新斯的明）减缓 ACh 分解，从而逆转阻滞。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

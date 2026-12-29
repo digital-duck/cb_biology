@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chargaffs Rules | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chargaffs-rules">Chargaffs Rules</h2>
+<p><strong>Chargaff's rules</strong> state that in double-stranded DNA, the amount of adenine (A) equals the amount of thymine (T), and the amount of guanine (G) equals the amount of cytosine (C):</p>
+$$\%A = \%T \qquad \%G = \%C$$
+<p>It follows that purines (A + G) equal pyrimidines (T + C), each making up 50% of the bases. Erwin Chargaff reported these regularities around 1950. He also found that base composition differs between species, so the proportion of G + C is not fixed at any one value.</p>
+<p>The explanation came with Watson and Crick's 1953 double helix model. A on one strand pairs with T on the other through two hydrogen bonds, and G pairs with C through three. Every A therefore has a partner T, and every G has a partner C. The equalities apply to the two strands <em>combined</em>; a single strand need not obey them.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A sample of double-stranded DNA is 22% adenine. What are the percentages of the other bases?</p>
+<li>Since $\%A = \%T$, thymine is 22%.</li>
+<li>A and T together account for 44%, leaving $100\% - 44\% = 56\%$ for G and C.</li>
+<li>Since $\%G = \%C$, each is $56\% / 2 = 28\%$.</li>
+<p>Check: $22 + 22 + 28 + 28 = 100$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem 1: Counting hydrogen bonds.</strong> A 500-base-pair DNA fragment contains 120 adenines. How many hydrogen bonds hold its strands together?</p>
+<p>The fragment has 1,000 bases. There are 120 A and therefore 120 T, forming 120 A–T pairs. The remaining $500 - 120 = 380$ pairs are G–C.</p>
+$$120(2) + 380(3) = 1380 \text{ hydrogen bonds}$$
+<p>Notice the distinction between <em>bases</em> and <em>base pairs</em>, a common source of error.</p>
+<p><strong>Problem 2: Identifying a viral genome.</strong> A virus has DNA containing 24% A, 33% T, 18% G, and 25% C. What can you conclude?</p>
+<p>Because A ≠ T and G ≠ C, this DNA does not follow Chargaff's rules, so its genome is most likely single-stranded.</p>
+<p>The reverse inference requires caution: matching percentages are consistent with double-stranded DNA but do not prove it, since a single strand could have equal amounts by chance.</p>
+<p><strong>Try it yourself:</strong> Two bacterial DNA samples contain 18% and 31% guanine. Find %A for each, and predict which needs a higher temperature to separate its strands. (Answers: 32% and 19%. The 31% G sample generally melts at a higher temperature, given comparable length and solution conditions, because it has more G–C pairs, which contribute greater stability.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

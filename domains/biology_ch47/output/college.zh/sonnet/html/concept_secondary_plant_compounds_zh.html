@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secondary Plant Compounds | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="secondary-plant-compounds">Secondary Plant Compounds</h2>
+<p><strong>植物次生代谢物</strong>（secondary plant compounds）是植物合成的、并非生长和繁殖等基本生命活动所直接必需的化合物。其重要功能之一是防御植食动物：植物无法逃跑，只能依靠“化学武器”。许多毒素在适当剂量下能作用于人体靶点，因而成为药物来源。主要类别包括：</p>
+<li><strong>生物碱</strong>：含氮，常作用于神经系统，如尼古丁、吗啡。</li>
+<li><strong>萜类</strong>：由异戊二烯单元构成，如青蒿素、紫杉醇。</li>
+<li><strong>酚类</strong>：如单宁，可结合蛋白质，降低植食动物的消化效率。</li>
+<p>毒性取决于<strong>剂量</strong>和<strong>作用靶点</strong>。防御也有代价：合成这些物质要消耗碳、氮和能量，因此有些植物只在受到攻击后才大量合成，称为<strong>诱导防御</strong>。</p>
+<pre class="mermaid">flowchart LR
+    A["植食动物取食"] --> B["植物产生防御信号"]
+    B --> C["次生代谢物积累"]
+    C --> D["植食动物中毒或消化受阻"]
+    C --> E["人类提取与研究"]
+    E --> F["控制剂量或结构改造"]
+    F --> G["药物"]</pre>
+<p><em>图：次生代谢物既是植物的诱导防御手段，也是药物开发的来源。</em></p>
+<h3 id="例题">例题</h3>
+<p>太平洋紫杉的树皮含紫杉醇。紫杉醇能稳定微管，阻止其正常解聚。为什么它既是毒素，又能抗癌？</p>
+<p><strong>分析：</strong> 细胞有丝分裂时，纺锤体微管必须不断组装和解聚，染色体才能正确排列和分离。紫杉醇打乱这一动态过程，使细胞停滞在分裂期，进而可能死亡。癌细胞分裂频繁，因此较易受影响；毛囊和骨髓细胞分裂也很活跃，所以常见脱发和血细胞减少等副作用。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 研究者发现，某植物被毛虫啃食后，叶中生物碱浓度由 $2\ \text{mg/g}$ 升至 $8\ \text{mg/g}$。如何检验“这种生物碱是一种诱导防御”？</p>
+<p><strong>思路：</strong></p>
+<li><strong>检验诱导性：</strong> 浓度升为原来的 $8/2=4$ 倍，但还需与同期未受啃食的对照组比较，排除生长阶段、光照等因素。</li>
+<li><strong>检验防御性：</strong> 用生物碱含量不同、其他成分相同的人工饲料喂养毛虫，比较取食量、体重增长和存活率。</li>
+<li><strong>作出判断：</strong> 若啃食使浓度升高，且该浓度的生物碱确实减少了叶片损失或抑制了毛虫，假说便得到支持。若毛虫不受影响，可能是它已进化出解毒能力，或该物质另有功能。</li>
+<p><strong>迁移思考：</strong> 若要把这种生物碱开发成药物，“能杀死培养的癌细胞”还不够。还应比较它对正常细胞的毒性，并通过动物实验和临床试验确定安全有效的剂量范围。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

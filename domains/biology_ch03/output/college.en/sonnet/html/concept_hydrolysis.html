@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydrolysis | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hydrolysis">Hydrolysis</h2>
+<p><strong>Hydrolysis</strong> is a reaction in which water splits a covalent bond. One fragment receives an $\text{H}$ and the other receives an $\text{OH}$:</p>
+$$\text{A–B} + \text{H}_2\text{O} \rightarrow \text{A–OH} + \text{H–B}$$
+<p>In biology, hydrolysis breaks large molecules into smaller units: proteins into amino acids, polysaccharides into sugars, and nucleic acids into nucleotides. It reverses the process that joins these units and releases water. Breaking biological polymers this way is generally energetically favorable, but it is usually very slow on its own, so cells speed it up with enzymes.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Maltose is a sugar made of two glucose units joined by a covalent bond. Its hydrolysis is</p>
+$$\text{C}_{12}\text{H}_{22}\text{O}_{11} + \text{H}_2\text{O} \rightarrow 2\,\text{C}_6\text{H}_{12}\text{O}_6$$
+<p>What mass of glucose forms from $10.0\ \text{g}$ of maltose ($342.30\ \text{g/mol}$)?</p>
+$$10.0\ \text{g} \times \frac{1\ \text{mol maltose}}{342.30\ \text{g}} \times \frac{2\ \text{mol glucose}}{1\ \text{mol maltose}} \times \frac{180.16\ \text{g}}{1\ \text{mol glucose}} = 10.5\ \text{g}$$
+<p>The product outweighs the starting sugar because the water's atoms become part of the glucose.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Each hydrolyzed bond uses one water molecule. Completely breaking down a <strong>linear</strong> chain of $n$ units means splitting $n-1$ bonds, so it consumes $n-1$ water molecules.</p>
+<p><strong>Problem:</strong> A linear chain made only of glucose has a molar mass of about $1639\ \text{g/mol}$. How many glucose units does it contain, and how much water is needed to hydrolyze one mole of it?</p>
+<p><strong>Strategy:</strong> The chain's molar mass equals that of its free glucose units minus the water released when they were joined:</p>
+$$1639 = 180.16n - 18.02(n-1)$$
+<p><strong>Solve:</strong></p>
+$$1639 = 162.14n + 18.02 \quad\Rightarrow\quad n \approx 10$$
+<p>The chain has 10 glucose units and 9 bonds between them. One mole therefore requires 9 mol of water, or about $162\ \text{g}$.</p>
+<p><strong>Check:</strong> Mass is conserved: $1639 + 162 = 1801\ \text{g}$, which matches 10 mol of glucose within rounding.</p>
+<p><strong>Try it:</strong> A ring-shaped chain contains 8 amino acids. How many water molecules are needed to free them all? A ring has no open ends, so it has 8 bonds between amino acids (assuming no other bonds hold it together). The answer is therefore 8, not 7.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

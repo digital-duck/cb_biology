@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phylogenetic Tree | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phylogenetic-tree">Phylogenetic Tree</h2>
+<p><strong>系统发育树</strong>（phylogenetic tree）是一种分支图，根据性状（形态特征或DNA序列）的相似与差异，表示物种间进化关系的假说。图中<strong>末端</strong>是现存或已灭绝的类群，<strong>节点</strong>代表最近共同祖先，从某节点分出的全部后代构成一个<strong>单系群</strong>（clade）。亲缘远近取决于共同祖先出现的早晚，而不是末端在图上的左右顺序。</p>
+<h3 id="实例分析">实例分析</h3>
+<p>下表中，1表示具有衍征（新出现的性状），0表示祖征。七鳃鳗作为外群，用来判断哪种状态是祖征。</p>
+<p>| 类群 | 颌 | 四肢 | 羊膜卵 | 毛发 | |---|---|---|---|---| | 七鳃鳗 | 0 | 0 | 0 | 0 | | 鲈鱼 | 1 | 0 | 0 | 0 | | 青蛙 | 1 | 1 | 0 | 0 | | 蜥蜴 | 1 | 1 | 1 | 0 | | 小鼠 | 1 | 1 | 1 | 1 |</p>
+<p>建树时依据<strong>共有衍征</strong>分组：颌为后四类共有，四肢为后三类共有，羊膜卵为蜥蜴和小鼠共有。毛发仅见于小鼠，属于独有衍征，不能帮助分组。由此得到层层嵌套的结构：</p>
+<pre class="mermaid">graph LR
+    R(("共同祖先")) --> L["七鳃鳗（外群）"]
+    R -->|"颌"| A(("节点甲"))
+    A --> P["鲈鱼"]
+    A -->|"四肢"| B(("节点乙"))
+    B --> F["青蛙"]
+    B -->|"羊膜卵"| C(("节点丙"))
+    C --> Z["蜥蜴"]
+    C -->|"毛发"| M["小鼠"]</pre>
+<p><em>五类脊椎动物的系统发育树：分支上标注的是该支系中出现的衍征。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 青蛙与鲈鱼、小鼠中的哪一个亲缘更近？</p>
+<p>找最近共同祖先：青蛙与小鼠交于节点乙，与鲈鱼交于更古老的节点甲。因此青蛙与<strong>小鼠</strong>亲缘更近，尽管青蛙的生活环境看似更接近鱼类。</p>
+<p><strong>问题2：</strong> 两棵候选树如何取舍？</p>
+<p>常用<strong>简约法</strong>：优先选择所需性状变化次数最少的树。上图中4个性状各只需变化1次，共4次。若改把青蛙与鲈鱼归为一支，且这一支与蜥蜴—小鼠支互为姐妹群，则四肢必须独立起源两次（或起源后在鲈鱼中丢失），总数至少为5次，故应选原树。</p>
+<p><strong>解题提醒：</strong> 节点处的祖先并不是某个现存物种，例如小鼠并非由蜥蜴进化而来。绕节点旋转分支也不会改变亲缘关系。若形态与DNA证据冲突，应考虑趋同进化，并用更多数据检验这一假说。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

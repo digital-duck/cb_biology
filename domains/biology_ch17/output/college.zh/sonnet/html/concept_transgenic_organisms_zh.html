@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transgenic Organisms | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="转基因生物">转基因生物</h2>
+<p><strong>定义。</strong> 转基因生物(transgenic organism)是指基因组中被人为导入了来自另一物种的重组DNA(称为转基因,transgene)的生物,并且该基因能够在受体中稳定遗传和表达。其基本思路是:遗传密码在生物界高度通用,因此一个物种的基因在另一个物种的细胞中通常能被转录、翻译成相同的蛋白质。</p>
+<p>构建转基因生物的典型流程包括:(1)用限制性内切酶切取目的基因;(2)用DNA连接酶将其插入载体(如质粒、农杆菌Ti质粒或病毒载体),并配上适合受体的启动子和标记基因;(3)通过转化、基因枪、显微注射等方法导入受体细胞;(4)借助标记(如抗生素抗性)筛选成功转化的细胞;(5)培养成完整个体,并验证转基因的整合与表达。</p>
+<p><strong>应用方向。</strong> 一类是生产蛋白质药物,例如把人胰岛素基因导入大肠杆菌或酵母;另一类是改良农作物性状,例如抗虫、抗除草剂或营养强化。</p>
+<p><strong>例题。</strong> 苏云金芽孢杆菌(<em>Bacillus thuringiensis</em>)的<em>cry</em>基因编码一种Bt毒素蛋白,它只在某些昆虫的碱性中肠中被激活,会破坏肠道上皮细胞。试说明如何用该基因培育抗虫玉米。</p>
+<p><em>解:</em></p>
+<li><strong>取基因:</strong> 从<em>B. thuringiensis</em>中分离<em>cry</em>基因,并按植物密码子偏好进行优化。</li>
+<li><strong>构建载体:</strong> 把基因接在植物可用的启动子(如花椰菜花叶病毒的35S启动子)之后,并加入除草剂或抗生素抗性标记基因,再插入农杆菌Ti质粒的T-DNA区。</li>
+<li><strong>转化:</strong> 用农杆菌感染玉米幼胚愈伤组织,T-DNA携带转基因整合进植物染色体。</li>
+<li><strong>筛选与再生:</strong> 在含选择剂的培养基上只有转化细胞存活,再经植物激素诱导分化为完整植株。</li>
+<li><strong>验证:</strong> 用PCR检测转基因,用ELISA或蛋白质印迹检测Bt蛋白的表达,并做田间虫害试验。</li>
+<p>结果:玉米螟幼虫取食后中肠受损而死亡,而人类和其他脊椎动物的消化道为酸性且缺乏相应受体,因此不受同样影响。</p>
+<p><strong>问题解决应用。</strong> 一个常见的计算是估算转基因的拷贝数或遗传方式。假设某转基因植株只在一条染色体上插入了一个拷贝(杂合子,$T/-$),让它自交,则后代的预期比例为:</p>
+$$T/T : T/- : -/- = 1 : 2 : 1$$
+<p>带有转基因的个体占 $\frac{3}{4}$,不带的占 $\frac{1}{4}$。若自交后代 100 株中约 75 株表现抗性,说明是单位点插入;若抗性比例约为 $\frac{15}{16}\approx 94\%$,则提示有两个独立遗传的插入位点。这样,仅凭表型比例就能判断转基因的整合情况,是育种中的常规检验。</p>
+<p><strong>使用中的考量。</strong> 评估转基因生物时还需关注:基因向野生近缘种的流动、靶标害虫产生抗性(因此常采用"庇护所"策略,即在附近种植非Bt作物)、标记基因的安全性,以及食品安全评价与标识制度。这些问题需要结合具体性状和环境逐案分析。</p>
+<pre class="mermaid">flowchart LR
+A["分离目的基因"] --> B["插入载体并加启动子"]
+B --> C["导入受体细胞"]
+C --> D["标记筛选转化细胞"]
+D --> E["再生为完整个体"]
+E --> F["检测整合与表达"]</pre>
+<p><em>图:构建转基因生物的基本流程,从分离目的基因到检测转基因的整合与表达。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

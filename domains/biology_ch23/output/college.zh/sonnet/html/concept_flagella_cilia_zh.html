@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flagella Cilia | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="flagella-cilia">Flagella Cilia</h2>
+<p><strong>定义</strong>：鞭毛（flagella）与纤毛（cilia）是由细胞骨架构成、伸出细胞表面的运动细胞器。真核生物的两者结构相同：质膜包裹着轴丝（axoneme），轴丝呈“9+2”排列，即9组二联体微管环绕2条中央微管，基部锚定于基体（9组三联体微管）。动力蛋白（dynein）水解ATP，使相邻二联体发生相对滑动；连接蛋白限制滑动，于是滑动转化为弯曲。</p>
+<p>鞭毛通常长而少，做波浪状摆动；纤毛短而多，像划桨一样协调拍打（有力划动后弯曲回复）。另有不参与运动的初级纤毛（“9+0”），主要负责感受信号。注意：细菌鞭毛完全不同，它由鞭毛蛋白构成，没有膜包裹，靠质子（或钠离子）梯度驱动基部马达旋转。</p>
+<pre class="mermaid">flowchart LR
+    A["ATP水解"] --> B["动力蛋白臂沿相邻二联体行走"]
+    B --> C["二联体产生滑动趋势"]
+    C --> D["连接蛋白限制滑动"]
+    D --> E["轴丝弯曲"]
+    E --> F["细胞运动或推动液体"]</pre>
+<p><em>真核鞭毛与纤毛的运动机制：微管滑动被转化为弯曲。</em></p>
+<p><strong>例题</strong>：某精子长约 $60\ \mu\text{m}$，游动速度为 $50\ \mu\text{m/s}$。游过 $15\ \text{cm}$ 需多长时间？</p>
+<p>解：$15\ \text{cm} = 1.5\times10^{5}\ \mu\text{m}$，故</p>
+$$t=\frac{1.5\times10^{5}\ \mu\text{m}}{50\ \mu\text{m/s}}=3000\ \text{s}=50\ \text{min}$$
+<p>这是假设直线匀速游动的理想估算。实际上，精子在女性生殖道内的运输还依赖肌肉收缩和液体流动，所需时间可能明显不同。</p>
+<p><strong>解题应用</strong>：一名患者反复发生呼吸道感染，且精子不能游动。电镜显示轴丝缺少动力蛋白臂。请解释原因。</p>
+<p>分析步骤：</p>
+<li><strong>找共同结构</strong>：气管纤毛与精子鞭毛都以“9+2”轴丝为核心。</li>
+<li><strong>定位缺陷</strong>：缺少动力蛋白臂，ATP的化学能无法转化为微管滑动，轴丝难以弯曲。</li>
+<li><strong>推断后果</strong>：气管纤毛无法清除黏液和病原体，导致反复感染；精子无法游动，导致不育。</li>
+<p>这类疾病称为原发性纤毛运动障碍。</p>
+<p><strong>迁移练习</strong>：若用实验去除连接蛋白，但保留动力蛋白和ATP，会发生什么？答案：二联体会持续相对滑动，轴丝伸长散开，而不是弯曲。这说明运动既需要“动力”，也需要“约束”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

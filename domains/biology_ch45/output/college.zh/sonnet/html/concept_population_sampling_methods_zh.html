@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population Sampling Methods | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="population-sampling-methods">Population Sampling Methods</h2>
+<p><strong>种群抽样法</strong>是通过调查种群的一部分来推断整体数量或密度的方法。逐一清点往往费时费力，甚至无法做到。常用方法有两种：</p>
+<li><strong>样方法</strong>：适用于植物和活动能力弱的生物。在研究区域内<strong>随机</strong>设置若干面积相同的样方，计数后求平均密度，再乘以总面积。</li>
+<li><strong>标记重捕法</strong>：适用于活动能力强的动物。先捕获 $M$ 只个体，标记后放回；待其与种群充分混合后，再捕获 $C$ 只，其中带标记的有 $R$ 只。假设重捕样本中的标记比例等于整个种群中的标记比例，即 $\frac{R}{C}=\frac{M}{N}$，则种群数量估计值为</li>
+$$N=\frac{M\times C}{R}$$
+<p>该方法还要求调查期间种群没有明显的出生、死亡、迁入和迁出，标记不脱落，且标记不影响个体的存活和被捕概率。</p>
+<h3 id="例题">例题</h3>
+<p><strong>样方法：</strong> 一块 $100\ \text{m}\times 50\ \text{m}$ 的草地上随机设置 10 个 $1\ \text{m}^2$ 的样方，蒲公英株数分别为 3、5、2、4、6、3、4、5、2、6。</p>
+<p>平均密度为 $40\div 10=4$ 株/m²，总面积为 $5000\ \text{m}^2$，因此估计共有 $4\times 5000=20000$ 株。</p>
+<p><strong>标记重捕法：</strong> 第一次捕获并标记 80 只田鼠，第二次捕获 60 只，其中 12 只带标记：</p>
+$$N=\frac{80\times 60}{12}=400\ \text{只}$$
+<h3 id="解题应用">解题应用</h3>
+<p>解题时可按三步思考：<strong>选方法、做计算、查偏差</strong>。</p>
+<p><strong>问题：</strong> 在上述田鼠调查中，若田鼠被捕一次后会躲避陷阱，估计值会偏高还是偏低？</p>
+<p><strong>分析：</strong> 躲避陷阱使标记个体更难被重捕，$R$ 偏小。由于 $R$ 在分母上，$N$ 会<strong>偏高</strong>。例如，若 $R$ 由 12 降为 8，估计值就从 400 升至 600。反之，如果诱饵让田鼠更愿意再次进入陷阱，$R$ 偏大，$N$ 会偏低。</p>
+<p><strong>练习：</strong> 要调查某池塘中的鱼，第一次标记 50 条，第二次捕获 40 条，其中 5 条有标记。请估计鱼的数量；若部分标记在重捕前脱落，结果会怎样偏差？</p>
+<p><strong>答案：</strong> $N=\frac{50\times 40}{5}=400$ 条。标记脱落使观察到的 $R$ 偏小，因此数量会被高估。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

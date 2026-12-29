@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="translation">Translation</h2>
+<p><strong>Translation</strong> is the process by which a ribosome builds a polypeptide using the nucleotide sequence of a messenger RNA (mRNA) as its template. The ribosome reads the mRNA $5' \to 3'$ in non-overlapping triplets called <strong>codons</strong> and assembles the protein from its N-terminus to its C-terminus. Transfer RNAs (tRNAs) act as adapters: each carries a specific amino acid and has an <strong>anticodon</strong> that base-pairs antiparallel with a codon.</p>
+<p>Translation has three stages:</p>
+<li><strong>Initiation:</strong> The ribosomal subunits, mRNA, and an initiator tRNA assemble at a start codon, usually AUG (methionine).</li>
+<li><strong>Elongation:</strong> A matching tRNA enters the A site, a peptide bond forms with the chain held in the P site, and the ribosome shifts one codon. Empty tRNAs leave through the E site.</li>
+<li><strong>Termination:</strong> A stop codon (UAA, UAG, or UGA) recruits a release factor, which frees the polypeptide.</li>
+<pre class="mermaid">flowchart LR
+    A["Initiation: assemble at AUG"] --> B["tRNA enters A site"]
+    B --> C["Peptide bond forms"]
+    C --> D["Ribosome moves one codon"]
+    D -->|"Sense codon"| B
+    D -->|"Stop codon"| E["Termination: protein released"]</pre>
+<p><em>The elongation cycle repeats until a stop codon reaches the A site.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Translate this mRNA:</p>
+$$5'\text{-GCAUGUUUGGCAAAUAAGC-}3'$$
+<p><strong>Step 1:</strong> Find the first AUG, which sets the reading frame.</p>
+<p><strong>Step 2:</strong> Group the bases into codons from that point: GC | AUG · UUU · GGC · AAA · UAA | GC</p>
+<p><strong>Step 3:</strong> Use the genetic code: AUG = Met, UUU = Phe, GGC = Gly, AAA = Lys, UAA = stop.</p>
+<p>The product is <strong>Met–Phe–Gly–Lys</strong>. It has four amino acids and three peptide bonds. The bases before AUG and after UAA are not translated.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In the mRNA above, a mutation inserts one U immediately after the AUG. What happens to the protein?</p>
+<p><strong>Solution:</strong> Regroup every codon downstream of the insertion:</p>
+<p>AUG · UUU · UGG · CAA · AUA · AGC</p>
+<p>This reads Met–Phe–Trp–Gln–Ile–Ser. The insertion causes a <strong>frameshift</strong>: Phe happens to be unchanged, but every later amino acid differs. The original UAA is no longer in frame, so translation continues until the ribosome meets a new stop codon or reaches the end of the mRNA.</p>
+<p><strong>Strategy for similar problems:</strong> Locate the start codon, mark triplets, and stop at the first <em>in-frame</em> stop codon. For mutations, rewrite the sequence before regrouping. A substitution changes at most one codon, whereas an insertion or deletion whose length is not a multiple of three shifts the reading frame.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

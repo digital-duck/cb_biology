@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plasmogamy | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plasmogamy">Plasmogamy</h2>
+<p><strong>定义。</strong> 质配（plasmogamy）是指两个可亲和的单倍体真菌细胞（或菌丝）融合细胞质，而细胞核暂不融合。它是真菌有性生殖的第一步，之后依次是核配（karyogamy，两核融合为二倍体核）和减数分裂。</p>
+<p>质配后，来自双亲的两种细胞核共存于同一细胞质中，这种状态称为异核体；若每个细胞中恰好含有两个遗传来源不同的核，则称为双核体，记作 $n+n$。它不同于二倍体 $2n$：两套染色体分处两个核中。双核阶段的长短因类群而异：子囊菌中通常较短，担子菌中可持续数年；有些真菌则没有典型的双核阶段。</p>
+<p><strong>例题：蘑菇的生活史</strong></p>
+<p>两条可亲和的单倍体菌丝 A 和 B 相遇。请判断各阶段的倍性。</p>
+<li>担孢子萌发形成单核菌丝：$n$。</li>
+<li>A 与 B 发生质配，形成双核菌丝：$n+n$。</li>
+<li>双核菌丝经有丝分裂生长，并形成子实体（蘑菇）：仍为 $n+n$。许多担子菌靠锁状联合保证每个子细胞都分到两种核。</li>
+<li>菌褶的担子中发生核配：$2n$。</li>
+<li>合子核立即进行减数分裂，产生担孢子：$n$。</li>
+<p>可见，蘑菇的绝大部分细胞是双核的，真正的二倍体阶段只出现在担子中。</p>
+<p><strong>解题应用：用互补实验区分状态</strong></p>
+<p><strong>问题：</strong> 某丝状真菌的菌株甲不能合成精氨酸（$arg^-\,leu^+$），菌株乙不能合成亮氨酸（$arg^+\,leu^-$）。两者单独在基本培养基上都不生长，混合培养后却长出菌丝，镜检发现每个细胞有两个核。发生了什么？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>看核的数目。</strong> 每个细胞有两个独立的核，说明已发生质配，但尚未发生核配。</li>
+<li><strong>解释生长原因。</strong> 甲核提供正常的 $leu^+$ 基因，乙核提供正常的 $arg^+$ 基因。两种基因产物在共同的细胞质中发挥作用，弥补了彼此的缺陷，这就是互补。</li>
+<li><strong>排除其他可能。</strong> 基因重组要到核配和减数分裂时才会系统地发生，因此生长本身并不代表两套基因已经重组。</li>
+<p><strong>结论：</strong> 该菌丝为 $n+n$ 的双核体。若将其中的单个核分离到不同细胞中培养，预期仍会得到原来的两种缺陷型。</p>
+<p><strong>自测：</strong> 若每个单倍体核的 DNA 含量为 $1C$，那么处于 $G_1$ 期的双核细胞总 DNA 含量是多少？它是二倍体吗？（答案：$2C$；不是。DNA 总量与二倍体细胞相同，但两套染色体位于不同的核中。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

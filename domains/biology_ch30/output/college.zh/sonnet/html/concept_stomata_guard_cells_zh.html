@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stomata Guard Cells | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="stomata-guard-cells">Stomata Guard Cells</h2>
+<p><strong>气孔</strong>（stoma，复数 stomata）是叶和茎表皮上的小孔，由一对<strong>保卫细胞</strong>（guard cells）围成。气孔让 $\mathrm{CO_2}$ 进入叶内供光合作用使用，同时释放 $\mathrm{O_2}$ 和水蒸气（蒸腾作用）。植物因此面临权衡：开孔能获得碳，但会失水。</p>
+<p>保卫细胞通过改变<strong>膨压</strong>控制开闭：</p>
+<li><strong>张开</strong>：光照（尤其是蓝光）激活质膜上的 $\mathrm{H^+}$-ATP 酶，将 $\mathrm{H^+}$ 泵出细胞。膜超极化后，$\mathrm{K^+}$ 流入，$\mathrm{Cl^-}$ 和苹果酸根等阴离子也在细胞内积累。溶质势下降，水随之进入，细胞膨胀。</li>
+<li><strong>关闭</strong>：干旱时，脱落酸（ABA）使胞内 $\mathrm{Ca^{2+}}$ 升高，阴离子和 $\mathrm{K^+}$ 外流，水随后流出，细胞变软。</li>
+<p>膨胀为什么能“撑开”小孔？典型双子叶植物的肾形保卫细胞内侧壁较厚，纤维素微纤丝呈放射状排列，限制细胞变粗，使其主要沿长度方向伸长。两个细胞两端相连，于是向外弯曲，中间的孔隙随之打开。</p>
+<h3 id="例题-水往哪里流">例题：水往哪里流？</h3>
+<p>保卫细胞的溶质势 $\psi_s=-2.0\ \mathrm{MPa}$，压力势 $\psi_p=0.5\ \mathrm{MPa}$；邻近表皮细胞的水势为 $-1.0\ \mathrm{MPa}$。</p>
+<p><strong>第一步</strong>：计算保卫细胞的水势。</p>
+$$\psi=\psi_s+\psi_p=-2.0+0.5=-1.5\ \mathrm{MPa}$$
+<p><strong>第二步</strong>：水从水势高处流向水势低处。由于 $-1.0>-1.5$，水进入保卫细胞，气孔趋于张开。</p>
+<p><strong>第三步</strong>：假设 $\psi_s$ 和邻近细胞水势保持不变，平衡时保卫细胞的 $\psi=-1.0\ \mathrm{MPa}$，因此</p>
+$$\psi_p=-1.0-(-2.0)=1.0\ \mathrm{MPa}$$
+<p>膨压从 0.5 升至 1.0 MPa。</p>
+<h3 id="解题应用-预测突变体的表现">解题应用：预测突变体的表现</h3>
+<p><strong>问题</strong>：某突变植株的保卫细胞无法响应 ABA。停止浇水后，它与野生型相比会怎样？</p>
+<p><strong>分析思路</strong>：沿因果链逐步推理。</p>
+<li>土壤缺水，植株的 ABA 水平上升。</li>
+<li>野生型的保卫细胞响应 ABA，排出离子和水，气孔关闭。</li>
+<li>突变体缺少这一响应，气孔关闭不充分，蒸腾失水更多。</li>
+<p><strong>结论</strong>：突变体会更早萎蔫。在干旱初期，它吸收的 $\mathrm{CO_2}$ 可能较多，但随着严重脱水，光合作用和生长都会受损。</p>
+<p><strong>自测</strong>：若用药物抑制 $\mathrm{H^+}$-ATP 酶，光照下气孔还能正常张开吗？请按“质子外排 → 离子吸收 → 水势变化 → 膨压变化”的顺序说明理由。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gross Primary Productivity | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gross-primary-productivity">Gross Primary Productivity</h2>
+<p><strong>总初级生产力</strong>（gross primary productivity, GPP）是指光合初级生产者在单位面积（或体积）、单位时间内，通过光合作用把光能转化为化学能的总速率。常用单位有 $\text{kcal}\cdot\text{m}^{-2}\cdot\text{yr}^{-1}$（能量）或 $\text{g C}\cdot\text{m}^{-2}\cdot\text{yr}^{-1}$（固定的碳）。</p>
+<p>生产者固定的能量并不会全部变成生物量，其中一部分会被自身的细胞呼吸（$R$）消耗。剩下的部分称为<strong>净初级生产力</strong>（NPP）：</p>
+$$\text{GPP}=\text{NPP}+R$$
+<p>只有 NPP 能用于生长、繁殖，并可供消费者和分解者利用。</p>
+<h3 id="例题-黑白瓶法">例题：黑白瓶法</h3>
+<p>从池塘取水，测得初始溶解氧为 $8.0\ \text{mg/L}$。将水样分装入透光的白瓶和遮光的黑瓶，放回原处 24 小时后，白瓶为 $10.0\ \text{mg/L}$，黑瓶为 $5.0\ \text{mg/L}$。求 GPP。</p>
+<li>黑瓶中只进行呼吸：$R = 8.0-5.0 = 3.0$</li>
+<li>白瓶中光合与呼吸同时进行：$\text{NPP} = 10.0-8.0 = 2.0$</li>
+<li>因此：$\text{GPP} = 2.0+3.0 = 5.0\ \text{mg O}_2\cdot\text{L}^{-1}\cdot\text{d}^{-1}$</li>
+<p>若按每释放 1 mol $\text{O}_2$ 固定 1 mol C 估算，则固定的碳量为 $5.0\times\dfrac{12}{32}\approx 1.9\ \text{mg C}\cdot\text{L}^{-1}\cdot\text{d}^{-1}$。</p>
+<p>注意：该方法假设黑瓶与白瓶中的呼吸速率相同，且瓶中呼吸包括水样里所有生物的呼吸，因此算出的 NPP 实际是整个瓶内群落的净值。</p>
+<h3 id="解题应用-能量利用效率">解题应用：能量利用效率</h3>
+<p>某水生生态系统每年接收太阳能 $1{,}700{,}000\ \text{kcal/m}^2$，生产者的 NPP 为 $8{,}800$，呼吸消耗为 $12{,}000$（单位均为 $\text{kcal}\cdot\text{m}^{-2}\cdot\text{yr}^{-1}$）。GPP 占入射光能的百分之多少？</p>
+<p><strong>第一步</strong>，求 GPP：$8{,}800+12{,}000=20{,}800$。</p>
+<p><strong>第二步</strong>，求效率：$\dfrac{20{,}800}{1{,}700{,}000}\times100\%\approx1.2\%$。</p>
+<p>可见只有很小一部分入射光能被固定，其余大多被反射、透过，或以热的形式散失。</p>
+<p><strong>解题提示：</strong> 先判断题目给出的是“总量”还是“净量”。“积累的有机物”“生物量增加”通常指净值；“光合作用固定或制造的总量”指 GPP。计算食物链可利用的能量时，应从 NPP 出发，而不是 GPP。</p>
+<p><strong>自测：</strong> 若一片森林的 GPP 不变，但升温使植物呼吸增强，NPP 会如何变化？（答：由 $\text{NPP}=\text{GPP}-R$ 可知，NPP 下降。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

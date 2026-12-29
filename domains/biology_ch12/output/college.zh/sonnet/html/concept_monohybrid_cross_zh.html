@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monohybrid Cross | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="monohybrid-cross">Monohybrid Cross</h2>
+<p><strong>单因子杂交</strong>（monohybrid cross）是指只追踪<strong>一种性状</strong>的遗传杂交。经典做法是让两个在该性状上表现不同的纯合（纯种）亲本（P代）交配，得到子一代（$F_1$），再让 $F_1$ 自交或互交，得到子二代（$F_2$）。</p>
+<p>若该性状由一对等位基因控制，且为完全显性，则 $F_1$ 全部表现<strong>显性性状</strong>，<strong>隐性性状</strong>在 $F_2$ 中重新出现。其原因是<strong>分离定律</strong>：形成配子时，成对的等位基因彼此分开，每个配子只得到其中一个。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆紫花（$P$）对白花（$p$）为显性。纯种紫花与纯种白花杂交，求 $F_2$ 的基因型和表现型比例。</p>
+<p><strong>第一步</strong>：亲本为 $PP \times pp$，$F_1$ 全部为 $Pp$（紫花）。</p>
+<p><strong>第二步</strong>：$F_1$ 互交（$Pp \times Pp$），双方各以 $\tfrac{1}{2}$ 的概率产生 $P$ 或 $p$ 配子。用庞氏表（Punnett square）组合：</p>
+<p>| 配子 | $P$ | $p$ | |:---:|:---:|:---:| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p><strong>第三步</strong>：统计结果。</p>
+<li>基因型比例：$PP : Pp : pp = 1:2:1$</li>
+<li>表现型比例：紫花 : 白花 $= 3:1$</li>
+<p>孟德尔实际得到 705 株紫花和 224 株白花，约为 $3.15:1$。比例是概率预期，实际数据会有随机波动。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：如何判断一株紫花豌豆的基因型？</strong></p>
+<p>采用<strong>测交</strong>，即让它与隐性纯合子 $pp$ 杂交：</p>
+<li>若亲本为 $PP$，后代全部开紫花。</li>
+<li>若亲本为 $Pp$，后代紫花与白花的预期比例为 $1:1$。</li>
+<p>只要出现一株白花后代，即可判定待测植株为 $Pp$。若后代全是紫花，则支持它是 $PP$，后代数量越多，结论越可靠。</p>
+<p><strong>问题2：从 $F_2$ 中任选一株紫花植株，它是杂合子的概率是多少？</strong></p>
+<p>已知它开紫花，应先排除 $pp$。剩下的 $PP : Pp = 1:2$，所以概率为 $\tfrac{2}{3}$，而不是 $\tfrac{1}{2}$。</p>
+<p><strong>解题要点</strong>：先确定显隐性，再写出亲本基因型和配子，最后按题目给出的条件计算比例。遇到不完全显性或共显性时，杂合子有独特的表现型，$Pp \times Pp$ 类型杂交的表现型比例变为 $1:2:1$，不能直接套用 $3:1$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

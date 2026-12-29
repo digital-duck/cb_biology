@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Pressure | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blood-pressure">Blood Pressure</h2>
+<p><strong>Blood pressure</strong> is the force per unit area that blood exerts on vessel walls, usually measured in a large artery of the arm and reported in millimeters of mercury (mmHg). It is written as two numbers:</p>
+<li><strong>Systolic pressure:</strong> the peak pressure, reached while the ventricles contract.</li>
+<li><strong>Diastolic pressure:</strong> the minimum pressure, reached while the ventricles relax. It stays well above zero because stretched elastic arteries recoil and keep pushing blood forward.</li>
+<p>The difference between them is the <strong>pulse pressure</strong>. The average pressure driving blood to the tissues is the <strong>mean arterial pressure (MAP)</strong>. At resting heart rates, the heart spends about twice as long in diastole as in systole, so</p>
+$$\text{MAP} \approx P_{\text{dia}} + \tfrac{1}{3}(P_{\text{sys}} - P_{\text{dia}})$$
+<h3 id="worked-example">Worked Example</h3>
+<p>A resting adult has a reading of 138/86 mmHg.</p>
+<li>Pulse pressure: $138 - 86 = 52$ mmHg</li>
+<li>MAP: $86 + \frac{52}{3} \approx 103$ mmHg</li>
+<p>Under American College of Cardiology/American Heart Association categories, this falls in stage 1 hypertension (systolic 130–139 or diastolic 80–89). A diagnosis requires repeated, properly taken measurements, not a single reading.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>MAP depends on <strong>cardiac output</strong> (CO) and <strong>total peripheral resistance</strong> (TPR):</p>
+$$\text{MAP} \approx \text{CO} \times \text{TPR}, \qquad \text{CO} = \text{heart rate} \times \text{stroke volume}$$
+<p><strong>Problem:</strong> A person's heart rate is 70 beats/min and stroke volume is 70 mL. After blood loss, stroke volume drops to 50 mL and heart rate rises to 90 beats/min. By what percentage must TPR change to restore the original MAP?</p>
+<p><strong>Solution:</strong></p>
+<li>Initial CO: $70 \times 70 = 4900$ mL/min</li>
+<li>New CO: $90 \times 50 = 4500$ mL/min</li>
+<li>For MAP to stay constant, $\text{CO} \times \text{TPR}$ must stay constant:</li>
+$$\frac{\text{TPR}_{\text{new}}}{\text{TPR}_{\text{old}}} = \frac{4900}{4500} \approx 1.09$$
+<p>TPR must rise by about <strong>9%</strong>.</p>
+<p><strong>Interpretation:</strong> The faster heart rate only partly offsets the lower stroke volume, so arterioles must constrict to make up the difference. Because resistance in a vessel is proportional to $1/r^4$ (where $r$ is its radius), a small change has a large effect. If all resistance vessels narrowed equally, a radius decrease of only about 2% would be enough.</p>
+<p>This response is coordinated largely by the <strong>baroreceptor reflex</strong>: stretch sensors in the carotid arteries and aorta detect falling pressure, and the nervous system responds by increasing sympathetic activity. When solving similar problems, identify which variable changed first, then determine how the others must compensate.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electrical Synapse | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electrical-synapse">Electrical Synapse</h2>
+<p><strong>电突触</strong>（electrical synapse）是两个细胞的细胞膜通过<strong>缝隙连接</strong>（gap junction）直接相连的突触。两膜间距仅约 2–4 nm。每侧膜上的<strong>连接子</strong>（connexon，脊椎动物中由 6 个连接蛋白组成）彼此对接，形成贯通两个细胞质的通道。离子可直接从一个细胞流入另一个细胞，无需神经递质，因此它有以下特点：</p>
+<li><strong>快</strong>：几乎没有突触延迟；化学突触的延迟通常约为 0.5–1 ms 或更长。</li>
+<li><strong>多为双向</strong>：电流方向由两侧电位差决定（少数“整流型”电突触偏向单向导通）。</li>
+<li><strong>不放大</strong>：接收细胞的电位变化通常小于发送细胞。</li>
+<p>信号传递的强度常用<strong>耦合系数</strong>表示：</p>
+$$k=\frac{\Delta V_2}{\Delta V_1}$$
+<p>其中 $\Delta V_1$ 是受刺激细胞的电位变化，$\Delta V_2$ 是相邻细胞的电位变化。</p>
+<h3 id="例题">例题</h3>
+<p>向细胞 1 注入电流，使其电位从 $-70$ mV 降到 $-90$ mV；同时细胞 2 从 $-70$ mV 降到 $-74$ mV。求耦合系数。</p>
+<p><strong>解</strong>：$\Delta V_1=-20$ mV，$\Delta V_2=-4$ mV，故</p>
+$$k=\frac{-4}{-20}=0.2$$
+<p>注意，这里传递的是<strong>超极化</strong>信号。电突触能把这种电位变化按比例（经衰减后）直接传给邻近细胞。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：单个输入能否引发动作电位？</strong> 设细胞 2 静息电位为 $-70$ mV，阈值为 $-55$ mV。细胞 1 发放一个幅度 100 mV 的动作电位，对这种快速信号的有效耦合系数为 0.05。</p>
+<li>细胞 2 的去极化幅度：$0.05\times100=5$ mV</li>
+<li>膜电位峰值：$-70+5=-65$ mV，<strong>未达阈值</strong>。</li>
+<p>若有 3 个相同的相邻细胞同时发放，并近似认为效应可线性叠加，则电位达到 $-70+15=-55$ mV，刚好到达阈值。可见电突触有利于<strong>同步活动</strong>和对同时输入的整合。</p>
+<p>需注意，细胞膜的电容使快速变化的信号比缓慢信号衰减得更多（低通滤波），所以不能直接把例题中的 $k=0.2$ 套用到动作电位上。</p>
+<p><strong>问题 2：如何判断一个未知连接是哪种突触？</strong> 可检验三项证据：</p>
+<li>去除细胞外 $\text{Ca}^{2+}$ 后信号仍能传递 → 支持电突触（化学突触的递质释放依赖 $\text{Ca}^{2+}$ 内流）。</li>
+<li>超极化电流也能传到另一细胞 → 支持电突触。</li>
+<li>延迟极短，且缝隙连接阻断剂能削弱信号 → 进一步支持电突触。</li>
+<p>实际判断应综合多项结果，因为有些神经元之间同时存在电突触和化学突触。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

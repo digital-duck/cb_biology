@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kinase | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="kinase">Kinase</h2>
+<p>A <strong>kinase</strong> is an enzyme that transfers a phosphate group, usually the terminal (γ) phosphate of ATP, to another molecule, called the <strong>substrate</strong>. This process is <strong>phosphorylation</strong>:</p>
+$$\text{substrate–OH} + \text{ATP} \xrightarrow{\text{kinase, Mg}^{2+}} \text{substrate–O–PO}_3^{2-} + \text{ADP} + \text{H}^+$$
+<p>The $\text{Mg}^{2+}$ ion helps position ATP and shield its negative charges. A phosphate group adds bulk and negative charge, which can change a protein's shape and activity or keep a small molecule inside the cell. <strong>Protein kinases</strong> typically phosphorylate serine, threonine, or tyrosine side chains. <strong>Phosphatases</strong> reverse the process by removing phosphates with water; they do not regenerate ATP.</p>
+<pre class="mermaid">flowchart LR
+    A[Inactive or active substrate] -->|Kinase: ATP to ADP| B[Phosphorylated substrate]
+    B -->|Phosphatase: releases phosphate| A</pre>
+<p><em>A kinase adds a phosphate and a phosphatase removes it. Whether phosphorylation activates or inhibits depends on the protein.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>In the first step of glycolysis, <strong>hexokinase</strong> phosphorylates glucose. We can estimate the standard free-energy change by splitting the reaction into two parts:</p>
+<p>| Reaction | $\Delta G^{\circ\prime}$ (kJ/mol) | |---|---| | Glucose + $\text{P}_i$ → glucose 6-phosphate + $\text{H}_2\text{O}$ | $+13.8$ | | ATP + $\text{H}_2\text{O}$ → ADP + $\text{P}_i$ | $-30.5$ | | <strong>Glucose + ATP → glucose 6-phosphate + ADP</strong> | $\mathbf{-16.7}$ |</p>
+<p>The negative total shows that coupling makes phosphorylation favorable under standard biochemical conditions. The enzyme speeds the reaction but does not change $\Delta G^{\circ\prime}$. It also transfers phosphate directly to glucose, so free $\text{P}_i$ is never released. The charged product cannot easily leave the cell.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A transcription factor is active only when unphosphorylated. A researcher adds a drug that blocks the kinase acting on it. What happens to target-gene expression, assuming the factor activates those genes and phosphatases still work?</p>
+<p><strong>Solution:</strong> Trace the chain one link at a time.</p>
+<li>Blocking the kinase reduces the addition of phosphates.</li>
+<li>Phosphatases continue removing them, so more of the factor becomes unphosphorylated.</li>
+<li>The unphosphorylated form is active, so target-gene expression <strong>increases</strong>.</li>
+<p>The common mistake is assuming that phosphorylation always switches a protein on. First determine which form is active, then predict how the change in kinase activity shifts the balance between forms.</p>
+<p><strong>Try it:</strong> If the drug instead blocked the phosphatase, what would happen? The phosphorylated, inactive form would accumulate, so expression would decrease.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

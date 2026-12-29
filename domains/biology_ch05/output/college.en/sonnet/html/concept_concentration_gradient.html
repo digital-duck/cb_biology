@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concentration Gradient | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="concentration-gradient">Concentration Gradient</h2>
+<p>A <strong>concentration gradient</strong> exists when the concentration of a substance differs from one region of space to another. Its size is the change in concentration divided by the distance over which that change occurs:</p>
+$$\text{gradient} = \frac{\Delta C}{\Delta x}$$
+<p>A large difference across a short distance gives a <strong>steep</strong> gradient, while the same difference spread over a long distance gives a <strong>shallow</strong> one.</p>
+<p>Gradients matter because particles move randomly. More particles leave a crowded region than return from a sparse one, producing a <strong>net</strong> movement from high to low concentration called <strong>diffusion</strong>. Fick's first law describes the flux $J$, the amount crossing a unit area per unit time:</p>
+$$J = -D\,\frac{\Delta C}{\Delta x}$$
+<p>Here $D$ is the diffusion coefficient, and the negative sign shows that net movement is "down" the gradient.</p>
+<pre class="mermaid">flowchart LR
+    A["High concentration"] -->|"Net diffusion (down the gradient)"| B["Low concentration"]
+    B -->|"Active transport (uses energy)"| A</pre>
+<p><em>Diffusion moves a substance down its gradient, while moving it up the gradient requires energy.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Sucrose concentration falls from $0.50\ \text{mol/L}$ to $0.10\ \text{mol/L}$ over $2.0\ \text{cm}$ of water. Find the flux, using $D = 5.2 \times 10^{-6}\ \text{cm}^2/\text{s}$.</p>
+<p><strong>1. Find the gradient,</strong> taking $x$ to increase from the concentrated end:</p>
+$$\frac{\Delta C}{\Delta x} = \frac{0.10 - 0.50}{2.0} = -0.20\ \text{mol L}^{-1}\text{cm}^{-1}$$
+<p><strong>2. Match units.</strong> Since $1\ \text{L} = 1000\ \text{cm}^3$, the gradient is $-2.0 \times 10^{-4}\ \text{mol/cm}^4$.</p>
+<p><strong>3. Apply Fick's law:</strong></p>
+$$J = -(5.2 \times 10^{-6})(-2.0 \times 10^{-4}) \approx 1.0 \times 10^{-9}\ \text{mol cm}^{-2}\text{s}^{-1}$$
+<p>The positive sign confirms movement toward the dilute end.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>In the lungs, oxygen diffuses from the air sacs into the blood across a thin barrier. Suppose disease doubles the barrier's thickness. What happens to oxygen flux?</p>
+<p>With the concentration difference and $D$ unchanged, doubling $\Delta x$ halves the gradient, so flux falls by half. To restore the original flux, the concentration difference would have to double. This is one reason supplemental oxygen helps some patients: raising oxygen levels in the air sacs steepens the gradient.</p>
+<p>When solving similar problems, ask three questions: Which side is more concentrated? Over what distance does the change occur? Is anything, such as blood flow or active transport, maintaining the difference? Without such maintenance, diffusion gradually evens out concentrations until net movement stops, although individual particles keep moving.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

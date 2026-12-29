@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activator | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="activator">Activator</h2>
+<p><strong>Activator（激活蛋白）</strong> 是一类结合在原核生物启动子区域内或其附近的 DNA 结合蛋白，作用是<strong>提高基因的转录速率</strong>，这种调控方式称为<strong>正调控</strong>。</p>
+<p>许多启动子本身较"弱"：其 $-35$ 区和 $-10$ 区偏离共有序列，RNA 聚合酶难以有效结合。激活蛋白通常结合在启动子上游，一边识别特定的 DNA 序列，一边与 RNA 聚合酶相互作用，从而帮助聚合酶结合或启动转录。很多激活蛋白还受小分子（效应物）控制，效应物改变蛋白构象，决定它能否结合 DNA。</p>
+<h3 id="实例-大肠杆菌的-cap-与-lac-操纵子">实例：大肠杆菌的 CAP 与 <em>lac</em> 操纵子</h3>
+<p>CAP（分解代谢物激活蛋白，又称 CRP）是经典的激活蛋白：</p>
+<li>葡萄糖缺乏时，细胞内 cAMP 浓度升高。</li>
+<li>cAMP 与 CAP 结合，使 CAP 能够结合到 <em>lac</em> 启动子上游的特定位点。</li>
+<li>CAP 与 RNA 聚合酶接触，增强聚合酶与启动子的结合。</li>
+<li>若同时存在乳糖，阻遏蛋白脱离操纵基因，<em>lac</em> 基因便大量转录。</li>
+<pre class="mermaid">flowchart LR
+    A["葡萄糖缺乏"] --> B["cAMP 升高"]
+    B --> C["cAMP-CAP 复合物"]
+    C --> D["结合启动子上游"]
+    D --> E["招募 RNA 聚合酶"]
+    E --> F["转录增强"]</pre>
+<p><em>图：葡萄糖缺乏时，cAMP-CAP 激活 lac 操纵子转录的过程（前提是乳糖存在，阻遏蛋白已解除抑制）。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某突变株的 CAP 无法结合 cAMP。在"无葡萄糖、有乳糖"的培养基中，<em>lac</em> 操纵子的表达会怎样？</p>
+<p><strong>分析思路：</strong> 分别判断两个开关。</p>
+<li><strong>负调控开关：</strong> 乳糖存在，其衍生物别乳糖使阻遏蛋白失活，因此转录没有被阻断。</li>
+<li><strong>正调控开关：</strong> 虽然无葡萄糖使 cAMP 升高，但突变的 CAP 无法结合 cAMP，因而不能有效结合 DNA，激活作用丧失。</li>
+<p><strong>结论：</strong> <em>lac</em> 基因仍可转录，但只维持<strong>较低水平</strong>，细菌利用乳糖的生长会明显变慢。</p>
+<p><strong>解题要点：</strong> 阻遏蛋白决定转录"能否进行"，激活蛋白决定转录"有多强"（这是针对 <em>lac</em> 系统的简化记法）。遇到调控题时，先列出各种糖是否存在，再逐一判断每个调控蛋白是否结合 DNA，最后综合得出表达水平。</p>
+<p><strong>自测：</strong> 若葡萄糖和乳糖同时存在，表达水平如何？（答案：低。阻遏蛋白虽已解除，但 cAMP 浓度低，CAP 无法激活转录。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

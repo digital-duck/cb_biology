@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metamorphosis | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="变态发育">变态发育</h2>
+<p><strong>定义。</strong> 变态发育(metamorphosis)是指动物在胚后发育过程中,由幼体经历显著的形态、生理与生态变化,转变为成体的过程。变态通常由激素调控:昆虫主要受<strong>蜕皮激素</strong>(20-羟基蜕皮酮)与<strong>保幼激素</strong>的比例控制;两栖类则主要受<strong>甲状腺激素</strong>($T_3$、$T_4$)驱动。变态常伴随细胞程序性死亡(如蝌蚪尾部退化)与成体器官原基的增殖分化。</p>
+<p><strong>两种主要类型。</strong></p>
+<li><strong>完全变态</strong>:经历卵、幼虫、蛹、成虫四个阶段,如蝴蝶、甲虫、蝇类。幼虫与成虫在形态和食性上差异极大。</li>
+<li><strong>不完全变态</strong>:经历卵、若虫、成虫三个阶段,没有蛹期,如蝗虫、蜻蜓。若虫外形与成虫相似,经多次蜕皮逐渐长出翅与生殖器官。</li>
+<pre class="mermaid">flowchart LR
+    A[卵] --> B[幼虫]
+    B --> C[蛹]
+    C --> D[成虫]
+    A --> E[若虫]
+    E --> F[成虫]</pre>
+<p><em>图示:完全变态(卵→幼虫→蛹→成虫)与不完全变态(卵→若虫→成虫)的发育阶段对比。</em></p>
+<p><strong>例题。</strong> 实验人员给烟草天蛾(<em>Manduca sexta</em>)的末龄幼虫注射保幼激素类似物,结果会怎样?</p>
+<p><em>分析:</em> 昆虫在幼虫期血液中保幼激素水平较高,此时蜕皮激素引起的蜕皮仍保持幼虫性状;到末龄幼虫时保幼激素水平下降,蜕皮激素脉冲才促使化蛹。人为补充保幼激素类似物,会维持高水平的保幼激素,因此幼虫下一次蜕皮时不能正常化蛹,可能形成超龄幼虫或畸形的“幼虫—蛹”中间体。结论:<strong>保幼激素决定“蜕皮后保持何种状态”,蜕皮激素决定“何时蜕皮”。</strong></p>
+<p><strong>问题解决应用。</strong> 某实验室切除蝌蚪的甲状腺,另一组蝌蚪的饲养水中加入甲状腺激素 $T_4$。请预测结果。</p>
+<li><strong>切除甲状腺组</strong>:缺乏甲状腺激素,蝌蚪能继续生长,但不能变态,最终成为超大型蝌蚪(永久幼体)。</li>
+<li><strong>添加 $T_4$ 组</strong>:甲状腺激素提前达到触发阈值,蝌蚪尾部被吸收、四肢长出、肺发育,在体型尚小时即提前变态,形成微型蛙。</li>
+<p><em>解题思路:</em> 先判断该动物属于哪一类变态,确定主导激素(昆虫看蜕皮激素/保幼激素比例,两栖类看甲状腺激素),再比较实验处理使激素水平升高还是降低,最后推断发育是被推迟、提前还是停滞。</p>
+<p><strong>小结。</strong> 变态使同一物种的幼体与成体占据不同生态位,减少种内竞争,但需要精确的激素时序控制。分析变态问题的关键,是识别激素信号如何决定发育“何时”发生以及“保持或改变何种形态”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

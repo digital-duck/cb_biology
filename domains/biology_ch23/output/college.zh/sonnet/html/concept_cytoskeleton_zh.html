@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cytoskeleton | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cytoskeleton">Cytoskeleton</h2>
+<p><strong>细胞骨架</strong>（cytoskeleton）是真核细胞质中由蛋白质纤维构成的动态网络，负责维持细胞形状、固定细胞器，并驱动细胞质、囊泡乃至整个细胞的运动。它能按需快速组装和解聚。</p>
+<p>| 类型 | 直径（约） | 蛋白亚基 | 主要功能 | |---|---|---|---| | 微丝 | 7 nm | 肌动蛋白 | 肌肉收缩、变形运动、胞质分裂 | | 中间丝 | 8–12 nm | 角蛋白等多种蛋白 | 抗拉伸、固定细胞核 | | 微管 | 25 nm | α/β-微管蛋白 | 囊泡运输、纺锤体、纤毛与鞭毛 |</p>
+<p>微丝和微管具有极性（正端与负端）。<strong>马达蛋白</strong>水解 ATP，沿纤维定向移动：肌球蛋白走微丝；驱动蛋白和动力蛋白走微管，前者多向正端，后者向负端。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一个神经元的轴突长 1 m。驱动蛋白以 $1\ \mu\text{m/s}$ 的速度将囊泡从胞体运到轴突末梢，每步前进 8 nm。运输需要多久？每秒走多少步？</p>
+<p><strong>解：</strong></p>
+$$t=\frac{1\ \text{m}}{1\times10^{-6}\ \text{m/s}}=1\times10^{6}\ \text{s}\approx 11.6\ \text{天}$$
+$$\text{步频}=\frac{1000\ \text{nm/s}}{8\ \text{nm/步}}=125\ \text{步/s}$$
+<p><strong>解读：</strong> 即使有马达蛋白主动运输，走完长轴突也要一周以上。若只靠扩散，所需时间会长得多，因为扩散时间大致与距离的平方成正比。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到“某药物作用于细胞骨架”类问题，可按三步推理：<strong>哪种纤维受影响 → 它承担什么功能 → 哪个过程会出错</strong>。</p>
+<p><strong>情境：</strong> 用秋水仙素处理正在分裂的细胞，它会结合微管蛋白，阻止微管组装。结果如何？</p>
+<p><strong>分析：</strong> 受影响的是微管；纺锤体由微管构成；纺锤体无法正常形成，染色体不能分离，细胞停滞在分裂中期。制作核型时正是利用这一点来积累中期细胞。</p>
+<p><strong>练习：</strong> 细胞松弛素 D 能阻止肌动蛋白聚合。动物细胞的染色体分离和胞质分裂，哪个受影响更直接？</p>
+<p><strong>答案：</strong> 胞质分裂。分裂沟的收缩依赖肌动蛋白和肌球蛋白组成的收缩环，而染色体分离主要依靠微管。因此细胞可能完成核分裂却不能一分为二，形成双核细胞。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

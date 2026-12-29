@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immunological Memory | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="免疫记忆">免疫记忆</h2>
+<p><strong>定义</strong></p>
+<p>免疫记忆是适应性免疫系统的一种能力：再次遇到曾接触过的抗原时，应答更快、更强，亲和力通常也更高。其基础是初次应答中经克隆扩增后存留下来的记忆B细胞和记忆T细胞，以及长期分泌抗体的浆细胞。</p>
+<p>与初次应答相比，再次应答有以下特点：</p>
+<li><strong>潜伏期短</strong>：抗体通常在1–3天内明显上升，初次应答则约需4–7天或更久。</li>
+<li><strong>峰值高</strong>：抗体浓度常高出10倍至百倍以上。</li>
+<li><strong>质量好</strong>：以IgG等类别转换后的抗体为主；经过生发中心的体细胞高频突变与选择，亲和力更高。</li>
+<pre class="mermaid">flowchart LR
+    A["首次接触抗原"] --> B["初始淋巴细胞克隆扩增"]
+    B --> C["效应细胞：清除病原体"]
+    B --> D["记忆细胞与长寿浆细胞"]
+    D --> E["再次接触同一抗原"]
+    E --> F["快速而强烈的再次应答"]</pre>
+<p><em>图示：初次应答同时产生效应细胞和长期存留的细胞，后者是再次应答与持续保护的基础。</em></p>
+<p><strong>示例解析</strong></p>
+<p>某人第0天首次接种抗原X疫苗，第14天抗体达峰，为100单位/mL。半年后加强接种，第5天已达2000单位/mL。</p>
+<p>问：这说明了什么？</p>
+<li>比较强度：$2000/100 = 20$，第5天的水平已是初次峰值的20倍。</li>
+<li>比较速度：用时远短于14天。</li>
+<li>结论：这是典型的再次应答，说明初次接种已建立免疫记忆。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：小鼠先接种抗原A。8周后同时注射抗原A和从未接触过的抗原B。一周后，两种抗体的水平和主要类别会有何差异？</p>
+<p><strong>分析思路</strong>：</p>
+<li>判断每种抗原的接触史：A是第二次，B是第一次。</li>
+<li>抗A：记忆细胞迅速活化，抗体水平高，以IgG为主。</li>
+<li>抗B：只能从初始淋巴细胞开始，抗体水平低，IgM占比较大。</li>
+<li>结论：记忆具有<strong>抗原特异性</strong>，对A的记忆不会明显增强对B的应答。</li>
+<p><strong>延伸思考</strong>：为什么接种过流感疫苗的人以后仍可能患流感？流感病毒的表面抗原会不断变异（抗原漂移），原有记忆细胞和抗体的识别效果随之下降；同时，血清抗体水平也会随时间减弱。因此，判断保护效果时应同时考虑两点：记忆是否仍然存在，以及它能否识别当前的毒株。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

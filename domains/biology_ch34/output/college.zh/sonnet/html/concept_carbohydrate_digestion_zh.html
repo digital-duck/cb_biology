@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbohydrate Digestion | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbohydrate-digestion">Carbohydrate Digestion</h2>
+<p><strong>碳水化合物消化</strong>是指多糖和双糖在消化酶催化下逐步水解,最终生成可被小肠吸收的<strong>单糖</strong>(葡萄糖、果糖、半乳糖)的过程。每断开一个糖苷键,消耗一分子水,例如:</p>
+$$\text{C}_{12}\text{H}_{22}\text{O}_{11} + \text{H}_2\text{O} \rightarrow 2\,\text{C}_6\text{H}_{12}\text{O}_6 \quad (\text{麦芽糖} \rightarrow \text{葡萄糖})$$
+<p>消化分阶段进行:</p>
+<li><strong>口腔</strong>:唾液α-淀粉酶开始切割淀粉内部的α-1,4糖苷键。</li>
+<li><strong>胃</strong>:胃酸使唾液淀粉酶逐渐失活;胃不分泌消化碳水化合物的酶。</li>
+<li><strong>小肠腔</strong>:胰α-淀粉酶将淀粉分解为麦芽糖、麦芽三糖和α-极限糊精(含α-1,6分支点)。</li>
+<li><strong>小肠刷状缘</strong>:膜结合酶完成最后一步。</li>
+<p>| 酶 | 底物 | 产物 | |---|---|---| | 麦芽糖酶 | 麦芽糖、麦芽三糖 | 葡萄糖 | | 异麦芽糖酶(α-糊精酶) | α-1,6糖苷键 | 葡萄糖 | | 蔗糖酶 | 蔗糖 | 葡萄糖 + 果糖 | | 乳糖酶 | 乳糖 | 葡萄糖 + 半乳糖 |</p>
+<p>纤维素由β-1,4糖苷键连接,人体没有相应的水解酶,因此它以膳食纤维的形式进入大肠。</p>
+<pre class="mermaid">flowchart LR
+    A[淀粉] -->|唾液与胰淀粉酶| B[麦芽糖、麦芽三糖、糊精]
+    B -->|刷状缘酶| C[葡萄糖]
+    D[蔗糖] -->|蔗糖酶| C
+    D -->|蔗糖酶| E[果糖]
+    F[乳糖] -->|乳糖酶| C
+    F -->|乳糖酶| G[半乳糖]
+    C --> H[小肠吸收]
+    E --> H
+    G --> H</pre>
+<p><em>图:淀粉与双糖逐步分解为单糖并被小肠吸收。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>:一餐含有淀粉、蔗糖和乳糖,完全消化后会吸收哪些单糖?</p>
+<p><strong>解答</strong>:逐一追踪来源。淀粉只由葡萄糖组成,故只产生葡萄糖;蔗糖产生葡萄糖和果糖;乳糖产生葡萄糖和半乳糖。因此吸收的是葡萄糖、果糖和半乳糖,其中葡萄糖有三个来源。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>:某人喝牛奶数小时后腹胀、腹泻,但吃米饭和含蔗糖的甜食没有不适。最可能缺乏哪种酶?</p>
+<p><strong>分析思路</strong>:</p>
+<li><strong>比较食物</strong>:米饭(淀粉)耐受良好,说明淀粉消化通路基本正常;甜食耐受良好,说明蔗糖酶正常。</li>
+<li><strong>锁定底物</strong>:牛奶的主要糖类是乳糖,提示<strong>乳糖酶不足</strong>(乳糖不耐受)。</li>
+<li><strong>解释症状</strong>:未消化的乳糖留在肠腔,通过渗透作用吸引水分,引起腹泻;进入大肠后被细菌发酵产气,引起腹胀。</li>
+<li><strong>提出验证</strong>:可做氢呼气试验,摄入乳糖后呼气中氢气明显升高即支持判断。</li>
+<p><strong>举一反三</strong>:若药物抑制了刷状缘的α-葡萄糖苷酶(如阿卡波糖),淀粉和蔗糖的分解会减慢,餐后血糖上升更平缓;直接服用葡萄糖则不受影响,因为它无需消化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

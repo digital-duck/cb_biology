@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bulk Transport | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bulk-transport">Bulk Transport</h2>
+<p><strong>大宗运输</strong>（bulk transport）是细胞通过膜囊泡的形成与融合，将大分子、颗粒甚至整个细胞运入或运出的过程。它需要消耗能量（ATP、GTP），用于细胞骨架重塑、囊泡运输和膜融合，因此属于主动过程。与钠钾泵不同，物质并不穿过脂双层本身，而是始终被膜包裹着移动。</p>
+<p>它主要分为两类：</p>
+<li><strong>胞吞</strong>（endocytosis）：质膜内陷或伸出，包住外界物质，脱落形成囊泡。包括<strong>吞噬</strong>（摄入大颗粒，如细菌）、<strong>胞饮</strong>（非特异性摄入液滴及其中溶质）和<strong>受体介导的胞吞</strong>（受体先结合特定配体，再集中内化，常依赖网格蛋白）。</li>
+<li><strong>胞吐</strong>（exocytosis）：细胞内囊泡与质膜融合，向外释放内容物，例如分泌激素和神经递质。囊泡膜同时并入质膜，使膜面积增加。</li>
+<pre class="mermaid">flowchart LR
+    A["胞外物质"] --> B["质膜内陷或伸出"]
+    B --> C["胞吞囊泡"]
+    C --> D["溶酶体消化或胞内分选"]
+    E["高尔基体"] --> F["分泌囊泡"]
+    F --> G["与质膜融合"]
+    G --> H["释放到胞外"]</pre>
+<p><em>图：胞吞（上）将物质包入细胞，胞吐（下）将物质释放到细胞外。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 血液中的胆固醇主要装载在低密度脂蛋白（LDL）颗粒中。某患者的 LDL 受体基因发生突变，受体无法结合 LDL。血液胆固醇水平会怎样变化？为什么？</p>
+<p><strong>分析：</strong></p>
+<li>LDL 颗粒直径约 22 nm，无法通过通道或载体蛋白。</li>
+<li>细胞主要靠受体介导的胞吞摄取它：LDL 结合受体，被膜凹陷包裹，形成囊泡，最终在溶酶体中降解并释放胆固醇。</li>
+<li>受体无法结合 LDL，摄取效率便大幅下降。</li>
+<p><strong>结论：</strong> LDL 滞留于血液，胆固醇水平升高，动脉粥样硬化风险增加。这正是家族性高胆固醇血症的常见机制。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断运输方式时，依次问三个问题：</p>
+<li>物质是否大到需要囊泡包裹？</li>
+<li>方向是进（胞吞）还是出（胞吐）？</li>
+<li>若是胞吞，摄入的是大颗粒、液体，还是特定配体？</li>
+<p><strong>练习：</strong> 一个成纤维细胞的质膜面积为 $2000\ \mu\text{m}^2$，每分钟通过胞吞内化 $40\ \mu\text{m}^2$ 的膜。若细胞大小保持不变，胞吐每分钟应补回多少膜？全部质膜面积相当于多久周转一次？</p>
+<p><strong>解答：</strong> 面积恒定要求补回速率等于内化速率，即 $40\ \mu\text{m}^2/\text{min}$（这里将回收囊泡与质膜的融合也计入胞吐）。周转时间为</p>
+$$t = \frac{2000\ \mu\text{m}^2}{40\ \mu\text{m}^2/\text{min}} = 50\ \text{min}$$
+<p>可见质膜并非静止的屏障，而是在胞吞与胞吐之间不断更新。需注意，50 分钟是按总面积计算的等效时间，并不表示每一块膜都恰好被内化一次。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

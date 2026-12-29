@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Engineering | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-engineering">Genetic Engineering</h2>
+<p><strong>基因工程</strong>（genetic engineering）是指利用重组DNA技术，有目的地改变生物的基因型，使其获得所需性状。经此改造的生物称为<strong>遗传修饰生物</strong>（GMO）；其中导入了其他物种基因的，称为<strong>转基因生物</strong>。</p>
+<p>基本流程有四步：</p>
+<li><strong>获取目的基因</strong>：PCR扩增、逆转录合成cDNA或化学合成。</li>
+<li><strong>构建重组载体</strong>：用限制性内切酶切割基因和质粒，再用DNA连接酶连接。</li>
+<li><strong>导入受体细胞</strong>：如细菌转化、农杆菌介导法、显微注射。</li>
+<li><strong>筛选与鉴定</strong>：找出带有目的基因且能正确表达的个体。</li>
+<h3 id="实例-让大肠杆菌生产人胰岛素原">实例：让大肠杆菌生产人胰岛素原</h3>
+<p>人的胰岛素基因含有内含子，而大肠杆菌不能进行真核式的RNA剪接。因此应从胰岛β细胞提取mRNA，逆转录得到cDNA（也可人工合成编码序列），并接在细菌启动子之后。</p>
+<p>若用EcoRI（G^AATTC）和BamHI（G^GATCC）同时切割基因与质粒，两端会形成不同的黏性末端。这样既能减少载体自身环化，又能保证基因按正确方向插入。</p>
+<p>细菌合成出胰岛素原后，还需在体外完成折叠，并用酶切除C肽，才能得到有活性的胰岛素。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 质粒带有氨苄青霉素抗性基因和 <em>lacZ</em> 基因，酶切位点位于 <em>lacZ</em> 内部。受体菌本身不抗氨苄青霉素，且能与质粒配合完成蓝白斑筛选。在含氨苄青霉素、X-gal和IPTG的培养基上，应挑选哪种菌落？</p>
+<p><strong>分析：</strong></p>
+<li>未获得质粒的细菌：不能生长。</li>
+<li>获得空载质粒的细菌：<em>lacZ</em> 完整，分解X-gal，形成<strong>蓝色</strong>菌落。</li>
+<li>获得重组质粒的细菌：<em>lacZ</em> 被插入片段破坏，形成<strong>白色</strong>菌落。</li>
+<p>因此应挑选白色菌落，再用PCR或测序确认插入序列正确。</p>
+<p><strong>问题二：</strong> 选酶时，为什么必须检查目的基因内部的序列？</p>
+<p><strong>分析：</strong> 假设四种碱基随机且等比例分布，某个6 bp识别序列出现的平均间隔为</p>
+$$4^6 = 4096\ \text{bp}$$
+<p>对一个1500 bp的基因，内部预期位点数约为 $1500/4096 \approx 0.37$。这个概率并不低。一旦基因内部含有所选酶的位点，基因就会被切断，必须换酶或在不改变氨基酸序列的前提下做同义突变。</p>
+<p><strong>思路总结：</strong> 设计基因工程方案时，应依次追问：基因能否在受体中正确表达？酶切是否会破坏基因？如何区分成功与失败的个体？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

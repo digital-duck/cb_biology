@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbon Cycle | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbon-cycle">Carbon Cycle</h2>
+<p><strong>碳循环</strong>是碳在大气、陆地、水体和生物之间不断转移的过程。分析时可将其看作“碳库”（储存碳的地方）和“通量”（单位时间内转移的碳量）。主要碳库包括大气中的 $\mathrm{CO_2}$、海洋中的溶解无机碳、生物体、土壤有机质、化石燃料和碳酸盐岩。</p>
+<p>生物在其中分工明确：</p>
+<li><strong>生产者</strong>（植物、藻类、蓝细菌）通过光合作用固定 $\mathrm{CO_2}$：</li>
+$$6\mathrm{CO_2}+6\mathrm{H_2O}\xrightarrow{\text{光}}\mathrm{C_6H_{12}O_6}+6\mathrm{O_2}$$
+<li><strong>消费者</strong>通过摄食获得有机碳，并经呼吸作用释放 $\mathrm{CO_2}$（生产者自身也呼吸）。</li>
+<li><strong>分解者</strong>（细菌、真菌）分解遗体和排泄物，使有机碳返回环境。</li>
+<p><strong>原核生物</strong>尤为关键：化能自养菌不依赖光即可固碳；产甲烷古菌在缺氧环境中产生 $\mathrm{CH_4}$；甲烷氧化菌则消耗 $\mathrm{CH_4}$。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong>某藻类培养物净合成了 $90\ \mathrm{g}$ 葡萄糖，它净固定了多少克 $\mathrm{CO_2}$？</p>
+<p><strong>解：</strong>葡萄糖的摩尔质量为 $180\ \mathrm{g/mol}$，故</p>
+$$n(\text{葡萄糖})=\frac{90}{180}=0.50\ \mathrm{mol}$$
+<p>由方程式可知 $n(\mathrm{CO_2})=6\times0.50=3.0\ \mathrm{mol}$，因此</p>
+$$m(\mathrm{CO_2})=3.0\times44=132\ \mathrm{g}$$
+<p>其中碳元素为 $3.0\times12=36\ \mathrm{g}$。注意区分“$\mathrm{CO_2}$ 质量”和“碳质量”，两者相差 $44/12$ 倍。</p>
+<h3 id="解题应用-全球碳收支">解题应用：全球碳收支</h3>
+<p><strong>问：</strong>设某年化石燃料排放 $9.5\ \mathrm{GtC}$，土地利用变化排放 $1.1\ \mathrm{GtC}$，大气碳增加 $5.2\ \mathrm{GtC}$，海洋净吸收 $2.8\ \mathrm{GtC}$。陆地生态系统净吸收多少？大气 $\mathrm{CO_2}$ 浓度上升多少？（$1\ \mathrm{ppm}\approx2.12\ \mathrm{GtC}$）</p>
+<p><strong>思路：</strong>利用质量守恒，排放总量等于各去向之和。</p>
+$$9.5+1.1=5.2+2.8+S_{\text{陆}}$$
+<p>解得 $S_{\text{陆}}=2.6\ \mathrm{GtC}$。浓度增量为</p>
+$$\Delta c=\frac{5.2}{2.12}\approx2.5\ \mathrm{ppm}$$
+<p><strong>解读：</strong>排放的碳只有约 $49\%$（$5.2/10.6$）留在大气中，其余被海洋和陆地吸收。但这种缓冲并非没有代价：海洋吸收 $\mathrm{CO_2}$ 会导致海水酸化。</p>
+<p><strong>迁移思考：</strong>若升温使冻土中的微生物分解加快，会发生什么？更多有机碳将以 $\mathrm{CO_2}$（有氧条件）或 $\mathrm{CH_4}$（缺氧条件）的形式释放，进一步加剧升温，形成<strong>正反馈</strong>。解这类题时，应依次确认：哪个碳库在变化、哪个通量改变、结果又如何反过来影响该通量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

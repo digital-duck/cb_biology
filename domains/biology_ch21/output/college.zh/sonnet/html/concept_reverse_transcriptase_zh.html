@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reverse Transcriptase | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="reverse-transcriptase">Reverse Transcriptase</h2>
+<p><strong>定义</strong></p>
+<p>逆转录酶（reverse transcriptase）是一种以 RNA 为模板合成 DNA 的聚合酶。它存在于巴尔的摩分类的第 VI 组病毒（逆转录病毒，如 HIV）和第 VII 组病毒（如乙型肝炎病毒）中。需要注意，逆转录并非病毒独有：未受感染的人体细胞中也有端粒酶和 LINE-1 逆转座子编码的逆转录酶。</p>
+<p>HIV 的逆转录酶有三种活性：</p>
+<li><strong>RNA 依赖的 DNA 聚合酶</strong>：以病毒 RNA 合成第一条 DNA 链。</li>
+<li><strong>RNase H</strong>：降解 RNA–DNA 杂合双链中的 RNA。</li>
+<li><strong>DNA 依赖的 DNA 聚合酶</strong>：合成第二条 DNA 链。</li>
+<p>它只能沿 $5'\to3'$ 方向延伸，且需要引物（HIV 借用宿主的 tRNA）。两组病毒的时序不同：第 VI 组在进入细胞后逆转录，产物整合进宿主基因组；第 VII 组在装配病毒颗粒时逆转录，因此成熟颗粒携带的是 DNA。</p>
+<p><strong>例题</strong></p>
+<p>已知病毒 RNA 片段为 $5'\text{-AUGGCAUUC-}3'$，求逆转录生成的双链 DNA。</p>
+<li><strong>第一步</strong>：按碱基互补配对（A→T，U→A，G→C，C→G）写出第一条链，注意两链反向平行：$3'\text{-TACCGTAAG-}5'$，即 $5'\text{-GAATGCCAT-}3'$。</li>
+<li><strong>第二步</strong>：RNase H 去除 RNA。</li>
+<li><strong>第三步</strong>：合成第二条链：$5'\text{-ATGGCATTC-}3'$。</li>
+<p>检验：第二条链与原 RNA 序列相同，只是 U 换成了 T。（真实的逆转录还涉及链转移，最终在两端形成长末端重复序列。）</p>
+<p><strong>问题解决应用：为什么 HIV 治疗要联合用药？</strong></p>
+<p>HIV 逆转录酶缺乏校对功能，每个核苷酸每轮复制的突变率约为 $3\times10^{-5}$，某一<strong>特定</strong>碱基替换的概率约为 $10^{-5}$。假设患者体内每天新感染 $10^8$ 个细胞，且各突变相互独立：</p>
+<p>| 耐药所需的特定突变数 | 每天预期出现次数 | |---|---| | 1 | $10^8\times10^{-5}=10^3$ | | 2 | $10^8\times10^{-10}=10^{-2}$ | | 3 | $10^8\times10^{-15}=10^{-7}$ |</p>
+<p><strong>结论</strong>：单药治疗时，耐药突变株几乎每天都在产生，很快会被药物筛选出来；若三种药物各需不同的突变才能耐药，同时具备三种突变的病毒极难自发出现。</p>
+<p>许多药物正是针对逆转录酶设计的。例如齐多夫定（AZT）是胸苷类似物，经细胞磷酸化后掺入 DNA；由于它缺少 $3'\text{-OH}$，DNA 链无法继续延伸。</p>
+<p><strong>思考题</strong>：为什么 AZT 对病毒 DNA 合成的抑制远强于对细胞核 DNA 复制的抑制？（提示：比较逆转录酶与人类 DNA 聚合酶对 AZT 三磷酸的亲和力及校对能力。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

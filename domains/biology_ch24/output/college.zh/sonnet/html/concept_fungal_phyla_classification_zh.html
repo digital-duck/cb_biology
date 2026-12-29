@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fungal Phyla Classification | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fungal-phyla-classification">Fungal Phyla Classification</h2>
+<h3 id="定义">定义</h3>
+<p>本节采用的经典体系将<strong>真菌界（真菌，true fungi）</strong>分为五个门，主要依据是<strong>有性生殖结构</strong>和 <strong>18S rRNA 基因序列</strong>。形态相似的真菌未必亲缘相近，分子数据可以检验并修正形态分类。</p>
+<p>| 门 | 有性生殖特征 | 其他识别要点 | 代表 | |---|---|---|---| | 壶菌门 Chytridiomycota | 多样，常产生游动配子 | 游动孢子具鞭毛 | 蛙壶菌 | | 接合菌门 Zygomycota | 接合孢子 | 菌丝多无隔膜 | 黑根霉 | | 球囊菌门 Glomeromycota | 尚未发现有性生殖 | 与植物根形成丛枝菌根 | <em>Rhizophagus</em> | | 子囊菌门 Ascomycota | 子囊内产生子囊孢子（通常 8 个） | 无性繁殖常产分生孢子 | 酵母菌、青霉 | | 担子菌门 Basidiomycota | 担子上产生担孢子（通常 4 个） | 常有锁状联合 | 蘑菇、锈菌 |</p>
+<p>注意：球囊菌门的建立主要依靠 18S rRNA 证据。现代系统发育研究表明传统“接合菌门”并非单系群，已将其拆分，因此不同教材的门数可能不同。</p>
+<pre class="mermaid">flowchart TD
+    A["未知真菌"] --> B{"有带鞭毛的游动孢子？"}
+    B -->|是| C["壶菌门"]
+    B -->|否| D{"形成丛枝菌根？"}
+    D -->|是| E["球囊菌门"]
+    D -->|否| F{"有性孢子类型？"}
+    F -->|接合孢子| G["接合菌门"]
+    F -->|子囊孢子| H["子囊菌门"]
+    F -->|担孢子| I["担子菌门"]</pre>
+<p><em>图：五个真菌门的简化鉴别流程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>题目：</strong> 面包上长出一种霉菌，菌丝无隔膜，两条可亲和的菌丝融合后形成厚壁、深色的孢子。它属于哪个门？</p>
+<p><strong>解析：</strong></p>
+<li>未提到鞭毛或菌根，暂不考虑壶菌门和球囊菌门。</li>
+<li>“两菌丝融合形成厚壁孢子”即接合孢子，这是决定性证据。</li>
+<li>无隔膜菌丝与此一致。</li>
+<p><strong>结论：</strong> 接合菌门，很可能是根霉属（<em>Rhizopus</em>）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某土壤真菌只见菌丝和分生孢子，未观察到有性阶段。其菌丝有隔膜，18S rRNA 序列与青霉聚为一支。应如何归类？</p>
+<p><strong>思路：</strong> 过去这类真菌常被归入“半知菌类”，但它只是人为类群，并非真正的门。分子证据显示它与青霉亲缘最近，因此应归入<strong>子囊菌门</strong>。分生孢子和有隔菌丝只能作辅助证据，因为部分担子菌也具有这些特征。</p>
+<p><strong>解题策略：</strong> 先找有性结构；缺失时依靠分子系统发育；营养菌丝特征仅作佐证。</p>
+<p><strong>自测：</strong> 某真菌菌丝具锁状联合，但未见子实体。你会初步判断为哪个门？还需什么证据确认？（提示：担子菌门；检查担子或进行序列比对。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

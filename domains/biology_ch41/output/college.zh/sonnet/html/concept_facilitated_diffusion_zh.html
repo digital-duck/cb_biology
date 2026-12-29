@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilitated Diffusion | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="facilitated-diffusion">Facilitated Diffusion</h2>
+<p><strong>易化扩散</strong>（facilitated diffusion，又称协助扩散）是指溶质借助膜上的转运蛋白，<strong>顺浓度梯度</strong>跨膜移动的过程。它不消耗 ATP，属于被动运输。葡萄糖等极性分子和 $\text{Na}^+$、$\text{K}^+$ 等离子很难直接穿过磷脂双分子层的疏水内部，因此需要蛋白质提供通路。</p>
+<p>转运蛋白主要分两类：</p>
+<li><strong>通道蛋白</strong>：形成亲水孔道，对通过的粒子有选择性，速率很快，如水通道蛋白和钾离子通道。许多离子通道受电压或配体控制而开闭。</li>
+<li><strong>载体蛋白</strong>：与溶质结合后改变构象，将其送到膜另一侧，速率较慢，如葡萄糖转运蛋白 GLUT1。</li>
+<p>对带电离子，运动方向由<strong>电化学梯度</strong>决定，即浓度差与膜电位的共同作用。</p>
+<p>载体蛋白的数量和结合位点有限，因此会出现<strong>饱和</strong>。其初始速率常可近似表示为：</p>
+$$J=\frac{J_{\max}[S]}{K_m+[S]}$$
+<p>其中 $[S]$ 是膜外溶质浓度，$J_{\max}$ 是最大速率，$K_m$ 是速率达到最大值一半时的浓度。</p>
+<h3 id="例题">例题</h3>
+<p>红细胞的 GLUT1 对葡萄糖的 $K_m$ 约为 $1.5\ \text{mM}$。假设胞内葡萄糖浓度接近零，当胞外浓度从 $5\ \text{mM}$ 升至 $10\ \text{mM}$ 时，摄取速率如何变化？</p>
+<p><strong>解：</strong></p>
+$$\frac{J_5}{J_{\max}}=\frac{5}{1.5+5}\approx 0.77,\qquad \frac{J_{10}}{J_{\max}}=\frac{10}{1.5+10}\approx 0.87$$
+<p>浓度加倍，速率却只提高约 $13\%$，因为载体已接近饱和。这使红细胞在血糖波动时仍能稳定地摄取葡萄糖。</p>
+<h3 id="解题应用-判断运输方式">解题应用：判断运输方式</h3>
+<p><strong>问题：</strong> 某溶质只能顺浓度梯度进入细胞；加入 ATP 合成抑制剂后，短时间内速率基本不变；提高胞外浓度，速率先上升后趋于恒定；结构类似物会使速率下降。它以什么方式跨膜？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>看方向与能量</strong>：顺梯度且不直接依赖 ATP，提示被动运输。</li>
+<li><strong>看饱和现象</strong>：速率出现上限，说明转运位点有限。简单扩散的速率则大致随浓度差成正比增加。</li>
+<li><strong>看竞争抑制</strong>：类似物降低速率，说明二者争夺同一结合位点。</li>
+<p><strong>结论：</strong> 该溶质通过载体蛋白进行易化扩散。</p>
+<p><strong>易错提醒：</strong> “需要蛋白质”不等于“主动运输”。判断关键是溶质是否逆电化学梯度移动，以及该过程是否由能量驱动。另外，抑制 ATP 合成后，离子梯度会逐渐消失，可能间接影响运输，所以应关注短时间内的结果。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

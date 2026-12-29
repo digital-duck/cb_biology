@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Point Mutation Types | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="point-mutation-types">Point Mutation Types</h2>
+<p>A <strong>point mutation</strong> is a change at a single base pair in DNA. It can be described by <em>what changed in the DNA</em> and by <em>what happens to the protein</em>.</p>
+<p>In a <strong>substitution</strong>, one base pair replaces another:</p>
+<li>A <strong>transition</strong> swaps a purine for a purine ($A \leftrightarrow G$) or a pyrimidine for a pyrimidine ($C \leftrightarrow T$).</li>
+<li>A <strong>transversion</strong> swaps a purine for a pyrimidine, or the reverse. Although there are twice as many possible transversions as transitions, transitions usually occur more often.</li>
+<p>A substitution's effect on the protein may be <strong>silent</strong> (same amino acid), <strong>missense</strong> (different amino acid), or <strong>nonsense</strong> (premature stop codon). Silent mutations often occur at the third codon position because the genetic code is redundant.</p>
+<p>An <strong>indel</strong> is an insertion or deletion of bases. A single-base indel in a coding sequence causes a <strong>frameshift</strong>, changing how all downstream codons are read. More generally, indels cause frameshifts when their length is not a multiple of three.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Consider this coding-strand sequence (read it like mRNA, with T in place of U):</p>
+$$5'\text{-ATG TAC GGA CTG TAA-}3' \quad \rightarrow \quad \text{Met–Tyr–Gly–Leu–Stop}$$
+<p>| Change | DNA classification | Protein effect | |---|---|---| | TAC → TAT | Transition | Silent (Tyr) | | GGA → AGA | Transition | Missense (Gly → Arg) | | TAC → TAA | Transversion | Nonsense (Tyr → Stop) | | Insert A after ATG | Insertion | Frameshift |</p>
+<p>The insertion regroups the sequence as ATG ATA CGG ACT GTA A, giving Met–Ile–Arg–Thr–Val. The original stop codon is no longer in frame.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Classify the mutation below and predict its effect.</p>
+<li>Normal: 5′-ATG CAG AAG TGG GAC TAA-3′</li>
+<li>Mutant: 5′-ATGCAGAGTGGGACTAA-3′</li>
+<p><strong>Step 1: Compare lengths.</strong> The normal sequence has 18 bases and the mutant has 17, so one base has been deleted.</p>
+<p><strong>Step 2: Locate the first difference.</strong> The sequences match through ATGCAGA. One A from the original AAG codon is missing.</p>
+<p><strong>Step 3: Regroup into codons from the start codon.</strong></p>
+$$\text{ATG CAG AGT GGG ACT AA}$$
+<p><strong>Step 4: Translate and compare.</strong></p>
+<li>Normal: Met–Gln–Lys–Trp–Asp–Stop</li>
+<li>Mutant: Met–Gln–Ser–Gly–Thr–…</li>
+<p><strong>Conclusion:</strong> This is a single-base deletion causing a frameshift. It will likely disrupt protein function because every amino acid from the third position onward is changed and the normal stop codon is lost. In general, frameshifts near the start of a gene are more damaging than those near the end, since more of the protein is altered.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

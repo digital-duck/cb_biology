@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catabolic Pathway | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="catabolic-pathway">Catabolic Pathway</h2>
+<p><strong>分解代谢途径</strong>（catabolic pathway）是一系列由酶催化的连续反应，把复杂分子（如多糖、脂肪、蛋白质）分解为较简单的分子，并<strong>释放能量</strong>。细胞把其中一部分能量储存在 ATP 和还原型辅酶（NADH、FADH₂）中，其余以热的形式散失。与之相对，<strong>合成代谢途径</strong>（anabolic pathway）消耗能量，用小分子构建大分子。</p>
+<p>判断一条途径是否属于分解代谢，可以看三点：产物是否比反应物简单；总反应的自由能变化是否为负（$\Delta G<0$）；电子是否从燃料分子转移给 NAD⁺ 等载体（即燃料被氧化）。</p>
+<h3 id="例题-葡萄糖的有氧分解">例题：葡萄糖的有氧分解</h3>
+<p>细胞呼吸的总反应为：</p>
+$$\mathrm{C_6H_{12}O_6 + 6\,O_2 \rightarrow 6\,CO_2 + 6\,H_2O},\qquad \Delta G^{\circ\prime}\approx -2870\ \mathrm{kJ/mol}$$
+<p><strong>问题：</strong> 若 1 mol 葡萄糖产生约 30 mol ATP，每合成 1 mol ATP 需 30.5 kJ，能量捕获效率是多少？</p>
+<p><strong>解：</strong></p>
+$$\text{效率}=\frac{30\times 30.5}{2870}\times 100\%\approx 32\%$$
+<p>即约三分之一的能量存入 ATP，其余大部分以热的形式释放，可用于维持体温。注意，这是按标准状态数值做的估算，细胞内的实际效率会有所不同。</p>
+<h3 id="解题应用-缺氧时会怎样">解题应用：缺氧时会怎样？</h3>
+<p><strong>情境：</strong> 酵母从有氧环境转入无氧环境。若要维持相同的 ATP 生成速率，葡萄糖消耗速率应如何变化？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找出受阻环节。</strong> 没有 O₂ 作为最终电子受体，电子传递链停止运转。</li>
+<li><strong>确定仍可进行的途径。</strong> 糖酵解不需要 O₂，每分子葡萄糖净产 2 个 ATP。发酵则把 NADH 重新氧化为 NAD⁺，使糖酵解得以持续。</li>
+<li><strong>定量比较。</strong></li>
+$$\frac{30\ \text{ATP}}{2\ \text{ATP}}=15$$
+<p><strong>结论：</strong> 葡萄糖消耗速率需提高到原来的约 15 倍。实际中酵母未必能完全补足，因此生长通常会减慢。</p>
+<p><strong>自测：</strong> 某药物使线粒体内膜允许 H⁺ 自由渗漏。葡萄糖分解、耗氧量和 ATP 产量会怎样变化？（提示：质子梯度是连接电子传递与 ATP 合成的桥梁。参考答案：葡萄糖分解和耗氧加快，ATP 产量下降，产热增加。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

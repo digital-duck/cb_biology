@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electron Transport Chain | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electron-transport-chain">Electron Transport Chain</h2>
+<p>The <strong>electron transport chain (ETC)</strong> is a series of protein complexes (I–IV) and mobile carriers in the inner mitochondrial membrane that passes electrons from NADH and FADH₂ to molecular oxygen. Each carrier attracts electrons more strongly than the one before it, so every transfer releases energy. Complexes I, III, and IV use that energy to pump protons (H⁺) from the matrix into the intermembrane space. Complex II passes electrons along but pumps none.</p>
+<li><strong>NADH route:</strong> Complex I → ubiquinone (Q) → Complex III → cytochrome <em>c</em> → Complex IV → O₂</li>
+<li><strong>FADH₂ route:</strong> Complex II → Q → Complex III → cytochrome <em>c</em> → Complex IV → O₂</li>
+<p>The resulting proton gradient drives protons back into the matrix through <strong>ATP synthase</strong>, which makes ATP. The ETC itself does not make ATP.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>How much ATP can the ETC support per glucose?</strong> Assume cellular respiration yields 10 NADH and 2 FADH₂, and that electrons from cytosolic NADH enter the mitochondrion as NADH.</p>
+<p>For each pair of electrons, Complexes I, III, and IV pump about 4, 4, and 2 protons, respectively. NADH therefore yields 10 H⁺. FADH₂ bypasses Complex I and yields only 6 H⁺.</p>
+$$(10 \times 10) + (2 \times 6) = 112 \text{ H}^+$$
+<p>Making and exporting one ATP costs about 4 H⁺:</p>
+$$\frac{112 \text{ H}^+}{4 \text{ H}^+/\text{ATP}} = 28 \text{ ATP}$$
+<p>Some cells instead transfer cytosolic electrons to FAD, lowering the total to about 26 ATP.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>To predict the effect of a disruption, ask three questions: Can electrons still flow? Are protons still pumped? Can the gradient still drive ATP synthase?</p>
+<p><strong>Problem:</strong> Isolated mitochondria are supplied with ADP, phosphate, oxygen, and a substrate that generates NADH. What happens when each of these is added: (a) cyanide, (b) rotenone followed by succinate, or (c) 2,4-dinitrophenol (DNP)?</p>
+<p><strong>Solution:</strong></p>
+<li><strong>(a)</strong> Cyanide blocks Complex IV. Electrons cannot reach O₂, so carriers upstream stay reduced (full of electrons). Oxygen use, proton pumping, and gradient-driven ATP synthesis all stop.</li>
+<li><strong>(b)</strong> Rotenone blocks Complex I, stopping NADH oxidation. Succinate donates electrons through Complex II, so oxygen use and ATP synthesis resume, with fewer ATP per electron pair.</li>
+<li><strong>(c)</strong> DNP carries protons across the membrane, bypassing ATP synthase. Electron flow and oxygen use <em>increase</em>, but ATP output falls, and the energy is released as heat.</li>
+<p><strong>Key strategy:</strong> Oxygen consumption tells you about electron flow, not necessarily ATP production. DNP shows that the two can be uncoupled.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

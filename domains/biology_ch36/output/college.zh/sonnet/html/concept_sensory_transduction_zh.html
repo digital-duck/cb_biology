@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensory Transduction | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sensory-transduction">Sensory Transduction</h2>
+<p><strong>定义</strong>：感觉转导（sensory transduction）是感受器细胞把刺激能量（机械力、光、化学分子、温度等）转换为膜电位变化的过程。这一电位变化称为<strong>感受器电位</strong>。其基本链条是：刺激作用于受体蛋白或离子通道，使通道开闭状态改变，离子流随之改变，最终膜电位改变。</p>
+<p>通道的控制方式主要有两类：</p>
+<li><strong>直接门控</strong>：刺激直接作用于通道，速度快，如触觉感受器的机械门控通道。</li>
+<li><strong>间接门控</strong>：刺激先激活受体，再经 G 蛋白和第二信使调节通道，可放大信号，如视觉和嗅觉。</li>
+<p>感受器电位是<strong>分级电位</strong>：在一定范围内，刺激越强，幅度越大。它不同于“全或无”的动作电位。若它使传入神经元达到阈值，就会引发动作电位，刺激强度主要由<strong>放电频率</strong>和被激活的感受器数目来编码。有些感受器细胞（如毛细胞）则通过改变神经递质释放量，把信号传给下一级神经元。</p>
+<p><strong>例题</strong>：某触觉神经元静息电位为 $-70\ \text{mV}$，阈值为 $-55\ \text{mV}$。轻、中、重三种按压分别产生 $10$、$20$、$30\ \text{mV}$ 的去极化。假设电位传到动作电位起始区时没有衰减，各会出现什么结果？</p>
+<p><strong>解</strong>：膜电位峰值等于静息电位加去极化幅度。</p>
+<li>轻压：$-70+10=-60\ \text{mV}$，未达阈值，不产生动作电位。</li>
+<li>中压：$-70+20=-50\ \text{mV}$，超过阈值，产生动作电位。</li>
+<li>重压：$-70+30=-40\ \text{mV}$，超过阈值更多，放电频率通常更高，但每个动作电位的幅度基本不变。</li>
+<p><strong>解题应用</strong>：某药物抑制视杆细胞中的磷酸二酯酶（PDE）。光照时，视杆细胞的反应会怎样变化？</p>
+<p>分析这类问题，应沿信号链逐步推理：</p>
+<li><strong>正常黑暗状态</strong>：cGMP 浓度高，cGMP 门控阳离子通道开放，细胞相对去极化，持续释放谷氨酸。</li>
+<li><strong>正常光照</strong>：视紫红质激活 G 蛋白（转导蛋白），进而激活 PDE；cGMP 被分解，通道关闭，细胞<strong>超极化</strong>，谷氨酸释放减少。</li>
+<li><strong>加入药物</strong>：PDE 受抑制，cGMP 下降减少，通道关闭不充分。</li>
+<p><strong>结论</strong>：光引起的超极化减弱，谷氨酸释放下降不足，视觉敏感度降低。</p>
+<p>这个例子提醒我们：感受器电位不一定是去极化。解题时应依次判断“哪种通道、开还是关、哪种离子流改变”，再推断膜电位和递质释放的变化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

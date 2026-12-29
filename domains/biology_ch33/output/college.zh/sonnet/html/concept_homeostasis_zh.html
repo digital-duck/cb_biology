@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homeostasis | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="homeostasis-稳态">Homeostasis（稳态）</h2>
+<p><strong>稳态</strong>是指生物体在外界环境不断变化时，仍将体内环境（如体温、血糖浓度、血液 pH、渗透压）维持在相对稳定范围内的能力。"相对稳定"并非固定不变，而是在某个<strong>调定点</strong>附近小幅波动。</p>
+<p>稳态主要依靠<strong>负反馈</strong>实现，即系统对偏离作出反应，使变量回到调定点。反馈回路通常包括：</p>
+<li><strong>刺激</strong>：变量偏离正常范围</li>
+<li><strong>感受器</strong>：检测变化</li>
+<li><strong>控制中枢</strong>：与调定点比较并发出指令</li>
+<li><strong>效应器</strong>：执行反应，抵消偏离</li>
+<p>相比之下，<strong>正反馈</strong>会放大变化（如分娩时催产素促进宫缩），通常用于推动某一过程迅速完成。</p>
+<pre class="mermaid">flowchart LR
+    A["刺激：变量偏离调定点"] --> B["感受器"]
+    B --> C["控制中枢"]
+    C --> D["效应器"]
+    D --> E["变量回到正常范围"]
+    E -. "负反馈：减弱刺激" .-> A</pre>
+<p><em>负反馈回路：效应器的反应抵消最初的偏离。</em></p>
+<h3 id="例题-进餐后的血糖调节">例题：进餐后的血糖调节</h3>
+<p>某健康人空腹血糖约为 $5\ \text{mmol/L}$，进食米饭后升至 $8\ \text{mmol/L}$。身体如何应对？</p>
+<li><strong>刺激</strong>：血糖升高。</li>
+<li><strong>感受器与控制中枢</strong>：胰岛 β 细胞感知升高，分泌胰岛素。</li>
+<li><strong>效应器</strong>：肌肉和脂肪细胞摄取更多葡萄糖；肝脏合成糖原，并减少葡萄糖输出。</li>
+<li><strong>结果</strong>：血糖回落，胰岛素分泌随之减少。</li>
+<p>若血糖过低，胰岛 α 细胞则分泌胰高血糖素，促使肝糖原分解。两种激素作用相反，使血糖在两个方向上都能得到纠正。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某患者餐后血糖长时间偏高。检查发现其胰岛素水平高于正常。故障最可能在哪个环节？</p>
+<p><strong>分析思路</strong>：沿反馈回路逐一排查。</p>
+<li>血糖升高后胰岛素大量分泌，说明 β 细胞能够感知刺激并作出反应。</li>
+<li>胰岛素充足而血糖仍高，提示靶细胞对胰岛素的反应减弱。</li>
+<p><strong>结论</strong>：最可能是效应器环节出现<strong>胰岛素抵抗</strong>，常见于 2 型糖尿病。若胰岛素几乎测不到，则应考虑 β 细胞受损，如 1 型糖尿病。</p>
+<p><strong>练习</strong>：人在寒冷环境中会发抖、皮肤血管收缩。请指出其中的刺激、感受器、控制中枢和效应器，并说明为何这是负反馈。（提示：控制中枢位于下丘脑。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitochondria | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="线粒体">线粒体</h2>
+<p><strong>线粒体</strong>（mitochondrion）是真核细胞中由双层膜包围的细胞器，是有氧呼吸产生 ATP 的主要场所。其结构与功能密切对应：</p>
+<li><strong>外膜</strong>：通透性较高，小分子可经孔蛋白通过。</li>
+<li><strong>内膜</strong>：通透性很低，向内折叠成<strong>嵴</strong>以扩大面积，上面分布着电子传递链和 ATP 合酶。</li>
+<li><strong>膜间隙</strong>：积累质子（$\mathrm{H^+}$）。</li>
+<li><strong>基质</strong>：进行丙酮酸氧化和柠檬酸循环，并含有线粒体自身的环状 DNA 和核糖体。</li>
+<p>线粒体能合成少数自身蛋白质，但大多数蛋白质仍由核基因编码。自带 DNA、类似细菌的核糖体和二分裂式增殖，都支持<strong>内共生学说</strong>：线粒体起源于被早期宿主细胞吞入的细菌。</p>
+<p>核心机制是<strong>化学渗透</strong>：电子沿传递链传给 $\mathrm{O_2}$，释放的能量把 $\mathrm{H^+}$ 从基质泵入膜间隙；$\mathrm{H^+}$ 再经 ATP 合酶流回基质，驱动 ATP 合成。</p>
+<h3 id="例题-一个葡萄糖能产生多少-atp">例题：一个葡萄糖能产生多少 ATP？</h3>
+<p>总反应为：</p>
+$$\mathrm{C_6H_{12}O_6 + 6\,O_2 \rightarrow 6\,CO_2 + 6\,H_2O}$$
+<p>按每个 NADH 约生成 2.5 个 ATP、每个 $\mathrm{FADH_2}$ 约生成 1.5 个 ATP 计算：</p>
+<p>| 阶段 | 直接生成 ATP（或 GTP） | NADH | $\mathrm{FADH_2}$ | |---|---|---|---| | 糖酵解（细胞质基质） | 2 | 2 | 0 | | 丙酮酸氧化（线粒体基质） | 0 | 2 | 0 | | 柠檬酸循环（线粒体基质） | 2 | 6 | 2 | | 合计 | 4 | 10 | 2 |</p>
+$$4 + (10 \times 2.5) + (2 \times 1.5) = 32$$
+<p>因此最多约得 32 个 ATP。若细胞质中的 NADH 经甘油-3-磷酸穿梭进入呼吸链，则约为 30 个。</p>
+<h3 id="解题应用-判断药物的作用位点">解题应用：判断药物的作用位点</h3>
+<p><strong>问题</strong>：向分离的线粒体（底物、$\mathrm{O_2}$、ADP 和磷酸均充足）分别加入两种药物。药物甲使耗氧量和 ATP 合成都下降；药物乙使耗氧量上升，但 ATP 合成下降。它们可能如何起作用？</p>
+<p><strong>分析思路</strong>：分别追踪“电子流动”和“质子回流”。</p>
+<li><strong>药物甲</strong>：可能抑制 ATP 合酶（如寡霉素）。质子无法经该酶回流，膜两侧梯度增大，继续泵质子变得困难，电子传递随之减慢。直接抑制电子传递链（如氰化物）也会产生同样现象。</li>
+<li><strong>药物乙</strong>：可能是解偶联剂（如 2,4-二硝基苯酚）。它让质子绕过 ATP 合酶穿过内膜，梯度减弱，电子传递加快，能量更多以热量形式散失。</li>
+<p><strong>进一步区分</strong>：若药物甲是寡霉素，再加入解偶联剂后耗氧量会回升；若是氰化物，耗氧量仍然很低。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

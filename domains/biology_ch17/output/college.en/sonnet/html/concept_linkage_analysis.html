@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linkage Analysis | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="linkage-analysis">Linkage Analysis</h2>
+<p><strong>Linkage analysis</strong> uses the inheritance of two or more genes to determine whether they assort independently or are <strong>linked</strong>, meaning they sit close enough on one chromosome to be inherited together more often than chance predicts. The key measure is the <strong>recombination frequency (RF)</strong>:</p>
+$$\text{RF} = \frac{\text{number of recombinant offspring}}{\text{total offspring}} \times 100\%$$
+<p>Unlinked genes give an RF of about 50%, while linked genes give an RF below 50%. The standard experiment is a <strong>testcross</strong>, in which a dihybrid is crossed with a homozygous recessive individual, so each offspring's phenotype reveals which alleles the dihybrid parent contributed.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>An $AaBb$ plant is crossed with an $aabb$ plant, producing 1,000 offspring:</p>
+<p>| Offspring phenotype | $AB$ | $ab$ | $Ab$ | $aB$ | |---|---|---|---|---| | Observed | 415 | 405 | 92 | 88 |</p>
+<p><strong>Step 1: Test against independent assortment.</strong> Independence predicts a 1:1:1:1 ratio, or 250 per class:</p>
+$$\chi^2 = \sum \frac{(O-E)^2}{E} \approx 409.8$$
+<p>With 3 degrees of freedom, the critical value at $p = 0.05$ is 7.81. Since 409.8 far exceeds it, reject the 1:1:1:1 prediction. The pattern of two large and two small classes indicates linkage.</p>
+<p><strong>Step 2: Identify parental and recombinant classes.</strong> The most common classes ($AB$, $ab$) are parental, so the dihybrid carried $AB$ on one homolog and $ab$ on the other. The rare classes ($Ab$, $aB$) are recombinant.</p>
+<p><strong>Step 3: Calculate RF.</strong></p>
+$$\text{RF} = \frac{92 + 88}{1000} = 18\%$$
+<p>The genes are linked, about 18 <strong>map units</strong> (centimorgans) apart.</p>
+<h3 id="problem-solving-application-ordering-genes">Problem-Solving Application: Ordering Genes</h3>
+<p>Suppose a third gene, $C$, has an RF of 7% with $B$ and 24% with $A$. What is the gene order?</p>
+<p>The largest distance identifies the outer pair, here $A$ and $C$. That places $B$ in the middle:</p>
+$$A \;\text{—(18)—}\; B \;\text{—(7)—}\; C$$
+<p>The intervals sum to 25 map units, slightly more than the observed 24%. This is expected: a <strong>double crossover</strong> between $A$ and $C$ restores the parental combination of those two alleles, so it goes uncounted. Adding shorter intervals therefore gives a better distance estimate.</p>
+<p>When solving linkage problems, keep two cautions in mind. First, find the parental classes from the data rather than assuming they are $AB$ and $ab$; in another family, they could be $Ab$ and $aB$. Second, an RF near 50% does not prove that genes are on different chromosomes. They may be far apart on the same one.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

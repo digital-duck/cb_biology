@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heritability | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heritability-遗传率">Heritability（遗传率）</h2>
+<p><strong>定义。</strong> 遗传率是指在特定群体、特定环境中，表型变异可归因于个体间遗传差异的比例。若忽略基因与环境的相互作用和相关性，表型方差可分解为 $V_P = V_G + V_E$（遗传方差与环境方差）。</p>
+<li><strong>广义遗传率</strong>：$H^2 = V_G / V_P$</li>
+<li><strong>狭义遗传率</strong>：$h^2 = V_A / V_P$</li>
+<p>其中 $V_A$ 是加性遗传方差，即等位基因效应可累加、能稳定传给后代的部分。$V_G$ 还包括显性和上位效应，因此 $h^2 \le H^2$。</p>
+<p>注意：$H^2 = 0.6$ <strong>不</strong>表示某个人身高的60%由基因决定。它描述的是群体中的“差异”，而非个体的性状。</p>
+<p><strong>例题。</strong> 两个纯合玉米品系杂交，F₁代个体基因型相同，株高方差为 $20\ \text{cm}^2$；F₂代发生基因分离，株高方差为 $50\ \text{cm}^2$。假设两代生长环境相同，求 $H^2$。</p>
+<li>F₁没有遗传差异，故 $V_E = 20\ \text{cm}^2$。</li>
+<li>F₂的总方差 $V_P = 50\ \text{cm}^2$。</li>
+<li>$V_G = V_P - V_E = 30\ \text{cm}^2$。</li>
+<li>$H^2 = 30/50 = 0.60$。</li>
+<p>即在该条件下，F₂株高变异的60%来自遗传差异。</p>
+<p><strong>解题应用：预测选择效果。</strong> 人工选择的结果可用育种者方程预测：</p>
+$$R = h^2 S$$
+<p>选择差 $S$ 是被选亲本均值与原群体均值之差；选择响应 $R$ 是后代均值与原群体均值之差。</p>
+<p>某番茄群体平均果重 100 g，育种者挑选平均果重 120 g 的植株作亲本，已知 $h^2 = 0.40$。</p>
+<li>$S = 120 - 100 = 20$ g</li>
+<li>$R = 0.40 \times 20 = 8$ g</li>
+<li>预期后代平均果重为 $100 + 8 = 108$ g（假设环境不变）。</li>
+<p>这里必须用 $h^2$ 而不是 $H^2$，因为有性生殖会打散显性和上位组合。</p>
+<p><strong>练习与思考。</strong> 若把上述番茄种在水肥条件完全一致的温室中，$h^2$ 会如何变化？若 $V_A$ 不变而 $V_E$ 减小，则 $V_P$ 减小，$h^2$ <strong>升高</strong>。可见遗传率不是性状的固定常数，不能直接套用到其他群体或环境。同理，两个群体内部的遗传率即使都很高，也不能证明两群体间的平均差异是由遗传造成的。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

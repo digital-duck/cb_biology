@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hardy Weinberg Principle | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hardy-weinberg-principle">Hardy Weinberg Principle</h2>
+<p><strong>Definition.</strong> The Hardy–Weinberg principle states that a population's allele and genotype frequencies stay constant from generation to generation when no evolutionary force acts on it. For a gene with two alleles, $A$ (frequency $p$) and $a$ (frequency $q$), where $p + q = 1$, random mating produces genotype frequencies of</p>
+$$p^2 + 2pq + q^2 = 1$$
+<p>Here $p^2$ is the frequency of $AA$, $2pq$ of $Aa$, and $q^2$ of $aa$. These follow from multiplying probabilities: each offspring draws one allele from each parent out of a shared gene pool. The heterozygote term has a 2 because $A$ can come from either parent.</p>
+<p>The model assumes no mutation, no natural selection, no gene flow (migration), random mating, and a very large population (no genetic drift). Real populations rarely meet all five exactly, which is why the model is useful as a baseline for comparison.</p>
+<p><strong>Worked example.</strong> In a population of beetles, black color ($A$) is dominant to brown ($a$). Of 500 beetles, 45 are brown. Assuming equilibrium, how many are heterozygous?</p>
+<li>Start with the recessive phenotype, since its genotype is known: $q^2 = 45/500 = 0.09$.</li>
+<li>Take the square root: $q = 0.3$, so $p = 0.7$.</li>
+<li>Find heterozygotes: $2pq = 2(0.7)(0.3) = 0.42$.</li>
+<li>Convert to a count: $0.42 \times 500 = 210$ beetles.</li>
+<p>Note that you cannot find $p$ by taking the square root of the black fraction, because black beetles include both $AA$ and $Aa$.</p>
+<p><strong>Problem-solving application.</strong> To check whether a population matches equilibrium, you need genotype counts that were observed directly. Suppose DNA testing of 200 plants finds 90 $AA$, 60 $Aa$, and 50 $aa$.</p>
+<p>First, count alleles. Each plant carries two, for 400 in total:</p>
+$$p = \frac{2(90) + 60}{400} = 0.6, \qquad q = 0.4$$
+<p>Next, calculate the counts expected at equilibrium and compare them with the observed counts:</p>
+<p>| Genotype | Expected count | Observed count | |---|---|---| | $AA$ | $0.36 \times 200 = 72$ | 90 | | $Aa$ | $0.48 \times 200 = 96$ | 60 | | $aa$ | $0.16 \times 200 = 32$ | 50 |</p>
+<p>The population does not match equilibrium proportions: there are 36 fewer heterozygotes than expected and 18 extra of each homozygote. A gap this large in a sample of 200 is very unlikely to be due to sampling chance alone.</p>
+<p>The shortage of heterozygotes suggests possible causes, such as self-fertilization (nonrandom mating) or the pooling of two separate subpopulations. The comparison shows <em>that</em> something departs from the model, but not <em>which</em> factor is responsible. Identifying the cause requires further evidence, such as observing pollination or sampling each site separately.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

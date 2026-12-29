@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dephosphorylation | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dephosphorylation-去磷酸化">Dephosphorylation（去磷酸化）</h2>
+<p><strong>定义</strong>：去磷酸化是指在<strong>磷酸酶</strong>（phosphatase）催化下，从磷酸化分子上移除磷酸基团的过程。磷酸酶通过水解切断磷酸酯键，释放无机磷酸（$\text{P}_i$）：</p>
+$$\text{蛋白质–O–PO}_3^{2-} + \text{H}_2\text{O} \rightarrow \text{蛋白质–OH} + \text{HPO}_4^{2-}$$
+<p>它逆转了<strong>激酶</strong>（kinase）所做的磷酸化。注意，它并不是激酶反应的简单倒转：激酶把ATP的磷酸基团转移到蛋白质上，而磷酸酶用水将其切下，并不重新生成ATP。</p>
+<p>磷酸基团带负电，会改变蛋白质的构象和相互作用。移除它可能<strong>激活</strong>也可能<strong>抑制</strong>该蛋白，具体取决于是哪种蛋白，因此不能认为“去磷酸化就等于关闭”。</p>
+<pre class="mermaid">flowchart LR
+    A["蛋白质（未磷酸化）"] -->|"激酶：ATP → ADP"| B["蛋白质–磷酸"]
+    B -->|"磷酸酶：加水，释放无机磷酸"| A</pre>
+<p><em>激酶与磷酸酶构成可逆的分子开关循环。</em></p>
+<p><strong>例题</strong>：糖原合酶在磷酸化时活性低，去磷酸化后活性高。进食后，胰岛素信号使蛋白磷酸酶1（PP1）的作用增强，同时抑制糖原合酶激酶3（GSK3）。肝细胞的糖原合成会如何变化？</p>
+<p><strong>分析步骤</strong>：</p>
+<li>确定酶的变化：PP1作用增强，GSK3受抑制。</li>
+<li>判断磷酸化状态：移除磷酸加快，添加磷酸减慢，糖原合酶趋向去磷酸化。</li>
+<li>对应活性：该酶去磷酸化后被激活。</li>
+<li>结论：糖原合成加快，有助于储存葡萄糖。</li>
+<p><strong>解题应用</strong>：免疫抑制药环孢素能抑制钙调磷酸酶（calcineurin）。在T细胞中，该酶负责使转录因子NFAT去磷酸化，使NFAT得以进入细胞核，启动白细胞介素-2（IL-2）等基因。请预测用药后的结果。</p>
+<p><strong>思路</strong>：钙调磷酸酶受抑制 → NFAT保持磷酸化 → NFAT滞留在细胞质中 → IL-2转录减少 → T细胞增殖减弱。这就解释了为什么环孢素可用于预防器官移植排斥。</p>
+<p><strong>自测</strong>：某蛋白X磷酸化时有活性。若加入磷酸酶抑制剂，而激酶仍在工作，X的总体活性会怎样？</p>
+<p><strong>答案</strong>：磷酸基团的移除受阻，磷酸化的X逐渐积累，总体活性上升。解这类题时，请依次追问：哪种酶受影响？磷酸化状态如何改变？该状态对这种蛋白意味着什么？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

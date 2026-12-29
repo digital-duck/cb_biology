@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protist Pathogens | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="原生生物病原体">原生生物病原体</h2>
+<p><strong>定义</strong>：原生生物病原体是指能引起人类、动物或植物疾病的寄生性原生生物。原生生物是一个庞杂的类群，泛指不属于动物、植物和真菌的真核生物，并非单一的演化分支。由于病原体与宿主同为真核细胞，许多代谢机制相似，研发"只杀病原体、不伤宿主"的药物比研发抗细菌药物更难。</p>
+<p>| 病原体 | 疾病 | 主要传播方式 | |---|---|---| | 疟原虫（<em>Plasmodium</em>） | 疟疾 | 雌性按蚊叮咬 | | 布氏锥虫（<em>Trypanosoma brucei</em>） | 非洲昏睡病 | 采采蝇叮咬 | | 克氏锥虫（<em>T. cruzi</em>） | 恰加斯病 | 锥蝽粪便污染伤口或黏膜 | | 致病疫霉（<em>Phytophthora infestans</em>） | 马铃薯晚疫病 | 孢子随风、雨扩散 |</p>
+<p>分析这类疾病的关键是追踪<strong>生活史</strong>：病原体在哪里繁殖，如何进入下一个宿主，哪个环节可以被阻断。</p>
+<h3 id="例题-疟原虫增长得有多快">例题：疟原虫增长得有多快？</h3>
+<p>疟原虫随蚊子唾液进入人体，先在肝细胞中增殖，再侵入红细胞。恶性疟原虫在红细胞内约每48小时完成一轮增殖并使细胞破裂。</p>
+<p><strong>问题</strong>：设最初有 $10^3$ 个受感染红细胞，每个细胞每轮平均产生8个新的受感染细胞。成人约有 $2.5\times10^{13}$ 个红细胞，多少天后感染率达到1%？（忽略免疫清除。）</p>
+<p><strong>解</strong>：目标数量为 $2.5\times10^{11}$。经过 $n$ 轮后：</p>
+$$10^3\times 8^n \ge 2.5\times10^{11}$$
+$$n \ge \frac{\log(2.5\times10^8)}{\log 8}\approx 9.3$$
+<p>因此需要完成10轮，约<strong>20天</strong>。指数增长说明：早期症状轻微并不代表风险低，及时诊断至关重要。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境一</strong>：一名间日疟患者用药后血液中已查不到疟原虫，数月后却再次发病，且期间没有去过疫区。为什么？</p>
+<p><strong>分析</strong>：间日疟原虫可在肝脏中形成<strong>休眠子</strong>。只清除红细胞内虫体的药物杀不死它们，休眠子苏醒后便引起复发。根治需加用伯氨喹等药物；用药前应检测G6PD（葡萄糖-6-磷酸脱氢酶），因为缺乏该酶的人用药后可能发生溶血。</p>
+<p><strong>情境二</strong>：为什么布氏锥虫的疫苗很难研制？</p>
+<p><strong>分析</strong>：虫体表面覆盖着<strong>可变表面糖蛋白</strong>（VSG），种群中部分个体会不断换用不同的VSG基因。抗体清除了多数虫体，"换装"的个体却存活并重新扩增，使血中虫量呈波浪式起伏。因此，以单一VSG为靶点的疫苗难以奏效，防控更依赖筛查、治疗和控制采采蝇。</p>
+<p><strong>自测</strong>：蚊帐能有效预防疟疾，为什么单靠它难以预防经食物传播的恰加斯病？请从传播途径的角度作答。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

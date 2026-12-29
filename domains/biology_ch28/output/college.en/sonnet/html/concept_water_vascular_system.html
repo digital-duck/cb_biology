@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Vascular System | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="water-vascular-system">Water Vascular System</h2>
+<p><strong>Definition.</strong> The water vascular system is a network of fluid-filled canals, unique to echinoderms (sea stars, sea urchins, sea cucumbers, and their relatives), that uses hydraulic pressure to operate hundreds of small extensions called <strong>tube feet</strong>. These serve in locomotion, feeding, and gas exchange. The fluid is essentially seawater, with added cells, protein, and potassium ions.</p>
+<p>In a sea star, fluid connects through this pathway: the <strong>madreporite</strong> (a porous plate on the upper surface) leads to the <strong>stone canal</strong>, then the <strong>ring canal</strong> around the mouth, then a <strong>radial canal</strong> in each arm, and finally lateral canals to the tube feet. Each tube foot has a muscular bulb, the <strong>ampulla</strong>, inside the body. When the ampulla contracts and a valve in the lateral canal closes, fluid is forced into the foot, extending it. Muscles in the foot's wall then shorten it, pushing fluid back into the ampulla. Adhesive secretions attach the tip to surfaces, and other secretions release it.</p>
+<pre class="mermaid">flowchart LR
+    A[Madreporite] --> B[Stone canal]
+    B --> C[Ring canal]
+    C --> D[Radial canal]
+    D --> E[Lateral canal]
+    E <--> F[Ampulla]
+    F <--> G[Tube foot]</pre>
+<p><em>Path of fluid through a sea star's water vascular system; double arrows show reversible flow during extension and retraction.</em></p>
+<p><strong>Worked example.</strong> A tube foot is modeled as a cylinder with a constant radius of 0.50 mm. What volume must its ampulla deliver to extend it by 6.0 mm?</p>
+$$V = \pi r^2 \Delta L = \pi (0.50\ \text{mm})^2 (6.0\ \text{mm}) \approx 4.7\ \text{mm}^3$$
+<p>Because the fluid is nearly incompressible and the valve is closed, the ampulla's volume must decrease by about $4.7\ \text{mm}^3$. If the foot's radius could balloon outward, some fluid would be wasted on widening rather than lengthening. Connective tissue in the wall limits this expansion.</p>
+<p><strong>Problem-solving application.</strong> A researcher finds that one sea star can extend its tube feet normally at first, but a lateral canal valve in one foot fails to close. Predict the effect.</p>
+<p>Reason from pressure. When that ampulla contracts, fluid can escape back toward the radial canal instead of being confined to the foot. Pressure in the foot therefore rises less, so it extends weakly or incompletely. Neighboring feet should work almost normally, because each has its own ampulla and valve. This local control lets a sea star coordinate many feet independently.</p>
+<p>Now try a variation: if a drug blocked contraction of the muscles in the tube foot wall, but not the ampulla, which phase would fail? Retraction would, since those muscles are what drive fluid back into the ampulla.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

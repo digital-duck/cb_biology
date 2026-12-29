@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Place Theory Pitch | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="place-theory-pitch">Place Theory Pitch</h2>
+<p><strong>位置理论（place theory）</strong>认为：人耳感知到的音高，取决于声波在<strong>基底膜</strong>上哪个位置引起最大振动。基底膜位于耳蜗内，从底部（靠近卵圆窗）到顶部（蜗顶），其物理性质逐渐改变：</p>
+<li><strong>底部</strong>窄而硬，对<strong>高频</strong>声音反应最强。</li>
+<li><strong>顶部</strong>宽而软，对<strong>低频</strong>声音反应最强。</li>
+<p>声音引起的<strong>行波</strong>沿基底膜传播，在与其频率匹配的位置达到峰值。该处的毛细胞受到最强刺激，相连的听神经纤维放电最活跃，大脑据此根据“哪些纤维在响应”判断音高。这种频率与位置的对应关系称为<strong>音调拓扑（tonotopy）</strong>。赫尔姆霍兹提出了早期的共振学说，贝凯西（Békésy）通过观察行波为位置理论提供了关键证据，并获得1961年诺贝尔奖。</p>
+<pre class="mermaid">flowchart LR
+    A["声波进入耳蜗"] --> B["基底膜产生行波"]
+    B -->|高频| C["底部振幅最大"]
+    B -->|低频| D["顶部振幅最大"]
+    C --> E["对应听神经纤维放电"]
+    D --> E
+    E --> F["大脑感知音高"]</pre>
+<p><em>图：不同频率的声音在基底膜的不同位置引起最大振动，从而编码音高。</em></p>
+<h3 id="例题">例题</h3>
+<p>人耳的位置与频率关系可用 Greenwood 经验公式近似：</p>
+$$f = 165.4\,(10^{2.1x} - 0.88)\ \text{Hz}$$
+<p>其中 $x$ 是从蜗顶量起的相对距离（$0$ 为顶部，$1$ 为底部）。求基底膜中点对应的频率。</p>
+<p><strong>解：</strong> 令 $x=0.5$，则 $10^{1.05}\approx 11.22$，所以</p>
+$$f\approx 165.4\times(11.22-0.88)\approx 1710\ \text{Hz}$$
+<p>注意中点并不对应可听范围（约 20–20000 Hz）的算术中值，因为频率大致按<strong>对数</strong>方式分布在基底膜上。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一位患者长期接触噪声，耳蜗<strong>底部</strong>毛细胞受损。他最可能出现什么问题？人工耳蜗应如何设计？</p>
+<p><strong>分析步骤：</strong></p>
+<li>确定位置与频率的对应：底部对应高频。</li>
+<li>推断症状：高频听力下降，例如难以分辨“s”“f”等辅音，在嘈杂环境中尤其明显。</li>
+<li>应用原理：人工耳蜗将电极阵列插入耳蜗，把声音分解为不同频带，高频信号送往靠近底部的电极，低频信号送往较靠近顶部的电极，直接利用了位置编码。</li>
+<p><strong>局限提醒：</strong> 约几百赫兹以下的声音会使基底膜大范围振动，峰值位置不够分明，单靠位置理论难以解释精细的低音辨别。此时需要<strong>频率理论</strong>（神经放电节律跟随声波频率）来补充；在中间频段，两种机制可能共同起作用，<strong>齐射原理</strong>则说明多组神经元如何轮流放电以跟踪较高频率。做题时，应先判断频率范围，再选择合适的解释机制。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Red Blood Cells | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="red-blood-cells">Red Blood Cells</h2>
+<p><strong>红细胞</strong>（erythrocyte）是血液中数量最多的细胞，主要任务是把氧气从肺运到全身组织。它的结构与功能高度匹配：</p>
+<li><strong>双凹圆盘形</strong>，直径约 $7\text{–}8\ \mu\text{m}$：表面积与体积之比较大，利于气体扩散；细胞还能变形，挤过比自身更窄的毛细血管。</li>
+<li><strong>富含血红蛋白（Hb）</strong>：每个 Hb 分子有 4 个血红素基团，最多结合 4 个 $\mathrm{O_2}$。</li>
+<li><strong>成熟后没有细胞核和线粒体</strong>（人类及其他哺乳动物）：腾出空间装载 Hb，且靠无氧糖酵解供能，不消耗所运输的氧。</li>
+<p>红细胞由红骨髓生成，受肾脏分泌的促红细胞生成素（EPO）调节，寿命约 120 天，衰老后主要由脾和肝清除。它还借助碳酸酐酶帮助运输 $\mathrm{CO_2}$：</p>
+$$\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}$$
+<h3 id="例题-血液每分钟送出多少氧">例题：血液每分钟送出多少氧？</h3>
+<p><strong>已知</strong>：Hb 浓度为 $150\ \text{g/L}$；每克 Hb 最多结合 $1.34\ \text{mL}\ \mathrm{O_2}$；动脉血氧饱和度 98%，混合静脉血为 75%；心输出量 $5\ \text{L/min}$。溶解在血浆中的少量氧忽略不计。</p>
+<p><strong>第一步</strong>，求每升血液的最大携氧量：</p>
+$$150 \times 1.34 = 201\ \text{mL/L}$$
+<p><strong>第二步</strong>，求每升血液释放给组织的氧：</p>
+$$201 \times (0.98 - 0.75) \approx 46.2\ \text{mL/L}$$
+<p><strong>第三步</strong>，乘以心输出量：</p>
+$$46.2 \times 5 \approx 231\ \text{mL/min}$$
+<h3 id="解题应用-贫血患者为何容易心慌-气短">解题应用：贫血患者为何容易心慌、气短？</h3>
+<p>某患者 Hb 降至 $80\ \text{g/L}$，动脉血氧饱和度仍为 98%。若组织耗氧量不变（$231\ \text{mL/min}$），身体可以怎样代偿？</p>
+<p>此时最大携氧量只有 $80 \times 1.34 = 107.2\ \text{mL/L}$。</p>
+<p><strong>方式一：加快血液循环。</strong> 若静脉血氧饱和度保持 75%，所需心输出量 $Q$ 为：</p>
+$$Q = \frac{231}{107.2 \times 0.23} \approx 9.4\ \text{L/min}$$
+<p><strong>方式二：组织提取更多氧。</strong> 若心输出量仍为 $5\ \text{L/min}$，设静脉血氧饱和度为 $S_v$：</p>
+$$107.2 \times (0.98 - S_v) \times 5 = 231 \quad\Rightarrow\quad S_v \approx 55\%$$
+<p><strong>结论</strong>：实际机体通常两种方式并用，心脏负担因此加重，活动时尤其明显。注意，血氧饱和度正常<strong>不代表</strong>血液含氧量正常：饱和度反映 Hb 结合位点被占用的比例，含氧量还取决于 Hb 的总量。分析缺氧问题时，应同时检查这两个指标。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitrogenous Base | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nitrogenous-base">Nitrogenous Base</h2>
+<p><strong>含氮碱基</strong>（nitrogenous base）是核苷酸中含氮的环状结构，连接在五碳糖的 1′ 号碳上。一个核苷酸由磷酸基团、五碳糖和含氮碱基三部分组成。碱基分为两类：</p>
+<li><strong>嘌呤</strong>（purine）：双环结构（一个六元环与一个五元环稠合），包括腺嘌呤（A）和鸟嘌呤（G）。</li>
+<li><strong>嘧啶</strong>（pyrimidine）：单个六元环，包括胞嘧啶（C）、胸腺嘧啶（T）和尿嘧啶（U）。DNA 使用 T，RNA 则用 U 代替 T。</li>
+<p>在双链 DNA 中，碱基通过氢键进行<strong>互补配对</strong>：A 与 T 形成 2 个氢键，G 与 C 形成 3 个氢键。每一对都由一个嘌呤和一个嘧啶组成，因此双螺旋的宽度基本保持恒定。碱基的排列顺序则储存了遗传信息。</p>
+<pre class="mermaid">graph TD
+    N["含氮碱基"] --> PU["嘌呤：双环"]
+    N --> PY["嘧啶：单环"]
+    PU --> A["腺嘌呤 A"]
+    PU --> G["鸟嘌呤 G"]
+    PY --> T["胸腺嘧啶 T"]
+    PY --> C["胞嘧啶 C"]
+    A ---|"2 个氢键"| T
+    G ---|"3 个氢键"| C</pre>
+<p><em>含氮碱基的分类及 DNA 中的互补配对关系。</em></p>
+<h3 id="例题">例题</h3>
+<p>某双链 DNA 中腺嘌呤占全部碱基的 $30\%$，求其他三种碱基的比例。</p>
+<p><strong>解：</strong> 由互补配对可知 $\%T = \%A = 30\%$。剩余部分为 $100\% - 60\% = 40\%$，由 G 和 C 平分，故 $\%G = \%C = 20\%$。</p>
+<p>可以检验：嘌呤总量 $A + G = 50\%$，与嘧啶总量相等。这一规律称为<strong>查加夫法则</strong>（Chargaff's rules）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 一段长 100 个碱基对的 DNA 含有 20 个腺嘌呤，它有多少个氢键？</p>
+<p><strong>思路：</strong> A–T 碱基对有 20 个，因此 G–C 碱基对有 $100 - 20 = 80$ 个。氢键总数为</p>
+$$20 \times 2 + 80 \times 3 = 280$$
+<p><strong>问题二：</strong> 某病毒的核酸中，A、T、G、C 分别占 $25\%$、$33\%$、$24\%$、$18\%$。它是什么类型的核酸？</p>
+<p><strong>思路：</strong> 含有 T 而非 U，说明它是 DNA。但 $A \neq T$ 且 $G \neq C$，不符合双链配对的要求，所以它应是<strong>单链 DNA</strong>。</p>
+<p><strong>解题提示：</strong> 先判断核酸是单链还是双链。只有双链分子才能直接套用 $A = T$（或 $A = U$）和 $G = C$。此外，长度相同时，GC 含量越高的 DNA 通常热稳定性越强，解链温度越高。这既与 G–C 对多一个氢键有关，也与相邻碱基之间的堆积作用有关。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

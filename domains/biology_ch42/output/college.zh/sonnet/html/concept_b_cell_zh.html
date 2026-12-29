@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="b-cell">B Cell</h2>
+<p><strong>定义</strong>：B 细胞（B 淋巴细胞）是在<strong>骨髓</strong>中发育成熟的淋巴细胞，负责体液免疫。每个 B 细胞表面的 B 细胞受体（BCR，即膜结合抗体）只识别一种特定的抗原表位。它有两项关键功能：</p>
+<li><strong>抗原呈递</strong>：B 细胞是专职抗原呈递细胞（APC）。它经 BCR 内吞抗原，将其加工成肽段，再用 MHC II 类分子呈递给 CD4⁺ 辅助性 T 细胞。</li>
+<li><strong>分化</strong>：活化后增殖，分化为分泌抗体的<strong>浆细胞</strong>和长寿的<strong>记忆 B 细胞</strong>。</li>
+<p>对多数蛋白质抗原，B 细胞的充分活化需要两个信号：BCR 结合抗原，以及辅助性 T 细胞的帮助（CD40L 与 CD40 结合，并分泌细胞因子）。T 细胞的帮助还能促使<strong>类别转换</strong>（如 IgM → IgG）和<strong>亲和力成熟</strong>。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：一个被抗原激活的 B 细胞每 12 小时分裂一次。假设所有子细胞都存活并持续分裂，4 天后这个克隆有多少个细胞？</p>
+<p><strong>解</strong>：4 天共 96 小时，分裂次数 $n = 96/12 = 8$，因此细胞数为</p>
+$$N = 2^{8} = 256$$
+<p>这就是<strong>克隆选择与扩增</strong>：抗原只“挑选”能识别它的 B 细胞，使其大量增殖。实际数目会因细胞死亡而偏离这一理想值。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某患儿反复发生细菌感染。检查显示 B 细胞数量正常，血清 IgM 偏高，但 IgG 和 IgA 极低。缺陷最可能出在哪里？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>B 细胞能否发育？</strong> 数量正常，说明骨髓中的发育基本无碍。</li>
+<li><strong>能否分泌抗体？</strong> 有 IgM，说明 B 细胞可以分化为浆细胞。</li>
+<li><strong>哪一步失败？</strong> 缺少 IgG 和 IgA，说明类别转换受阻。</li>
+<li><strong>推断原因</strong>：类别转换通常依赖 T 细胞的 CD40L 信号，因此最可能是 CD40L–CD40 相互作用缺陷，即<strong>高 IgM 综合征</strong>。最常见的类型是 CD40L 基因突变，问题其实出在 T 细胞上。确诊还需流式细胞术和基因检测。</li>
+<p><strong>解题要诀</strong>：遇到抗体缺陷题，依次检查“发育 → 活化 → 分化 → 类别转换”，找出第一个出错的环节。</p>
+<p><strong>自测</strong>：若患者血液中几乎没有 B 细胞，且各类抗体都很低，问题最可能出在哪个阶段？（提示：考虑骨髓中的 B 细胞发育，例如 X 连锁无丙种球蛋白血症。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

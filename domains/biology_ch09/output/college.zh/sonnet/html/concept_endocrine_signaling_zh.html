@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endocrine Signaling | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endocrine-signaling">Endocrine Signaling</h2>
+<p><strong>内分泌信号传导</strong>（endocrine signaling）是一种长距离细胞通讯方式：内分泌细胞将<strong>激素</strong>分泌到细胞外液中，激素进入血液循环，运送到远处，只对带有相应<strong>受体</strong>的靶细胞起作用。血液会把激素带到全身，所以“谁能响应”取决于受体，而不是激素被送往何处。响应的类型则取决于受体及细胞内的信号通路。</p>
+<p>按化学性质，激素大致分两类：<strong>水溶性激素</strong>（如胰岛素、肾上腺素）通常结合细胞膜表面受体，引发信号级联，起效较快；<strong>脂溶性激素</strong>（如皮质醇、雌激素）能穿过细胞膜，结合细胞内受体，多通过改变基因转录起效，较慢但较持久。</p>
+<pre class="mermaid">flowchart LR
+    A["刺激：血糖升高"] --> B["胰腺β细胞"]
+    B -->|分泌胰岛素| C["血液循环"]
+    C --> D["肌肉与脂肪细胞：摄取葡萄糖"]
+    C --> E["肝细胞：合成糖原"]
+    D --> F["血糖下降"]
+    E --> F
+    F -.->|负反馈| B</pre>
+<p><em>图：胰岛素经血液作用于远处靶细胞，血糖下降后通过负反馈减少胰岛素分泌。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某激素注射入血后，可到达肝脏和骨骼肌，但只有肝细胞明显升高血糖输出。为什么？</p>
+<p><strong>分析：</strong> 以胰高血糖素为例。</p>
+<li>血液把它送到两种组织，因此差异不在运输。</li>
+<li>肝细胞有大量胰高血糖素受体，骨骼肌细胞基本没有。</li>
+<li>受体被激活后，肝细胞内 cAMP 增加，促进糖原分解和葡萄糖释放。</li>
+<p><strong>结论：</strong> 靶细胞的特异性由受体决定。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 患者甲和乙都有高血糖。甲血液中胰岛素极低；乙胰岛素偏高。请推断故障环节。</p>
+<p><strong>解题思路：</strong> 沿“分泌 → 运输 → 受体 → 细胞响应 → 反馈”逐步排查。</p>
+<li><strong>甲：</strong> 信号不足，问题很可能在分泌环节，如 β 细胞被破坏（典型的1型糖尿病）。补充胰岛素应能降低血糖。</li>
+<li><strong>乙：</strong> 信号存在但效果差，提示靶细胞<strong>胰岛素抵抗</strong>（常见于2型糖尿病）。高血糖持续刺激 β 细胞，使胰岛素偏高。改善靶细胞敏感性（如运动）是合理对策。</li>
+<p><strong>自测：</strong> 若某人体内雌激素水平正常，但靶细胞的雌激素受体失去功能，额外补充雌激素能否恢复反应？（提示：不能，因为缺陷位于信号的接收端。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

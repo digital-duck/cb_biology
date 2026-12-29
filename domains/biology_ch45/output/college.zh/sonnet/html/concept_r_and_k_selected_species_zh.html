@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R And K Selected Species | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="r-and-k-selected-species">R And K Selected Species</h2>
+<p><strong>定义。</strong> r选择与K选择描述的是物种在“繁殖数量”与“单个后代投入”之间的权衡。名称来自逻辑斯谛增长模型：</p>
+$$\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$$
+<p>其中 $N$ 为种群数量，$r$ 为内禀增长率，$K$ 为环境容纳量。</p>
+<li><strong>r选择物种</strong>：后代多、个体小、成熟早、亲代抚育少、早期死亡率高，常见于多变或常受干扰的环境，如蒲公英、蚊子。</li>
+<li><strong>K选择物种</strong>：后代少、成熟晚、抚育多、寿命长，常见于较稳定、种内竞争激烈的环境，如大象、猩猩。</li>
+<p>二者是一个连续谱的两端，而非非此即彼的分类。例如海龟产卵多、几乎不抚育（偏r），却寿命长、成熟晚（偏K）。现代生态学更常用生活史理论分析具体的死亡率与权衡，r/K模型应视为一种简化框架。</p>
+<p><strong>例题。</strong> 某种群 $r=0.5$/年，$K=1000$。比较 $N=100$ 与 $N=900$ 时的增长速率。</p>
+<li>$N=100$：$0.5\times100\times(1-0.1)=45$ 个/年</li>
+<li>$N=900$：$0.5\times900\times(1-0.9)=45$ 个/年</li>
+<p>两者的绝对增长相同，原因却不同：前者繁殖个体少；后者个体虽多，但资源接近饱和。人均增长率分别为 $0.45$ 和 $0.05$。</p>
+<p><strong>解题应用。</strong> 某害虫（$r=0.8$/年）和某大型哺乳动物（$r=0.05$/年）的数量都骤降至各自 $K$ 的10%。假设环境不变且符合逻辑斯谛增长，各需多久恢复到 $0.5K$？</p>
+<p><strong>思路：</strong> 由逻辑斯谛方程的解可得，从 $0.1K$ 增至 $0.5K$ 所需时间为</p>
+$$t=\frac{\ln 9}{r}$$
+<li>害虫：$t\approx 2.20/0.8\approx 2.7$ 年</li>
+<li>哺乳动物：$t\approx 2.20/0.05\approx 44$ 年</li>
+<p><strong>结论与决策：</strong> 一次性灭杀很难长期控制偏r的害虫，应配合减少食物和繁殖场所以降低 $K$。偏K的动物恢复缓慢，保护重点应是预防数量下降，尤其要减少成年个体死亡并保护栖息地。</p>
+<p><strong>练习：</strong> 某鱼类每次产卵数百万粒，但10年才性成熟。能否仅凭产卵量判断它耐受高强度捕捞？（提示：不能。成熟晚意味着世代更新慢，许多个体可能在繁殖前就被捕走。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

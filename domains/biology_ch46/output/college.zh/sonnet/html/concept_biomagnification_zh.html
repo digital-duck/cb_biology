@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biomagnification | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="生物放大作用">生物放大作用</h2>
+<p><strong>生物放大作用</strong>（biomagnification）是指难降解的有毒物质沿食物链传递时，在生物体内的浓度随营养级升高而逐级增大的现象。它不同于<strong>生物积累</strong>：后者指单个生物体一生中从水、空气和食物中吸收某物质的速度超过清除速度，使体内含量不断升高；生物放大比较的则是<strong>不同营养级之间</strong>的浓度。</p>
+<p>容易被放大的物质通常难以分解、难以排出，并能长期滞留在组织中，例如易溶于脂肪的滴滴涕（DDT）和多氯联苯（PCBs）。甲基汞则主要与蛋白质结合，同样可被放大。由于捕食者一生要吃掉大量猎物，而这些物质大部分留在体内，浓度便层层升高。常用<strong>生物放大因子</strong>衡量：</p>
+$$\text{BMF}=\frac{C_{\text{捕食者}}}{C_{\text{猎物}}}$$
+<p>$\text{BMF}>1$ 表示该环节发生了放大。</p>
+<h3 id="例题">例题</h3>
+<p>某湖泊中 DDT 的浓度如下（假设数据，单位 mg/kg 湿重）：</p>
+<p>| 浮游植物 | 浮游动物 | 小鱼 | 大鱼 | 鱼鹰 | |---|---|---|---|---| | 0.02 | 0.10 | 0.60 | 2.4 | 19.2 |</p>
+<p><strong>问：</strong> 哪一环节放大最强？从浮游植物到鱼鹰共放大多少倍？</p>
+<p><strong>解：</strong> 各环节的 BMF 依次为 $5、6、4、8$，因此“大鱼→鱼鹰”放大最强。总放大倍数为</p>
+$$\frac{19.2}{0.02}=960=5\times6\times4\times8$$
+<p>注意总倍数是各环节因子的<strong>乘积</strong>，而不是总和。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：反推安全限值。</strong> 假设鱼鹰体内 DDT 超过 5 mg/kg 时，蛋壳明显变薄、繁殖失败。若各环节 BMF 不变，浮游植物中的浓度应控制在多少以下？</p>
+$$C_{\max}=\frac{5}{960}\approx 0.0052\ \text{mg/kg}$$
+<p>即需从 0.02 mg/kg 降低约 74%。可见，即使底层浓度看似极低，顶级捕食者仍可能面临危险。</p>
+<p><strong>情境二：判断风险。</strong> 污染物甲易溶于脂肪，半衰期为数年；污染物乙易溶于水，几天内即可降解。哪种更可能被生物放大？应选甲：它能长期储存在脂肪中；乙则容易被分解或随尿液排出。但要注意，乙若持续大量排放，仍可能造成直接毒害，“不易放大”不等于“无害”。</p>
+<p><strong>解题思路：</strong> 先看物质是否持久、能否滞留体内，再沿食物链逐级计算浓度比，最后找出暴露最高的生物。这也解释了为什么孕妇应少吃鲨鱼、剑鱼等大型掠食性鱼类：它们的甲基汞含量往往较高。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

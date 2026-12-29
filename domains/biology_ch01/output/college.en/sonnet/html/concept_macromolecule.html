@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macromolecule | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="macromolecule">Macromolecule</h2>
+<p>A <strong>macromolecule</strong> is a very large molecule, typically containing thousands of atoms or more. Most are <strong>polymers</strong>, chains built by linking smaller subunits called <strong>monomers</strong>. Proteins are made from amino acids, nucleic acids such as DNA from nucleotides, and polysaccharides such as starch from simple sugars. Lipids are often grouped with these biological macromolecules, but they are generally much smaller and are not true polymers.</p>
+<p>Cells usually join monomers by <strong>dehydration synthesis</strong> (condensation): a covalent bond forms and one water molecule is released. <strong>Hydrolysis</strong> reverses this, using one water molecule to break each bond. Although cells must supply energy to build these polymers, the same basic pattern of linking and breaking lets them recycle monomers from food into their own macromolecules.</p>
+<p>For a single linear chain of $n$ monomers, there are $n - 1$ links, so</p>
+$$M_{\text{polymer}} = n\,M_{\text{monomer}} - (n-1)(18.02\ \text{g/mol})$$
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> Amylose is an essentially unbranched polymer of glucose ($\mathrm{C_6H_{12}O_6}$, $180.16\ \text{g/mol}$). Find the molecular formula and molar mass of an amylose chain of 500 glucose units.</p>
+<p><strong>Solution:</strong> A linear chain of 500 units has 499 glycosidic bonds, so 499 water molecules are released.</p>
+<li>Carbon: $500 \times 6 = 3000$</li>
+<li>Hydrogen: $500 \times 12 - 499 \times 2 = 5002$</li>
+<li>Oxygen: $500 \times 6 - 499 = 2501$</li>
+<p>The formula is $\mathrm{C_{3000}H_{5002}O_{2501}}$. The molar mass is</p>
+$$M = 500(180.16) - 499(18.02) \approx 8.11 \times 10^4\ \text{g/mol}$$
+<p>Simply multiplying $500 \times 180.16$ would overestimate the mass by about $9{,}000\ \text{g/mol}$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A protein is a single polypeptide with a molar mass of about $33{,}000\ \text{g/mol}$. Estimate its number of amino acids, and the number of water molecules needed to hydrolyze it completely.</p>
+<p><strong>Strategy:</strong> Inside a chain, each amino acid is a <em>residue</em> that has already lost the atoms of water. An average residue has a mass of about $110\ \text{g/mol}$.</p>
+$$n \approx \frac{33{,}000}{110} = 300 \text{ amino acids}$$
+<p>Complete hydrolysis breaks $300 - 1 = 299$ peptide bonds, requiring <strong>299 water molecules</strong>.</p>
+<p><strong>Check your reasoning:</strong> If the protein instead consisted of two separate chains totaling 300 amino acids, it would have only 298 peptide bonds. Always count the chains before counting bonds. Branching alone does not change the rule: a branched, tree-like molecule of $n$ monomers still has $n - 1$ links, but rings add extra ones.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

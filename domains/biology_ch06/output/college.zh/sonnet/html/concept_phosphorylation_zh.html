@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phosphorylation | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phosphorylation-磷酸化">Phosphorylation（磷酸化）</h2>
+<p><strong>磷酸化</strong>是指一个磷酸基团（$-\mathrm{PO_3^{2-}}$）以共价键连接到分子上的过程。在细胞中，这个基团常由 ATP 提供，催化转移的酶称为<strong>激酶</strong>。磷酸基团带负电，接到底物上后，往往使产物比原分子具有更高的自由能、更容易继续反应；接到蛋白质上，则可能改变其构象和活性。</p>
+<p>判断磷酸化能否推动反应，关键在于<strong>能量偶联</strong>：有共同中间物的连续反应，其标准自由能变可以相加。$\Delta G^{\circ\prime}<0$ 表示反应在生化标准状态下可自发进行。</p>
+<h3 id="例题-葡萄糖的磷酸化">例题：葡萄糖的磷酸化</h3>
+<p>糖酵解第一步要生成葡萄糖-6-磷酸（G6P）。已知：</p>
+$$\text{葡萄糖}+\mathrm{P_i}\rightarrow \text{G6P}+\mathrm{H_2O}\qquad \Delta G^{\circ\prime}=+13.8\ \text{kJ/mol}$$
+$$\mathrm{ATP}+\mathrm{H_2O}\rightarrow \mathrm{ADP}+\mathrm{P_i}\qquad \Delta G^{\circ\prime}=-30.5\ \text{kJ/mol}$$
+<p>两式相加，消去 $\mathrm{H_2O}$ 和 $\mathrm{P_i}$：</p>
+$$\text{葡萄糖}+\mathrm{ATP}\rightarrow \text{G6P}+\mathrm{ADP}\qquad \Delta G^{\circ\prime}=-16.7\ \text{kJ/mol}$$
+<p>原本不利的反应因此变得有利。注意，己糖激酶并不是先水解 ATP 再利用放出的热量，而是把磷酸基团<strong>直接转移</strong>给葡萄糖。</p>
+<h3 id="解题应用-谷氨酰胺的合成">解题应用：谷氨酰胺的合成</h3>
+<p><strong>问题：</strong> 反应“谷氨酸 + $\mathrm{NH_3}$ → 谷氨酰胺 + $\mathrm{H_2O}$”的 $\Delta G^{\circ\prime}=+14.2$ kJ/mol。细胞如何利用 ATP 完成它？总自由能变是多少？</p>
+<p><strong>思路：</strong> 寻找连接两个反应的磷酸化中间物。</p>
+<li>ATP 先使谷氨酸磷酸化，生成 γ-谷氨酰磷酸和 ADP。</li>
+<li>$\mathrm{NH_3}$ 再进攻这一高能中间物，置换出 $\mathrm{P_i}$，生成谷氨酰胺。</li>
+<p>总反应相当于原反应与 ATP 水解之和：</p>
+$$\Delta G^{\circ\prime}=(+14.2)+(-30.5)=-16.3\ \text{kJ/mol}$$
+<p>结果为负，说明偶联后的反应在标准状态下可以自发进行。</p>
+<p><strong>解题提醒：</strong> ① 找出磷酸基团从哪里来、到哪里去；② 写出共同中间物；③ 将各步 $\Delta G^{\circ\prime}$ 相加。还要记住，细胞内的实际 $\Delta G$ 取决于反应物和产物的浓度；$\Delta G$ 为负也不代表反应速率快，速率仍依赖酶的催化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

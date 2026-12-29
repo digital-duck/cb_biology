@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback Inhibition | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="feedback-inhibition">Feedback Inhibition</h2>
+<p><strong>Feedback inhibition</strong> is a form of metabolic regulation in which the end product of a pathway inhibits an enzyme that acts earlier in that pathway, usually the first step committed to making that product. As product accumulates, the pathway slows; as the cell consumes the product, inhibition lifts and synthesis resumes. The cell therefore avoids wasting material and energy on molecules it already has.</p>
+<p>The inhibitor often binds an <strong>allosteric site</strong>, a location separate from the active site. Binding changes the enzyme's shape and lowers its activity. This matters because the end product may look nothing like the first enzyme's substrate. The binding is typically reversible, so the enzyme responds continuously to changing product levels.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Bacteria make the amino acid isoleucine from threonine in five enzyme-catalyzed steps:</p>
+$$\text{Threonine} \xrightarrow{E_1} A \xrightarrow{E_2} B \xrightarrow{E_3} C \xrightarrow{E_4} D \xrightarrow{E_5} \text{Isoleucine}$$
+<p>Isoleucine allosterically inhibits $E_1$, threonine deaminase. <strong>What happens if isoleucine is added to the growth medium?</strong></p>
+<li>The cell takes up isoleucine, raising its internal concentration.</li>
+<li>More $E_1$ molecules have isoleucine bound, so their activity falls.</li>
+<li>Less $A$ is produced, so the supply to every later step drops.</li>
+<li>Threonine is spared for other uses, such as protein synthesis.</li>
+<p>Inhibiting $E_1$ is efficient because it prevents intermediates $A$ through $D$ from building up. Blocking only $E_5$ would waste threonine and leave $D$ to accumulate.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Consider a branched pathway:</p>
+$$P \xrightarrow{E_1} Q \xrightarrow{E_2} R, \qquad R \xrightarrow{E_3} X, \qquad R \xrightarrow{E_4} Y$$
+<p><strong>Problem 1:</strong> The cell has plenty of $X$ but needs $Y$. Which enzyme should $X$ inhibit?</p>
+<p><strong>Solution:</strong> $X$ should inhibit $E_3$, the first enzyme after the branch point. This stops $X$ production while $R$ remains available to make $Y$. If $X$ completely inhibited $E_1$, the cell would be starved of $Y$ as well.</p>
+<p><strong>Problem 2:</strong> A mutation changes the allosteric site of threonine deaminase so isoleucine cannot bind, while the active site is unaffected. Predict the result.</p>
+<p><strong>Solution:</strong> The enzyme still catalyzes its reaction but no longer responds to the "stop" signal. Given enough threonine, the cell will overproduce isoleucine.</p>
+<p><strong>Strategy:</strong> To analyze any regulated pathway, locate the inhibitor, identify its target enzyme, and then trace which molecules will decrease, which may accumulate, and which branches remain open.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

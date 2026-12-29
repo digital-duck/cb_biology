@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thyroid Gland | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="thyroid-gland">Thyroid Gland</h2>
+<p><strong>定义</strong></p>
+<p>甲状腺（thyroid gland）是位于颈部前方、喉下方气管两侧的蝶形内分泌腺，由左右两叶和中间的峡部组成。其基本结构单位是<strong>滤泡</strong>：一层滤泡上皮细胞围成球形腔，腔内充满含甲状腺球蛋白的胶质。滤泡细胞摄取碘，合成两种甲状腺激素：$T_4$（甲状腺素，含4个碘原子）和 $T_3$（三碘甲状腺原氨酸，含3个碘原子）。$T_4$ 分泌量较多，在外周组织脱碘后转化为活性更强的 $T_3$，以提高基础代谢率、产热和心率，并促进生长发育。滤泡之间的<strong>滤泡旁细胞（C细胞）</strong>分泌降钙素，可抑制破骨细胞，降低血钙；但它在成人钙稳态中的作用较弱。</p>
+<p>甲状腺激素受负反馈轴调控：下丘脑分泌TRH，促使垂体分泌TSH，TSH刺激甲状腺；血中 $T_3$、$T_4$ 升高后又反过来抑制TRH和TSH的分泌。</p>
+<pre class="mermaid">flowchart TD
+    A["下丘脑"] -->|TRH| B["垂体前叶"]
+    B -->|TSH| C["甲状腺"]
+    C --> D["T4 与 T3"]
+    D --> E["靶组织：代谢增强"]
+    D -.->|负反馈抑制| A
+    D -.->|负反馈抑制| B</pre>
+<p><em>下丘脑—垂体—甲状腺轴及其负反馈调节。</em></p>
+<p><strong>例题</strong></p>
+<p>某患者怕冷、乏力、体重增加、心率偏慢。化验显示TSH明显升高，游离 $T_4$ 降低。病变最可能在哪里？</p>
+<p>分析步骤：</p>
+<li>症状提示代谢减慢，且 $T_4$ 降低，说明是甲状腺功能减退。</li>
+<li>$T_4$ 低时负反馈减弱，正常的垂体应增加TSH分泌，本例正是如此。</li>
+<li>因此垂体反应正常，问题出在甲状腺本身，即<strong>原发性甲减</strong>。常见原因有桥本甲状腺炎和碘缺乏。</li>
+<p><strong>解题应用</strong></p>
+<p>判断甲状腺问题时，先看 $T_4$ 确定功能高低，再看TSH定位病变：</p>
+<p>| $T_4$ | TSH | 判断 | |---|---|---| | 低 | 高 | 原发性甲减 | | 低 | 低或不相应地正常 | 中枢性（垂体或下丘脑）甲减 | | 高 | 低 | 原发性甲亢（如Graves病） | | 高 | 高或不相应地正常 | 需考虑TSH分泌性垂体瘤、甲状腺激素抵抗或检测干扰 |</p>
+<p><strong>练习：</strong>缺碘为什么会引起甲状腺肿大？</p>
+<p><strong>解答：</strong>缺碘使激素合成不足，$T_4$ 下降，负反馈减弱，TSH持续升高。TSH不仅促进激素合成，还刺激滤泡细胞增生和肥大，腺体因此肿大。可见“肿大”并不等于“功能亢进”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protein Digestion | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="protein-digestion">Protein Digestion</h2>
+<p><strong>蛋白质消化</strong>是指蛋白质在消化道中逐步水解为寡肽和游离氨基酸，再被小肠吸收的过程。每断开一个肽键，消耗一分子水。</p>
+<p>| 部位 | 主要酶或因素 | 作用 | |---|---|---| | 胃 | 盐酸、胃蛋白酶 | 盐酸使蛋白质变性，并促使胃蛋白酶原活化；胃蛋白酶把长链切成较大片段 | | 小肠腔 | 胰蛋白酶、糜蛋白酶、弹性蛋白酶、羧肽酶 | 前三种切割链内部（内肽酶），羧肽酶从C端逐个切下氨基酸 | | 小肠上皮 | 氨肽酶、二肽酶等 | 进一步分解短肽 |</p>
+<p>吸收时，氨基酸和二肽、三肽经不同的转运蛋白进入上皮细胞。多数短肽在细胞内水解为氨基酸，随后进入肝门静脉。</p>
+<p>蛋白酶大多以无活性的<strong>酶原</strong>形式分泌，可避免消化分泌它们的组织。在小肠中，肠激酶先把胰蛋白酶原活化为胰蛋白酶，后者再活化其他胰酶原。</p>
+<h3 id="例题">例题</h3>
+<p>十肽（从N端到C端）：Ala–Lys–Gly–Phe–Ser–Arg–Pro–Leu–Tyr–Val</p>
+<p>同时用胰蛋白酶和糜蛋白酶充分处理，会得到哪些片段？</p>
+<p><strong>规则</strong>（简化）：胰蛋白酶切在 Lys 或 Arg 的羧基侧；糜蛋白酶切在 Phe、Tyr 或 Trp 的羧基侧；若下一个残基是 Pro，通常不切。</p>
+<p><strong>解题步骤：</strong></p>
+<li>胰蛋白酶：在 Lys 后切割；Arg 后面是 Pro，故不切。</li>
+<li>糜蛋白酶：在 Phe 和 Tyr 后切割。</li>
+<li>合并切点，得到四个片段：<strong>Ala–Lys、Gly–Phe、Ser–Arg–Pro–Leu–Tyr、Val</strong>。</li>
+<p>共断开3个肽键，消耗3分子水。若要完全水解成游离氨基酸，则共需 $10-1=9$ 分子水。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某患者先天缺乏肠激酶。胰腺功能正常，为什么仍会出现严重的蛋白质消化不良？</p>
+<p><strong>分析思路：</strong> 沿活化链条向下推理。缺乏肠激酶 → 胰蛋白酶原难以有效活化 → 胰蛋白酶不足 → 糜蛋白酶原、弹性蛋白酶原和羧肽酶原也无法充分活化。因此，一个酶的缺陷会使整组胰蛋白酶类的功能下降。胃蛋白酶和肠上皮肽酶虽仍起作用，但不足以完全代偿。</p>
+<p><strong>自测：</strong> 胃酸分泌被强力抑制时，哪一步最先受影响？（提示：考虑蛋白质变性和胃蛋白酶原活化。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

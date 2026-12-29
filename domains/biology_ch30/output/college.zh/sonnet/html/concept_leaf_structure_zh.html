@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaf Structure | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="leaf-structure-叶的结构">Leaf Structure(叶的结构)</h2>
+<p><strong>定义</strong></p>
+<p>叶是植物进行光合作用的主要器官,典型叶片的结构与功能紧密对应:</p>
+<li><strong>叶片(lamina)</strong>:宽而薄,增大受光面积,缩短气体扩散距离。</li>
+<li><strong>叶柄(petiole)</strong>:连接叶片与茎,支撑叶片并调整其朝向。</li>
+<li><strong>表皮(epidermis)</strong>:覆盖上下表面的细胞层,外覆蜡质角质层以减少失水。气孔由一对保卫细胞围成,控制气体交换和蒸腾,多数双子叶植物的气孔集中在下表皮。</li>
+<li><strong>叶肉(mesophyll)</strong>:栅栏组织细胞呈柱状、排列紧密、叶绿体多,是主要的光合场所;海绵组织细胞排列疏松,气隙发达,利于 $CO_2$ 扩散。</li>
+<li><strong>维管束(叶脉)</strong>:木质部运入水和无机盐,韧皮部运出糖类。</li>
+<pre class="mermaid">graph TD
+  A["叶"] --> B["叶柄"]
+  A --> C["叶片"]
+  C --> D["上表皮与角质层"]
+  C --> E["叶肉"]
+  C --> F["维管束"]
+  C --> G["下表皮与气孔"]
+  E --> H["栅栏组织"]
+  E --> I["海绵组织"]
+  F --> J["木质部"]
+  F --> K["韧皮部"]</pre>
+<p><em>典型叶的结构层次:叶由叶柄和叶片组成,叶片内含表皮、叶肉和维管束。</em></p>
+<p><strong>例题</strong></p>
+<p><strong>问题</strong>:显微镜下,某叶横切面的 A 面紧邻一层排列整齐的柱状细胞;B 面附近细胞间隙大,表皮上气孔多。哪一面朝上?依据是什么?</p>
+<p><strong>分析</strong>:</p>
+<li>柱状细胞是栅栏组织,通常位于受光面,因此 A 面为上表面。</li>
+<li>大气隙属于海绵组织,位于下方。</li>
+<li>B 面气孔多。下表面温度较低、直射光少,气孔分布在此可减少失水。</li>
+<p><strong>结论</strong>:A 面朝上。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境</strong>:在某叶下表皮显微照片中,$0.20\ \text{mm}^2$ 视野内有 36 个气孔;上表皮同样面积内有 4 个。求两面的气孔密度,并推测只在下表面涂凡士林会有什么影响。</p>
+<p><strong>第一步:计算密度</strong></p>
+$$\text{下表皮}=\frac{36}{0.20}=180\ \text{个/mm}^2,\qquad \text{上表皮}=\frac{4}{0.20}=20\ \text{个/mm}^2$$
+<p><strong>第二步:联系功能</strong></p>
+<p>下表面气孔占两面总数的 $180/(180+20)=90\%$。涂凡士林堵塞这些气孔后,蒸腾速率会大幅下降,$CO_2$ 进入受阻,光合速率也会降低。但下降幅度未必恰好是 $90\%$,因为气孔开度和角质层失水也会影响结果。</p>
+<p><strong>解题思路</strong>:遇到叶结构题,先识别组织,再说明其结构特征,最后推出功能后果。注意例外:睡莲等浮水叶的气孔主要在上表皮,不能机械套用“气孔在下”的规律。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

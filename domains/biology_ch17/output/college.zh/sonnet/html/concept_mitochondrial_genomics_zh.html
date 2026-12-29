@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitochondrial Genomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mitochondrial-genomics">Mitochondrial Genomics</h2>
+<p><strong>线粒体基因组学</strong>研究线粒体DNA（mtDNA）的结构、变异与演化。人类mtDNA是约16,569 bp的环状分子，含37个基因（13个蛋白质基因、22个tRNA基因、2个rRNA基因）。它有三个特点，使其适合追溯谱系：</p>
+<li><strong>母系遗传</strong>：子女的mtDNA通常全部来自母亲，儿子不会再传给下一代。</li>
+<li><strong>基本不重组</strong>：差异主要来自突变的逐代积累。共享一组特征突变的谱系归为同一<strong>单倍群</strong>。</li>
+<li><strong>突变快、拷贝多</strong>：突变率通常比核DNA高约一个数量级，控制区的高变区（如HVR1）变化尤其快；每个细胞有大量拷贝，因此较易从古代遗骸中获取。</li>
+<h3 id="例题-用分子钟估算分歧时间">例题：用分子钟估算分歧时间</h3>
+<p>两人的HVR1各测得360 bp，其中9个位点不同。假设每个谱系的突变率为 $\mu = 1\times10^{-7}$ 次/位点/年，他们的母系共同祖先大约生活在多久以前？</p>
+<p><strong>第一步</strong>，计算差异比例：</p>
+$$d=\frac{9}{360}=0.025$$
+<p><strong>第二步</strong>，分化后两条谱系<strong>各自</strong>积累突变，所以 $d = 2\mu t$：</p>
+$$t=\frac{d}{2\mu}=\frac{0.025}{2\times10^{-7}}=1.25\times10^{5}\ \text{年}$$
+<p>即约12.5万年前。这只是粗略估计：同一位点可能多次突变，使观察到的差异偏少；突变率在不同位点和时间尺度上也不一致。</p>
+<h3 id="应用-选择正确的参照亲属">应用：选择正确的参照亲属</h3>
+<p><strong>问题</strong>：要鉴定一具疑似某位女性的遗骸，她的儿子的女儿、女儿的儿子、姐妹的外孙女中，谁的mtDNA可作参照？</p>
+<p><strong>解题思路</strong>：从每位候选人沿“母亲→母亲”向上追溯，看能否与目标女性汇合于同一母系。</p>
+<li>儿子的女儿：<strong>不可</strong>，她的mtDNA来自自己的母亲。</li>
+<li>女儿的儿子：<strong>可以</strong>，传递路径全经女性（他本人是男性并无影响）。</li>
+<li>姐妹的外孙女：<strong>可以</strong>，两姐妹的mtDNA来自同一位母亲。</li>
+<p>俄国沙皇皇后亚历山德拉遗骸的鉴定正是利用了这一原理：菲利普亲王是皇后姐姐的外孙，其mtDNA与遗骸相符。</p>
+<p>注意结论的强度：序列相符只说明两人<strong>可能</strong>属于同一母系，无关的人也可能共享常见序列，所以还需结合核DNA或历史证据。序列略有不同也未必能排除亲缘关系，因为可能出现新突变或<strong>异质性</strong>（同一个体内存在不同的mtDNA）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

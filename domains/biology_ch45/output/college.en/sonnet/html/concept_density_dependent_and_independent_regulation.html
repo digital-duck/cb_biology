@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Density Dependent And Independent Regulation | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="density-dependent-and-independent-regulation">Density Dependent And Independent Regulation</h2>
+<p><strong>Density-dependent factors</strong> are those whose <em>per capita</em> effect on birth or death rates changes as population density (individuals per unit area or volume) changes. Competition, predation, parasitism and disease are typical examples. <strong>Density-independent factors</strong>, such as frosts, floods and fires, affect individuals with a probability unrelated to how crowded they are.</p>
+<p>The distinction matters because only density dependence can <em>regulate</em> a population, pushing it back toward an equilibrium. When density is high, deaths rise or births fall; when density is low, the pressure relaxes. Density-independent events can change population size drastically, but they provide no such feedback. The key test is the <em>proportion</em> affected, not the number.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Researchers record winter deaths in two insect populations.</p>
+<p>| Population | Starting size (same area) | Deaths from cold snap | Deaths from parasitoids | |---|---|---|---| | A | 200 | 120 | 20 | | B | 1,000 | 600 | 400 |</p>
+<p><strong>Step 1: Convert to per capita mortality.</strong></p>
+<li>Cold: $120/200 = 0.60$ and $600/1000 = 0.60$</li>
+<li>Parasitoids: $20/200 = 0.10$ and $400/1000 = 0.40$</li>
+<p><strong>Step 2: Compare across densities.</strong> Cold kills five times as many insects in B, but the same fraction, so it is density-independent. The parasitoid death fraction rises fourfold with density, so it is density-dependent.</p>
+<p>(For simplicity, each cause is measured separately against the starting population.)</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A fishery manager models a lake population with logistic growth:</p>
+$$\frac{dN}{dt} = rN\left(1-\frac{N}{K}\right)$$
+<p>Here $r = 0.8$ per year and the carrying capacity is $K = 5000$ fish. The term $(1 - N/K)$ represents density dependence.</p>
+<p><strong>Problem:</strong> A heat wave kills 60% of a population at $K$. How fast will it initially recover?</p>
+<p><strong>Solution:</strong> The survivors number $N = 0.40 \times 5000 = 2000$. Then</p>
+$$\frac{dN}{dt} = 0.8(2000)\left(1-\frac{2000}{5000}\right) = 960 \text{ fish per year}$$
+<p>This is an instantaneous rate, not the exact gain after one year. The heat wave (density-independent) caused the crash, while reduced competition (density-dependent) permits the rebound.</p>
+<p><strong>Extend it:</strong> If fishing removes a constant 1,200 fish per year, can the population persist? Logistic growth is greatest at $N = K/2$, where it equals $rK/4 = 1000$ fish per year. Removals always exceed growth, so the population declines to extinction. A quota must account for the limit of density-dependent compensation, with an added safety margin for unpredictable density-independent shocks.</p>
+<p>When classifying real cases, watch for interactions. A cold snap becomes density-dependent if shelters are limited, because a larger fraction of a crowded population is left exposed.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

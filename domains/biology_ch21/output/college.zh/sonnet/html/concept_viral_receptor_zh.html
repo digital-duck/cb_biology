@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Receptor | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="病毒受体">病毒受体</h2>
+<p><strong>定义。</strong> 病毒受体(viral receptor)是宿主细胞表面的一类分子,通常是蛋白质、糖类或脂类。它们本来承担细胞自身的生理功能,例如转运、信号转导或细胞黏附。病毒借助表面糖蛋白(如包膜病毒的刺突蛋白)识别并结合这些分子,以此附着于细胞并进入细胞。病毒并不"创造"受体,而是"借用"细胞已有的结构。</p>
+<p>受体决定了病毒的<strong>组织嗜性</strong>(tropism)和<strong>宿主范围</strong>。只有表达相应受体的细胞才可能被感染,但受体只是必要条件之一,不是充分条件。病毒复制还需要细胞内的其他因子,有时还需要共受体或蛋白酶激活。</p>
+<pre class="mermaid">flowchart LR
+A[病毒表面糖蛋白] --> B[结合宿主细胞受体]
+B --> C[构象变化或共受体参与]
+C --> D[膜融合或受体介导的内吞]
+D --> E[基因组进入细胞质]</pre>
+<p><em>图:病毒利用受体进入细胞的基本流程。</em></p>
+<p><strong>常见例子。</strong></p>
+<p>| 病毒 | 受体 | 受体的正常功能 | |---|---|---| | SARS-CoV-2 | ACE2 | 调节血压(肾素–血管紧张素系统) | | HIV-1 | CD4(共受体 CCR5/CXCR4) | T 细胞免疫识别 | | 流感病毒 | 唾液酸 | 糖蛋白末端糖基,参与细胞识别 | | 脊髓灰质炎病毒 | CD155 | 细胞黏附 |</p>
+<p><strong>例题。</strong> 禽流感病毒的血凝素(HA)偏好结合 α-2,3 连接的唾液酸,这种唾液酸主要分布在鸟类肠道和人类下呼吸道深部。人类上呼吸道细胞则主要表达 α-2,6 连接的唾液酸,而人流感病毒偏好这种类型。</p>
+<p><em>问题:为什么禽流感病毒通常不易在人与人之间传播,却可能引起严重肺炎?</em></p>
+<p><em>解答:</em></p>
+<li>人上呼吸道(鼻、咽)主要是 α-2,6 型受体,禽流感病毒 HA 与之结合很弱,因此在上呼吸道难以有效复制,也就难以通过咳嗽、喷嚏大量排出,人际传播效率低。</li>
+<li>少量病毒若被吸入肺深部,会遇到 α-2,3 型受体并成功感染肺泡细胞,造成严重的下呼吸道疾病。</li>
+<li>结论:受体分布解释了"传播性弱、致病性强"的现象。若 HA 发生突变,转而识别 α-2,6 型受体,病毒的人际传播能力就可能显著增强,这也是流感监测关注 HA 受体结合位点突变的原因。</li>
+<p><strong>问题解决应用。</strong> 受体知识可直接用于预测和干预:</p>
+<li><strong>预测宿主范围:</strong> 比较不同物种受体蛋白与病毒糖蛋白结合界面的氨基酸序列。若关键残基保守,病毒可能跨物种感染;若有差异,则存在物种屏障。</li>
+<li><strong>设计抗病毒策略:</strong> (1) 中和抗体或疫苗靶向病毒的受体结合域,阻断附着。(2) 受体拮抗剂,如 CCR5 抑制剂马拉韦罗(maraviroc)治疗 HIV。(3) 可溶性受体类似物充当"诱饵",竞争性结合病毒。</li>
+<li><strong>解释遗传抗性:</strong> 约 1% 的欧洲裔人群携带 <em>CCR5-Δ32</em> 纯合突变,细胞不表达功能性 CCR5,对嗜 CCR5 的 HIV-1 毒株具有很强的抗性。</li>
+<p><strong>小结。</strong> 判断一种病毒能否感染某类细胞,先问三件事:该细胞是否表达病毒所需的受体(及共受体)?病毒糖蛋白与受体的结合是否匹配?细胞内是否具备后续复制所需条件?</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

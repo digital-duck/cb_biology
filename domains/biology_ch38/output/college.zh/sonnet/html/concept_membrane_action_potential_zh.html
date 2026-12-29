@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membrane Action Potential | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="membrane-action-potential">Membrane Action Potential</h2>
+<p><strong>定义。</strong> 细胞膜两侧离子分布不均，使膜内外存在电位差，称为<strong>膜电位</strong>。神经元的静息电位约为 $-70\ \text{mV}$（膜内为负），主要由膜对 $K^+$ 的较高通透性决定；$Na^+/K^+$ 泵（每次泵出 3 个 $Na^+$、泵入 2 个 $K^+$）则长期维持离子浓度梯度。</p>
+<p><strong>动作电位</strong>是膜电位短暂而快速的翻转，过程如下：</p>
+<li><strong>去极化</strong>：刺激使膜电位达到阈值（约 $-55\ \text{mV}$），电压门控 $Na^+$ 通道大量开放，$Na^+$ 内流，膜电位升至约 $+30\ \text{mV}$。</li>
+<li><strong>复极化</strong>：$Na^+$ 通道失活，电压门控 $K^+$ 通道开放，$K^+$ 外流。</li>
+<li><strong>超极化</strong>：$K^+$ 通道关闭较慢，膜电位一度低于静息值，随后恢复。</li>
+<p>动作电位遵循“全或无”原则。某处产生的局部电流会使相邻膜段达到阈值，信号因此向前传播；刚兴奋过的区域处于<strong>不应期</strong>，所以信号通常不会倒退。</p>
+<p><strong>例题。</strong> 单一离子的平衡电位可用能斯特方程估算。$37^\circ\text{C}$ 时，对一价阳离子有：</p>
+$$E \approx 61.5\log_{10}\frac{[\text{离子}]_{\text{外}}}{[\text{离子}]_{\text{内}}}\ \text{mV}$$
+<p>已知 $K^+$ 膜外、膜内浓度为 $5$ 和 $140\ \text{mM}$，$Na^+$ 为 $145$ 和 $12\ \text{mM}$，则：</p>
+$$E_K \approx 61.5\log_{10}\frac{5}{140}\approx -89\ \text{mV},\qquad E_{Na}\approx 61.5\log_{10}\frac{145}{12}\approx +67\ \text{mV}$$
+<p>静息电位靠近 $E_K$，动作电位峰值则朝 $E_{Na}$ 靠近，这说明膜电位的变化主要来自<strong>通透性的切换</strong>。单次动作电位中跨膜的离子极少，膜内外整体浓度几乎不变。</p>
+<p><strong>解题应用。</strong> 某患者血钾升至 $10\ \text{mM}$，心肌细胞会受什么影响？（沿用上述胞内浓度。）</p>
+<li><strong>计算</strong>：$E_K \approx 61.5\log_{10}(10/140)\approx -70\ \text{mV}$，比原来升高约 $19\ \text{mV}$。</li>
+<li><strong>推理</strong>：静息膜电位随之上移（去极化）。直觉上，细胞离阈值更近，应当更容易兴奋；但持续去极化会使一部分 $Na^+$ 通道停留在失活状态。</li>
+<li><strong>结论</strong>：可用的 $Na^+$ 通道减少，动作电位上升变慢、传导减慢，严重时可导致心律失常甚至心脏停搏。</li>
+<p><strong>自测。</strong> 局部麻醉药利多卡因阻断电压门控 $Na^+$ 通道，为什么能止痛？提示：沿“去极化 → 局部电流 → 传播”的链条，找出哪一步被打断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

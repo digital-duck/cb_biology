@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electrochemical Gradient | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electrochemical-gradient">Electrochemical Gradient</h2>
+<p><strong>电化学梯度</strong>（electrochemical gradient）是决定离子跨膜移动方向的总驱动力，由两部分组成：</p>
+<li><strong>浓度梯度</strong>：离子倾向于从高浓度一侧扩散到低浓度一侧。</li>
+<li><strong>电位梯度</strong>：膜两侧存在电位差（膜电位 $V_m$，以膜内相对膜外表示），异号电荷相吸，同号电荷相斥。</li>
+<p>两种作用可能同向，也可能相反。当二者恰好抵消时，离子没有净移动，此时的膜电位称为该离子的<strong>平衡电位</strong> $E_{ion}$，可用能斯特方程计算。在 37 °C 时：</p>
+$$E_{ion} \approx \frac{61.5\ \text{mV}}{z}\log_{10}\frac{[\text{离子}]_{外}}{[\text{离子}]_{内}}$$
+<p>其中 $z$ 是离子电荷数。比较 $V_m$ 与 $E_{ion}$，就能判断通道打开时离子往哪里走：离子的净流动总是使 $V_m$ 趋向 $E_{ion}$。</p>
+<h3 id="例题">例题</h3>
+<p>某神经元 $V_m=-70$ mV，细胞外 $[\text{K}^+]=5$ mM，细胞内为 140 mM。$\text{K}^+$ 通道打开后，离子向哪个方向移动？</p>
+<p><strong>第一步</strong>，计算平衡电位：</p>
+$$E_K = 61.5\log_{10}\frac{5}{140}\approx -89\ \text{mV}$$
+<p><strong>第二步</strong>，比较两者：要达到平衡，膜内需为 $-89$ mV，而实际只有 $-70$ mV，负电性不足以留住 $\text{K}^+$。</p>
+<p><strong>结论</strong>：浓度梯度（向外）强于电位梯度（向内），$\text{K}^+$ <strong>净外流</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：同一神经元中，细胞外 $[\text{Cl}^-]=110$ mM，细胞内为 10 mM。有人认为"细胞外 $\text{Cl}^-$ 多得多，所以通道打开后它一定内流"。这个判断对吗？</p>
+<p><strong>分析</strong>：$\text{Cl}^-$ 的 $z=-1$，因此</p>
+$$E_{Cl} = -61.5\log_{10}\frac{110}{10}\approx -64\ \text{mV}$$
+<p>实际膜电位 $-70$ mV 比 $E_{Cl}$ 更负，膜内负电荷对 $\text{Cl}^-$ 的排斥超过了浓度梯度的推动。因此 $\text{Cl}^-$ 实际上<strong>净外流</strong>，原判断错误。</p>
+<p><strong>解题要点</strong>：不能只看浓度。应依次完成三步：①代入正确的 $z$ 求 $E_{ion}$；②与 $V_m$ 比较；③判断哪个方向的流动能使 $V_m$ 靠近 $E_{ion}$（注意阴离子内流使膜电位变负，外流使其变正）。</p>
+<p><strong>自测</strong>：若细胞外 $\text{Na}^+$ 为 145 mM、细胞内为 15 mM，则 $E_{Na}\approx +61$ mV。在 $-70$ mV 时，两种梯度都指向膜内，所以 $\text{Na}^+$ 受到很强的内向驱动力。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

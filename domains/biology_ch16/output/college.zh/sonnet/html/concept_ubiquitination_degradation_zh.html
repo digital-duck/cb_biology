@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ubiquitination Degradation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ubiquitination-degradation">Ubiquitination Degradation</h2>
+<p><strong>泛素化降解</strong>是指细胞给目标蛋白连上泛素（ubiquitin，由 76 个氨基酸组成的小蛋白），将其标记后送往<strong>蛋白酶体</strong>（proteasome）水解。它让细胞能够有选择、按时机地清除错误折叠的蛋白和已完成任务的调控蛋白。</p>
+<p>标记过程依靠三类酶接力完成：</p>
+<li><strong>E1（激活酶）</strong>：消耗 ATP 激活泛素。</li>
+<li><strong>E2（结合酶）</strong>：接收被激活的泛素。</li>
+<li><strong>E3（连接酶）</strong>：识别特定底物，促使泛素的 C 端连到底物的赖氨酸残基上。</li>
+<p>泛素本身也含有赖氨酸，因此可以一个接一个连成链。经典的降解信号是通过第 48 位赖氨酸连接（K48）、长度至少为 4 个泛素的链。26S 蛋白酶体识别该链后，利用 ATP 将底物解折叠并切成短肽，泛素则被去泛素化酶切下，循环使用。</p>
+<h3 id="实例分析-细胞周期蛋白-b">实例分析：细胞周期蛋白 B</h3>
+<p>细胞周期蛋白 B（cyclin B）与激酶 CDK1 结合，推动细胞进入有丝分裂。到了分裂后期，E3 连接酶 APC/C 识别 cyclin B 上的“降解盒”序列并使其泛素化。cyclin B 随即被降解，CDK1 活性下降，细胞得以退出有丝分裂。</p>
+<p><strong>思考</strong>：若降解盒发生突变，会怎样？APC/C 无法有效识别 cyclin B，CDK1 持续活跃，细胞将停滞在有丝分裂后期或末期。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：蛋白 X 的半衰期为 20 分钟。停止蛋白合成后，60 分钟时还剩多少？若同时加入蛋白酶体抑制剂 MG132，X 几乎不减少，说明什么？</p>
+<p><strong>第一步：定量计算。</strong> 假设降解近似为一级动力学：</p>
+$$\frac{N(t)}{N_0}=\left(\frac{1}{2}\right)^{t/t_{1/2}}=\left(\frac{1}{2}\right)^{60/20}=\frac{1}{8}$$
+<p>即剩余 12.5%。</p>
+<p><strong>第二步：解释抑制实验。</strong> MG132 阻止了 X 的减少，说明 X 主要依赖蛋白酶体降解。</p>
+<p><strong>第三步：检查证据是否充分。</strong> 仅凭这一结果还不能断定 X 经过泛素化，因为少数蛋白无需泛素也能被蛋白酶体降解；MG132 还会抑制某些溶酶体蛋白酶。可以进一步做两项检验：</p>
+<li>免疫沉淀 X，再用抗泛素抗体检测，观察是否出现分子量递增的梯状或弥散条带。</li>
+<li>突变候选赖氨酸，观察泛素化是否减弱、半衰期是否延长。</li>
+<p><strong>解题要点</strong>：分析此类问题时，应依次追问：底物是否带有泛素？由哪个 E3 识别？降解发生在蛋白酶体还是溶酶体？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

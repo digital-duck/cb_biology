@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eukaryotic Dna Replication | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="eukaryotic-dna-replication">Eukaryotic Dna Replication</h2>
+<p><strong>真核生物DNA复制</strong>是指细胞在分裂间期的S期，从每条线性染色体上的<strong>多个复制起点</strong>同时或先后启动，以半保留方式复制全部基因组。其基本逻辑与原核生物相似：解旋、合成引物、沿 $5'\to3'$ 方向延伸、连接片段。</p>
+<p>主要步骤和酶如下：</p>
+<li><strong>起点许可（G1期）</strong>：起点识别复合体（ORC）结合起点，并协助装载MCM解旋酶。</li>
+<li><strong>起点激活（S期）</strong>：激酶激活MCM解旋酶，形成两个方向相反的复制叉。S期不再装载新的MCM，从而保证每段DNA只复制一次。</li>
+<li><strong>延伸</strong>：DNA聚合酶α–引发酶合成RNA–DNA引物；聚合酶ε主要合成前导链，聚合酶δ主要合成后随链上的冈崎片段。滑动夹PCNA使聚合酶不易脱落。</li>
+<li><strong>收尾</strong>：RNase H和FEN1等去除引物，DNA连接酶I封闭切口。拓扑异构酶则在复制过程中持续解除超螺旋张力。</li>
+<h3 id="例题-为什么需要多个起点">例题：为什么需要多个起点？</h3>
+<p>人类1号染色体约 $2.5\times10^8$ bp，设复制叉速度为 $2000$ bp/min，S期为8小时（480 min）。</p>
+<p><strong>若只有位于正中的一个起点</strong>，两个复制叉双向前进：</p>
+$$t=\frac{2.5\times10^8}{2\times2000}=62\,500\ \text{min}\approx43\ \text{天}$$
+<p><strong>若要在8小时内完成</strong>，每个起点最多复制：</p>
+$$2\times2000\times480=1.92\times10^6\ \text{bp}$$
+<p>所需起点数至少为 $2.5\times10^8\div1.92\times10^6\approx130.2$，即<strong>131个</strong>。这里假设起点均匀分布且同时激活。实际上起点分批激活，使用的起点也远多于这一下限。</p>
+<h3 id="解题应用-末端复制问题">解题应用：末端复制问题</h3>
+<p><strong>问题</strong>：某体细胞端粒长 $10$ kb，每次分裂缩短约 $100$ bp。当端粒缩短到 $5$ kb时，细胞停止分裂。它大约还能分裂几次？</p>
+<p><strong>分析</strong>：后随链最末端的引物被去除后，缺少上游的 $3'$ 端供聚合酶延伸，空缺无法补齐；染色体末端的加工还会进一步造成缩短。</p>
+<p><strong>求解</strong>：</p>
+$$n=\frac{10\,000-5\,000}{100}=50\ \text{次}$$
+<p><strong>延伸思考</strong>：若该细胞表达有活性的<strong>端粒酶</strong>，结果会怎样？端粒酶以自身携带的RNA为模板，延长端粒的 $3'$ 端，可抵消部分或全部缩短，因此分裂次数可能超过50次。生殖细胞、干细胞和多数癌细胞都利用这一机制。但要注意，仅有端粒酶活性并不等于细胞会癌变。</p>
+<p><strong>解题要点</strong>：遇到复制计算题，先确认复制是单向还是双向、起点是否同时激活；遇到酶缺陷题，则按“许可→解旋→引发→延伸→连接”的顺序，判断哪一步受阻。例如，DNA连接酶I缺陷会导致冈崎片段无法有效连接而积累。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

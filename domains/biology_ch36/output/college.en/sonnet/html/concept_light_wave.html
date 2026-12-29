@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Wave | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="light-wave">Light Wave</h2>
+<p><strong>Definition.</strong> A light wave is electromagnetic radiation: oscillating electric and magnetic fields, perpendicular to each other and to the direction of travel. Unlike sound, it needs no medium, so sunlight reaches Earth through the vacuum of space at $c \approx 3.00 \times 10^8$ m/s.</p>
+<p>Two properties shape what you see. <strong>Wavelength</strong> $\lambda$, the distance between successive crests, is perceived mainly as hue: visible light spans roughly 400 nm (violet) to 700 nm (red). <strong>Amplitude</strong>, the maximum field strength, relates to brightness. Intensity (power per unit area) is proportional to amplitude squared, although perceived brightness also depends on wavelength and on your eye's adaptation.</p>
+<p>Wavelength is tied to frequency $f$ by $c = f\lambda$, and light is absorbed or emitted in packets called photons, each with energy $E = hf$, where $h = 6.63 \times 10^{-34}$ J·s. Shorter wavelength therefore means higher frequency and more energy per photon.</p>
+<pre class="mermaid">flowchart LR
+    A[Light wave] --> B[Wavelength]
+    A --> C[Amplitude]
+    B --> D[Perceived hue]
+    B --> E[Photon energy]
+    C --> F[Intensity]
+    F --> G[Perceived brightness]</pre>
+<p><em>How the properties of a light wave connect to energy and perception.</em></p>
+<p><strong>Worked example.</strong> A green laser emits light with $\lambda = 532$ nm. Find its frequency and photon energy.</p>
+$$f = \frac{c}{\lambda} = \frac{3.00 \times 10^8}{532 \times 10^{-9}} = 5.64 \times 10^{14}\ \text{Hz}$$
+$$E = hf = (6.63 \times 10^{-34})(5.64 \times 10^{14}) = 3.74 \times 10^{-19}\ \text{J}$$
+<p><strong>Problem-solving application.</strong> Chlorophyll <em>a</em> absorbs strongly near 430 nm (blue-violet) and 662 nm (red). A student has two lamps of equal power, one at each wavelength. Which delivers more photons per second?</p>
+<p><em>Strategy:</em> Total power equals photons per second times energy per photon. Since $E = hc/\lambda$,</p>
+$$\frac{N_{662}}{N_{430}} = \frac{E_{430}}{E_{662}} = \frac{662}{430} \approx 1.54$$
+<p>The red lamp emits about 54% more photons each second. This matters because photosynthesis is driven photon by photon: the extra energy of an absorbed blue photon is quickly lost as heat. If both lamps' photons were absorbed equally well, the red lamp could drive more photochemical events for the same light power.</p>
+<p><em>Check yourself:</em> If you double a lamp's amplitude without changing its wavelength, what happens? The hue and energy per photon stay essentially the same, but intensity quadruples, so about four times as many photons arrive each second.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trait | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="trait">Trait</h2>
+<p><strong>定义</strong>：性状（trait）是某一特征（characteristic）的具体表现形式。例如"豌豆花色"是特征，"紫花"和"白花"是性状。经典遗传学模型中，性状取决于个体从父母双方各继承的一个等位基因（allele）的组合，即<strong>基因型</strong>；实际观察到的表现称为<strong>表现型</strong>。若显性等位基因 $A$ 完全掩盖隐性等位基因 $a$，则 $AA$ 与 $Aa$ 表现显性性状，只有 $aa$ 表现隐性性状。需要注意，许多性状还受多个基因和环境影响，如身高。</p>
+<p><strong>例题</strong>：豌豆紫花（$P$）对白花（$p$）为显性。两株杂合紫花植株 $Pp$ 杂交，后代的性状比例是多少？</p>
+<li>每个亲本产生 $P$、$p$ 两种配子，概率各为 $\tfrac{1}{2}$。</li>
+<li>组合配子：</li>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$（紫） | $Pp$（紫） | | $p$ | $Pp$（紫） | $pp$（白） |</p>
+<li>基因型比例 $PP:Pp:pp = 1:2:1$，表现型比例为紫花 : 白花 $= 3:1$。</li>
+<pre class="mermaid">flowchart TD
+    A["亲本一：Pp"] --> C["配子：P 或 p"]
+    B["亲本二：Pp"] --> D["配子：P 或 p"]
+    C --> E["受精：等位基因随机组合"]
+    D --> E
+    E --> F["PP 或 Pp：紫花（概率 3/4）"]
+    E --> G["pp：白花（概率 1/4）"]</pre>
+<p><em>图示：等位基因经配子传递并组合，决定后代的花色性状。</em></p>
+<p><strong>解题应用</strong>：一株紫花豌豆的基因型未知（$PP$ 或 $Pp$），如何判断？</p>
+<p><strong>思路</strong>：采用<strong>测交</strong>，即让它与隐性纯合体 $pp$ 杂交。$pp$ 只能提供 $p$，因此后代的性状直接反映待测植株给出的配子。</p>
+<li>若待测植株为 $PP$：后代全部为 $Pp$，均开紫花。</li>
+<li>若待测植株为 $Pp$：后代中 $Pp$ 与 $pp$ 各占约一半。</li>
+<p><strong>结论</strong>：只要出现一株白花后代，即可判定亲本为 $Pp$。若全部为紫花，则支持 $PP$，但样本较小时不能完全确定。$Pp$ 亲本连续产生 $n$ 株紫花后代的概率为 $\left(\tfrac{1}{2}\right)^n$；当 $n=10$ 时仅约 $0.1\%$，此时判断为 $PP$ 就相当可靠。</p>
+<p><strong>自测</strong>：某夫妇均不表现某种常染色体隐性性状，但第一个孩子表现该性状。第二个孩子也表现该性状的概率是多少？（提示：先推断父母的基因型。答案为 $\tfrac{1}{4}$，因为每次生育相互独立。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

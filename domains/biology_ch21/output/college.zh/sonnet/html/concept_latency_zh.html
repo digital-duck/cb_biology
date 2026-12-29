@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latency | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="latency">Latency</h2>
+<p><strong>潜伏（latency）</strong> 是指病毒在宿主组织中长期存留，却<strong>不产生新的病毒颗粒</strong>；在一定条件下可<strong>再激活</strong>（reactivation），重新复制并可能引起症状。潜伏期间，病毒基因组仍然保留在细胞内，但大多数用于复制的基因处于沉默状态。</p>
+<p>判断时要抓住三点：基因组<strong>还在</strong>、子代病毒<strong>暂无</strong>、复制能力<strong>可恢复</strong>。注意区分两个易混概念：<strong>潜伏期</strong>（incubation period）指从感染到首次出现症状的时间，其间病毒通常正在复制；<strong>慢性感染</strong>则是病毒持续不断地产生。</p>
+<h3 id="例题解析-单纯疱疹病毒1型-hsv-1">例题解析：单纯疱疹病毒1型（HSV-1）</h3>
+<p><strong>问题：</strong> 某人童年感染 HSV-1，成年后每逢暴晒或压力大，嘴唇同一部位就长出疱疹。请解释原因。</p>
+<p><strong>分析：</strong></p>
+<li><strong>初次感染：</strong> 病毒在口唇上皮细胞中复制。</li>
+<li><strong>建立潜伏：</strong> 病毒进入感觉神经末梢，沿轴突运到三叉神经节。其 DNA 在神经元细胞核内以环状游离体（episome）形式存在，主要转录潜伏相关转录本（LAT），不组装新病毒。</li>
+<li><strong>再激活：</strong> 紫外线、压力或免疫功能下降等因素使病毒复制基因重新表达。</li>
+<li><strong>复发：</strong> 新病毒沿同一神经返回其支配的皮肤区域，因此疱疹常在原处出现。</li>
+<h3 id="解题应用-为什么药物不能根治">解题应用：为什么药物不能根治？</h3>
+<p><strong>问题：</strong> 阿昔洛韦（acyclovir）能缩短疱疹病程，患者停药后为何仍会复发？</p>
+<p><strong>解题思路：</strong> 先问“药物作用于哪一步”，再问“潜伏时这一步是否在进行”。</p>
+<li>阿昔洛韦需先由病毒的胸苷激酶磷酸化，再经细胞酶转化为活性形式，从而阻断病毒 DNA 合成。</li>
+<li>潜伏的神经元中，病毒胸苷激酶基本不表达，也没有活跃的病毒 DNA 复制。</li>
+<li><strong>结论：</strong> 药物能抑制正在复制的病毒，却无法清除潜伏的基因组。长期服药可减少复发，但不能根治。</li>
+<p><strong>迁移练习：</strong> 一位老人几十年前得过水痘，现在胸部一侧出现带状分布的疼痛性水疱。请用上述框架推理。</p>
+<p><strong>参考答案：</strong> 水痘-带状疱疹病毒（VZV）在初次感染后潜伏于背根神经节等感觉神经节。随着年龄增长，针对它的细胞免疫减弱，病毒再激活，沿感觉神经到达相应皮区，引起带状疱疹。皮疹呈单侧带状，正反映了该神经节的支配范围。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

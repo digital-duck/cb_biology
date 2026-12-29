@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molecular Phylogenetic Revision | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="molecular-phylogenetic-revision">Molecular Phylogenetic Revision</h2>
+<p><strong>分子系统发育修订</strong>是指利用DNA、RNA或蛋白质序列数据，重新检验并调整生物的分类关系。传统动物分类主要依据体腔、分节、胚胎发育等形态特征，但相似的特征可能是独立演化出来的（趋同演化），也可能在某些类群中次生丢失。分子数据提供了大量可比较的位点。分类学要求类群尽量是<strong>单系群</strong>，即包含一个共同祖先及其全部后代。当分子证据显示某个传统类群不符合这一标准时，就需要修订。</p>
+<h3 id="实例分析-节肢动物的近亲是谁">实例分析：节肢动物的近亲是谁？</h3>
+<p>传统观点认为节肢动物与环节动物都身体分节，应归为一类（“体节动物”假说）。1997年，基于18S rRNA基因的研究则支持节肢动物与线虫等蜕皮动物组成<strong>蜕皮动物总门</strong>（Ecdysozoa）。</p>
+<p>下面用一组简化的假想数据说明判断方法。外群用于推断祖先状态。</p>
+<p>| 类群 | 位点1 | 位点2 | 位点3 | 位点4 | 位点5 | |---|---|---|---|---|---| | 外群 | A | C | G | T | A | | 节肢动物 | G | T | A | T | C | | 线虫 | G | T | A | C | C | | 环节动物 | A | C | G | C | A |</p>
+<p>按<strong>最大简约法</strong>，所需碱基替换次数最少的树最优：</p>
+<p>| 假说（互为近亲的两类） | 位点1、2、3、5 | 位点4 | 总次数 | |---|---|---|---| | 节肢＋线虫 | 各1次 | 2次 | <strong>6</strong> | | 节肢＋环节 | 各2次 | 2次 | 10 | | 线虫＋环节 | 各2次 | 1次 | 9 |</p>
+<p>因此数据支持“节肢＋线虫”。位点4与此结果冲突，说明个别性状可能因重复突变而误导判断，结论应依据全部证据。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某研究只用一个基因，发现一种快速演化的寄生虫落在动物树基部附近。能否据此立即修订分类？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>检查分支长度。</strong> 快速演化的类群与远缘外群容易因偶然的相同突变被错误地聚在一起，称为<strong>长枝吸引</strong>。</li>
+<li><strong>增加取样。</strong> 加入该寄生虫的近缘物种以“打断”长枝，并尝试不同外群。</li>
+<li><strong>更换方法。</strong> 用最大似然法或贝叶斯法，配合合适的替换模型重新分析。</li>
+<li><strong>寻找独立证据。</strong> 比较数百个基因，并结合形态与发育特征。</li>
+<li><strong>评估支持度。</strong> 查看自展值或后验概率。</li>
+<p><strong>结论：</strong> 不能仅凭单基因结果修订。若多种分析一致支持新位置，修订才较为可靠。例如，无肠类原先被归入扁形动物门，分子证据支持将其移出，但它在动物树上的确切位置仍有争议。可见系统树是可被新数据检验的<strong>科学假说</strong>，而非永久定论。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

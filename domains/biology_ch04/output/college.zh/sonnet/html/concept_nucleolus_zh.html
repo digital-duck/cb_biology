@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nucleolus | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nucleolus">Nucleolus</h2>
+<p><strong>核仁</strong>（nucleolus）是细胞核内一个染色较深、没有膜包围的区域，是核糖体亚基的"装配车间"。它围绕<strong>核仁组织区</strong>形成，即染色体上成串重复排列的 rRNA 基因（rDNA）。在人类中，这些区域位于第 13、14、15、21、22 号染色体上。</p>
+<p>核仁中主要发生三件事：</p>
+<li><strong>转录</strong>：RNA 聚合酶 I 合成一条长的前体 rRNA，它经切割和化学修饰，生成 18S、5.8S 和 28S rRNA。</li>
+<li><strong>汇集组分</strong>：5S rRNA 由 RNA 聚合酶 III 在核仁外转录；核糖体蛋白在细胞质中合成。两者都要运入核仁。</li>
+<li><strong>装配</strong>：18S rRNA 参与组成 40S 小亚基；28S、5.8S 和 5S rRNA 参与组成 60S 大亚基。两种亚基分别经核孔输出，在细胞质中翻译时才结合成 80S 核糖体。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某人体细胞每 24 小时分裂一次，每个周期需制造约 $1\times10^7$ 个核糖体。假设有 200 个活跃的 rRNA 基因，前体 rRNA 长约 13,000 个核苷酸，转录速度为每秒 60 个核苷酸。每个基因上需要同时有多少个 RNA 聚合酶 I？</p>
+<p><strong>解</strong>：每个核糖体需要一条前体 rRNA，因此全细胞的合成速率为</p>
+$$\frac{1\times10^7}{86400\ \text{s}}\approx 116\ \text{条/秒}$$
+<p>平均每个基因每秒产出 $116/200\approx0.58$ 条。转录一条需要 $13000/60\approx217$ 秒，所以每个基因上的聚合酶数目为</p>
+$$0.58\times217\approx126$$
+<p>即大约每 100 个核苷酸就有一个聚合酶。这解释了为什么电镜下活跃的 rRNA 基因呈密集的"圣诞树"状，也说明快速生长的细胞（如癌细胞）为何常有大而明显的核仁。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：用一种只抑制 RNA 聚合酶 I 的药物处理细胞。短时间内，下列分子的合成会怎样变化：28S rRNA、5S rRNA、信使 RNA（mRNA）？</p>
+<p><strong>分析思路</strong>：先确定每种 RNA 由哪种聚合酶转录。</p>
+<li><strong>28S rRNA</strong>：来自聚合酶 I 的前体，新合成会迅速下降。</li>
+<li><strong>5S rRNA</strong>：由聚合酶 III 转录，不受直接抑制。</li>
+<li><strong>mRNA</strong>：由聚合酶 II 转录，不受直接抑制。</li>
+<p><strong>进一步推断</strong>：细胞质中原有的核糖体仍然存在，所以蛋白质合成不会立即停止。但新亚基供应不足，细胞生长会逐渐受限，核仁也会缩小或解体。</p>
+<p><strong>自测</strong>：如果改为阻断核输入，核仁还能产出完整的亚基吗？（提示：想一想核糖体蛋白是在哪里合成的。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

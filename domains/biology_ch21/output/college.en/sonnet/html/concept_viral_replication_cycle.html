@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Replication Cycle | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viral-replication-cycle">Viral Replication Cycle</h2>
+<p><strong>Definition.</strong> The viral replication cycle is the sequence by which a virus, which cannot reproduce on its own, uses a host cell to make new virus particles, called virions. The steps are <strong>attachment</strong> (viral surface proteins bind specific host receptors), <strong>entry</strong> (the virus or its genome gets into the cell), <strong>uncoating</strong> (the genome is released from its protein shell, the capsid), <strong>replication</strong> (the genome is copied and viral proteins are made), <strong>assembly</strong> (genomes are packaged into new capsids), and <strong>egress</strong> (new virions leave by bursting the cell or budding from it).</p>
+<p>Because attachment requires a matching receptor, receptors largely determine which cells a virus can infect. The type of genome affects which copying tools are needed. Many DNA viruses can use the host's enzymes, while others, including RNA viruses, must supply or encode their own.</p>
+<pre class="mermaid">flowchart LR
+    A[Attachment] --> B[Entry]
+    B --> C[Uncoating]
+    C --> D[Replication and protein synthesis]
+    D --> E[Assembly]
+    E --> F[Egress]
+    F -.new virions infect other cells.-> G[Next host cell]</pre>
+<p><em>The six stages of viral replication, followed by spread to a new cell.</em></p>
+<p><strong>Worked example.</strong> A culture receives $1 \times 10^{4}$ infectious virions, and each one infects a separate cell. Each infected cell releases 100 infectious virions after one 8-hour cycle. If uninfected cells remain plentiful and every new virion infects one, how many virions exist after 24 hours?</p>
+<p>Twenty-four hours allows $24/8 = 3$ cycles, so</p>
+$$N = 1 \times 10^{4} \times 100^{3} = 1 \times 10^{10}.$$
+<p>Real yields are lower because many virions never infect a cell and susceptible cells run out.</p>
+<p><strong>Problem-solving application.</strong> To predict how a drug works, match its target to a stage. Suppose a researcher adds compound X to infected cultures at different times. It blocks infection when added with the virus, but has no effect when added 2 hours later, after the virus is known to have entered cells. Replication, assembly, and egress still lie ahead at that point, so X probably does not target them. It most likely blocks an early stage. To narrow this down, follow the virus through the steps in order. If X prevents virions from binding to cells, it targets attachment. If virions bind normally but fail to get in, it targets entry. If they get in but their genomes stay enclosed, it targets uncoating.</p>
+<p><strong>Try it:</strong> A drug leaves viral genomes and proteins at normal levels inside cells, yet few particles appear outside. Which stages are suspect? <em>(Assembly or egress. Looking for complete particles inside the cells would tell them apart: if present, egress is blocked.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

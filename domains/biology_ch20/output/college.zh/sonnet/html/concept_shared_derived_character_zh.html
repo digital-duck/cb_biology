@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shared Derived Character | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="shared-derived-character">Shared Derived Character</h2>
+<p><strong>共有衍征</strong>（shared derived character，又称 synapomorphy）是指在某一类群的最近共同祖先中新出现、并由其后代继承的性状。它只见于更大演化支中的一部分成员，因此可以用来界定其中较小的演化支。</p>
+<p>与之相对的是<strong>共有祖征</strong>：在所研究类群的共同祖先出现之前就已存在的性状。“衍生”还是“祖先”取决于比较的范围。例如，毛发是界定哺乳动物的共有衍征；但若只比较猫和狗，毛发就是祖征，无法说明它们在哺乳动物内部的亲缘远近。</p>
+<h3 id="例题-用性状矩阵构建演化树">例题：用性状矩阵构建演化树</h3>
+<p>以文昌鱼作为<strong>外群</strong>（亲缘关系较远的参照物种），外群具有的状态视为祖征。下表中 1 表示具有该性状，0 表示没有。</p>
+<p>| 物种 | 脊椎 | 颌 | 四肢 | 毛发 | |---|---|---|---|---| | 文昌鱼（外群） | 0 | 0 | 0 | 0 | | 七鳃鳗 | 1 | 0 | 0 | 0 | | 金枪鱼 | 1 | 1 | 0 | 0 | | 青蛙 | 1 | 1 | 1 | 0 | | 豹 | 1 | 1 | 1 | 1 |</p>
+<p><strong>解题步骤：</strong></p>
+<li>统计每个衍征出现的范围：脊椎（4种）、颌（3种）、四肢（2种）、毛发（1种）。</li>
+<li>分布范围越广的性状，在这组数据中出现得越早。</li>
+<li>按嵌套关系分组：</li>
+$$(\text{文昌鱼},(\text{七鳃鳗},(\text{金枪鱼},(\text{青蛙},\text{豹}))))$$
+<p>因此，青蛙与豹的亲缘关系最近，四肢是支持这一分组的共有衍征。毛发在表中只见于豹，属于<strong>独有衍征</strong>，不能帮助判断这五个物种如何分组。</p>
+<h3 id="解题应用-相似不一定代表亲缘近">解题应用：相似不一定代表亲缘近</h3>
+<p><strong>问题：</strong> 鸽子和蝙蝠都有翅膀，蜥蜴没有。能否据此认定鸽子与蝙蝠亲缘最近？</p>
+<p><strong>分析：</strong> 不能。蝙蝠具有毛发和乳腺，属于哺乳动物；鸽子与蜥蜴同属爬行类演化支（现代分类中鸟类包含在内）。鸟翼和蝙蝠翼是各自独立演化出来的，这种现象称为<strong>趋同演化</strong>，由此产生的相似性状不是共有衍征。</p>
+<p>做这类题时，可依次检查：</p>
+<li><strong>同源性</strong>：相似性状是否来自共同祖先？</li>
+<li><strong>比较层级</strong>：相对于所研究的类群，它是衍征还是祖征？</li>
+<li><strong>其他证据</strong>：它与解剖、化石和 DNA 数据支持的演化树是否一致？</li>
+<p>还要注意，性状可能<strong>次生丢失</strong>。例如蛇没有四肢，但仍属于四足动物，因为它们的祖先具有四肢。判断分类时应综合多个性状，并通常优先选择所需演化改变次数最少的树，这称为<strong>简约法</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

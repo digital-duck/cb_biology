@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phosphodiester Bond | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phosphodiester-bond">Phosphodiester Bond</h2>
+<p><strong>磷酸二酯键</strong>是连接相邻两个核苷酸的共价键：一个磷酸基团同时与前一个核苷酸脱氧核糖的 3′ 碳、后一个核苷酸脱氧核糖的 5′ 碳形成酯键，即 3′C–O–P–O–5′C。“二酯”指的正是这<strong>两个</strong>酯键。习惯上把这一整段连接称为一个磷酸二酯键。</p>
+<p>这些键与脱氧核糖交替排列，构成 DNA 的糖–磷酸骨架，并使链具有方向性：一端是游离的 5′ 端（通常带磷酸基团），另一端是游离的 3′ 端（带羟基）。在生理 pH 下，每个磷酸二酯键的磷酸基团带一个负电荷。</p>
+<p>合成时，DNA 聚合酶让链末端的 3′-OH 进攻新进入的 dNTP 的 α-磷酸，形成新键并释放焦磷酸（$\mathrm{PP_i}$）。焦磷酸随后被水解，使反应在细胞内几乎不可逆。因此链只能沿 5′→3′ 方向延伸。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一段长 1000 bp 的线性双链 DNA 含多少个磷酸二酯键？若它是环状的呢？</p>
+<p><strong>解答：</strong> 线性单链中，$n$ 个核苷酸之间有 $n-1$ 个连接，所以双链共有</p>
+$$2\times(1000-1)=1998$$
+<p>个。环状分子首尾相接，每条链有 $n$ 个键，共 $2000$ 个。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某环状质粒长 3000 bp。一种限制酶在它上面有两个识别位点。完全酶切后得到几个片段？断开了几个磷酸二酯键？用 DNA 连接酶重新连成一个环，需要形成几个键？</p>
+<p><strong>分析：</strong></p>
+<li>环状分子切两处，得到 <strong>2 个</strong>线性片段（切一处只得到 1 个）。</li>
+<li>每个位点的两条链各断一个键，共 $2\times 2=4$ 个。每断一个键消耗 1 分子水，属于水解反应。</li>
+<li>重新成环需形成 <strong>4 个</strong>键。连接酶要求切口处有 3′-OH 和 5′-磷酸；常用的 T4 DNA 连接酶每封闭一个切口消耗 1 分子 ATP，因此至少消耗 4 分子 ATP。</li>
+<p><strong>延伸思考：</strong> 若向 DNA 合成体系中加入双脱氧核苷酸（ddNTP），它能凭借自身的 5′-磷酸接入链中，但由于缺少 3′-OH，无法与下一个核苷酸成键，链就此终止。这正是 Sanger 测序法的原理。分析这类问题时，关键是追问：<strong>反应所需的 3′-OH 和 5′-磷酸是否都存在？</strong></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phylum Tardigrada | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phylum-tardigrada-缓步动物门">Phylum Tardigrada（缓步动物门）</h2>
+<p><strong>定义</strong>　缓步动物俗称“水熊虫”，体长通常为 0.1–1.2 mm。身体两侧对称，分为头部和四个躯干体节，体表覆有含几丁质的角质层，生长时需要蜕皮。它们有四对不分节的附肢，末端具爪或吸盘，第四对朝后，用于抓附。分类上属于蜕皮动物，与节肢动物、有爪动物亲缘较近。水熊虫生活在苔藓水膜、淡水和海洋中，活动时必须有水。</p>
+<p>环境恶化时，许多种类（尤其是陆生种类）可进入<strong>隐生</strong>状态，即代谢降到几乎检测不到的可逆状态。其中最常见的是<strong>脱水隐生</strong>：虫体缩成桶状的“小桶”（tun），以减少表面积、减缓失水，并依靠固有无序蛋白等分子保护细胞结构。</p>
+<pre class="mermaid">flowchart LR
+    A["活动状态"] -->|"缓慢脱水"| B["收缩附肢与身体"]
+    B --> C["小桶状态"]
+    C -->|"耐受干燥等胁迫"| C
+    C -->|"重新加水"| D["复水苏醒"]
+    D --> A</pre>
+<p><em>图：水熊虫脱水隐生的循环（中间的自环表示在小桶状态下持续耐受胁迫）。</em></p>
+<p><strong>例题</strong>　将一片干苔藓浸入清水，30 分钟后镜检未见活动的水熊虫。能否断定样本中没有活的水熊虫？</p>
+<p><strong>解析</strong>　不能。复苏需要时间，从几十分钟到数小时不等，通常休眠越久，恢复越慢。应继续浸泡，在数小时至 24 小时内多次观察。还应考虑取样量不足、虫体附着在苔藓上未被洗下等因素。</p>
+<p><strong>问题解决应用</strong>　某学生想检验“缓慢干燥比快速干燥更有利于存活”。如何设计实验？</p>
+<li><strong>变量</strong>：自变量为干燥速率（例如用不同相对湿度控制）；因变量为复水 24 小时后的存活率。</li>
+<li><strong>控制</strong>：同一物种、相近体型和营养状况，相同的干燥时长、温度与复水条件。</li>
+<li><strong>对照与重复</strong>：设置始终保持湿润的对照组；每组至少 3 个重复，每个重复 20 只。</li>
+<li><strong>计算</strong>：</li>
+$$\text{存活率}=\frac{\text{复苏个体数}}{\text{处理个体总数}}\times 100\%$$
+<p>假设缓慢干燥组 60 只中有 51 只复苏，快速干燥组 60 只中有 12 只复苏，则存活率分别为 $85\%$ 和 $20\%$。若对照组存活率很高，且各重复结果一致，再经统计检验确认差异显著，即可支持假设。原因可能是缓慢失水让虫体有时间形成小桶并做好分子层面的保护。</p>
+<p><strong>注意</strong>：“耐受极端条件”主要指休眠的小桶状态，不代表活动的水熊虫能在这些条件下生长繁殖，各物种的耐受能力也差别很大。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Predation And Herbivory | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="捕食与植食">捕食与植食</h2>
+<p><strong>捕食</strong>（predation）指一种生物（捕食者）杀死并取食另一种生物（猎物）。<strong>植食</strong>（herbivory）指动物取食植物或藻类，通常只吃掉一部分，植株未必死亡。两者都使取食者获益、被食者受损（+/−关系），既影响种群数量，也推动防御与反防御的协同进化，例如植物的棘刺和毒素、猎物的保护色。</p>
+<h3 id="例题-牧食消耗了多少">例题：牧食消耗了多少？</h3>
+<p>生态学家在草地上用围栏排除食草动物。生长季末，围栏内的植物地上生物量为 $400\ \text{g/m}^2$，围栏外为 $250\ \text{g/m}^2$。</p>
+<p>表观消耗比例为：</p>
+$$\frac{400-250}{400}=37.5\%$$
+<p>注意，这不一定等于实际被吃掉的比例。有些植物在被啃食后会加快生长（<strong>补偿性生长</strong>），此时实际取食量会高于两者之差；践踏则会使这一差值包含并未被吃掉的损失。要分清这些效应，需要追踪标记枝叶或增加模拟啃食处理。</p>
+<h3 id="解题应用-喷药为何可能让害虫更多">解题应用：喷药为何可能让害虫更多？</h3>
+<p>用 Lotka–Volterra 模型描述害虫（数量 $N$）与其天敌（数量 $P$）：</p>
+$$\frac{dN}{dt}=rN-aNP,\qquad \frac{dP}{dt}=baNP-mP$$
+<p>其中 $r$ 为害虫增长率，$a$ 为攻击率，$b$ 为转化效率，$m$ 为天敌死亡率。令两式为零，得非零平衡点：</p>
+$$N^*=\frac{m}{ab},\qquad P^*=\frac{r}{a}$$
+<p><strong>问题</strong>：设 $r=0.5$、$m=0.2$（单位均为每周），$a=0.01$，$b=0.1$。持续喷洒广谱杀虫剂，使两个物种每周都额外增加 $0.1$ 的死亡率。平衡数量如何变化？</p>
+<p><strong>解</strong>：喷药前，$N^<em>=200$，$P^</em>=50$。喷药后，害虫的净增长率变为 $0.4$，天敌的死亡率变为 $0.3$，因此：</p>
+$$N^*=\frac{0.3}{0.001}=300,\qquad P^*=\frac{0.4}{0.01}=40$$
+<p>天敌减少了，害虫的平均数量反而<strong>增加 50%</strong>。原因是害虫的平衡数量由天敌的收支决定，而天敌的平衡数量由害虫的增长率决定。</p>
+<p><strong>解题要点</strong>：分析捕食系统时，不能只看药剂对目标物种的直接杀伤，还要追踪间接效应。上述结论依赖模型假设（如害虫没有密度制约、天敌的取食量不会饱和），应用到真实农田前应检验这些条件。实践中可优先选择对天敌影响小的选择性药剂。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

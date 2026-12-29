@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Myelin | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="myelin">Myelin</h2>
+<p><strong>髓鞘（myelin）</strong>是由神经胶质细胞的细胞膜反复缠绕轴突形成的多层结构，富含脂质（约占干重的70%–80%），其余主要是蛋白质。在中枢神经系统中，它由<strong>少突胶质细胞</strong>形成，一个细胞可包裹多条轴突；在周围神经系统中，它由<strong>施万细胞</strong>形成，一个细胞只包裹一条轴突上的一段。</p>
+<p>髓鞘如同电线的绝缘层：它减少离子漏出，并降低膜电容，使局部电流能沿轴突传得更远、更快。相邻髓鞘之间的裸露缺口称为<strong>郎飞结</strong>，电压门控钠通道在此高度集中。动作电位在一个个郎飞结上依次再生，看似“跳跃”前进，称为<strong>跳跃式传导</strong>。这种方式既快又省能量，因为需要钠钾泵运回的离子更少。</p>
+<h3 id="例题">例题</h3>
+<p>一条有髓运动神经纤维直径为 $15\ \mu\text{m}$，一条无髓痛觉纤维的传导速度约为 $1\ \text{m/s}$。信号各传导 $1\ \text{m}$ 需要多长时间？</p>
+<p>有髓纤维的速度可用经验公式估算：$v \approx 6d$（$v$ 以 m/s 计，$d$ 为以 μm 计的纤维外径）。</p>
+$$v \approx 6 \times 15 = 90\ \text{m/s}, \qquad t = \frac{1\ \text{m}}{90\ \text{m/s}} \approx 11\ \text{ms}$$
+<p>无髓纤维则需 $t = 1\ \text{m} \div 1\ \text{m/s} = 1\ \text{s}$，慢了约90倍。这就是脚趾撞到硬物时，你先感到触碰、稍后才感到钝痛的原因之一。</p>
+<h3 id="解题应用-判断神经损伤类型">解题应用：判断神经损伤类型</h3>
+<p>医生分别在手腕和肘部刺激同一条运动神经，并在手部肌肉记录反应。两刺激点相距 $25\ \text{cm}$，潜伏期分别为 $4.0\ \text{ms}$ 和 $14.0\ \text{ms}$。已知该神经的正常传导速度约为 $50\ \text{m/s}$ 或更高。问题可能出在哪里？</p>
+<p><strong>第一步：</strong>用两点的时间差计算速度，从而抵消神经肌肉接头等共有的延迟。</p>
+$$v = \frac{0.25\ \text{m}}{(14.0-4.0)\times 10^{-3}\ \text{s}} = 25\ \text{m/s}$$
+<p><strong>第二步：</strong>解释结果。速度只有正常下限的一半，提示周围神经<strong>脱髓鞘</strong>，例如吉兰-巴雷综合征的脱髓鞘型。相比之下，以轴突丢失为主的损伤通常主要使反应<strong>幅度</strong>下降，速度改变较小。</p>
+<p><strong>第三步：</strong>检查推理范围。多发性硬化症同样是脱髓鞘疾病，但它损害的是中枢神经系统，因此一般不会造成这种周围神经检查异常。</p>
+<p><strong>思考题：</strong>为什么脱髓鞘严重时，信号不只是变慢，还可能完全中断？提示：考虑电流在到达下一个郎飞结之前漏失了多少，剩余部分能否使膜电位达到阈值。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

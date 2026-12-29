@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biofilm | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biofilm">Biofilm</h2>
+<p><strong>生物被膜（biofilm，又称生物膜）</strong>是附着在表面、并被自身分泌的胞外聚合物基质包裹的微生物群落。基质呈黏胶状，主要含多糖，也含蛋白质和胞外DNA（eDNA）。与自由悬浮的<strong>浮游细胞</strong>相比，生物被膜中的细菌对抗生素的耐受性常高出10至1000倍。牙菌斑和导尿管内壁的黏层都是典型例子。</p>
+<p>形成过程分为几步：浮游细胞先可逆附着于表面，随后牢固黏附，接着增殖并分泌基质，发育成熟后部分细胞脱离、扩散到新位置。许多细菌通过<strong>群体感应</strong>（quorum sensing）协调这一过程：细胞释放信号分子，当种群密度升高、信号浓度超过阈值时，相关基因的表达随之改变。</p>
+<pre class="mermaid">flowchart LR
+    A["浮游细胞"] --> B["可逆附着"]
+    B --> C["不可逆黏附"]
+    C --> D["增殖并分泌基质"]
+    D --> E["成熟生物被膜"]
+    E --> F["细胞脱离扩散"]</pre>
+<p><em>图示：生物被膜从浮游细胞附着到成熟、扩散的发育过程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong>某抗生素对一株铜绿假单胞菌浮游细胞的最低抑菌浓度（MIC）为 $2\ \mu\text{g/mL}$。同一菌株形成生物被膜后，清除它需要 $512\ \mu\text{g/mL}$。患者血液中该药的安全浓度最高约为 $20\ \mu\text{g/mL}$。全身给药能否清除生物被膜？</p>
+<p><strong>解答：</strong>耐受倍数为 $512 / 2 = 256$。所需浓度是安全上限的 $512 / 20 = 25.6$ 倍，因此单靠全身给药无法清除。安全浓度虽能杀灭浮游细胞（$20 > 2$），但停药后，被膜中存活的细胞可能使感染复发。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>一名留置中心静脉导管的患者反复发热，每次用抗生素后好转，停药后又复发，培养出的细菌在常规药敏试验中却显示“敏感”。如何解释并处理？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找线索：</strong>体内有人工表面，且感染反复发作，应怀疑生物被膜。</li>
+<li><strong>解释矛盾：</strong>常规药敏试验测的是浮游细胞，不能代表被膜内细胞。</li>
+<li><strong>分析机制：</strong>基质可阻滞或结合部分药物；深层细胞缺氧、缺营养而生长缓慢；少量休眠的<strong>持留细胞</strong>（persister）能熬过药物作用。</li>
+<li><strong>制定对策：</strong>通常应考虑拔除或更换导管，并配合抗生素治疗。若必须保留导管，可评估在管腔内注入高浓度药液的“抗生素封管”疗法。</li>
+<p><strong>举一反三：</strong>遇到“药敏敏感但治疗无效”时，先问一句：细菌是否藏在某个表面的生物被膜里？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

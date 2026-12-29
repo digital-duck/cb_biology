@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concentration Gradient | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="concentration-gradient">Concentration Gradient</h2>
+<p><strong>浓度梯度</strong>（concentration gradient）是指物质浓度随空间位置发生变化。只要两个区域之间存在浓度差，就存在浓度梯度。沿某一方向，它的平均大小可表示为单位距离上的浓度变化：</p>
+$$\text{浓度梯度}=\frac{\Delta C}{\Delta x}=\frac{C_2-C_1}{x_2-x_1}$$
+<p>因此，梯度的大小既取决于浓度差，也取决于距离。分子不停地做随机运动，结果是从高浓度区到低浓度区的<strong>净</strong>移动，称为扩散，即“顺浓度梯度”移动。达到平衡时，分子仍在运动，但净移动为零。</p>
+<h3 id="例题">例题</h3>
+<p>一根长 $2.0\ \text{mm}$ 的细管，左端（$x=0$）葡萄糖浓度为 $0.50\ \text{mol/L}$，右端为 $0.10\ \text{mol/L}$。求平均浓度梯度和葡萄糖的净扩散方向。</p>
+$$\frac{\Delta C}{\Delta x}=\frac{0.10-0.50}{2.0\ \text{mm}}=-0.20\ \text{mol}\cdot\text{L}^{-1}\cdot\text{mm}^{-1}$$
+<p>负号表示浓度沿 $x$ 增大的方向降低，所以葡萄糖的净移动方向是<strong>从左向右</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：扩散快慢如何变化？</strong> 在温度、物质和面积等条件相同时，稳态扩散速率近似与 $\Delta C/\Delta x$ 的绝对值成正比。若膜两侧浓度差变为原来的 3 倍，膜厚变为原来的 2 倍，则速率变为原来的 $3/2=1.5$ 倍。这也说明了为什么很薄的肺泡壁有利于气体交换。</p>
+<p><strong>问题二：离子会往哪边走？</strong> 某细胞内 $\text{Na}^+$ 浓度为 $12\ \text{mmol/L}$，细胞外为 $145\ \text{mmol/L}$。若钠通道打开，仅从浓度梯度看，$\text{Na}^+$ 应流入细胞。细胞要把它运出去，就是逆浓度梯度运输，必须消耗能量，例如由钠钾泵水解 ATP 供能。</p>
+<p>注意：离子带电，实际移动方向由浓度梯度和膜电位共同决定，即<strong>电化学梯度</strong>。</p>
+<p><strong>解题步骤</strong>：先确认所研究的物质，再比较它在两处的浓度，然后判断过程是顺梯度还是逆梯度，最后检查距离、面积、电荷等其他因素。每种物质都要按它自身的梯度分别分析。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

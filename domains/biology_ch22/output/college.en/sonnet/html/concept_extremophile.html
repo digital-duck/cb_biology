@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extremophile | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="extremophile">Extremophile</h2>
+<p>An <strong>extremophile</strong> is an organism, usually a bacterium or archaean, adapted to grow under conditions that would damage or kill most life. "Growth" is the key word: an organism that merely survives a harsh spell, such as a dormant spore, is not necessarily an extremophile. They are classified by the condition they are adapted to:</p>
+<p>| Type | Favored condition | Key adaptation | |---|---|---| | Thermophile / hyperthermophile | Optimum above about 45 °C / 80 °C | Heat-stable proteins and membranes | | Psychrophile | Optimum at or below 15 °C | Flexible enzymes, more unsaturated membrane lipids | | Acidophile / alkaliphile | pH below about 3 / above about 9 | Ion pumps keep cytoplasm near neutral | | Halophile | High salt | Accumulates K⁺ or compatible solutes | | Radioresistant organism | High radiation doses | Efficient DNA repair, protection of proteins from oxidation |</p>
+<h3 id="worked-example">Worked example</h3>
+<p>An acidophile grows in mine drainage at pH 2.0 while keeping its cytoplasm at pH 6.5. How steep is the proton gradient?</p>
+<p>Since $[\text{H}^+] = 10^{-\text{pH}}$,</p>
+$$\frac{[\text{H}^+]_{\text{out}}}{[\text{H}^+]_{\text{in}}} = \frac{10^{-2.0}}{10^{-6.5}} = 10^{4.5} \approx 32{,}000$$
+<p>Protons are about 32,000 times more concentrated outside. The cell therefore needs a membrane that resists proton leakage and transport systems that limit or expel incoming H⁺. It can also harness this gradient: protons flowing inward through ATP synthase drive ATP production, provided the cell removes them again.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A lab needs a DNA polymerase for PCR, which repeatedly heats samples to about 95 °C. Should it take the enzyme from a psychrophile, a human cell, or a hyperthermophile?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Identify the stress: repeated high heat, which unfolds (denatures) most proteins.</li>
+<li>Match it to an environment: hyperthermophiles live near boiling, for example at hydrothermal vents.</li>
+<li>Choose the hyperthermophile. Its polymerase is far more likely to stay folded through many cycles.</li>
+<p>This is real practice: <em>Taq</em> polymerase comes from the thermophile <em>Thermus aquaticus</em>, and <em>Pfu</em> polymerase from the hyperthermophile <em>Pyrococcus furiosus</em>.</p>
+<p><strong>Try it:</strong> A detergent company wants a protein-digesting enzyme for cold-water laundry. Which extremophile would you screen, and what second condition must the enzyme tolerate? (A psychrophile is a strong starting point. Because many detergents are alkaline, the enzyme must also work at high pH.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

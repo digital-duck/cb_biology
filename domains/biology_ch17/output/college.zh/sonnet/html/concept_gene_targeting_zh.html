@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Targeting | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="基因靶向">基因靶向</h2>
+<p><strong>定义。</strong> 基因靶向(gene targeting)是利用重组DNA载体,通过同源重组在基因组的特定位点精确改变某个基因的技术:可以引入点突变、插入标记序列,或删除基因的一部分,从而改变该基因的表达或功能。其核心是<strong>靶向载体</strong>:载体两端含有与靶基因相邻序列完全一致的"同源臂",中间携带需要引入的改变,常配有选择标记基因。细胞中的同源重组机制识别同源臂,把载体中间的序列"换"进基因组。</p>
+<p>最经典的应用是构建<strong>基因敲除小鼠</strong>:先在胚胎干细胞(ES细胞)中完成靶向,再将筛选出的细胞注入囊胚,最终获得携带该突变的个体。</p>
+<p><strong>例题。</strong> 研究者想敲除小鼠基因 <em>X</em> 的第2外显子。载体设计如下:左同源臂(与外显子1附近序列相同)+ 新霉素抗性基因 <em>neo</em>(替换第2外显子)+ 右同源臂(与外显子3附近序列相同)+ 单纯疱疹病毒胸苷激酶基因 <em>tk</em>(位于右臂之外)。</p>
+<p>用G418(杀死无 <em>neo</em> 的细胞)和更昔洛韦(被 <em>tk</em> 产物转化为毒性物质)同时筛选ES细胞。</p>
+<p>分析各类细胞的命运:</p>
+<p>| 情况 | <em>neo</em> | <em>tk</em> | 结果 | |---|---|---|---| | 未转入载体 | 无 | 无 | 被G418杀死 | | 随机整合(整条载体插入) | 有 | 有 | 被更昔洛韦杀死 | | 同源重组(靶向成功) | 有 | 无 | <strong>存活</strong> |</p>
+<p>原因:同源重组只交换两臂之间的片段,载体末端的 <em>tk</em> 不会进入基因组;随机整合则会带入整个载体,包括 <em>tk</em>。这就是<strong>正-负筛选</strong>,可大幅富集靶向正确的克隆。</p>
+<p><strong>问题解决应用。</strong> 筛选后得到12个存活克隆,需要确认其中哪些是真正的靶向事件。设计方案:提取基因组DNA,用限制酶消化,用位于右同源臂之外的探针做Southern杂交。</p>
+<li>野生型等位基因:假设产生 $10\ \text{kb}$ 条带。</li>
+<li>靶向等位基因:<em>neo</em> 比被替换的外显子更长,并引入一个新的酶切位点,使条带变为 $7\ \text{kb}$。</li>
+<p>若某克隆显示 $10\ \text{kb}$ 和 $7\ \text{kb}$ 两条带,则为杂合子靶向(一个等位基因被敲除,另一个正常),这正是注入囊胚所需的细胞。若只有 $10\ \text{kb}$ 条带,说明 <em>neo</em> 随机整合,应舍弃。</p>
+<p>要得到两个等位基因都被敲除的纯合小鼠,需让杂合子小鼠相互交配。按孟德尔遗传,后代中纯合敲除的比例为 $\frac{1}{4}$。若该基因为胚胎致死基因,则观察不到纯合后代,此时可改用条件性敲除(如 Cre-loxP 系统),只在特定组织或时间删除基因。</p>
+<p><strong>小结。</strong> 基因靶向的关键步骤是:设计同源臂、引入选择标记、用正-负筛选富集靶向克隆、用Southern杂交或PCR验证,最后通过杂交得到纯合个体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endotherm Ectotherm | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="内温动物与外温动物">内温动物与外温动物</h2>
+<p><strong>内温动物</strong>(endotherm)主要靠自身代谢产热来维持体温,如哺乳类和鸟类。<strong>外温动物</strong>(ectotherm)的体热主要来自环境,如大多数爬行类、两栖类、鱼类和无脊椎动物。</p>
+<p>分类依据是<strong>热量来源</strong>,而不是体温是否恒定。外温动物也能通过行为调节体温,例如蜥蜴清晨晒太阳、正午躲进阴影。深海鱼虽是外温动物,体温却因水温稳定而几乎不变。</p>
+<p>两种策略各有代价:内温动物在寒冷中仍能保持活跃,但耗能高;外温动物节省能量,但活动能力受环境温度限制。</p>
+<h3 id="例题-从数据判断类型">例题:从数据判断类型</h3>
+<p>测得两只体重相近的动物在不同环境温度下的耗氧率(单位:$\mathrm{mL\ O_2\cdot g^{-1}\cdot h^{-1}}$),耗氧率可代表代谢率。</p>
+<p>| 环境温度 | 10 °C | 20 °C | 30 °C | |---|---|---|---| | 动物甲 | 8.1 | 5.1 | 2.1 | | 动物乙 | 0.20 | 0.50 | 1.25 |</p>
+<p><strong>第一步:看趋势。</strong> 甲在环境变冷时耗氧增加,说明它在加强产热以补偿散热,属于内温动物。乙的耗氧随温度升高而增加,说明其体温和代谢随环境变化,属于外温动物。</p>
+<p><strong>第二步:量化温度效应。</strong> 温度系数 $Q_{10}$ 表示温度升高 10 °C 时速率变为原来的多少倍。对乙:</p>
+$$Q_{10}=\frac{R_{30}}{R_{20}}=\frac{1.25}{0.50}=2.5$$
+<p>这符合生化反应速率常见的 $Q_{10}\approx 2\text{–}3$。</p>
+<h3 id="解题应用-估算食物需求">解题应用:估算食物需求</h3>
+<p><strong>问题:</strong> 在 20 °C 下,若两者食物的能量含量和利用率相同,且活动状态相似,甲需要的食物约是乙的几倍?若降到 10 °C 呢?</p>
+<p><strong>分析:</strong> 食物需求与代谢率成正比(按单位体重计)。</p>
+<li>20 °C:$5.1/0.50\approx 10$ 倍</li>
+<li>10 °C:$8.1/0.20\approx 40$ 倍</li>
+<p><strong>结论:</strong> 天气越冷,差距越大。因此在寒冷且缺少食物的季节,内温动物必须持续觅食、动用脂肪,或进入蛰伏以降低体温和代谢;外温动物的能量消耗则随气温自然下降。</p>
+<p><strong>解题要诀:</strong> 不要只凭“体温高低”或“冷血、温血”下判断。晒热的蜥蜴体温可能与人相近。应当追问:<strong>热量主要从哪里来?环境变冷时,代谢率是上升还是下降?</strong></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

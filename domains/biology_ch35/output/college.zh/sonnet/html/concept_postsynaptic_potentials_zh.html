@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postsynaptic Potentials | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="postsynaptic-potentials">Postsynaptic Potentials</h2>
+<p><strong>突触后电位</strong>（postsynaptic potential, PSP）是神经递质与突触后膜受体结合后，离子通透性改变而引起的局部、分级的膜电位变化。它分为两类：</p>
+<li><strong>兴奋性突触后电位（EPSP）</strong>：使膜去极化，更接近阈值。典型机制是谷氨酸打开阳离子通道，且以 Na⁺ 内流为主。</li>
+<li><strong>抑制性突触后电位（IPSP）</strong>：使膜超极化，或把膜电位稳定在阈值以下。典型机制是 GABA 打开 Cl⁻ 通道，或经受体间接打开 K⁺ 通道。</li>
+<p>与"全或无"的动作电位不同，PSP 的幅度随递质释放量而变化，并随传播距离和时间而衰减。神经元通过<strong>总和</strong>来整合这些信号：同一突触在短时间内连续激活称为时间总和，不同突触同时激活称为空间总和。轴丘处的膜电位达到阈值时，神经元才发放动作电位。</p>
+<pre class="mermaid">flowchart LR
+    A["兴奋性突触：谷氨酸"] --> B["EPSP：去极化"]
+    C["抑制性突触：GABA"] --> D["IPSP：超极化或稳定膜电位"]
+    B --> E["轴丘整合"]
+    D --> E
+    E --> F{"达到阈值？"}
+    F -->|是| G["产生动作电位"]
+    F -->|否| H["不发放"]</pre>
+<p><em>图示：EPSP 与 IPSP 在轴丘处整合，共同决定神经元是否发放。</em></p>
+<h3 id="例题">例题</h3>
+<p>某神经元静息电位为 $-70\ \text{mV}$，阈值为 $-55\ \text{mV}$。每个 EPSP 在轴丘处贡献 $+5\ \text{mV}$，每个 IPSP 贡献 $-4\ \text{mV}$。假设各电位同时到达且可线性相加。若 4 个 EPSP 与 2 个 IPSP 同时出现，神经元会发放吗？</p>
+<p><strong>解：</strong></p>
+$$V = -70 + 4(5) + 2(-4) = -58\ \text{mV}$$
+<p>$-58\ \text{mV}$ 仍低于阈值 $-55\ \text{mV}$，因此<strong>不发放</strong>。如果去掉这 2 个 IPSP，则 $V=-50\ \text{mV}$，超过阈值，神经元发放。可见抑制性输入能够"否决"原本足够强的兴奋。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某药物增强 GABA 受体的 Cl⁻ 通道开放，使上例中每个 IPSP 变为 $-6\ \text{mV}$。此时至少需要多少个 EPSP 才能达到阈值（仍有 2 个 IPSP）？</p>
+<p><strong>思路：</strong> 设 EPSP 个数为 $n$，列出阈值条件：</p>
+$$-70 + 5n - 12 \ge -55 \quad\Rightarrow\quad n \ge 5.4$$
+<p>$n$ 必须为整数，故至少需要 <strong>6 个</strong>。用药前的条件是 $5n \ge 23$，只需 5 个。因此该药物降低了神经元的兴奋性，这正是苯二氮䓬类药物产生镇静和抗惊厥作用的基本原理。</p>
+<p><strong>注意：</strong> IPSP 不一定表现为明显的超极化。若 Cl⁻ 平衡电位接近静息电位，打开 Cl⁻ 通道几乎不改变膜电位，却会增大膜电导、"分流"兴奋性电流，仍然起抑制作用。因此判断兴奋或抑制，关键要看该突触使神经元发放的可能性<strong>升高还是降低</strong>。实际神经元中的总和也并非严格线性，上述计算只是简化模型。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

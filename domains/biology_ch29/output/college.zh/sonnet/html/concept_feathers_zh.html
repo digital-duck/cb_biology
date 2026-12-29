@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feathers | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="feathers">Feathers</h2>
+<p><strong>羽毛（feather）</strong>是鸟类及其部分恐龙祖先特有的角质化皮肤衍生物，主要成分是β-角蛋白。典型的正羽由<strong>羽轴</strong>和<strong>羽片</strong>构成：羽轴两侧伸出<strong>羽支</strong>，羽支再分出<strong>羽小支</strong>；远侧羽小支上的小钩扣住相邻的近侧羽小支，像拉链一样形成连续的翼面。<strong>绒羽</strong>缺少这种钩连结构，蓬松的细丝能困住空气，减少热量散失。成熟的羽毛是无生命组织，磨损后无法自行修复，只能通过<strong>换羽</strong>更新。羽毛的功能还包括防水、求偶展示和伪装。</p>
+<pre class="mermaid">graph TD
+    A["羽毛（正羽）"] --> B["羽轴"]
+    B --> C["羽根（插入羽囊）"]
+    B --> D["羽干"]
+    D --> E["羽支"]
+    E --> F["远侧羽小支（带小钩）"]
+    E --> G["近侧羽小支（带凹槽）"]
+    F -->|"钩连"| G
+    G --> H["连续的羽片"]</pre>
+<p><em>正羽的层级结构：小钩与凹槽相扣，形成完整羽片。</em></p>
+<h3 id="实例分析">实例分析</h3>
+<p><strong>问题：</strong>一只水鸟沾上油污后，即使气温不低，也可能失温。为什么？</p>
+<p><strong>分析：</strong></p>
+<li>正常情况下，外层正羽排列紧密，其微细结构和表面油脂有助于拒水。</li>
+<li>油污使羽支、羽小支黏结成束，破坏拒水结构，水得以渗到皮肤附近。</li>
+<li>内层绒羽塌陷，原本滞留的静止空气被挤出。</li>
+<li>水的导热系数约为空气的25倍，体热因此迅速流失。鸟必须消耗更多能量产热，同时浮力和飞行能力也会下降。</li>
+<p><strong>结论：</strong>羽毛的保温能力主要来自它的<strong>结构</strong>所困住的空气，而不只是角蛋白本身。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>某化石恐龙身披简单的丝状羽毛，前肢短小，没有不对称的飞羽。能否据此断定羽毛最初是为飞行而演化的？</p>
+<p><strong>解题思路：</strong></p>
+<li><strong>看结构：</strong>丝状羽缺少钩连成的羽片，无法构成有效翼面。</li>
+<li><strong>看身体：</strong>前肢短小，不足以产生支撑体重的升力。</li>
+<li><strong>推功能：</strong>保温或展示是更合理的解释。</li>
+<li><strong>下结论：</strong>该证据不支持“羽毛起源于飞行”，而符合<strong>功能变异（exaptation，又称扩展适应）</strong>：原本服务于其他功能的性状，后来被用于飞行。</li>
+<p>需要注意，单件化石不能确定最早的功能，还应结合系统发育关系和更多化石证据。</p>
+<p><strong>迁移练习：</strong>若另一化石的前肢很长，且长有前窄后宽的不对称羽片，你会作何推断？（提示：这种羽毛与气动功能有关，但仅凭此点不能证明该动物能主动扇翅飞行，还需考察骨骼、肌肉附着点和翼面积。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

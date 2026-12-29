@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kidney | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="kidney">Kidney</h2>
+<p><strong>肾脏</strong>（kidney）是人体主要的渗透调节器官。它过滤血液、清除代谢废物（如尿素），调节水盐和酸碱平衡，并生成尿液。每个肾约有一百万个<strong>肾单位</strong>（nephron），这是肾的基本功能单位。尿液形成包括三个过程：</p>
+<li><strong>滤过</strong>：血压将水和小分子从肾小球压入肾小囊，血细胞和大多数蛋白质则留在血液中。</li>
+<li><strong>重吸收</strong>：肾小管将葡萄糖、大部分水和离子送回血液。髓袢在髓质中建立渗透梯度，抗利尿激素（ADH）则调节集合管对水的通透性。</li>
+<li><strong>分泌</strong>：肾小管将 $\mathrm{H^+}$、$\mathrm{K^+}$ 和某些药物从血液主动或被动地转入管腔。</li>
+<p>由此可得任一物质的收支关系：</p>
+$$\text{排泄量}=\text{滤过量}-\text{重吸收量}+\text{分泌量}$$
+<h3 id="例题">例题</h3>
+<p>某人的肾小球滤过率（GFR）为 $125\ \mathrm{mL/min}$，每日排尿 $1.5\ \mathrm{L}$。肾脏重吸收了百分之多少的滤液？</p>
+<p><strong>解：</strong> 每日滤液量为</p>
+$$125\ \mathrm{mL/min}\times1440\ \mathrm{min}=180{,}000\ \mathrm{mL}=180\ \mathrm{L}$$
+<p>重吸收比例为</p>
+$$\frac{180-1.5}{180}\times100\%\approx99.2\%$$
+<p>可见，重吸收比例只要略有变化，尿量就会显著改变。例如该比例降至 $98\%$ 时，尿量为 $180\times2\%=3.6\ \mathrm{L}$，是原来的两倍多。</p>
+<h3 id="解题应用-糖尿病患者为何出现糖尿">解题应用：糖尿病患者为何出现糖尿？</h3>
+<p><strong>问题：</strong> 某患者血糖为 $400\ \mathrm{mg/dL}$，GFR 为 $125\ \mathrm{mL/min}$。肾小管对葡萄糖的最大重吸收速率约为 $375\ \mathrm{mg/min}$。尿糖排泄速率是多少？尿量会如何变化？</p>
+<p><strong>第一步：统一单位。</strong> $125\ \mathrm{mL/min}=1.25\ \mathrm{dL/min}$。</p>
+<p><strong>第二步：计算滤过量。</strong></p>
+$$1.25\ \mathrm{dL/min}\times400\ \mathrm{mg/dL}=500\ \mathrm{mg/min}$$
+<p><strong>第三步：比较滤过量与转运上限。</strong> 滤过量超过最大重吸收速率，且葡萄糖几乎不被分泌，因此</p>
+$$\text{排泄速率}\approx500-375=125\ \mathrm{mg/min}$$
+<p><strong>第四步：推断生理后果。</strong> 滞留在肾小管中的葡萄糖提高了管腔液的渗透浓度，使水的重吸收减少，导致尿量增多（<strong>渗透性利尿</strong>），患者因而容易口渴。</p>
+<p><strong>解题要点：</strong> 分析肾脏问题时，先问该物质滤过了多少，再看重吸收和分泌了多少，最后判断水会随溶质如何移动。注意，实际中由于各肾单位的转运能力不同，尿糖在血糖约 $180$–$200\ \mathrm{mg/dL}$ 时就开始出现，早于按上述简化模型算出的 $300\ \mathrm{mg/dL}$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denitrification | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="denitrification">Denitrification</h2>
+<p><strong>定义</strong>：反硝化作用是指反硝化细菌在缺氧或低氧条件下，以硝酸盐（$\mathrm{NO_3^-}$）代替氧气作为呼吸链的最终电子受体，将其逐步还原为氮气（$\mathrm{N_2}$），使氮返回大气的过程。其还原顺序为：</p>
+$$\mathrm{NO_3^- \rightarrow NO_2^- \rightarrow NO \rightarrow N_2O \rightarrow N_2}$$
+<p>氮的化合价由 $+5$ 降至 $0$。常见的反硝化菌有假单胞菌属（<em>Pseudomonas</em>）和副球菌属（<em>Paracoccus</em>）。多数反硝化菌是兼性厌氧菌：有氧时优先利用氧气，缺氧时才转向硝酸盐。它们大多是异养菌，需要有机碳提供电子。因此反硝化的典型条件是：<strong>缺氧、有硝酸盐、有可利用的有机碳</strong>。</p>
+<p>以葡萄糖为碳源时，总反应式为：</p>
+$$5\,\mathrm{C_6H_{12}O_6} + 24\,\mathrm{NO_3^-} + 24\,\mathrm{H^+} \rightarrow 30\,\mathrm{CO_2} + 12\,\mathrm{N_2} + 42\,\mathrm{H_2O}$$
+<pre class="mermaid">flowchart LR
+    A["硝酸盐"] --> B["亚硝酸盐"] --> C["一氧化氮"] --> D["一氧化二氮"] --> E["氮气（进入大气）"]
+    D -.->|"还原不完全时逸出"| F["温室气体排放"]</pre>
+<p><em>反硝化的逐步还原过程；中间产物一氧化二氮可能逸散到大气中。</em></p>
+<p><strong>例题</strong>：某污水含硝态氮（$\mathrm{NO_3^-\text{-}N}$）$28\ \mathrm{mg/L}$，处理量为 $1000\ \mathrm{m^3}$。若硝态氮全部转化为 $\mathrm{N_2}$，理论上需要多少葡萄糖？</p>
+<li>氮的总质量：$28\ \mathrm{g/m^3} \times 1000\ \mathrm{m^3} = 28\,000\ \mathrm{g}$</li>
+<li>氮的物质的量：$28\,000 \div 14 = 2000\ \mathrm{mol}$</li>
+<li>由方程式，葡萄糖与硝酸根之比为 $5:24$，故需 $2000 \times \dfrac{5}{24} \approx 417\ \mathrm{mol}$</li>
+<li>葡萄糖质量：$417 \times 180\ \mathrm{g/mol} \approx 75\ \mathrm{kg}$</li>
+<p>实际投加量应更高，因为部分碳用于细菌生长，进水中的溶解氧也会消耗碳源。</p>
+<p><strong>解决问题的应用</strong>：一块施过硝酸盐肥料的农田在大雨后积水，几天后土壤中的硝酸盐明显减少。如何分析原因？</p>
+<li><strong>反硝化</strong>：积水使土壤孔隙充水，氧气扩散受阻。若土壤富含有机质，反硝化会加快，氮以气体形式流失。</li>
+<li><strong>淋溶</strong>：$\mathrm{NO_3^-}$ 带负电，不易被土壤颗粒吸附，也可能随水下渗流失。</li>
+<p>要区分两者，可检测田间释放的 $\mathrm{N_2O}$（反硝化的线索），并测定深层土壤或排水中的硝酸盐浓度（淋溶的证据）。两种过程可能同时发生。</p>
+<p>管理对策包括改善排水、避免在降雨前施肥、分次施肥。反过来，人工湿地和污水处理厂则刻意创造缺氧环境并保证碳源，利用反硝化去除多余的氮，减轻水体富营养化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

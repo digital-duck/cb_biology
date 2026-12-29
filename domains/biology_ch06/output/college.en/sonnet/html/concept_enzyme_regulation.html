@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enzyme Regulation | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enzyme-regulation">Enzyme Regulation</h2>
+<p><strong>Enzyme regulation</strong> is the control of how fast an enzyme catalyzes its reaction, allowing a cell to match metabolism to its changing needs. The main controls are:</p>
+<li><strong>Environment:</strong> Each enzyme has an optimal temperature and pH. Moving away from the optimum lowers activity, and extremes can denature the protein.</li>
+<li><strong>Cofactors and coenzymes:</strong> Some enzymes work only when bound to a helper, either an inorganic ion such as $\text{Mg}^{2+}$ or an organic molecule such as NAD$^+$.</li>
+<li><strong>Compartmentalization:</strong> Organelles concentrate enzymes with their substrates or isolate them. Lysosomal digestive enzymes work best in the acidic lysosome, which helps protect the near-neutral cytosol if they leak.</li>
+<li><strong>Inhibitors and activators:</strong> A <em>competitive inhibitor</em> binds the active site. A <em>noncompetitive inhibitor</em> binds elsewhere and reduces catalytic ability. <em>Allosteric</em> regulators bind away from the active site and shift the enzyme toward a more or less active shape. In <em>feedback inhibition</em>, a pathway's product inhibits an earlier enzyme.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p>For many enzymes, the initial rate follows the Michaelis–Menten equation:</p>
+$$v = \frac{V_{max}[S]}{K_m + [S]}$$
+<p>Suppose $V_{max} = 100\ \mu\text{mol/min}$, $K_m = 2$ mM, and $[S] = 2$ mM. The uninhibited rate is $v = 100(2)/(2+2) = 50\ \mu\text{mol/min}$.</p>
+<p>Now add a competitive inhibitor at a concentration that multiplies the apparent $K_m$ by 4, to 8 mM. $V_{max}$ is unchanged, so $v = 100(2)/(8+2) = 20\ \mu\text{mol/min}$.</p>
+<p>A pure noncompetitive inhibitor of equivalent strength would instead leave $K_m$ unchanged and divide $V_{max}$ by 4, giving $v = 25(2)/(2+2) = 12.5\ \mu\text{mol/min}$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> You raise $[S]$ to 18 mM. How can this distinguish the two inhibitors?</p>
+<p><strong>Solution:</strong> Calculate each rate.</p>
+<p>| Condition | Rate at 18 mM ($\mu$mol/min) | Percent of uninhibited rate | |---|---|---| | No inhibitor | $100(18)/20 = 90$ | 100% | | Competitive | $100(18)/26 \approx 69$ | 77% | | Noncompetitive | $25(18)/20 = 22.5$ | 25% |</p>
+<p>Extra substrate increasingly outcompetes the competitive inhibitor, raising activity from 40% to 77% of normal. The noncompetitive case stays at 25% because substrate cannot displace an inhibitor bound at another site.</p>
+<p><strong>Strategy for experimental data:</strong> First hold temperature, pH, and cofactor levels constant. Then measure rates across a range of substrate concentrations, with and without the inhibitor. If high $[S]$ restores the original $V_{max}$, the pattern indicates competitive inhibition. If $V_{max}$ remains lower, consider noncompetitive or another form of inhibition, and compare $K_m$ values to narrow it down.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archaeplastida | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="archaeplastida">Archaeplastida</h2>
+<p><strong>定义</strong></p>
+<p>泛植物类（Archaeplastida，又称原始色素体生物）是一个真核生物超群，包括灰胞藻、红藻和绿色植物（绿藻与陆地植物）。它们的共同特征源于一次<strong>初级内共生</strong>：一个异养真核祖先吞入一个蓝细菌后没有将其消化，蓝细菌逐渐演变为叶绿体（质体）。因此，它们的叶绿体通常有<strong>两层膜</strong>。褐藻、硅藻等的叶绿体则来自<strong>次级内共生</strong>（吞入另一个真核藻类），通常有三层或四层膜。</p>
+<p>| 类群 | 主要光合色素 | 典型储存物与特征 | |---|---|---| | 灰胞藻 | 叶绿素 a、藻胆蛋白 | 质体仍保留肽聚糖壁 | | 红藻 | 叶绿素 a、藻红蛋白等藻胆蛋白 | 红藻淀粉，位于细胞质 | | 绿藻与陆地植物 | 叶绿素 a 和 b | 淀粉，位于叶绿体内 |</p>
+<pre class="mermaid">graph TD
+    A["异养真核祖先"] --> C["初级内共生"]
+    B["蓝细菌"] --> C
+    C --> D["泛植物类共同祖先"]
+    D --> E["灰胞藻"]
+    D --> F["红藻"]
+    D --> G["绿色植物"]
+    G --> H["绿藻（多个支系）"]
+    G --> I["陆地植物"]</pre>
+<p><em>泛植物类的起源与主要分支。绿藻并非单一的单系群，部分绿藻支系与陆地植物的亲缘关系更近。</em></p>
+<p><strong>例题</strong></p>
+<p>某海洋光合生物呈红色，叶绿体有两层膜，含叶绿素 a 和藻红蛋白，淀粉样颗粒位于细胞质中。它属于哪一类？</p>
+<p><strong>解析：</strong></p>
+<li>两层膜提示初级质体，指向泛植物类。</li>
+<li>藻红蛋白且不含叶绿素 b，指向红藻。</li>
+<li>储存物位于细胞质而非叶绿体内，进一步支持这一判断。</li>
+<p>结论：该生物是红藻。注意，颜色只能作为线索，有些红藻看起来呈绿色或紫黑色，应结合多项特征判断。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 研究者发现一种单细胞藻类 X，它含叶绿素 a 和 b，但叶绿体有三层膜。能否据此将 X 归入泛植物类？</p>
+<p><strong>思路：</strong> 解分类题时，应区分“性状相似”与“共同祖先”。</p>
+<li>叶绿素 b 说明其质体可能与绿藻有关。</li>
+<li>三层膜提示次级内共生，即宿主可能吞入了一个绿藻。</li>
+<li>超群归属取决于<strong>宿主细胞</strong>的谱系，而不只是质体的来源。</li>
+<p><strong>答案：</strong> 不能。X 很可能类似眼虫：质体来自绿藻，宿主却属于另一个类群。要进一步验证，可比较多个核基因以确定宿主谱系，再用叶绿体基因追溯质体来源。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

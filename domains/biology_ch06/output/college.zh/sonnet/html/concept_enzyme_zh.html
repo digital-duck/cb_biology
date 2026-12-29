@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enzyme | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enzyme">Enzyme</h2>
+<p><strong>酶（enzyme）</strong>是一类具有催化作用的蛋白质。它通过活性位点结合底物，稳定反应的过渡态，从而降低活化能 $E_a$，加快反应速率。酶在反应前后不被消耗。它不改变反应的自由能变 $\Delta G$，因此也不改变平衡常数，只让体系更快到达平衡。（少数 RNA 也有催化活性，称为核酶，但不属于蛋白质酶。）</p>
+<p>酶促反应常表示为：</p>
+$$E + S \rightleftharpoons ES \rightarrow E + P$$
+<p>反应速率常用米氏方程描述：</p>
+$$v = \frac{V_{\max}[S]}{K_m + [S]}$$
+<p>其中 $K_m$ 是速率达到 $V_{\max}$ 一半时的底物浓度。</p>
+<h3 id="例题">例题</h3>
+<p>某酶的 $V_{\max} = 100\ \mu\text{mol/min}$，$K_m = 2\ \text{mM}$。求 $[S] = 6\ \text{mM}$ 时的反应速率。</p>
+<p><strong>解：</strong></p>
+$$v = \frac{100 \times 6}{2 + 6} = 75\ \mu\text{mol/min}$$
+<p>注意：底物浓度已是 $K_m$ 的 3 倍，速率仍只有最大值的 75%。浓度继续升高时，活性位点趋于饱和，速率逐渐逼近 $V_{\max}$，而不是成比例增加。</p>
+<h3 id="解题应用-判断抑制类型">解题应用：判断抑制类型</h3>
+<p><strong>情境：</strong>在上述酶中加入某抑制剂，固定其浓度后测得表观 $K_m = 6\ \text{mM}$，$V_{\max}$ 仍为 $100\ \mu\text{mol/min}$。它属于哪类抑制？怎样恢复原来的速率？</p>
+<p><strong>第一步：比较参数。</strong>表观 $K_m$ 增大而 $V_{\max}$ 不变，这是竞争性抑制的特征：抑制剂与底物争夺活性位点。</p>
+<p><strong>第二步：定量计算。</strong>在 $[S] = 6\ \text{mM}$ 时：</p>
+$$v = \frac{100 \times 6}{6 + 6} = 50\ \mu\text{mol/min}$$
+<p>速率由 75 降至 50。</p>
+<p><strong>第三步：求补救条件。</strong>要恢复到 75，需满足：</p>
+$$75 = \frac{100[S]}{6 + [S]}$$
+<p>解得 $[S] = 18\ \text{mM}$。底物浓度提高到原来的 3 倍，即可抵消抑制。</p>
+<p><strong>对比思考：</strong>如果抑制剂使 $V_{\max}$ 下降而 $K_m$ 不变（典型的非竞争性抑制），单纯增加底物就无法恢复原有的最大速率。分析实验数据时，应先看 $V_{\max}$ 与 $K_m$ 各自如何变化，再推断作用机制。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

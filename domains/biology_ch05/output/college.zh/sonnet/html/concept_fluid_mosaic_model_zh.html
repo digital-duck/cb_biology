@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluid Mosaic Model | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<script src="/cb_biology/vendor/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fluid-mosaic-model">Fluid Mosaic Model</h2>
+<p><strong>定义</strong>：流动镶嵌模型（fluid mosaic model）由 Singer 和 Nicolson 于 1972 年提出。它认为细胞膜以<strong>磷脂双分子层</strong>为基本骨架，蛋白质以不同方式镶嵌或附着其上。</p>
+<li><strong>磷脂</strong>：亲水头部朝向两侧的水环境，疏水尾部彼此相对，藏在内部。</li>
+<li><strong>蛋白质</strong>：整合蛋白嵌入疏水区（许多贯穿全膜），外周蛋白附着在膜表面，承担运输、信号接收和催化等功能。</li>
+<li><strong>胆固醇</strong>：存在于动物细胞膜中，调节流动性。高温时限制磷脂运动；低温时阻碍脂肪酸链紧密堆积。</li>
+<li><strong>糖类</strong>：与蛋白质或脂质结合成糖蛋白、糖脂，位于细胞外侧，参与细胞识别。</li>
+<p>“流动”指磷脂和许多蛋白质能在膜平面内侧向移动；“镶嵌”指多种分子像拼图一样分布其中。磷脂很少自发从一层翻转到另一层，因为极性头部难以穿过疏水核心，所以膜两侧的组成可以保持不对称。</p>
+<p><strong>例题</strong>：研究者用荧光染料标记细胞膜蛋白，再用激光漂白一小块区域（FRAP 实验）。几分钟后，该区域的荧光逐渐恢复。这说明什么？</p>
+<p><strong>分析</strong>：漂白后的分子通常不会重新发光，因此荧光恢复来自周围未漂白的标记蛋白扩散进入该区域，说明膜蛋白能够侧向移动。如果恢复不完全，则说明部分蛋白移动受限，例如被细胞骨架固定。</p>
+<p><strong>解题应用</strong>：比较三种细菌膜，它们的磷脂分别富含：(A) 长链饱和脂肪酸；(B) 长链不饱和脂肪酸；(C) 短链不饱和脂肪酸。在相同低温下，哪种膜流动性最高？</p>
+<p><strong>解题思路</strong>：</p>
+<li><strong>看饱和度</strong>：顺式双键使脂肪酸链弯折，难以紧密排列，因此流动性较高。</li>
+<li><strong>看链长</strong>：链越短，尾部之间的范德华力越弱，流动性越高。</li>
+<li><strong>综合判断</strong>：在其他条件相同时，流动性为 $C > B > A$。</li>
+<p><strong>迁移练习</strong>：若某细菌从 37 °C 转移到 15 °C，它应如何调整膜脂组成？</p>
+<p><strong>参考答案</strong>：提高不饱和脂肪酸或短链脂肪酸的比例，以抵消低温造成的流动性下降。这种调节称为<strong>同黏适应</strong>（homeoviscous adaptation）。解这类题时，应先判断环境如何改变分子运动，再分析哪种结构变化能起补偿作用。</p>
+<pre class="mermaid">flowchart TD
+    M["细胞膜"] --> P["磷脂双分子层：基本骨架"]
+    M --> R["蛋白质：运输、信号、催化"]
+    M --> C["胆固醇：调节流动性（动物细胞）"]
+    M --> S["糖链：细胞识别（外侧）"]
+    S -->|连接于| R
+    S -->|连接于| P</pre>
+<p><em>图示：流动镶嵌模型中细胞膜的主要组分及其功能。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

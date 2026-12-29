@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population Genetics | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="population-genetics-群体遗传学">Population Genetics（群体遗传学）</h2>
+<p><strong>群体遗传学</strong>研究种群中等位基因频率和基因型频率如何随时间变化。自然选择、突变、遗传漂变、基因流和非随机交配都能改变种群的遗传组成，本节聚焦选择。</p>
+<p>分析的起点是<strong>哈迪–温伯格平衡</strong>。设等位基因 $A$、$a$ 的频率为 $p$、$q$（$p+q=1$）。在随机交配、种群极大且无选择、突变和迁移时，基因型 $AA$、$Aa$、$aa$ 的频率为 $p^2$、$2pq$、$q^2$，等位基因频率代代不变。</p>
+<p>选择则用<strong>适合度</strong> $w$ 描述，即某基因型相对的存活与繁殖成功率。一代选择后：</p>
+$$\bar{w}=p^2w_{AA}+2pqw_{Aa}+q^2w_{aa},\qquad q'=\frac{pq\,w_{Aa}+q^2w_{aa}}{\bar{w}}$$
+<h3 id="例题">例题</h3>
+<p>某种群中 $p=0.6$，$q=0.4$，适合度为 $w_{AA}=w_{Aa}=1$，$w_{aa}=0.5$。求下一代的 $q'$。</p>
+<li>选择前的基因型频率：$AA=0.36$，$Aa=0.48$，$aa=0.16$。</li>
+<li>平均适合度：$\bar{w}=0.36+0.48+0.16\times0.5=0.92$。</li>
+<li>新的等位基因频率：分子为 $0.24+0.16\times0.5=0.32$，故 $q'=0.32/0.92\approx0.348$。</li>
+<p>$a$ 的频率下降了，但下降速度会越来越慢：当 $a$ 变得稀少时，它大多藏在杂合子中，选择“看不见”它。</p>
+<h3 id="解题应用-杂合子优势">解题应用：杂合子优势</h3>
+<p>在疟疾流行区，镰状细胞等位基因 $S$ 为何不会消失？设适合度为：$AA$ 是 $1-s$，$AS$ 是 $1$，$SS$ 是 $1-t$。</p>
+<p><strong>思路</strong>：平衡时频率不再变化，意味着两个等位基因的平均适合度相等：</p>
+$$p(1-s)+q=p+q(1-t)\;\Rightarrow\; ps=qt\;\Rightarrow\; \hat{q}=\frac{s}{s+t}$$
+<p>若 $s=0.15$，$t=0.80$，则 $\hat{q}=0.15/0.95\approx0.16$。即使 $SS$ 个体的适合度很低，杂合子的抗疟优势仍能把 $S$ 维持在可观的频率。</p>
+<p><strong>练习</strong>：如果疟疾被彻底消除（$s=0$），$\hat{q}$ 会变为多少？$S$ 会很快消失吗？</p>
+<p><strong>提示</strong>：平衡值变为 $0$，但随着 $S$ 变稀少，它主要存在于杂合子中，因此清除过程需要许多代。</p>
+<p><strong>解题通则</strong>：先列出基因型频率，再乘以适合度，最后除以 $\bar{w}$ 归一化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

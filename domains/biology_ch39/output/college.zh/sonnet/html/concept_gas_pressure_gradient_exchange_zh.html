@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gas Pressure Gradient Exchange | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="/cb_biology/vendor/mathjax/tex-chtml.js" async></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="气体分压梯度交换">气体分压梯度交换</h2>
+<h3 id="定义">定义</h3>
+<p><strong>气体分压梯度交换</strong>是指 O₂ 和 CO₂ 各自从分压较高处向分压较低处净扩散。这是一个被动过程，不直接消耗 ATP，发生在肺泡与毛细血管之间，以及血液与组织之间。</p>
+<p>混合气体中某气体的分压等于其体积分数乘以总压（道尔顿定律）。扩散速率可用菲克定律描述：</p>
+$$\dot V_{gas} \propto \frac{A \cdot D \cdot \Delta P}{T}$$
+<p>其中 $A$ 为交换面积，$D$ 为扩散系数（此处包含溶解度的影响），$\Delta P$ 为分压差，$T$ 为膜厚度。</p>
+<p>典型静息值如下（单位 mmHg）：</p>
+<p>| 部位 | $P_{O_2}$ | $P_{CO_2}$ | |---|---|---| | 肺泡 | 100 | 40 | | 进入肺毛细血管的血液 | 40 | 46 | | 组织 | ≤40 | ≥46 |</p>
+<p>因此在肺部，O₂ 进入血液，CO₂ 进入肺泡；在组织处，两者方向相反。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> CO₂ 的分压差远小于 O₂，为什么仍能充分排出？</p>
+<p><strong>解：</strong> 肺部两者的分压差分别为</p>
+$$\Delta P_{O_2}=100-40=60,\qquad \Delta P_{CO_2}=46-40=6$$
+<p>CO₂ 的分压差只有 O₂ 的 1/10，但它的溶解度高得多，使其扩散能力约为 O₂ 的 20 倍。在面积和膜厚相同时：</p>
+$$\frac{\dot V_{CO_2}}{\dot V_{O_2}}\approx 20\times\frac{6}{60}=2$$
+<p>可见较小的分压差已足够。这一比值比较的是初始扩散能力，并非实际的气体交换量之比。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问：</strong> 某高原大气压为 520 mmHg，吸入气 O₂ 占 21%，水蒸气压为 47 mmHg，肺泡 $P_{CO_2}$ 为 36 mmHg，呼吸商 $R=0.8$。O₂ 的初始扩散梯度如何变化？</p>
+<p><strong>第一步：</strong> 用肺泡气体方程求肺泡氧分压。</p>
+$$P_{AO_2}=0.21\times(520-47)-\frac{36}{0.8}\approx 54$$
+<p><strong>第二步：</strong> 求梯度。假设刚到高原时，流入血液的 $P_{O_2}$ 仍为 40，则 $\Delta P=54-40=14$，不到海平面时 60 的四分之一。</p>
+<p><strong>第三步：</strong> 解释结果。氧的体积分数没有改变，但总压下降使氧分压降低，扩散随之减慢，运动时更容易缺氧。</p>
+<p><strong>练一练：</strong> 若在该高原吸入 30% 的 O₂，其他条件不变，梯度是多少？若肺气肿又使交换面积减半，扩散速率会怎样？</p>
+<p><strong>答案：</strong> $P_{AO_2}\approx 97$，梯度约为 57；在梯度和膜厚相同时，面积减半使扩散速率减半。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
