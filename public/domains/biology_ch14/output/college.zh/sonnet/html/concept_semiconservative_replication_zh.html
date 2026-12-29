@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semiconservative Replication | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="semiconservative-replication">Semiconservative Replication</h2>
+<p><strong>半保留复制</strong>（semiconservative replication）是指 DNA 复制时，亲代双螺旋的两条链分开，各自作为模板，按碱基互补配对（A–T，G–C）合成一条新链。因此每个子代双螺旋都由一条<strong>旧链</strong>和一条<strong>新链</strong>组成。</p>
+<p>解旋酶打开双链后，DNA 聚合酶沿 $5' \to 3'$ 方向合成新链：前导链连续合成，后随链以冈崎片段形式分段合成，再由连接酶连接。</p>
+<p>历史上还有两种竞争模型：<strong>全保留复制</strong>（亲代双链保持完整，另一个子代分子全新）和<strong>分散复制</strong>（新旧 DNA 片段交错分布在每条链上）。1958 年，Meselson 与 Stahl 用实验区分了三者。</p>
+<pre class="mermaid">graph TD
+    P["亲代双链：旧 + 旧"] --> A["子代 1：旧 + 新"]
+    P --> B["子代 2：旧 + 新"]
+    A --> C["旧 + 新"]
+    A --> D["新 + 新"]
+    B --> E["新 + 新"]
+    B --> F["旧 + 新"]</pre>
+<p><em>图示：经过两轮半保留复制，两条原始旧链分别保留在两个不同的 DNA 分子中。</em></p>
+<h3 id="例题">例题</h3>
+<p>将大肠杆菌长期培养在含重氮 $^{15}\text{N}$ 的培养基中，再转入 $^{14}\text{N}$ 培养基。用密度梯度离心分析，第 1 代和第 2 代各出现什么条带？</p>
+<p><strong>解：</strong></p>
+<li><strong>第 0 代</strong>：分子均为 $^{15}\text{N}/^{15}\text{N}$，只有一条重带。</li>
+<li><strong>第 1 代</strong>：每个分子为 $^{15}\text{N}/^{14}\text{N}$，只有一条中间带。这排除了全保留模型（它预测一重一轻两条带）。</li>
+<li><strong>第 2 代</strong>：一半为中间型，一半为 $^{14}\text{N}/^{14}\text{N}$，出现中带和轻带，比例 1:1。这排除了分散模型（它预测只有一条逐渐变轻的带）。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一个 $^{15}\text{N}$ 标记的 DNA 分子在 $^{14}\text{N}$ 中复制 $n$ 代（$n \ge 1$），含旧链的分子占多大比例？$n=5$ 时，中带与轻带的比例是多少？</p>
+<p><strong>思路：</strong> 抓住两个不变量。</p>
+<li>分子总数为 $2^n$。</li>
+<li>原始的旧链始终只有 2 条，且分属 2 个不同分子。</li>
+<p>因此含旧链的分子比例为</p>
+$$\frac{2}{2^n} = \frac{1}{2^{n-1}}$$
+<p>当 $n=5$ 时，总分子数为 $32$，中间型为 $2$ 个，轻型为 $30$ 个，故中带 : 轻带 $= 1:15$。</p>
+<p><strong>自测：</strong> 若将第 1 代 DNA 加热解链后再离心，会看到什么？应看到数量相等的<strong>重单链</strong>和<strong>轻单链</strong>两条带。分散模型则预测每条单链都是新旧混合的，密度介于两者之间。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

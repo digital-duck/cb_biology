@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cdk | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cdk">Cdk</h2>
+<p><strong>定义</strong></p>
+<p>Cdk（cyclin-dependent kinase，细胞周期蛋白依赖性激酶）是一类丝氨酸/苏氨酸蛋白激酶。它把 ATP 上的磷酸基团转移到靶蛋白上，改变靶蛋白的活性，从而推动细胞周期进入下一阶段。Cdk 的浓度在整个周期中大致稳定，活性却有起有落，主要受以下因素控制：</p>
+<li><strong>结合周期蛋白（cyclin）</strong>：cyclin 的浓度周期性升降，没有它，Cdk 基本无活性。</li>
+<li><strong>激活性磷酸化</strong>：由 CAK（Cdk 激活激酶）完成。</li>
+<li><strong>抑制性磷酸化</strong>：由 Wee1 添加，由磷酸酶 Cdc25 去除。</li>
+<li><strong>抑制蛋白</strong>：如 p21、p27，可结合并抑制 cyclin–Cdk 复合物。</li>
+<p>因此，“开启”的 Cdk 需要同时满足：结合了 cyclin、带有激活性磷酸、不带抑制性磷酸、未被抑制蛋白压制。</p>
+<p><strong>例题</strong></p>
+<p><em>问题</em>：某细胞处于 G2 期，cyclin B 已大量积累，CAK 功能正常，但 Cdc25 失活。细胞能否进入有丝分裂？</p>
+<p><em>分析</em>：</p>
+<li>cyclin B 充足，可与 Cdk1 结合。</li>
+<li>CAK 正常，激活性磷酸可以加上。</li>
+<li>Wee1 添加的抑制性磷酸因 Cdc25 失活而无法去除。</li>
+<p><em>结论</em>：Cdk1 保持无活性，细胞停滞在 G2 期。可见 <strong>cyclin 积累是必要条件，但不是充分条件</strong>。</p>
+<p><strong>解题应用</strong></p>
+<p>遇到“某成分突变后会怎样”的题目，可按三步推理：它原本是激活还是抑制 Cdk？突变使其功能增强还是丧失？Cdk 活性因此提前、延迟还是无法关闭？</p>
+<p><em>练习 1</em>：裂殖酵母的 Wee1 失活后，细胞大小会怎样变化？</p>
+<p><em>解答</em>：Wee1 是抑制者。失去它后，Cdk1 提前激活，细胞尚未长到正常大小就进入有丝分裂，因此子细胞<strong>偏小</strong>。</p>
+<p><em>练习 2</em>：若 cyclin B 发生突变而无法被降解，会出现什么结果？</p>
+<p><em>解答</em>：正常情况下，后期促进复合物（APC/C）标记 cyclin B 使其降解，Cdk1 随之失活，细胞才能退出有丝分裂。突变后 Cdk1 持续活跃，染色体仍可分离，但细胞<strong>停滞在有丝分裂晚期</strong>，难以重建核膜和完成胞质分裂。</p>
+<p><strong>要点</strong>：分析 Cdk 问题时，不仅要问它怎样被打开，还要问它怎样被关闭。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

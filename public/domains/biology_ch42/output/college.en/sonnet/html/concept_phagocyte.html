@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="phagocyte">Phagocyte</h2>
-<p>A phagocyte is a type of immune cell that protects the body by engulfing and digesting pathogens, dead cells, and other debris — a process called phagocytosis. Phagocytes are a core component of innate immunity, the body's fast-acting, non-specific first line of defense. The major phagocyte types are neutrophils (the most abundant, first to arrive at infection sites), macrophages (long-lived cells that also help direct the broader immune response), and dendritic cells (which phagocytose pathogens and then present fragments of them to activate the adaptive immune system).</p>
-<p>Phagocytosis proceeds in a sequence: the phagocyte detects a target, often because the pathogen's surface is coated with antibodies or complement proteins that make it easier to recognize; the phagocyte's membrane extends around the target and engulfs it into an internal compartment called a phagosome; this phagosome fuses with a lysosome, forming a phagolysosome, where enzymes and reactive chemicals break the pathogen down; and finally, any leftover debris is expelled or the remnants are presented on the cell surface for other immune cells to recognize.</p>
-<p>Consider a scenario that illustrates why this matters practically: a splinter breaks the skin, introducing bacteria. Within minutes, chemical signals released by damaged tissue recruit neutrophils from the bloodstream to the site. The neutrophils phagocytose the bacteria and self-destruct after their work is done, contributing to the pus that forms — mostly dead neutrophils and cellular debris. Macrophages, meanwhile, clean up the remaining debris and dying neutrophils, allowing the tissue to begin repair.</p>
-<p>This model has direct diagnostic and clinical applications. A high neutrophil count in a blood test often signals an active bacterial infection, because the bone marrow ramps up neutrophil production in response to signals from the site of injury. In chronic granulomatous disease, phagocytes can engulf pathogens but lack the enzymes needed to destroy them, leading to recurrent infections — a case that shows engulfment and digestion are separable steps, each of which can fail independently. Understanding phagocytosis also explains why some bacteria evolved capsules: a slippery outer coating that resists engulfment, giving the pathogen an evolutionary edge against this cellular defense.</p>
+<p>A <strong>phagocyte</strong> is an immune cell that swallows and destroys microbes, dead cells, and debris. The swallowing process is called <em>phagocytosis</em>. The main "professional" phagocytes are three kinds of white blood cell or their relatives:</p>
+<li><strong>Neutrophils</strong> are abundant, fast, short-lived killers that arrive early.</li>
+<li><strong>Macrophages</strong> are long-lived residents of tissues that clear microbes and dead cells.</li>
+<li><strong>Dendritic cells</strong> show pieces of what they swallow to other immune cells (T cells), which helps launch a response tailored to that invader.</li>
+<p>A phagocyte works in a sequence of steps:</p>
+<pre class="mermaid">flowchart LR
+    A[Move toward chemical signals] --> B[Attach to target]
+    B --> C[Engulf it in a membrane sac]
+    C --> D[Fuse sac with digestive compartments]
+    D --> E[Kill and digest]
+    E --> F[Release debris or display pieces]</pre>
+<p><em>How a phagocyte finds, ingests, and processes a target.</em></p>
+<p>To attach, a phagocyte uses surface proteins that recognize either the microbe itself or host proteins, such as antibodies, that have coated it. A coating acts as an "eat me" handle. Once inside, the target is attacked by acid, digestive enzymes, and highly reactive forms of oxygen.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A splinter carries bacteria into your finger. Macrophages already in the tissue detect them and release chemical signals. Neutrophils leave nearby blood vessels, move toward the source, and engulf the bacteria. Many neutrophils then die, contributing to <strong>pus</strong>. Macrophages clean up the remains, and dendritic cells carry pieces of the bacteria to lymph nodes.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A patient has repeated bacterial and fungal infections. Neutrophil counts are normal, and the cells move and ingest microbes normally, but they fail to kill many of them. Which step is defective?</p>
+<p><strong>Reasoning:</strong> Work through the sequence and eliminate what functions. Cell number, movement, attachment, and engulfment are normal, so the fault lies in fusion or in killing. A laboratory test can check whether the neutrophils produce a burst of reactive oxygen after ingesting microbes.</p>
+<p><strong>Conclusion:</strong> If the burst is absent, the likely cause is an inherited defect in the enzyme that generates reactive oxygen. If the burst is normal, investigate other parts of the process, including fusion.</p>
+<p><strong>Try it:</strong> Some bacteria have a slippery outer coat, called a capsule. Predict why antibodies against the capsule help clear them. (<em>Hint:</em> the capsule makes direct attachment difficult, but antibodies give phagocytes something to grip.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atomic Weight | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="atomic-weight">Atomic Weight</h2>
+<p><strong>原子量</strong>（atomic weight，现多称<strong>相对原子质量</strong>）是某元素天然存在的各同位素原子质量按丰度计算的加权平均值。同位素的质子数相同而中子数不同，因此质量不同。计算公式为：</p>
+$$A_r = \sum_i f_i \, m_i$$
+<p>其中 $m_i$ 是第 $i$ 种同位素的原子质量（单位为 u，即原子质量单位），$f_i$ 是它的丰度分数，且 $\sum_i f_i = 1$。严格地说，相对原子质量是该平均质量与 $1\ \text{u}$ 之比，没有单位；周期表中列出的正是这个数值。</p>
+<p>注意三点：它不是简单的算术平均；它通常不等于任何一个真实原子的质量；它也不同于<strong>质量数</strong>（质子数与中子数之和，是整数）。</p>
+<h3 id="例题">例题</h3>
+<p>氯有两种天然同位素：$^{35}\text{Cl}$（质量 $34.969\ \text{u}$，丰度 $75.77\%$）和 $^{37}\text{Cl}$（质量 $36.966\ \text{u}$，丰度 $24.23\%$）。求氯的原子量。</p>
+<p><strong>解：</strong> 先把百分数化为小数，再加权求和：</p>
+$$A_r = 0.7577 \times 34.969 + 0.2423 \times 36.966 \approx 26.496 + 8.957 = 35.45$$
+<p><strong>检验：</strong> 结果介于两个同位素质量之间，且更接近丰度较大的 $^{35}\text{Cl}$，结果合理。</p>
+<h3 id="解题应用-反推丰度">解题应用：反推丰度</h3>
+<p>硼的原子量为 $10.81$，天然同位素为 $^{10}\text{B}$（$10.013\ \text{u}$）和 $^{11}\text{B}$（$11.009\ \text{u}$）。两者的丰度各是多少？</p>
+<p><strong>思路：</strong> 只有两种同位素时，设其中一种的丰度为 $x$，另一种就是 $1-x$。</p>
+<p>设 $^{10}\text{B}$ 的丰度为 $x$：</p>
+$$10.013x + 11.009(1-x) = 10.81$$
+$$11.009 - 0.996x = 10.81 \quad\Rightarrow\quad x \approx 0.20$$
+<p>因此 $^{10}\text{B}$ 约占 $20\%$，$^{11}\text{B}$ 约占 $80\%$。</p>
+<p><strong>解题前的快速判断：</strong> $10.81$ 明显更靠近 $11$，所以 $^{11}\text{B}$ 必然占多数。如果算出相反的结果，很可能是把 $x$ 和 $1-x$ 代反了。</p>
+<p><strong>联系化学计量：</strong> 原子量在数值上等于以 $\text{g/mol}$ 为单位的摩尔质量。例如，$7.09\ \text{g}$ 氯原子的物质的量为 $7.09 / 35.45 = 0.200\ \text{mol}$。实验室称量的样品包含大量按天然丰度混合的原子，所以计算时应使用原子量，而不是某一种同位素的质量。</p>
+<p><strong>练习：</strong> 铜的同位素为 $^{63}\text{Cu}$（$62.930\ \text{u}$）和 $^{65}\text{Cu}$（$64.928\ \text{u}$），原子量为 $63.55$。请先判断哪种更丰富，再计算丰度。（答案：$^{63}\text{Cu}$ 约 $69\%$，$^{65}\text{Cu}$ 约 $31\%$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

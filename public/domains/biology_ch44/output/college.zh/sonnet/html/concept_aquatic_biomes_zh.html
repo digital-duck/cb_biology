@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aquatic Biomes | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="aquatic-biomes">Aquatic Biomes</h2>
+<p><strong>水生生物群系（aquatic biomes）</strong>是按水体环境划分的生态单元，主要分为淡水（盐度通常低于 0.05%）和海洋（盐度约 3.5%）两大类。决定其中生物分布的关键物理因素有三个：</p>
+<li><strong>光照穿透</strong>：光强随深度近似指数衰减。有足够光线支持净光合作用的上层称为<strong>透光带</strong>，其下为<strong>无光带</strong>。</li>
+<li><strong>温度分层</strong>：温暖、密度小的表层水浮在寒冷的深层水之上，中间温度骤变的一层称为<strong>温跃层</strong>，它阻碍上下层混合。</li>
+<li><strong>水体运动</strong>：水流、波浪、潮汐、上升流和季节性翻转会重新分配氧气与营养盐。</li>
+<p>一条实用的推理线索是：光合作用需要光，因此集中在上层；有机碎屑下沉后在深层分解，消耗氧气并释放营养盐。所以分层稳定时，表层往往缺营养，深层往往缺氧。</p>
+<pre class="mermaid">flowchart TD
+    A["表水层：光照足、温暖、营养易耗尽"] -->|有机物下沉| C["深水层：黑暗、寒冷、分解耗氧"]
+    B["温跃层：阻碍混合"] --- A
+    B --- C
+    D["季节性翻转或上升流"] -->|输送营养盐上升| A
+    D -->|带入氧气| C</pre>
+<p><em>分层水体中物质的垂直流动，以及混合过程的作用（翻转主要发生于湖泊，上升流主要见于海洋）。</em></p>
+<h3 id="例题">例题</h3>
+<p>某湖泊夏季测得：水深 0–5 m 水温约 22 °C，5–8 m 由 22 °C 降至 8 °C，8 m 以下约 6–8 °C。透光带深度为 6 m。问：15 m 处的溶解氧会如何变化？</p>
+<p><strong>分析：</strong></p>
+<li>5–8 m 是温跃层，深层水与大气基本隔离。</li>
+<li>15 m 远低于透光带，没有光合作用产氧。</li>
+<li>细菌持续分解下沉的有机物，消耗氧气。</li>
+<p><strong>结论：</strong>整个夏季，15 m 处溶解氧逐渐下降。秋季表层降温、密度增大，分层瓦解，风力驱动全湖翻转，深层重新获得氧气。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>一个温带湖泊接收了大量农田径流（富含氮、磷）。请预测夏末冷水鱼（如鳟鱼）的处境。</p>
+<p><strong>解题步骤：</strong></p>
+<li><strong>找输入</strong>：营养盐增加，引发藻类大量繁殖（富营养化）。</li>
+<li><strong>追踪光</strong>：藻类遮光，透光带变浅，沉水植物减少。</li>
+<li><strong>追踪有机物</strong>：死亡藻类下沉，深层分解耗氧加剧。</li>
+<li><strong>叠加分层</strong>：温跃层阻止补氧，深水层可能严重缺氧。</li>
+<li><strong>判断生物</strong>：鳟鱼需要低温和高溶氧。表层太热，深层缺氧，适宜栖息地被上下“挤压”，可能导致鱼类死亡。</li>
+<p><strong>自测：</strong>热带珊瑚礁周围海水营养盐很低，为什么生产力仍然很高？（提示：考虑虫黄藻与珊瑚之间的营养循环，以及水流持续带来的物质。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soil | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="soil-土壤">Soil（土壤）</h2>
+<p><strong>定义</strong></p>
+<p>土壤是覆盖在地球表面的疏松层，是陆生植物生长的天然基质，为植物提供水分和无机养分。它由四类组分构成：矿物质、有机质、水和空气。典型的适耕表土按体积计，约含 45% 矿物质、5% 有机质、25% 水和 25% 空气；后两者共同占据土粒间的<strong>孔隙</strong>。</p>
+<p>矿物颗粒按粒径分为砂粒（0.05–2 mm）、粉粒（0.002–0.05 mm）和黏粒（<0.002 mm，美国农业部标准）。三者的比例决定<strong>质地</strong>：砂土排水快、保水弱；黏土保水保肥强，但透气差。黏粒和腐殖质表面带负电，能吸附 $\mathrm{K^+}$、$\mathrm{Ca^{2+}}$、$\mathrm{NH_4^+}$ 等阳离子，减少其淋失。</p>
+<pre class="mermaid">flowchart LR
+    A["母岩"] -->|风化| B["矿物颗粒"]
+    C["生物残体"] -->|分解| D["腐殖质"]
+    B --> E["土壤"]
+    D --> E
+    F["水与空气"] --> E
+    E -->|供应水分和无机养分| G["陆生植物"]</pre>
+<p><em>土壤的形成、组成及其对植物的供给作用。</em></p>
+<p><strong>例题</strong></p>
+<p>取 $100\ \mathrm{cm^3}$ 原状土样，湿重 $158\ \mathrm{g}$，烘干后重 $133\ \mathrm{g}$。设土粒密度为 $2.65\ \mathrm{g/cm^3}$，水密度为 $1.00\ \mathrm{g/cm^3}$。求容重、孔隙度和含水体积分数。</p>
+<li>容重（单位体积原状土的干重）：$\rho_b = 133/100 = 1.33\ \mathrm{g/cm^3}$</li>
+<li>孔隙度：$n = 1 - \rho_b/\rho_s = 1 - 1.33/2.65 \approx 0.50$</li>
+<li>含水体积分数：水的质量为 $158-133=25\ \mathrm{g}$，即 $25\ \mathrm{cm^3}$，故 $\theta = 0.25$</li>
+<p>充气孔隙为 $0.50-0.25=0.25$，说明该土样水气比例适宜。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 某农田根层深 $30\ \mathrm{cm}$，田间持水量（重力水排走后保持的含水量）为 $\theta_{fc}=0.28$，萎蔫点（植物无法再有效吸水的含水量）为 $\theta_{wp}=0.12$，当前 $\theta=0.18$。应灌多少水才能恢复到田间持水量？当前还剩多少有效水？</p>
+<p><strong>分析：</strong> 把含水体积分数乘以土层深度，即得等效水层深度。</p>
+<li>需灌水量：$(0.28-0.18)\times 300\ \mathrm{mm} = 30\ \mathrm{mm}$</li>
+<li>剩余有效水：$(0.18-0.12)\times 300\ \mathrm{mm} = 18\ \mathrm{mm}$</li>
+<p>若作物每天耗水 $4.5\ \mathrm{mm}$，且不降雨、不灌溉，剩余有效水最多维持 $18/4.5=4$ 天。实际上，接近萎蔫点时作物早已受到水分胁迫，因此应提前灌溉。</p>
+<p><strong>思考：</strong> 若换成砂土，有效水容量 $\theta_{fc}-\theta_{wp}$ 通常更小，灌溉应采取“少量多次”的策略。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryotic Dna Replication | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="原核生物dna复制">原核生物DNA复制</h2>
+<p><strong>原核生物DNA复制</strong>以大肠杆菌为典型：环状染色体从单一复制起点 <em>oriC</em> 开始，两个复制叉沿相反方向推进，最终在对侧的终止区会合。整个过程是半保留的，每个子代DNA分子含一条亲代链和一条新链。</p>
+<li><strong>起始</strong>：DnaA蛋白结合 <em>oriC</em>，使富含A–T的区域解开；DnaC协助装载DnaB解旋酶。</li>
+<li><strong>延伸</strong>：解旋酶打开双链，单链结合蛋白（SSB）稳定单链，DNA旋转酶消除前方的正超螺旋。引物酶（DnaG）合成RNA引物，DNA聚合酶III沿 $5'\to3'$ 方向延伸。因此前导链连续合成，后随链分段合成冈崎片段。</li>
+<li><strong>加工</strong>：DNA聚合酶I切除RNA引物并填补缺口，DNA连接酶封闭切口。</li>
+<li><strong>终止</strong>：Tus蛋白结合 <em>Ter</em> 位点，限制复制叉越出终止区；拓扑异构酶IV解开两个连环的子代染色体。</li>
+<h3 id="例题">例题</h3>
+<p>大肠杆菌基因组约为 $4.6\times10^6$ bp，每个复制叉的速度约为 $1000$ bp/s。复制一次需要多久？约产生多少个冈崎片段（每个长 $1000$–$2000$ nt）？</p>
+<p><strong>解</strong>：两个复制叉同时工作，故</p>
+$$t=\frac{4.6\times10^6}{2\times1000}=2300\ \text{s}\approx38\ \text{min}$$
+<p>每个复制叉复制半个基因组，即 $2.3\times10^6$ bp，其中一条新链为后随链。两个复制叉的后随链共 $4.6\times10^6$ nt，所以冈崎片段约有 $2300$–$4600$ 个。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一</strong>：营养丰富时，大肠杆菌每20分钟分裂一次，而复制一轮约需40分钟。这如何可能？此时起点与终点的DNA拷贝数之比是多少？</p>
+<p><strong>分析</strong>：细胞不等上一轮复制结束，就在子代 <em>oriC</em> 上启动新一轮复制（多叉复制）。设复制时间 $C=40$ min，倍增时间 $\tau=20$ min，则稳定生长的群体中</p>
+$$\frac{\text{ori}}{\text{ter}}=2^{C/\tau}=2^{2}=4$$
+<p>靠近起点的基因拷贝数更多，可能因此有更高的表达量。</p>
+<p><strong>问题二</strong>：两种温度敏感突变株移至高温后，甲的DNA合成立即停止，乙的DNA合成仍持续一段时间才停止。哪一株是 <em>dnaA</em> 突变，哪一株是 <em>dnaB</em> 突变？</p>
+<p><strong>分析</strong>：DnaA主要负责起始，失活后已启动的复制叉仍可完成复制，故乙为 <em>dnaA</em> 突变。DnaB是复制叉前进所必需的解旋酶，故甲为 <em>dnaB</em> 突变。解这类题的关键是区分“起始缺陷”与“延伸缺陷”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

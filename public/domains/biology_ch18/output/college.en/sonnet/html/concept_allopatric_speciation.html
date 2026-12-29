@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="allopatric-speciation">Allopatric Speciation</h2>
-<p>Allopatric speciation is the formation of new species that occurs when populations of a single ancestral species become geographically separated, blocking gene flow between them until each population evolves independently into a distinct species. The separating barrier can be a mountain range, a river changing course, a canyon forming, an ocean channel opening, or humans building a highway through a forest. Once gene flow stops, the two populations experience different mutations, different selective pressures, and different degrees of genetic drift. Given enough time, their gene pools diverge so far that even if the barrier disappears and the populations meet again, they can no longer interbreed successfully — the biological hallmark of separate species.</p>
-<p>A classic worked example is the Kaibab and Abert squirrels on either side of the Grand Canyon. Roughly 10,000 years ago, a single tassel-eared squirrel population was split when the canyon widened, isolating populations on the North and South Rims. With no gene flow across the mile-deep, several-mile-wide canyon, the two groups accumulated independent mutations and adapted to slightly different rim environments. Today they are recognized as distinct subspecies with different coloring, and biologists consider them a case actively progressing toward full speciation — a demonstration that geographic isolation alone, without any deliberate selection, is sufficient to start the divergence process.</p>
-<p>To apply this concept to a problem, you need to distinguish allopatric speciation from other speciation modes by testing for one criterion: was there a physical barrier to gene flow <em>before</em> reproductive isolation evolved? Consider this scenario: a population of fish is spread throughout a large lake, and researchers observe that fish in the shallow, weedy northern end mate only with each other, never with genetically similar fish just meters away in the open southern water, despite no physical obstruction. Is this allopatric? No — because there is no geographic barrier separating them; this is sympatric speciation, driven by habitat preference or mate choice within the same range. Correctly identifying allopatric speciation therefore requires checking two things: (1) a documented geographic separation, and (2) accumulated genetic divergence during that separation, rather than divergence arising while populations remain in contact.</p>
+<p><strong>Allopatric speciation</strong> (Greek <em>allos</em>, "other," and <em>patra</em>, "homeland") is the formation of new species after populations of a parent species become geographically separated. The barrier sharply reduces or stops <strong>gene flow</strong>, the exchange of alleles between populations. Each population then evolves independently as mutation, natural selection, and genetic drift change its gene pool. Speciation is complete when the differences produce <strong>reproductive isolation</strong>: the populations could no longer merge through interbreeding, even if they met again.</p>
+<p>Separation can happen in two ways:</p>
+<li><strong>Vicariance:</strong> a new barrier, such as a mountain range, river, or seaway, divides an existing range.</li>
+<li><strong>Dispersal:</strong> a few individuals cross an existing barrier and found a new population, for example on an island. Genetic drift can be especially strong in such small founding groups (the founder effect).</li>
+<h3 id="worked-example-snapping-shrimp">Worked Example: Snapping Shrimp</h3>
+<p>The Isthmus of Panama finished forming roughly 3 million years ago, separating marine populations in the Caribbean from those in the Pacific. Today, several pairs of closely related snapping shrimp (<em>Alpheus</em>) have one member on each side. When researchers placed males and females from opposite sides together, they usually behaved aggressively and very rarely produced fertile clutches.</p>
+<p>The reasoning follows a clear chain: a land barrier arose (vicariance), gene flow stopped, the populations diverged, and reproductive isolation evolved. The isolation appears in both behavior (before mating can occur) and reduced reproductive success.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A river changes course and splits a beetle population. Thousands of generations later, the eastern beetles are green and the western beetles are brown. In the lab, they mate readily, but all their offspring are sterile. Has allopatric speciation occurred?</p>
+<p><strong>Solution:</strong></p>
+<li><strong>Was there geographic separation?</strong> Yes, the river divided one population into two.</li>
+<li><strong>Is color difference enough?</strong> No. It shows divergence, but members of one species can differ greatly in appearance.</li>
+<li><strong>Can genes pass between the groups?</strong> Mating occurs, so there is no complete barrier before mating. However, sterile offspring cannot pass alleles to later generations. This is a <strong>postzygotic</strong> barrier.</li>
+<li><strong>Conclusion:</strong> Under the biological species concept, the two groups are now separate species, and allopatric speciation has occurred.</li>
+<p><strong>Try a variation:</strong> Suppose the hybrids were fully fertile and survived and reproduced as well as their parents, both in the lab and where the groups meet in nature. You should conclude that the populations have diverged but are not yet separate species. When analyzing any case, don't stop at "they were separated." Ask whether the separation led to reproductive isolation.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

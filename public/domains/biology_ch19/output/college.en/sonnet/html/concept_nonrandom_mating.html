@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nonrandom Mating | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nonrandom-mating">Nonrandom Mating</h2>
+<p><strong>Nonrandom mating</strong> occurs when individuals choose mates, or end up mating, based on phenotype or relatedness instead of pairing by chance. It violates one assumption of Hardy–Weinberg equilibrium. Common forms include <strong>positive assortative mating</strong> (like with like), <strong>negative assortative mating</strong> (unlike with unlike), and <strong>inbreeding</strong> (mating between relatives).</p>
+<p>On its own, nonrandom mating changes <strong>genotype</strong> frequencies but not <strong>allele</strong> frequencies, because it only reshuffles how alleles are paired. Assortative mating mainly affects genes influencing the chosen trait, while inbreeding affects the whole genome. If some phenotypes also get more matings than others, that is <strong>sexual selection</strong>, which <em>can</em> change allele frequencies.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A plant population has genotype frequencies $AA = 0.25$, $Aa = 0.50$, and $aa = 0.25$. Suppose every plant now self-fertilizes, the most extreme form of inbreeding. What are the frequencies after one generation?</p>
+<p>$AA$ and $aa$ plants breed true. $Aa$ plants produce offspring in a $1:2:1$ ratio.</p>
+<li>$AA = 0.25 + 0.50(1/4) = 0.375$</li>
+<li>$Aa = 0.50(1/2) = 0.25$</li>
+<li>$aa = 0.25 + 0.50(1/4) = 0.375$</li>
+<p>The frequency of allele $A$ was $0.25 + 0.50/2 = 0.50$. It is now $0.375 + 0.25/2 = 0.50$. Heterozygosity was halved, but the allele frequency did not change.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In a population of 1,000 beetles, 360 are $BB$, 080 are $Bb$, and 560 are $bb$. Is there evidence of nonrandom mating?</p>
+<p><strong>Step 1: Find allele frequencies.</strong></p>
+$$p = \frac{2(360) + 80}{2000} = 0.40, \qquad q = 0.60$$
+<p><strong>Step 2: Predict Hardy–Weinberg heterozygosity.</strong></p>
+$$2pq = 2(0.40)(0.60) = 0.48$$
+<p>So we expect 480 heterozygotes.</p>
+<p><strong>Step 3: Compare.</strong> Only 80 were observed, a large deficit.</p>
+<p><strong>Step 4: Interpret.</strong> Inbreeding or positive assortative mating could explain this pattern. However, it is not proof. Selection against heterozygotes, or sampling two separate populations as one, can also cause a deficit.</p>
+<p>To distinguish among these, you could record which beetles actually pair. You could also test unrelated genes: a deficit across the genome points toward inbreeding or population subdivision, while one limited to genes linked to a visible trait suggests assortative mating or selection.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

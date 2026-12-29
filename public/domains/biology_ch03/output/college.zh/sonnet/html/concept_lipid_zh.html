@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lipid | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lipid-脂质">Lipid（脂质）</h2>
+<p><strong>定义</strong>：脂质是一大类主要由碳和氢组成、以非极性为主、难溶于水而易溶于有机溶剂的生物分子，包括脂肪、油、蜡、磷脂和类固醇。与蛋白质、核酸不同，脂质不是由重复单体连成的真正聚合物，归为一类的依据是疏水性，而非共同结构。</p>
+<p>主要类型如下：</p>
+<li><strong>脂肪和油</strong>（甘油三酯）：1 分子甘油与 3 分子脂肪酸经脱水缩合，以酯键相连，主要用于储能。饱和脂肪酸不含碳碳双键，分子能紧密堆积，常温下多呈固态；不饱和脂肪酸的顺式双键使碳链弯折，常温下多呈液态。</li>
+<li><strong>磷脂</strong>：甘油连接 2 条脂肪酸和 1 个含磷酸的极性头部，兼有亲水端与疏水端，是生物膜的骨架。</li>
+<li><strong>类固醇</strong>：含四个稠合碳环，如胆固醇和性激素。</li>
+<li><strong>蜡</strong>：长链脂肪酸与长链醇形成的酯，可防水。</li>
+<pre class="mermaid">graph TD
+    A["脂质"] --> B["甘油三酯（脂肪和油）"]
+    A --> C["磷脂"]
+    A --> D["类固醇"]
+    A --> E["蜡"]
+    B --> F["储能、保温"]
+    C --> G["构成生物膜"]
+    D --> H["调节膜流动性、作激素"]
+    E --> I["防水保护"]</pre>
+<p><em>图：脂质的主要类型及其典型功能。</em></p>
+<p><strong>例题</strong>：棕榈酸的分子式为 $\mathrm{C_{16}H_{32}O_2}$。写出它与甘油（$\mathrm{C_3H_8O_3}$）生成甘油三酯的分子式。</p>
+<p><strong>解</strong>：形成 3 个酯键，脱去 3 分子水：</p>
+$$\mathrm{C_3H_8O_3 + 3\,C_{16}H_{32}O_2 \rightarrow C_{51}H_{98}O_6 + 3\,H_2O}$$
+<p>检查氢原子数：$8 + 3\times 32 - 3\times 2 = 98$。产物中氧原子很少，碳氢键很多，说明它高度还原，氧化时能释放大量能量（约 $37\ \mathrm{kJ/g}$，糖类约 $17\ \mathrm{kJ/g}$）。</p>
+<p><strong>解题应用</strong>：某候鸟需储备 $740\ \mathrm{kJ}$ 能量用于迁徙。分别用脂肪和糖原储存，各需多少质量？</p>
+$$m_{脂肪}=\frac{740}{37}=20\ \mathrm{g},\qquad m_{糖原}=\frac{740}{17}\approx 44\ \mathrm{g}$$
+<p>糖原在体内还会结合水，若按每克糖原结合约 $2\ \mathrm{g}$ 水估算，实际负重约为 $44\times 3\approx 131\ \mathrm{g}$（用未舍入值计算），是脂肪的 6 倍以上。因此，长途迁徙的动物主要以脂肪储能。</p>
+<p><strong>自测</strong>：细菌从高温环境转入低温环境时，膜脂中不饱和脂肪酸的比例应升高还是降低？</p>
+<p><strong>答案</strong>：升高。弯折的碳链妨碍紧密堆积，使膜在低温下仍能保持流动性。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

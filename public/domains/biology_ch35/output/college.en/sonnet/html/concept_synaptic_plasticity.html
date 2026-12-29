@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="synaptic-plasticity">Synaptic Plasticity</h2>
-<p>A synapse is the junction where one neuron transmits a signal to another, typically through the release of chemical neurotransmitters that bind to receptors on the receiving neuron. Synaptic plasticity refers to the ability of these junctions to change in strength — becoming more or less effective at transmitting signals — in response to activity. When a synapse is used repeatedly and effectively, it tends to strengthen; when it goes unused or fires out of sync with its target, it tends to weaken. This adjustability is the cellular mechanism underlying learning and memory: experiences leave physical traces in the brain by reshaping which connections are strong and which are weak.</p>
-<p><strong>Worked example.</strong> Consider long-term potentiation (LTP), the best-studied form of synaptic strengthening. In the hippocampus, a brain region central to memory formation, researchers can stimulate a presynaptic neuron with a brief high-frequency burst of electrical pulses. Afterward, the same test pulse that once produced a small response in the postsynaptic neuron now produces a substantially larger one — and this enhancement can persist for hours, days, or longer. The mechanism involves calcium influx through NMDA receptors, which triggers the insertion of additional AMPA receptors into the postsynaptic membrane, making that neuron more sensitive to future signals from the same source. The reverse process, long-term depression (LTD), weakens synapses through a similar but opposite cascade, removing receptors rather than adding them. Together, LTP and LTD allow neural circuits to selectively reinforce useful pathways and prune unhelpful ones — summarized by the principle "neurons that fire together, wire together."</p>
-<p><strong>Problem-solving application.</strong> Synaptic plasticity is not just a biological curiosity; it is the conceptual template behind modern machine learning. Artificial neural networks adjust connection "weights" between nodes based on error feedback, a computational echo of how biological synapses adjust based on correlated activity. Understanding plasticity also has direct clinical and practical stakes: it explains why skill acquisition (like learning an instrument) requires repeated, spaced practice rather than a single exposure, why traumatic memories can become disproportionately strong (over-potentiated fear circuits), and why certain rehabilitation therapies after brain injury rely on repetitive exercises to encourage compensatory circuits to strengthen. When designing an intervention — whether a study schedule, a physical therapy regimen, or a training algorithm — the practical question becomes: what pattern and frequency of repeated activation will reliably push the relevant synapses toward potentiation rather than depression?</p>
+<p><strong>Synaptic plasticity</strong> is the activity-dependent change in the strength of a synapse, meaning how strongly a presynaptic signal affects the postsynaptic cell. Strengthening is called <em>potentiation</em> and weakening <em>depression</em>. Changes may last milliseconds to minutes (short-term) or hours and longer (long-term), and are a cellular basis for learning and memory.</p>
+<p>The best-studied mechanism occurs at glutamate synapses in the hippocampus. The postsynaptic <strong>NMDA receptor</strong> acts as a coincidence detector: it passes $\text{Ca}^{2+}$ only when glutamate is bound <em>and</em> the membrane is depolarized enough to expel the $\text{Mg}^{2+}$ ion blocking its pore.</p>
+<li>A large, rapid $\text{Ca}^{2+}$ rise activates kinases such as CaMKII, which insert more <strong>AMPA receptors</strong> and boost their conductance. This is <strong>long-term potentiation (LTP)</strong>.</li>
+<li>A modest, prolonged rise favors phosphatases, which promote AMPA receptor removal. This is <strong>long-term depression (LTD)</strong>.</li>
+<pre class="mermaid">flowchart TD
+    A[Glutamate release + postsynaptic depolarization] --> B[NMDA receptor opens]
+    B --> C{Calcium signal}
+    C -->|Large, rapid| D[Kinases activated]
+    C -->|Modest, prolonged| E[Phosphatases activated]
+    D --> F[More AMPA receptors: LTP]
+    E --> G[Fewer AMPA receptors: LTD]</pre>
+<p><em>The pattern of calcium entry determines whether a synapse is strengthened or weakened.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A researcher stimulates a hippocampal pathway and records an excitatory postsynaptic potential (EPSP) of $2.0\ \text{mV}$. After high-frequency stimulation (100 Hz for 1 s), the same test pulse produces $3.2\ \text{mV}$ one hour later.</p>
+$$\text{Percent of baseline} = \frac{3.2}{2.0}\times 100 = 160\%$$
+<p>The response has increased by 60%. Because it persists for an hour, it is consistent with LTP rather than brief short-term facilitation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> The experiment is repeated with AP5, an NMDA receptor blocker, present during the high-frequency stimulation. AP5 is then washed out. Predict the test EPSP one hour later.</p>
+<p><strong>Reasoning:</strong></p>
+<li>Ordinary low-frequency transmission relies mainly on AMPA receptors, so the baseline EPSP stays near $2.0\ \text{mV}$.</li>
+<li>During stimulation, AP5 prevents the NMDA-dependent $\text{Ca}^{2+}$ influx.</li>
+<li>Without that signal, LTP is not induced, and washing out the drug afterward cannot recreate it.</li>
+<p><strong>Prediction:</strong> about $2.0\ \text{mV}$, or 100% of baseline.</p>
+<p><strong>Extension:</strong> If AP5 were instead added <em>after</em> LTP was established, the EPSP would remain near $3.2\ \text{mV}$. NMDA receptors are needed to <strong>induce</strong> this form of LTP, but not to <strong>express</strong> it. Separating these two stages is a powerful strategy for interpreting drug experiments on memory.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

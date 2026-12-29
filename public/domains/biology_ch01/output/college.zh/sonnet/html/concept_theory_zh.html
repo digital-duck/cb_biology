@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theory | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="theory">Theory</h2>
+<p><strong>理论（theory）</strong>是对一类观察结果或现象的解释。它经过大量独立实验和观察的检验与确认，往往起源于一个被反复验证的假说。日常口语中的“理论”常指猜测，科学中的理论则是证据最充分的解释框架。好的理论应当：</p>
+<li><strong>能解释</strong>：用同一套原理说明多种现象；</li>
+<li><strong>能预测</strong>：给出尚未观察到、但可以检验的结果；</li>
+<li><strong>可证伪</strong>：存在某种可能的观察结果能够推翻它；</li>
+<li><strong>可修正</strong>：面对新证据可以被修改、扩展或取代。</li>
+<p>理论与<strong>定律（law）</strong>不同：定律描述“发生了什么规律”，理论解释“为什么会这样”。理论并不会在证据足够多后“升级”为定律。</p>
+<pre class="mermaid">flowchart TD
+    A["观察现象"] --> B["提出假说"]
+    B --> C["推出可检验的预测"]
+    C --> D["实验或观察"]
+    D -->|与预测不符| E["修改或放弃假说"]
+    E --> B
+    D -->|反复吻合| F["多方独立验证"]
+    F --> G["形成理论"]
+    G -->|出现新证据| H["修正或扩展理论"]</pre>
+<p><em>图示：假说经反复检验可发展为理论，理论仍接受新证据的检验。</em></p>
+<h3 id="示例-细菌致病理论">示例：细菌致病理论</h3>
+<p><strong>观察</strong>：某些疾病会在人群中传播。 <strong>假说</strong>：特定微生物导致特定疾病。 <strong>预测与检验</strong>：如果假说成立，那么应能在患病个体中找到该微生物，将其分离培养后接种到健康的易感宿主，会引发同样的疾病。科赫（Robert Koch）对炭疽杆菌的研究支持了这一预测。 <strong>形成理论</strong>：巴斯德、科赫等人在多种疾病上积累的证据，逐步确立了细菌致病理论。它还能预测：阻断病原体传播（如洗手、消毒）可以减少感染。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：一名学生发现，经常浇水的 10 盆植物比很少浇水的 10 盆长得高，于是宣布：“我提出了一个植物生长理论。”这个说法成立吗？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>判断层级</strong>：单次比较最多只能支持一个假说，例如“在一定范围内，增加浇水量会促进该植物生长”。</li>
+<li><strong>检查变量</strong>：两组的光照、土壤、品种和初始高度是否相同？若不同，高度差异可能另有原因。</li>
+<li><strong>改进实验</strong>：随机分组，只改变浇水量，设置多个水平（包括过量浇水），并重复实验。</li>
+<li><strong>寻找机制与广泛证据</strong>：研究水分如何影响细胞膨压和光合作用，并在不同物种和条件下检验。</li>
+<p><strong>结论</strong>：该说法不成立。学生得到的是一项支持假说的初步证据，还不是理论。判断某个解释能否称为理论时，可以追问：它是否经过多方独立检验？能否解释多种现象？能否做出可能失败的预测？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

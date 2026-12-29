@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lake Turnover | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lake-turnover">Lake Turnover</h2>
+<p><strong>湖水翻转</strong>（lake turnover）是指湖泊的温度分层瓦解后，表层水与底层水在风力驱动下充分混合的季节性过程。它把表层的溶解氧带到湖底，同时把底部积累的磷、氮等营养盐带回表层。</p>
+<p>关键在于<strong>水在约 $4^\circ\text{C}$ 时密度最大</strong>。夏季，温暖而轻的<strong>表水层</strong>浮在寒冷而重的<strong>深水层</strong>之上，两者之间温度随深度急剧下降的过渡带称为<strong>温跃层</strong>，它像屏障一样阻碍上下层交换。秋季表层降温、变重下沉，温跃层逐渐消失；当全湖温度和密度趋于一致时，风就能搅动整个水柱。冬季冰下形成逆分层（近 $0^\circ\text{C}$ 的水在上，约 $4^\circ\text{C}$ 的水在下）；春季冰融后表层升温至 $4^\circ\text{C}$ 左右，再次翻转。每年翻转两次的湖泊称为<strong>双季对流湖</strong>，常见于温带较深的湖泊。</p>
+<h3 id="例题">例题</h3>
+<p>某湖夏末的数据如下：</p>
+<p>| 水层 | 体积（$\text{m}^3$） | 溶解氧（mg/L） | 总磷（μg/L） | |---|---|---|---| | 表水层 | $6\times10^6$ | 9.0 | 10 | | 深水层 | $4\times10^6$ | 1.0 | 60 |</p>
+<p>为简化计算，忽略温跃层体积、大气复氧和生化反应。求完全翻转后的浓度。</p>
+<p>混合浓度是<strong>按体积加权的平均值</strong>：</p>
+$$C_{\text{混}}=\frac{C_1V_1+C_2V_2}{V_1+V_2}$$
+<p>溶解氧：$(9.0\times6+1.0\times4)/10=5.8\ \text{mg/L}$</p>
+<p>总磷：$(10\times6+60\times4)/10=30\ \text{μg/L}$</p>
+<p>可见翻转使表层溶解氧暂时下降，而总磷升至原来的 3 倍，这可能引发秋季藻类水华。</p>
+<h3 id="解题应用-评估鱼类死亡风险">解题应用：评估鱼类死亡风险</h3>
+<p><strong>问题：</strong> 假设某种鱼要求溶解氧不低于 4.0 mg/L，两层的溶解氧仍为 9.0 和 1.0 mg/L。深水层占总体积的比例 $f$ 超过多少时，翻转会威胁鱼类？</p>
+<p><strong>分析：</strong> 令混合后浓度低于临界值：</p>
+$$9.0(1-f)+1.0f<4.0 \quad\Rightarrow\quad f>0.625$$
+<p><strong>结论：</strong> 当缺氧深水超过全湖体积的 62.5% 时，例如强风暴使湖水快速翻转，就可能造成鱼类大量死亡。实际风险可能更高，因为缺氧底水中常含硫化氢等还原性物质，它们被氧化时会进一步消耗氧气。</p>
+<p><strong>自测：</strong> 如果气候变暖使夏季分层期延长，深水层的溶解氧和磷会怎样变化？（提示：分解作用持续进行，而氧得不到补充；缺氧还会促使沉积物释放磷。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

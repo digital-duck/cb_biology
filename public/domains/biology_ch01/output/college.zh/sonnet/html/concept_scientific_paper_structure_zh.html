@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scientific Paper Structure | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="scientific-paper-structure">Scientific Paper Structure</h2>
+<p><strong>定义</strong></p>
+<p>经同行评审的研究论文通常采用 <strong>IMRaD 结构</strong>：引言（Introduction）、方法（Methods）、结果（Results）和讨论（Discussion）。每部分回答一个不同的问题：</p>
+<p>| 部分 | 回答的问题 | 应包含 | 不应包含 | |---|---|---|---| | 引言 | 为什么做？ | 背景、知识空白、研究问题或假设 | 详细数据 | | 方法 | 怎么做的？ | 材料、步骤、对照、统计分析 | 对结果的评价 | | 结果 | 发现了什么？ | 数据、图表、统计检验 | 机制推测 | | 讨论 | 意味着什么？ | 解释、与前人研究比较、局限性 | 未在结果中报告的新数据 |</p>
+<p>此外还有标题、摘要和参考文献。有些期刊会调整顺序，例如把方法放在文末。</p>
+<p><strong>实例分析</strong></p>
+<p>假设一项研究考察温度对过氧化氢酶活性的影响，各部分可以这样写：</p>
+<li><strong>引言</strong>：酶活性受温度影响，但某种植物的过氧化氢酶最适温度尚不清楚。假设其最适温度接近 $37\,^\circ\mathrm{C}$。</li>
+<li><strong>方法</strong>：在 $10$、$25$、$37$、$50\,^\circ\mathrm{C}$ 下测定产氧速率，每组重复 3 次，保持 pH、底物浓度和酶量不变。</li>
+<li><strong>结果</strong>：平均速率依次为 $1.2$、$2.8$、$4.5$、$0.9\ \mathrm{mL\,O_2/min}$。</li>
+<li><strong>讨论</strong>：在所测温度中，$37\,^\circ\mathrm{C}$ 时活性最高，与假设一致；$50\,^\circ\mathrm{C}$ 时活性下降，可能由酶变性引起。由于温度点较少，尚不能确定精确的最适温度。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：判断下列句子应放在哪一部分。</p>
+<li>“离心机转速为 $5000 \times g$，时间 10 分钟。”</li>
+<li>“处理组的生长量比对照组高 $25\%$（$p<0.05$）。”</li>
+<li>“这一增长可能是因为该激素促进了细胞伸长。”</li>
+<li>“然而，该激素在干旱条件下的作用仍不明确。”</li>
+<p><strong>思路</strong>：先问这句话在做什么：描述操作、报告观察、解释原因，还是指出空白。</p>
+<p><strong>答案</strong>：1 属于方法；2 属于结果；3 属于讨论（“可能是因为”表明这是解释）；4 通常属于引言（指出知识空白）。但如果它出现在文末并指向未来研究，也可以属于讨论，因此还需结合上下文。</p>
+<p><strong>阅读策略</strong>：查文献时不必从头读到尾。可先读摘要判断相关性，再看图表了解主要证据，然后用方法检验证据是否可靠，最后对照讨论，判断作者的结论是否超出了数据的支持范围。</p>
+<pre class="mermaid">flowchart LR
+    A["引言：提出问题"] --> B["方法：设计检验"]
+    B --> C["结果：呈现证据"]
+    C --> D["讨论：解释意义"]</pre>
+<p><em>IMRaD 结构的逻辑链：从研究问题到检验方法，再到证据与解释。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

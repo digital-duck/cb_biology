@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glial Cell Types | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glial-cell-types">Glial Cell Types</h2>
+<h3 id="定义">定义</h3>
+<p><strong>神经胶质细胞</strong>（glial cells）是神经系统中支持、保护和调节神经元的一类细胞。它们通常不产生动作电位，但直接影响神经信号的传递。按所在部位，主要分为六类：</p>
+<p>| 部位 | 细胞类型 | 主要功能 | |---|---|---| | 中枢神经系统（脑和脊髓） | 星形胶质细胞 | 回收谷氨酸等递质，缓冲细胞外 $\mathrm{K^+}$，参与维持血脑屏障 | | | 少突胶质细胞 | 形成髓鞘，一个细胞可包绕多条轴突 | | | 小胶质细胞 | 免疫监视，吞噬病原体和细胞碎片 | | | 室管膜细胞 | 衬于脑室内壁，参与脑脊液的产生与流动 | | 周围神经系统 | 施万细胞 | 形成髓鞘（一个细胞只包绕一条轴突上的一段），协助轴突再生 | | | 卫星细胞 | 包围神经节内的神经元胞体，调节其微环境 |</p>
+<pre class="mermaid">flowchart TD
+    A["神经胶质细胞"] --> B["中枢神经系统"]
+    A --> C["周围神经系统"]
+    B --> D["星形胶质细胞：稳态"]
+    B --> E["少突胶质细胞：髓鞘"]
+    B --> F["小胶质细胞：免疫"]
+    B --> G["室管膜细胞：脑脊液"]
+    C --> H["施万细胞：髓鞘"]
+    C --> I["卫星细胞：支持胞体"]</pre>
+<p><em>按所在部位划分的六类胶质细胞及其核心功能。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某患者脑和脊髓中的髓鞘受损，但周围神经正常。受攻击的最可能是哪种细胞？信号传导会怎样变化？</p>
+<p><strong>分析：</strong></p>
+<li>先定位：病变在脑和脊髓，属于中枢神经系统。</li>
+<li>再看结构：受损的是髓鞘，中枢的成髓鞘细胞是少突胶质细胞。</li>
+<li>推断后果：髓鞘使动作电位在郎飞结之间“跳跃式传导”。脱髓鞘后电流泄漏增加，传导变慢甚至中断。</li>
+<p><strong>结论：</strong> 受损的是少突胶质细胞及其髓鞘，多发性硬化就是典型例子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到胶质细胞问题，可依次追问：<strong>在哪里？丧失了什么功能？神经元会受何影响？</strong></p>
+<p><strong>练习：</strong> 某毒素特异性阻断星形胶质细胞的谷氨酸转运体，预测其后果。</p>
+<p><strong>解答：</strong> 突触间隙中的谷氨酸无法被及时清除，会持续激活突触后受体，使 $\mathrm{Ca^{2+}}$ 大量内流，最终可能导致神经元损伤或死亡，即<strong>兴奋性毒性</strong>。可见，“支持细胞”出现故障，同样能直接危及神经元。</p>
+<p><strong>迁移思考：</strong> 为什么周围神经切断后通常比脊髓损伤更容易恢复？提示：施万细胞能清理碎片并形成引导轴突再生的细胞索；而中枢的髓鞘碎片和胶质瘢痕会抑制再生。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alveolus | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alveolus-肺泡">Alveolus（肺泡）</h2>
+<p><strong>肺泡</strong>是呼吸道末端的薄壁气囊，是空气与血液交换气体的场所。O₂ 从肺泡扩散进入毛细血管血液，CO₂ 则反向扩散，两者都是顺分压差的被动扩散。</p>
+<p>肺泡的结构与功能高度匹配：</p>
+<li><strong>I 型肺泡细胞</strong>极薄，覆盖大部分表面；它与毛细血管内皮及两者间的基底膜构成呼吸膜，厚度通常不足 1 μm。</li>
+<li><strong>II 型肺泡细胞</strong>分泌表面活性物质，降低表面张力，防止肺泡在呼气时塌陷。</li>
+<li><strong>数量多、体积小</strong>，并被密集的毛细血管网包绕，提供了巨大的交换面积。</li>
+<p>气体扩散速率可用菲克定律近似表示：</p>
+$$\dot V \propto \frac{A\,\Delta P}{T}$$
+<p>其中 $A$ 为交换面积，$\Delta P$ 为膜两侧分压差，$T$ 为膜厚度。</p>
+<h3 id="例题-为什么要分成这么多小气囊">例题：为什么要分成这么多小气囊？</h3>
+<p>设肺内有 $N=4.8\times10^8$ 个肺泡，each 均视为直径 $d=200\ \mu\text{m}$ 的球体。</p>
+<p><strong>总表面积：</strong></p>
+$$A=N\pi d^2=4.8\times10^8\times\pi\times(2\times10^{-4}\ \text{m})^2\approx 60\ \text{m}^2$$
+<p><strong>总体积：</strong></p>
+$$V=N\frac{\pi d^3}{6}\approx 2.0\times10^{-3}\ \text{m}^3=2.0\ \text{L}$$
+<p>若把这 2.0 L 气体装进<strong>一个</strong>大球，其表面积仅约 $0.077\ \text{m}^2$。可见在总体积相同时，分成大量小肺泡使面积扩大了近 800 倍。</p>
+<h3 id="应用-疾病如何影响气体交换">应用：疾病如何影响气体交换</h3>
+<p><strong>问题：</strong>某患者因肺水肿，呼吸膜的有效厚度变为原来的 2 倍。正常时肺泡氧分压为 100 mmHg，流入毛细血管的血液氧分压为 40 mmHg。假设面积和血液氧分压不变，肺泡氧分压需提高到多少，才能恢复原来的初始扩散速率？</p>
+<p><strong>分析：</strong>由菲克定律，$T$ 加倍会使扩散速率减半，因此 $\Delta P$ 必须加倍才能补偿。</p>
+<p><strong>求解：</strong></p>
+<li>原分压差：$100-40=60\ \text{mmHg}$</li>
+<li>所需分压差：$2\times60=120\ \text{mmHg}$</li>
+<li>所需肺泡氧分压：$40+120=160\ \text{mmHg}$</li>
+<p><strong>结论：</strong>吸氧可提高肺泡氧分压，从而部分或完全代偿扩散障碍。实际中，血液氧分压沿毛细血管逐渐升高，因此本题只估算了毛细血管入口处的情况。</p>
+<p><strong>举一反三：</strong>肺气肿会破坏肺泡壁，使许多小气囊融合成较大的腔隙。即使肺内气体量没有减少，交换面积 $A$ 也会下降。若 $A$ 减半而其他条件不变，扩散速率同样减半。分析此类问题时，先判断疾病改变了 $A$、$T$ 还是 $\Delta P$，再推断后果。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

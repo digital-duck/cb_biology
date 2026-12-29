@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mechanoreceptor | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mechanoreceptor">Mechanoreceptor</h2>
+<p><strong>机械感受器(mechanoreceptor)</strong> 是一类感觉受体:刺激使其质膜发生物理形变(牵拉、压迫、弯曲),从而改变<strong>机械门控离子通道</strong>的开放概率。通道开放后,阳离子内流(多数情况下以 $\text{Na}^+$ 为主;内耳毛细胞则以 $\text{K}^+$ 为主),产生分级的<strong>感受器电位</strong>。若去极化达到阈值,感觉神经元就发放动作电位;毛细胞等非神经元受体则通过改变递质释放量来传递信号。</p>
+<p>理解它要抓住两条编码规则:</p>
+<li><strong>强度编码</strong>:刺激越强,感受器电位越大,动作电位<strong>频率</strong>越高(幅度不变),被激活的受体也往往越多。</li>
+<li><strong>适应</strong>:快适应受体(如环层小体)主要在刺激<strong>开始和撤除</strong>时反应;慢适应受体(如梅克尔盘)在持续刺激下仍不断放电。</li>
+<pre class="mermaid">flowchart LR
+    A["机械刺激"] --> B["质膜形变"]
+    B --> C["机械门控通道开放"]
+    C --> D["阳离子内流"]
+    D --> E["感受器电位(分级)"]
+    E --> F{"达到阈值?"}
+    F -->|是| G["动作电位发放"]
+    F -->|否| H["不发放动作电位"]</pre>
+<p><em>图:感觉神经元型机械感受器将机械力转换为电信号的过程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>:戴上手表时你能明显感到它,几分钟后几乎察觉不到;但抬手晃动手腕,感觉又回来了。为什么?</p>
+<p><strong>分析</strong>:</p>
+<li>戴表瞬间皮肤被压迫形变,快适应受体的通道开放,引发一阵动作电位。</li>
+<li>压力保持恒定后,受体周围结构(如环层小体的层状被囊)发生滑移,缓冲了传到神经末梢的力,通道关闭,放电减少。</li>
+<li>晃动手腕使压力再次<strong>变化</strong>,末梢重新形变,于是再次放电。</li>
+<p><strong>结论</strong>:快适应受体报告的主要是刺激的<strong>变化</strong>,而非刺激是否存在。中枢神经系统对恒定信号的忽略也有贡献。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>:某实验记录一个皮肤感受器,对其施加持续 2 s 的恒定压力。弱压时,它在整个 2 s 内放电 20 次;强压时放电 60 次。请判断其适应类型,并说明强度如何被编码。</p>
+<p><strong>解法</strong>:</p>
+<li><strong>判断适应类型</strong>:放电贯穿整个刺激期,因此是慢适应受体。</li>
+<li><strong>计算平均频率</strong>:</li>
+$$f_{\text{弱}}=\frac{20}{2\ \text{s}}=10\ \text{Hz},\qquad f_{\text{强}}=\frac{60}{2\ \text{s}}=30\ \text{Hz}$$
+<li><strong>解释编码</strong>:强压使膜形变更大,通道开放概率更高,感受器电位更大,因而放电频率更高。单个动作电位的幅度并不随压力增大。</li>
+<p><strong>迁移思考</strong>:若用药物阻断该受体的机械门控通道,即使压力很强,感受器电位也会减弱或消失。遇到这类题目,应沿“形变 → 通道 → 电位 → 放电”的链条逐步定位被干扰的环节。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

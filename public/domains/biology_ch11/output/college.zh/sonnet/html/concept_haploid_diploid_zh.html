@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haploid Diploid | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="单倍体与二倍体">单倍体与二倍体</h2>
+<p><strong>定义</strong>：一个<strong>染色体组</strong>是一套形态、功能各不相同的染色体，携带该物种的一整套基本遗传信息。<strong>单倍体</strong>（haploid）细胞含一套染色体，记为 $n$；<strong>二倍体</strong>（diploid）细胞含两套，记为 $2n$，分别来自父方和母方。二倍体细胞中的染色体可两两配成<strong>同源染色体</strong>：它们大小、形态通常相似，基因位点相同，但等位基因可能不同（性染色体 X 与 Y 是明显的例外）。</p>
+<p>在人体中，绝大多数体细胞是二倍体，精子和卵细胞是单倍体。<strong>减数分裂</strong>使染色体数由 $2n$ 减为 $n$，<strong>受精作用</strong>又使其恢复为 $2n$，因此染色体数能在世代间保持稳定。</p>
+<p><strong>例题</strong>：人的体细胞中 $2n=46$。求卵细胞的染色体数，以及体细胞完成 DNA 复制后的染色体数和染色单体数。</p>
+<li>卵细胞含一套染色体：$n=46/2=23$。</li>
+<li>DNA 复制后，每条染色体由两条姐妹染色单体组成，但着丝粒尚未分开，所以染色体仍为 $46$ 条，染色单体为 $46\times2=92$ 条。</li>
+<li>该细胞仍是二倍体。判断倍性要看有几套染色体，而不是有多少 DNA 分子。</li>
+<p><strong>解题应用</strong>：某二倍体植物 $2n=24$。请分析下列问题。</p>
+<li><strong>花粉中的精细胞和受精卵各有多少条染色体？</strong></li>
+<p>精细胞为单倍体，含 $12$ 条；受精卵由两个单倍体配子结合而成，含 $12+12=24$ 条。</p>
+<li><strong>减数第一次分裂产生的子细胞是单倍体还是二倍体？</strong></li>
+<p>同源染色体此时已经分离，每个子细胞只有一套染色体（$12$ 条），因此是单倍体，尽管每条染色体仍含两条染色单体。</p>
+<li><strong>不考虑交叉互换和突变，一个个体最多能产生多少种染色体组合不同的配子？</strong></li>
+<p>每对同源染色体独立地分向两极，各有 $2$ 种可能。若 $12$ 对染色体都是杂合的，则组合数为 $2^{12}=4096$。</p>
+<p><strong>解题要诀</strong>：先确定 $n$，再判断细胞处于哪个阶段，最后分别数染色体和染色单体。还要注意，“单倍体”不一定只含一条染色体，也不一定是配子。例如，雄蜂由未受精的卵发育而来，它的体细胞就是单倍体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,14 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="internal-fertilization">Internal Fertilization</h2>
-<p>Internal fertilization occurs when sperm are deposited inside the female's reproductive tract, so that the fusion of sperm and egg happens within her body rather than in open water or air. This strategy evolved independently in many animal lineages — insects, reptiles, birds, and mammals — because it protects the vulnerable zygote from predation, desiccation, and temperature extremes, at the cost of requiring specialized mating behavior and (often) copulatory organs. Species with internal fertilization fall into three developmental categories based on where the embryo matures and how it is nourished:</p>
-<li><strong>Oviparity</strong>: fertilized eggs, containing yolk for nourishment, are laid outside the body to develop (most birds, many reptiles, monotremes like the platypus).</li>
-<li><strong>Ovoviviparity</strong>: fertilized eggs are retained inside the mother's body, still nourished by yolk, and hatch internally or just after being expelled (many sharks, some snakes and lizards).</li>
-<li><strong>Viviparity</strong>: embryos develop inside the mother and receive nourishment directly from her, typically via a placenta, rather than relying solely on yolk (most mammals, including humans).</li>
-<p><strong>Worked example</strong>: Consider a garter snake versus a chicken. Both use internal fertilization, but a chicken is oviparous — the fertilized egg is enclosed in a shell and laid, developing outside the mother using yolk as its sole food source. A garter snake, by contrast, is ovoviviparous: the eggs are fertilized internally and retained within the mother's oviduct, still deriving nutrition from yolk, until they hatch inside her or immediately upon birth. In both cases, internal fertilization occurred at mating, but the strategy diverges afterward in where the embryo completes development.</p>
-<p><strong>Problem-solving application</strong>: Suppose you are given an unfamiliar reptile species and told only that (1) fertilization is internal, and (2) offspring emerge as fully formed juveniles rather than eggs, but a dissected gravid female shows yolk sacs surrounding each embryo with no placental tissue. You can classify this species as ovoviviparous rather than viviparous, because the diagnostic distinction is not "does the mother give birth to live young" but "does the embryo depend on yolk (ovoviviparity) or maternal blood supply via a placenta (viviparity)." This kind of reasoning — tracing the nutrient pathway rather than just the birth outcome — is the key skill for correctly categorizing reproductive strategies across the animal kingdom.</p>
+<p><strong>Internal fertilization</strong> is the union of sperm and egg inside the female's reproductive tract. It protects gametes from drying out, which makes it especially important on land, and it brings sperm close to eggs. Sperm usually arrive by copulation, but not always: many salamanders deposit a sperm packet (spermatophore) that the female picks up.</p>
+<p>Fertilization describes <em>where gametes meet</em>. It does not determine <em>where the embryo develops</em> or <em>what feeds it</em>. Internal fertilization can lead to three patterns:</p>
+<p>| Pattern | Where the embryo develops | Main nutrient source | Example | |---|---|---|---| | <strong>Oviparity</strong> | In a laid egg, outside the mother | Yolk | Chicken | | <strong>Ovoviviparity</strong> | In an egg retained inside the mother; born live | Mainly yolk | Spiny dogfish shark | | <strong>Viviparity</strong> | Inside the mother; born live | Mother, often through a placenta | Human |</p>
+<p>Oviparity also occurs with external fertilization, as in most frogs, so egg laying alone does not tell you where fertilization happened. Many biologists also call ovoviviparity <em>aplacental</em> or <em>yolk-sac viviparity</em>.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A female snake keeps her developing eggs in her body for three months. The embryos live on yolk, with no significant nutrient transfer from the mother, and the young are born live. Classify the fertilization and development.</p>
+<p><strong>Solution:</strong></p>
+<li>Snakes mate by transferring sperm into the female, so fertilization is <strong>internal</strong>.</li>
+<li>The young are born live, so this is not oviparity.</li>
+<li>Yolk, not the mother, supplies the nutrients, so the pattern is <strong>ovoviviparity</strong>.</li>
+<p>The key test is the nutrient source, not live birth by itself.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In a hypothetical comparison, fish A releases 10,000 eggs for external fertilization, and each egg has a 0.0005 probability of becoming an adult. Fish B fertilizes internally and produces 20 live young, each with a 0.25 probability of reaching adulthood. Which produces more surviving offspring, and what is the trade-off?</p>
+<p><strong>Solution:</strong> Multiply the number of offspring by the survival probability.</p>
+$$\text{A: } 10{,}000 \times 0.0005 = 5 \qquad \text{B: } 20 \times 0.25 = 5$$
+<p>Both average five adult offspring. A invests in <em>quantity</em>, spending little on each egg. B invests in <em>quality</em>, with fewer young but more protection for each. Internal fertilization therefore is not automatically "more successful."</p>
+<p><strong>Extend it:</strong> If habitat disturbance halves survival only during the free-floating egg stage, A's output falls to 2.5 adults. B has no free-floating eggs, so this particular threat leaves it at 5. When solving similar problems, identify which life stage is exposed to the threat before predicting which strategy does better.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

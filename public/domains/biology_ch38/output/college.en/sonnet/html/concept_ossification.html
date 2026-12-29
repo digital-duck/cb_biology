@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ossification | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ossification">Ossification</h2>
+<p><strong>Ossification</strong> (osteogenesis) is the process by which <strong>osteoblasts</strong> form bone. They secrete <strong>osteoid</strong>, an unmineralized matrix rich in type I collagen, which then hardens as calcium phosphate, mainly hydroxyapatite, $\text{Ca}_{10}(\text{PO}_4)_6(\text{OH})_2$, is deposited. Osteoblasts trapped in the matrix mature into <strong>osteocytes</strong>.</p>
+<p>Bone forms by two pathways that differ in their starting tissue:</p>
+<li><strong>Intramembranous ossification:</strong> Mesenchymal cells differentiate directly into osteoblasts within a connective tissue membrane. This produces most flat skull bones and much of the clavicle.</li>
+<li><strong>Endochondral ossification:</strong> A hyaline cartilage model forms first and is then replaced by bone. This produces most other bones, including the femur, vertebrae, and pelvis.</li>
+<p>In a long bone, the <strong>primary ossification center</strong> appears in the shaft (diaphysis) during fetal development. <strong>Secondary centers</strong> appear in the ends (epiphyses), mostly after birth. Between them, the cartilaginous <strong>epiphyseal plate</strong> permits lengthwise growth until it ossifies.</p>
+<pre class="mermaid">flowchart TD
+    A[Mesenchymal cells] -->|Intramembranous| B[Osteoblasts in membrane]
+    A -->|Endochondral| C[Hyaline cartilage model]
+    B --> D[Osteoid secreted]
+    C --> E[Cartilage calcifies and chondrocytes die]
+    E --> F[Blood vessels bring in osteoblasts]
+    F --> D
+    D --> G[Mineralization into bone]</pre>
+<p><em>The two pathways start differently, but both rely on osteoblasts laying down osteoid that mineralizes.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Question:</strong> A fetus has a mutation that prevents chondrocytes from proliferating normally. Which would be more affected, the femur or the parietal bone of the skull?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Identify each bone's pathway. The femur is endochondral; the parietal bone is intramembranous.</li>
+<li>Locate the defect. Chondrocytes are cartilage cells.</li>
+<li>Connect them. Only the endochondral pathway depends on a growing cartilage model.</li>
+<p><strong>Answer:</strong> The femur would be much shorter than normal, while the parietal bone would form largely normally. This pattern occurs in <strong>achondroplasia</strong>, where overactive FGFR3 signaling suppresses chondrocyte proliferation, producing short limbs.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>An X-ray of a 10-year-old shows a dark line near each end of the tibia. A classmate calls these fractures. Evaluate this claim.</p>
+<p>Cartilage is less mineralized than bone, so it absorbs fewer X-rays and appears darker. At this age, the lines are most likely epiphyseal plates. You would check whether they are smooth, in the expected location, and similar in the other leg. A fracture is more likely to be associated with pain, swelling, or an irregular break. Note that growth plates can themselves be fractured, so symptoms still matter.</p>
+<p><strong>Try it:</strong> How would this X-ray differ in a healthy 30-year-old? Predict what happened to the plates and what that means for further height gain.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

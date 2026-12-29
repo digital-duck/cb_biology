@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biogeochemical Cycle | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biogeochemical-cycle">Biogeochemical Cycle</h2>
+<p><strong>生物地球化学循环</strong>（biogeochemical cycle）是指碳、氮、磷、硫等矿质元素在生物体与非生物环境（大气、水体、岩石、土壤）之间反复转移和转化的过程。能量在生态系统中单向流动，最终以热的形式散失；物质则可以循环利用。分析任何循环时，都要抓住两个要素：</p>
+<li><strong>库</strong>（reservoir）：元素储存的场所，如大气中的 $\mathrm{N_2}$ 或岩石中的磷酸盐。</li>
+<li><strong>通量</strong>（flux）：单位时间内元素在库之间转移的量，如光合作用固定的碳。</li>
+<p>按主要储库划分，循环可分为<strong>气体型</strong>（如碳、氮，可经大气在全球范围内较快传输）和<strong>沉积型</strong>（如磷，主要储于岩石，靠风化缓慢释放）。</p>
+<pre class="mermaid">flowchart LR
+    A["大气二氧化碳"] -->|光合作用| P["生产者"]
+    P -->|摄食| C["消费者"]
+    P -->|呼吸作用| A
+    C -->|呼吸作用| A
+    P -->|残体| D["分解者与土壤有机质"]
+    C -->|遗体与排泄物| D
+    D -->|分解呼吸| A
+    D -->|长期埋藏| F["化石燃料"]
+    F -->|燃烧| A</pre>
+<p><em>碳循环简图：方框代表碳库，箭头代表通量（未画出海洋与岩石风化）。</em></p>
+<h3 id="例题">例题</h3>
+<p>某简化模型中，大气每年因光合作用失去碳 $120$ Pg（$1\ \mathrm{Pg}=10^{15}\ \mathrm{g}$），因呼吸与分解获得 $119$ Pg，因化石燃料燃烧获得 $10$ Pg，海洋净吸收 $3$ Pg。大气碳库每年变化多少？</p>
+<p><strong>解</strong>：对大气库做收支核算，变化量等于输入减输出：</p>
+$$\Delta = (119+10)-(120+3)=+6\ \mathrm{Pg/年}$$
+<p>大气碳库每年净增 $6$ Pg。注意，燃烧通量虽远小于光合作用通量，却打破了原本大致平衡的收支。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：一片森林被皆伐后，下游溪水的硝酸盐浓度急剧升高。为什么？如何验证？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>找通量变化</strong>：树木被移除，根系对 $\mathrm{NO_3^-}$ 的吸收大幅减少。</li>
+<li><strong>看仍在进行的过程</strong>：分解者继续分解残体释放铵，硝化细菌再将其氧化为硝酸盐。</li>
+<li><strong>追踪去向</strong>：$\mathrm{NO_3^-}$ 带负电，不易被同样以负电为主的土壤颗粒吸附；蒸腾减少又使径流增加，因此硝酸盐容易淋失。</li>
+<li><strong>设计检验</strong>：选两个条件相似的流域，只砍伐其中一个，比较砍伐前后两者溪水的硝酸盐输出量（浓度 × 流量）。</li>
+<p><strong>练习</strong>：若农田长期收割作物而不施肥，土壤中的磷会如何变化？提示：比较收获带走的输出通量与岩石风化的输入通量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

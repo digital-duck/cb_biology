@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autopolyploidy | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="autopolyploidy">Autopolyploidy</h2>
+<p><strong>同源多倍性</strong>（autopolyploidy）是指一个个体拥有两套以上的完整染色体组，且这些染色体组都来自<strong>同一物种</strong>。若用 $x$ 表示一个染色体组的染色体数，则二倍体为 $2x$，同源三倍体为 $3x$，同源四倍体为 $4x$。它不同于<strong>异源多倍性</strong>，后者的染色体组来自不同物种的杂交。</p>
+<p>同源多倍体主要有两种来源：</p>
+<li><strong>减数分裂异常</strong>：染色体没有正常分离，产生未减数的 $2x$ 配子。它与正常配子（$x$）结合得到 $3x$，两个 $2x$ 配子结合则得到 $4x$。</li>
+<li><strong>体细胞染色体加倍</strong>：DNA 复制后细胞没有分裂。农业上常用秋水仙素抑制纺锤体形成，人为诱导加倍。</li>
+<h3 id="例题-无籽西瓜">例题：无籽西瓜</h3>
+<p>普通西瓜为 $2x=22$。用秋水仙素处理二倍体幼苗，得到四倍体；再以四倍体为母本、二倍体为父本杂交。<strong>问：后代有多少条染色体？为什么几乎无籽？</strong></p>
+<p><strong>解：</strong></p>
+<li>一个染色体组为 $x=22/2=11$。</li>
+<li>四倍体产生 $2x=22$ 的配子，二倍体产生 $x=11$ 的配子。</li>
+<li>后代为 $3x=22+11=33$ 条染色体。</li>
+<li>减数分裂时，每种同源染色体有 3 条，无法平均分到两极，绝大多数配子的染色体数目不平衡，因此难以形成正常种子。</li>
+<p>这也说明，四倍体与其二倍体祖先之间存在<strong>生殖隔离</strong>（杂交后代高度不育），所以同源多倍化可能在很短时间内产生新物种。</p>
+<h3 id="解题应用-四倍体的遗传比例">解题应用：四倍体的遗传比例</h3>
+<p><strong>问：</strong> 基因型为 $AAaa$ 的同源四倍体自交，$A$ 对 $a$ 完全显性。隐性表型的比例是多少？（假设染色体随机两两分离，不考虑交换引起的双减数。）</p>
+<p><strong>思路：</strong> 把 4 个等位基因看作 $A_1, A_2, a_1, a_2$，每个配子随机获得其中 2 个，共有 $\binom{4}{2}=6$ 种等可能组合：</p>
+$$AA : Aa : aa = 1 : 4 : 1$$
+<p>只有两个 $aa$ 配子结合，才能得到隐性表型 $aaaa$：</p>
+$$P(aaaa)=\frac{1}{6}\times\frac{1}{6}=\frac{1}{36}$$
+<p>因此显性与隐性的表型比为 $35:1$，远高于二倍体 $Aa$ 自交的 $3:1$。</p>
+<p><strong>要点：</strong> 遇到多倍体遗传题，先确定配子的类型和比例，再组合配子，不要直接套用二倍体的孟德尔比例。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

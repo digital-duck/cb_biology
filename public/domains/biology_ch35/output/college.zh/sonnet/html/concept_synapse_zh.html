@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synapse | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="synapse">Synapse</h2>
+<p><strong>突触</strong>（synapse）是神经元向另一个细胞传递信号的特化连接处，接收方可以是神经元、肌细胞或腺细胞。发送信号的一侧称为突触前细胞，接收的一侧称为突触后细胞。突触主要分两类：</p>
+<li><strong>化学突触</strong>：两细胞间有约 20–40 nm 的突触间隙。动作电位到达轴突末梢后，电压门控钙通道开放，$\mathrm{Ca^{2+}}$ 内流，促使突触小泡释放神经递质。递质扩散过间隙并与突触后膜受体结合，引起兴奋性或抑制性电位。信号一般单向传递，约有 0.5–1 ms 的突触延搁。</li>
+<li><strong>电突触</strong>：两细胞由缝隙连接直接相通，离子可从一个细胞流入另一个细胞。传递几乎没有延迟，常可双向进行，利于细胞群同步放电。</li>
+<p>化学突触虽然较慢，却便于调节：信号可被放大、抑制或整合。一个神经元是否产生动作电位，取决于众多输入叠加后，轴突起始段的膜电位能否达到阈值。</p>
+<h3 id="例题-估算通路中的突触数目">例题：估算通路中的突触数目</h3>
+<p><strong>题目</strong>：在一个简化实验中，信号沿某通路传导的总路程为 0.60 m，传导速度为 100 m/s，从刺激到末端神经元出现反应共用 7.5 ms。设每个化学突触延搁 0.5 ms，忽略其他耗时，通路中有几个化学突触？</p>
+<p><strong>解</strong>：轴突传导时间为</p>
+$$t=\frac{0.60\ \text{m}}{100\ \text{m/s}}=6.0\ \text{ms}$$
+<p>突触总延搁为 $7.5-6.0=1.5$ ms，因此突触数为 $1.5/0.5=3$ 个。</p>
+<h3 id="解题应用-定位毒素的作用位点">解题应用：定位毒素的作用位点</h3>
+<p><strong>情境</strong>：某毒素处理神经–肌肉接头后，刺激神经时动作电位仍能到达末梢，$\mathrm{Ca^{2+}}$ 内流正常，但肌细胞没有反应。如何判断故障在突触前还是突触后？</p>
+<p><strong>思路</strong>：绕过突触前末梢，直接向突触后膜施加该接头的递质乙酰胆碱。</p>
+<li>若肌细胞<strong>出现反应</strong>，说明受体及其下游基本正常，问题在递质的合成、装载或释放。肉毒毒素就是通过阻止小泡释放乙酰胆碱起作用的。</li>
+<li>若肌细胞<strong>仍无反应</strong>，说明问题在突触后，例如受体被阻断。箭毒即属此类。</li>
+<p><strong>举一反三</strong>：如果毒素抑制的是乙酰胆碱酯酶，结果会怎样？该酶负责分解间隙中的乙酰胆碱。它被抑制后，递质停留时间延长，受体被持续激活，可导致肌肉痉挛；严重时受体脱敏、肌膜持续去极化，反而造成麻痹。分析突触问题时，可依次检查“合成—释放—结合—清除”四个环节。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

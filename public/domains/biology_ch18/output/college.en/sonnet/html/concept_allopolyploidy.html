@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allopolyploidy | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="allopolyploidy">Allopolyploidy</h2>
+<p><strong>Allopolyploidy</strong> is a form of polyploidy in which an organism carries complete chromosome sets from two or more different species. It usually begins with hybridization. The hybrid receives one set from each parent, but these sets are often too different to pair properly during meiosis, so the hybrid is largely sterile.</p>
+<p><strong>Whole-genome doubling</strong> can restore fertility. If the hybrid's chromosomes are duplicated (for example, through a failed mitotic division), every chromosome gains an identical partner. Pairing can then proceed, producing balanced gametes. Doubling can also occur when both parents contribute unreduced ($2n$) gametes. Because the new allopolyploid is often reproductively isolated from both parents, it can become a new species very rapidly. Allopolyploidy is especially important in plant evolution.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Canola (<em>Brassica napus</em>) arose from a cross between <em>B. rapa</em> ($2n = 20$) and <em>B. oleracea</em> ($2n = 18$). How many chromosomes does it have?</p>
+<li><strong>Find the parental gametes.</strong> <em>B. rapa</em> contributes $n = 10$, and <em>B. oleracea</em> contributes $n = 9$.</li>
+<li><strong>Form the hybrid.</strong> It has $10 + 9 = 19$ chromosomes. Without homologous partners, meiosis is irregular.</li>
+<li><strong>Double the genome.</strong> $2 \times 19 = 38$ chromosomes.</li>
+<p><em>B. napus</em> therefore has $2n = 38$ and can form 19 homologous pairs (bivalents) in meiosis. It is called an <strong>allotetraploid</strong> because it contains two sets from each of two parent species.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A plant breeder crosses <em>B. napus</em> back to <em>B. rapa</em> to transfer a useful trait. Predict the offspring's chromosome number and explain why its fertility might be reduced. Assume that only fully homologous chromosomes pair.</p>
+<p><strong>Solution:</strong> <em>B. napus</em> gametes carry $n = 19$ (10 from the <em>rapa</em> genome and 9 from the <em>oleracea</em> genome). <em>B. rapa</em> gametes carry $n = 10$. The offspring therefore has $19 + 10 = 29$ chromosomes.</p>
+<p>During meiosis, the two <em>rapa</em> sets can form 10 bivalents, but the 9 <em>oleracea</em> chromosomes remain unpaired (univalents). These univalents segregate irregularly, so many gametes receive an incomplete or unbalanced set. Reduced fertility is expected, although some gametes may still be viable, allowing the breeder to continue backcrossing.</p>
+<p><strong>Strategy:</strong> For any allopolyploid problem, label each genome separately, count what each gamete contributes, and then ask which chromosomes have a partner. The total number alone cannot tell you whether meiosis will succeed.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

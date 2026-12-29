@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolism | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="metabolism">Metabolism</h2>
+<p><strong>代谢</strong>（metabolism）是细胞内全部化学反应的总和，分为两类：</p>
+<li><strong>分解代谢</strong>（catabolism）：把大分子拆成小分子，总体上释放能量，例如细胞呼吸。</li>
+<li><strong>合成代谢</strong>（anabolism）：用小分子构建大分子，总体上消耗能量，例如蛋白质合成。</li>
+<p>两者主要通过 ATP 联系起来：分解代谢释放的能量有一部分用于合成 ATP，ATP 水解又为合成代谢供能。代谢反应通常连成<strong>代谢途径</strong>，每一步由特定的酶催化，细胞通过调节酶的活性控制反应速率。</p>
+<h3 id="例题-细胞呼吸的能量效率">例题：细胞呼吸的能量效率</h3>
+<p>葡萄糖的有氧分解为：</p>
+$$\mathrm{C_6H_{12}O_6 + 6O_2 \rightarrow 6CO_2 + 6H_2O}\qquad \Delta G^{\circ\prime}\approx -2870\ \text{kJ/mol}$$
+<p>若每分子葡萄糖约产生 30 个 ATP，且合成 1 mol ATP 至少需要 30.5 kJ，求能量储存效率。</p>
+<p><strong>解：</strong></p>
+$$\text{效率}=\frac{30\times 30.5}{2870}\times 100\%\approx 32\%$$
+<p>这是分解代谢过程。约 32% 的能量储存在 ATP 中，其余主要以热的形式散失。（此值按标准条件估算，细胞内的实际效率会有所不同。）</p>
+<h3 id="解题应用-判断反应能否进行">解题应用：判断反应能否进行</h3>
+<p><strong>问题：</strong> 细胞要用谷氨酸和氨合成谷氨酰胺（$\Delta G^{\circ\prime}=+14.2$ kJ/mol）。该反应属于哪类代谢？在标准条件下，与 ATP 水解（$\Delta G^{\circ\prime}=-30.5$ kJ/mol）偶联后能否自发进行？</p>
+<p><strong>思路：</strong></p>
+<li><strong>判断类型：</strong> 由较小的分子构建较大的分子，属于合成代谢。</li>
+<li><strong>单独分析：</strong> $\Delta G^{\circ\prime}>0$，反应不能自发正向进行。</li>
+<li><strong>能量偶联：</strong> 将两个反应的自由能变相加：</li>
+$$\Delta G^{\circ\prime}_{\text{总}}=(+14.2)+(-30.5)=-16.3\ \text{kJ/mol}$$
+<li><strong>结论：</strong> 总值为负，偶联反应可以自发进行。</li>
+<p>需要注意，偶联并非两个反应碰巧同时发生，而是依靠共同的中间产物。在这里，谷氨酰胺合成酶先把 ATP 的磷酸基团转给谷氨酸，形成活泼的中间物，氨再取代该磷酸基团。</p>
+<p><strong>练习：</strong> 某反应的 $\Delta G^{\circ\prime}=+35$ kJ/mol，仅偶联 1 分子 ATP 水解够吗？（提示：总值为 $+4.5$ kJ/mol，因此在标准条件下不够，细胞需要投入更多能量，或通过改变反应物与产物的浓度来推动反应。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

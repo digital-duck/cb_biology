@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Gen Sequencing | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="next-gen-sequencing">Next Gen Sequencing</h2>
+<p><strong>下一代测序（Next-Generation Sequencing, NGS）</strong>，也称高通量测序，是一类自动化、大规模并行的 DNA 测序技术：先把 DNA 打断成大量短片段，再同时读取数百万至数十亿条片段。主流的 Illumina 平台采用“边合成边测序”：每一轮只加入一个带荧光标记且可逆终止的核苷酸，拍照识别碱基后，去除荧光和终止基团，再进入下一轮。</p>
+<pre class="mermaid">flowchart LR
+    A[提取基因组DNA] --> B[打断成短片段]
+    B --> C[连接接头建库]
+    C --> D[芯片上扩增成簇]
+    D --> E[边合成边测序]
+    E --> F[读段比对或拼接]
+    F --> G[分析变异]</pre>
+<p><em>图：Illumina 测序从样本到变异分析的基本流程。</em></p>
+<p><strong>测序深度</strong>指基因组每个位置平均被读取的次数：</p>
+$$C=\frac{N\times L}{G}$$
+<p>其中 $N$ 为读段数，$L$ 为读段长度，$G$ 为基因组大小。</p>
+<h3 id="例题">例题</h3>
+<p>对人类基因组（$G \approx 3.1\times10^9$ bp）做 30 倍深度测序，读长 150 bp，需要多少条读段？</p>
+$$N=\frac{C\times G}{L}=\frac{30\times 3.1\times10^9}{150}=6.2\times10^8$$
+<p>即约 6.2 亿条读段。若采用双端测序（每个片段两端各读 150 bp），则需约 3.1 亿个片段。实际实验还要多测一些，因为部分读段质量低、重复或无法比对。</p>
+<h3 id="解决问题-这个变异是真的吗">解决问题：这个变异是真的吗？</h3>
+<p><strong>情境：</strong>某患者样本中，一个位点被覆盖 40 次，其中 19 次读为 A，21 次读为 G，而参考序列为 A。另一位点覆盖 40 次，只有 2 次与参考不同。如何判断？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>看比例。</strong>二倍体细胞的杂合位点，两种等位基因应各占约 50%。$21/40 \approx 53\%$，符合杂合变异。</li>
+<li><strong>看异常值。</strong>$2/40 = 5\%$，远低于 50%，对遗传性变异而言更可能是测序错误。</li>
+<li><strong>考虑背景。</strong>如果样本来自肿瘤，低比例变异可能只存在于部分癌细胞中，不能直接排除。此时应提高深度，并用独立方法验证。</li>
+<li><strong>检查偏差。</strong>若支持变异的读段全部来自同一条链，或集中在读段末端，应怀疑是假阳性。</li>
+<p><strong>练习：</strong>细菌基因组为 $5\times10^6$ bp，一次运行得到 $2\times10^6$ 条 150 bp 读段，平均深度是多少？（答案：$60\times$。）若要在同一次运行中混合测多个这样的样本，每个至少 $30\times$，最多可放几个？（答案：2 个，假设读段平均分配。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

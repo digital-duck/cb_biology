@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="homozygous-heterozygous">Homozygous Heterozygous</h2>
-<p>Every gene occupies a specific location, or locus, on a chromosome, and most organisms carry two copies of each chromosome — one inherited from each parent. This means every gene exists in two copies, called alleles. When both alleles at a locus are identical, the organism is <strong>homozygous</strong> at that locus (from the Greek <em>homo</em>, "same"). When the two alleles differ, the organism is <strong>heterozygous</strong> (<em>hetero</em>, "different"). This distinction determines what traits are expressed and how they are passed to offspring.</p>
-<p><strong>Worked example.</strong> Consider the gene for pea plant seed color, with two alleles: $Y$ (yellow, dominant) and $y$ (green, recessive). A plant's genotype — its actual allele combination — can be $YY$, $Yy$, or $yy$. A plant with $YY$ or $yy$ is homozygous, since both alleles match. A plant with $Yy$ is heterozygous. Because $Y$ is dominant, both $YY$ and $Yy$ plants display yellow seeds (the phenotype), while only $yy$ plants show green seeds. Notice that genotype and phenotype aren't the same thing: a $YY$ plant and a $Yy$ plant look identical, but they will pass on different alleles to their offspring.</p>
-<p><strong>Problem-solving application.</strong> Suppose you cross two heterozygous ($Yy \times Yy$) pea plants. Using a Punnett square, each parent contributes either $Y$ or $y$ with equal probability, giving four equally likely offspring genotypes: $YY$, $Yy$, $Yy$, $yy$. That's a 1:2:1 genotype ratio (25% homozygous dominant, 50% heterozygous, 25% homozygous recessive), but a 3:1 phenotype ratio (75% yellow, 25% green), since both $YY$ and $Yy$ appear yellow.</p>
-<p>This matters beyond textbook crosses. Suppose you want to know whether a yellow-seeded plant is $YY$ or $Yy$ — they look the same but behave differently in breeding. The standard technique is a <strong>test cross</strong>: breed the unknown plant with a known homozygous recessive ($yy$). If the unknown is $YY$, all offspring will be yellow ($Yy$). If it's $Yy$, roughly half the offspring will be green ($yy$). Observing the offspring ratio reveals the hidden genotype — a practical example of using inheritance patterns to infer unobservable genetic structure, a technique still used in agriculture and genetic counseling today.</p>
+<p>A <strong>locus</strong> is the position of a gene on a chromosome, and <strong>alleles</strong> are the alternative versions of that gene. A diploid organism inherits one copy of each autosome from each parent, so it carries two alleles at every autosomal locus. It is <strong>homozygous</strong> if the two alleles are identical ($AA$ or $aa$) and <strong>heterozygous</strong> if they differ ($Aa$).</p>
+<p>These terms describe <strong>genotype</strong>, the alleles present, not <strong>phenotype</strong>, the observable trait. When $A$ is completely dominant over $a$, both $AA$ and $Aa$ show the dominant phenotype, while only $aa$ shows the recessive one. The distinction matters for inheritance: a homozygote makes gametes that all carry the same allele, but a heterozygote puts $A$ into half of its gametes and $a$ into the other half, on average.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>In pea plants, purple flower color ($P$) is dominant over white ($p$). Two heterozygous plants are crossed, $Pp \times Pp$. What fraction of the offspring should be heterozygous?</p>
+<p>Each parent produces $P$ and $p$ gametes with probability $\tfrac{1}{2}$ each:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The expected genotype ratio is $1\,PP : 2\,Pp : 1\,pp$, so $\tfrac{1}{2}$ of the offspring are heterozygous and $\tfrac{1}{2}$ are homozygous. The phenotype ratio is $3$ purple to $1$ white.</p>
+<p>Notice a common trap: among only the <em>purple</em> offspring, the probability of being heterozygous is $\tfrac{2}{3}$, not $\tfrac{1}{2}$, because $pp$ is no longer a possibility.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A breeder has a purple-flowered plant and needs to know whether it is $PP$ or $Pp$. Appearance cannot settle this, so the breeder performs a <strong>test cross</strong> with a white ($pp$) plant. The white parent contributes only $p$, so each offspring's phenotype reveals the allele it received from the unknown parent.</p>
+<li><strong>Any white offspring</strong> ($pp$) shows that the unknown parent carries $p$, so it is $Pp$.</li>
+<li><strong>All purple offspring</strong> suggests that the parent is $PP$.</li>
+<p>The second conclusion is probabilistic. A $Pp$ parent produces a purple offspring with probability $\tfrac{1}{2}$, so the chance that it produces $n$ purple offspring in a row is $\left(\tfrac{1}{2}\right)^n$. For $n = 5$, this is $\tfrac{1}{32}$, or about $3\%$. Five purple offspring are therefore strong evidence for $PP$, but not absolute proof.</p>
+<p><strong>Try it:</strong> How many all-purple offspring are needed before a $Pp$ parent would produce that result less than $1\%$ of the time? Since $\left(\tfrac{1}{2}\right)^6 \approx 1.6\%$ and $\left(\tfrac{1}{2}\right)^7 \approx 0.8\%$, the answer is seven.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

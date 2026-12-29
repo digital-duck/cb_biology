@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Captive Breeding | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="captive-breeding">Captive Breeding</h2>
+<p><strong>圈养繁殖</strong>（captive breeding）是一种迁地保护措施：在动物园等人工环境中繁育濒危物种，以扩大种群、保存遗传多样性，并争取将后代放归野外。它的成效通常有限，原因包括：圈养种群很小，容易发生近交和遗传漂变；动物会逐渐适应圈养环境，丢失觅食、避敌等野外技能；费用高、场地少；如果栖息地丧失、偷猎等原始威胁没有消除，放归个体仍难以存活。</p>
+<p>衡量遗传风险的常用指标是有效种群大小 $N_e$。当繁殖的雌雄个体数不相等时：</p>
+$$N_e=\frac{4N_mN_f}{N_m+N_f}$$
+<p>杂合度（遗传多样性的一种度量）经过 $t$ 代后大约保留：</p>
+$$\frac{H_t}{H_0}=\left(1-\frac{1}{2N_e}\right)^t$$
+<h3 id="例题">例题</h3>
+<p>某动物园项目有 40 只成年个体，但实际参与繁殖的只有 4 只雄性和 16 只雌性。求 $N_e$，以及 10 代后保留的杂合度。</p>
+<p><strong>解：</strong></p>
+$$N_e=\frac{4\times4\times16}{4+16}=12.8$$
+$$\frac{H_{10}}{H_0}=\left(1-\frac{1}{25.6}\right)^{10}\approx0.67$$
+<p>虽然有 40 只成年个体，遗传上却只相当于约 13 只的理想种群，10 代后约损失三分之一的杂合度。</p>
+<h3 id="解决问题-如何改进方案">解决问题：如何改进方案？</h3>
+<p>假设你是项目负责人，场地无法扩大，但可以让 20 只个体参与繁殖，且雌雄各 10 只。此时：</p>
+$$N_e=\frac{4\times10\times10}{20}=20,\qquad \frac{H_{10}}{H_0}=(0.975)^{10}\approx0.78$$
+<p>繁殖个体总数不变，仅平衡性别比，保留的杂合度就从约 67% 提高到约 78%。实践中还可以：</p>
+<li>依据<strong>谱系簿</strong>安排配对，避免近亲交配；</li>
+<li>在不同动物园之间交换个体或精子，增加基因交流；</li>
+<li>尽量缩短圈养代数，并在放归前进行野化训练；</li>
+<li>放归前先治理栖息地并控制偷猎。</li>
+<p><strong>自测：</strong> 若某项目放归了大量健康个体，五年后种群仍然消失，应首先调查什么？应先检查导致原种群衰退的威胁是否仍然存在，再评估放归个体的生存技能。可见，圈养繁殖只能为物种争取时间，不能代替就地保护。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

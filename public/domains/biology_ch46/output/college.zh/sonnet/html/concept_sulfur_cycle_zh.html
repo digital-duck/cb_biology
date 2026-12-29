@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sulfur Cycle | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sulfur-cycle">Sulfur Cycle</h2>
+<p><strong>硫循环</strong>（sulfur cycle）是硫元素在岩石、土壤、海洋、大气和生物体之间不断迁移、转化的生物地球化学循环。硫是半胱氨酸、甲硫氨酸等氨基酸的组成元素。地球上的硫主要储存在岩石、沉积物和海水硫酸盐中。</p>
+<p>主要过程包括：</p>
+<li><strong>风化</strong>：含硫矿物（如黄铁矿 $\mathrm{FeS_2}$）氧化生成 $\mathrm{SO_4^{2-}}$，随河流入海。</li>
+<li><strong>同化与分解</strong>：植物和微生物吸收硫酸盐合成有机硫；生物死亡后，分解者将有机硫释放出来，缺氧时常生成 $\mathrm{H_2S}$。</li>
+<li><strong>微生物转化</strong>：硫酸盐还原菌在缺氧环境中把 $\mathrm{SO_4^{2-}}$ 还原为 $\mathrm{H_2S}$，硫氧化菌则进行相反方向的转化。</li>
+<li><strong>进入大气</strong>：火山喷发释放 $\mathrm{SO_2}$ 和 $\mathrm{H_2S}$；海洋浮游生物间接产生二甲基硫；化石燃料燃烧排放 $\mathrm{SO_2}$。</li>
+<li><strong>返回地表</strong>：大气中的含硫气体多被氧化为硫酸盐，通过干、湿沉降回到陆地和海洋。</li>
+<h3 id="例题">例题</h3>
+<p>某电厂燃烧 1000 t 含硫 2.0%（质量分数）的煤。若硫全部转化为 $\mathrm{SO_2}$，排放量是多少？</p>
+$$\mathrm{S + O_2 \rightarrow SO_2}$$
+<p>煤中含硫 $1000 \times 0.020 = 20$ t。硫和 $\mathrm{SO_2}$ 的摩尔质量分别约为 32 和 64 g/mol，且物质的量之比为 $1:1$，因此：</p>
+$$m(\mathrm{SO_2}) = 20 \times \frac{64}{32} = 40\ \text{t}$$
+<h3 id="解决问题-如何减少酸沉降">解决问题：如何减少酸沉降？</h3>
+<p>$\mathrm{SO_2}$ 在大气中可转化为硫酸，总反应可写作：</p>
+$$\mathrm{2SO_2 + O_2 + 2H_2O \rightarrow 2H_2SO_4}$$
+<p>电厂可用石灰石烟气脱硫：</p>
+$$\mathrm{2CaCO_3 + 2SO_2 + O_2 + 4H_2O \rightarrow 2CaSO_4\cdot 2H_2O + 2CO_2}$$
+<p><strong>问题</strong>：若上述电厂要脱除 90% 的 $\mathrm{SO_2}$，理论上需要多少纯 $\mathrm{CaCO_3}$？</p>
+<p><strong>分析</strong>：需脱除 $40 \times 0.90 = 36$ t。$\mathrm{CaCO_3}$ 与 $\mathrm{SO_2}$ 的物质的量之比为 $1:1$，摩尔质量分别约为 100 和 64 g/mol，所以：</p>
+$$m(\mathrm{CaCO_3}) = 36 \times \frac{100}{64} \approx 56\ \text{t}$$
+<p>仍有 4 t $\mathrm{SO_2}$ 排入大气。实际石灰石不纯且反应不完全，用量通常更大。脱硫产物石膏可用作建筑材料，但该反应也释放 $\mathrm{CO_2}$。因此，评估治理方案时应追踪所有产物的去向；改用低硫燃料或减少燃煤，则能从源头减排。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

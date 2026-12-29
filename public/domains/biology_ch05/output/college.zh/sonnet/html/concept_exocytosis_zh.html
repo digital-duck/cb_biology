@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exocytosis | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="exocytosis">Exocytosis</h2>
+<p><strong>胞吐作用</strong>（exocytosis）是指细胞内的膜包被囊泡与质膜融合，将内容物释放到细胞外液的过程。大分子和大量极性物质难以直接穿过磷脂双分子层，常靠这种方式运出细胞。它需要消耗能量，还会把囊泡膜并入质膜：囊泡膜上的蛋白质和脂质成为细胞表面的一部分，原本朝向囊泡腔的一面转而朝向细胞外。</p>
+<p>胞吐分为两类：<strong>组成型胞吐</strong>持续进行，如分泌细胞外基质蛋白；<strong>调节型胞吐</strong>要等特定信号出现才发生，如释放激素和神经递质。</p>
+<h3 id="实例-胰岛β细胞分泌胰岛素">实例：胰岛β细胞分泌胰岛素</h3>
+<li>胰岛素原在粗面内质网合成并折叠，经高尔基体分选装入囊泡，随后加工为胰岛素。</li>
+<li>囊泡沿细胞骨架运到质膜附近并停靠。</li>
+<li>血糖升高使细胞内 ATP/ADP 比值上升，ATP 敏感性钾通道关闭，质膜去极化。</li>
+<li>电压门控钙通道打开，$\text{Ca}^{2+}$ 内流。</li>
+<li>$\text{Ca}^{2+}$ 与感受蛋白（突触结合蛋白）结合，促使囊泡上与质膜上的 SNARE 蛋白进一步缠紧，两膜融合，胰岛素释放。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 某β细胞可近似为直径 $12\ \mu\text{m}$ 的球体。若短时间内有 1000 个直径 $0.3\ \mu\text{m}$ 的囊泡与质膜融合，且没有膜被回收，质膜面积增加多少？</p>
+<p><strong>解：</strong> 球的表面积为 $A=\pi d^2$。</p>
+$$A_{\text{囊泡总}}=1000\times\pi(0.3)^2\approx 283\ \mu\text{m}^2$$
+$$A_{\text{细胞}}=\pi(12)^2\approx 452\ \mu\text{m}^2$$
+$$\frac{283}{452}\approx 63\%$$
+<p>实际细胞不会无限膨大，因为<strong>胞吞作用</strong>会不断回收膜，维持表面积大致稳定。</p>
+<p><strong>问题 2：</strong> 去除细胞外液中的 $\text{Ca}^{2+}$ 后再加入葡萄糖，胰岛素分泌会怎样？</p>
+<p><strong>分析：</strong> 沿因果链逐步判断。葡萄糖仍能进入细胞并产生 ATP，质膜仍可去极化，但没有足够的 $\text{Ca}^{2+}$ 内流，因此囊泡难以融合，分泌显著减少。胰岛素的合成并未被直接阻断，所以应区分“不能制造”和“不能释放”。</p>
+<p><strong>迁移练习：</strong> 肉毒杆菌毒素能切割神经末梢的 SNARE 蛋白。请预测它对乙酰胆碱释放和肌肉收缩的影响。（提示：囊泡内有递质，并不代表递质能够出胞。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

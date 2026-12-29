@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emerging And Zoonotic Disease | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="emerging-and-zoonotic-disease">Emerging And Zoonotic Disease</h2>
+<p>An <strong>emerging infectious disease</strong> is one that has newly appeared in a population, or is rapidly increasing in incidence or geographic range. A <strong>zoonosis</strong> is an infection naturally transmitted from vertebrate animals to humans. The two overlap heavily: most emerging infectious diseases originate in animals.</p>
+<p>The jump from an animal to a human is called <strong>spillover</strong>. It requires an infected animal, contact that transfers the pathogen, and a human host whose cells the pathogen can infect. Spillover does not guarantee an epidemic. Rabies, for example, rarely passes between people, whereas HIV, which arose from a primate virus, spreads person to person.</p>
+<h3 id="worked-example-nipah-virus">Worked example: Nipah virus</h3>
+<p>In Malaysia in 1998–1999, pig farmers developed severe encephalitis. Investigators traced the chain of transmission:</p>
+<li><strong>Reservoir:</strong> Fruit bats carried Nipah virus, typically without obvious illness.</li>
+<li><strong>Intermediate host:</strong> Pigs ate fruit contaminated with bat saliva or urine under trees near their pens. The virus then spread rapidly among the crowded animals.</li>
+<li><strong>Human cases:</strong> People became infected mainly through close contact with sick pigs.</li>
+<p>Each link suggests an intervention: keep fruit trees away from pens, monitor and cull infected herds, and protect workers who handle pigs.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Suppose a new virus causes successive generations of 8, 20, 50, and 125 human cases, each infected by the generation before. What would it take to stop its spread?</p>
+<p><strong>Step 1: Estimate transmission.</strong> The reproduction number, $R$, is the average number of people infected by each case. Here $20/8 = 50/20 = 125/50 = 2.5$. Since $R > 1$, the outbreak is growing.</p>
+<p><strong>Step 2: Set the target.</strong> To shrink the outbreak, $R$ must fall below 1. If a fraction $p$ of transmission is blocked, the new value is $R(1-p)$. Setting $2.5(1-p) < 1$ gives $p > 0.60$, so more than 60% of transmission must be prevented.</p>
+<p><strong>Step 3: Evaluate a plan.</strong> Isolating patients blocks 40% of transmission, giving $R = 2.5(0.60) = 1.5$. Cases still increase. An additional measure, such as quarantining contacts, must block more than one third of the <em>remaining</em> transmission, because $1.5(1 - 1/3) = 1$.</p>
+<p><strong>Step 4: Check the source.</strong> If animals are still causing new spillovers, human-to-human control alone will not eliminate the disease. You would also need to identify the animal source and interrupt contact with it. This combined focus on human, animal, and environmental health is called the <strong>One Health</strong> approach.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

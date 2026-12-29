@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Small Intestine | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="small-intestine">Small Intestine</h2>
+<p><strong>小肠</strong>（small intestine）是连接胃与大肠的长管状器官，依次分为<strong>十二指肠、空肠和回肠</strong>。蛋白质、脂肪和碳水化合物在这里完成消化，大部分营养物质和水也在这里被吸收。</p>
+<p>消化液主要有三个来源：</p>
+<li><strong>胰腺</strong>：分泌胰淀粉酶、胰蛋白酶、胰脂肪酶等，以及中和胃酸的碳酸氢盐。</li>
+<li><strong>肝脏</strong>：产生胆汁（储存于胆囊）。胆盐将脂肪乳化成小滴，但它本身不是酶。</li>
+<li><strong>小肠上皮</strong>：刷状缘上的麦芽糖酶、蔗糖酶、乳糖酶和肽酶完成最后的分解。</li>
+<p>吸收效率来自巨大的表面积：<strong>环形皱襞、绒毛和微绒毛</strong>层层放大内表面。葡萄糖、氨基酸等进入绒毛内的毛细血管，经肝门静脉到达肝脏；长链脂肪酸和单酰甘油则在上皮细胞内重新合成甘油三酯，包装成乳糜微粒，进入<strong>乳糜管</strong>（淋巴管）。</p>
+<h3 id="例题-表面积放大了多少">例题：表面积放大了多少？</h3>
+<p>把小肠看作长 $3\ \text{m}$、直径 $2.5\ \text{cm}$ 的光滑圆筒。设皱襞、绒毛、微绒毛分别将面积放大 3、10、20 倍（教科书常用近似值），求总吸收面积。</p>
+<p><strong>解：</strong> 光滑圆筒的内表面积为</p>
+$$A_0=\pi dL=\pi(0.025)(3)\approx 0.24\ \text{m}^2$$
+<p>各级结构的放大倍数应<strong>相乘</strong>，而不是相加：</p>
+$$A=0.24\times 3\times 10\times 20\approx 1.4\times 10^2\ \text{m}^2$$
+<p>这只是模型估算。较新的形态测量研究认为实际值约为 $30\ \text{m}^2$，但结论不变：多级折叠极大地提高了吸收能力。</p>
+<h3 id="解题应用-从症状推断机制">解题应用：从症状推断机制</h3>
+<p>分析这类题目可按三步进行：<strong>哪种物质没被处理？问题出在消化还是吸收？后果是什么？</strong></p>
+<p><strong>情境 1：</strong> 某人喝牛奶后腹胀、腹泻。 乳糖酶不足，乳糖无法分解（消化问题）。未吸收的乳糖使肠腔渗透压升高、水分滞留，进入大肠后又被细菌发酵产气。</p>
+<p><strong>情境 2：</strong> 某患者切除了大段回肠末端。 回肠末端负责回收胆盐和吸收维生素 $\text{B}_{12}$。因此可能出现脂肪泻（胆盐不足），长期还可能因缺乏 $\text{B}_{12}$ 而贫血。</p>
+<p><strong>自测：</strong> 乳糜泻会损伤绒毛。为什么患者可能同时缺乏多种营养素？（提示：考虑吸收面积和刷状缘酶。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

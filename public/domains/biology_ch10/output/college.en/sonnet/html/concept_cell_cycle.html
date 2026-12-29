@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cell-cycle">Cell Cycle</h2>
-<p>The cell cycle is the ordered sequence of events by which a cell duplicates its contents and divides into two genetically identical daughter cells. It has two major parts. Interphase, which occupies about 90% of the cycle, is subdivided into $G_1$ (growth and preparation), $S$ (DNA synthesis, when the genome is replicated), and $G_2$ (final growth and checkpoint verification before division). The mitotic phase follows: mitosis separates the replicated chromosomes into two nuclei, and cytokinesis physically splits the cytoplasm, producing two complete cells. Progression through the cycle is not automatic — checkpoints at the $G_1/S$, $G_2/M$, and metaphase-to-anaphase transitions monitor DNA integrity and chromosome attachment, halting the cycle if errors are detected. This regulation matters immensely: mutations that disable checkpoint proteins (such as p53) allow damaged cells to keep dividing, which is a hallmark of cancer.</p>
-<p><strong>Worked example.</strong> Suppose a population of cultured cells has a total cycle length of 24 hours, with $G_1 = 11$ h, $S = 8$ h, $G_2 = 4$ h, and M = 1 h. If a researcher adds a drug that blocks entry into mitosis (arresting cells at the $G_2/M$ checkpoint), after several days almost all cells will accumulate in $G_2$, since cells keep entering $G_2$ from $S$ but cannot exit. Measuring the DNA content of arrested cells by flow cytometry would show a population with double the DNA content of an unreplicated cell, because $S$ phase has already been completed but division has not occurred.</p>
-<p><strong>Problem-solving application.</strong> This kind of reasoning is exactly how biologists interpret flow cytometry data and estimate the effects of anticancer drugs. Given the phase durations above, you can calculate what fraction of an unsynchronized, actively dividing population should be in each phase at any moment: fraction in $G_1 = 11/24 \approx 46\%$, in $S = 8/24 \approx 33\%$, in $G_2 = 4/24 \approx 17\%$, and in M $= 1/24 \approx 4\%$. If an experimental drug shifts these proportions — for instance, raising the $S$-phase fraction to 60% — you can infer the drug is slowing or blocking DNA replication specifically, rather than acting at a different checkpoint. This link between measured phase distribution and the underlying molecular target is a standard diagnostic tool in cancer pharmacology.</p>
+<p><strong>Definition.</strong> The <strong>cell cycle</strong> is the ordered sequence of events by which a cell grows, copies its DNA, and divides into two genetically identical daughter cells. It has two main parts:</p>
+<li><strong>Interphase</strong> (usually most of the cycle): $G_1$ (growth and normal function), $S$ (DNA replication), and $G_2$ (further growth and preparation for division).</li>
+<li><strong>Mitotic (M) phase</strong>: <strong>mitosis</strong>, which separates the copied chromosomes, followed by <strong>cytokinesis</strong>, which divides the cytoplasm. Mitosis proceeds through prophase, prometaphase, metaphase, anaphase, and telophase.</li>
+<p>The order matters. DNA must be copied before the copies can be separated, and every chromosome must be properly attached to the spindle (the fibers that pull chromosomes apart) before anaphase begins.</p>
+<pre class="mermaid">flowchart LR
+    G1["G1: growth"] --> S["S: DNA replication"]
+    S --> G2["G2: preparation"]
+    G2 --> M["Mitosis"]
+    M --> C["Cytokinesis"]
+    C --> G1</pre>
+<p><em>The cell cycle: interphase (G1, S, G2), then mitosis and cytokinesis.</em></p>
+<p><strong>Worked example.</strong> A human body cell in $G_1$ has 46 chromosomes. How many chromosomes and chromatids does it have at later stages?</p>
+<li><strong>After $S$:</strong> There are still 46 chromosomes, because two identical copies (sister chromatids) joined together count as one chromosome. There are now $46 \times 2 = 92$ chromatids.</li>
+<li><strong>Anaphase:</strong> Sister chromatids separate, and each now counts as a chromosome, giving 92 chromosomes in the cell.</li>
+<li><strong>After cytokinesis:</strong> Each daughter cell has 46 chromosomes.</li>
+<p>DNA content follows a different pattern: it doubles during $S$ and stays doubled until cytokinesis divides it equally between the daughter cells.</p>
+<p><strong>Problem-solving application.</strong> In a culture where cells are dividing out of step with one another, the fraction of cells seen in a phase approximates the fraction of time spent in it. (This assumes all cells are cycling, and it ignores the slight excess of younger cells in a growing population.)</p>
+<p>Suppose the cycle lasts 24 hours, and you count 500 cells: 280 in $G_1$, 130 in $S$, 70 in $G_2$, and 20 in M. To estimate the time spent in each phase, divide its cell count by 500 and multiply by 24 hours. For $G_1$, this is $(280/500) \times 24 \approx 13.4$ h. The same method gives $S \approx 6.2$ h, $G_2 \approx 3.4$ h, and M $\approx 1.0$ h.</p>
+<p>Now suppose a drug blocks spindle fiber formation. Which fraction should rise? Without a functional spindle, chromosomes cannot attach properly, so cells cannot begin anaphase. They accumulate in M phase. This is why spindle-targeting drugs are used against rapidly dividing cancer cells, and why they also harm healthy dividing tissues such as bone marrow.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

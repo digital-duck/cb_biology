@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="antigen-presenting-cell">Antigen Presenting Cell</h2>
-<p>An antigen-presenting cell (APC) is an immune cell that captures foreign or abnormal material, breaks it down internally, and displays fragments of it—called antigens—on its surface using specialized display molecules known as MHC (major histocompatibility complex) proteins. This display step is the critical bridge between the innate immune system, which reacts quickly and nonspecifically to threats, and the adaptive immune system, which mounts a slower but highly targeted response built around T cells and B cells. Dendritic cells, macrophages, and B cells are the three major types of professional APCs, with dendritic cells being the most efficient at activating naive T cells.</p>
-<p><strong>Worked example.</strong> Consider a dendritic cell patrolling skin tissue that encounters an influenza virus. It engulfs the virus through phagocytosis, enclosing it in an internal compartment. Enzymes in this compartment chop the viral proteins into short peptide fragments, roughly 8–20 amino acids long. The cell then loads these fragments onto MHC class II molecules and transports the complex to its surface. The dendritic cell migrates to a nearby lymph node, where it presents the viral peptide–MHC complex to a helper T cell. If that T cell's receptor matches the presented antigen, the T cell activates, proliferates, and coordinates the broader immune response—recruiting killer T cells and helping B cells produce antibodies. Without this presentation step, the adaptive system would have no way to "see" what it needs to target.</p>
-<p><strong>Problem-solving application.</strong> APC biology underlies practical decisions in medicine and public health. When designing a vaccine, researchers must ask whether a chosen antigen will actually be processed and presented effectively by APCs—this is why adjuvants (substances that recruit and activate dendritic cells) are added to many vaccines to boost presentation and, consequently, immune memory. In autoimmune disease, understanding APC function helps explain why certain MHC gene variants correlate with conditions like type 1 diabetes: some MHC molecules present self-antigens more readily, increasing the risk of misdirected T-cell attacks. In cancer immunotherapy, checkpoint inhibitors and dendritic cell vaccines work by enhancing the APC–T cell handoff, helping the immune system recognize tumor antigens it had previously ignored. Evaluating any of these interventions requires tracing the same sequence: antigen capture, processing, MHC loading, and T-cell engagement.</p>
+<p><strong>Definition.</strong> An antigen-presenting cell (APC) is an immune cell that captures antigen, processes it into peptides, and displays those peptides on major histocompatibility complex (MHC) molecules for T cells to inspect. The "professional" APCs are dendritic cells, macrophages, and B cells. They express MHC class II and can supply the costimulatory signals (such as CD80/CD86) needed for T cell activation. Almost all nucleated cells present peptides on MHC class I, but they are not usually called professional APCs.</p>
+<p>The pathway depends mainly on where the antigen comes from:</p>
+<li><strong>MHC I:</strong> Proteins in the cytosol (for example, viral proteins made inside the cell) are cut by the proteasome, moved into the endoplasmic reticulum by the TAP transporter, and shown to <strong>CD8⁺</strong> T cells.</li>
+<li><strong>MHC II:</strong> Proteins taken in from outside are digested in endosomes and lysosomes, loaded onto MHC II, and shown to <strong>CD4⁺</strong> T cells.</li>
+<p>Dendritic cells can also place external antigen on MHC I, a process called <strong>cross-presentation</strong>.</p>
+<pre class="mermaid">flowchart LR
+    A[External antigen] --> B[Endosomal digestion]
+    B --> C[Peptide on MHC II]
+    C --> D[CD4+ T cell]
+    E[Cytosolic antigen] --> F[Proteasome]
+    F --> G[TAP into ER]
+    G --> H[Peptide on MHC I]
+    H --> I[CD8+ T cell]</pre>
+<p><em>The two main routes of antigen processing and presentation.</em></p>
+<p><strong>Worked example.</strong> A bacterium that lives outside cells enters a skin wound. Which cells respond?</p>
+<li>A dendritic cell engulfs the bacterium by phagocytosis.</li>
+<li>The phagosome fuses with lysosomes, which digest bacterial proteins into peptides.</li>
+<li>The peptides bind MHC II, and the complex moves to the cell surface.</li>
+<li>The dendritic cell migrates to a lymph node and increases its costimulatory molecules.</li>
+<li>A CD4⁺ T cell with a matching receptor binds, receives both signals, and proliferates.</li>
+<li>These helper T cells then help B cells make antibodies and strengthen macrophage killing.</li>
+<p><strong>Problem-solving application.</strong> A patient has a loss-of-function mutation in TAP. Predict the effect.</p>
+<p><em>Reasoning:</em> TAP supplies the ER with most peptides for MHC I. Without it, MHC I molecules are poorly loaded and unstable, so few reach the surface. Developing CD8⁺ T cells depend on MHC I for selection in the thymus, so their numbers typically fall. The MHC II pathway does not use TAP, so CD4⁺ responses should remain largely intact.</p>
+<p><em>Try it:</em> A vaccine contains only a killed virus. Which T cell type will it activate most directly, and what would improve the other response?</p>
+<p><em>Answer:</em> The killed virus cannot make new proteins inside cells, so it mainly enters the MHC II route and activates CD4⁺ T cells. Some cross-presentation may occur. A live attenuated, viral vector, or mRNA vaccine causes host cells to make antigen in the cytosol, which strengthens CD8⁺ activation.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

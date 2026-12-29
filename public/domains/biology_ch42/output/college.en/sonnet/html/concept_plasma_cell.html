@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="plasma-cell">Plasma Cell</h2>
-<p><strong>Definition.</strong> A plasma cell is a terminally differentiated B lymphocyte whose job is to manufacture and secrete antibodies (immunoglobulins) at high volume. It arises when a naive or memory B cell encounters an antigen that fits its surface receptor, then receives a second signal from a helper T cell — specifically, a TH2 cell delivering cytokines such as interleukin-4, IL-5, and IL-6. This two-signal requirement (antigen binding plus T-cell help) prevents B cells from activating against harmless or self molecules; without co-stimulation, an antigen-bound B cell typically becomes anergic (functionally silenced) rather than activated. Once fully differentiated, a plasma cell largely abandons the machinery a B cell used for antigen recognition and instead fills its cytoplasm with rough endoplasmic reticulum, becoming an antibody factory capable of secreting thousands of antibody molecules per second, though it lives only days to a few weeks.</p>
-<p><strong>Worked example.</strong> Consider a person exposed to a flu virus for the first time. A B cell whose receptor happens to match a viral surface protein binds the antigen and internalizes it, then displays a fragment on its MHC II molecule. A TH2 cell that recognizes this same fragment binds the B cell and releases IL-4 and IL-5. This combined signal drives the B cell to proliferate and differentiate: most daughter cells become plasma cells producing virus-specific antibodies, while a smaller subset becomes long-lived memory B cells. The antibodies then circulate and neutralize the virus or mark it for destruction by other immune cells.</p>
-<p><strong>Problem-solving application.</strong> This mechanism explains a puzzle in vaccine design: why do purified polysaccharide antigens (like some bacterial capsule vaccines) often produce weaker, shorter-lived immunity than protein-based ones? Polysaccharides cannot be presented on MHC II, so they cannot recruit TH2 help — B cells respond to them in a "T-independent" fashion, producing plasma cells but few memory cells and no affinity maturation. The engineering fix is a conjugate vaccine: chemically attaching the polysaccharide to a carrier protein. Now a B cell that binds the polysaccharide can internalize and present the attached protein fragment, recruiting TH2 help and triggering robust plasma cell output plus durable memory — the strategy behind vaccines like Hib and pneumococcal conjugate vaccines.</p>
+<p>A <strong>plasma cell</strong> is a terminally differentiated B lymphocyte specialized to secrete large quantities of antibody. It typically arises when a B cell's receptor binds its antigen and the B cell then receives help from a T helper cell, classically a $T_H2$ cell, through direct contact (CD40 ligand binding CD40) and cytokines such as IL-4, IL-5, and IL-6. The activated B cell proliferates, and many of its descendants become plasma cells, while others become memory B cells.</p>
+<p>Structure reflects function. A plasma cell has abundant rough endoplasmic reticulum and a large Golgi apparatus for making and exporting protein. It loses most of its surface antibody, so it responds little to further antigen. All antibodies from one plasma cell have the same antigen specificity. Some plasma cells die within days, but others survive for years in the bone marrow.</p>
+<pre class="mermaid">flowchart LR
+    A[Antigen] --> B[B cell binds antigen]
+    T[TH2 helper cell] -->|CD40L and cytokines| B
+    B --> C[Clonal expansion]
+    C --> P[Plasma cells]
+    C --> M[Memory B cells]
+    P --> Ab[Secreted antibody]</pre>
+<p><em>Antigen recognition plus T cell help drives a B cell to produce plasma cells and memory B cells.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>One activated B cell divides 8 times. Suppose half of its descendants become plasma cells, each secreting $2{,}000$ antibody molecules per second. How many molecules does this clone release in one day?</p>
+<li>Total descendants: $2^8 = 256$</li>
+<li>Plasma cells: $256 / 2 = 128$</li>
+<li>Seconds per day: $86{,}400$</li>
+<li>Output: $128 \times 2{,}000 \times 86{,}400 \approx 2.2 \times 10^{10}$ molecules</li>
+<p>This idealized estimate ignores cell death and the time needed to differentiate, but it shows how one rare B cell can generate a massive response.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A patient's B cells bind a protein antigen normally, but the patient's T helper cells lack functional CD40 ligand. Predict the effect on plasma cells and antibodies.</p>
+<p><strong>Approach:</strong> Identify which signal is missing. Antigen binding (signal 1) is intact, but T cell help (signal 2) through CD40 is lost. For protein antigens, B cells then fail to form germinal centers, class switch poorly, and produce few long-lived plasma cells or memory cells.</p>
+<p><strong>Prediction:</strong> IgG, IgA, and IgE levels will be very low, while IgM may be normal or elevated. This pattern is called <em>hyper-IgM syndrome</em>. Responses to some antigens with repeating structures, such as bacterial polysaccharides, can still produce IgM because they can activate B cells with little T cell help.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

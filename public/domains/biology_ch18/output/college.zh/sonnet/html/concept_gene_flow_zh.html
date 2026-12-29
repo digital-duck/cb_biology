@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Flow | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gene-flow">Gene Flow</h2>
+<p><strong>基因流（gene flow）</strong>是指等位基因通过个体迁移和交配繁殖，或通过花粉、种子、配子的扩散，从一个种群转移到另一个种群。关键在于基因必须进入下一代：迁入者若没有留下后代，就没有产生基因流。基因流往往使种群间的等位基因频率趋于一致，也能为接收种群带来新的变异。</p>
+<p>常用的定量工具是单向迁移模型。设 $m$ 为接收种群的繁殖个体（基因库）中来自迁入者的比例，$p$ 为接收种群的等位基因频率，$p_M$ 为来源种群的频率，则下一代的频率为：</p>
+$$p' = (1-m)p + m\,p_M$$
+<p>该模型假设 $m$ 和 $p_M$ 保持恒定，并忽略选择、突变和遗传漂变。</p>
+<h3 id="例题">例题</h3>
+<p>某岛屿种群中等位基因 $A$ 的频率为 $0.20$，大陆种群为 $0.80$。每代岛上基因库有 $10\%$ 来自大陆。两代后岛上的频率是多少？</p>
+<p><strong>第一代：</strong> $p_1 = 0.90(0.20) + 0.10(0.80) = 0.26$</p>
+<p><strong>第二代：</strong> $p_2 = 0.90(0.26) + 0.10(0.80) = 0.314$</p>
+<p>频率向大陆的 $0.80$ 靠近，但第二代的增幅（$0.054$）小于第一代（$0.060$），因为两个种群的差距正在缩小。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：反推迁移率。</strong> 某种群的频率在一代内从 $0.30$ 升至 $0.36$，来源种群为 $0.90$。由模型可得 $p' - p = m(p_M - p)$，所以：</p>
+$$m = \frac{0.36-0.30}{0.90-0.30} = 0.10$$
+<p><strong>问题二：预测时间。</strong> 在例题条件下，两个种群的差距何时缩小到一半以下？每一代差距都乘以 $(1-m)$，因此需要 $0.90^n < 0.5$。解得 $n > 6.58$，即需要 $7$ 代。</p>
+<p><strong>问题三：保护决策。</strong> 一个小而孤立的种群出现近交衰退，应该怎么办？引入外来个体可以增加遗传多样性，称为“遗传拯救”。例如，1995年人们将8只得克萨斯州的雌性美洲狮引入佛罗里达州，此后当地美洲狮的健康状况和数量都有所改善。但决策时也要权衡风险：如果来源种群适应的环境差异很大，基因流可能稀释本地的有利等位基因，降低适应度（远交衰退）。</p>
+<p>解题时请先确认三点：基因从哪里流向哪里、$m$ 代表什么比例、模型假设是否成立。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

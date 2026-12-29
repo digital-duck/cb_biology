@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sphere Of Hydration | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sphere-of-hydration">Sphere Of Hydration</h2>
+<p><strong>水合层</strong>（sphere of hydration，又称水化层）是包围溶解的离子或极性粒子、并将它们彼此隔开的一层水分子。水是极性分子：氧端带部分负电荷（$\delta^-$），氢端带部分正电荷（$\delta^+$）。因此，阳离子周围的水分子以氧端朝内，阴离子周围的水分子以氢端朝内；葡萄糖等极性分子则主要通过氢键与水结合。离子电荷越高、半径越小，对水分子的吸引通常越强。水合层是动态的，其中的水分子会不断与外部的水交换。</p>
+<h3 id="例题-nacl-的溶解">例题：NaCl 的溶解</h3>
+<p><strong>问题：</strong> 描述食盐溶于水时水合层如何形成。</p>
+<p><strong>分析：</strong></p>
+<li>晶体表面的 $\mathrm{Na^+}$ 和 $\mathrm{Cl^-}$ 与水分子接触。</li>
+<li>水分子的氧端朝向 $\mathrm{Na^+}$，氢端朝向 $\mathrm{Cl^-}$，形成离子–偶极作用。</li>
+<li>许多这样的作用共同补偿了拆散离子晶格所需的大部分能量，离子逐渐脱离晶体。</li>
+<li>离子被水包围后，彼此间的吸引被削弱，不易重新结合。</li>
+$$\mathrm{NaCl(s)} \xrightarrow{\mathrm{H_2O}} \mathrm{Na^+(aq)} + \mathrm{Cl^-(aq)}$$
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> $\mathrm{Li^+}$、$\mathrm{Na^+}$、$\mathrm{K^+}$ 中，哪种离子在水中迁移最慢？</p>
+<p><strong>思路：</strong> 三者电荷相同，裸离子半径为 $\mathrm{Li^+<Na^+<K^+}$。$\mathrm{Li^+}$ 最小，电荷密度最高，能更牢固地吸引水分子，拖带的水合层最大。所以 $\mathrm{Li^+}$ 迁移最慢。注意：判断迁移快慢时，要看<strong>水合后</strong>的有效大小，而不只是裸离子大小。</p>
+<p><strong>问题二：</strong> 将 $1.0\ \mathrm{mol}$ $\mathrm{MgCl_2}$ 溶于 $1.0\ \mathrm{kg}$ 水中。假设每个离子的第一水合层都含 6 个水分子，且各水合层互不重叠，约有多大比例的水处于水合层中？</p>
+<p><strong>解：</strong> 每单位 $\mathrm{MgCl_2}$ 产生 1 个 $\mathrm{Mg^{2+}}$ 和 2 个 $\mathrm{Cl^-}$，因此结合的水为</p>
+$$1.0 \times (1+2) \times 6 = 18\ \mathrm{mol}$$
+<p>水的总量为 $1000\ \mathrm{g} \div 18.0\ \mathrm{g/mol} \approx 55.6\ \mathrm{mol}$，所以比例为</p>
+$$\frac{18}{55.6} \approx 32\%$$
+<p>这说明在较浓的溶液中，相当一部分水并非“自由”水。继续增大浓度，水合层会相互重叠或不完整，离子更容易结合并析出。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

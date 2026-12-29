@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intrinsic Rate Of Increase | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intrinsic-rate-of-increase">Intrinsic Rate Of Increase</h2>
+<p><strong>Definition.</strong> The <strong>per capita growth rate</strong>, $r$, is the net change in population size per individual per unit time. Ignoring immigration and emigration, $r = b - d$, where $b$ and $d$ are per capita birth and death rates. The population's growth rate is then</p>
+$$\frac{dN}{dt} = rN$$
+<p>The <strong>intrinsic rate of increase</strong>, $r_{max}$ (also called <strong>biotic potential</strong>), is the value of $r$ under ideal conditions: abundant food and space, and no significant predation, disease, or competition. It reflects a species' life history. Early first reproduction, frequent breeding, many offspring, and high survival to reproductive age all raise $r_{max}$. Bacteria have a very high $r_{max}$, while elephants have a low one.</p>
+<p>The realized $r$ usually falls below $r_{max}$. It is zero when births balance deaths and negative when a population declines. When $r$ stays constant and positive, growth is exponential:</p>
+$$N_t = N_0e^{rt}, \qquad t_{double} = \frac{\ln 2}{r}$$
+<p><strong>Worked example.</strong> A lab culture of 500 bacteria grows under ideal conditions with $r_{max} = 1.4\ \text{h}^{-1}$. How many cells are there after 3 hours?</p>
+$$N_3 = 500e^{(1.4)(3)} = 500e^{4.2} \approx 33{,}300$$
+<p>The doubling time is $\ln 2 / 1.4 \approx 0.50$ h, or about 30 minutes. Three hours is therefore about six doublings, and $500 \times 2^6 = 32{,}000$ confirms the size of the answer.</p>
+<p><strong>Problem-solving application.</strong> A wildlife team counts 200 deer on an island. Over one year there are 90 births and 30 deaths, with no migration. The species' $r_{max}$ is $0.50\ \text{yr}^{-1}$. Is the herd reaching its biotic potential, and when would it double?</p>
+<li><strong>Find per capita rates.</strong> $b = 90/200 = 0.45$ and $d = 30/200 = 0.15$.</li>
+<li><strong>Find $r$.</strong> Treating these annual values as rates, $r = 0.45 - 0.15 = 0.30\ \text{yr}^{-1}$.</li>
+<li><strong>Compare.</strong> The ratio $0.30/0.50 = 0.60$ shows the herd is growing at 60% of its maximum, so something may be limiting births or raising deaths.</li>
+<li><strong>Project.</strong> $t_{double} = \ln 2 / 0.30 \approx 2.3$ years, compared with about 1.4 years at $r_{max}$.</li>
+<p>The projection assumes $r$ stays constant. As the island grows crowded, $r$ will likely fall, a pattern described by the logistic growth model. Note also that the annual proportional increase here is $60/200 = 30\%$. Using that yearly factor, $N_t = 200(1.30)^t$, corresponds to a continuous rate of $\ln 1.30 \approx 0.26\ \text{yr}^{-1}$. Always check whether a problem gives a discrete annual percentage or a continuous rate.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="metamerism">Metamerism</h2>
-<p>Metamerism is the repetition of body structures along the length of an animal, dividing the body into a linear series of segments, or metameres, that share a similar internal and external organization. Each segment typically repeats components of the nervous, circulatory, muscular, and excretory systems. This body plan appears prominently in annelids (segmented worms), arthropods (insects, crustaceans), and, in a modified internal form, in vertebrates, where it is visible in the repeating vertebrae, ribs, and spinal nerves.</p>
-<p>The functional payoff of metamerism is twofold: efficient growth and efficient movement. Because each segment is built from a repeated genetic and developmental "module," an animal can add body length simply by producing more copies of the same segment, rather than evolving an entirely new body architecture for each size increase. Movement benefits because segments can contract and relax independently, or in coordinated waves, generating locomotion patterns impossible in an unsegmented, single-cavity body.</p>
-<p>Consider the earthworm as a worked example. Its body consists of over 100 segments, each containing its own set of circular and longitudinal muscles, a pair of nerve ganglia, and excretory organs called nephridia. Each segment is also separated internally by septa, walls that partition the fluid-filled coelom. This partitioning matters mechanically: when circular muscles contract in one segment, the septa keep the fluid pressure localized there instead of dissipating it through the whole body. The worm can then propagate a wave of alternating contraction and elongation from head to tail, pushing the body forward — a movement called peristalsis. Without segmentation and septa, the hydrostatic pressure would spread uniformly, and no directional wave of motion would be possible.</p>
-<p>For problem-solving, think of metamerism as an engineering trade-off you can reason about quantitatively. Suppose an earthworm has $n$ segments, and each segment can independently generate a maximum contraction force $F$. If segments act in a coordinated wave rather than simultaneously, the effective forward thrust depends on how many segments are contracting out of phase with extension at any instant, not simply $nF$. A practical exercise: given a segmented worm and an unsegmented worm of equal total muscle mass, predict which one can navigate a narrow, irregular tunnel more effectively, and justify your answer using the independence of segment control as the deciding factor. This kind of reasoning — connecting modular anatomy to functional capability — is the core skill metamerism is meant to teach.</p>
+<p><strong>Metamerism</strong> (metameric segmentation) is the division of an animal's body along its front-to-back axis into a series of repeated units called <strong>segments</strong> or <strong>metameres</strong>. Both external features (such as appendages or bristles) and internal ones (muscles, nerve ganglia, excretory organs) tend to repeat. It is clearest in annelids (earthworms, leeches), arthropods, and chordates, where it shows in the vertebrae and embryonic somites.</p>
+<p>Segmentation aids growth because an animal can lengthen by adding units built from a reused developmental program, often from a posterior growth zone. It aids movement because separate compartments and muscle blocks can act independently. When all segments are similar, the pattern is called <strong>homonomous</strong> (much of an earthworm). When groups of segments are specialized and often fused into functional regions, it is <strong>heteronomous</strong>, and the process producing those regions is <strong>tagmatization</strong> (an insect's head, thorax, and abdomen).</p>
+<h3 id="worked-example-how-an-earthworm-crawls">Worked example: How an earthworm crawls</h3>
+<p>Each earthworm segment has a fluid-filled coelom, largely sealed off by partitions called septa, plus circular and longitudinal muscles. Fluid is nearly incompressible, so a segment's volume stays about constant.</p>
+<li><strong>Circular muscles contract:</strong> the segment becomes thinner and therefore longer, pushing forward.</li>
+<li><strong>Longitudinal muscles contract:</strong> the segment becomes shorter and therefore wider, and its bristles (setae) anchor it against the soil.</li>
+<li><strong>Waves of contraction</strong> pass backward along the body, so anchored segments hold while others extend.</li>
+<pre class="mermaid">flowchart LR
+    A["Circular muscles contract"] --> B["Segment lengthens and thins"]
+    B --> C["Longitudinal muscles contract"]
+    C --> D["Segment shortens and widens"]
+    D --> E["Setae anchor segment"]
+    E --> A</pre>
+<p><em>The repeating contraction cycle in one earthworm segment; neighboring segments are at different stages of it.</em></p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Suppose a mutation removes the septa in the middle third of an earthworm, leaving the muscles and nerves intact. Predict the effect on burrowing.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Identify the function lost.</strong> Septa keep fluid pressure local.</li>
+<li><strong>Trace the consequence.</strong> In the middle region, contraction in one place now pushes fluid into neighboring areas, causing bulging there instead of a controlled change in shape.</li>
+<li><strong>Predict.</strong> The front and rear can still crawl fairly normally, but the middle generates weaker, poorly coordinated force. Burrowing slows, especially in compact soil.</li>
+<p><strong>Try it:</strong> A lobster and an earthworm are both segmented. Which is better suited to specialized tasks such as crushing food and swimming, and why? <em>(Hint: compare tagmatization and appendage diversity with homonomous segmentation.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

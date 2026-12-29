@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monosaccharide | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="monosaccharide">Monosaccharide</h2>
+<p><strong>单糖</strong>（monosaccharide）是不能再水解为更小糖单位的简单糖，是构成二糖、多糖等碳水化合物的单体。许多常见单糖符合通式 $\mathrm{C}_n\mathrm{H}_{2n}\mathrm{O}_n$（$n$ 通常为 3–7）。单糖分子含有一个羰基和多个羟基：羰基位于链端的是<strong>醛糖</strong>，位于链内的是<strong>酮糖</strong>。按碳原子数又可分为丙糖、戊糖、己糖等。</p>
+<p>葡萄糖、半乳糖和果糖的分子式都是 $\mathrm{C}_6\mathrm{H}_{12}\mathrm{O}_6$，互为同分异构体：</p>
+<li><strong>葡萄糖</strong>：己醛糖，细胞呼吸的主要燃料。</li>
+<li><strong>半乳糖</strong>：己醛糖，与葡萄糖仅在第4位碳（C4）的羟基空间取向上不同。</li>
+<li><strong>果糖</strong>：己酮糖，羰基位于 C2。</li>
+<p>在水溶液中，戊糖和己糖主要以环状结构存在。例如，葡萄糖 C5 上的羟基进攻 C1 的醛基，形成六元环。成环后 C1 上的羟基有两种取向，分别称为 α 型和 β 型。这一差别决定了淀粉（α 连接）能被人体消化，而纤维素（β 连接）不能。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某单糖含5个碳原子，羰基位于链端。请写出它的分子式并分类。</p>
+<p><strong>解答</strong>：</p>
+<li>代入通式，$n=5$，得 $\mathrm{C}_5\mathrm{H}_{10}\mathrm{O}_5$。</li>
+<li>5个碳原子，属于戊糖。</li>
+<li>羰基在链端，属于醛糖。</li>
+<p>因此它是一种<strong>戊醛糖</strong>，核糖就是典型例子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：3个葡萄糖分子脱水缩合成一条直链三糖，其分子式是什么？完全水解需要几分子水？</p>
+<p><strong>思路</strong>：单糖之间通过<strong>糖苷键</strong>连接，每形成一个键脱去一分子水。$n$ 个单糖连成直链，形成 $n-1$ 个糖苷键。</p>
+<p><strong>解答</strong>：3个葡萄糖形成2个糖苷键，脱去2分子水：</p>
+$$3\,\mathrm{C}_6\mathrm{H}_{12}\mathrm{O}_6 \rightarrow \mathrm{C}_{18}\mathrm{H}_{32}\mathrm{O}_{16} + 2\,\mathrm{H}_2\mathrm{O}$$
+<p>水解是该反应的逆过程，因此需要 <strong>2分子水</strong>。</p>
+<p><strong>检验</strong>：反应两侧均为18个 C、36个 H、18个 O，原子守恒。</p>
+<p><strong>自测</strong>：由10个葡萄糖组成的直链寡糖，分子式是什么？（提示：从10个单体中扣除9分子水，答案为 $\mathrm{C}_{60}\mathrm{H}_{102}\mathrm{O}_{51}$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microrna Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microrna-regulation">Microrna Regulation</h2>
+<p><strong>微小RNA（miRNA）调控</strong>是一种转录后基因沉默机制。miRNA 是长约 22 个核苷酸的非编码 RNA。其初级转录本在细胞核内经 Drosha 切割成发夹状前体，运到细胞质后再由 Dicer 切成短双链。其中一条"引导链"装载到 Argonaute 蛋白上，构成 RNA 诱导沉默复合体（RISC）的核心。</p>
+<p>引导链通过碱基配对把 RISC 带到靶 mRNA 上。动物中的结合位点多位于 3′ 非翻译区（3′ UTR），通常只需部分互补，关键是 miRNA 5′ 端第 2–8 位的<strong>种子序列</strong>。结合后主要抑制翻译，并促使 mRNA 脱去多聚腺苷酸尾而降解。若两者几乎完全互补（常见于植物），Argonaute 可直接切割 mRNA。由于种子序列很短，一种 miRNA 可调控许多基因，一个 mRNA 也可受多种 miRNA 调控。</p>
+<h3 id="例题-寻找靶位点">例题：寻找靶位点</h3>
+<p>已知 let-7a 的序列为 5′-UGAGGUAGUAGGUUGUAUAGUU-3′。下列哪段 3′ UTR 含有它的种子匹配位点？</p>
+<li>甲：5′-AACUACCUCAAG-3′</li>
+<li>乙：5′-AAGAGGUAGAAG-3′</li>
+<p><strong>解法：</strong></p>
+<li>取第 2–8 位，得种子序列 5′-GAGGUAG-3′。</li>
+<li>RNA 配对是反向平行的，因此靶位点应为种子的<strong>反向互补序列</strong>：5′-CUACCUC-3′。</li>
+<li><strong>甲</strong>含有该序列。乙只是与种子序列相同，二者无法按此方式配对。</li>
+<h3 id="问题解决应用-分析实验数据">问题解决应用：分析实验数据</h3>
+<p>研究者把某基因的 3′ UTR 接到荧光素酶报告基因后面，再向细胞中加入一种 miRNA 模拟物。以下数值均相对于无关序列对照（设为 1.00）：</p>
+<p>| 报告基因 | mRNA 量 | 荧光素酶活性 | |---|---|---| | 野生型 3′ UTR | 0.80 | 0.40 | | 种子位点突变 | 0.99 | 0.97 |</p>
+<p><strong>问：该 miRNA 是否直接作用于此 3′ UTR？通过什么方式？</strong></p>
+<li><strong>判断直接性：</strong> 野生型的活性下降了 60%，而突变位点后抑制基本消失，说明抑制依赖该结合位点，支持直接靶向。</li>
+<li><strong>区分机制：</strong> mRNA 只减少 20%。每个 mRNA 的相对蛋白产出约为 $0.40/0.80 = 0.50$，说明除 mRNA 减少外，翻译效率也下降了。</li>
+<li><strong>注意局限：</strong> 这只是单一时间点的结果。翻译抑制与降解的相对贡献可能随时间变化，需做时间进程实验。</li>
+<p><strong>迁移练习：</strong> 如果改为加入该 miRNA 的反义抑制剂（anti-miR），且细胞本身表达这种 miRNA，野生型报告基因的活性应如何变化？（答案：升高，因为原有的抑制被解除；突变型应基本不变。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

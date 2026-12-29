@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="antigen">Antigen</h2>
-<p>An <strong>antigen</strong> is any molecule — typically a protein, polysaccharide, or fragment of one — that the immune system recognizes as foreign ("non-self") and that can trigger an immune response. Antigens are usually found on the surface of pathogens (viruses, bacteria, fungi), transplanted tissue, cancer cells, or even harmless substances like pollen. The immune system detects antigens through specific receptor proteins on B cells and T cells, and through antibodies, which bind to a small, specific region of the antigen called an <strong>epitope</strong>. A single antigen may carry several different epitopes, each capable of being recognized by a different antibody or receptor.</p>
-<p><strong>Worked example.</strong> Consider the influenza virus. Its outer envelope displays a protein called hemagglutinin (HA), which acts as an antigen. When HA enters the body, B cells with receptors matching one of its epitopes are activated, proliferate, and differentiate into plasma cells that secrete antibodies specific to that epitope. This is why a flu vaccine containing inactivated HA can train the immune system to recognize and respond rapidly if the live virus is later encountered — the vaccine antigen primes memory B cells without causing disease.</p>
-<p><strong>Problem-solving application.</strong> Antigen recognition underlies real diagnostic and public-health decisions. Suppose a lab is designing a rapid COVID-19 test. The test strip contains antibodies pre-bound to a paper strip that recognize the spike protein antigen on SARS-CoV-2. If a nasal swab sample contains viral particles, the spike antigen binds these antibodies, producing a visible colored line. Two design questions follow directly from antigen structure: (1) Because the spike protein has multiple epitopes, which epitope should the antibody target to avoid cross-reacting with other coronaviruses and causing a false positive? (2) If the virus mutates its spike protein (as with new variants), will the altered epitope still bind the antibody, or will test sensitivity drop, producing false negatives?</p>
-<p>These questions illustrate why understanding antigens is not just definitional — it directly informs vaccine design, diagnostic test accuracy, and even autoimmune disease research, where the immune system mistakenly treats the body's own molecules as antigens.</p>
+<p>An <strong>antigen</strong> is any molecule, or part of a structure, that can be specifically recognized by an antibody or by a receptor on a B or T lymphocyte. Antigens are often introduced as foreign ("non-self") macromolecules that trigger an immune response. That describes the classic case, such as a bacterial protein or a viral coat, but the full picture is broader:</p>
+<li>Your own body's molecules can be antigens. The immune system normally tolerates them, and a breakdown in tolerance can cause autoimmune disease.</li>
+<li>Some small molecules can be recognized but cannot provoke a response unless attached to a larger carrier, usually a protein.</li>
+<li>Recognition alone therefore does not guarantee that an antigen will trigger a response.</li>
+<p>A receptor does not recognize a whole pathogen. It binds a small region of an antigen. One protein can carry many different such regions, so it can activate many different lymphocytes. B cell receptors and antibodies can bind intact antigens, whereas most T cell receptors recognize protein fragments displayed on the surface of other cells.</p>
+<h3 id="worked-example-reading-a-blood-test">Worked example: reading a blood test</h3>
+<p>Red blood cells may carry A, B, and RhD antigens. A sample is mixed separately with three antibody reagents. Clumping means the matching antigen is present.</p>
+<p>| Reagent | Result | Conclusion | |---|---|---| | Anti-A | Clumps | A antigen present | | Anti-B | No clumping | B antigen absent | | Anti-D | Clumps | RhD antigen present |</p>
+<p>The blood type is therefore <strong>A positive</strong>.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A patient with type B negative blood needs red blood cells. Which ABO and RhD types are suitable?</p>
+<p><strong>Step 1: Identify what the patient's immune system will attack.</strong> A type B person lacks the A antigen and naturally has anti-A antibodies. An RhD-negative person lacks the D antigen and can make anti-D after exposure to it.</p>
+<p><strong>Step 2: Exclude donor cells carrying those antigens.</strong> Reject A and AB cells because they carry A. Avoid all RhD-positive cells.</p>
+<p><strong>Step 3: List what remains.</strong> The suitable choices are <strong>B negative</strong> and <strong>O negative</strong>. Type O cells lack both A and B antigens. In practice, a laboratory also screens for other antibodies and tests donor cells against the patient's plasma.</p>
+<p><strong>Try it:</strong> Plasma contains antibodies rather than red cells. Which ABO plasma types could this patient receive? <em>Reasoning:</em> the plasma must lack anti-B, since the patient's cells carry B. Type <strong>B</strong> and type <strong>AB</strong> plasma qualify.</p>
+<p>The general strategy is to ask which antigens are present, which the recipient lacks, and which antibodies or lymphocytes could recognize them.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atp Energy Storage | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="atp-energy-storage">Atp Energy Storage</h2>
+<p><strong>定义</strong></p>
+<p>ATP（三磷酸腺苷）是细胞的“即用型能量货币”，属于动物储能的<strong>短期</strong>形式。它由腺嘌呤、核糖和三个磷酸基团组成。水解末端磷酸基团会释放能量：</p>
+$$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_i,\quad \Delta G^{\circ\prime} \approx -30.5\ \text{kJ/mol}$$
+<p>细胞内的实际条件下，释放的能量约为 $50\ \text{kJ/mol}$。能量并非“藏在某一个键里”，而是因为产物整体比反应物更稳定。</p>
+<p>ATP 的特点是<strong>周转快、存量少</strong>：全身仅有约 $0.1\ \text{mol}$，必须不断由 ADP 再生。相比之下，<strong>糖原</strong>（肝脏和肌肉）是中期储备，可维持数小时到约一天；<strong>甘油三酯</strong>（脂肪组织）是长期储备，可维持数周。食物中的能量经细胞呼吸转移到 ATP 中，多余部分则转为糖原或脂肪储存。</p>
+<p><strong>例题</strong></p>
+<p>一名学生静息时每天消耗约 $8000\ \text{kJ}$。假设其中约 40% 被捕获用于合成 ATP，每合成 1 mol ATP 需 $50\ \text{kJ}$。求每天合成 ATP 的质量（ATP 摩尔质量约 $507\ \text{g/mol}$）。</p>
+<li>捕获的能量：$8000 \times 0.40 = 3200\ \text{kJ}$</li>
+<li>ATP 的物质的量：$3200 \div 50 = 64\ \text{mol}$</li>
+<li>质量：$64 \times 507 \approx 32{,}000\ \text{g} = 32\ \text{kg}$</li>
+<p>体内 ATP 存量仅约 $0.1\ \text{mol}$（约 50 g），所以每个 ATP 分子每天平均要循环约 $64 \div 0.1 = 640$ 次。可见 ATP 的作用是<strong>传递</strong>能量，而不是大量囤积能量。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 短跑运动员全力冲刺时，腿部肌肉每秒消耗约 $3\ \text{mmol}$ ATP（每千克肌肉），肌肉中 ATP 储量约为 $6\ \text{mmol/kg}$。若没有任何再生，能坚持多久？为什么实际能冲刺 10 秒以上？</p>
+<p><strong>分析：</strong></p>
+<li>仅靠现有 ATP：$t = 6 \div 3 = 2\ \text{s}$。</li>
+<li>实际上 ATP 被持续再生。首先是磷酸肌酸把磷酸基团直接交给 ADP，速度极快；随后肌糖原经糖酵解提供 ATP。</li>
+<li>脂肪虽然储量大，但分解和氧化较慢，且需要氧气，无法满足冲刺的瞬时需求。</li>
+<p><strong>解题思路：</strong> 遇到“哪种燃料供能”的问题，先比较<strong>需求速率</strong>与<strong>持续时间</strong>。强度高、时间短时，依靠现有 ATP、磷酸肌酸和糖原；强度低、时间长时（如长时间步行），脂肪的贡献显著增加。</p>
+<pre class="mermaid">flowchart LR
+    A["食物"] --> B["葡萄糖与脂肪酸"]
+    B -->|"细胞呼吸"| C["ATP：短期（秒级）"]
+    B -->|"葡萄糖过剩"| D["糖原：中期（小时级）"]
+    B -->|"能量过剩"| E["甘油三酯：长期（周级）"]
+    D -->|"分解供能"| C
+    E -->|"分解供能"| C
+    C -->|"水解放能"| F["ADP + 磷酸"]
+    F -->|"再生"| C</pre>
+<p><em>图示：食物能量分配到三种储存形式，糖原和脂肪最终都通过再生 ATP 为细胞供能。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

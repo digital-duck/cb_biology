@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calcium Regulation | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="calcium-regulation">Calcium Regulation</h2>
+<p><strong>血钙调节</strong>是机体把血浆 $\mathrm{Ca^{2+}}$ 浓度维持在狭窄范围内的负反馈过程。成人血清总钙约为 $8.5$–$10.5\ \mathrm{mg/dL}$，其中约一半是具有生理活性的游离 $\mathrm{Ca^{2+}}$。钙参与神经兴奋、肌肉收缩和凝血，因此浓度过高或过低都很危险。</p>
+<p><strong>甲状旁腺激素（PTH）</strong>由甲状旁腺分泌，在血钙<strong>降低</strong>时释放增加，通过三条途径升高血钙：</p>
+<li><strong>骨</strong>：经成骨细胞间接激活破骨细胞，促进骨吸收，释放钙和磷酸盐。</li>
+<li><strong>肾</strong>：增加远端肾小管对钙的重吸收，同时促进磷酸盐排出。</li>
+<li><strong>肠（间接）</strong>：促使肾脏生成活性维生素 D（骨化三醇），后者增加肠道对钙的吸收。</li>
+<p><strong>降钙素</strong>由甲状腺的滤泡旁细胞（C 细胞）分泌，在血钙<strong>升高</strong>时释放增加，主要抑制破骨细胞。它在成人体内的作用较弱，PTH 和维生素 D 才是主要调节者。</p>
+<h3 id="例题">例题</h3>
+<p>某人肾小球滤过率为 $180\ \mathrm{L/天}$，血浆中可滤过钙为 $60\ \mathrm{mg/L}$。若 PTH 使肾脏的钙重吸收率从 $98\%$ 升至 $99\%$，每天能多保留多少钙？</p>
+<p><strong>解：</strong> 每天滤过的钙量为</p>
+$$180\ \mathrm{L/天}\times 60\ \mathrm{mg/L}=10800\ \mathrm{mg/天}$$
+<p>重吸收率为 $98\%$ 时，排出 $10800\times 0.02=216\ \mathrm{mg/天}$；升至 $99\%$ 时，排出 $108\ \mathrm{mg/天}$。因此每天多保留 $108\ \mathrm{mg}$。可见重吸收率仅提高 1 个百分点，尿钙就减少一半。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析血钙异常时，先看血钙高低，再判断 PTH 的变化是<strong>原因</strong>还是<strong>代偿反应</strong>：</p>
+<p>| 血钙 | PTH | 推断 | |---|---|---| | 高 | 高 | 甲状旁腺自主分泌过多（如原发性甲状旁腺功能亢进） | | 高 | 低 | 病因在甲状旁腺之外，PTH 被负反馈抑制 | | 低 | 低 | 甲状旁腺功能不足 | | 低 | 高 | 腺体正在代偿（如维生素 D 缺乏、慢性肾病） |</p>
+<p><strong>病例：</strong> 患者在甲状腺手术后出现手足抽搐和口周麻木，应如何解释？</p>
+<p><strong>分析：</strong> 手术可能损伤或误切了紧邻甲状腺的甲状旁腺。PTH 减少后，骨钙释放、肾钙重吸收和骨化三醇生成均下降，导致低血钙。细胞外 $\mathrm{Ca^{2+}}$ 不足会使神经元的钠通道更容易开放，神经兴奋性升高，因而发生抽搐。预期化验结果为低血钙、低 PTH、高血磷。处理上需补充钙剂和活性维生素 D。虽然手术也可能减少降钙素来源，但降钙素缺失通常影响很小，无法抵消 PTH 不足的后果。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

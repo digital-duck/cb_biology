@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logistic Growth | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="logistic-growth">Logistic Growth</h2>
+<p><strong>逻辑斯蒂增长</strong>（logistic growth）是指种群起初近似指数增长，随后因食物、空间等资源受限而逐渐放缓，最终稳定在<strong>环境容纳量</strong> $K$ 附近。种群数量随时间变化呈 S 形曲线。其标准模型为：</p>
+$$\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$$
+<p>其中 $N$ 是种群数量，$r$ 是内禀增长率。括号项 $1-\dfrac{N}{K}$ 表示尚未利用的容量比例：当 $N$ 很小时，它接近 1，增长近似指数型；当 $N$ 接近 $K$ 时，它接近 0，增长几乎停止；若 $N>K$，增长率为负，种群数量下降。</p>
+<h3 id="例题">例题</h3>
+<p>某培养瓶中酵母的 $K=1000$ 个，$r=0.5\ \text{天}^{-1}$。分别求 $N=100$、$500$、$900$ 时的种群增长速率。</p>
+<li>$N=100$：$0.5\times100\times(1-0.1)=45$ 个/天</li>
+<li>$N=500$：$0.5\times500\times(1-0.5)=125$ 个/天</li>
+<li>$N=900$：$0.5\times900\times(1-0.9)=45$ 个/天</li>
+<p>可见增长速率在 $N=K/2$ 时最大，这对应 S 形曲线最陡处（拐点）。注意区分两个量：<strong>种群增长速率</strong> $dN/dt$ 先升后降，而<strong>人均增长率</strong> $r(1-N/K)$ 随 $N$ 增大一直下降。</p>
+<h3 id="解题应用-可持续捕捞">解题应用：可持续捕捞</h3>
+<p>把上述种群看作一个鱼塘（单位改为“条”）。若每天固定捕捞 80 条，种群能否维持稳定？</p>
+<p><strong>第一步：</strong> 种群稳定时，自然增长量等于捕捞量：</p>
+$$0.5N\left(1-\frac{N}{1000}\right)=80$$
+<p><strong>第二步：</strong> 整理得 $N^2-1000N+160000=0$，解得 $N=200$ 或 $N=800$。</p>
+<p><strong>第三步：</strong> 判断稳定性。当 $200<N<800$ 时，增长量大于捕捞量，鱼群增加；当 $N>800$ 或 $N<200$ 时，鱼群减少。因此 800 是稳定平衡点，200 是临界阈值：一旦鱼群低于 200 条，继续按原量捕捞会使种群崩溃。</p>
+<p><strong>延伸思考：</strong> 理论上的最大可持续产量为 $rK/4=125$ 条/天，此时 $N=500$。但按此固定量捕捞风险很高，因为种群只要稍低于 500，就会持续减少。实际管理中通常设定低于该上限的配额，因为 $r$ 和 $K$ 会随环境波动，模型也忽略了年龄结构与繁殖时滞。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

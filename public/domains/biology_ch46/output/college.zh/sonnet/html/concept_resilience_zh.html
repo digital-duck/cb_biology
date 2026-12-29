@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resilience | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="resilience-韧性-恢复力">Resilience(韧性/恢复力)</h2>
+<p><strong>定义</strong></p>
+<p>生态系统受到干扰(如火灾、洪水、污染或病害)后,恢复到原平衡状态的速度,称为恢复力(resilience)。恢复越快,恢复力越高。它不同于抵抗力(resistance):抵抗力指系统在干扰中保持不变的能力,恢复力指系统被改变之后"弹回来"的快慢。</p>
+<p>在许多情况下,偏离平衡的量 $D(t)$ 可近似按指数衰减:</p>
+$$D(t)=D_0e^{-rt}$$
+<p>其中 $D_0$ 是刚受干扰时的偏离量,$r$ 是恢复速率。$r$ 越大,恢复力越高。偏离量减半所需时间为 $t_{1/2}=\ln 2/r$。</p>
+<p><strong>例题</strong></p>
+<p>某湖泊中浮游动物的平衡生物量为 $50\ \text{mg/L}$。一次污染事件后降至 $10\ \text{mg/L}$,4周后回升到 $40\ \text{mg/L}$。假设按指数规律恢复,求 $r$。</p>
+<li>初始偏离量:$D_0=50-10=40\ \text{mg/L}$。</li>
+<li>4周后偏离量:$D(4)=50-40=10\ \text{mg/L}$。</li>
+<li>代入公式:$10=40e^{-4r}$,所以 $r=\ln 4/4\approx 0.35\ \text{周}^{-1}$。</li>
+<li>半恢复时间:$t_{1/2}=\ln 2/0.35\approx 2$ 周。</li>
+<p>检验:偏离量从40到20再到10,恰好经过两个半衰期,共4周。</p>
+<p><strong>问题解决应用</strong></p>
+<p>情境:草地A火烧后地上生物量从 $600$ 降至 $100\ \text{g/m}^2$,2年后恢复到 $475$;森林B从 $20000$ 降至 $8000\ \text{g/m}^2$,10年后恢复到 $17000$。哪个系统恢复力更高?</p>
+<p>分析时不能只比较恢复的绝对量(森林增加了 $9000$,远多于草地的 $375$),而应比较偏离量缩小的速率:</p>
+<li>草地:$D$ 从500降至125,$r=\ln 4/2\approx 0.69\ \text{年}^{-1}$</li>
+<li>森林:$D$ 从12000降至3000,$r=\ln 4/10\approx 0.14\ \text{年}^{-1}$</li>
+<p>草地的恢复速率约为森林的5倍,恢复力更高。草本植物生长快,且地下根系常能在火后保留,有利于迅速再生。</p>
+<p>注意两点局限:第一,指数模型只是近似,真实演替可能呈S形或出现延迟;第二,如果干扰过强,系统可能越过临界点,转入另一种稳定状态(例如清澈湖泊变为藻类占优的浑浊湖泊),此时即使撤除干扰,也未必能回到原状。</p>
+<p><strong>练习</strong>:若草地再次火烧,偏离量为 $400\ \text{g/m}^2$,按同样的 $r$,偏离量降到 $50$ 需要多久?(答案:$400\to50$ 是三次减半,每次约1年,共约3年。)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

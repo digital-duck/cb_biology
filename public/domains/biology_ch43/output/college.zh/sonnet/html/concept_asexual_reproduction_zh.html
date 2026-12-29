@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asexual Reproduction | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="asexual-reproduction-无性生殖">Asexual Reproduction（无性生殖）</h2>
+<p><strong>无性生殖</strong>是指不经过配子融合，由单个亲本产生后代的繁殖方式。在真核生物中，它主要依靠有丝分裂，因此后代与亲本在遗传上基本相同（称为<strong>克隆</strong>），差异主要来自突变。常见方式有：</p>
+<li><strong>出芽</strong>：亲本长出小突起，长大后脱离或保持相连，如酵母菌、水螅。</li>
+<li><strong>断裂生殖</strong>：身体断成若干片段，各自长成完整个体，如水绵、某些扁形虫。</li>
+<li><strong>无性孢子</strong>：单个孢子即可萌发为新个体。<strong>分生孢子</strong>裸露地生于分生孢子梗上（如青霉、曲霉）；<strong>孢囊孢子</strong>则包在孢子囊内（如根霉）。</li>
+<p>注意，“孢子”不一定来自无性生殖：经减数分裂产生的有性孢子会带来基因重组。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 培养液中有 100 个酵母细胞，每 90 分钟出芽繁殖一代。假设营养充足、无细胞死亡，且所有细胞都按此周期分裂，6 小时后有多少细胞？</p>
+<p><strong>解：</strong> 6 小时即 360 分钟，代数为 $n = 360/90 = 4$。母细胞出芽后仍然存活，所以每一代细胞总数翻倍：</p>
+$$N = N_0 \times 2^n = 100 \times 2^4 = 1600$$
+<p>实际培养中，营养消耗和代谢废物积累会使增长减慢，因此该公式只适用于指数生长期。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某农场的香蕉全部由同一母株的组织或吸芽繁殖而来。一种真菌病害出现后，几乎所有植株都被感染。为什么？应如何应对？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断繁殖方式</strong>：没有配子融合，属于无性繁殖。</li>
+<li><strong>推断遗传结构</strong>：植株是克隆，遗传多样性极低。</li>
+<li><strong>联系后果</strong>：若一株对病原体易感，其余植株通常同样易感。</li>
+<li><strong>提出对策</strong>：短期内隔离病株、消毒农具，阻止孢子传播；长期则引入抗病品种，或通过育种、基因技术增加抗性与多样性。</li>
+<p><strong>权衡要点：</strong> 在稳定且适宜的环境中，无性生殖速度快，无需寻找配偶，还能保留优良性状；环境剧变或新病害出现时，缺乏变异就可能成为致命弱点。</p>
+<p><strong>自测：</strong> 面包上的霉菌顶端有封闭的小球囊，囊内充满孢子。这是哪类无性孢子？（答案：孢囊孢子。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="histone-chromosomes">Histone Chromosomes</h2>
-<p><strong>Definition.</strong> A human cell contains roughly 2 meters of DNA packed into a nucleus about 6 micrometers across — a compaction ratio on the order of $10^5$. This is achieved by wrapping DNA around <strong>histones</strong>, small proteins rich in positively charged amino acids (lysine and arginine) that bind tightly to the negatively charged phosphate backbone of DNA. Approximately 147 base pairs of DNA wrap almost twice around a core of eight histone proteins (two copies each of H2A, H2B, H3, and H4), forming a <strong>nucleosome</strong> — the basic repeating unit of chromatin, often described as "beads on a string." A linker histone (H1) and additional linker DNA connect nucleosomes, and this string coils further into higher-order fibers, which loop and condense into the visible structures called <strong>chromosomes</strong> during cell division.</p>
-<p><strong>Worked example.</strong> Suppose a stretch of DNA is 4,700 base pairs long, and nucleosomes form every 200 bp on average (147 bp wrapped plus ~53 bp of linker). How many nucleosomes fit? Divide: $4700 / 200 \approx 23.5$, so about 23 nucleosomes. This kind of estimate is exactly how molecular biologists reason about packaging density from sequencing or microscopy data before doing finer structural work.</p>
-<p><strong>Problem-solving application.</strong> Chromatin packaging isn't just structural bookkeeping — it's a regulatory switch. Tightly wound DNA (heterochromatin) is largely inaccessible to the transcription machinery, silencing genes in that region; loosely packed DNA (euchromatin) is accessible and transcriptionally active. This matters practically: if you're interpreting an RNA-sequencing experiment and find a gene isn't expressed despite having an intact promoter sequence, chromatin state is a prime suspect before you conclude the gene is mutated or absent. Cells exploit this by chemically modifying histones — adding acetyl groups (which loosen packing, generally activating genes) or methyl groups (which can tighten or loosen packing depending on the site) — to turn genes on or off without altering the DNA sequence itself. This is the foundation of <strong>epigenetics</strong>: two cells with identical DNA (a neuron and a skin cell, for instance) can have wildly different gene expression patterns purely because their histones are chemically marked differently. When designing an experiment to activate a silenced gene, a researcher might therefore target histone-modifying enzymes rather than editing the DNA sequence directly.</p>
+<p>A <strong>histone chromosome</strong> is a single linear DNA molecule packaged with proteins, mainly histones, into the compact material called <strong>chromatin</strong>. This is how eukaryotes organize their nuclear genomes. Histones are rich in lysine and arginine, whose positive charges attract the negatively charged phosphate backbone of DNA.</p>
+<p>The basic repeating unit is the <strong>nucleosome</strong>. About 147 base pairs (bp) of DNA wrap roughly 1.65 times around an octamer containing two copies each of histones H2A, H2B, H3 and H4. Stretches of <strong>linker DNA</strong> connect neighboring nucleosomes, often giving a repeat length of about 200 bp. Histone H1 binds where DNA enters and exits the nucleosome, helping it pack more tightly. Further looping and folding, aided by non-histone proteins, produces the dense chromosomes visible during mitosis.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Human chromosome 1 contains about $2.49 \times 10^8$ bp. How long is its DNA, and how many nucleosomes can it form? Assume 0.34 nm per bp and one nucleosome per 200 bp.</p>
+<p><strong>DNA length:</strong></p>
+$$(2.49 \times 10^8\ \text{bp})(0.34\ \text{nm/bp}) \approx 8.5 \times 10^7\ \text{nm} = 8.5\ \text{cm}$$
+<p><strong>Nucleosomes:</strong></p>
+$$\frac{2.49 \times 10^8\ \text{bp}}{200\ \text{bp}} \approx 1.2 \times 10^6$$
+<p>Each nucleosome needs eight core histones, for about $1.0 \times 10^7$ protein molecules. At metaphase, a chromatid of this chromosome is roughly 10 µm long, so its DNA has been shortened about 8,500-fold.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> You briefly treat chromatin with micrococcal nuclease, an enzyme that cuts exposed DNA much more readily than histone-bound DNA. After removing the proteins, gel electrophoresis shows fragments of about 200, 400 and 600 bp. What explains this pattern, and what would longer digestion produce?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Cuts occur mainly in linker DNA.</li>
+<li>Brief digestion leaves some linkers uncut. Fragments therefore span one, two or three nucleosomes, creating a "ladder" in multiples of the repeat length.</li>
+<li>Longer digestion cuts more linkers and trims their remaining DNA. The larger bands disappear, leaving mostly fragments of about 147 bp, the DNA protected by the histone octamer.</li>
+<p><strong>Extension:</strong> Acetylating lysines on histone tails neutralizes their positive charge. Predict the effect on transcription. Acetylation weakens histone-DNA and nucleosome-nucleosome interactions and creates binding sites for regulatory proteins. The chromatin becomes more accessible, which generally <em>increases</em> transcription.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

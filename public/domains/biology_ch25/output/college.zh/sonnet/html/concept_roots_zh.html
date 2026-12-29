@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roots | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="roots">Roots</h2>
+<p><strong>根</strong>是维管植物的地下器官，主要功能是固定植株、吸收水分和矿质营养，并运输和储存物质。苔藓等非维管植物只有<strong>假根</strong>，它结构简单、没有维管组织，主要起附着作用；根则具有木质部和韧皮部，能在土壤与地上部分之间长距离运输物质。</p>
+<p>根尖自下而上依次为：<strong>根冠</strong>（保护根尖）、<strong>分生区</strong>（细胞分裂）、<strong>伸长区</strong>（细胞伸长，推动根向下生长）和<strong>成熟区</strong>。成熟区的<strong>根毛</strong>是表皮细胞的突起，大大增加了吸收面积。</p>
+<p>水和无机盐可经细胞壁等胞外空间（质外体途径）向内移动，但在<strong>内皮层</strong>会被不透水的<strong>凯氏带</strong>阻挡，必须穿过细胞膜才能进入维管柱。这使根能够筛选进入木质部的物质。</p>
+<h3 id="例题">例题</h3>
+<p>水总是从水势（$\Psi$）高处流向低处，且 $\Psi = \Psi_s + \Psi_p$（$\Psi_s$ 为溶质势，$\Psi_p$ 为压力势）。</p>
+<p>某根毛细胞的 $\Psi_s=-0.9\ \text{MPa}$，$\Psi_p=0.4\ \text{MPa}$，土壤溶液的水势为 $-0.3\ \text{MPa}$。水向哪个方向移动？</p>
+<p><strong>解：</strong></p>
+$$\Psi_{\text{细胞}}=-0.9+0.4=-0.5\ \text{MPa}$$
+<p>由于 $-0.3>-0.5$，水从土壤进入根毛细胞。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 过量施肥后，土壤水势降至 $-0.8\ \text{MPa}$。上述植物为什么会“烧苗”？若要在压力势保持 $0.4\ \text{MPa}$ 的同时继续吸水，细胞应如何调节？</p>
+<p><strong>分析：</strong> 此时土壤水势低于细胞水势（$-0.8<-0.5$），细胞失水，植株萎蔫。要重新吸水，必须满足</p>
+$$\Psi_s+0.4<-0.8 \quad\Rightarrow\quad \Psi_s<-1.2\ \text{MPa}$$
+<p>即细胞需积累更多溶质（如钾离子、脯氨酸），这正是许多耐盐植物的策略。实际处理时，可大量浇水以稀释土壤溶液，同时保证排水。</p>
+<p><strong>问题 2：</strong> 长期积水的农田中，作物为何会缺乏矿质营养，即使土壤中养分充足？</p>
+<p><strong>分析：</strong> 根吸收许多矿质离子依靠主动运输，需要消耗 ATP。积水使土壤缺氧，根细胞的有氧呼吸受抑制，ATP 供应不足，离子吸收随之下降。因此，应及时排水、松土。</p>
+<p><strong>解题要点：</strong> 判断水分移动时，比较两侧的<strong>总水势</strong>；判断矿质吸收时，考虑<strong>能量供应</strong>与<strong>膜上的转运蛋白</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

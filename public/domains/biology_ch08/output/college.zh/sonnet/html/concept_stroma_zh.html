@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stroma | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="stroma">Stroma</h2>
+<p><strong>定义</strong>：叶绿体基质（stroma）是叶绿体内膜以内、类囊体以外的液态空间，包围着由类囊体堆叠而成的基粒（grana）。它含有卡尔文循环所需的酶（如 Rubisco），以及叶绿体自身的环状 DNA 和核糖体。光非依赖反应就在这里进行：利用类囊体光反应提供的 ATP 和 NADPH，把 $\text{CO}_2$ 固定并还原为糖。</p>
+<p>“光非依赖”并不等于“只在黑暗中进行”。这些反应不直接吸收光，但依赖光反应的产物。光照时基质的 pH 升至约 8，$\text{Mg}^{2+}$ 浓度升高，有利于 Rubisco 等酶发挥活性。</p>
+<p>卡尔文循环分三步：</p>
+<li><strong>羧化</strong>：$\text{CO}_2$ 与五碳糖 RuBP 结合，生成三碳化合物 3-PGA。</li>
+<li><strong>还原</strong>：3-PGA 消耗 ATP 和 NADPH，转化为 G3P。</li>
+<li><strong>再生</strong>：大部分 G3P 消耗 ATP，重新生成 RuBP。</li>
+<p><strong>例题</strong>：基质合成相当于 1 分子葡萄糖的糖类，需要多少 $\text{CO}_2$、ATP 和 NADPH？</p>
+<p><strong>解</strong>：每固定 3 分子 $\text{CO}_2$，净产出 1 分子 G3P，消耗 9 ATP 和 6 NADPH：</p>
+$$3\,\text{CO}_2 + 9\,\text{ATP} + 6\,\text{NADPH} \rightarrow 1\,\text{G3P}$$
+<p>（此式只列出主要反应物和产物。）葡萄糖含 6 个碳，需要 2 分子 G3P，因此将各项乘以 2，得到 <strong>6 $\text{CO}_2$、18 ATP、12 NADPH</strong>。</p>
+<p><strong>解题应用</strong>：一株藻类在光照和充足 $\text{CO}_2$ 下稳定进行光合作用。若突然关灯，短时间内基质中的 RuBP 和 3-PGA 含量如何变化？</p>
+<p><strong>分析思路</strong>：分别考察每种物质的“生成”和“消耗”。</p>
+<li>关灯后，ATP 和 NADPH 的供应迅速停止。</li>
+<li>3-PGA 的还原受阻，但剩余的 RuBP 仍可与 $\text{CO}_2$ 反应生成 3-PGA，所以 <strong>3-PGA 暂时积累</strong>。</li>
+<li>RuBP 的再生需要 G3P 和 ATP，再生受阻而消耗尚未立即停止，所以 <strong>RuBP 下降</strong>。</li>
+<p>随着 RuBP 耗尽和酶活性降低，碳固定也逐渐停止。</p>
+<p><strong>自测</strong>：若保持光照，但突然撤去 $\text{CO}_2$，结果会怎样？用同样的方法可知：RuBP 的消耗减少，因而暂时积累；3-PGA 的生成减少，但仍被继续还原，因而下降。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

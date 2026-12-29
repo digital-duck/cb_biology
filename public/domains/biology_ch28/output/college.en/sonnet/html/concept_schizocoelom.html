@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="schizocoelom">Schizocoelom</h2>
-<p>A schizocoelom is a true coelom—a body cavity fully lined by mesoderm—that forms by <em>schizocoely</em>: solid blocks of mesoderm split (Greek <em>schizein</em>, "to split") internally, opening up a fluid-filled space within the tissue. This is the defining coelom-formation method of protostomes, animals whose blastopore (the first opening in the embryo) develops into the mouth. During early development, mesoderm-producing cells migrate from a region near the blastopore into the blastocoel, the fluid-filled cavity of the blastula. Once inside, these mesodermal cells proliferate as solid masses and then split apart internally, creating a cavity—the coelom—entirely enclosed by mesodermal tissue on all sides.</p>
-<p>This mechanism contrasts with <em>enterocoely</em>, seen in most deuterostomes (including echinoderms and chordates), where the coelom forms instead by outpocketing of the archenteron (embryonic gut) wall, with mesodermal pouches pinching off to form the cavity. Schizocoely is faster and more flexible developmentally, which helps explain why protostomes—including annelids, mollusks, and arthropods—show such rapid, varied embryonic development and enormous adult body-plan diversity.</p>
-<p>Consider an earthworm (phylum Annelida) as a worked example. In its embryo, mesodermal cells split into paired blocks called somites, one pair per segment. Each somite cavity expands and becomes the segmental coelomic compartment, later filled with coelomic fluid that acts as a hydrostatic skeleton, enabling the worm's characteristic peristaltic movement. Because each segment's coelom forms independently by splitting, the earthworm can have dozens of nearly identical, repeated coelomic chambers—a direct developmental explanation for segmentation (metamerism).</p>
-<p>To apply this concept, suppose you are handed an embryo cross-section and must classify its coelom-formation mode. Look for two diagnostic clues: (1) Does the blastopore become the mouth or the anus? A mouth-forming blastopore signals protostome development, making schizocoely likely. (2) Trace the mesoderm's origin—if it appears as solid cellular masses that later hollow out internally (rather than as pouches budding from the gut lining), you're observing schizocoely. This same logic underlies molecular phylogenetics: matching developmental mode to genetic lineage data helps biologists confirm evolutionary relationships among invertebrate phyla.</p>
+<p>A <strong>schizocoelom</strong> is a coelom (a body cavity completely lined by mesoderm) that forms when a solid mass of mesoderm splits open. The process is called <strong>schizocoely</strong> (Greek <em>schizo</em>, "split") and is characteristic of protostomes such as annelids and molluscs.</p>
+<p>The sequence runs as follows:</p>
+<li>During gastrulation, mesoderm-producing cells move into the blastocoel, the space between the outer ectoderm and the inner endoderm.</li>
+<li>These cells proliferate, forming solid masses or bands on either side of the developing gut.</li>
+<li>Each mass splits internally, creating a cavity.</li>
+<li>The cavities enlarge, pressing mesoderm against both the body wall and the gut.</li>
+<p>The result is a fluid-filled space that lets the gut move independently of the body wall and can act as a hydrostatic skeleton.</p>
+<h3 id="worked-example-a-segmented-worm">Worked example: a segmented worm</h3>
+<p>In many marine annelids, one cell of the early embryo, called the <strong>4d cell</strong>, is the source of most mesoderm. It divides into left and right stem cells that move inside the embryo and bud off two mesodermal bands. The bands become divided into blocks, and each block hollows out. Each body segment therefore gets a pair of coelomic cavities, separated from neighboring segments by walls called septa. This arrangement allows an earthworm or marine worm to change the shape of one region without equally deforming the rest, which aids burrowing.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You observe two embryos. In embryo A, pouches bulge outward from the wall of the primitive gut and pinch off. In embryo B, solid clusters of cells lie between the gut and body wall, and spaces then open within them. Which shows schizocoely?</p>
+<p><strong>Approach:</strong> Ask where the cavity comes from.</p>
+<li>In embryo A, the cavity starts as an extension of the gut cavity. This is <strong>enterocoely</strong>, seen in deuterostomes such as sea stars.</li>
+<li>In embryo B, the cavity is new, created by splitting solid mesoderm, and was never continuous with the gut. <strong>Embryo B shows schizocoely.</strong></li>
+<p><strong>Extending the reasoning:</strong> Embryo B is <em>probably</em> a protostome, but coelom formation alone cannot prove it. Vertebrates are deuterostomes, yet their lateral mesoderm also splits to form the coelom. To classify an unknown animal, combine this observation with other evidence, such as cleavage pattern, the fate of the blastopore, and especially DNA sequence data.</p>
+<p>Also remember that an adult's coelom may be much reduced. In arthropods and most molluscs, the main body cavity is a blood-filled <strong>hemocoel</strong>, while the true coelom is small or restricted to spaces around certain organs.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

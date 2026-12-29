@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="female-gametophyte-development">Female Gametophyte Development</h2>
-<p>Inside the ovule, a diploid megaspore mother cell (megasporocyte) undergoes meiosis in a process called megasporogenesis, producing four haploid megaspores. In most flowering plants, three of these degenerate, leaving a single functional megaspore. This survivor does not become a gamete directly; instead it develops into the female gametophyte—the multicellular, haploid structure that will house the egg—through a second process called megagametogenesis.</p>
-<p>The functional megaspore enlarges and undergoes three rounds of free nuclear mitosis without immediate cell wall formation, producing eight haploid nuclei within one large cell. These nuclei then migrate to characteristic positions and cellularization occurs, partitioning the cytoplasm into seven cells containing eight nuclei total—this is the mature embryo sac. At the micropylar end (nearest the point of pollen tube entry) sit three cells: the egg cell, flanked by two synergids that help guide the pollen tube and facilitate sperm delivery. At the opposite, chalazal end lie three antipodal cells, whose function is less critical and which often degenerate before fertilization. The center holds one large central cell containing two polar nuclei, which remain in a shared cytoplasm rather than separating into distinct cells.</p>
-<p>Consider a botanist examining an ovule under a microscope who counts only seven cells but must confirm eight nuclei before classifying the embryo sac as mature. Locating the central cell and finding two nuclei there—rather than one—confirms the polar nuclei are present and the gametophyte is developmentally complete, distinguishing it from an immature four-nucleate stage.</p>
-<p>This 7-cell/8-nucleate architecture directly enables double fertilization, a hallmark of flowering plants: one sperm nucleus fuses with the egg cell to form the diploid zygote, while the second sperm nucleus fuses with both polar nuclei to form a triploid ($3n$) primary endosperm nucleus, which develops into nutritive endosperm tissue. Applying this concept, a plant breeder analyzing seed abortion in a hybrid cross can localize the defect: if embryos form but endosperm fails, the problem likely lies in polar nuclei fusion or subsequent triploid tissue development, not in egg cell fertilization itself. Understanding which embryo-sac component corresponds to which post-fertilization structure allows precise diagnosis of where reproductive failure occurs.</p>
+<p><strong>Female gametophyte development</strong> is the process by which a flowering plant builds a haploid <strong>embryo sac</strong> inside the ovule. It has two stages:</p>
+<li><strong>Megasporogenesis:</strong> one diploid ($2n$) <strong>megaspore mother cell</strong> undergoes meiosis, producing four haploid ($n$) megaspores. Usually three degenerate, and the one farthest from the micropyle (the ovule's opening) survives.</li>
+<li><strong>Megagametogenesis:</strong> the surviving megaspore undergoes three rounds of mitosis <em>without</em> cytokinesis, giving $1 \rightarrow 2 \rightarrow 4 \rightarrow 8$ nuclei. Cell walls then form, packaging the eight nuclei into <strong>seven cells</strong>.</li>
+<p>| Cell | Number | Position | Role | |---|---|---|---| | Egg cell | 1 | Micropylar end | Fertilized to form the zygote | | Synergids | 2 | Beside the egg | Attract the pollen tube and receive it | | Central cell (2 polar nuclei) | 1 | Middle | Fertilized to form endosperm | | Antipodals | 3 | Opposite (chalazal) end | Often degenerate; may help nourish the sac |</p>
+<p>This pattern, called the <em>Polygonum</em> type, occurs in most flowering plants, though other patterns exist.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> Maize has $2n = 20$. How many chromosomes are in (a) the megaspore mother cell, (b) the functional megaspore, (c) the egg, and (d) the central cell before fertilization?</p>
+<p><strong>Solution:</strong></p>
+<li>(a) The mother cell is diploid: <strong>20</strong>.</li>
+<li>(b) Meiosis halves the number: <strong>10</strong>.</li>
+<li>(c) Mitosis preserves it, so the egg has <strong>10</strong>.</li>
+<li>(d) The central cell holds two haploid polar nuclei: $10 + 10 =$ <strong>20</strong>.</li>
+<p>(Maize antipodals keep dividing after they form, so a mature maize sac has more than three.)</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A plant with genotype $Aa$ is pollinated by an $AA$ plant. In one seed, the embryo is $Aa$. What is the genotype of its endosperm?</p>
+<p><strong>Strategy:</strong> Trace every female nucleus back to its origin.</p>
+<li>The pollen parent can contribute only $A$, so the egg must have supplied $a$.</li>
+<li>The egg and both polar nuclei descend by mitosis from the <strong>same megaspore</strong>. Barring mutation, they are genetically identical, so both polar nuclei carry $a$.</li>
+<li>In <strong>double fertilization</strong>, one sperm fuses with the egg and a second, identical sperm fuses with the central cell.</li>
+$$\text{Endosperm} = a + a + A = Aaa \quad (3n)$$
+<p><strong>Takeaway:</strong> Meiosis creates genetic variation <em>between</em> embryo sacs, while mitosis keeps nuclei uniform <em>within</em> one. For inheritance problems, first identify which allele the functional megaspore received, then assign it to the egg and <em>both</em> polar nuclei.</p>
+<p><strong>Try it:</strong> If a mutation blocked the third mitotic division, how many nuclei would the sac contain? Which structures might fail to form, and why would you need to know each nucleus's position to be sure?</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

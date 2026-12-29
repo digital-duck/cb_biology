@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,18 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="pyruvate-oxidation">Pyruvate Oxidation</h2>
-<p>Glycolysis ends with pyruvate sitting in the cytosol, but the cell has not yet extracted most of the energy locked in glucose's carbon skeleton. Before the citric acid cycle can run, pyruvate must cross into the mitochondrial matrix and be converted into acetyl CoA. This conversion, called pyruvate oxidation, is carried out by a single massive enzyme complex — pyruvate dehydrogenase (PDH) — in three coordinated chemical steps: decarboxylation, oxidation, and attachment to coenzyme A.</p>
-<p><strong>Step 1 — Decarboxylation.</strong> One carbon is removed from pyruvate (a three-carbon molecule) as $\text{CO}_2$, leaving a two-carbon fragment.</p>
-<p><strong>Step 2 — Oxidation.</strong> The remaining two-carbon fragment is oxidized, and the electrons removed are captured by $\text{NAD}^+$, reducing it to NADH.</p>
-<p><strong>Step 3 — Attachment to CoA.</strong> The oxidized two-carbon fragment is attached to coenzyme A, forming acetyl CoA.</p>
-<p>The net reaction for one pyruvate is:</p>
-$$\text{Pyruvate} + \text{NAD}^+ + \text{CoA} \rightarrow \text{Acetyl CoA} + \text{CO}_2 + \text{NADH}$$
-<p>Since each glucose molecule yields two pyruvates, this step happens twice per glucose, producing 2 NADH and releasing 2 $\text{CO}_2$ total — this is the first point in cellular respiration where carbon from glucose actually leaves the cell as waste gas.</p>
-<p><strong>Applying the concept — carbon and electron accounting.</strong> A common exam-style problem asks you to track atoms through respiration. Suppose a cell metabolizes 5 glucose molecules completely through glycolysis and pyruvate oxidation (before the citric acid cycle). How many NADH molecules and how many $\text{CO}_2$ molecules result from pyruvate oxidation alone?</p>
-<p>Each glucose gives 2 pyruvates, so 5 glucose molecules yield 10 pyruvates. Each pyruvate oxidized produces exactly 1 NADH and 1 $\text{CO}_2$. Therefore: $10$ NADH and $10$ $\text{CO}_2$.</p>
-<p>This kind of stoichiometric bookkeeping is essential for understanding why textbooks report "2 NADH from pyruvate oxidation" per glucose (not per pyruvate) — a frequent source of confusion — and it sets up the acetyl CoA input needed to calculate the full ATP yield once the citric acid cycle is included.</p>
+<p><strong>Pyruvate oxidation</strong> is the conversion of pyruvate, the three-carbon product of glycolysis, into <strong>acetyl CoA</strong>, which can enter the citric acid cycle. In eukaryotes, pyruvate is transported into the mitochondrial matrix, where a large enzyme assembly, the <strong>pyruvate dehydrogenase complex</strong>, carries out three linked steps:</p>
+<li><strong>Decarboxylation:</strong> A carboxyl group is removed and released as $\text{CO}_2$.</li>
+<li><strong>Oxidation:</strong> The remaining two-carbon fragment is oxidized to an acetyl group, and the electrons are ultimately transferred to $\text{NAD}^+$, forming NADH.</li>
+<li><strong>Attachment to coenzyme A:</strong> The acetyl group is joined to coenzyme A (CoA) by a high-energy thioester bond.</li>
+<p>The net reaction for one pyruvate is</p>
+$$\text{pyruvate} + \text{NAD}^+ + \text{CoA} \rightarrow \text{acetyl CoA} + \text{CO}_2 + \text{NADH}$$
+<p>No ATP is made directly. Instead, energy is conserved in NADH and in the thioester bond.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Question:</strong> A cell oxidizes the pyruvate from 3 glucose molecules. How many molecules of acetyl CoA, $\text{CO}_2$, and NADH are produced?</p>
+<p><strong>Solution:</strong> Glycolysis yields 2 pyruvate per glucose, so there are $3 \times 2 = 6$ pyruvate. Each produces one of each product, giving <strong>6 acetyl CoA, 6 $\text{CO}_2$, and 6 NADH</strong>.</p>
+<p>As a carbon check, the starting glucose contains $3 \times 6 = 18$ carbons. The products contain $6 \times 2 = 12$ carbons in acetyl groups and 6 in $\text{CO}_2$, for a total of 18.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> A patient has severely reduced pyruvate dehydrogenase activity. Predict what happens to blood lactate after a carbohydrate-rich meal, and explain why.</p>
+<p><strong>Reasoning:</strong></p>
+<li>Glycolysis still converts glucose to pyruvate.</li>
+<li>Pyruvate cannot be converted efficiently to acetyl CoA, so it accumulates.</li>
+<li>The enzyme lactate dehydrogenase reduces much of the excess pyruvate to lactate, regenerating the $\text{NAD}^+$ that glycolysis needs.</li>
+<li>Blood lactate therefore <strong>rises</strong>.</li>
+<p>A diet higher in fat can help such patients because fatty acids are broken down into acetyl CoA without passing through pyruvate, bypassing the blocked step.</p>
+<p>The same logic applies to thiamine (vitamin B$_1$) deficiency. The complex requires a thiamine-derived cofactor, so too little thiamine slows the reaction. Nerve cells, which depend heavily on glucose oxidation, are especially vulnerable.</p>
+<p>When solving problems like these, trace what <strong>accumulates before</strong> a blocked step, what becomes <strong>scarce after</strong> it, and which <strong>alternative pathways</strong> remain open.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

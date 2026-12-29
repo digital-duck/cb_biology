@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Markers | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="遗传标记">遗传标记</h2>
+<p><strong>遗传标记</strong>（genetic marker）是染色体上位置确定、在个体间存在差异（即具有<strong>多态性</strong>）且可以检测的DNA区段。它像路标：本身不一定是基因，也不一定影响性状，但若与某个致病基因位置很近，两者往往会一起传给后代，这称为<strong>连锁</strong>。</p>
+<p>常见类型如下：</p>
+<p>| 类型 | 差异来源 | 常用检测方法 | |---|---|---| | RFLP（限制性片段长度多态性） | 序列变化或插入缺失改变了酶切片段长度 | 限制酶切、电泳、杂交 | | VNTR（可变数目串联重复） | 较长单元（约10至100 bp）的重复次数不同 | 杂交或PCR | | 微卫星（STR） | 短单元（约1至6 bp）的重复次数不同 | PCR加电泳 | | SNP（单核苷酸多态性） | 单个碱基不同 | 测序或基因芯片 |</p>
+<p>微卫星的等位形式多，单个位点的信息量大；SNP多为两种等位形式，但数量极多，适合高密度作图。</p>
+<h3 id="例题-标记与致病基因相距多远">例题：标记与致病基因相距多远？</h3>
+<p>某常染色体显性病（假设完全外显）患者为男性，标记基因型为M1M2。已知他从患病的母亲处同时获得了致病等位基因和M1。其配偶表型正常，标记为M3M3。20个子女如下：</p>
+<p>| 子女类型 | 带父源M1 | 带父源M2 | |---|---|---| | 患病 | 9 | 1 | | 正常 | 1 | 9 |</p>
+<p><strong>第一步：找重组型。</strong> 父亲的原有组合是"M1＋致病"和"M2＋正常"，因此"患病且带M2"与"正常且带M1"是重组型，共2人。</p>
+<p><strong>第二步：计算重组率。</strong></p>
+$$\theta=\frac{2}{20}=0.10$$
+<p>两位点相距约10 cM（厘摩）。</p>
+<p><strong>第三步：检验连锁证据。</strong> LOD值比较"连锁"与"独立分配（$\theta=0.5$）"两种假设：</p>
+$$\text{LOD}=\log_{10}\frac{(0.1)^2(0.9)^{18}}{(0.5)^{20}}\approx 3.2$$
+<p>LOD大于3，通常认为支持连锁。</p>
+<h3 id="解题应用-用标记预测患病风险">解题应用：用标记预测患病风险</h3>
+<p><strong>问题：</strong> 这对夫妇再次怀孕，检测发现胎儿从父亲处获得M1。胎儿携带致病等位基因的概率是多少？</p>
+<p><strong>解答：</strong> 只有未发生重组时，M1才仍与致病等位基因同行，故概率为 $1-\theta=90\%$。若胎儿获得的是M2，风险则为 $\theta=10\%$。</p>
+<p><strong>解题要点：</strong> 先确定亲代的<strong>连锁相</strong>（哪个标记与致病等位基因位于同一条染色体上），再区分重组型。同一个M1在另一个家族中可能与正常等位基因连锁，所以不能脱离家系直接用它诊断疾病。标记离基因越近，重组越少，预测就越可靠。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

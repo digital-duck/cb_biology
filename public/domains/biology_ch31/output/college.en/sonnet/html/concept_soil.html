@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="soil">Soil</h2>
-<p>Soil is the loose, weathered outer layer of Earth's surface that supports plant life by supplying water, nutrients, and physical anchorage for roots. It forms slowly over hundreds to thousands of years as rock is broken down by physical weathering (freezing, thawing, abrasion), chemical weathering (dissolution, oxidation), and biological activity (root growth, microbial decay, burrowing organisms). The end product is a mixture of mineral particles, decomposed organic matter (humus), air, water, and living organisms. Soil is typically organized into horizontal layers, or horizons, visible as a soil profile: the topsoil (A horizon) rich in organic matter, the subsoil (B horizon) where minerals leach and accumulate, and the parent material (C horizon) closest to unweathered rock.</p>
-<p>A useful way to think about soil quality is through its composition. A healthy agricultural loam is roughly 45% mineral particles, 25% water, 25% air, and 5% organic matter by volume. The mineral fraction itself is classified by particle size — clay (smallest), silt (intermediate), and sand (largest) — and the proportion of each determines soil texture, which controls how well water and air move through it. Clay-heavy soils hold water and nutrients tightly but drain poorly and can suffocate roots; sandy soils drain quickly but lose nutrients through leaching. Loam, a balanced mixture of all three particle sizes, is prized because it retains enough water and nutrients while still allowing root respiration.</p>
-<p>This composition directly informs problem-solving in agriculture and environmental science. Suppose a farmer tests a field and finds it is 70% sand, 20% silt, and 10% clay — using the USDA soil texture triangle, this classifies as "sandy loam," which drains fast and will need frequent irrigation and nitrogen supplementation, since nitrogen leaches readily in sandy soils. Conversely, a field with 50% clay would benefit from adding organic compost to improve drainage and aeration rather than more fertilizer, since the bottleneck there is structure, not nutrient supply. Soil scientists and agronomists use these composition analyses, along with pH and nutrient testing, to prescribe targeted interventions — crop selection, irrigation scheduling, or amendments — rather than one-size-fits-all treatments, illustrating how understanding soil as a layered, compositional system translates into practical land-management decisions.</p>
+<p><strong>Soil</strong> is the loose outer layer of Earth's land surface that supports plants by anchoring roots and supplying water and inorganic nutrients. It is a mixture of mineral particles, organic matter, water, air, and living organisms. It forms slowly as rock weathers and organisms add and decompose material, under the influence of climate, topography, and time.</p>
+<p>Mineral particles are classed by size as <strong>sand</strong> (largest), <strong>silt</strong>, or <strong>clay</strong> (smallest), and their proportions give a soil its <strong>texture</strong>. Sandy soils drain quickly. Clay-rich soils hold more water and, because clay surfaces usually carry negative charges, retain nutrient cations such as $\text{K}^+$, $\text{Ca}^{2+}$, and $\text{Mg}^{2+}$. Vertically, soil develops layers called <strong>horizons</strong>, typically organic litter (O), dark topsoil (A), subsoil (B), and weathered parent material (C).</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A $100\ \text{cm}^3$ core of undisturbed soil weighs $158\ \text{g}$ moist and $133\ \text{g}$ after oven drying. How much of its volume is water, and how much is air?</p>
+<p><strong>Bulk density</strong> is dry mass per total volume:</p>
+$$\rho_b = \frac{133\ \text{g}}{100\ \text{cm}^3} = 1.33\ \text{g/cm}^3$$
+<p>Using a typical mineral particle density of $2.65\ \text{g/cm}^3$, the <strong>porosity</strong> (fraction of volume that is pore space) is</p>
+$$\phi = 1 - \frac{1.33}{2.65} \approx 0.50$$
+<p>The core lost $25\ \text{g}$ of water, which occupies $25\ \text{cm}^3$. Water is therefore $25\%$ of the soil volume, and air fills the remaining $0.50 - 0.25 = 25\%$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Plants cannot use all soil water. <strong>Field capacity</strong> is the water held after free drainage, and the <strong>wilting point</strong> is the level below which plants cannot extract enough to recover from wilting.</p>
+<p>Suppose a crop's soil has a field capacity of $0.30$, a wilting point of $0.12$ (both volume fractions), and a root depth of $400\ \text{mm}$. The plant-available water is</p>
+$$(0.30 - 0.12)(400\ \text{mm}) = 72\ \text{mm}$$
+<p>A farmer irrigates when half of this, $36\ \text{mm}$, has been used. If the crop uses $6\ \text{mm}$ per day and there is no rain, irrigation is needed $36/6 = 6$ days after the soil is at field capacity. Applying about $36\ \text{mm}$ then refills the root zone. Adding much more would cause drainage that can carry dissolved nutrients, especially nitrate, below the roots.</p>
+<p><strong>Try it:</strong> If compaction raises the core's bulk density to $1.60\ \text{g/cm}^3$, porosity falls to about $0.40$. Explain why roots might then struggle for oxygen after heavy rain.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

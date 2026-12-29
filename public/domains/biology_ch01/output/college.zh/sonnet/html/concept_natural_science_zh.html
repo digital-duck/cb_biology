@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural Science | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="natural-science">Natural Science</h2>
+<p><strong>定义</strong></p>
+<p>自然科学（natural science）是研究物质世界及其现象与过程的科学领域。它依靠观察、测量和实验来提出解释，并用证据检验这些解释。主要分支包括物理学、化学、生物学以及地球与空间科学。一个解释要算作科学假说，必须是<strong>可检验的</strong>（testable）和<strong>可证伪的</strong>（falsifiable）：应当存在某种可能的观察结果，能够表明它是错的。</p>
+<p><strong>实例分析</strong></p>
+<p>问题：一名学生发现，窗边的植物比墙角的长得高。能否断定"光照越强，植物长得越高"？</p>
+<p>不能。窗边的温度、通风、浇水量也可能不同，这些都是<strong>混杂变量</strong>。合理的实验设计如下：</p>
+<li><strong>假说</strong>：光照强度影响豌豆幼苗的株高。</li>
+<li><strong>自变量</strong>：光照强度（强光、弱光）。</li>
+<li><strong>因变量</strong>：14 天后的株高。</li>
+<li><strong>控制变量</strong>：品种、土壤、水量、温度。</li>
+<li><strong>重复</strong>：每组种 20 株，随机分组。</li>
+<p>假设结果是强光组平均高 $12\ \text{cm}$，弱光组平均高 $18\ \text{cm}$，则相对于强光组，弱光组高出</p>
+$$\frac{18-12}{12}\times 100\% = 50\%$$
+<p>这与"光越强越高"的直觉相反。原因是植物在弱光下常出现<strong>黄化现象</strong>：茎快速伸长以争取光线，但往往细弱、颜色浅。可见"长得高"不等于"长得好"，若要评价生长状况，还应测量干重等指标。</p>
+<p><strong>解题应用</strong></p>
+<p>面对任何科学问题，可依次追问：</p>
+<li>什么可以测量？单位是什么？</li>
+<li>只改变了哪一个因素？</li>
+<li>有没有对照组和足够的重复？</li>
+<li>什么结果会推翻假说？</li>
+<li>结论是否超出了数据范围？</li>
+<pre class="mermaid">flowchart TD
+    A["观察现象"] --> B["提出问题"]
+    B --> C["建立可检验的假说"]
+    C --> D["设计对照实验"]
+    D --> E["收集并分析数据"]
+    E --> F{"数据支持假说吗"}
+    F -->|支持| G["重复验证与同行评议"]
+    F -->|不支持| H["修改假说"]
+    H --> D</pre>
+<p><em>图示：科学探究是一个根据证据不断修正的循环过程。</em></p>
+<p><strong>练习</strong>：有人声称"喝某种饮料能提高记忆力"，依据是喝过的同学考试成绩更好。请指出至少两个可能的混杂变量，并设计一个改进实验。（提示：考虑睡眠时间与原有学习基础；可采用随机分组，并让对照组饮用外观和口味相同的安慰剂。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polyploidy | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="polyploidy">Polyploidy</h2>
+<p><strong>Polyploidy</strong> is a condition in which an organism has more than two complete sets of chromosomes. If $x$ is the number of chromosomes in one basic set, a diploid (two sets) is $2x$, a triploid $3x$, and a tetraploid $4x$. Polyploidy involves whole sets, not just the gain or loss of individual chromosomes, as in trisomy 21.</p>
+<p>Polyploidy often begins with an error in cell division. If chromosomes replicate but fail to separate into two cells, the result can be a gamete that is $2x$ instead of $x$. The extra sets may all come from one species, or sets from different species may be combined, usually through hybridization (interbreeding). Polyploidy is common in plants and much rarer in animals, though it occurs in some fish and amphibians.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A radish (18 chromosomes per body cell) is crossed with a cabbage (also 18). Why is the hybrid sterile, and how could fertility be restored?</p>
+<li>Each parent contributes a gamete with 9 chromosomes, so the hybrid has $9 + 9 = 18$.</li>
+<li>The radish and cabbage chromosomes are too different to pair properly as homologs during meiosis I. They segregate irregularly, producing mostly nonviable gametes.</li>
+<li>If the chromosome number doubles, the plant has $36$ chromosomes. Every chromosome now has an identical partner.</li>
+<li>Meiosis can proceed normally, yielding gametes with 18 chromosomes.</li>
+<p>The result is a fertile polyploid that cannot readily interbreed with either parent to produce fertile offspring. A new species can therefore arise in just a few generations.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A breeder wants seedless watermelons. The diploid has $2x = 22$. How can the breeder produce them?</p>
+<p><strong>Strategy:</strong> Treat diploid seedlings with the chemical colchicine, which blocks spindle formation and can double the chromosome number to $4x = 44$. Then cross a tetraploid with a diploid:</p>
+$$22 \text{ (gamete from } 4x) + 11 \text{ (gamete from } 2x) = 33 = 3x$$
+<p><strong>Why seedless?</strong> In meiosis, each of the 11 groups of three homologs typically splits two-to-one. A balanced gamete needs the same number (all one or all two) from every group. Assuming each group segregates independently, with either pole equally likely to receive two:</p>
+$$P(\text{balanced gamete}) = 2\left(\frac{1}{2}\right)^{11} = \frac{1}{1024}$$
+<p>Functional gametes are therefore very rare, so mature seeds seldom develop. The breeder must repeat the $4x \times 2x$ cross to obtain new triploid seed.</p>
+<p><strong>Try it:</strong> A hexaploid (six-set) wheat has 42 chromosomes. Find $x$ and the number of chromosomes in a normal gamete. (Answer: $x = 7$; gametes carry 21.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

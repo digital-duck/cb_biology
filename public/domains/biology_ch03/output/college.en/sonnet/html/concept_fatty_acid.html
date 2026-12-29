@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,19 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="fatty-acid">Fatty Acid</h2>
-<p><strong>Definition.</strong> A fatty acid is a carboxylic acid, $\text{R–COOH}$, in which $R$ is a long, unbranched hydrocarbon chain, typically containing between 12 and 24 carbon atoms. The molecule has two chemically distinct regions: a polar, hydrophilic carboxyl head ($-\text{COOH}$) and a nonpolar, hydrophobic hydrocarbon tail. Fatty acids are classified by the saturation of their tail. A <strong>saturated</strong> fatty acid contains only single bonds between carbon atoms, so each carbon (except the terminal $-\text{COOH}$) is bonded to the maximum possible number of hydrogens, giving the chain a straight, flexible shape. An <strong>unsaturated</strong> fatty acid contains one or more carbon–carbon double bonds, which introduces a rigid kink at each double bond (in the common <em>cis</em> configuration) and reduces the number of hydrogen atoms relative to a saturated chain of the same length.</p>
-<p><strong>Worked example.</strong> Consider palmitic acid, $\text{CH}_3(\text{CH}_2)_{14}\text{COOH}$, with molecular formula $\text{C}_{16}\text{H}_{32}\text{O}_2$. Since every internal carbon–carbon bond is single, this is a saturated fatty acid. Compare it to oleic acid, $\text{C}_{18}\text{H}_{34}\text{O}_2$, which has one double bond ($\Delta^9$). The general formula for a saturated fatty acid with $n$ carbons is $\text{C}_n\text{H}_{2n}\text{O}_2$; each additional double bond removes two hydrogens, giving $\text{C}_n\text{H}_{2n-2k}\text{O}_2$ for $k$ double bonds. This formula follows directly from counting degrees of unsaturation, since each ring or $\pi$-bond reduces the saturated hydrogen count by exactly 2.</p>
-<p><strong>Key theorem (esterification).</strong> When three fatty acid molecules condense with one glycerol molecule ($\text{C}_3\text{H}_8\text{O}_3$) via ester-bond formation, three water molecules are released:</p>
-$$\text{glycerol} + 3\,\text{fatty acid} \rightarrow \text{triglyceride} + 3\,\text{H}_2\text{O}.$$
-<p>This dehydration synthesis is reversible by hydrolysis, which regenerates glycerol and free fatty acids.</p>
-<p><strong>Lab cell (SymPy).</strong></p>
-<pre><code>from sympy import symbols, Eq, solve
-
-n, k = symbols('n k', positive=True, integer=True)
-H = 2*n - 2*k  # hydrogens in C_n H_(2n-2k) O2
-print(H.subs({n: 18, k: 1}))  # oleic acid: expect 34</code></pre>
+<p><strong>Definition.</strong> A fatty acid is a long, usually unbranched hydrocarbon chain ending in a carboxyl group ($-\text{COOH}$). The chain is nonpolar and hydrophobic, while the carboxyl group is polar. Natural fatty acids typically have an even number of carbons, often 12 to 24.</p>
+<li><strong>Saturated</strong> fatty acids have no carbon–carbon double bonds. Their straight chains pack tightly, so fats rich in them (butter) tend to be solid at room temperature.</li>
+<li><strong>Unsaturated</strong> fatty acids have one or more $\text{C=C}$ bonds. Natural double bonds are usually <em>cis</em>, which puts a kink in the chain. Kinked chains pack poorly, so these fats (olive oil) tend to be liquid.</li>
+<p>Three fatty acids join one glycerol by <strong>dehydration synthesis</strong>, forming three ester linkages and releasing three water molecules. The product is a triglyceride (fat).</p>
+<p>The shorthand $18{:}1$ means 18 carbons and 1 double bond.</p>
+<p><strong>Worked example.</strong> <em>Write the formula for stearic acid $(18{:}0)$ and oleic acid $(18{:}1)$.</em></p>
+<p>A saturated fatty acid has the general formula $\text{C}_n\text{H}_{2n}\text{O}_2$, so stearic acid is $\text{C}_{18}\text{H}_{36}\text{O}_2$. Each double bond removes two hydrogens, so oleic acid is $\text{C}_{18}\text{H}_{34}\text{O}_2$. Although they differ by only two hydrogens, stearic acid melts near $69^\circ\text{C}$ and oleic acid near $13^\circ\text{C}$. At room temperature, one is solid and the other liquid.</p>
+<p><strong>Problem-solving application.</strong> <em>A triglyceride is made from glycerol $(\text{C}_3\text{H}_8\text{O}_3)$ and three palmitic acids $(16{:}0)$. What is its molecular formula?</em></p>
+<li>Find the fatty acid formula: $\text{C}_{16}\text{H}_{32}\text{O}_2$.</li>
+<li>Add the reactants: three acids give $\text{C}_{48}\text{H}_{96}\text{O}_6$. Adding glycerol gives $\text{C}_{51}\text{H}_{104}\text{O}_9$.</li>
+<li>Subtract the water released, $3\,\text{H}_2\text{O}$.</li>
+<p>The result is $\text{C}_{51}\text{H}_{98}\text{O}_6$.</p>
+<p><strong>Try this reasoning.</strong> A cell membrane's lipids also contain fatty acid tails. If an organism moves to a colder environment, should it increase the proportion of saturated or unsaturated tails? Cold makes molecules move less and pack more tightly, which stiffens the membrane. Adding <strong>unsaturated</strong> tails counteracts this, because their kinks keep neighboring chains apart and preserve fluidity. Many bacteria, plants, and fish adjust their lipids in exactly this way.</p>
+<figure class="cb-figure">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Rasyslami.jpg" alt="Structural models comparing saturated and unsaturated fatty acids" class="cb-figure-img">
+  <figcaption>Comparison of fatty acid structures, showing how double bonds bend the chain. Source: <a href="https://commons.wikimedia.org/wiki/File:Rasyslami.jpg">Wikimedia Commons, File:Rasyslami.jpg</a>, public domain.</figcaption>
+</figure>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

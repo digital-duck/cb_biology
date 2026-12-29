@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Haart | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="haart">Haart</h2>
+<p><strong>HAART</strong>（高效抗逆转录病毒治疗，highly active antiretroviral therapy）是同时联用多种药物、在HIV复制周期的不同环节进行阻断的治疗方案。经典组合是“2种核苷类逆转录酶抑制剂（NRTI）+ 1种其他类别药物”，第三种药物目前多首选整合酶抑制剂。主要靶点包括：病毒进入细胞、逆转录（RNA→DNA）、整合（病毒DNA插入宿主基因组）和成熟（蛋白酶切割病毒蛋白前体）。</p>
+<p>联合用药的关键原因是：HIV的逆转录酶缺乏校对功能，突变频繁。单药治疗时，耐药突变株会很快被“筛选”出来；而病毒要在多药联合下存活，通常必须同时携带多个耐药突变，概率极低。HAART能把血浆病毒载量压到检测下限以下，使CD4⁺T细胞回升，但<strong>不能治愈</strong>，因为病毒仍潜伏在记忆T细胞等“病毒库”中。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 假设每个新生病毒基因组对某一药物产生耐药突变的概率约为 $3\times10^{-5}$，感染者每天产生约 $10^{10}$ 个病毒颗粒。比较单药与三药联合时，每天预期出现的完全耐药病毒数（假设各突变相互独立，且无交叉耐药）。</p>
+<p><strong>解：</strong></p>
+<p>单药：</p>
+$$10^{10}\times 3\times10^{-5}=3\times10^{5}$$
+<p>三药：</p>
+$$10^{10}\times(3\times10^{-5})^{3}=2.7\times10^{-4}$$
+<p><strong>结论：</strong> 单药治疗下，每天都有大量耐药病毒产生；三药联合下，平均约需 $3700$ 天（约10年）才出现一个。这是简化模型，但说明了耐药概率按“相乘”而非“相加”降低。病毒复制被抑制后，新病毒数大减，实际风险更低。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 患者接受HAART六个月后病毒载量检测不到。一年后病毒载量反弹，患者承认经常漏服药物。应如何分析？</p>
+<li><strong>找原因：</strong> 漏服使血药浓度下降，病毒恢复复制；残存的药物浓度又对耐药株形成选择压力。</li>
+<li><strong>考虑药物差异：</strong> 各药半衰期不同。停药后，长半衰期药物可能单独残留，相当于“变相单药治疗”。</li>
+<li><strong>制定对策：</strong> 先做基因型耐药检测，再据结果决定是否换药；同时改善依从性，例如改用每日一片的复方制剂。</li>
+<p><strong>自测：</strong> 若只把两种作用于逆转录酶的药物联用，且一个突变就能同时抵抗两者，联合用药的优势还在吗？</p>
+<p><strong>提示：</strong> 这就是交叉耐药。此时两个耐药事件不再独立，概率不能相乘，联合的屏障大大降低。因此选药时不能只数药物种类，还要看它们的耐药突变是否重叠。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

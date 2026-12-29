@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="endosymbiotic-theory">Endosymbiotic Theory</h2>
-<p>Endosymbiotic theory holds that mitochondria and chloroplasts — the organelles that power eukaryotic cells — originated as free-living prokaryotes that were engulfed by a host cell. Rather than being digested, the engulfed cell survived inside its host, and over evolutionary time the two partners became mutually dependent: the host supplied protection and nutrients, while the endosymbiont supplied metabolic output (ATP from respiration, or sugars from photosynthesis). Lynn Margulis argued in the 1960s–70s that this was not a metaphorical partnership but a literal merger of two genomes, with control of shared metabolic pathways gradually distributed between the host nucleus and the organelle's own reduced genome.</p>
-<p>The evidence is what makes the theory a satisfying case study rather than speculation. Mitochondria and chloroplasts have their own circular DNA, resembling bacterial chromosomes rather than the linear, histone-wrapped chromosomes of the eukaryotic nucleus. They divide by binary fission, independent of the cell cycle. They have double membranes — the inner one thought to be the original bacterial membrane, the outer one derived from the host's engulfing vacuole. Their ribosomes are structurally closer to bacterial (70S) ribosomes than to the eukaryotic cytoplasmic (80S) type. And gene-sequence comparisons place mitochondrial DNA close to alphaproteobacteria and chloroplast DNA close to cyanobacteria.</p>
-<p>Applying the theory as a problem-solving tool means using it to explain otherwise puzzling observations. Consider: why does a defect in mitochondrial function sometimes fail to show classic Mendelian inheritance patterns, instead appearing only in offspring of an affected mother? Endosymbiotic theory predicts this directly — mitochondria carry their own genome, inherited almost exclusively through the cytoplasm of the egg cell, bypassing nuclear inheritance rules entirely. A student asked to diagnose a suspiciously non-Mendelian pedigree should first check whether the trait maps to a metabolic, energy-related phenotype; if so, cytoplasmic (mitochondrial) inheritance is a stronger hypothesis than an autosomal one.</p>
-<p>The theory also explains why organelle genomes are so small compared to their free-living ancestors: most of the original bacterial genes were transferred to the host nucleus over time, a process called endosymbiotic gene transfer, leaving organelles metabolically capable but genetically dependent on the cell they once merely inhabited.</p>
+<p><strong>Endosymbiotic theory</strong> holds that mitochondria and chloroplasts descend from free-living bacteria that were taken into a host cell and became permanent residents. Lynn Margulis developed and championed the theory beginning in 1967, building on earlier proposals. Mitochondria trace to alphaproteobacteria (or a close relative), and chloroplasts to cyanobacteria. Current evidence suggests the host that acquired mitochondria was an archaeon.</p>
+<p>The partnership began between two genetically independent organisms. Over many generations, many of the endosymbiont's genes were lost or transferred to the host nucleus. Today the two genomes <em>jointly</em> control pathways such as cellular respiration, and neither the cell's nucleus nor the organelle can run them alone.</p>
+<h3 id="worked-example-weighing-the-evidence">Worked example: weighing the evidence</h3>
+<p><strong>Question:</strong> A human mitochondrion has its own DNA. Does this mean it could survive outside the cell?</p>
+<p><strong>Step 1: Identify the evidence for bacterial ancestry.</strong> Mitochondria have circular DNA, bacteria-like ribosomes, and a double membrane, and they arise by division of existing mitochondria. Their gene sequences also group with those of bacteria.</p>
+<p><strong>Step 2: Check for independence.</strong> Human mitochondrial DNA has only 37 genes, encoding just 13 proteins. A mitochondrion uses more than 1,000 different proteins.</p>
+<p><strong>Step 3: Conclude.</strong> No. Most mitochondrial proteins are encoded in the nucleus, made in the cytosol, and imported. Having DNA reflects ancestry, not self-sufficiency.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You discover a photosynthetic protist whose chloroplast is surrounded by <em>four</em> membranes. Between the second and third membranes (counting from the outside) lies a tiny nucleus-like structure containing eukaryotic genes. Explain its origin.</p>
+<p><strong>Strategy:</strong> Treat each genome and membrane as a clue to a past cell.</p>
+<li>A typical chloroplast has two membranes, derived from the cyanobacterium's envelope.</li>
+<li>Eukaryotic genes outside those two membranes indicate that another <em>eukaryote</em> was once there.</li>
+<li>The likely explanation is <strong>secondary endosymbiosis</strong>: a eukaryote engulfed a photosynthetic alga that already had a chloroplast. The small structure, called a <em>nucleomorph</em>, is the remnant of the alga's nucleus. The extra membranes correspond to the alga's plasma membrane and the host's engulfing membrane.</li>
+<p><strong>Test your prediction:</strong> Nucleomorph genes should be most similar to algal nuclear genes, while chloroplast genes should group with cyanobacteria. Cryptophytes and chlorarachniophytes show exactly this pattern.</p>
+<p><strong>Your turn:</strong> An antibiotic that blocks bacterial ribosomes can also impair human mitochondria. Use endosymbiotic theory to explain why.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

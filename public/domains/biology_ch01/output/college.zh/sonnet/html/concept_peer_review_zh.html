@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peer Review | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="peer-review">Peer Review</h2>
+<p><strong>同行评审（peer review）</strong>是指由同一领域的专家在论文发表或经费批准之前，对研究的<strong>原创性</strong>（是否提供新知识）、<strong>重要性</strong>（问题是否值得研究）、<strong>逻辑性</strong>（结论是否由证据支持）和<strong>严谨性</strong>（方法、对照与分析是否周全）进行评价。评审者提出意见和建议，最终决定通常由期刊编辑或资助机构作出。评审能筛查明显缺陷，但不能保证结论正确，通常也不会重复实验。</p>
+<p>常见形式包括单盲（作者不知道评审者身份）、双盲（双方匿名）和公开评审（身份公开或评审意见公开）。</p>
+<h3 id="示例分析">示例分析</h3>
+<p>某投稿称："某植物提取物能抑制细菌生长。"实验设计是：在一个培养皿中加入溶于乙醇的提取物，另一个不加任何物质；24小时后，前者菌落较少。</p>
+<p>评审者会逐项检查：</p>
+<li><strong>对照</strong>：乙醇本身可能抑菌，应增设"只加等量乙醇"的溶剂对照。</li>
+<li><strong>重复</strong>：每组只有一个培养皿，无法区分处理效应与偶然差异。应设置多个独立重复，并做统计分析。</li>
+<li><strong>测量</strong>："较少"过于模糊，应报告菌落数或抑菌圈直径。</li>
+<li><strong>结论范围</strong>：即使结果成立，也只能说明它在该实验条件下抑制了所测菌株，不能推出它可用于治疗人类感染。</li>
+<p>合理的处理意见是"大修"：研究问题有价值，但现有数据不足以支持结论。</p>
+<pre class="mermaid">flowchart TD
+    A["作者投稿"] --> B{"编辑初审"}
+    B -->|"不符合要求"| C["拒稿"]
+    B -->|"送审"| D["同行专家评审"]
+    D --> E{"编辑决定"}
+    E -->|"需要修改"| F["作者修改并回应"]
+    F --> D
+    E -->|"接收"| G["发表"]
+    E -->|"拒绝"| C</pre>
+<p><em>期刊同行评审的典型流程：修改稿可能经历多轮评审。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到"评价这项研究"类题目时，可依次追问：研究问题是什么？自变量、因变量和控制变量是什么？对照与重复是否充分？结论是否超出了数据？然后针对每个缺陷给出<strong>具体的改进办法</strong>。</p>
+<p><strong>练习</strong>：一项研究发现，每天喝绿茶的人血压较低，作者据此断言"绿茶能降血压"。请写出评审意见。</p>
+<p><strong>参考思路</strong>：这是观察性研究，相关不等于因果。喝绿茶的人可能同时运动更多或饮食更健康（混杂变量）。作者应控制这些因素，或开展随机对照试验；否则结论应改为"饮用绿茶与较低血压相关"。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

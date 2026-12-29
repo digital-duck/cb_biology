@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardiomyocytes | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cardiomyocytes">Cardiomyocytes</h2>
+<p><strong>定义</strong></p>
+<p>心肌细胞（cardiomyocytes）是构成心肌、负责心脏收缩的横纹肌细胞。它们较短、常有分支，通常含一至两个位于中央的细胞核，并富含线粒体，以持续进行有氧呼吸供能。相邻细胞以<strong>闰盘</strong>（intercalated disks）相连，其中有两类关键结构：</p>
+<li><strong>桥粒与黏着连接</strong>：承受机械拉力，防止细胞在收缩时被扯开。</li>
+<li><strong>缝隙连接</strong>：允许离子直接流入邻近细胞，使电信号迅速扩散，心肌因而能像一个整体（功能性合胞体）那样收缩。</li>
+<p>心肌收缩是不随意的。节律由窦房结的起搏细胞自发产生，神经和激素只调节其快慢与强弱。动作电位到达后，少量 $\mathrm{Ca^{2+}}$ 经 L 型钙通道进入细胞，再触发肌浆网释放更多 $\mathrm{Ca^{2+}}$（钙诱导钙释放），使肌丝滑动。</p>
+<p><strong>例题</strong></p>
+<p><em>问题：</em> 某人静息心率为每分钟 75 次。心室肌细胞的不应期约为 $0.25\ \mathrm{s}$。一个心动周期有多长？这对心脏泵血有何意义？</p>
+<p><em>解答：</em></p>
+<li>心动周期 $T = \dfrac{60\ \mathrm{s}}{75} = 0.80\ \mathrm{s}$。</li>
+<li>不应期约占周期的 $0.25/0.80 \approx 31\%$。在此期间，细胞不能被正常刺激再次激活。</li>
+<li>不应期几乎覆盖整个收缩过程，所以下一次收缩开始前，细胞已进入舒张。因此心肌不会像骨骼肌那样发生<strong>强直收缩</strong>，心室才有时间重新充血。</li>
+<p><strong>解题应用</strong></p>
+<p>分析心肌问题时，可沿着“电信号 → 缝隙连接传导 → $\mathrm{Ca^{2+}}$ 内流 → 收缩”逐环排查。</p>
+<p><em>情境一：</em> 将离体心肌和骨骼肌分别放入无 $\mathrm{Ca^{2+}}$ 的溶液中，再给予电刺激。哪一个会很快停止收缩？</p>
+<p><em>分析：</em> 心肌。它的钙释放依赖细胞外 $\mathrm{Ca^{2+}}$ 内流来触发；骨骼肌则通过膜上电压感受器与肌浆网的机械偶联释放钙，短时间内仍可收缩。</p>
+<p><em>情境二：</em> 心肌缺血使局部缝隙连接关闭，会有什么后果？</p>
+<p><em>分析：</em> 电信号在该区域传导减慢或受阻，各部分收缩不再同步，泵血效率下降。信号还可能绕行并重新激活已恢复的组织，形成折返性心律失常。</p>
+<p><strong>自测：</strong> 若某突变削弱了桥粒，但缝隙连接起初正常，最先受损的是电传导还是机械连接？为什么长期剧烈运动可能加重病情？（提示：考虑细胞承受的拉力。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Depolarization Repolarization | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="depolarization-repolarization">Depolarization Repolarization</h2>
+<p><strong>Depolarization</strong> is a change in membrane potential that makes the inside of a cell less negative than at rest, often briefly positive. <strong>Repolarization</strong> is the return toward the negative resting potential. In a typical neuron, an action potential runs as follows:</p>
+<li><strong>Rest (about $-70$ mV).</strong> The membrane is far more permeable to $\text{K}^+$ than to $\text{Na}^+$.</li>
+<li><strong>Threshold (about $-55$ mV).</strong> A stimulus opens enough voltage-gated $\text{Na}^+$ channels to make the process self-reinforcing.</li>
+<li><strong>Depolarization.</strong> $\text{Na}^+$ rushes <em>in</em>, which opens still more $\text{Na}^+$ channels. The voltage climbs to about $+30$ mV.</li>
+<li><strong>Repolarization.</strong> $\text{Na}^+$ channels inactivate, and slower voltage-gated $\text{K}^+$ channels open, letting $\text{K}^+$ flow <em>out</em>.</li>
+<li><strong>Hyperpolarization.</strong> $\text{K}^+$ channels close slowly, so the voltage briefly dips below rest before recovering.</li>
+<p>The $\text{Na}^+/\text{K}^+$ pump maintains the concentration gradients over the long term, but it does <em>not</em> cause the rapid repolarization.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A recording shows a neuron rising from $-55$ mV to $+30$ mV in $0.5$ ms, then falling to $-70$ mV in another $1.0$ ms. Find the average rate of each phase.</p>
+$$\text{Depolarization: } \frac{30 - (-55)}{0.5} = +170 \text{ mV/ms}$$
+$$\text{Repolarization: } \frac{-70 - 30}{1.0} = -100 \text{ mV/ms}$$
+<p>The sign gives the direction of change. The faster rise reflects the explosive positive feedback of $\text{Na}^+$ channel opening.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A toxin blocks voltage-gated $\text{K}^+$ channels. Predict its effect on the action potential.</p>
+<p><strong>Strategy:</strong> Identify which phase depends on the affected channel, then trace the consequences.</p>
+<li><strong>Depolarization</strong> depends mainly on $\text{Na}^+$ channels, so the upstroke is largely unchanged.</li>
+<li><strong>Repolarization</strong> loses its major outward $\text{K}^+$ current. It still occurs, because $\text{Na}^+$ channels inactivate and $\text{K}^+$ leak channels remain open, but it is much slower.</li>
+<li><strong>Consequence:</strong> The action potential broadens. At an axon terminal, this keeps voltage-gated $\text{Ca}^{2+}$ channels open longer, increasing neurotransmitter release.</li>
+<p><strong>Check your reasoning:</strong> How would a $\text{Na}^+$ channel blocker, such as tetrodotoxin, differ? It would prevent the rapid depolarization itself. With enough channels blocked, a stimulus produces no action potential, so there is no repolarization phase to observe.</p>
+<p>When solving similar problems, ask three questions: Which ion is moving? In which direction? What happens to the voltage if that movement is blocked or enhanced?</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

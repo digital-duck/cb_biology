@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blotting Techniques | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blotting-techniques">Blotting Techniques</h2>
+<p><strong>印迹技术（blotting）</strong>是指先用凝胶电泳按大小分离生物大分子，再将其原位转移到尼龙膜或硝酸纤维素膜上，最后用特异性探针检测目标分子的方法。<strong>Southern 印迹</strong>检测 DNA，<strong>Northern 印迹</strong>检测 RNA。</p>
+<p>基本流程如下：</p>
+<li><strong>样品处理</strong>：Southern 印迹先用限制性内切酶切割基因组 DNA；Northern 印迹直接分离 RNA。</li>
+<li><strong>电泳</strong>：片段越小，迁移越快。RNA 需在变性条件（如含甲醛的凝胶）下电泳，以消除二级结构。</li>
+<li><strong>转膜</strong>：DNA 要先在胶中用碱变性为单链，再通过毛细作用或电转移到膜上，条带的相对位置保持不变。</li>
+<li><strong>固定与杂交</strong>：用紫外线或烘烤固定核酸，经封闭（预杂交）后加入带标记的单链探针，探针按碱基互补配对结合目标序列。</li>
+<li><strong>洗膜与显影</strong>：洗去非特异性结合的探针，再检测放射性、荧光或化学发光信号。</li>
+<p><strong>例题</strong>：某线性 DNA 区域上有三个 EcoRI 位点，依次位于 0、4 和 10 kb 处。某突变使 4 kb 处的位点消失。若探针只与 4–10 kb 之间的序列互补，Southern 印迹结果如何？</p>
+<p><strong>解答</strong>：正常等位基因被切成 4 kb 和 6 kb 两段，探针只识别 6 kb 片段。突变等位基因保留一个 10 kb 片段。因此：</p>
+<li>正常纯合子：仅有 6 kb 条带</li>
+<li>杂合子：6 kb 和 10 kb 两条带</li>
+<li>突变纯合子：仅有 10 kb 条带</li>
+<p>注意，4 kb 片段虽然在膜上，但不与探针杂交，所以看不见。</p>
+<p><strong>解题应用</strong>：分析印迹结果时，可依次追问三个问题。</p>
+<li><strong>检测什么？</strong> 判断基因拷贝数或限制性位点变化，用 Southern；判断基因是否转录、转录本大小及相对表达量，用 Northern。</li>
+<li><strong>条带位置说明什么？</strong> 它反映片段大小。例如，同一基因的 Northern 印迹在脑组织中显示 2.0 kb 条带，在肝脏中显示 2.6 kb 条带，可能源于选择性剪接，也可能源于不同的转录起始或加尾位点，需进一步实验区分。</li>
+<li><strong>条带强度可信吗？</strong> 比较表达量前，应检查内参（如管家基因 mRNA 或 rRNA），确认各泳道上样量一致。若目标条带强度增至 2 倍，内参也增至 2 倍，则校正后的表达量并无变化。</li>
+<p>若完全没有信号，不能直接断定目标不存在，还应检查阳性对照、转膜效率、探针标记和洗膜条件（温度过高或盐浓度过低会使洗脱过于严格）。</p>
+<pre class="mermaid">flowchart LR
+    A["提取 DNA 或 RNA"] --> B["凝胶电泳分离"]
+    B --> C["转移到尼龙膜"]
+    C --> D["固定与封闭"]
+    D --> E["标记探针杂交"]
+    E --> F["洗膜"]
+    F --> G["信号检测"]</pre>
+<p><em>图：Southern 与 Northern 印迹的共同流程（DNA 样品需先酶切，并在转膜前变性）。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

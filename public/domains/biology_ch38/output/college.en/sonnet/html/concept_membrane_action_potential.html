@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membrane Action Potential | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="membrane-action-potential">Membrane Action Potential</h2>
+<p>A <strong>membrane potential</strong> is the voltage across a cell membrane, measured inside relative to outside. It arises because ion concentrations differ on the two sides and the membrane is selectively permeable. The Na⁺/K⁺ pump maintains high K⁺ inside and high Na⁺ outside. A resting neuron sits near $-70$ mV, mainly because it is far more permeable to K⁺ than to Na⁺.</p>
+<p>An <strong>action potential</strong> is a brief, all-or-none reversal of this voltage:</p>
+<li><strong>Depolarization:</strong> A stimulus raises the voltage to threshold (about $-55$ mV). Voltage-gated Na⁺ channels open, Na⁺ rushes in, and the voltage climbs to about $+30$ mV.</li>
+<li><strong>Repolarization:</strong> Na⁺ channels inactivate while voltage-gated K⁺ channels open, letting K⁺ leave.</li>
+<li><strong>Hyperpolarization:</strong> K⁺ channels close slowly, so the voltage briefly dips below resting level.</li>
+<p>The signal propagates because incoming Na⁺ spreads along the axon and brings the next patch to threshold. Recently fired Na⁺ channels are temporarily inactivated (the <strong>refractory period</strong>), so the signal travels forward from its starting point.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>The <strong>Nernst equation</strong> gives the voltage at which one ion has no net movement. For a $+1$ ion at 37 °C:</p>
+$$E_{\text{ion}} = 61.5 \text{ mV} \times \log_{10}\frac{[\text{ion}]_{\text{out}}}{[\text{ion}]_{\text{in}}}$$
+<p>For K⁺ (5 mM outside, 140 mM inside):</p>
+$$E_K = 61.5 \log_{10}(5/140) \approx -89 \text{ mV}$$
+<p>For Na⁺ (145 mM outside, 12 mM inside):</p>
+$$E_{Na} = 61.5 \log_{10}(145/12) \approx +67 \text{ mV}$$
+<p>The membrane potential moves toward the equilibrium potential of whichever ion it is most permeable to. This explains the swing toward $E_{Na}$ during depolarization and back toward $E_K$ during repolarization.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A patient's extracellular K⁺ rises from 5 to 10 mM (hyperkalemia). How does this affect neurons and heart muscle cells?</p>
+<p><strong>Step 1: Recalculate.</strong></p>
+$$E_K = 61.5 \log_{10}(10/140) \approx -70 \text{ mV}$$
+<p><strong>Step 2: Compare.</strong> $E_K$ has risen by about 19 mV. Because resting potential depends strongly on K⁺, the cell also depolarizes, moving closer to threshold, though by an amount that depends on its permeability to other ions.</p>
+<p><strong>Step 3: Predict.</strong> You might expect cells simply to fire more easily, and a mild rise can do this. However, <em>sustained</em> depolarization inactivates some Na⁺ channels, which cannot recover until the membrane repolarizes adequately. Action potentials then rise more slowly and conduct poorly, and may fail altogether. In the heart, this can cause dangerous arrhythmias.</p>
+<p><strong>Strategy:</strong> For similar problems, identify which concentration or channel changed, determine how the voltage shifts, and then ask how that shift affects channel opening <em>and</em> recovery.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

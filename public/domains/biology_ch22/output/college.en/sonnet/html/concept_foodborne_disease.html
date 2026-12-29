@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodborne Disease | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="foodborne-disease">Foodborne Disease</h2>
+<p>A <strong>foodborne disease</strong> is an illness caused by eating food contaminated with pathogenic bacteria, viruses, or parasites, or with the toxins some of them produce. How the agent causes harm helps predict when symptoms begin:</p>
+<p>| Mechanism | What happens | Typical onset | Example | |---|---|---|---| | Intoxication | You swallow toxin already made in the food | Minutes to hours | <em>Staphylococcus aureus</em> | | Toxin-mediated infection | Swallowed microbes release toxin in the gut | Often 6 hours to a few days | <em>Clostridium perfringens</em> | | Infection | Microbes multiply in the body and may invade tissues | Often 12 hours to days or longer | <em>Salmonella</em>, norovirus, <em>Giardia</em> |</p>
+<h3 id="worked-example-tracing-an-outbreak">Worked Example: Tracing an Outbreak</h3>
+<p>After a picnic attended by 80 people, 33 develop vomiting about 3 hours after eating. Which food is the likely source?</p>
+<p>The <strong>attack rate</strong> is the fraction of a group that becomes ill. Comparing people who ate a food with those who did not gives the <strong>relative risk</strong>:</p>
+$$RR = \frac{\text{attack rate among those who ate the food}}{\text{attack rate among those who did not}}$$
+<p>| Food | Ill / ate it | Ill / did not eat it | $RR$ | |---|---|---|---| | Potato salad | 30/50 = 60% | 3/30 = 10% | 6.0 | | Chicken | 25/60 = 42% | 8/20 = 40% | 1.04 |</p>
+<p>People who ate potato salad were six times as likely to become ill, while chicken made almost no difference. The rapid onset and vomiting suggest an intoxication, with <em>S. aureus</em> a strong candidate. Laboratory testing of food and patient samples would be needed to confirm it.</p>
+<h3 id="problem-solving-application-why-did-reheating-fail">Problem-Solving Application: Why Did Reheating Fail?</h3>
+<p>Suppose a cook's hand transfers 100 <em>S. aureus</em> cells into a food left warm for 4 hours. If the population doubles every 30 minutes, it goes through $n = 8$ generations:</p>
+$$N = N_0 \times 2^n = 100 \times 2^8 = 25{,}600 \text{ cells}$$
+<p>After 6 hours ($n = 12$), there would be 409,600 cells. This model assumes ideal, unrestricted growth, but it shows why time matters.</p>
+<p>Reheating can kill <em>S. aureus</em> cells, but its toxins are heat-stable and can survive. Prevention must therefore stop toxin from forming: wash hands, keep cold food at or below 4 °C (40 °F) and hot food at or above 60 °C (140 °F), and limit time between these temperatures to 2 hours.</p>
+<p><strong>Try it:</strong> Diarrhea begins 3 days after a meal. Is preformed toxin a likely explanation? Which foods should investigators ask about? (Preformed toxin is unlikely; an infection fits better. Ask about meals over several days, not only the most recent one.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="genomics">Genomics</h2>
-<p>Genomics is the study of an organism's entire genome — the complete set of DNA, including all genes and the vast stretches of non-coding sequence between them — along with how that sequence is organized, regulated, and compared across species. Where classical genetics examines one gene at a time (how a mutation in a single gene affects a single trait), genomics takes a systems view: it asks how thousands of genes interact, turn on and off together, and evolve as a coordinated whole. This shift became possible only after sequencing technology matured enough to read entire genomes cheaply and quickly, turning biology into a data-intensive science.</p>
-<p><strong>Worked example.</strong> The human genome contains about 3.2 billion DNA base pairs, encoding roughly 20,000 protein-coding genes — surprisingly close to the number found in a mustard plant. This puzzle, sometimes called the "gene count paradox," is resolved by genomics: human complexity comes less from having more genes than from regulatory sophistication. A single human gene can produce multiple protein variants through alternative splicing, and genes are switched on or off by regulatory DNA that makes up most of the genome. Comparing the human genome to the chimpanzee genome (about 98.8% identical at the sequence level) shows that small changes concentrated in regulatory regions, rather than in the genes themselves, account for large differences in development and brain organization.</p>
-<p><strong>Problem-solving application.</strong> Genomics is now a diagnostic and engineering tool. In clinical genomics, a patient's exome (the protein-coding 1–2% of the genome) is sequenced and compared against a reference genome to flag variants linked to disease — a filtering problem: of millions of differences, which few are functionally relevant? Bioinformatics pipelines answer this by cross-referencing variant databases and predicting protein-structure impact. In agriculture, comparative genomics identifies gene variants for drought resistance across crop relatives, guiding targeted breeding instead of trial-and-error selection. In public health, genomic surveillance tracks how a virus's genome mutates in real time, informing vaccine updates. In each case, the practical skill is the same: given a genome as a dataset, formulate a precise question, and use comparison, alignment, or filtering to extract an actionable answer from billions of letters of code.</p>
+<p><strong>Genomics</strong> is the study of entire genomes: the complete set of DNA in an organism, including its genes, noncoding regions, sequence, organization, and interactions. Classical genetics usually follows one gene at a time. Genomics looks at all genes at once and compares them across individuals and species.</p>
+<p>Genomics has three main branches:</p>
+<li><strong>Structural genomics</strong> determines the sequence and physical organization of a genome. This includes locating genes, repeats, and regulatory regions.</li>
+<li><strong>Functional genomics</strong> asks what the sequences do. It uses tools such as RNA-seq (which measures gene expression) and CRISPR screens (which disrupt genes to test their roles).</li>
+<li><strong>Comparative genomics</strong> aligns genomes from different species or individuals to find conserved sequences and variation.</li>
+<p>Genomes vary widely in size and in how densely they are packed with genes. Bacteria are compact, with about 88% of the <em>E. coli</em> genome coding for protein or RNA. The human genome is about 3.1 billion base pairs, and only about 1–2% of it codes for protein. Genome size does not predict organism complexity. Some amoebas and plants have genomes many times larger than ours.</p>
+<p>Most sequencing technologies read short fragments, so the reads must be assembled computationally. Coverage is the average number of reads that overlap any one base:</p>
+$$C = \frac{N \times L}{G}$$
+<p>Here $N$ is the number of reads, $L$ is the read length, and $G$ is the genome size.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>You sequence a bacterial genome of $G = 5.0 \times 10^6$ bp using $N = 1.0 \times 10^6$ reads of length $L = 150$ bp.</p>
+$$C = \frac{(1.0\times10^6)(150)}{5.0\times10^6} = 30\times$$
+<p>Each base is read about 30 times on average. This is enough for reliable assembly and for distinguishing true variants from sequencing errors.</p>
+<h3 id="problem-solving-application-comparative-genomics">Problem-solving application: comparative genomics</h3>
+<p>Suppose a newly sequenced soil bacterium has a gene whose product is 62% identical in amino-acid sequence to a known nitrogenase subunit in another species. How should you interpret this?</p>
+<li><strong>Assess the match.</strong> Sequence similarity this high is very unlikely by chance. It suggests the two genes are <em>homologs</em>, meaning they descend from a common ancestor.</li>
+<li><strong>Check the context.</strong> Look at neighboring genes. If the nitrogenase genes in both genomes sit in a similar cluster, called conserved synteny, the evidence for shared function is stronger.</li>
+<li><strong>Form a hypothesis.</strong> The new bacterium may be able to fix nitrogen.</li>
+<li><strong>Test it.</strong> Use functional genomics. Grow the bacterium in nitrogen-free medium, and compare growth with a strain in which the gene is deleted.</li>
+<p>This pattern is called <em>annotation by homology</em>, and it is how most newly sequenced genes are first given a predicted function. The prediction is only a hypothesis until an experiment supports it. Similarity can mean different things. Paralogs, which arise from gene duplication, may have diverged to do different jobs.</p>
+<p>Genomics now supports many fields. These include tracing pathogen outbreaks, identifying cancer-driving mutations, reconstructing evolutionary relationships, and finding variants linked to inherited disease.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

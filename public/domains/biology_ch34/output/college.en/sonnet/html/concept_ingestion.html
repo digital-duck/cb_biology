@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="ingestion">Ingestion</h2>
-<p>Ingestion is the process of taking food, liquids, or other substances into the body through the mouth, marking the first step of digestion. It is a mechanical and voluntary act—governed by conscious muscular control of the lips, jaw, and tongue—that precedes the largely involuntary processes (secretion, mixing, propulsion) that follow it further down the digestive tract. Ingestion is not synonymous with digestion: swallowing a vitamin capsule is ingestion, but the capsule is not "digested" until enzymes break it down.</p>
-<p><strong>Worked example.</strong> Consider chewing a piece of bread. The teeth mechanically shear and grind it, increasing its surface area, while saliva—released as soon as the food enters the mouth—moistens it into a cohesive mass called a bolus. The tongue then positions the bolus at the back of the mouth, triggering the swallowing reflex, which pushes it into the pharynx and esophagus. Every step here—chewing and moistening—happens while the food is still being "ingested" in the broader physiological sense, illustrating why ingestion is often treated as a distinct stage rather than a single instant.</p>
-<p><strong>Problem-solving application.</strong> Suppose a patient has difficulty ingesting solid food due to a swallowing disorder (dysphagia) but can still ingest liquids safely. A clinician or dietitian needs to redesign the patient's diet to ensure adequate caloric and nutrient intake without solid food. This requires reasoning through the ingestion pathway itself: what textures can pass safely through the mouth and pharynx without risk of food entering the airway instead of the esophagus? The practical solution is to modify food form—purees, thickened liquids, or nutrient-dense smoothies—so ingestion remains mechanically safe while nutritional needs are still met. This example shows why understanding ingestion as a discrete, controllable stage matters clinically: engineers designing feeding tubes, dietitians planning modified diets, and speech-language pathologists treating swallowing disorders all intervene specifically at this entry point of the digestive system, before any of the chemical breakdown processes further downstream even begin.</p>
+<p><strong>Ingestion</strong> is the act of taking food or liquid into the body through the mouth. It is the first stage of food processing, before the material is broken down, taken up by the body, or expelled.</p>
+<p>Ingestion only brings material <em>into the digestive tract</em>. A swallowed nutrient has not yet entered the body's tissues, because the tract is essentially a tube open to the outside at both ends. In humans, ingestion involves the lips, teeth, and tongue and is regulated partly by hunger and fullness signals. Chewing and mixing with saliva begin almost immediately, but they are part of breaking food down, not of ingestion itself.</p>
+<p>Other animals ingest food in different ways: baleen whales strain small prey from water, aphids suck fluids, caterpillars eat through the leaves they live on, and snakes swallow large prey whole.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>You bite into a cracker and eat it. Which events count as ingestion?</p>
+<li><strong>Biting off a piece and taking it into your mouth</strong> is ingestion. The food has moved from outside to inside the tract.</li>
+<li><strong>Chewing it</strong> is not ingestion. The food is already inside, and the pieces are simply getting smaller.</li>
+<li><strong>Saliva acting on the starch</strong> is not ingestion. It changes the food chemically.</li>
+<li><strong>Swallowing</strong> is not counted as a new intake here. It moves food that was already ingested farther along, toward the stomach.</li>
+<li><strong>Nutrients passing through the intestinal wall</strong> is not ingestion. This is the point at which they actually enter the body's tissues.</li>
+<p>A useful test is to ask what happened. In ingestion, food crosses from the outside world into the mouth. Events that change the food or move it onward come later.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A patient reports steady weight loss. A food diary shows they consume about $1200$ kilocalories per day, although their estimated daily need is $2000$ kilocalories. Is ingestion a likely problem?</p>
+<p><strong>Solution:</strong></p>
+$$2000 - 1200 = 800 \text{ kilocalories per day short}$$
+<p>Yes. The patient is taking in only $60\%$ of the estimated requirement, so too little food is entering the tract. A clinician would ask about appetite, mouth pain, difficulty swallowing, and access to food. This result does not rule out additional problems farther along the tract.</p>
+<p><strong>Try it:</strong> A stroke patient has a healthy stomach and intestine but cannot safely swallow, so a tube delivers liquid food directly into the stomach. Is the patient ingesting food by mouth, and can the body still use the food? <em>(Answer: No, the tube bypasses oral ingestion. The body can still use the food because the stomach and intestine can process it.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vq Mismatch | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="vq-mismatch">Vq Mismatch</h2>
+<p><strong>通气/血流比例失调</strong>（V/Q mismatch）是指肺内某些区域到达肺泡的气体量（通气量 $\dot V_A$）与流经周围毛细血管的血量（血流量 $\dot Q$）不相称，使气体交换效率下降。静息时全肺平均值约为：</p>
+$$\frac{\dot V_A}{\dot Q}\approx\frac{4\ \text{L/min}}{5\ \text{L/min}}=0.8$$
+<p>失调有两个方向，并非都形成死腔：</p>
+<li><strong>V/Q 偏高</strong>：有通气而血流不足。极端情况 $V/Q\to\infty$，即<strong>肺泡死腔</strong>。</li>
+<li><strong>V/Q 偏低</strong>：有血流而通气不足。极端情况 $V/Q=0$，即<strong>分流</strong>。</li>
+<h3 id="例题">例题</h3>
+<p>设左、右肺原本各获得通气 2 L/min、血流 2.5 L/min。现有血栓完全堵塞左肺动脉，全部血液改流右肺，通气分配暂时不变。两肺的 V/Q 各是多少？</p>
+<li>左肺：$2/0=\infty$（比值趋于无穷），吸入的气体无法参与交换，成为死腔。</li>
+<li>右肺：$2/5=0.4$，血流过多而通气相对不足，离开右肺的血液氧分压下降。</li>
+<p>可见，肺栓塞虽然首先制造死腔，引起<strong>低氧血症</strong>的重要原因之一却是其他区域出现了低 V/Q。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 某肺炎患者呼吸室内空气时血氧饱和度为 86%，吸氧后升至 97%。主要机制更像低 V/Q 还是分流？</p>
+<p><strong>分析：</strong> 低 V/Q 区域仍有少量通气，提高吸入氧浓度可明显提高其肺泡氧分压；分流区域的血液接触不到吸入气体，吸氧效果有限。因此本例更符合<strong>低 V/Q</strong>。</p>
+<p>注意，高 V/Q 区域无法完全“补偿”低 V/Q 区域：正常通气区域的血红蛋白已接近饱和，增加通气几乎不能让血液多携带氧。</p>
+<p><strong>问题二：</strong> 某患者动脉血二氧化碳分压 $P_{aCO_2}=40$ mmHg，混合呼出气 $P_{\bar ECO_2}=20$ mmHg。死腔占潮气量的比例是多少？</p>
+$$\frac{V_D}{V_T}=\frac{P_{aCO_2}-P_{\bar ECO_2}}{P_{aCO_2}}=\frac{40-20}{40}=0.5$$
+<p>即每次呼吸约一半气体未参与交换，高于常见的正常值（约 0.2–0.4），提示死腔增加。此时 $P_{aCO_2}$ 虽然正常，患者可能是靠加大总通气量才维持住的，不能据此认为肺功能正常。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

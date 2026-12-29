@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multiple Alleles | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="multiple-alleles">Multiple Alleles</h2>
+<p><strong>定义</strong>：复等位基因（multiple alleles）指<strong>在群体层面</strong>，同一基因座上存在三个或更多等位基因。二倍体个体在该基因座上最多只携带其中两个。这些等位基因之间常形成<strong>显性等级</strong>（dominance hierarchy），其中也可能包含共显性。若有 $n$ 种等位基因，可能的基因型数为 $\dfrac{n(n+1)}{2}$。</p>
+<p>经典例子是人类 ABO 血型，有 $I^A$、$I^B$、$i$ 三种主要等位基因：$I^A$ 与 $I^B$ 共显性，二者都对 $i$ 显性。因此共有 6 种基因型、4 种表型。</p>
+<p><strong>例题</strong>：家兔毛色由 $C$ 基因控制，显性等级为 $C > c^{ch} > c^h > c$，依次对应全色、青紫蓝（chinchilla）、喜马拉雅型和白化。杂交 $Cc^h \times c^{ch}c$，后代的表型比例是多少？</p>
+<li>亲本配子：第一只产生 $C$、$c^h$；第二只产生 $c^{ch}$、$c$。</li>
+<li>后代基因型各占 $\tfrac14$：$Cc^{ch}$、$Cc$、$c^{ch}c^h$、$c^hc$。</li>
+<li>按等级判断表型：前两种为全色，$c^{ch}c^h$ 为青紫蓝，$c^hc$ 为喜马拉雅型。</li>
+<p>因此，全色 : 青紫蓝 : 喜马拉雅 $= 2:1:1$，不会出现白化个体。</p>
+<pre class="mermaid">flowchart LR
+    A["C（全色）"] -->|显性于| B["c^ch（青紫蓝）"]
+    B -->|显性于| C["c^h（喜马拉雅型）"]
+    C -->|显性于| D["c（白化）"]</pre>
+<p><em>图示：家兔毛色复等位基因的显性等级，箭头由显性指向隐性。</em></p>
+<p><strong>解题应用</strong>：一位 A 型血女性与一位 B 型血男性的第一个孩子是 O 型血。他们的下一个孩子为 AB 型的概率是多少？</p>
+<p><strong>思路</strong>：先由子代反推亲代。O 型孩子的基因型必为 $ii$，说明父母各提供了一个 $i$。因此母亲为 $I^Ai$，父亲为 $I^Bi$。</p>
+<p>杂交 $I^Ai \times I^Bi$ 产生 $I^AI^B$、$I^Ai$、$I^Bi$、$ii$，各占 $\tfrac14$。所以下一个孩子为 AB 型的概率是 $\tfrac14$。每次生育相互独立，第一个孩子的血型只帮助我们推断亲代基因型，不会改变之后的概率。</p>
+<p><strong>解题步骤小结</strong>：</p>
+<li>写出显性等级；</li>
+<li>利用隐性纯合个体反推亲代基因型；</li>
+<li>列出配子与棋盘格；</li>
+<li>将基因型按等级归并为表型。</li>
+<p>注意区分：复等位基因描述的是<strong>一个基因的多种版本</strong>；多基因遗传则是<strong>多个基因</strong>共同影响同一性状。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

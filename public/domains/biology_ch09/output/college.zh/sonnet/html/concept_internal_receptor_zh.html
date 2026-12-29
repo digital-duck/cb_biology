@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internal Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="internal-receptor">Internal Receptor</h2>
+<p><strong>胞内受体</strong>是位于细胞质或细胞核内的受体蛋白。它的配体通常是疏水性小分子，例如皮质醇、雌激素等类固醇激素，能够直接穿过质膜的磷脂双分子层。许多胞内受体本身就是<strong>转录因子</strong>：与配体结合后构象改变，进而结合特定的DNA序列，激活或抑制基因转录。</p>
+<h3 id="实例分析-皮质醇如何让肝细胞增加葡萄糖生成">实例分析：皮质醇如何让肝细胞增加葡萄糖生成</h3>
+<li><strong>进入细胞</strong>：皮质醇由血液中的载体蛋白运输，游离的皮质醇扩散穿过质膜。</li>
+<li><strong>结合受体</strong>：它与细胞质中的糖皮质激素受体结合，受体随即脱离热休克蛋白等伴侣蛋白。</li>
+<li><strong>进入细胞核</strong>：激素–受体复合物经核孔入核，通常以二聚体形式结合DNA上的糖皮质激素反应元件。</li>
+<li><strong>改变基因表达</strong>：糖异生相关酶（如PEPCK）的基因转录增强，mRNA和酶蛋白增多，葡萄糖生成随之增加。</li>
+<p>由于要经过转录和翻译，这类反应通常需要数十分钟到数小时才显现，但效果也往往更持久。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：研究者用某种激素处理培养细胞，2小时后蛋白X增多。如何判断该激素是否通过胞内受体直接调控基因X？</p>
+<p><strong>思路</strong>：逐一设计实验，检验模型的各项预测。</p>
+<li><strong>受体在哪里？</strong> 用荧光标记受体。若加入激素后荧光从细胞质移向细胞核，说明受体被激活并转位。注意，有些胞内受体（如甲状腺激素受体）原本就在核内，因此没有发生转位并不能排除胞内受体。</li>
+<li><strong>是否需要转录？</strong> 加入转录抑制剂放线菌素D。若蛋白X不再增多，说明该反应依赖新合成的RNA。</li>
+<li><strong>是否为直接调控？</strong> 同时加入激素和蛋白质合成抑制剂环己酰亚胺，再检测<strong>X的mRNA</strong>。若mRNA仍然增加，说明无需先合成其他调节蛋白，支持直接调控；若不增加，则可能是间接效应。</li>
+<li><strong>受体是否必需？</strong> 敲除受体基因后反应消失，重新导入该基因后反应恢复，即可确认其必要性。</li>
+<p><strong>易错提醒</strong>：“配体能进入细胞”不等于“受体一定调控基因”。例如，一氧化氮进入细胞后激活可溶性鸟苷酸环化酶，通过产生cGMP传递信号，并不直接结合DNA。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

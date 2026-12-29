@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxonomy | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="taxonomy-生物分类学">Taxonomy（生物分类学）</h2>
+<p><strong>定义</strong>：分类学（taxonomy）是对生物进行<strong>描述、命名和归类</strong>的科学。它使用一套嵌套的层级系统，从大到小依次为：</p>
+<p><strong>域（Domain）→ 界（Kingdom）→ 门（Phylum）→ 纲（Class）→ 目（Order）→ 科（Family）→ 属（Genus）→ 种（Species）</strong></p>
+<p>每一级称为一个分类阶元，其中的具体类群（如"食肉目"）称为分类单元（taxon）。层级越低，成员之间的共同特征越多，亲缘关系通常也越近。</p>
+<p>物种采用林奈创立的<strong>双名法</strong>命名：属名首字母大写，种加词小写，整体斜体，例如 <em>Homo sapiens</em>。命名规则由国际组织制定，如《国际动物命名法规》（ICZN）和《国际藻类、菌物和植物命名法规》（ICN），使各国科学家能用同一名称指代同一生物。现代分类还依据DNA序列等证据，力求让分类反映演化历史，因此分类方案会随新证据而修订。</p>
+<pre class="mermaid">flowchart TD
+    A["域：真核生物域"] --> B["界：动物界"]
+    B --> C["门：脊索动物门"]
+    C --> D["纲：哺乳纲"]
+    D --> E["目：食肉目"]
+    E --> F["科：猫科、犬科等"]
+    F --> G["属：豹属、猫属、犬属等"]
+    G --> H["种：狮、虎、家猫、狼等"]</pre>
+<p><em>图：分类阶元的嵌套层级，以食肉目动物为例。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：狮（<em>Panthera leo</em>）、虎（<em>Panthera tigris</em>）、家猫（<em>Felis catus</em>）和狼（<em>Canis lupus</em>）中，谁与狮的亲缘关系最近？</p>
+<p><strong>分析</strong>：</p>
+<li>先比较属名：狮和虎同为豹属（<em>Panthera</em>）。</li>
+<li>再看科：家猫与狮同属猫科，但不同属。</li>
+<li>狼属于犬科，与狮只在目（食肉目）这一级才归为一类。</li>
+<p><strong>结论</strong>：亲缘关系由近到远依次为虎、家猫、狼。关键方法是找出两个物种<strong>共享的最低阶元</strong>，该阶元越低，关系通常越近。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：野外调查发现一种未知动物，它有毛发、能分泌乳汁，牙齿中有发达的裂齿，爪可伸缩。应如何归类？</p>
+<p><strong>思路</strong>：</p>
+<li>毛发和乳腺：属于哺乳纲。</li>
+<li>裂齿：支持归入食肉目。</li>
+<li>可伸缩的爪：提示可能属于猫科，但少数其他食肉动物也有类似特征，不能单凭这一点定论。</li>
+<li>要确定属和种，需比对头骨形态，并进行<strong>DNA条形码</strong>分析（动物常用线粒体 <em>COI</em> 基因）。</li>
+<p><strong>练习</strong>：物种甲与乙同目不同科，甲与丙同科不同属。哪一个与甲亲缘更近？乙与丙的最低共同阶元是什么？</p>
+<p><strong>答案</strong>：丙与甲更近。丙和甲同科，而乙在另一科，所以乙与丙的最低共同阶元是目。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

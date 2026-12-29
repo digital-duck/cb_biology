@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carotenoid | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="类胡萝卜素">类胡萝卜素</h2>
+<p><strong>定义：</strong>类胡萝卜素是一类橙色或黄色的辅助光合色素，多为含 40 个碳的萜类化合物，分为胡萝卜素（只含碳和氢，如 β-胡萝卜素）和叶黄素类（还含氧，如玉米黄质）。分子中的长链共轭双键使其主要吸收约 400–500 nm 的蓝紫光和蓝绿光。</p>
+<p>它有两项主要功能：一是<strong>辅助捕光</strong>，把吸收的能量传给叶绿素；二是<strong>光保护</strong>。当光能超过光合作用的利用能力时，激发态叶绿素可能把能量传给 $\mathrm{O_2}$，生成破坏性很强的单线态氧。类胡萝卜素能接收这些多余能量，以热的形式安全释放，也能直接淬灭单线态氧。</p>
+<p>强光下，类囊体腔的 pH 下降，激活脱环氧酶，使紫黄质经花药黄质转化为玉米黄质，增强散热；弱光下反应逆转。这称为<strong>叶黄素循环</strong>。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong>类胡萝卜素吸收一个 480 nm 光子，能量最终传到吸收峰为 680 nm 的叶绿素 a。有多少能量以热的形式损失？</p>
+<p><strong>解：</strong>利用 $E=hc/\lambda$，其中 $hc\approx1240\ \mathrm{eV\cdot nm}$：</p>
+$$E_{480}=\frac{1240}{480}\approx2.58\ \mathrm{eV},\qquad E_{680}=\frac{1240}{680}\approx1.82\ \mathrm{eV}$$
+<p>损失约 $0.76\ \mathrm{eV}$，占原光子能量的约 29%。可见即使在正常捕光时，也有部分能量变为热。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>某突变体无法把紫黄质转化为玉米黄质。用非光化学淬灭值衡量散热能力：</p>
+$$\mathrm{NPQ}=\frac{F_m-F_m'}{F_m'}$$
+<p>$F_m$ 和 $F_m'$ 分别是暗适应和光照下的最大叶绿素荧光。假设两株植物的 $F_m$ 均为 1.00，强光下野生型 $F_m'=0.35$，突变体 $F_m'=0.70$。</p>
+<p><strong>分析：</strong></p>
+<li>野生型：$\mathrm{NPQ}=(1.00-0.35)/0.35\approx1.86$。</li>
+<li>突变体：$\mathrm{NPQ}=(1.00-0.70)/0.70\approx0.43$。</li>
+<li>突变体的 NPQ 低得多，说明其热耗散能力明显减弱。</li>
+<li>预测：在强光或光照骤变时，突变体更容易发生光氧化损伤和光抑制。</li>
+<p><strong>思考：</strong>若只在恒定弱光下培养，两株植物的生长差异会同样明显吗？通常不会，因为此时过剩光能很少，对玉米黄质散热的需求较低。设计实验时，应同时设置弱光组和强光组，才能检验其光保护作用。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glycocalyx | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glycocalyx">Glycocalyx</h2>
+<p>The <strong>glycocalyx</strong> is the carbohydrate-rich coat on the outer surface of a cell. It consists mainly of short, often branched sugar chains (oligosaccharides) covalently attached to membrane proteins (<strong>glycoproteins</strong>) and lipids (<strong>glycolipids</strong>), along with <strong>proteoglycans</strong>, which carry much longer polysaccharide chains. These sugars face only the outside of the cell.</p>
+<p>The coat has two key properties. First, sugars are hydrophilic and many are negatively charged, so the glycocalyx holds water, forming a hydrated layer that cushions and protects the surface. Second, sugars can be linked in many sequences, branching patterns, and bond orientations, so they can act as molecular "ID tags." Proteins on other cells, microbes, or antibodies recognize specific tags by their complementary shapes.</p>
+<h3 id="worked-example-abo-blood-groups">Worked example: ABO blood groups</h3>
+<p><strong>Question:</strong> Why can a person with type A blood receive type O red cells but not type B red cells?</p>
+<p><strong>Reasoning:</strong></p>
+<li>All three types are built on a precursor chain called the H antigen.</li>
+<li>Type A cells add <em>N</em>-acetylgalactosamine to it, type B cells add galactose, and type O cells typically add neither.</li>
+<li>A type A person's immune system treats the A sugar pattern as "self" but makes anti-B antibodies.</li>
+<li>Type B red cells would be bound by these antibodies, causing clumping and destruction. Type O red cells lack both the A and B sugars, so neither anti-A nor anti-B antibodies target them.</li>
+<p><strong>Answer:</strong> A difference of one terminal sugar group determines whether this transfusion is safe.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A child has repeated bacterial infections. Blood tests show a <em>high</em> neutrophil count, yet little pus forms at infection sites. The child's cells cannot add the sugar fucose to their glycans. Explain these findings.</p>
+<p><strong>Strategy:</strong> Trace the path from missing sugar, to missing recognition tag, to failed cell behavior.</p>
+<p><strong>Solution:</strong></p>
+<li>To leave the bloodstream, neutrophils must first slow down and roll along the vessel wall.</li>
+<li>Rolling depends on <strong>selectins</strong>, proteins on the vessel lining that bind a fucose-containing tag (sialyl Lewis X) on neutrophils.</li>
+<li>Without fucose, the tag is absent, so selectins cannot catch the neutrophils.</li>
+<li>Neutrophils therefore remain trapped in the blood (high count) and fail to reach infected tissue (little pus, persistent infection).</li>
+<p>This condition is called <strong>leukocyte adhesion deficiency type II</strong>.</p>
+<p><strong>Check your understanding:</strong> Would this child's red cells carry the A or B antigen, even with genes for the A or B enzymes? (No. The H antigen itself requires fucose, so there is no proper foundation for the A or B sugar.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

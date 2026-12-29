@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passive Immunity | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="passive-immunity">Passive Immunity</h2>
+<p><strong>被动免疫</strong>（passive immunity）是指个体不经自身免疫系统产生抗体，而是直接接受来自另一个体（人或动物）的现成抗体，从而获得暂时性保护。它起效快，但由于受者的B细胞没有被激活，<strong>不会形成免疫记忆</strong>，外来抗体被逐渐降解后，保护随之消失。</p>
+<p>| 类型 | 实例 | |---|---| | 天然被动免疫 | IgG经胎盘进入胎儿；IgA经母乳进入婴儿肠道 | | 人工被动免疫 | 抗蛇毒血清、破伤风免疫球蛋白、单克隆抗体 |</p>
+<p>与之相对，<strong>主动免疫</strong>（感染或接种疫苗）起效需要数天至数周，但能产生记忆细胞，保护更持久。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某婴儿出生时体内来自母亲的某种IgG浓度为 $C_0 = 8$ 单位/mL。设IgG半衰期约为21天，且婴儿尚未自行产生该抗体。若保护所需的最低浓度为1单位/mL，保护大约能维持多久？</p>
+<p><strong>解：</strong> 抗体浓度随时间按半衰期衰减：</p>
+$$C(t) = C_0\left(\frac{1}{2}\right)^{t/21}$$
+<p>令 $C(t)=1$，得 $\left(\frac{1}{2}\right)^{t/21}=\frac{1}{8}$，故 $t/21 = 3$，$t = 63$ 天。</p>
+<p><strong>结论：</strong> 约9周后，抗体浓度降至保护阈值。因此婴儿仍需按时接种疫苗，建立自己的主动免疫。</p>
+<h3 id="解决问题-应该选哪种免疫">解决问题：应该选哪种免疫？</h3>
+<p><strong>情境：</strong> 一名从未接种过狂犬病疫苗的人，体重60 kg，被疑似患病的犬严重咬伤。应如何处理？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>判断时间压力：</strong> 病毒可能在疫苗诱导出足量抗体（约需1～2周）之前侵入神经系统。</li>
+<li><strong>填补空窗期：</strong> 彻底清洗伤口后，注射人狂犬病免疫球蛋白（被动免疫），尽量浸润在伤口周围。</li>
+<li><strong>建立长期保护：</strong> 同时开始接种狂犬病疫苗（主动免疫）。</li>
+<li><strong>避免相互干扰：</strong> 两者须注射在不同部位，以免现成抗体中和疫苗抗原。</li>
+<p><strong>剂量计算：</strong> 常用剂量为20 IU/kg，故需 $60 \times 20 = 1200$ IU。若制剂浓度为150 IU/mL，则体积为 $1200 \div 150 = 8$ mL。</p>
+<p><strong>举一反三：</strong> 遇到类似问题时，先问两点：“是否急需立即保护？”决定要不要用被动免疫；“是否需要长期保护？”决定要不要用主动免疫。两个答案都为“是”时，就应联合使用。还需注意，动物来源的抗血清含有异种蛋白，可能引起过敏反应或血清病，使用时须权衡风险并密切观察。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="electron-orbital">Electron Orbital</h2>
-<p>An electron orbital is a mathematical description of the region around an atomic nucleus where an electron has a high probability of being found. Unlike the fixed circular paths in early atomic models, an orbital is derived from solving the Schrödinger equation for an electron bound to a nucleus. The solution, called a wave function $\psi$, does not tell you exactly where the electron is at any instant — quantum mechanics forbids that kind of certainty. Instead, $|\psi|^2$ gives the <em>probability density</em>: the likelihood of detecting the electron in a small volume of space. An orbital is the three-dimensional shape enclosing the region where that probability is high, typically drawn to contain about 90% of the electron's likely location.</p>
-<p>Each orbital is labeled by quantum numbers that determine its size, shape, and orientation. The $s$ orbitals are spherical; $p$ orbitals have two lobes on either side of the nucleus; $d$ and $f$ orbitals have more complex, multi-lobed shapes. These shapes are not arbitrary — they emerge directly from the mathematics of standing waves confined near a nucleus, similar to how a vibrating drumhead produces specific standing-wave patterns rather than random shapes.</p>
-<p><strong>Worked example.</strong> Consider the hydrogen atom's $1s$ orbital, the lowest-energy solution. Its probability density is highest very close to the nucleus and decreases smoothly outward, with no directional preference — hence the spherical shape. If a chemist wants to predict whether hydrogen will bond with another atom, they examine where this spherical electron density overlaps with the orbital of the approaching atom; bonding orbitals form where these regions constructively overlap.</p>
-<p><strong>Problem-solving application.</strong> Orbital shapes and energies explain the structure of the periodic table and predict chemical behavior. For instance, to determine why carbon forms four bonds rather than two, chemists apply orbital hybridization: carbon's $2s$ and three $2p$ orbitals mix to form four equivalent $sp^3$ orbitals, each capable of pairing with another atom's electron. This reasoning — starting from orbital shape and energy, then predicting bonding capacity — is the standard problem-solving approach in introductory chemistry for explaining molecular geometry, reactivity, and bond strength across the periodic table.</p>
+<p>An <strong>electron orbital</strong> is a region around the nucleus where an electron is likely to be found, described by a quantum mechanical wave function, $\psi$. The value of $|\psi|^2$ gives the probability density at each point. An orbital is not a circular path like a planet's orbit. Its drawn shape is usually a boundary enclosing about 90% of the probability.</p>
+<p>Three quantum numbers identify an orbital:</p>
+<li><strong>Principal ($n = 1, 2, 3, \dots$):</strong> the shell, related to size and energy</li>
+<li><strong>Angular momentum ($l = 0$ to $n-1$):</strong> the subshell and shape, where $l = 0, 1, 2, 3$ correspond to $s, p, d, f$</li>
+<li><strong>Magnetic ($m_l = -l$ to $+l$):</strong> the orientation</li>
+<p>An $s$ orbital is spherical, and most $p$ orbitals are pictured as two lobes on opposite sides of the nucleus. Each subshell contains $2l+1$ orbitals, and each orbital holds at most two electrons, which must have opposite spins (the <strong>Pauli exclusion principle</strong>).</p>
+<p>To build a ground-state atom, fill lower-energy subshells first (the <strong>Aufbau principle</strong>): $1s, 2s, 2p, 3s, 3p, 4s, 3d, \dots$ Within a subshell, place one electron in each orbital, with parallel spins, before pairing any (<strong>Hund's rule</strong>).</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>How many unpaired electrons does a sulfur atom ($Z = 16$) have?</strong></p>
+<li>A neutral sulfur atom has 16 electrons.</li>
+<li>Filling in order gives $1s^2\,2s^2\,2p^6\,3s^2\,3p^4$.</li>
+<li>All subshells before $3p$ are full, so their electrons are paired.</li>
+<li>The three $3p$ orbitals receive four electrons: $[\uparrow\downarrow]\,[\uparrow\ ]\,[\uparrow\ ]$.</li>
+<p>Sulfur has <strong>two unpaired electrons</strong>.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Which ion is more strongly attracted to a magnet, $\text{Fe}^{2+}$ or $\text{Fe}^{3+}$?</strong></p>
+<p>Unpaired electrons make a species <strong>paramagnetic</strong> (attracted into a magnetic field), so count them.</p>
+<p>Neutral iron is $[\text{Ar}]\,4s^2\,3d^6$. When transition metals ionize, they lose $4s$ electrons <strong>before</strong> $3d$ electrons, even though $4s$ filled first.</p>
+<li>$\text{Fe}^{2+}$ is $[\text{Ar}]\,3d^6$: one orbital holds a pair and four hold single electrons, giving <strong>4 unpaired</strong>.</li>
+<li>$\text{Fe}^{3+}$ is $[\text{Ar}]\,3d^5$: all five orbitals hold one electron, giving <strong>5 unpaired</strong>.</li>
+<p>As free ions, $\text{Fe}^{3+}$ is therefore more strongly paramagnetic. In compounds, surrounding atoms can change how the $d$ orbitals fill, so check the chemical environment.</p>
+<p><strong>Strategy:</strong> find the electron count, write the configuration (adjusting for charge), draw the outer orbitals, and then use that diagram to predict the property.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

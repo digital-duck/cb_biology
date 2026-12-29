@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal Amplification | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="信号放大">信号放大</h2>
+<p><strong>信号放大</strong>是指一个配体与受体结合后，通过逐级酶促反应激活数量越来越多的下游分子。关键在于酶可以反复使用：一个活化的酶在失活之前能催化许多次反应。因此在级联反应中，各级的增益是<strong>相乘</strong>的。细胞还能进行<strong>信号整合</strong>：多种受体的信号汇合到同一个下游分子上，共同决定一个反应。</p>
+<p>以肾上腺素促进肝细胞分解糖原为例，通路依次为：受体 → G 蛋白 → 腺苷酸环化酶 → cAMP → 蛋白激酶 A（PKA）→ 磷酸化酶激酶 → 糖原磷酸化酶 → 葡萄糖-1-磷酸。并非每一步都放大：例如一个腺苷酸环化酶可产生大量 cAMP（放大），但激活一个 PKA 需要 4 个 cAMP 结合（本身不放大）。</p>
+<h3 id="例题">例题</h3>
+<p>假设（简化的示意数值）：1 个活化受体激活 20 个 G 蛋白；每个 G 蛋白激活 1 个环化酶；每个环化酶生成 500 个 cAMP；每 4 个 cAMP 释放 2 个 PKA 催化亚基；每个催化亚基激活 10 个磷酸化酶激酶。问：最终有多少个磷酸化酶激酶被激活？</p>
+<p><strong>解：</strong></p>
+<li>环化酶：$20 \times 1 = 20$ 个</li>
+<li>cAMP：$20 \times 500 = 10^4$ 个</li>
+<li>PKA 催化亚基：$10^4 \times \dfrac{2}{4} = 5\times10^3$ 个</li>
+<li>磷酸化酶激酶：$5\times10^3 \times 10 = 5\times10^4$ 个</li>
+<p>一个受体事件被放大了 5 万倍。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某药物抑制磷酸二酯酶（分解 cAMP 的酶），使每个环化酶对应的 cAMP 积累量从 500 升至 1500。同时，另一种激素胰高血糖素也作用于该肝细胞，单独激活了 30 个 G 蛋白。若两种受体共用下游通路，且各步均未饱和，总输出是多少？</p>
+<p><strong>分析：</strong> 两条信号在 G 蛋白/环化酶处汇合，因此先相加，再沿共同通路相乘：</p>
+$$(20+30)\times 1500 \times \frac{2}{4} \times 10 = 3.75\times10^5$$
+<p>输出是原来的 $7.5$ 倍，即信号汇合（$2.5$ 倍）与降解受阻（$3$ 倍）的乘积。注意：真实细胞中若某种酶或底物已全部被占用，反应会<strong>饱和</strong>，实际输出将低于该估算值。</p>
+<pre class="mermaid">flowchart TD
+    A["肾上腺素受体"] --> C["G 蛋白"]
+    B["胰高血糖素受体"] --> C
+    C --> D["腺苷酸环化酶"]
+    D -->|"放大"| E["cAMP"]
+    E --> F["蛋白激酶 A"]
+    F -->|"放大"| G["磷酸化酶激酶"]
+    G -->|"放大"| H["糖原磷酸化酶"]
+    H -->|"放大"| I["葡萄糖-1-磷酸"]</pre>
+<p><em>两种受体的信号汇合后，经级联反应逐级放大。</em></p>
+<p><strong>解题要点：</strong> 先找出信号在哪里汇合（相加），再找出哪些步骤具有催化增益（相乘），最后检查结合计量比和饱和限制。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

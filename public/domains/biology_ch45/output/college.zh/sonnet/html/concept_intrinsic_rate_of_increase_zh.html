@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intrinsic Rate Of Increase | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intrinsic-rate-of-increase">Intrinsic Rate Of Increase</h2>
+<p><strong>内禀增长率</strong>（intrinsic rate of increase）描述种群中平均每个个体对种群增长的贡献，即<strong>人均增长率</strong> $r$：</p>
+$$r = b - d,\qquad \frac{dN}{dt} = rN$$
+<p>其中 $b$ 和 $d$ 分别是人均出生率和人均死亡率（忽略迁入与迁出），$N$ 是种群大小。在食物、空间充足，且没有天敌和疾病的理想条件下，$r$ 达到该物种的最大值 $r_{max}$，也称<strong>生物潜能</strong>（biotic potential）。严格地说，“内禀增长率”通常指这个最大值；实际环境中观测到的 $r$ 一般低于它。</p>
+<p>$r>0$ 时种群增长，$r=0$ 时大小稳定，$r<0$ 时种群缩小。$r_{max}$ 恒定时，种群呈指数增长：</p>
+$$N_t = N_0 e^{r_{max}t}$$
+<p>一般来说，性成熟早、繁殖频繁、每次后代多且后代存活率高的生物，$r_{max}$ 较大。因此细菌的 $r_{max}$ 远高于大象。</p>
+<h3 id="例题">例题</h3>
+<p>某培养瓶中有 500 个酵母细胞。一小时内新增 200 个细胞，死亡 50 个。求 $r$；若 $r$ 保持不变，5 小时后（从初始时刻算起）约有多少细胞？</p>
+<p><strong>解：</strong> 按初始种群计算，$b=200/500=0.40$，$d=50/500=0.10$，所以每小时 $r\approx 0.30$。这里把一小时的比率近似当作瞬时速率使用，这是入门课程中常见的处理方式。</p>
+$$N_5 = 500e^{0.30\times 5} = 500e^{1.5} \approx 2241$$
+<p>即约 2240 个细胞。注意，增加的数量远多于“每小时固定增加 150 个”所得的 750 个，因为新个体也会繁殖。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某细菌种群在理想条件下从 $1000$ 增至 $8000$ 用了 $1.5$ 小时。求 $r_{max}$ 和倍增时间。</p>
+<p><strong>思路：</strong> 已知始末数量和时间，应对指数方程取自然对数：</p>
+$$r_{max}=\frac{\ln(N_t/N_0)}{t}=\frac{\ln 8}{1.5}\approx 1.39\ \text{小时}^{-1}$$
+<p>倍增时间满足 $e^{rt_d}=2$，故</p>
+$$t_d=\frac{\ln 2}{r_{max}}=0.5\ \text{小时}$$
+<p><strong>检验：</strong> $1000\to8000$ 恰好是 3 次倍增，$3\times0.5=1.5$ 小时，结果一致。</p>
+<p><strong>延伸思考：</strong> 能否据此预测 24 小时后的数量？计算上会得到 $1000\times 2^{48}$，但现实中营养耗尽、废物积累会使 $r$ 下降。$r_{max}$ 表示的是增长潜力，不是长期预测；资源受限时应改用逻辑斯谛模型。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

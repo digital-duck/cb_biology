@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,34 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="receptive-field">Receptive Field</h2>
-<p>A receptive field is the specific region of physical space, or of a sensory surface, that influences the activity of a single sensory neuron. If a spot of light falling somewhere on the retina makes a particular neuron fire, that spot lies inside the neuron's receptive field; light falling elsewhere has no effect on that neuron, even though other neurons may respond to it. The same idea applies beyond vision: a patch of skin whose touch activates one somatosensory neuron, or a narrow band of sound frequencies that drives one auditory neuron, are also receptive fields. Receptive fields are the basic unit by which the nervous system carves a continuous physical world into discrete, parallel channels of information.</p>
-<p>Consider the retina as a worked example. Photoreceptors themselves have tiny receptive fields—each responds only to light striking its own location. But these signals converge onto retinal ganglion cells, and a single ganglion cell pools input from many photoreceptors, giving it a much larger receptive field. Within that pooled field, light in the center excites the cell, while light in the surrounding ring inhibits it (or vice versa). This arrangement is not incidental—it makes the neuron especially sensitive to contrast and edges rather than uniform illumination, which is exactly the kind of information useful for detecting object boundaries.</p>
-<p>This convergence principle is the key to problem-solving with receptive fields: as you move from the sensory periphery toward the brain, receptive fields generally grow larger and respond to increasingly complex features. In the visual cortex, a neuron might respond only to a bar of light at a specific orientation within its receptive field, and neurons even further along the pathway may respond to entire shapes or faces, integrating input from many earlier neurons with smaller, simpler receptive fields. This hierarchical enlargement explains a common exam-style question: why does damage to a small patch of retina versus a small patch of visual cortex have such different consequences? Retinal damage causes a localized blind spot corresponding directly to the lost receptive fields, whereas cortical damage of the same physical size can impair much broader perceptual abilities, because each cortical neuron represents a summary of a wide swath of the original sensory field. Understanding receptive field size and organization at each stage lets you predict both the sensory deficit from a given injury and the type of stimulus feature a given neuron is "looking for."</p>
+<p>A <strong>receptive field</strong> is the region of space in which a stimulus can change the activity of a particular sensory neuron. For touch, it is a patch of skin; for vision, an area of the visual field that maps onto a patch of retina.</p>
+<p>Two features determine how precisely you can locate a stimulus:</p>
+<li><strong>Size:</strong> Small receptive fields, packed densely (fingertips), give fine spatial resolution. Large fields (back, thigh) give coarse resolution.</li>
+<li><strong>Convergence:</strong> When many receptors feed one higher-order neuron, that neuron's receptive field is the combination of theirs. This improves sensitivity to weak stimuli but loses detail.</li>
+<p>Receptive fields can also have internal structure. Many retinal ganglion cells have a <strong>center–surround</strong> arrangement: light in the center excites the cell (ON-center) or inhibits it (OFF-center), while light in the surrounding ring does the opposite. Such cells respond more strongly to contrast than to uniform illumination.</p>
+<pre class="mermaid">flowchart LR
+    A[Receptor 1: small field] --> N1[Neuron A]
+    B[Receptor 2: small field] --> N2[Neuron B]
+    C[Receptor 3] --> N3[Neuron C: large combined field]
+    D[Receptor 4] --> N3
+    N1 --> R1[Two points distinguished]
+    N2 --> R1
+    N3 --> R2[Two points merged]</pre>
+<p><em>Separate pathways preserve location, while converging pathways merge it.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In a two-point discrimination test, a blindfolded subject is touched with one or two caliper tips. Suppose the threshold is 3 mm on the fingertip and 40 mm on the back. What will the subject feel if the tips are 10 mm apart at each site?</p>
+<p><strong>Fingertip:</strong> The separation (10 mm) exceeds the threshold (3 mm). The tips are likely to activate distinct receptive fields, with less-stimulated territory between them, so the subject feels <strong>two points</strong>.</p>
+<p><strong>Back:</strong> The separation is well below 40 mm. Both tips likely fall within the same or heavily overlapping fields, so the subject feels <strong>one point</strong>.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An ON-center ganglion cell is tested with three stimuli: (1) a small spot filling only the center, (2) a ring of light covering only the surround, and (3) light covering both. Rank the firing rates.</p>
+<p><strong>Approach:</strong> Treat the response as center excitation minus surround inhibition.</p>
+<li>The center spot gives excitation without opposing inhibition, so firing rises well above baseline.</li>
+<li>The surround ring gives inhibition alone, so firing falls below baseline.</li>
+<li>Full illumination activates both, which largely cancel, so firing stays near baseline.</li>
+<p><strong>Ranking:</strong> spot > full illumination > ring.</p>
+<p><strong>Takeaway:</strong> To predict a sensory neuron's response, ask <em>where</em> the stimulus falls within its receptive field, not just how intense it is. Then consider how neighboring fields overlap or converge.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

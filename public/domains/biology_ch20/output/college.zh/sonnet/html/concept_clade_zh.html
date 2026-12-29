@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clade | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="clade">Clade</h2>
+<p><strong>定义</strong></p>
+<p>Clade（演化支，又称单系群）是指<strong>一个共同祖先及其全部后代</strong>组成的生物类群。判断时要同时满足两点：成员来自同一个祖先；该祖先的后代一个都不遗漏。</p>
+<p>与演化支相对的有两类常见的“非演化支”：</p>
+<li><strong>并系群</strong>：包含共同祖先，但漏掉了部分后代。例如传统的“爬行纲”不包括鸟类。</li>
+<li><strong>多系群</strong>：把来自不同支系的生物归在一起，却不包含它们最近的共同祖先。例如按“恒温”把鸟类和哺乳类归为一类。</li>
+<p>在系统发生树上有一个简单的检验方法：<strong>“一刀法”</strong>。如果只剪一刀就能把整组生物连同其分支完整取下，它就是演化支；如果需要剪多刀，或取下后还得剔除某些分支，它就不是。</p>
+<p><strong>例题</strong></p>
+<p>下图是四足动物的简化系统发生树。问：{蜥蜴、鳄、鸟}是否构成演化支？{蜥蜴、鳄}呢？</p>
+<pre class="mermaid">graph LR
+    A["四足动物祖先"] --> B["两栖类"]
+    A --> C["羊膜动物祖先"]
+    C --> D["哺乳类"]
+    C --> E["蜥形类祖先"]
+    E --> F["蜥蜴"]
+    E --> G["主龙类祖先"]
+    G --> H["鳄"]
+    G --> I["鸟"]</pre>
+<p><em>图：四足动物的简化系统发生树，每个节点及其下游的全部分支构成一个演化支。</em></p>
+<p><strong>解答：</strong></p>
+<li>找出{蜥蜴、鳄、鸟}的最近共同祖先：蜥形类祖先。</li>
+<li>列出它在图中的全部后代：蜥蜴、主龙类祖先、鳄、鸟。</li>
+<li>没有遗漏，因此它<strong>是</strong>演化支。</li>
+<p>对{蜥蜴、鳄}，最近共同祖先仍是蜥形类祖先，但它的后代“鸟”被排除在外，因此这是<strong>并系群</strong>，不是演化支。</p>
+<p><strong>解题应用</strong></p>
+<p>遇到分类判断题，可以按三步处理：</p>
+<li>在树上标出题目给定的成员；</li>
+<li>向根部追溯，找到它们的最近共同祖先；</li>
+<li>从该节点向下列出所有后代，与给定成员比较。</li>
+<p><strong>练习：</strong> 根据上图判断下列类群：(a) {鳄、鸟}；(b) {两栖类、哺乳类}；(c) {哺乳类、蜥蜴、鳄、鸟}。</p>
+<p><strong>答案：</strong> (a) 是演化支，共同祖先为主龙类祖先。(b) 不是：两者的最近共同祖先是四足动物祖先，其后代还包括蜥蜴、鳄和鸟。这一组合既不含该祖先的全部后代，两个成员又分属不同支系，若依据某个并非来自共同祖先的独立特征归类，即为多系群；若依据祖先保留特征归类，则通常视为并系群。(c) 是演化支，即羊膜动物。</p>
+<p>注意：演化支是<strong>嵌套</strong>的。鸟类所在的小演化支包含于主龙类，主龙类又包含于蜥形类。因此，说“鸟是爬行动物”，在演化支意义上是成立的。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protein Analysis Techniques | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="蛋白质分析技术">蛋白质分析技术</h2>
+<p><strong>蛋白质分析技术</strong>是用来分离、鉴定蛋白质并测定其结构与性质的一组方法，是蛋白质组学的基础。选择方法时，应先明确要回答什么问题：</p>
+<p>| 目的 | 常用技术 | 依据或输出 | |---|---|---| | 分离 | SDS-PAGE、二维电泳、液相色谱 | 分子量、等电点、电荷、疏水性或亲和力 | | 鉴定 | 质谱（MS）、蛋白质印迹 | 肽段质荷比、抗体特异性结合 | | 结构测定 | X射线晶体学、核磁共振、冷冻电镜 | 原子或近原子水平的三维结构 |</p>
+<p>典型的“自下而上”蛋白质组学流程是：提取蛋白质，用胰蛋白酶切成肽段（通常切在赖氨酸或精氨酸之后），经液相色谱分离，再用串联质谱分析，最后与序列数据库比对。</p>
+<h3 id="例题-由电喷雾质谱求分子量">例题：由电喷雾质谱求分子量</h3>
+<p>电喷雾电离使同一蛋白质带上不同数目的质子，形成一系列峰。某纯蛋白的两个相邻峰位于 $m/z = 1131.0$ 和 $1211.7$，求其分子量 $M$。</p>
+<p><strong>解：</strong> 设 $m_p \approx 1.007$ 为质子质量。$m/z$ 较大的峰带电荷较少，设为 $z$，则另一峰带 $z+1$ 个电荷：</p>
+$$1211.7=\frac{M+z\,m_p}{z},\qquad 1131.0=\frac{M+(z+1)\,m_p}{z+1}$$
+<p>两式消去 $M$：</p>
+$$z=\frac{1131.0-1.007}{1211.7-1131.0}\approx 14$$
+<p>代回得 $M = 14\times(1211.7-1.007)\approx 16950\ \text{Da}$，即约 $17\ \text{kDa}$。</p>
+<h3 id="解题应用-推断亚基组成">解题应用：推断亚基组成</h3>
+<p><strong>问题：</strong> 某蛋白在非还原 SDS-PAGE 中呈现一条 150 kDa 条带；加入还原剂 β-巯基乙醇后，出现 50 kDa 和 25 kDa 两条带。它的结构如何？</p>
+<p><strong>分析思路：</strong></p>
+<li>SDS 破坏非共价相互作用，但不打开二硫键。因此 150 kDa 的单位是由共价键连成的整体。</li>
+<li>还原后条带分开，说明各多肽链之间由二硫键连接。</li>
+<li>质量必须守恒：$2\times50+2\times25=150$。</li>
+<p><strong>结论：</strong> 最合理的组成是两条重链和两条轻链（$\mathrm{H_2L_2}$），符合 IgG 抗体的特征。不过，仅凭分子量不能确认身份，还应使用抗 IgG 抗体做蛋白质印迹，或用质谱鉴定。</p>
+<p><strong>练习：</strong> 若要比较健康组织与肿瘤组织中数千种蛋白质的丰度，应选哪种方法？提示：蛋白质印迹适合验证少数已知目标；大规模筛查则应采用液相色谱–串联质谱，并结合定量策略（如同位素标记或无标记定量）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

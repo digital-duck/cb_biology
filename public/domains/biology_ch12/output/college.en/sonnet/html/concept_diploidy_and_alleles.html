@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="diploidy-and-alleles">Diploidy And Alleles</h2>
-<p>Most familiar animals and plants, including humans, are diploid: every cell (except gametes) carries two copies of each chromosome, one inherited from each parent. Because genes are located at specific positions—called loci—on chromosomes, a diploid organism has two copies of every gene, one on each homologous chromosome. These two copies need not be identical; different versions of a gene at the same locus are called alleles. If both alleles at a locus are the same, the organism is homozygous for that gene; if they differ, it is heterozygous.</p>
-<p>Consider a gene controlling seed color in a pea plant, with two alleles: $Y$ (yellow, dominant) and $y$ (green, recessive). A diploid plant can have genotype $YY$, $Yy$, or $yy$. The first is homozygous dominant, the second heterozygous, and the third homozygous recessive. Because $Y$ is dominant, both $YY$ and $Yy$ plants produce yellow seeds—the observable trait, or phenotype—while only $yy$ plants produce green seeds. This distinction between genotype (the allele combination) and phenotype (the visible result) is central to genetics: two plants can look identical yet carry different genetic information, a difference that only becomes apparent when they reproduce.</p>
-<p>This matters for problem-solving because predicting offspring traits requires tracking which alleles get passed on, not just which traits are visible. During meiosis, the two homologous chromosomes separate, so each gamete (sperm or egg) receives only one allele per gene—this is the physical basis of Mendel's law of segregation. A heterozygous $Yy$ plant produces gametes carrying $Y$ or $y$ in equal proportion. If you cross two $Yy$ plants, you can predict offspring genotypes using a Punnett square: crossing the possible gametes ($Y$ or $y$ from each parent) yields offspring in a 1:2:1 ratio of $YY:Yy:yy$, and since $Y$ is dominant, the observed phenotype ratio is 3 yellow : 1 green.</p>
-<p>Try it yourself: if a plant with unknown genotype is crossed with a known $yy$ plant and produces both yellow and green offspring, what must the unknown parent's genotype be? Since some offspring are green ($yy$), the unknown parent must carry at least one $y$ allele; since some offspring are yellow, it must also carry $Y$. The unknown parent is therefore heterozygous, $Yy$—a conclusion reached purely by reasoning backward from phenotype ratios to genotype, the core skill of applied genetics.</p>
+<p><strong>Diploidy</strong> is the condition of having two sets of chromosomes ($2n$), one inherited from each parent. The two members of a pair are <strong>homologous chromosomes</strong>: they carry the same genes in the same order, but not necessarily the same DNA sequence. A gene's position on a chromosome is its <strong>locus</strong>, and the different versions of a gene that can occupy that locus are <strong>alleles</strong>.</p>
+<p>A diploid individual therefore has two allele copies at each autosomal locus. If the copies match, the individual is <strong>homozygous</strong> ($AA$ or $aa$); if they differ, <strong>heterozygous</strong> ($Aa$). The allele combination is the <strong>genotype</strong>, and the observable trait is the <strong>phenotype</strong>. An allele is <strong>dominant</strong> if its phenotype appears in heterozygotes and <strong>recessive</strong> if it is masked there. Dominance describes how two alleles interact, not how common or beneficial either one is.</p>
+<p>A population can have many alleles of one gene, but a single diploid individual carries at most two.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>The human ABO blood group gene has three common alleles: $I^A$, $I^B$, and $i$. $I^A$ and $I^B$ are codominant (both are expressed), and both are dominant to $i$.</p>
+<p>Suppose one parent is $I^A i$ and the other is $I^B i$. Each gamete receives one homolog, so each parent passes on either allele with probability $\tfrac{1}{2}$.</p>
+<p>| | $I^B$ | $i$ | |---|---|---| | $I^A$ | $I^A I^B$ (type AB) | $I^A i$ (type A) | | $i$ | $I^B i$ (type B) | $ii$ (type O) |</p>
+<p>Each child has a $\tfrac{1}{4}$ chance of each blood type.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Two unaffected parents have a child with an autosomal recessive disorder. What is the probability that their next child is an unaffected carrier? If a later child is unaffected, what is the probability that this child is a carrier?</p>
+<p><strong>Strategy:</strong> Work backward from the affected child, then forward.</p>
+<li>The affected child is $aa$, so each parent contributed an $a$.</li>
+<li>Both parents are unaffected, so each also has an $A$. Both are $Aa$.</li>
+<li>The cross $Aa \times Aa$ gives $\tfrac{1}{4}AA : \tfrac{1}{2}Aa : \tfrac{1}{4}aa$.</li>
+<li>The next child is an unaffected carrier with probability $\tfrac{1}{2}$.</li>
+<li>Knowing a child is unaffected eliminates $aa$, leaving three equally likely outcomes, two of them heterozygous. The probability is $\tfrac{2}{3}$.</li>
+<p>The key habit is to check what you already know about an individual before assigning probabilities.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

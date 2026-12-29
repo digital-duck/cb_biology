@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coral Reefs | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="珊瑚礁">珊瑚礁</h2>
+<h3 id="定义">定义</h3>
+<p>珊瑚礁是由海洋无脊椎动物（主要是石珊瑚）长期积累碳酸钙骨骼而形成的海底隆起结构，多见于温暖（约 23–29 °C）、清澈、盐度稳定的浅海透光层。单个珊瑚虫很小，成千上万个体组成群体，在先代骨骼上继续生长。</p>
+<p>造礁珊瑚与生活在其组织内的虫黄藻（一类光合甲藻）互利共生：藻类把大部分光合产物提供给珊瑚，珊瑚则为藻类提供庇护、$\mathrm{CO_2}$ 和含氮、磷的代谢废物。这使珊瑚礁能在营养贫乏的海水中保持很高的生产力。</p>
+<p>骨骼的形成可概括为：</p>
+$$\mathrm{Ca^{2+} + 2HCO_3^- \rightleftharpoons CaCO_3 + CO_2 + H_2O}$$
+<p>虫黄藻吸收 $\mathrm{CO_2}$，使反应向右移动，从而促进钙化。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某珊瑚群体一年沉积了 $500\ \mathrm{g}$ $\mathrm{CaCO_3}$（摩尔质量约 $100\ \mathrm{g/mol}$）。它至少消耗了多少摩尔 $\mathrm{HCO_3^-}$？</p>
+<p><strong>解答：</strong></p>
+<li>计算碳酸钙的物质的量：$n(\mathrm{CaCO_3}) = 500/100 = 5.0\ \mathrm{mol}$。</li>
+<li>由方程式知 $\mathrm{HCO_3^-}$ 与 $\mathrm{CaCO_3}$ 之比为 $2:1$，故需 $10\ \mathrm{mol}$。</li>
+<p>同时会生成 $5.0\ \mathrm{mol}$ $\mathrm{CO_2}$，可供虫黄藻光合作用利用。</p>
+<h3 id="解决问题的应用">解决问题的应用</h3>
+<p><strong>情境：</strong> 一片珊瑚礁在持续数周的异常高温后大面积变白，但水质清澈、光照充足。请解释原因，并预测后果。</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>识别现象：</strong> 白化是指珊瑚失去大量虫黄藻或藻类色素，透明组织下露出白色骨骼。</li>
+<li><strong>追溯机制：</strong> 高温损害藻类的光合系统，产生过量活性氧，共生关系随之瓦解。</li>
+<li><strong>预测后果：</strong> 珊瑚失去主要能量来源，生长和钙化减慢。此时珊瑚尚未死亡；若水温及时回落，可重新获得藻类；若高温持续，则可能因饥饿或疾病死亡，依赖礁体栖息的鱼类等生物也会减少。</li>
+<p><strong>进一步思考：</strong> 海洋吸收大气 $\mathrm{CO_2}$ 后发生酸化，增加的 $\mathrm{H^+}$ 与 $\mathrm{CO_3^{2-}}$ 结合生成 $\mathrm{HCO_3^-}$，使碳酸钙更难沉积、更易溶解。因此，评估珊瑚礁退化时应区分两种压力：升温主要破坏共生关系，酸化主要削弱骨骼建造。仅控制局地污染有助于提高恢复力，但无法替代全球减排。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

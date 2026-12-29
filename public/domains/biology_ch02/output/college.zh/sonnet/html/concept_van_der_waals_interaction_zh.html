@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Van Der Waals Interaction | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="van-der-waals-interaction">Van Der Waals Interaction</h2>
+<p><strong>范德华相互作用</strong>是分子之间一类很弱的非共价吸引力。广义上它还包括偶极间作用，本节聚焦其中由电子密度瞬时涨落引起的部分，即<strong>伦敦色散力</strong>。电子不停运动，某一瞬间可能偏向分子一侧，形成<strong>瞬时偶极</strong>；它使邻近分子的电子云发生相应偏移，产生<strong>诱导偶极</strong>，两者随即相互吸引。</p>
+<p>它有三个要点：</p>
+<li><strong>普遍存在</strong>：所有原子和分子之间都有色散力，非极性分子之间主要靠它吸引。</li>
+<li><strong>随极化率增大而增强</strong>：电子越多、电子云越大，通常越容易变形。</li>
+<li><strong>强烈依赖距离</strong>：吸引能近似与 $1/r^6$ 成正比。距离过近时，电子云重叠又会产生强排斥。</li>
+<p>因此，分子间接触面积越大、贴合越紧密，总作用力越可观。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：常温常压下，$\mathrm{F_2}$ 和 $\mathrm{Cl_2}$ 是气体，$\mathrm{Br_2}$ 是液体，$\mathrm{I_2}$ 是固体。为什么？</p>
+<p><strong>分析</strong>：</p>
+<li>四种分子都是非极性的，分子间主要是色散力。</li>
+<li>电子总数依次为 18、34、70、106。</li>
+<li>电子越多，电子云离核越远的部分越容易变形，极化率越大。</li>
+<li>色散力越强，分开分子所需能量越多，熔点和沸点越高。</li>
+<p><strong>结论</strong>：从 $\mathrm{F_2}$ 到 $\mathrm{I_2}$，色散力逐渐增强，所以常温下的状态由气态变为液态、固态。注意，熔化和汽化克服的是分子<strong>之间</strong>的作用力，并没有断开分子内的共价键。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：正戊烷与新戊烷的分子式都是 $\mathrm{C_5H_{12}}$。哪一个沸点更高？</p>
+<p><strong>解题思路</strong>：</p>
+<li><strong>先比较分子间作用力类型</strong>：两者极性都极弱，主要靠色散力。</li>
+<li><strong>再比较电子数</strong>：分子式相同，电子数相同，无法据此区分。</li>
+<li><strong>最后比较形状</strong>：正戊烷呈长链状，相邻分子可沿较大面积接触；新戊烷接近球形，接触面积较小。</li>
+<p><strong>答案</strong>：正戊烷沸点更高。实测值约为 $36\,^\circ\mathrm{C}$，新戊烷约为 $9.5\,^\circ\mathrm{C}$。</p>
+<p><strong>迁移练习</strong>：壁虎能攀附在光滑玻璃上，主要依靠脚底大量细小刚毛与表面之间的范德华力。请用“距离”和“接触面积”解释：为什么单个作用很弱，总黏附力却足以支撑体重？</p>
+<p><strong>提示</strong>：细小分叉的末端能贴近表面到极短距离，而数量庞大的接触点使微小的力累加起来。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

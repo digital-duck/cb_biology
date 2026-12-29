@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fecundity And Parental Care Tradeoff | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fecundity-and-parental-care-tradeoff">Fecundity And Parental Care Tradeoff</h2>
+<p><strong>Fecundity</strong> is the number of offspring an organism produces. <strong>Parental investment</strong> is any time, energy, or risk spent on an offspring that improves its survival at a cost to the parent's ability to produce others. It includes yolk, gestation, feeding, and guarding. Because a parent's resources are finite, producing more offspring usually means investing less in each one.</p>
+<p>If a parent has a reproductive budget $E$ and spends $c$ on each offspring, the number produced is $N = E/c$. Natural selection does not simply maximize $N$. It favors the strategy that leaves the most <em>surviving</em> offspring, $W = N \times s$, where $s$ is each offspring's probability of surviving to reproduce. Ocean sunfish release millions of eggs and provide no care, while elephants usually bear one calf and nurture it for years.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A female fish has 1,000 energy units for reproduction. Which strategy yields the most survivors?</p>
+<p>| Investment per offspring $(c)$ | Number $(N)$ | Survival $(s)$ | Survivors $(N \times s)$ | |---|---|---|---| | 1 | 1,000 | 0.002 | 2 | | 10 | 100 | 0.05 | <strong>5</strong> | | 100 | 10 | 0.30 | 3 |</p>
+<p>The intermediate strategy wins. Very cheap offspring rarely survive, while very expensive ones are too few. If the environment changes these survival probabilities, the best strategy can change too.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In a bird population, each chick's survival probability is $s = 1 - 0.10n$, where $n$ is the number of chicks sharing the parents' food. What brood size is best? What happens during a food shortage, when $s = 1 - 0.14n$?</p>
+<p><strong>Step 1:</strong> Write expected survivors: $W = n \times s$.</p>
+<p><strong>Step 2:</strong> In normal years, compare neighboring brood sizes:</p>
+<li>$W(4) = 4(0.60) = 2.40$</li>
+<li>$W(5) = 5(0.50) = 2.50$</li>
+<li>$W(6) = 6(0.40) = 2.40$</li>
+<p>Five chicks is optimal, even though the parents could raise more than five mouths' worth of <em>some</em> survivors.</p>
+<p><strong>Step 3:</strong> During a shortage:</p>
+<li>$W(3) = 3(0.58) = 1.74$</li>
+<li>$W(4) = 4(0.44) = 1.76$</li>
+<li>$W(5) = 5(0.30) = 1.50$</li>
+<p>The optimum falls to four chicks.</p>
+<p><strong>Interpretation:</strong> When each additional sibling is more costly to survival, selection favors smaller broods. This assumes brood size is heritable or adjustable by parents. A fuller analysis would also count the parents' own survival, since heavy care this season can reduce future reproduction.</p>
+<p>When applying this tradeoff, compare similar organisms where possible. Body size and food supply affect both fecundity and care, so a well-fed individual may manage more offspring <em>and</em> more care than a poorly fed one.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

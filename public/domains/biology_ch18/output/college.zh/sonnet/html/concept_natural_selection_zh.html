@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural Selection | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="自然选择">自然选择</h2>
+<h3 id="定义">定义</h3>
+<p><strong>自然选择</strong>是指：在特定环境中，具有有利可遗传性状的个体更容易存活并繁殖，留下更多后代，使这些性状在种群中的比例逐代上升，从而引起进化。</p>
+<p>它的发生需要三个条件：</p>
+<li><strong>变异</strong>：个体之间的性状存在差异。</li>
+<li><strong>遗传</strong>：这些差异至少部分能传给后代。</li>
+<li><strong>繁殖差异</strong>：性状影响个体留下后代的数量。</li>
+<p>注意，发生进化的是<strong>种群</strong>，而不是个体。环境也不会“让”生物产生所需的变异，它只是对已有的变异进行筛选。突变是新变异的最终来源，其发生并不以生物的需要为导向。</p>
+<h3 id="例题">例题</h3>
+<p>某甲虫种群有绿色和棕色个体各 100 只，体色可稳定遗传。环境干旱后，植被变为棕色，绿色甲虫更易被鸟发现：绿色存活 40 只，棕色存活 80 只。假设每只存活者都产生 2 个同色后代，亲代随后死亡。<strong>子代中棕色个体占多少？</strong></p>
+<p><strong>解：</strong> 绿色子代为 $40\times2=80$ 只，棕色子代为 $80\times2=160$ 只，所以</p>
+$$\text{棕色比例}=\frac{160}{80+160}\approx 66.7\%$$
+<p>棕色比例从 50% 升至约 66.7%。</p>
+<p>还可以比较<strong>相对适合度</strong>（某类型的平均后代数除以最成功类型的平均后代数）。棕色亲代平均留下 $160/100=1.6$ 个后代，绿色为 $0.8$ 个，因此棕色的相对适合度为 1，绿色为 $0.8/1.6=0.5$。</p>
+<h3 id="解题应用-抗生素耐药性">解题应用：抗生素耐药性</h3>
+<p><strong>问题：</strong> 某细菌种群中耐药菌占 1%。每轮用药后，耐药菌存活 90%，敏感菌存活 10%，存活者的繁殖速率相同。两轮后耐药菌占多少？</p>
+<p><strong>思路：</strong> 每一轮都用“原比例 × 存活率”计算存活量，再除以存活总量。</p>
+<p>第一轮：</p>
+$$p_1=\frac{0.01\times0.9}{0.01\times0.9+0.99\times0.1}\approx 8.3\%$$
+<p>第二轮以 $p_1$ 为起点：</p>
+$$p_2=\frac{p_1\times0.9}{p_1\times0.9+(1-p_1)\times0.1}= 45\%$$
+<p><strong>结论：</strong> 仅两轮筛选，耐药菌就从 1% 增至 45%。抗生素在这里起<strong>选择</strong>作用：原本就耐药的细菌留下了更多后代，而不是敏感菌为了生存“学会”了耐药。</p>
+<p><strong>自测：</strong> 如果停用抗生素，且耐药菌比敏感菌繁殖得慢，耐药比例会怎样变化？（提示：比较两者的适合度。在这一条件下，若没有其他因素干扰，耐药比例会下降。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

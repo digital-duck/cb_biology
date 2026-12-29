@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anaerobic Cellular Respiration | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="anaerobic-cellular-respiration">Anaerobic Cellular Respiration</h2>
+<p><strong>Anaerobic cellular respiration</strong> is a process in which certain prokaryotes (bacteria and archaea) harvest energy using an electron transport chain (ETC) whose <strong>final electron acceptor is an inorganic molecule other than $\text{O}_2$</strong>. Common acceptors include nitrate ($\text{NO}_3^-$), sulfate ($\text{SO}_4^{2-}$), and carbon dioxide ($\text{CO}_2$).</p>
+<p>As in aerobic respiration, electron carriers such as NADH donate electrons to membrane proteins. As electrons pass along the chain, protons are pumped across the plasma membrane, and ATP synthase uses that gradient to make ATP. This is what separates anaerobic respiration from <strong>fermentation</strong>, which uses no ETC and makes ATP only by substrate-level phosphorylation.</p>
+<p>The acceptor matters because energy yield depends on how strongly it attracts electrons (its reduction potential). $\text{O}_2$ is a stronger acceptor than nitrate, which is far stronger than sulfate or $\text{CO}_2$. A smaller potential difference between donor and acceptor means less energy to pump protons, and generally less ATP per glucose.</p>
+<pre class="mermaid">flowchart LR
+    A[NADH] --> B[Electron transport chain]
+    B --> C{Final acceptor}
+    C -->|Nitrate| D[Nitrite or N2]
+    C -->|Sulfate| E[H2S]
+    C -->|CO2| F[Methane]
+    B --> G[Proton gradient]
+    G --> H[ATP synthase makes ATP]</pre>
+<p><em>Electrons from NADH travel down the chain to an inorganic acceptor, while the resulting proton gradient drives ATP synthesis.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>The bacterium <em>Paracoccus denitrificans</em> can oxidize glucose using nitrate, reducing it to nitrogen gas:</p>
+$$5\,\text{C}_6\text{H}_{12}\text{O}_6 + 24\,\text{NO}_3^- + 24\,\text{H}^+ \rightarrow 30\,\text{CO}_2 + 12\,\text{N}_2 + 42\,\text{H}_2\text{O}$$
+<p><strong>How many moles of nitrate are needed to oxidize 2.0 mol of glucose?</strong></p>
+$$2.0\ \text{mol glucose} \times \frac{24\ \text{mol NO}_3^-}{5\ \text{mol glucose}} = 9.6\ \text{mol NO}_3^-$$
+<p>Glucose is oxidized to $\text{CO}_2$, and nitrate is reduced to $\text{N}_2$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> Waterlogged soil in a farm field loses much of its nitrate fertilizer within days. Why, and what could the farmer do?</p>
+<li><strong>Identify the condition.</strong> Water fills soil pores and slows oxygen diffusion, while microbes quickly use up the remaining $\text{O}_2$.</li>
+<li><strong>Identify the alternative acceptor.</strong> Denitrifying bacteria switch to nitrate.</li>
+<li><strong>Trace the product.</strong> Nitrate becomes $\text{N}_2$ (and some $\text{N}_2\text{O}$, a greenhouse gas), which escapes into the air.</li>
+<li><strong>Propose a solution.</strong> Improve drainage to restore oxygen, or time fertilizer application to avoid heavy rains.</li>
+<p><strong>Try it:</strong> In oxygen-free marine mud, a rotten-egg smell develops. Which acceptor is likely being used? (<em>Answer: sulfate, which is reduced to $\text{H}_2\text{S}$.</em>)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Two Point Discrimination | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="two-point-discrimination-两点辨别觉">Two Point Discrimination（两点辨别觉）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>两点辨别阈</strong>是指皮肤上两个同时施加的触点能被感知为"两个点"的最小距离 $d$。$d$ 越小，该部位的空间分辨率越高。</p>
+<p>它反映感受器的<strong>感受野</strong>（单个感觉神经元能响应的皮肤区域）。通常，若两点落在同一感受野内，大脑只能感到一个点；若两点分别激活不同的感受野，且中间隔着反应较弱的区域，才容易分辨出两点。因此，感受野越小、感受器越密，阈值越低。大脑皮层分配给该部位的区域大小也会影响结果。</p>
+<h3 id="例题">例题</h3>
+<p>用圆规式触点器测得指尖 $d_1 = 3\ \text{mm}$，前臂 $d_2 = 36\ \text{mm}$。估算两处感受单位密度之比。</p>
+<p><strong>解：</strong> 作简化假设：每个感受单位占据边长约为 $d$ 的正方形，且彼此不重叠，则密度 $\rho \approx 1/d^2$。</p>
+$$\frac{\rho_1}{\rho_2} \approx \left(\frac{d_2}{d_1}\right)^2 = \left(\frac{36}{3}\right)^2 = 144$$
+<p>即指尖密度约为前臂的 144 倍。注意距离之比是 12，而密度按<strong>面积</strong>计算，需要平方。真实感受野相互重叠，所以这只是数量级估计，不能当作感受器的实际计数。</p>
+<h3 id="解题应用-从数据求阈值">解题应用：从数据求阈值</h3>
+<p>受试者闭眼，实验者以随机顺序施加一点或两点刺激。由于纯猜测的正确率约为 50%，常取 75% 正确率对应的距离作为阈值。某前臂实验结果如下：</p>
+<p>| 两点距离（mm） | 20 | 30 | 40 | |---|---|---|---| | 正确率 | 55% | 70% | 90% |</p>
+<p>75% 位于 30 mm 与 40 mm 之间，用线性插值：</p>
+$$d = 30 + \frac{75-70}{90-70}\times(40-30) = 32.5\ \text{mm}$$
+<p><strong>实验设计检查：</strong> 遇到异常数据时，应依次排查：</p>
+<li>两点是否<strong>同时</strong>接触？先后接触会提供时间线索，使 $d$ 偏小。</li>
+<li>压力是否一致？压得过重会使皮肤形变扩散，激活更多感受器。</li>
+<li>是否混入单点对照？否则受试者可能一直猜"两点"。</li>
+<li>各部位的触点方向和重复次数是否相同？</li>
+<p><strong>思考题：</strong> 若某人指尖阈值从 3 mm 升至 6 mm，按上述模型，估计的有效密度变为原来的多少？（答案：$1/4$。）但这不能证明感受器减少了四分之三，因为神经传导、注意力和皮肤状况也会改变阈值。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

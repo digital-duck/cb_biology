@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diploid Dominant Life Cycle | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="diploid-dominant-life-cycle">Diploid Dominant Life Cycle</h2>
+<p><strong>雙倍體優勢生活史</strong>（diploid dominant life cycle，又稱配子減數分裂型生活史）是指生物體的多細胞階段全為雙倍體（$2n$），唯一的單倍體（$n$）細胞是<strong>配子</strong>。動物採用此策略：性腺中的<strong>生殖細胞</strong>經減數分裂產生精子或卵。受精使兩個配子融合為雙倍體合子（$2n$），合子再反覆有絲分裂，發育成多細胞個體。單倍體配子本身不進行有絲分裂，因此不會形成多細胞單倍體世代。</p>
+<pre class="mermaid">flowchart LR
+    A["雙倍體成體 (2n)"] -->|性腺中的生殖細胞| B["減數分裂"]
+    B --> C["精子 (n)"]
+    B --> D["卵 (n)"]
+    C --> E["受精"]
+    D --> E
+    E --> F["合子 (2n)"]
+    F -->|有絲分裂與分化| A</pre>
+<p><em>動物的雙倍體優勢生活史：只有配子是單倍體。</em></p>
+<h3 id="範例解析">範例解析</h3>
+<p><strong>題目：</strong> 人類的 $2n = 46$。請判斷皮膚細胞、合子與精子的染色體數，並說明各由何種過程產生。</p>
+<p><strong>解答：</strong></p>
+<li>皮膚細胞是體細胞，由有絲分裂產生，含 $2n = 46$ 條染色體。</li>
+<li>精子由睪丸中的生殖細胞經減數分裂產生，含 $n = 23$ 條。</li>
+<li>合子由受精形成，含 $23 + 23 = 46$ 條。</li>
+<p>關鍵在於：減數分裂使染色體數減半，受精使其復原，有絲分裂則維持不變。</p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境一：</strong> 某動物的體細胞有 $2n = 8$ 條染色體。若不考慮互換與突變，單一個體可產生幾種染色體組合不同的配子？</p>
+<p>減數分裂時，每對同源染色體獨立分配，故組合數為 $2^n$。此處 $n = 4$，所以有 $2^4 = 16$ 種。兩個親代交配時，合子的親代染色體組合最多有 $16 \times 16 = 256$ 種。這說明有性生殖為何能產生大量遺傳變異。</p>
+<p><strong>情境二：</strong> 某突變發生在小鼠的皮膚細胞，另一突變發生在精原細胞。哪一個可能傳給後代？</p>
+<p>皮膚細胞的突變只會經有絲分裂傳給該個體的其他體細胞。精原細胞屬於生殖系，其突變可進入精子，因此<strong>可能</strong>遺傳給後代。</p>
+<p><strong>解題策略：</strong> 遇到生活史問題時，先問「哪些細胞是單倍體？」再問「單倍體細胞是否進行有絲分裂？」若只有配子是單倍體，且配子不經有絲分裂就直接參與受精，即為雙倍體優勢生活史。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

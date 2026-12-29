@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translocation | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="translocation-易位">Translocation（易位）</h2>
+<p><strong>定义</strong>：易位是一种染色体结构变异，指染色体的一个片段断裂下来，重新连接到另一条<strong>非同源染色体</strong>上。若两条非同源染色体互相交换片段，称为<strong>相互易位</strong>（reciprocal translocation）。若只是单向转移，称为非相互易位。注意它与交叉互换（crossing over）的区别：后者发生在<strong>同源</strong>染色体之间，是减数分裂的正常过程。</p>
+<p>如果断裂点没有破坏基因，也没有遗传物质增减，这种易位称为<strong>平衡易位</strong>。携带者通常表型正常，但可能产生遗传物质不平衡的配子。如果断裂点恰好连接了两个基因，则可能形成致病的融合基因。</p>
+<pre class="mermaid">flowchart LR
+    A["9号染色体：含 ABL1"] --> C["两条染色体断裂并交换片段"]
+    B["22号染色体：含 BCR"] --> C
+    C --> D["较长的9号衍生染色体"]
+    C --> E["费城染色体：BCR-ABL1 融合基因"]
+    E --> F["酪氨酸激酶持续激活"]
+    F --> G["慢性髓系白血病"]</pre>
+<p><em>9号与22号染色体的相互易位产生费城染色体，进而导致细胞异常增殖。</em></p>
+<p><strong>例题</strong>：某人携带平衡相互易位。正常染色体记为 $N_1$、$N_2$，易位后的衍生染色体记为 $T_1$、$T_2$（下标表示着丝粒来源）。减数分裂时发生 2:2 分离，哪些配子是平衡的？</p>
+<p><strong>解答</strong>：</p>
+<li><strong>交替分离</strong>：配子得到 $N_1N_2$ 或 $T_1T_2$。两者都含一套完整的遗传物质，因此是平衡的。</li>
+<li><strong>相邻分离-1</strong>（同源着丝粒分开）：得到 $N_1T_2$ 或 $T_1N_2$。部分片段重复，另一部分缺失，因此不平衡。</li>
+<li><strong>相邻分离-2</strong>（同源着丝粒进入同一极，较少见）：得到 $N_1T_1$ 或 $N_2T_2$，同样不平衡。</li>
+<p>所以六种配子类型中只有两种是平衡的。但各类型出现的频率并不相等，<strong>不能</strong>据此断定不平衡配子的比例是 $\tfrac{2}{3}$。</p>
+<p><strong>解题应用</strong>：一对夫妇经历了多次早期流产，两人外表都健康。应如何分析？</p>
+<li><strong>提出假设</strong>：其中一方可能是平衡易位携带者。不平衡配子受精后，胚胎常因基因剂量异常而无法存活。</li>
+<li><strong>选择检测方法</strong>：进行核型分析，观察染色体是否有片段互换。注意，只测量拷贝数的方法（如染色体微阵列）通常查不出平衡易位，因为 DNA 总量没有改变。</li>
+<li><strong>解释结果</strong>：若一方确为携带者，仍有可能生育健康孩子（正常型或平衡携带型）。可通过遗传咨询、产前诊断或胚胎植入前检测评估风险。</li>
+<p><strong>自测</strong>：上述携带者的孩子表型正常，这能否说明孩子没有遗传到易位？（不能。孩子可能得到 $T_1T_2$，同样是平衡携带者，需做核型分析确认。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

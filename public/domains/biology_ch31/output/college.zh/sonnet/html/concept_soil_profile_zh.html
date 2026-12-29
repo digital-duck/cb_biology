@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soil Profile | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="soil-profile-土壤剖面">Soil Profile（土壤剖面）</h2>
+<p><strong>土壤剖面</strong>是从地表向下直到母岩的土壤垂直切面。它由若干大致平行于地表的<strong>土层</strong>（发生层，horizon）组成，各层在颜色、质地、结构、有机质含量和化学性质上有所不同。这些差异主要来自四类过程：物质的添加（如落叶）、损失（如侵蚀）、迁移（如水把黏粒和离子向下带走，即<strong>淋溶</strong>，它们在下层沉积称为<strong>淀积</strong>）和转化（如矿物风化、有机质分解）。</p>
+<p>常见土层自上而下为：</p>
+<p>| 土层 | 主要特征 | |---|---| | O | 枯枝落叶及其分解物，有机质为主 | | A | 表土，矿物质与腐殖质混合，颜色较深 | | E | 淋失层，黏粒和铁铝流失，颜色浅 | | B | 淀积层，积聚黏粒、铁铝氧化物或碳酸盐等 | | C | 风化的母质，成土作用弱 | | R | 坚硬基岩 |</p>
+<p>并非所有土壤都具备全部土层。例如，新近沉积的河滩土可能只有 A 层和 C 层。</p>
+<h3 id="例题-判读野外剖面">例题：判读野外剖面</h3>
+<p>某针叶林土坑记录如下（深度从地表量起）：0–5 cm 为半分解的松针；5–15 cm 呈暗褐色；15–30 cm 为灰白色砂土；30–70 cm 呈红棕色；70 cm 以下是碎石状风化物。请划分土层并推断主要成土过程。</p>
+<p><strong>分析：</strong></p>
+<li>松针层有机质占主导，为 <strong>O 层</strong>。</li>
+<li>暗色的矿质土混有腐殖质，为 <strong>A 层</strong>。</li>
+<li>灰白色说明包裹砂粒的铁和有机质已被淋走，为 <strong>E 层</strong>。</li>
+<li>红棕色表明铁氧化物在此积聚，为 <strong>B 层</strong>。</li>
+<li>碎石状风化物为 <strong>C 层</strong>。</li>
+<p><strong>结论：</strong> 这是典型的<strong>灰化作用</strong>。松针分解产生有机酸，在湿润条件下随水下渗，将铁、铝从 E 层带到 B 层。</p>
+<h3 id="解题应用-估算侵蚀造成的碳损失">解题应用：估算侵蚀造成的碳损失</h3>
+<p>某农田 A 层厚 20 cm，容重 $1.2\ \text{t/m}^3$，有机碳质量分数为 2%。1 公顷（$10^4\ \text{m}^2$）A 层储存多少有机碳？若表层 5 cm 被侵蚀，会损失多少？</p>
+<p><strong>思路：</strong> 碳储量 = 面积 × 厚度 × 容重 × 碳质量分数。</p>
+$$m_C = 10^4 \times 0.20 \times 1.2 \times 0.02 = 48\ \text{t}$$
+<p>假设碳在 A 层内均匀分布，侵蚀 5 cm 相当于损失四分之一，即 <strong>12 t</strong> 碳。实际上，表层的有机碳通常更丰富，因此真实损失很可能更大。</p>
+<p><strong>解题要点：</strong> 遇到剖面问题，先依据颜色、质地和有机质识别土层，再追问“什么物质从哪里移到了哪里”；做定量计算时，注意统一单位，并说明关于土层均匀性的假设。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Falsifiability | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="falsifiability">Falsifiability</h2>
+<p><strong>可证伪性</strong>（falsifiability）是指：一个科学假说必须能够在原则上被观察或实验结果推翻。换言之，你必须能事先说出“如果看到什么结果，我就承认这个假说错了”。这一标准由哲学家卡尔·波普尔（Karl Popper）着力强调。</p>
+<p>需要区分两点：</p>
+<li><strong>可证伪不等于已被证伪。</strong>它只要求假说冒着“可能出错”的风险。</li>
+<li><strong>支持性证据不等于证明。</strong>一次实验结果与预测一致，只说明假说暂时经受住了检验；而可靠的反例可以迫使我们修改或放弃它。</li>
+<h3 id="例题">例题</h3>
+<p>学生观察到向阳窗台上的植物长得更高，提出以下两个说法。哪一个可证伪？</p>
+<li><strong>说法 A</strong>：“植物在它喜欢的环境中长得好。”</li>
+<li><strong>说法 B</strong>：“在其他条件相同时，豌豆幼苗每天光照 12 小时比光照 4 小时积累的干重更多。”</li>
+<p><strong>分析</strong>：说法 A 没有独立定义“喜欢”。长得好就说它喜欢，长得差就说它不喜欢，任何结果都能解释，因此不可证伪。</p>
+<p>说法 B 给出了明确的预测。设置两组幼苗，控制水分、温度、土壤和品种，两周后烘干称重。如果 12 小时组的干重并不高于 4 小时组（差异在随机波动范围内，或反而更低），且实验有足够的样本量、操作无误，预测就落空了。因此 B 可证伪。</p>
+<p>注意这里用干重而不是株高：弱光下的幼苗常会徒长，株高反而可能更大。选错测量指标，就检验不到真正想问的问题。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到“判断或改写假说”的题目，可按四步进行：</p>
+<li><strong>找变量</strong>：自变量是什么？因变量如何测量？</li>
+<li><strong>写出否定结果</strong>：什么数据会与假说矛盾？写不出来，就需要改写。</li>
+<li><strong>限定条件</strong>：指明研究对象、范围和对照。</li>
+<li><strong>检查“万能借口”</strong>：是否总能事后添加解释来回避反例？</li>
+<p><strong>练习</strong>：将“这种肥料对作物有益”改写为可证伪的假说。</p>
+<p><strong>参考答案</strong>：“在相同的种植条件下，按每平方米 10 克施用该肥料的小麦，其平均籽粒产量高于不施肥的对照组。”若重复试验显示产量没有提高，该假说就被否定。但这并不排除肥料在其他剂量或作物上有效，那些是需要另行检验的新假说。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

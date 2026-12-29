@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="seed-structure-development">Seed Structure Development</h2>
-<p>After fertilization, the ovule transforms into a seed, and each of its internal tissues takes on a specific role in protecting and nourishing the next generation of the plant. The outer integuments of the ovule harden into the <strong>seed coat</strong>, a protective shell that shields the embryo from mechanical damage, pathogens, and premature water loss. Inside, the fertilized egg develops into the <strong>embryo</strong>, a miniature plant already possessing a rudimentary root (radicle), shoot (plumule), and one or two seed leaves called <strong>cotyledons</strong>. Alongside the embryo, the <strong>endosperm</strong> forms from the triple fusion of a sperm cell with two polar nuclei in the central cell, producing a triploid ($3n$) tissue that stores starch, protein, and oil.</p>
-<p>The key distinction in seed anatomy lies in how monocots and dicots manage this stored food. In dicots, such as beans, the endosperm is largely absorbed during embryo development, and its nutrients are transferred into two thick, fleshy cotyledons, which then serve as the primary food reserve for germination. In monocots, such as corn, the endosperm persists as a separate, prominent tissue, while the single thin cotyledon (called the scutellum) acts as an absorptive organ that channels nutrients from the endosperm to the growing embryo rather than storing them itself.</p>
-<p>Consider a practical diagnostic problem: given an unlabeled dry seed cut in cross-section, how would you determine whether it came from a monocot or a dicot? First, look for a large, distinct starchy tissue mass surrounding a small embryo — its presence indicates persistent endosperm and points to a monocot. Second, check the number of cotyledons visible in the embryo: one thin, sheath-like structure indicates a monocot, while two thick, symmetrical fleshy lobes indicate a dicot. Third, iodine solution can confirm this diagnosis chemically: since iodine turns starch blue-black, staining the seed will darken the endosperm in a corn kernel but will darken the cotyledons themselves in a bean seed, since that is where the dicot's starch reserves have relocated. This structural difference is not merely academic — it explains agricultural handling differences, since monocot grains like rice and wheat store food separately from the embryo and can be milled to remove the endosperm (as in white rice) without immediately killing the embryo's viability for a short period, whereas removing a dicot's cotyledons destroys its food supply directly.</p>
+<p><strong>Definition.</strong> Seed structure development is the process by which a fertilized ovule matures into a seed. In flowering plants, <em>double fertilization</em> starts it. One sperm fuses with the egg to form a diploid ($2n$) zygote, which becomes the <strong>embryo</strong>. The other fuses with the two polar nuclei to form triploid ($3n$) <strong>endosperm</strong>, a nutritive tissue. The ovule's integuments, which are maternal tissue, harden into the <strong>seed coat</strong>.</p>
+<p>The embryo forms a root precursor (radicle), a shoot precursor, and one or two <strong>cotyledons</strong> (seed leaves). Species differ in where they store food:</p>
+<li><strong>Monocots</strong> (corn, wheat) have one cotyledon, and most grains keep a large endosperm. The cotyledon (the <em>scutellum</em> in grasses) absorbs nutrients from the endosperm during germination.</li>
+<li><strong>Many eudicots</strong> (beans, peas) have two cotyledons that absorb the endosperm during development, becoming thick storage organs.</li>
+<li><strong>Some eudicots</strong> (castor bean) retain their endosperm, so cotyledon number alone does not determine the storage strategy.</li>
+<pre class="mermaid">flowchart LR
+    O[Ovule] --> I[Integuments 2n maternal]
+    O --> E[Egg plus sperm]
+    O --> P[2 polar nuclei plus sperm]
+    I --> SC[Seed coat]
+    E --> EM[Embryo 2n]
+    P --> EN[Endosperm 3n]
+    EM --> C[Cotyledons]
+    EN -. nutrients .-> C</pre>
+<p><em>Origins of the seed's parts, with nutrients moving from endosperm to cotyledons.</em></p>
+<p><strong>Worked example.</strong> A diploid female parent with genotype $aa$ is pollinated by an $AA$ male. What are the genotypes of the seed coat, embryo, and endosperm?</p>
+<li>The seed coat is purely maternal tissue: $aa$.</li>
+<li>The embryo receives one maternal $a$ and one paternal $A$: $Aa$.</li>
+<li>The endosperm receives <em>two</em> identical maternal polar nuclei ($a$, $a$) and one paternal $A$: $Aaa$.</li>
+<p>One seed therefore contains three genetically distinct tissues. A trait expressed by the seed coat reflects the mother's genotype, not the pollen's.</p>
+<p><strong>Problem-solving application.</strong> A student soaks a bean and a corn kernel, cuts each lengthwise, and applies iodine, which turns starch blue-black. Where should the color appear?</p>
+<p><em>Reasoning:</em> Ask where each mature seed stores its food. The bean's endosperm has been absorbed, so starch staining should appear mainly in its two large cotyledons. In corn, the stain should be strongest in the endosperm, which fills most of the kernel, while the small embryo stains much less.</p>
+<p><strong>Try it.</strong> A coconut's liquid and white "meat" are both endosperm. If the palm is $bb$ and the pollen parent is $BB$, what is the genotype of the meat? What is the genotype of the fibrous husk, which develops from the ovary wall? (<em>Answers:</em> $Bbb$; $bb$.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

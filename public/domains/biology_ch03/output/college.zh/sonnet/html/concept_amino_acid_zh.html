@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amino Acid | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="amino-acid">Amino Acid</h2>
+<p><strong>氨基酸</strong>是蛋白质的单体。典型的α-氨基酸以一个中心碳原子（α-碳）为核心，连接四个部分：氨基（$-\text{NH}_2$）、羧基（$-\text{COOH}$）、氢原子和可变的<strong>R基</strong>（侧链）。脯氨酸是个特例，它的侧链与氨基氮连成环。</p>
+<p>20种标准氨基酸的主要区别在于R基。R基决定了氨基酸是非极性、极性、带正电还是带负电，进而影响蛋白质的折叠与功能。在接近中性的水溶液中，游离氨基酸主要以<strong>两性离子</strong>形式存在：氨基得到质子成为 $-\text{NH}_3^+$，羧基失去质子成为 $-\text{COO}^-$。</p>
+<p>两个氨基酸可通过<strong>脱水缩合</strong>形成肽键（$-\text{CO}-\text{NH}-$）：一方的羧基提供 $-\text{OH}$，另一方的氨基提供 $\text{H}$，生成一分子水。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 甘氨酸（R = H，$75.07\ \text{g/mol}$）与丙氨酸（R = $\text{CH}_3$，$89.09\ \text{g/mol}$）缩合成二肽，求二肽的摩尔质量。</p>
+<p><strong>解：</strong> 形成1个肽键会脱去1分子水：</p>
+$$M = 75.07 + 89.09 - 18.02 = 146.14\ \text{g/mol}$$
+<p>推广到含 $n$ 个氨基酸的单条直链肽：共有 $n-1$ 个肽键，因此要从各氨基酸质量之和中减去 $(n-1)$ 个水的质量。</p>
+<p>注意，“甘氨酸–丙氨酸”与“丙氨酸–甘氨酸”摩尔质量相同，却是不同的分子，因为肽链有方向性：一端是游离氨基（N端），另一端是游离羧基（C端）。</p>
+<h3 id="解题应用-电泳分离">解题应用：电泳分离</h3>
+<p><strong>问题：</strong> 天冬氨酸、丙氨酸和赖氨酸的等电点（pI，即净电荷为零时的pH）分别约为2.8、6.0和9.7。在pH 6.0的缓冲液中电泳，它们各向哪一极移动？</p>
+<p><strong>思路：</strong> 比较pH与pI。</p>
+<li>pH > pI：环境相对偏碱，分子倾向于失去质子，净电荷为负，向<strong>正极</strong>移动。</li>
+<li>pH < pI：分子倾向于结合质子，净电荷为正，向<strong>负极</strong>移动。</li>
+<li>pH = pI：净电荷为零，基本不发生定向迁移。</li>
+<p><strong>结论：</strong> 天冬氨酸移向正极，丙氨酸基本停在原位，赖氨酸移向负极，三者因此得以分离。</p>
+<p><strong>举一反三：</strong> 若将缓冲液改为pH 11，三者的pH均大于pI，都会带净负电荷并移向正极。可见，选择合适的pH是分离混合物的关键。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

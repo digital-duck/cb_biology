@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,36 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="fertilization-and-zygote">Fertilization And Zygote</h2>
-<p>Fertilization is the fusion of two haploid gametes — a sperm cell and an egg cell, each carrying a single set of chromosomes ($n$) — into one diploid cell called a zygote, which carries a full double set ($2n$). In humans, each gamete contributes 23 chromosomes, so the zygote has 46. This restoration of the diploid number is the essential function of fertilization: meiosis halved the chromosome count during gamete formation, and fertilization brings it back to the species-typical number, while also combining genetic material from two parents to produce a genetically unique offspring.</p>
-<p><strong>Worked example.</strong> A human egg (23 chromosomes) is fertilized by a sperm (23 chromosomes). The resulting zygote has 46 chromosomes, arranged as 23 homologous pairs — one member of each pair from the mother, one from the father. This single cell now contains the complete genetic instructions for the new organism. Within about 24 hours, the zygote begins mitotic division (cleavage), first into two cells, then four, then eight, and so on, without an overall increase in size — each division simply partitions the zygote's cytoplasm and genetic material into more, smaller cells. This marks the start of embryonic development.</p>
-<p><strong>Problem-solving application.</strong> Suppose a species has a diploid chromosome number of $2n = 8$. A biologist observes a cell with 4 chromosomes and asks whether it could be this species' zygote. Reasoning through the definitions: a zygote is diploid by definition, so it must have $2n = 8$ chromosomes, not 4. A cell with 4 chromosomes ($n = 4$) is haploid — it must be a gamete (egg or sperm) prior to fertilization, or a cell that has just completed meiosis but not yet fertilization.</p>
-<p>This kind of reasoning — checking whether a chromosome count is consistent with haploid or diploid state — is a common diagnostic tool in genetics and reproductive biology. It also explains clinical phenomena such as triploidy (a zygote with three chromosome sets, $3n$, arising when two sperm fertilize one egg, or an unreduced gamete is involved), which is incompatible with normal human development and is a leading cause of early miscarriage. Understanding the arithmetic of fertilization — $n + n = 2n$ — thus underlies both basic developmental biology and the diagnosis of chromosomal abnormalities.</p>
+<p><strong>Fertilization</strong> is the fusion of two haploid ($n$) gametes, a sperm and an egg (oocyte), to form a single diploid ($2n$) cell called the <strong>zygote</strong>. In humans, $n = 23$, so the zygote has $2n = 46$ chromosomes, one set from each parent. This restores the chromosome number halved by meiosis and begins embryonic development.</p>
+<p>In mammals, fertilization usually occurs in the oviduct and follows an ordered sequence:</p>
+<li>A sperm passes through the follicle cells and binds the <strong>zona pellucida</strong>, the egg's glycoprotein coat.</li>
+<li>The <strong>acrosomal reaction</strong> releases enzymes that help the sperm penetrate this coat.</li>
+<li>The sperm and egg membranes fuse.</li>
+<li>A rise in egg $\text{Ca}^{2+}$ triggers the <strong>cortical reaction</strong>, which modifies the zona to block additional sperm (<strong>polyspermy</strong>).</li>
+<li>The egg completes meiosis II, and the maternal and paternal pronuclei come together.</li>
+<p>The zygote then undergoes <strong>cleavage</strong>: rapid mitotic divisions with little overall growth.</p>
+<pre class="mermaid">flowchart LR
+    A["Sperm (n)"] --> C["Membrane fusion"]
+    B["Secondary oocyte (n, meiosis II arrested)"] --> C
+    C --> D["Calcium wave: polyspermy block and meiosis II completion"]
+    D --> E["Zygote (2n)"]
+    E --> F["Cleavage by mitosis"]</pre>
+<p><em>Fertilization turns two haploid gametes into a diploid zygote that begins dividing.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A fruit fly has $2n = 8$. How many chromosomes are in its sperm, its zygote, and each cell after three cleavage divisions?</p>
+<li>Sperm are haploid: $n = 4$.</li>
+<li>The zygote combines two gametes: $4 + 4 = 8$.</li>
+<li>Mitosis preserves chromosome number, so after three divisions there are $2^3 = 8$ cells, <strong>each with 8 chromosomes</strong>.</li>
+<p>The number of cells changes, but the ploidy does not.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mutation prevents an egg's cortical reaction. Two human sperm, each with 23 chromosomes, fertilize one normal egg. Predict the result.</p>
+<p><strong>Approach:</strong></p>
+<li>Identify the failed step. Without the cortical reaction, the zona is not modified to keep out extra sperm.</li>
+<li>Count chromosome sets. The zygote receives one maternal and two paternal sets: $3n = 3 \times 23 = 69$.</li>
+<li>Predict consequences. The extra sperm also contributes an extra centriole pair, which can produce abnormal mitotic spindles and unequal chromosome segregation. Human triploid embryos usually miscarry.</li>
+<p><strong>Try it:</strong> A drug blocks the egg's $\text{Ca}^{2+}$ rise. Which two events in the diagram would fail, and why would development stall even if a sperm had already entered? Trace each event back to its signal before answering.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

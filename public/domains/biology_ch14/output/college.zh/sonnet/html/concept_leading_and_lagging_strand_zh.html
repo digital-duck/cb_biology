@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leading And Lagging Strand | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="leading-and-lagging-strand">Leading And Lagging Strand</h2>
+<p><strong>定义。</strong> DNA 聚合酶只能把核苷酸加到已有链的 $3'$-OH 末端，因此新链只能沿 $5' \to 3'$ 方向延伸，并且需要 RNA 引物起步。然而，双螺旋的两条链反向平行，而复制叉只朝一个方向推进，于是两条新链的合成方式不同：</p>
+<li><strong>前导链（leading strand）</strong>：延伸方向与复制叉移动方向相同，只需一个引物即可连续合成。</li>
+<li><strong>后随链（lagging strand）</strong>：延伸方向与复制叉移动方向相反，只能随模板不断暴露而分段合成。这些片段称为<strong>冈崎片段（Okazaki fragment）</strong>，每段都需要自己的引物。</li>
+<p>在大肠杆菌中，DNA 聚合酶 III 负责主要的延伸，DNA 聚合酶 I 切除 RNA 引物并填补缺口，最后由 DNA 连接酶封闭切口。</p>
+<p><strong>例题。</strong> 复制叉自左向右打开，亲代 DNA 如下。哪条模板对应前导链？</p>
+$$\text{上链：}\ 5'\text{-ATGCCGTA-}3'$$
+$$\text{下链：}\ 3'\text{-TACGGCAT-}5'$$
+<p><strong>解：</strong></p>
+<li>新链必须与模板反向平行。</li>
+<li>以下链为模板时，新链从左向右按 $5' \to 3'$ 延伸（$5'$-ATGCCGTA-$3'$），与复制叉同向，所以是<strong>前导链</strong>。</li>
+<li>以上链为模板时，新链的 $5' \to 3'$ 方向是从右向左，与复制叉反向，所以是<strong>后随链</strong>。</li>
+<p>判断诀窍：读取方向为 $3' \to 5'$ 且<strong>朝向复制叉</strong>的模板，对应前导链。</p>
+<p><strong>解题应用一：估算片段数量。</strong> 大肠杆菌基因组约为 $4.6 \times 10^6$ bp，从单一起点双向复制。设冈崎片段平均长 1000 nt，一轮复制约产生多少个片段？</p>
+<p>每个复制叉复制一半基因组，即 $2.3 \times 10^6$ bp，其中各有一条后随链。两个复制叉的后随链总长为 $4.6 \times 10^6$ nt，因此：</p>
+$$N \approx \frac{4.6 \times 10^6}{1000} = 4600$$
+<p>也就是说，后随链需要约 4600 个引物，而两条前导链在起点处各只需一个。</p>
+<p><strong>解题应用二：预测突变效应。</strong> 某温度敏感突变体的 DNA 连接酶在高温下失活。升温后进行复制，会观察到什么？</p>
+<p>推理：前导链基本保持连续；后随链的冈崎片段仍能合成，引物也能被切除和填补，但相邻片段之间的切口无法封闭。因此，将新合成的 DNA 变性后分析，会发现<strong>大量短片段积累</strong>，同时还有来自前导链的长链。</p>
+<p>注意：“前导”与“后随”是相对于某一个复制叉而言的。在双向复制中，同一条新链在起点一侧是前导链，在另一侧则是后随链。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

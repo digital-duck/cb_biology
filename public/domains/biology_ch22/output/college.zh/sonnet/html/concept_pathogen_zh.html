@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pathogen | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pathogen">Pathogen</h2>
+<p><strong>病原体</strong>（pathogen）是能够感染宿主并造成损害或疾病的生物或感染性因子，包括细菌、病毒、真菌、原生动物、寄生蠕虫，以及只由错误折叠蛋白质构成的朊病毒。</p>
+<p>理解这一概念要注意两点。第一，微生物不等于病原体，许多肠道细菌通常无害，甚至对人有益。第二，致病与否取决于微生物、宿主和环境三者的关系。例如白色念珠菌常与人体和平共处，但在免疫力下降或菌群失衡时可引起感染，这类病原体称为<strong>机会致病菌</strong>。病原体造成损害的严重程度称为<strong>毒力</strong>（virulence）。</p>
+<h3 id="例题-如何证明某种细菌是病因">例题：如何证明某种细菌是病因？</h3>
+<p><strong>情境：</strong> 一批养殖鱼出现皮肤溃烂，研究者从病鱼身上分离出细菌 X。X 就是病原体吗？</p>
+<p>仅凭“病鱼体内有 X”还不够，因为 X 可能是在溃烂后才趁机繁殖的。可依据<strong>科赫法则</strong>逐步检验：</p>
+<li><strong>相关性：</strong> 患病的鱼都能检出 X，健康的鱼检不出。</li>
+<li><strong>纯培养：</strong> 从病鱼中分离 X，并获得纯培养物。</li>
+<li><strong>接种：</strong> 将纯培养的 X 接种给健康鱼，引起相同的溃烂；对照组只接种无菌液体，保持健康。</li>
+<li><strong>再分离：</strong> 从实验鱼中再次分离出 X。</li>
+<p>四项均满足，才有力地支持“X 是病因”。科赫法则也有局限：有些感染者没有症状，而病毒无法在普通培养基中单独生长。因此现代研究还会结合基因检测等证据。</p>
+<h3 id="解题应用-选择应对措施">解题应用：选择应对措施</h3>
+<p><strong>问题：</strong> 某患者咽痛、发热，要求使用抗生素。应如何判断？</p>
+<p><strong>思路：</strong></p>
+<li><strong>先确定病原体类型。</strong> 咽炎可由病毒引起，也可由 A 组链球菌等细菌引起，单凭症状常难以区分，可做快速抗原检测或咽拭子培养。</li>
+<li><strong>再匹配作用机制。</strong> 许多抗生素（如青霉素）干扰细菌细胞壁的合成。病毒没有细胞壁，也依靠宿主细胞进行复制，因此抗生素对病毒无效。</li>
+<li><strong>得出结论。</strong> 若确认为链球菌感染，应按医嘱使用抗生素；若为普通病毒感染，通常以对症处理和观察为主。滥用抗生素不仅无益，还会筛选出耐药细菌。</li>
+<p><strong>解题要诀：</strong> 遇到感染问题，依次追问：“病原体是谁？证据是什么？它如何传播和致病？哪种措施能针对这一环节？”</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

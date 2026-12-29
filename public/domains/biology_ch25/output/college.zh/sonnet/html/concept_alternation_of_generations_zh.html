@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alternation Of Generations | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alternation-of-generations">Alternation Of Generations</h2>
+<p><strong>世代交替</strong>（alternation of generations）是植物和某些藻类的生活史策略：生活周期中依次出现两种多细胞阶段，即单倍体（$n$）的<strong>配子体</strong>与二倍体（$2n$）的<strong>孢子体</strong>。</p>
+<p>其关键在于区分两种分裂所产生的细胞：</p>
+<li>孢子体通过<strong>减数分裂</strong>产生单倍体<strong>孢子</strong>；孢子经有丝分裂发育为配子体。</li>
+<li>配子体通过<strong>有丝分裂</strong>产生<strong>配子</strong>；两个配子受精形成二倍体<strong>合子</strong>，合子经有丝分裂发育为孢子体。</li>
+<p>因此，孢子无需受精就能长成新个体，配子通常必须先融合。这与动物不同：动物的减数分裂直接产生配子，没有多细胞单倍体阶段。</p>
+<pre class="mermaid">flowchart LR
+    A["孢子体 (2n)"] -->|减数分裂| B["孢子 (n)"]
+    B -->|有丝分裂| C["配子体 (n)"]
+    C -->|有丝分裂| D["配子 (n)"]
+    D -->|受精| E["合子 (2n)"]
+    E -->|有丝分裂| A</pre>
+<p><em>图：世代交替的循环过程，减数分裂与受精是倍性转换的两个节点。</em></p>
+<h3 id="例题">例题</h3>
+<p>某种蕨类的叶片细胞含 $2n=44$ 条染色体。求其孢子、配子体细胞、精子和合子的染色体数。</p>
+<p><strong>解：</strong> 我们常见的蕨类植株是孢子体，故 $n=22$。</p>
+<li>孢子由减数分裂产生：22 条。</li>
+<li>配子体由孢子经有丝分裂长成：22 条。</li>
+<li>精子由配子体经有丝分裂产生：22 条。</li>
+<li>合子由精卵融合形成：$22+22=44$ 条。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 研究者发现一种藻类有两种外形相同的个体。甲的体细胞含 16 条染色体，乙含 8 条。哪个是孢子体？各自释放的生殖细胞将如何发育？</p>
+<p><strong>思路：</strong></p>
+<li><strong>比较倍性：</strong> 甲为 $2n=16$，是孢子体；乙为 $n=8$，是配子体。判断依据是染色体组数，而不是外形。</li>
+<li><strong>追踪分裂方式：</strong> 甲经减数分裂释放含 8 条染色体的孢子，孢子直接长成配子体。</li>
+<li><strong>检查是否受精：</strong> 乙经有丝分裂释放含 8 条染色体的配子，两个配子融合为含 16 条染色体的合子，再长成孢子体。</li>
+<p><strong>迁移提示：</strong> 不同类群中占优势的世代不同。苔藓以配子体为主；蕨类和种子植物以孢子体为主。种子植物的配子体极小，例如花粉粒（雄配子体）和胚囊（雌配子体）。解题时不要凭体型判断倍性，应依次确认染色体数、分裂方式和是否发生受精。</p>
+<p><strong>自测：</strong> 若某苔藓的孢子含 10 条染色体，其孢蒴壁细胞含多少条？（答案：20 条，因为孢蒴属于孢子体。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

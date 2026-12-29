@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptor Dimerization | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="receptor-dimerization">Receptor Dimerization</h2>
+<p><strong>受体二聚化</strong>（receptor dimerization）是指两个受体蛋白结合成稳定复合物（二聚体），从而使其胞内结构域得以激活的过程。两个相同受体结合形成同源二聚体，两个不同受体结合则形成异源二聚体。</p>
+<p>典型例子是受体酪氨酸激酶（RTK）。配体结合促使两个受体靠拢并采取合适的相对取向，胞内激酶结构域随即相互磷酸化对方的酪氨酸残基（反式自磷酸化）。这些磷酸化位点再招募下游信号蛋白，把胞外信号传入细胞。</p>
+<p>二聚化的方式并不唯一：血小板衍生生长因子（PDGF）本身是二聚体，可同时“桥接”两个受体；表皮生长因子（EGF）则通过改变受体构象，暴露出彼此结合的界面；胰岛素受体在结合配体前就已是二聚体，配体引起的是构象变化。可见，关键不只是“靠在一起”，还要“摆对位置”。</p>
+<h3 id="例题">例题</h3>
+<p>某细胞表达等量的正常 RTK 和一种突变受体。突变受体能结合配体、能二聚化，但缺失整个胞内结构域。假设两者随机配对且配体充足，有功能的二聚体占多大比例？</p>
+<p><strong>解：</strong> 设正常受体比例 $p=0.5$，突变受体比例 $q=0.5$，则</p>
+$$p^2 + 2pq + q^2 = 0.25 + 0.50 + 0.25 = 1$$
+<p>只有“正常–正常”二聚体能完成相互磷酸化，因此有功能的比例仅为 $p^2 = 25\%$。突变受体不只是自身无功能，还会“拖住”正常受体，这称为<strong>显性负效应</strong>。</p>
+<p>若突变受体的表达量是正常受体的 4 倍，则 $p=0.2$，有功能的二聚体只剩 $0.2^2 = 4\%$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析信号异常时，可依次追问：配体能否结合？受体能否二聚化？激酶能否磷酸化对方？</p>
+<p><strong>情境：</strong> 研究者用抗体处理细胞。完整抗体有两个结合臂，单价 Fab 片段只有一个。结果完整抗体在没有配体时也激活了受体，Fab 片段却不能。如何解释？</p>
+<p><strong>分析：</strong> 完整抗体可同时抓住两个受体，使其交联成二聚体，模拟配体的作用；Fab 片段一次只能结合一个受体，无法交联。由此可推断，该受体的激活依赖二聚化。需要注意，并非所有双价抗体都是激动剂：如果结合位置使两个受体取向不当，或挡住了二聚化界面，抗体反而可能抑制信号。</p>
+<p><strong>练习：</strong> 某突变使受体在没有配体时也持续形成活性二聚体。细胞增殖会怎样变化？加入阻断配体结合的药物是否有效？（提示：该突变绕过了信号通路中的哪一步？）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

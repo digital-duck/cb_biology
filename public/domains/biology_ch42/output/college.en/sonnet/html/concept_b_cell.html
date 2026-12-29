@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="b-cell">B Cell</h2>
-<p><strong>Definition.</strong> A B cell (B lymphocyte) is a white blood cell that originates and matures in the bone marrow (the "B" refers to this site, not the bursa of Fabricius where the cell type was first identified in birds). Each mature B cell displays a unique B-cell receptor (BCR) on its surface, a membrane-bound antibody that recognizes one specific molecular shape, or epitope. B cells serve two distinct roles: as antigen-presenting cells (APCs), they internalize antigens bound by their BCR, process them, and display fragments on MHC class II molecules to activate helper T cells; and, upon receiving the right activation signals, they differentiate into plasma cells, factories dedicated to secreting large quantities of soluble antibody into the blood and tissues.</p>
-<p><strong>Worked example.</strong> Suppose a person is exposed to a novel flu strain. A B cell whose BCR happens to fit a protein on the virus's surface binds the antigen, engulfs it, and presents a fragment via MHC II. A helper T cell that recognizes this same fragment delivers cytokine signals back to the B cell, licensing it to proliferate. Some daughter cells become plasma cells, pumping out antibodies that circulate and neutralize the virus; others become memory B cells, which persist for years and enable a much faster antibody response if the same strain reappears. This two-step handshake, antigen capture plus T cell confirmation, prevents B cells from mounting full responses to self-molecules encountered without T cell corroboration.</p>
-<p><strong>Problem-solving application.</strong> This model explains real diagnostic and clinical patterns. If a patient's blood test shows normal B cell counts but no detectable antibodies after vaccination, the defect likely lies downstream of antigen capture, in T cell help or in the signals needed for plasma cell differentiation, rather than in B cell antigen recognition itself. Conversely, vaccines are engineered around this same logic: conjugate vaccines attach a poorly immunogenic polysaccharide (which B cells alone struggle to respond to) to a protein carrier, ensuring the B cell can present a peptide fragment that recruits helper T cells, producing a stronger, longer-lasting antibody response. Recognizing the B cell's dual identity, receptor-bearing APC and future antibody factory, lets you predict where an immune response might fail and how a vaccine design compensates for that gap.</p>
+<p>A <strong>B cell</strong> (B lymphocyte) is a white blood cell of the adaptive immune system that matures in the bone marrow. Each B cell displays many copies of one <strong>B cell receptor (BCR)</strong>, a membrane-bound antibody that recognizes a specific shape, or <em>epitope</em>, on an antigen.</p>
+<p>B cells are also <strong>antigen-presenting cells (APCs)</strong>. A B cell internalizes the antigen its BCR captures, digests its proteins, and displays the peptides on <strong>MHC class II</strong> molecules. A helper T cell that recognizes the displayed peptide then delivers activating signals, including CD40 ligand binding to CD40 on the B cell, and cytokines. The activated B cell proliferates and produces <strong>plasma cells</strong>, which secrete antibody, and <strong>memory B cells</strong>, which respond rapidly to later exposures. In germinal centers, B cells can also switch antibody class (for example, IgM to IgG) and undergo <strong>affinity maturation</strong>: mutation followed by selection for tighter antigen binding.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> One activated B cell divides every 12 hours for 5 days. How many cells could result, and why does this matter?</p>
+<p><strong>Solution:</strong></p>
+<li>Count the divisions: $5 \times 24 / 12 = 10$.</li>
+<li>Each division doubles the population: $N = 2^{10} = 1024$ cells.</li>
+<p>This is an upper limit, since some cells die. It shows <strong>clonal selection</strong>: the antigen picks out the rare B cells that fit it, and these expand into a large clone with the same specificity. The delay needed for expansion helps explain why a first antibody response takes days.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Case:</strong> A boy has had repeated bacterial infections since infancy. His blood has normal numbers of B cells and high IgM, but very little IgG or IgA. Where is the likely defect?</p>
+<p><strong>Reasoning:</strong></p>
+<li><em>Are B cells developing?</em> Yes, so bone marrow production is probably intact.</li>
+<li><em>Can they secrete antibody?</em> Yes, IgM is being made.</li>
+<li><em>What fails?</em> Class switching, which usually depends on help from T cells.</li>
+<p>A strong candidate is a defective <strong>CD40 ligand</strong> on helper T cells, one cause of <strong>hyper-IgM syndrome</strong>. The B cells may be normal but never receive the signal to switch.</p>
+<p><strong>Contrast:</strong> If B cells were nearly absent and <em>all</em> antibody classes were low, you would suspect a block in B cell development, as in <strong>X-linked agammaglobulinemia</strong>.</p>
+<p><strong>Strategy:</strong> Trace the pathway in order (development, antigen recognition, T cell help, differentiation) and find the first step that the evidence shows has failed.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

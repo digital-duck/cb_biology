@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homologous Recombination | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="homologous-recombination">Homologous Recombination</h2>
+<p><strong>同源重组</strong>（homologous recombination）是DNA序列相同或高度相似的分子之间交换遗传信息的过程。在减数分裂中，它表现为<strong>交换</strong>（crossing over）：前期I的粗线期，已联会的同源染色体中，两条<strong>非姐妹染色单体</strong>在臂上的对应位置发生相互的物理交换。</p>
+<p>其分子过程是：Spo11蛋白主动切断DNA双链；断端经加工形成单链尾，在Rad51和Dmc1蛋白帮助下侵入同源染色体，以对方为模板修复。部分中间体形成双Holliday连接体，并主要被解离为交换产物；另一些修复事件则不产生交换。到双线期，交换位点表现为可见的<strong>交叉</strong>（chiasma）。交换既产生新的等位基因组合，又与姐妹染色单体间的黏连一起固定同源染色体，保证它们在后期I正确分离。</p>
+<h3 id="例题-由后代数据计算重组率">例题：由后代数据计算重组率</h3>
+<p>基因型为 $AB/ab$ 的个体与 $ab/ab$ 测交，得到1000个后代：$AB$ 415个，$ab$ 405个，$Ab$ 92个，$aB$ 88个（指杂合亲本提供的配子类型）。</p>
+<p><strong>第一步：区分类型。</strong> 数量多的 $AB$、$ab$ 为亲本型，数量少的 $Ab$、$aB$ 为重组型。</p>
+<p><strong>第二步：计算重组率。</strong></p>
+$$RF=\frac{92+88}{1000}=18\%$$
+<p>因此两基因的图距约为18厘摩（cM）。</p>
+<p><strong>第三步：推断发生交换的细胞比例。</strong> 一次交换只涉及四条染色单体中的两条，所以产生的配子中只有一半是重组型。若假设每个性母细胞在两基因之间最多交换一次，则约有 $2\times18\%=36\%$ 的性母细胞在此区间发生了交换。</p>
+<h3 id="解题应用-反向预测后代">解题应用：反向预测后代</h3>
+<p><strong>问题：</strong> 仍是这两个基因，但杂合亲本为 $Ab/aB$。测交后代中 $aabb$ 预期占多少？</p>
+<p><strong>分析：</strong></p>
+<li>先确定连锁相。此时 $Ab$、$aB$ 是亲本型，$AB$、$ab$ 是重组型。</li>
+<li>重组型总频率为18%，两种重组配子机会均等，故 $ab$ 配子占 $9\%$。</li>
+<li>测交亲本只提供 $ab$，所以 $aabb$ 后代占 <strong>9%</strong>。</li>
+<p><strong>易错提醒：</strong> 不能看到 $ab$ 就认定它是亲本型，必须先看杂合亲本的染色体组合。另外，两基因间的重组率一般不超过50%。重组率接近50%时，它们可能位于不同染色体上，也可能位于同一染色体上但相距很远，仅凭这一数据无法区分。距离较远时，双交换还会使两端基因恢复亲本组合，导致直接测得的重组率低估实际图距。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

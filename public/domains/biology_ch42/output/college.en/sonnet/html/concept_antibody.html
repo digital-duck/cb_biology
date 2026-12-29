@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="antibody">Antibody</h2>
-<p>An antibody, also called an immunoglobulin, is a Y-shaped protein produced by plasma cells (fully differentiated B lymphocytes) in response to a specific antigen. Each antibody has two identical antigen-binding sites at the tips of its "arms" (the variable region) that recognize a particular molecular shape—an epitope—on a pathogen or foreign substance. The base of the molecule (the constant region) determines how the antibody recruits other immune components, such as complement proteins or phagocytic cells. Antibodies are the effector molecules of humoral immunity, the branch of adaptive immunity that operates in blood and extracellular fluid, as opposed to cell-mediated immunity, which relies on T cells attacking infected cells directly.</p>
-<p><strong>Worked example.</strong> Consider a person exposed to influenza virus for the first time. Dendritic cells present viral antigen to helper T cells, which then activate B cells whose receptors happen to match that antigen. Activated B cells proliferate and differentiate into plasma cells, each secreting thousands of antibody molecules per second, all specific to that viral epitope. These antibodies circulate and bind viral particles, neutralizing them by blocking the sites the virus uses to attach to host cells, and tagging them (opsonization) for destruction by macrophages. A subset of activated B cells become long-lived memory B cells rather than plasma cells; upon a second exposure, these memory cells respond faster and produce antibody in much larger quantities—the basis of long-term immunity and of vaccination.</p>
-<p><strong>Problem-solving application.</strong> Suppose a clinical lab needs to determine whether a patient has been previously infected with a virus versus is currently fighting a new infection. The key diagnostic tool is antibody class: IgM antibodies appear first and dominate during an initial (primary) response, then decline, while IgG antibodies rise more slowly but persist for years and dominate secondary responses. A blood test showing high IgM and low IgG suggests a recent, first-time infection; high IgG with low or absent IgM suggests past infection or prior vaccination. This reasoning—inferring the timing and history of an immune encounter purely from the ratio of antibody classes present—is the same logic used in ELISA-based diagnostic testing, and it demonstrates why understanding antibody structure and production dynamics (not just their existence) is essential for interpreting real medical data.</p>
+<p>An <strong>antibody</strong> (immunoglobulin, Ig) is a Y-shaped protein secreted by plasma cells, which are differentiated B lymphocytes, after antigen stimulation. Antibodies carry out humoral immunity, the branch of adaptive immunity that works through molecules in blood, lymph and other body fluids.</p>
+<p>Each antibody monomer has two identical <strong>heavy chains</strong> and two identical <strong>light chains</strong>, held together by disulfide bonds. The tips of the Y are <strong>variable regions</strong>, which form two identical antigen-binding sites. Each site recognizes a specific <strong>epitope</strong>, a small patch on an antigen. The stem, or <strong>Fc region</strong>, is made of heavy-chain constant domains. It determines the antibody's class (IgG, IgM, IgA, IgE or IgD) and how it interacts with the rest of the immune system.</p>
+<p>Binding can <strong>neutralize</strong> a toxin or virus, <strong>agglutinate</strong> (clump) particles, <strong>opsonize</strong> microbes (tag them for phagocytosis) or activate <strong>complement</strong> proteins.</p>
+<pre class="mermaid">flowchart LR
+    A[Antigen] --> B[B cell activation]
+    B --> C[Plasma cells]
+    B --> M[Memory B cells]
+    C --> D[Antibodies]
+    D --> E[Neutralization]
+    D --> F[Agglutination]
+    D --> G[Opsonization]
+    D --> H[Complement activation]</pre>
+<p><em>From antigen stimulation to antibody production and the main ways antibodies act.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> How many epitopes can one IgG molecule bind at once, and how many could a pentameric IgM bind?</p>
+<p><strong>Solution:</strong> An IgG is one Y-shaped monomer, so it has $2$ binding sites. A pentameric IgM has five monomers:</p>
+$$5 \times 2 = 10 \text{ binding sites}$$
+<p>The theoretical maximum is therefore 10, although crowding on a large antigen may prevent all sites from binding. Having many sites raises <strong>avidity</strong> (total binding strength), which makes IgM an especially effective agglutinator.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> A patient's blood is tested for antibodies against a virus. Sample 1, taken early in illness, shows virus-specific IgM but little IgG. Sample 2, taken three weeks later, shows high virus-specific IgG. What do these results suggest?</p>
+<p><strong>Reasoning:</strong></p>
+<li>IgM is the first class made in a primary response, so Sample 1 points to a recent first exposure.</li>
+<li>Activated B cells can undergo <strong>class switching</strong>, changing the heavy-chain constant region while keeping the same antigen specificity. This explains the later rise in IgG.</li>
+<li>Memory B cells should allow a later exposure to produce a faster, larger response dominated by class-switched antibodies, usually IgG.</li>
+<p><strong>Conclusion:</strong> The pattern is consistent with a recent primary infection. A single positive IgG result would be weaker evidence, because it could reflect past infection, vaccination or, in an infant, maternal IgG that crossed the placenta.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exocytosis | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="exocytosis">Exocytosis</h2>
+<p><strong>Exocytosis</strong> is the process by which a cell releases material into the extracellular fluid by fusing a membrane-bound vesicle with the plasma membrane. It is a form of bulk transport that requires cellular energy. It moves cargo too large or too polar to cross the lipid bilayer directly, such as proteins and many neurotransmitters.</p>
+<p>The process generally follows these steps:</p>
+<li><strong>Trafficking:</strong> A vesicle, often budded from the Golgi apparatus, is carried toward the plasma membrane, frequently by motor proteins on the cytoskeleton.</li>
+<li><strong>Tethering and docking:</strong> The vesicle is captured at the membrane. SNARE proteins on the vesicle and target membranes begin to pair.</li>
+<li><strong>Fusion:</strong> SNAREs zip together, pulling the two bilayers close enough to merge.</li>
+<li><strong>Release:</strong> A fusion pore opens, and the contents diffuse out. The vesicle membrane can become part of the plasma membrane.</li>
+<p><strong>Constitutive exocytosis</strong> occurs continuously, as when fibroblasts secrete collagen precursors. <strong>Regulated exocytosis</strong> waits for a signal, often a rise in cytosolic $\text{Ca}^{2+}$.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A pancreatic beta cell has a surface area of $800\ \mu\text{m}^2$. After a meal, 500 insulin vesicles, each with a diameter of $0.30\ \mu\text{m}$, fuse with its membrane. If no membrane is retrieved, how much does the surface area increase?</p>
+<p>Treat each vesicle as a sphere:</p>
+$$A = \pi d^2 = \pi (0.30)^2 \approx 0.283\ \mu\text{m}^2$$
+<p>For 500 vesicles, the added area is $500 \times 0.283 \approx 141\ \mu\text{m}^2$, an increase of about $18\%$.</p>
+<p>A cell cannot keep growing with every round of secretion. It balances exocytosis with <strong>endocytosis</strong>, which retrieves membrane into the cell.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher stimulates cultured neurons in two solutions. With extracellular $\text{Ca}^{2+}$, neurotransmitter is released. Without it, electrical signals still reach the axon terminals, but almost no neurotransmitter appears. Where is the process blocked, and how could you test your answer?</p>
+<p><strong>Reasoning:</strong> The signal arrives, so conduction is not the problem. Normally, depolarization opens voltage-gated calcium channels, and entering $\text{Ca}^{2+}$ binds the sensor protein synaptotagmin, which triggers SNARE-mediated fusion. Without external $\text{Ca}^{2+}$, this trigger is missing, so filled vesicles should remain inside the terminal.</p>
+<p><strong>Test:</strong> Add a calcium ionophore, which carries $\text{Ca}^{2+}$ across membranes, to a calcium-containing bath without electrical stimulation. Release would show that calcium entry can trigger exocytosis even without an action potential. Electron microscopy of the calcium-free neurons should also show vesicles still docked at the membrane.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

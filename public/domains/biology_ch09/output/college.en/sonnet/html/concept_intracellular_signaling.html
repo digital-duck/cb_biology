@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="intracellular-signaling">Intracellular Signaling</h2>
-<p><strong>Definition.</strong> Intracellular signaling is the process by which a message received at the cell surface is relayed through the cytoplasm to reach its final target—often a gene in the nucleus, an enzyme, or the cytoskeleton. A receptor binding a hormone or neurotransmitter does not itself change cell behavior; it triggers a chain of molecular events, a <em>signal transduction pathway</em>, that amplifies and directs the message inward.</p>
-<p><strong>Worked example.</strong> Consider the epinephrine (adrenaline) pathway in a liver cell. Epinephrine binds a G-protein-coupled receptor (GPCR) on the outer membrane. This activates a G-protein, which in turn activates the enzyme adenylyl cyclase. That enzyme converts ATP into cyclic AMP (cAMP), a small, diffusible "second messenger." cAMP activates protein kinase A (PKA), which phosphorylates downstream enzymes, ultimately triggering the breakdown of glycogen into glucose. Notice the structure: receptor → G-protein → enzyme → second messenger → kinase → cellular response. Each step is a relay, and each relay station can amplify the signal—one receptor can activate many G-proteins, each G-protein can activate an enzyme that produces thousands of cAMP molecules, and each PKA molecule can phosphorylate many targets. A single hormone molecule outside the cell can thus unleash millions of glucose molecules inside it. This amplification is why hormonal signals work at such low concentrations.</p>
-<p><strong>Problem-solving application.</strong> Suppose a drug blocks adenylyl cyclase. Predict the effect on glycogen breakdown, and identify at which step in the pathway the blockage acts. Since adenylyl cyclase produces cAMP, blocking it prevents cAMP formation, which prevents PKA activation, which prevents glycogen breakdown—even if epinephrine still binds its receptor normally. This illustrates a general diagnostic principle used in pharmacology and cell biology research: to locate where a pathway is disrupted, add or remove each intermediate (the receptor, the G-protein, cAMP, PKA) one at a time and observe which additions restore the response. If adding cAMP directly to a defective cell still fails to trigger glycogen breakdown, the defect must lie downstream of cAMP (e.g., a nonfunctional PKA or its target enzyme), not upstream. This step-by-step logic—isolating variables in a linear pathway—is the same reasoning used to troubleshoot any multi-step process, from biochemical cascades to software pipelines.</p>
+<p><strong>Intracellular signaling</strong> is the relay of information <em>within</em> a single cell, carrying a message from an activated receptor to the molecules that produce a response. The receptor may sit in the plasma membrane or inside the cell. For membrane receptors, the signal molecule usually never enters. Instead, its binding changes the receptor's shape, which triggers a chain of molecular events inside the cell.</p>
+<p>A key link in many of these chains is the <strong>G protein</strong>, a molecular switch that is active when bound to GTP and inactive when bound to GDP. An activated G protein passes the message to an enzyme, which changes what happens farther down the chain. In the liver, that enzyme makes cyclic AMP (cAMP), a small molecule that spreads the signal quickly. cAMP activates another enzyme, starting a series in which proteins add phosphate groups to other proteins. Adding or removing a phosphate can switch a protein on <em>or</em> off.</p>
+<p>Chains with many steps allow the signal to grow (each active enzyme can act on many targets) and offer many points for regulation.</p>
+<pre class="mermaid">flowchart TD
+    A[Epinephrine binds receptor] --> B[G protein activated]
+    B --> C[Enzyme makes cAMP]
+    C --> D[cAMP activates an enzyme]
+    D --> E[Enzymes add phosphates in sequence]
+    E --> F[Glycogen-splitting enzyme activated]
+    F --> G[Glycogen broken down]</pre>
+<p><em>The epinephrine pathway in a liver cell, from receptor to glycogen breakdown.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Suppose one activated receptor activates 10 G proteins. Each G protein activates one enzyme, and each enzyme makes 100 cAMP molecules. How many cAMP molecules result?</p>
+$$1 \times 10 \times 1 \times 100 = 1{,}000 \text{ cAMP}$$
+<p>These numbers are illustrative, but they show where the signal grows. The G protein-to-enzyme step is one-to-one, so it relays the signal without multiplying it. The receptor and cAMP-producing steps multiply it.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mutant liver cell has a G protein that cannot hydrolyze GTP. What happens after a brief pulse of epinephrine? Would blocking the receptor afterward stop the response?</p>
+<p><strong>Strategy:</strong> Locate the defect, then ask what lies upstream and downstream of it.</p>
+<li>GTP hydrolysis is the G protein's "off switch," so the activated G protein stays on.</li>
+<li>The enzyme it activates keeps producing cAMP, so glycogen breakdown continues.</li>
+<li>A receptor blocker acts <em>upstream</em> of the defect. It can prevent new activation but cannot turn off G proteins that are already stuck on.</li>
+<p><strong>Conclusion:</strong> The response persists after the hormone is gone. To stop it, you must act at or below the defect, for example by inhibiting the enzyme that makes cAMP.</p>
+<p><strong>Try it yourself:</strong> A drug inhibits the enzyme that degrades cAMP. Predict how this changes the strength and duration of the response, and explain why.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

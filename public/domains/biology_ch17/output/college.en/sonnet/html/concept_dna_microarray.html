@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Microarray | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-microarray">Dna Microarray</h2>
+<p>A <strong>DNA microarray</strong> is a glass slide or silicon chip carrying thousands of microscopic spots, each containing many copies of a known single-stranded DNA sequence called a <strong>probe</strong>. It measures which genes are expressed, and roughly how strongly, by exploiting <strong>hybridization</strong>: complementary strands base-pair with each other (A with T, G with C).</p>
+<p>In a common two-color experiment, you extract mRNA from two samples and reverse-transcribe it into more stable <strong>complementary DNA (cDNA)</strong>. Each sample's cDNA is tagged with a different fluorescent dye, typically green (Cy3) for the control and red (Cy5) for the test sample. Equal amounts are mixed and washed over the chip, where each cDNA binds its matching probe. After unbound material is rinsed away, a laser scanner records the fluorescence at every spot.</p>
+<p>Results are usually reported as</p>
+$$\log_2\left(\frac{\text{red intensity}}{\text{green intensity}}\right)$$
+<p>A value of $0$ means equal expression, positive values mean higher expression in the test sample, and negative values mean lower expression. The logarithm makes changes symmetrical: a doubling is $+1$ and a halving is $-1$.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Healthy cells (green) are compared with tumor cells (red). After background correction and normalization, three spots read:</p>
+<p>| Gene | Red | Green | Ratio | $\log_2$ ratio | Interpretation | |---|---|---|---|---|---| | A | 8000 | 1000 | 8 | $+3$ | 8-fold higher in tumor | | B | 1500 | 1500 | 1 | $0$ | unchanged | | C | 500 | 2000 | 0.25 | $-2$ | 4-fold lower in tumor |</p>
+<p>On the scanned image, A appears red, B yellow (both dyes present), and C green.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher suspects that a drug works by switching off growth-promoting genes. Treated cells are labeled red and untreated cells green. Gene G gives red = 300 and green = 4800. What can you conclude?</p>
+<p><strong>Solution:</strong> The ratio is $300/4800 = 1/16$, so $\log_2(1/16) = -4$. Gene G's mRNA level is 16-fold lower in treated cells, which is consistent with the hypothesis.</p>
+<p>Now check the limits of that conclusion:</p>
+<li><strong>Mechanism:</strong> The drug might reduce transcription or speed up mRNA breakdown. A microarray measures mRNA abundance, not which process changed it.</li>
+<li><strong>Protein:</strong> Less mRNA does not guarantee proportionally less protein or activity.</li>
+<li><strong>Reliability:</strong> One spot on one chip could reflect noise or dye bias. Use biological replicates, swap the dyes, and confirm key genes by quantitative PCR.</li>
+<p>A microarray can only detect sequences matching its probes. To discover unknown transcripts, <strong>RNA sequencing</strong> is generally the better choice.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

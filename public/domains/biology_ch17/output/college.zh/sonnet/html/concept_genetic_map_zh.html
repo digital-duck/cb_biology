@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Map | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-map-遗传图谱">Genetic Map（遗传图谱）</h2>
+<p><strong>定义</strong></p>
+<p>遗传图谱（genetic map，又称连锁图谱）是一条线性示意图，表示基因在染色体上的<strong>排列顺序</strong>和<strong>相对距离</strong>。距离由重组频率推算：</p>
+$$\text{重组频率}(RF)=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>图距单位为厘摩（cM），在短距离内 $1\% \, RF \approx 1\ \text{cM}$。两基因相距越远，减数分裂时二者之间发生交换的机会越大。需要注意：</p>
+<li>由于双交换会“抵消”重组信号，远距离基因的 $RF$ 会低估实际图距，且 $RF$ 最大约为 $50\%$。</li>
+<li>cM 不等于固定的碱基对数，因为不同染色体区域的交换频率不同。</li>
+<p><strong>例题</strong></p>
+<p>果蝇中，灰体长翅（$BbVv$，其中 $BV$ 位于同一条染色体，$bv$ 位于另一条）雌蝇与黑体残翅（$bbvv$）雄蝇测交，后代为：</p>
+<p>| 表型 | 数量 | |---|---| | 灰体长翅 | 415 | | 黑体残翅 | 405 | | 灰体残翅 | 92 | | 黑体长翅 | 88 |</p>
+<p>数量较少的两类是重组型：</p>
+$$RF=\frac{92+88}{1000}\times 100\%=18\%$$
+<p>因此 $B$ 与 $V$ 相距约 $18\ \text{cM}$。</p>
+<p><strong>解题应用：三点定序</strong></p>
+<p>已知某染色体上三个基因两两之间的重组频率：$A$–$B$ 为 $12\%$，$B$–$C$ 为 $7\%$，$A$–$C$ 为 $18\%$。请确定基因顺序。</p>
+<li><strong>找最大距离</strong>：$A$–$C$ 最大，所以 $A$、$C$ 位于两端，$B$ 在中间。</li>
+<li><strong>画出图谱</strong>：</li>
+$$A \;\xrightarrow{\;12\ \text{cM}\;}\; B \;\xrightarrow{\;7\ \text{cM}\;}\; C$$
+<li><strong>检验可加性</strong>：$12+7=19\ \text{cM}$，略大于直接测得的 $18\%$。这是因为 $A$ 与 $C$ 之间偶尔发生双交换：两端等位基因恢复亲本组合，这类配子未被计为重组型。因此，应以相邻小区间之和（$19\ \text{cM}$）作为更可靠的 $A$–$C$ 图距。</li>
+<p><strong>练习</strong>：若基因 $D$ 与 $C$ 的重组频率为 $5\%$，$D$ 的位置能否唯一确定？</p>
+<p><strong>思路</strong>：不能。$D$ 可能在 $C$ 外侧（距 $A$ 约 $24\ \text{cM}$），也可能在 $B$ 与 $C$ 之间（距 $A$ 约 $14\ \text{cM}$）。再测 $D$ 与 $A$ 或 $B$ 的重组频率即可区分。例如，若 $B$–$D$ 约为 $12\%$，则 $D$ 在 $C$ 外侧；若约为 $2\%$，则 $D$ 在 $B$、$C$ 之间。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

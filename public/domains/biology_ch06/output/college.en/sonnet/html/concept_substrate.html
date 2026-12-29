@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Substrate | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="substrate">Substrate</h2>
+<p>A <strong>substrate</strong> is a reactant molecule that an enzyme binds at its <strong>active site</strong> and converts into one or more products. The active site is a small pocket or groove whose shape, charge, and hydrophobicity complement the substrate, which explains why most enzymes are highly specific. Binding forms a temporary <strong>enzyme–substrate complex</strong>:</p>
+$$\text{E} + \text{S} \rightleftharpoons \text{ES} \rightarrow \text{E} + \text{P}$$
+<p>Binding usually involves weak interactions (hydrogen bonds, ionic attractions, hydrophobic contacts), although some enzymes also form brief covalent bonds. In the <strong>induced fit</strong> model, the enzyme changes shape slightly as the substrate binds, positioning catalytic groups and stabilizing the transition state. This lowers the activation energy. The enzyme is regenerated, while the substrate is chemically changed.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>The enzyme sucrase catalyzes this reaction:</p>
+$$\text{sucrose} + \text{H}_2\text{O} \rightarrow \text{glucose} + \text{fructose}$$
+<p><strong>Identify the enzyme, substrates, and products.</strong></p>
+<li>Sucrase is the enzyme, because it speeds up the reaction without being consumed.</li>
+<li>Sucrose is the substrate that sucrase specifically recognizes. Water is also a reactant, so it is technically a second substrate.</li>
+<li>Glucose and fructose are the products.</li>
+<p>A useful clue is that enzyme names often come from their substrates plus the suffix <em>-ase</em>: sucr<strong>ase</strong> acts on sucrose, and ure<strong>ase</strong> acts on urea.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> An enzyme's reaction rate is measured as substrate concentration, $[\text{S}]$, increases. The amount of enzyme stays constant.</p>
+<p>| $[\text{S}]$ (mM) | 1 | 2 | 4 | 8 | 16 | |---|---|---|---|---|---| | Initial rate (µmol/min) | 20 | 33 | 50 | 66 | 80 |</p>
+<p>Why does doubling $[\text{S}]$ have less effect at high concentrations? How could you raise the maximum rate?</p>
+<p><strong>Solution:</strong> Going from 1 to 2 mM raises the rate by 65%, but going from 8 to 16 mM raises it by only about 21%. At low $[\text{S}]$, many active sites are empty, so adding substrate produces more ES complexes. At high $[\text{S}]$, most sites are occupied at any instant, and the enzyme approaches <strong>saturation</strong>. The rate is then limited by how quickly each enzyme molecule can process substrate and release product.</p>
+<p>To raise the maximum rate, add more enzyme, which provides more active sites. Adding still more substrate cannot push the rate past the limit set by the existing enzyme.</p>
+<p><strong>Check your reasoning:</strong> A <strong>competitive inhibitor</strong> resembles the substrate and occupies the active site. Because the two compete for the same site, raising $[\text{S}]$ can largely overcome this inhibition.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

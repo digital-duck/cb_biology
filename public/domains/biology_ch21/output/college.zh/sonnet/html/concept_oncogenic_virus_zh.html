@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oncogenic Virus | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="oncogenic-virus-致癌病毒">Oncogenic Virus（致癌病毒）</h2>
+<p><strong>定义</strong>：致癌病毒是能够通过引入病毒癌基因，或干扰宿主细胞周期调控，使细胞获得异常增殖能力、进而可能发展为癌症的病毒。常见机制有三类：</p>
+<li><strong>携带癌基因</strong>：如劳斯肉瘤病毒携带的 <em>v-src</em>，编码持续活化的酪氨酸激酶。</li>
+<li><strong>插入激活</strong>：逆转录病毒将基因组整合到宿主原癌基因附近，使其过度表达。</li>
+<li><strong>灭活抑癌蛋白</strong>：如高危型人乳头瘤病毒（HPV16、18）的 E6 促使 p53 降解，E7 结合并使 Rb 蛋白失活。</li>
+<p>需要注意，感染致癌病毒不等于患癌。多数感染会被免疫系统清除或长期潜伏；癌变通常需要持续感染，并在多年间积累额外突变。</p>
+<p><strong>例题</strong>：研究者发现，某 HPV 阳性肿瘤细胞的 <em>TP53</em> 和 <em>RB1</em> 基因序列均正常，但细胞仍不受控地分裂。如何解释？</p>
+<p><strong>分析</strong>：</p>
+<li>基因正常不代表蛋白功能正常。</li>
+<li>E7 结合 Rb，使转录因子 E2F 被释放，细胞越过 G1/S 检查点进入 S 期。</li>
+<li>这种异常增殖信号本应激活 p53，引发细胞周期停滞或凋亡；但 E6 联合宿主的 E6AP 蛋白给 p53 加上泛素标记，使其被蛋白酶体降解。</li>
+<li>结果是“油门”被踩下，“刹车”同时失灵。</li>
+<p><strong>解题应用</strong>：判断一种病毒如何致癌，可依据实验线索推理。</p>
+<p>| 实验观察 | 最可能的机制 | |---|---| | 病毒基因组含有与宿主原癌基因同源的序列，感染后细胞迅速转化 | 携带癌基因 | | 不同肿瘤中，病毒都整合在同一宿主基因附近，该基因表达升高 | 插入激活 | | 病毒蛋白与抑癌蛋白结合，抑癌蛋白功能丧失 | 灭活抑癌蛋白 |</p>
+<p><strong>练习</strong>：某逆转录病毒不含任何癌基因，感染数月后动物出现淋巴瘤；多数肿瘤细胞中，病毒都插在 <em>Myc</em> 基因附近。请推断机制。</p>
+<p><strong>解答</strong>：应为插入激活。病毒长末端重复序列（LTR）含有强启动子和增强子，可使 <em>Myc</em> 过度表达，推动细胞持续增殖。潜伏期较长，是因为整合位点大体随机，只有少数细胞恰好在关键位置发生整合，这些细胞还需经克隆扩增和进一步突变才形成肿瘤。</p>
+<p><strong>延伸思考</strong>：为什么 HPV 疫苗能预防癌症？它诱导的抗体在病毒进入细胞之前将其中和，从源头阻止持续感染；但它不能清除已经建立的感染，因此最好在暴露前接种，接种后仍需按建议做宫颈癌筛查。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

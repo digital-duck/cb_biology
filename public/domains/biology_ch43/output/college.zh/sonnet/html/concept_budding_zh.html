@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Budding | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="budding-出芽生殖">Budding（出芽生殖）</h2>
+<p><strong>定义</strong></p>
+<p>出芽生殖是一种无性生殖方式：亲代身体的某一部位长出突起（称为<strong>芽体</strong>），芽体发育后脱离亲代，成为独立的新个体。例如酵母菌和水螅。新个体由亲代细胞经有丝分裂（酵母菌为有丝分裂式的核分裂）产生，不经过配子结合，因此在不发生突变时，子代与亲代遗传物质相同。有些生物（如珊瑚）的芽体不脱落，从而形成群体。</p>
+<p>注意区分：酵母菌是单细胞生物，芽体是一个较小的子细胞，细胞质分配不均等；水螅是多细胞动物，芽体是由许多细胞构成的突起。</p>
+<pre class="mermaid">flowchart LR
+    A["亲代个体"] --> B["局部细胞分裂，形成突起"]
+    B --> C["芽体生长发育"]
+    C --> D["芽体脱离"]
+    D --> E["独立的新个体"]
+    C -. "不脱离" .-> F["形成群体"]</pre>
+<p><em>图：出芽生殖的基本过程及两种结局。</em></p>
+<p><strong>例题</strong></p>
+<p>在适宜条件下，某酵母菌种群约每 2 小时繁殖一代。若最初有 50 个细胞，且无死亡、营养充足，8 小时后约有多少个细胞？</p>
+<li>代数：$n = 8 \div 2 = 4$</li>
+<li>每代数量加倍：$N = N_0 \times 2^n$</li>
+<li>代入：$N = 50 \times 2^4 = 800$</li>
+<p>因此约有 800 个细胞。现实中，营养消耗和代谢废物积累会使增长逐渐放缓，实际数量通常低于这一理想值。</p>
+<p><strong>解决问题：应用练习</strong></p>
+<p><em>情境</em>：一名学生在显微镜下观察到某细胞表面有一个小突起，想判断它是在出芽，还是在进行细菌式的二分裂。</p>
+<p><em>分析思路</em>：</p>
+<li><strong>看大小</strong>：出芽产生的子细胞起初明显小于母细胞；二分裂通常产生大小相近的两个细胞。</li>
+<li><strong>看细胞核</strong>：酵母菌是真核生物，染色后可见细胞核分裂，其中一个核进入芽体；细菌没有细胞核。</li>
+<li><strong>看后续变化</strong>：连续观察，突起应逐渐长大，最后脱离母细胞，或暂时相连成链。</li>
+<p><em>迁移思考</em>：果农发现一批优良酵母菌株发酵性能稳定，希望保持这一性状，应让它进行出芽生殖还是有性生殖？</p>
+<p><em>解答</em>：应选择出芽生殖。它不经过基因重组，子代基本保留亲代的基因组合；有性生殖则可能打乱这一优良组合。但长期培养中突变仍会积累，因此需要定期检测菌株，并保存原始菌种。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

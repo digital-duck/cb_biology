@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spinal Cord | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="spinal-cord">Spinal Cord</h2>
+<p><strong>定义</strong></p>
+<p>脊髓（spinal cord）是中枢神经系统的一部分，位于椎管内，上端在枕骨大孔处连接延髓，成人脊髓下端约平第1腰椎下缘。它共有31个节段，发出31对脊神经（颈8、胸12、腰5、骶5、尾1）。其横切面中央是呈蝶形的<strong>灰质</strong>（主要含神经元胞体和突触），外周是<strong>白质</strong>（主要含上行与下行的神经纤维束）。</p>
+<p>脊髓有两项核心功能：</p>
+<li><strong>传导</strong>：上行束把感觉信息送往脑，下行束把运动指令传向外周。</li>
+<li><strong>反射</strong>：无须等待大脑决定，脊髓即可完成快速反应。</li>
+<p>传入纤维经<strong>背根</strong>进入脊髓（胞体位于背根神经节），传出纤维经<strong>腹根</strong>离开脊髓。</p>
+<pre class="mermaid">flowchart LR
+    A["皮肤痛觉感受器"] --> B["感觉神经元(背根)"]
+    B --> C["脊髓中间神经元"]
+    C --> D["运动神经元(腹根)"]
+    D --> E["屈肌收缩,缩手"]
+    C --> F["上行束"]
+    F --> G["大脑感知疼痛"]</pre>
+<p><em>缩手反射：反射弧在脊髓内完成，痛觉信号同时上传至大脑。</em></p>
+<p><strong>例题</strong></p>
+<p>手指碰到热锅。设感受器到脊髓、脊髓到手臂肌肉的传导路程各为 $0.8\ \text{m}$，两段传导速度均简化为 $40\ \text{m/s}$，脊髓内突触延搁及神经肌肉接头延搁合计 $3\ \text{ms}$。求从刺激到肌肉开始兴奋的时间。</p>
+<p><strong>解</strong>：传导时间为</p>
+$$t=\frac{0.8+0.8}{40}=0.040\ \text{s}=40\ \text{ms}$$
+<p>总时间约为 $40+3=43\ \text{ms}$。大脑形成有意识的痛觉还需要额外的传导和皮层处理，所以人往往先缩手，后觉得痛。实际痛觉纤维的传导速度常低于此值，本题仅用于说明计算方法。</p>
+<p><strong>问题解决应用：定位损伤</strong></p>
+<p>分析病例时可依次判断：感觉传入、运动传出、上下行传导束，哪一环中断了？</p>
+<p><strong>病例</strong>：某患者车祸后胸段脊髓完全横断。上肢活动正常，双下肢不能随意运动，损伤平面以下感觉丧失；数周后膝跳反射存在且亢进。</p>
+<p><strong>推理</strong>：</p>
+<li>上肢主要由颈段和上胸段神经支配，故功能保留。</li>
+<li>下行束中断，大脑指令无法到达下肢；上行束中断，下肢感觉无法传到大脑。</li>
+<li>膝跳反射的中枢在腰段（约L2–L4），反射弧本身完整。</li>
+<li>损伤初期可出现“脊休克”，反射暂时消失；恢复后由于失去脑的下行抑制，反射亢进。</li>
+<p><strong>自测</strong>：若仅腰段某节背根受损而腹根完好，会怎样？（提示：相应区域感觉减退，经该背根的反射减弱或消失，但随意运动指令仍可传到肌肉。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Systematics | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="systematics-系统学">Systematics（系统学）</h2>
+<p><strong>系统学</strong>是研究生物多样性及其进化关系，并据此对生物进行分类的学科。它包括两项相互关联的工作：<strong>系统发育学</strong>负责推断谁与谁的亲缘关系更近，<strong>分类学</strong>负责命名和归类。现代系统学主张，分类群应尽量是<strong>单系群</strong>，即包含一个共同祖先及其全部后代。</p>
+<p>推断亲缘关系的关键证据是<strong>共有衍征</strong>：某一支系的祖先新演化出、并遗传给后代的特征。只是外表相似并不够，因为相似也可能来自<strong>趋同进化</strong>，例如鸟和蝙蝠的翅膀是各自独立演化出飞行功能的。</p>
+<h3 id="例题-用性状构建分支图">例题：用性状构建分支图</h3>
+<p>以七鳃鳗为<strong>外群</strong>（用来判断哪些是祖先状态）：</p>
+<p>| 生物 | 颌 | 四肢 | 羊膜卵 | 毛发 | |---|---|---|---|---| | 七鳃鳗 | 无 | 无 | 无 | 无 | | 鲨鱼 | 有 | 无 | 无 | 无 | | 青蛙 | 有 | 有 | 无 | 无 | | 蜥蜴 | 有 | 有 | 有 | 无 | | 小鼠 | 有 | 有 | 有 | 有 |</p>
+<p><strong>解法：</strong>拥有某一衍征的类群越多，该性状通常出现得越早。因此出现顺序为：颌 → 四肢 → 羊膜卵 → 毛发。分支关系可写作：</p>
+<p>（七鳃鳗，（鲨鱼，（青蛙，（蜥蜴，小鼠））））</p>
+<p>可见蜥蜴与小鼠的亲缘关系比它与青蛙的更近，尽管蜥蜴和青蛙看起来可能更相像。</p>
+<h3 id="解题应用-简约法">解题应用：简约法</h3>
+<p><strong>简约法</strong>优先选择所需演化改变次数最少的树。假设有外群 O 和物种 A、B、C，三个DNA位点如下：</p>
+<p>| 位点 | O | A | B | C | |---|---|---|---|---| | 1 | A | G | G | A | | 2 | C | T | T | C | | 3 | G | G | A | A |</p>
+<p><strong>问题：</strong>A、B、C 中哪两个亲缘关系最近？</p>
+<p><strong>解法：</strong>逐一计算三种可能的树在每个位点上至少需要几次突变，再求和。</p>
+<p>| 候选树 | 位点1 | 位点2 | 位点3 | 总数 | |---|---|---|---|---| | ((A,B),C) | 1 | 1 | 2 | <strong>4</strong> | | ((B,C),A) | 2 | 2 | 1 | 5 | | ((A,C),B) | 2 | 2 | 2 | 6 |</p>
+<p><strong>结论：</strong>((A,B),C) 只需 4 次改变，是最简约的树，所以 A 与 B 互为最近亲缘。位点3与这棵树不完全吻合，可能是由平行突变或回复突变造成的。</p>
+<p>需要注意，系统发育树是一种<strong>科学假说</strong>。实际研究会使用更多位点，并结合形态、化石证据及最大似然法等统计方法；新证据出现时，分类也可能随之修订。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pcr | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pcr">Pcr</h2>
+<p><strong>聚合酶链式反应</strong>（polymerase chain reaction, PCR）是一种在试管中大量扩增特定DNA片段的技术。反应体系包括模板DNA、一对引物、耐热DNA聚合酶（如Taq酶）、四种dNTP和含 $\mathrm{Mg^{2+}}$ 的缓冲液。每个循环分三步：</p>
+<li><strong>变性</strong>（约94–98 °C）：双链DNA解开为单链。</li>
+<li><strong>退火</strong>（约50–65 °C）：引物与模板的互补序列结合。</li>
+<li><strong>延伸</strong>（约72 °C）：聚合酶从引物的3′端开始，沿5′→3′方向合成新链。</li>
+<p>两条引物分别结合在两条链上，3′端彼此相向，从而限定了扩增区域。</p>
+<h3 id="例题-计算产量">例题：计算产量</h3>
+<p>反应起始有100个模板分子，进行30个循环。设扩增效率为 $E$，循环数为 $n$，则拷贝数近似为 $N = N_0(1+E)^n$。</p>
+<li>理想情况（$E=1$）：$N = 100\times 2^{30}\approx 1.1\times10^{11}$</li>
+<li>若 $E=0.9$：$N = 100\times 1.9^{30}\approx 2.3\times10^{10}$</li>
+<p>效率只降低10%，最终产量却减少到约五分之一，因为差异会逐轮累积。实际反应后期，引物和dNTP消耗、酶活性下降，产量会进入平台期，上式不再适用。</p>
+<h3 id="解题应用-设计引物">解题应用：设计引物</h3>
+<p>目标片段的一条链如下（省略号代表中间序列）：</p>
+<p>5′-ATGCCGTAAGCT……GGATCCTTAGCA-3′</p>
+<p><strong>正向引物</strong>与所给链的左端序列相同：5′-ATGCCGTAAGCT-3′。</p>
+<p><strong>反向引物</strong>是右端序列的反向互补序列：5′-TGCTAAGGATCC-3′。常见错误是直接照抄右端序列，或只取互补而忘记反向。</p>
+<p>接着检查两条引物的熔解温度是否接近。短引物可用经验式估算：</p>
+$$T_m \approx 2(A+T) + 4(G+C)\ \ (^\circ\mathrm{C})$$
+<p>两条引物各含6个A/T和6个G/C，$T_m$ 均约为36 °C，彼此匹配。但这一温度偏低，实际引物通常长18–25个核苷酸，以提高特异性和退火温度。</p>
+<p><strong>练习思路</strong>：若电泳出现多条非目标条带，说明引物可能结合了错误位点，可尝试提高退火温度或重新设计引物。若完全没有条带，则应检查阳性对照，并考虑退火温度是否过高、延伸时间是否不足。例如，扩增1.5 kb片段时，若Taq酶按每分钟约1 kb估算，延伸时间应至少约90秒。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

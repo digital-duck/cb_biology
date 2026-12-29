@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infertility And Art | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="infertility-and-art">Infertility And Art</h2>
+<p><strong>不孕不育</strong>（infertility）通常指夫妇有规律、无避孕的性生活满12个月仍未怀孕。女方年龄≥35岁时，一般6个月未孕即应评估。广义上，反复流产、无法将妊娠维持到分娩也属于生育障碍。男方因素、女方因素都很常见，也可能两者并存或原因不明。</p>
+<p><strong>辅助生殖技术</strong>（assisted reproductive technology, ART）是帮助受孕的医学手段。严格定义下，ART指在体外处理卵子或胚胎的技术，如<strong>体外受精</strong>（IVF）和<strong>卵胞浆内单精子注射</strong>（ICSI）。<strong>宫腔内人工授精</strong>（IUI）只处理精子，常与ART一起讨论，但不属于狭义的ART。</p>
+<p>选择技术的关键，是找出受孕链条中断在哪一步：排卵 → 精子到达 → 受精（正常在输卵管） → 胚胎着床 → 维持妊娠。</p>
+<pre class="mermaid">flowchart TD
+    A["评估不孕原因"] --> B["排卵障碍"]
+    A --> C["轻度男性因素"]
+    A --> D["输卵管堵塞"]
+    A --> E["严重男性因素"]
+    B --> F["药物促排卵"]
+    C --> G["宫腔内人工授精"]
+    D --> H["体外受精"]
+    E --> I["卵胞浆内单精子注射"]</pre>
+<p><em>常见不孕原因与首选干预方式的简化对应关系。</em></p>
+<h3 id="例题">例题</h3>
+<p>一对夫妇，女方30岁，排卵规律，但造影显示双侧输卵管完全堵塞；男方精液正常。应选哪种技术？</p>
+<p><strong>分析：</strong> 卵子和精子本身可用，问题在于两者无法在输卵管相遇。IUI把精子送入子宫，仍需经输卵管与卵子结合，因此无效。IVF的步骤是：促排卵 → 取卵 → 体外受精 → 培养胚胎 → 移入子宫，完全绕过了输卵管。<strong>结论：选IVF。</strong></p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境1：</strong> 男方精子数量极少且活力很差。普通IVF要求精子自行穿透卵子，成功率可能很低；ICSI将单个精子直接注入卵子，更合适。</p>
+<p><strong>情境2：</strong> 某诊所每次胚胎移植的活产概率为 $p=0.40$。假设各次独立且概率不变，3次移植内至少一次活产的概率为：</p>
+$$P = 1-(1-p)^3 = 1-0.6^3 = 0.784$$
+<p>即约78%，而不是 $3\times 40\% = 120\%$。实际中各次结果并非完全独立，成功率还明显受卵子来源者年龄影响，因此这只是估算。</p>
+<p><strong>思考题：</strong> 同时移植多个胚胎可能提高单次成功率，为什么医生仍常建议只移植一个？（提示：多胎妊娠会增加早产、低出生体重和母体并发症的风险。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

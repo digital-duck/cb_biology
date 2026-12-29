@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Respiratory Surface | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="respiratory-surface">Respiratory Surface</h2>
+<p><strong>呼吸表面</strong>（respiratory surface）是生物与环境进行气体交换的特化部位：O₂ 由此进入体内，CO₂ 由此排出。常见类型包括单细胞生物的细胞膜、蚯蚓的皮肤、鱼的鳃、昆虫的气管系统（交换主要发生在末端的微气管）和哺乳动物的肺（肺泡）。</p>
+<p>气体通过扩散穿过呼吸表面，其速率可用菲克定律（Fick's law）表示：</p>
+$$R = D\,\frac{A\,\Delta p}{d}$$
+<p>其中 $R$ 为扩散速率，$D$ 为扩散系数，$A$ 为表面积，$\Delta p$ 为两侧气体分压差，$d$ 为扩散距离。因此，高效的呼吸表面通常<strong>面积大、壁薄、保持湿润</strong>（气体须先溶于水再扩散），并借助通气和血液循环<strong>维持分压差</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>某肺病患者的有效呼吸面积降为正常人的 60%，气体交换膜厚度增至 2 倍。若其他条件不变，O₂ 扩散速率变为多少？</p>
+<p><strong>解：</strong> $R$ 与 $A$ 成正比，与 $d$ 成反比：</p>
+$$\frac{R_{患}}{R_{正常}}=\frac{0.60}{2}=0.30$$
+<p>即扩散速率仅为正常值的 30%。面积减小和膜增厚的影响是<strong>相乘</strong>的。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 设正常时肺泡 O₂ 分压为 100 mmHg，流入肺毛细血管的血液为 40 mmHg。仅靠吸氧，肺泡 O₂ 分压需升到多少，才能使上述患者的扩散速率恢复正常？（按入口处分压差估算。）</p>
+<p><strong>思路：</strong> 原分压差为 $100-40=60$ mmHg。要抵消 0.30 倍的下降，分压差须为 $60/0.30=200$ mmHg，故肺泡 O₂ 分压应为 $200+40=240$ mmHg。这说明吸氧是通过增大 $\Delta p$ 起作用的，并不能修复受损的膜。</p>
+<p><strong>问题2：</strong> 为什么微小生物可以只靠体表呼吸，大型动物却往往需要鳃或肺？</p>
+<p><strong>思路：</strong> 把生物近似为边长 $L$ 的立方体，则表面积与体积之比为 $6L^2/L^3=6/L$。$L=1$ mm 时，比值为 $6\ \text{mm}^{-1}$；$L=100$ mm 时，仅为 $0.06\ \text{mm}^{-1}$。边长增至 100 倍，单位体积可用的体表面积降至 1/100，同时内部细胞离体表更远。鳃丝和肺泡通过反复分支或分隔，在有限体积内提供巨大面积。</p>
+<p><strong>解题提示：</strong> 遇到呼吸表面问题，依次检查 $A$、$d$、$\Delta p$ 三个因素如何变化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

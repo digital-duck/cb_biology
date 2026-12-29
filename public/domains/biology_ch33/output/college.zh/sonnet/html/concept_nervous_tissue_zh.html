@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nervous Tissue | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nervous-tissue-神经组织">Nervous Tissue（神经组织）</h2>
+<h3 id="定义">定义</h3>
+<p>神经组织是专门接收、整合和传递电信号（神经冲动）的组织，构成脑、脊髓和周围神经。它由两类细胞组成：</p>
+<li><strong>神经元（neuron）</strong>：产生并传导冲动。典型结构包括接收信号的<strong>树突</strong>、含细胞核的<strong>胞体</strong>，以及将信号传向下一个细胞的<strong>轴突</strong>。</li>
+<li><strong>神经胶质细胞（glial cell）</strong>：支持、营养和保护神经元。例如，在中枢神经系统中由少突胶质细胞、在周围神经系统中由施万细胞形成<strong>髓鞘</strong>，使冲动在郎飞结之间“跳跃式传导”，速度大大提高。</li>
+<p>静息时，神经元膜内相对膜外约为 $-70\ \text{mV}$。当刺激使膜电位达到阈值（约 $-55\ \text{mV}$）时，$\text{Na}^+$ 通道大量开放，$\text{Na}^+$ 内流产生<strong>动作电位</strong>；随后 $\text{K}^+$ 外流使膜复极化。动作电位遵循“全或无”原则。冲动到达轴突末端后，通常通过释放神经递质，跨过<strong>突触</strong>传给下一个细胞。</p>
+<pre class="mermaid">flowchart LR
+    A["刺激"] --> B["树突接收"]
+    B --> C["胞体整合"]
+    C -->|达到阈值| D["轴突传导动作电位"]
+    D --> E["突触释放神经递质"]
+    E --> F["下一个细胞"]
+    G["胶质细胞"] -.支持与绝缘.-> D</pre>
+<p><em>信号在神经元中的传递路径，以及胶质细胞的辅助作用。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：一条有髓轴突长 $1.0\ \text{m}$，传导速度为 $100\ \text{m/s}$；另一条无髓纤维长度相同，速度为 $1\ \text{m/s}$。冲动通过两者各需多长时间？</p>
+<p><strong>解答</strong>：由 $t = d/v$ 得：</p>
+$$t_{\text{有髓}} = \frac{1.0}{100} = 0.010\ \text{s},\qquad t_{\text{无髓}} = \frac{1.0}{1} = 1.0\ \text{s}$$
+<p>有髓纤维快 100 倍。因此，需要快速反应的运动控制依赖有髓纤维，而某些钝痛信号由较慢的无髓纤维传递。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某患者出现视力模糊和肢体无力，检查发现中枢神经系统多处髓鞘受损（如多发性硬化症）。请推断受影响的细胞和症状成因。</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>定位</strong>：病变在中枢神经系统，所以受损髓鞘来自少突胶质细胞，而非施万细胞。</li>
+<li><strong>机制</strong>：髓鞘脱失后，离子电流从裸露的膜处漏失，到达下一段兴奋区时可能不足以达到阈值。</li>
+<li><strong>结果</strong>：冲动传导减慢甚至阻断，表现为视觉和运动障碍。</li>
+<li><strong>检验推理</strong>：神经元胞体即使基本完好，功能仍可能异常，可见胶质细胞对信号传递至关重要。</li>
+<p><strong>自测</strong>：如果某种毒素阻断了 $\text{Na}^+$ 通道，动作电位会怎样？（提示：去极化依赖 $\text{Na}^+$ 内流，因此动作电位无法正常产生或传导。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

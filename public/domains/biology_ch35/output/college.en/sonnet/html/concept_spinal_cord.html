@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="spinal-cord">Spinal Cord</h2>
-<p>The spinal cord is a cylindrical bundle of nerve tissue, roughly as thick as a finger, running from the base of the brain through the vertebral column down to the lower back. It serves two functions simultaneously: it is a communication highway, carrying sensory signals up to the brain and motor commands back down to muscles and glands, and it is an independent processing center, capable of executing certain responses — reflexes — without waiting for the brain's input at all. Structurally, it consists of an inner butterfly-shaped region of gray matter (mostly neuron cell bodies and synapses) surrounded by white matter (myelinated axon tracts that conduct signals over distance).</p>
-<p><strong>Worked example — the reflex arc.</strong> Consider touching a hot stove. A sensory receptor in your fingertip detects heat and fires a signal along a sensory neuron toward the spinal cord. Inside the spinal cord's gray matter, this sensory neuron synapses directly onto an interneuron, which in turn synapses onto a motor neuron. That motor neuron immediately sends a signal to the arm muscles, triggering withdrawal — all before the sensory signal has even reached the brain. Only afterward does the brain register "that was hot," via a separate ascending pathway. This is why you pull your hand back before you consciously feel pain: the loop closes at the spinal cord, not the brain, cutting response time by removing a long round-trip.</p>
-<p><strong>Problem-solving application.</strong> This architecture explains real clinical observations, and understanding it lets you reason about spinal injuries. If a person's spinal cord is severed at, say, the level of the mid-back, motor and sensory connections between the brain and everything below that point are lost — but reflexes originating and resolving entirely below the injury (like a knee-jerk response) may still function, because the reflex arc doesn't require the brain at all. Conversely, an injury very close to the brainstem can be far more dangerous than a lower injury, because it disrupts control over vital, brain-dependent functions like breathing. Applying this principle: given a description of what abilities a patient has lost (e.g., "no voluntary leg movement, but the knee-jerk reflex is intact") and what remains, you can estimate roughly where along the spinal cord the damage occurred — a diagnostic technique neurologists actually use, called a sensory-motor level exam. This turns spinal cord anatomy from a memorization task into a tool for localized reasoning about the nervous system.</p>
+<p>The <strong>spinal cord</strong> is a bundle of nervous tissue that runs through the vertebral canal from the brainstem to about the first or second lumbar vertebra in adults. It relays signals between the brain and the body and processes some reflexes on its own.</p>
+<p>In cross-section, a butterfly-shaped core of <strong>gray matter</strong> (neuron cell bodies and synapses) is surrounded by <strong>white matter</strong> (mostly myelinated axons in ascending and descending tracts). Thirty-one pairs of spinal nerves attach to the cord. Each connects through a <strong>dorsal root</strong>, which carries sensory signals in, and a <strong>ventral root</strong>, which carries motor commands out.</p>
+<h3 id="worked-example-timing-the-knee-jerk-reflex">Worked Example: Timing the Knee-Jerk Reflex</h3>
+<p>Tapping the patellar tendon stretches the quadriceps. A sensory neuron carries the signal to the cord, synapses directly on a motor neuron, and the quadriceps contracts.</p>
+<p>Estimate the delay before the muscle is activated, assuming each limb of the path is $0.6\ \text{m}$, conduction speed is $80\ \text{m/s}$, and there is about $1\ \text{ms}$ of delay at each of two synapses (in the cord and at the neuromuscular junction).</p>
+$$t = \frac{2(0.6\ \text{m})}{80\ \text{m/s}} + 2(0.001\ \text{s}) = 0.017\ \text{s} = 17\ \text{ms}$$
+<p>This is far faster than a voluntary reaction, which typically takes well over $100\ \text{ms}$. The brain learns of the tap, but the reflex does not wait for it.</p>
+<h3 id="problem-solving-application-locating-an-injury">Problem-Solving Application: Locating an Injury</h3>
+<p>To predict the effects of damage, ask where each pathway <strong>crosses</strong> to the opposite side.</p>
+<p>| Pathway | Function | Crosses in | |---|---|---| | Corticospinal | Voluntary movement | Medulla (mostly) | | Dorsal column | Fine touch, position, vibration | Medulla | | Spinothalamic | Pain, temperature | Spinal cord, near the level of entry |</p>
+<p><strong>Problem:</strong> An injury destroys only the right half of the cord at segment T10. What happens to the legs?</p>
+<p><strong>Reasoning:</strong></p>
+<li>The right corticospinal tract has already crossed, so it serves the right side. The <strong>right leg</strong> is weak or paralyzed.</li>
+<li>The right dorsal column has not yet crossed, so the <strong>right leg</strong> loses position and vibration sense.</li>
+<li>The right spinothalamic tract carries signals that originated on the left. The <strong>left leg</strong> loses pain and temperature sensation.</li>
+<p>This pattern is called <strong>Brown-Séquard syndrome</strong>.</p>
+<p><strong>Try it:</strong> A patient has normal arm function but has lost all movement and sensation in both legs. Is the damage more likely in the cervical or thoracic cord? It is more likely <strong>thoracic</strong>, below the segments supplying the arms (C5–T1). A complete cervical injury at or above these segments would also affect the arms.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="electron-carrier">Electron Carrier</h2>
-<p>An electron carrier is a small molecule, usually built from a B vitamin, that picks up high-energy electrons at one point in metabolism and drops them off at another. The two most important examples are NAD+ (derived from niacin, vitamin B3) and FAD (derived from riboflavin, vitamin B2). Each carrier cycles between an oxidized form and a reduced form: NAD+ accepts two electrons and a proton to become NADH; FAD accepts two electrons and two protons to become FADH2. Because this interconversion is reversible, the same pool of carrier molecules can be reused thousands of times, ferrying electrons from reactions that release energy (like the breakdown of glucose) to reactions that require energy input (like ATP synthesis).</p>
-<p>Think of an electron carrier as a rechargeable battery rather than a single-use battery. When glucose is oxidized during glycolysis and the citric acid cycle, enzymes strip electrons from the fuel molecule and load them onto NAD+ or FAD, "charging" them into NADH or FADH2. These charged carriers then diffuse to the electron transport chain in the mitochondrial inner membrane, where they "discharge" — releasing their electrons — and revert to NAD+ and FAD, ready to be recharged again.</p>
-<p>Consider a cell metabolizing one molecule of glucose completely. Glycolysis produces 2 NADH; pyruvate oxidation produces 2 more NADH; and the citric acid cycle (run twice, once per pyruvate) produces 6 NADH and 2 FADH2. That gives a running total of 10 NADH and 2 FADH2 per glucose molecule before the electron transport chain even begins. Each NADH that donates its electrons to the transport chain drives the pumping of enough protons to yield roughly 2.5 ATP, while each FADH2 yields about 1.5 ATP, because FADH2 enters the chain at a later point and contributes less proton-pumping capacity. Multiplying these values by the total carriers produced accounts for the bulk of a cell's ATP yield from a single glucose molecule.</p>
-<p>This carrier-counting method is a practical problem-solving tool: given any metabolic pathway diagram, you can tally the NADH and FADH2 produced at each step, then convert that tally into an estimated ATP yield — turning a complex biochemical map into a straightforward accounting exercise.</p>
+<p><strong>Definition.</strong> An <strong>electron carrier</strong> is a small organic molecule that accepts high-energy electrons from one compound and donates them to another, cycling reversibly between an <strong>oxidized</strong> form and a <strong>reduced</strong> form. The two most common are $\text{NAD}^+$ (derived from the B vitamin niacin) and $\text{FAD}$ (derived from riboflavin). Their reduction reactions are:</p>
+$$\text{NAD}^+ + 2e^- + \text{H}^+ \rightarrow \text{NADH}$$
+$$\text{FAD} + 2e^- + 2\text{H}^+ \rightarrow \text{FADH}_2$$
+<p>Oxidation is loss of electrons and reduction is gain. A carrier picks up electrons when a fuel molecule is oxidized, then drops them off elsewhere, regenerating its oxidized form. Because cells contain only a small pool of each carrier, this recycling is essential.</p>
+<p><strong>Worked example.</strong> In the citric acid cycle, the enzyme malate dehydrogenase catalyzes:</p>
+$$\text{malate} + \text{NAD}^+ \rightleftharpoons \text{oxaloacetate} + \text{NADH} + \text{H}^+$$
+<p>To identify what is oxidized, track the hydrogens. Malate loses two hydrogen atoms (two protons and two electrons) as its alcohol group becomes a ketone, so malate is <strong>oxidized</strong>. $\text{NAD}^+$ accepts both electrons and one proton, so it is <strong>reduced</strong>. The other proton is released into solution. Charge balances: $+1$ on the left, and $0 + 0 + 1$ on the right if we treat the acids' own charges as unchanged.</p>
+<p><strong>Problem-solving application.</strong> <em>A muscle cell is sprinting and oxygen runs short. Why does glycolysis depend on converting pyruvate to lactate?</em></p>
+<li><strong>Find the carrier's role.</strong> Glycolysis reduces 2 $\text{NAD}^+$ to 2 $\text{NADH}$ per glucose.</li>
+<li><strong>Identify the bottleneck.</strong> Normally, mitochondria reoxidize NADH using the electron transport chain, with oxygen as the final electron acceptor. With too little oxygen, this slows, NADH accumulates, and $\text{NAD}^+$ runs low.</li>
+<li><strong>Predict the consequence.</strong> Without $\text{NAD}^+$, glycolysis stalls, cutting off its ATP supply.</li>
+<li><strong>Explain the fix.</strong> Lactate dehydrogenase transfers electrons from NADH to pyruvate:</li>
+$$\text{pyruvate} + \text{NADH} + \text{H}^+ \rightleftharpoons \text{lactate} + \text{NAD}^+$$
+<p>This step makes no ATP itself. Its value is regenerating $\text{NAD}^+$ so glycolysis can continue producing 2 net ATP per glucose.</p>
+<p><strong>Strategy for similar problems:</strong> ask which molecule loses electrons, which carrier receives them, and how that carrier gets reoxidized. If the last step is blocked, every pathway that needs the oxidized carrier will slow down.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atp Hydrolysis | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="atp-hydrolysis">Atp Hydrolysis</h2>
+<p><strong>ATP hydrolysis</strong> is the reaction in which water splits the terminal phosphate from adenosine triphosphate (ATP), yielding adenosine diphosphate (ADP) and inorganic phosphate ($\text{P}_i$):</p>
+$$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_i \qquad \Delta G^{\circ\prime} \approx -30.5\ \text{kJ/mol}$$
+<p>The reaction is <strong>exergonic</strong> ($\Delta G < 0$). Breaking a bond always <em>requires</em> energy. The net release occurs because the products are more stable than the reactants: separating the phosphate relieves repulsion between negative charges, and the products are better stabilized by resonance and interaction with water.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>The value $-30.5$ kJ/mol applies to standard biochemical conditions (1 M solutes, pH 7). What is $\Delta G$ in a cell at 37 °C (310 K) with $[\text{ATP}] = 5$ mM, $[\text{ADP}] = 0.5$ mM, and $[\text{P}_i] = 5$ mM?</p>
+<p>Use $\Delta G = \Delta G^{\circ\prime} + RT \ln Q$, with concentrations in mol/L:</p>
+$$Q = \frac{[\text{ADP}][\text{P}_i]}{[\text{ATP}]} = \frac{(0.0005)(0.005)}{0.005} = 5 \times 10^{-4}$$
+$$\Delta G = -30.5 + (0.008314)(310)\ln(5\times10^{-4}) \approx -30.5 - 19.6 = -50.1\ \text{kJ/mol}$$
+<p>Because cells keep ATP high relative to its products, each hydrolysis releases considerably more free energy than the standard value suggests.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Making glutamine from glutamate and ammonia has $\Delta G^{\circ\prime} = +14.2$ kJ/mol. Can ATP drive it?</p>
+<p><strong>Step 1: Add the free energy changes.</strong></p>
+$$\Delta G^{\circ\prime}_{\text{net}} = +14.2 + (-30.5) = -16.3\ \text{kJ/mol}$$
+<p>The negative sum shows that the coupled process is favorable.</p>
+<p><strong>Step 2: Identify the shared intermediate.</strong> Adding numbers is not enough, since ATP hydrolyzing on its own would simply release heat. The enzyme glutamine synthetase first transfers ATP's phosphate to glutamate, forming glutamyl phosphate. Ammonia then displaces the phosphate, producing glutamine and $\text{P}_i$.</p>
+<p><strong>Try it:</strong> A reaction has $\Delta G^{\circ\prime} = +45$ kJ/mol. Is coupling it to one ATP sufficient under standard conditions? Under the cellular conditions above (assuming its own $\Delta G$ stays at $+45$)?</p>
+<p><em>Answer:</em> Under standard conditions, no: the net is $+14.5$ kJ/mol. In the cell, yes: the net is about $-5$ kJ/mol. Concentrations can determine which direction a coupled process runs.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

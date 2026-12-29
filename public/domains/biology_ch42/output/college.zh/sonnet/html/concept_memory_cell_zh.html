@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="memory-cell">Memory Cell</h2>
+<p><strong>记忆细胞</strong>（memory cell）是初次免疫应答后长期存留的抗原特异性 B 或 T 淋巴细胞。再次遇到同一抗原时，它能迅速增殖并分化为效应细胞。</p>
+<p>记忆细胞来自初次应答中的克隆选择：抗原激活少数受体匹配的淋巴细胞，使其大量增殖；大部分后代成为效应细胞，并在清除病原体后凋亡，少部分则存留为记忆细胞。再次应答更快、更强，原因有三：</p>
+<li>特异性细胞的起始数量更多；</li>
+<li>记忆细胞的激活门槛更低；</li>
+<li>记忆 B 细胞通常已经历类别转换和亲和力成熟，能较快产生高亲和力的 IgG 等抗体。</li>
+<pre class="mermaid">flowchart LR
+    A["初始淋巴细胞"] -->|"首次接触抗原"| B["克隆增殖"]
+    B --> C["效应细胞（多数凋亡）"]
+    B --> D["记忆细胞（长期存留）"]
+    D -->|"再次接触同一抗原"| E["快速增殖与分化"]
+    E --> F["大量效应细胞"]</pre>
+<p><em>图：初次应答产生记忆细胞，再次接触抗原时记忆细胞迅速产生效应细胞。</em></p>
+<h3 id="例题">例题</h3>
+<p>某人首次接种某蛋白疫苗后，抗体约在第 7 天可检出，第 14 天达到峰值 100 单位。数月后加强接种，第 3 天抗体已明显上升，第 7 天达到 1000 单位。请解释差异。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>比较速度</strong>：达峰时间由 14 天缩短到 7 天。</li>
+<li><strong>比较强度</strong>：峰值之比为 $1000/100 = 10$，即提高到 10 倍。</li>
+<li><strong>联系机制</strong>：首次接种须从少量初始淋巴细胞开始扩增；加强接种直接动员已有的记忆 B 细胞和记忆辅助 T 细胞，使其迅速产生浆细胞。</li>
+<p>注意：浆细胞是分泌抗体的效应细胞，记忆 B 细胞本身并不大量分泌抗体。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 小鼠先接受抗原 X 免疫。8 周后分为两组：甲组注射 X，乙组注射结构无关的抗原 Y。哪组应答更强？若甲组事先去除了记忆辅助 T 细胞，且 X 是蛋白质抗原，结果会怎样？</p>
+<p><strong>解答思路：</strong> 先判断抗原是否相同，再判断所需细胞是否齐全。</p>
+<li>甲组对 X 产生再次应答；乙组对 Y 只产生初次应答，因为记忆具有<strong>特异性</strong>。</li>
+<li>去除记忆辅助 T 细胞后，甲组记忆 B 细胞得到的辅助减少，再次应答会明显减弱。初始辅助 T 细胞仍可被激活，但速度较慢。</li>
+<p>解题时抓住三个问题：是否接触过该抗原？哪类记忆细胞存在？应答的速度和强度如何变化？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

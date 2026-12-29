@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cap Protein | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cap-protein">Cap Protein</h2>
+<p><strong>CAP蛋白</strong>（分解代谢物激活蛋白，catabolite activator protein，又称cAMP受体蛋白CRP）是细菌中的一种<strong>正调控因子</strong>。它以二聚体形式存在，单独存在时与目标DNA的亲和力很低；结合信号分子环腺苷酸（cAMP）后构象改变，形成cAMP–CAP复合物，才能结合到糖代谢操纵子启动子附近的特定位点。随后它与RNA聚合酶直接接触，稳定聚合酶与启动子的结合，从而提高转录水平。</p>
+<p>关键的因果链是：</p>
+<p>葡萄糖少 → 腺苷酸环化酶活性高 → cAMP多 → CAP被激活 → 转录增强</p>
+<p>因此，CAP让大肠杆菌优先利用葡萄糖，只有在葡萄糖不足时才大量表达利用其他糖类的酶。</p>
+<h3 id="例题-预测乳糖操纵子的表达水平">例题：预测乳糖操纵子的表达水平</h3>
+<p>lac操纵子受两重控制：阻遏蛋白决定“能否转录”（有乳糖时，异乳糖使阻遏蛋白脱离操纵基因）；CAP决定“转录有多强”。</p>
+<p>| 葡萄糖 | 乳糖 | 阻遏蛋白结合操纵基因 | CAP结合DNA | 转录水平 | |---|---|---|---|---| | 有 | 无 | 是 | 否 | 极低 | | 有 | 有 | 否 | 否 | 低 | | 无 | 无 | 是 | 是 | 极低 | | 无 | 有 | 否 | 是 | <strong>高</strong> |</p>
+<p>解题时应分两步判断：先看乳糖（阻遏是否解除），再看葡萄糖（CAP是否激活）。</p>
+<h3 id="解题应用-用突变体推断缺陷位置">解题应用：用突变体推断缺陷位置</h3>
+<p><strong>问题：</strong> 两株突变菌在只含乳糖的培养基中，β-半乳糖苷酶产量都很低。向培养基中加入cAMP后，菌株甲恢复高表达，菌株乙没有变化。它们的缺陷可能在哪里？</p>
+<p><strong>分析：</strong></p>
+<li>菌株甲在外源cAMP存在时恢复正常，说明CAP及其结合位点有功能，缺陷在cAMP的<strong>合成</strong>环节，例如编码腺苷酸环化酶的 <em>cya</em> 基因突变。</li>
+<li>菌株乙补充cAMP无效，说明问题可能出在cAMP的下游，例如CAP编码基因 <em>crp</em> 突变，或lac启动子上的CAP结合位点突变。<em>lacZ</em> 基因本身的突变也会造成这一结果，需要进一步区分。</li>
+<p><strong>进一步检验：</strong> 测定另一个依赖CAP的操纵子（如阿拉伯糖操纵子），测定时加入阿拉伯糖和cAMP。如果它也无法高表达，支持 <em>crp</em> 突变，因为CAP是多个操纵子共用的调控蛋白；如果它表达正常，则缺陷更可能局限于lac操纵子内部。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

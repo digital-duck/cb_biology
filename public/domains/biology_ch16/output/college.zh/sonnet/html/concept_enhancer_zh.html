@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enhancer | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enhancer">Enhancer</h2>
+<p><strong>增强子（enhancer）</strong>是一段能结合特定转录因子、从而提高靶基因转录水平的 DNA 序列。它本身不编码蛋白质，属于<strong>顺式作用元件</strong>（与靶基因位于同一条染色体 DNA 上）；与之结合的转录因子则是<strong>反式作用因子</strong>。</p>
+<p>增强子可以位于基因上游、下游或内含子中，有时距离很远，正反方向插入通常都能起作用。其原理是 DNA 弯折成环，使结合在增强子上的激活蛋白借助中介复合体（Mediator）等接触启动子，促进 RNA 聚合酶 II 的募集或启动转录延伸。由于不同细胞含有的转录因子不同，同一增强子的活性可以具有<strong>细胞类型特异性</strong>。</p>
+<h3 id="例题-报告基因实验">例题：报告基因实验</h3>
+<p>研究者想检验 DNA 片段 X 是否为增强子，将它与“启动子＋荧光素酶基因”构建在同一质粒上。以下为假设数据（相对发光强度）：</p>
+<p>| 构建体 | 肝细胞 | 肌细胞 | |---|---|---| | 无 X | 100 | 100 | | X 在上游（正向） | 1200 | 105 | | X 在下游（反向） | 1150 | 98 |</p>
+<p><strong>分析步骤：</strong></p>
+<li>计算激活倍数：肝细胞中上游构建体为 $1200/100 = 12$ 倍，下游为 $1150/100 = 11.5$ 倍。</li>
+<li>比较位置和方向：改变后活性基本不变，符合增强子的特征。</li>
+<li>比较细胞类型：肌细胞中仅约 $1$ 倍，没有明显激活。</li>
+<p><strong>结论：</strong>X 是一个在所测细胞中表现出肝细胞特异性的增强子。一个合理的解释是，肌细胞缺少激活 X 所需的转录因子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>某患者肢体发育异常（多指），但 <em>SHH</em> 基因的编码序列和启动子完全正常。可能的原因是什么？</p>
+<p><strong>思路：</strong>蛋白质序列未变，应考虑基因表达的时间或位置出错。<em>SHH</em> 有一个称为 ZRS 的肢芽增强子，距该基因约 $1\ \text{Mb}$（100 万碱基对），位于另一个基因 <em>LMBR1</em> 的内含子内。ZRS 的某些点突变会使 <em>SHH</em> 在肢芽的错误区域表达，导致多指。</p>
+<p><strong>验证：</strong>将正常和突变的 ZRS 分别连接报告基因，导入小鼠胚胎，比较表达部位；也可用基因编辑把该突变引入小鼠基因组，观察是否出现多指。</p>
+<p><strong>解题提示：</strong>遇到“编码区正常，但某一组织表达异常”的题目，应检查调控序列。同时注意，离增强子最近的基因不一定是它的靶基因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

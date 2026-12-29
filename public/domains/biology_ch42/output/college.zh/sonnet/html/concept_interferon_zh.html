@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interferon | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="interferon">Interferon</h2>
+<p><strong>干扰素</strong>（interferon, IFN）是细胞在受到病毒感染等刺激时分泌的一类细胞因子。它不直接杀灭病毒，而是作为“警报信号”，让邻近细胞提前进入抗病毒状态。</p>
+<p>干扰素主要分三类：I 型（如 IFN-α、IFN-β），多种细胞受感染后可产生；II 型（IFN-γ），主要由 T 细胞和 NK 细胞分泌，擅长激活巨噬细胞；III 型（IFN-λ），主要保护上皮屏障。</p>
+<p>以 I 型为例，作用过程如下：</p>
+<li>受感染细胞的感受器（如 RIG-I）识别病毒核酸，启动干扰素基因表达。</li>
+<li>分泌出的干扰素与邻近细胞（及自身）的受体 IFNAR 结合。</li>
+<li>JAK–STAT 通路被激活，开启数百个<strong>干扰素刺激基因</strong>。</li>
+<li>产物抑制病毒复制。例如，PKR 遇到双链 RNA 后抑制蛋白质翻译；OAS 则间接激活 RNase L，降解 RNA。</li>
+<p>干扰素还能增强 MHC I 类分子的抗原呈递，并提高 NK 细胞的杀伤活性，从而调节免疫应答。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 收集病毒感染细胞的培养液，除去其中的病毒后，加到健康细胞中，再用病毒攻击。处理组出现 30 个蚀斑，未处理对照组出现 200 个。蚀斑抑制率是多少？说明什么？</p>
+<p><strong>解答：</strong></p>
+$$\text{抑制率}=\left(1-\frac{30}{200}\right)\times 100\%=85\%$$
+<p>培养液中已无病毒，却能使健康细胞受到保护，说明感染细胞释放了可溶性抗病毒物质。要确认它是 I 型干扰素，可加入抗 IFN-α/β 的中和抗体，观察保护作用是否消失。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析干扰素问题时，可沿“<strong>识别 → 分泌 → 受体结合 → 基因表达 → 效应</strong>”逐环排查。</p>
+<p><strong>情境：</strong> 某突变细胞感染病毒后能正常分泌 IFN-β，但用 IFN-β 预处理它，仍不能抵抗病毒。缺陷在哪里？</p>
+<p><strong>推理：</strong> 分泌正常，说明“识别”和“分泌”两环基本完好。问题应出在接收端：IFNAR、JAK–STAT 通路或下游效应基因。下一步可检测加入 IFN-β 后 STAT1 是否被磷酸化：</p>
+<li><strong>未磷酸化</strong>：缺陷可能在受体或 JAK 激酶。</li>
+<li><strong>已磷酸化</strong>：应继续检查转录复合物的形成、入核及下游基因表达。</li>
+<p><strong>迁移思考：</strong> 干扰素的抗病毒作用不针对某一种病毒，因此由一种病毒诱导的干扰素，也能帮助细胞抵抗其他病毒。但许多病毒进化出了阻断干扰素产生或信号传导的蛋白，所以实际保护效果因病毒而异。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

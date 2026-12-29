@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unified Cell Theory | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="统一细胞学说">统一细胞学说</h2>
+<p><strong>统一细胞学说</strong>(unified cell theory)包含三条核心内容:</p>
+<li>所有生物都由一个或多个细胞构成;</li>
+<li>细胞是生命结构与功能的基本单位;</li>
+<li>新细胞只能来自已有的细胞。</li>
+<p>施莱登(1838年)和施旺(1839年)分别研究植物与动物后,确立了前两条的基础;雷马克和菲尔绍(19世纪50年代)的工作使第三条得到广泛接受。这一学说把细菌、蘑菇和人类统一在同一框架下:无论单细胞还是多细胞生物,代谢、遗传和繁殖都要在细胞中实现。</p>
+<h3 id="例题-肉汤里的微生物从哪里来">例题:肉汤里的微生物从哪里来?</h3>
+<p><strong>情境:</strong> 巴斯德把肉汤装入曲颈瓶并煮沸。弯曲的瓶颈允许空气进入,但会截留尘埃和微生物。肉汤长期保持澄清;打断瓶颈后,肉汤很快变浑浊。</p>
+<p><strong>分析:</strong></p>
+<li><strong>两种假说:</strong> “自然发生说”认为肉汤接触空气就能产生生命;细胞学说则预测,没有原有细胞进入,就不会出现新细胞。</li>
+<li><strong>关键变量:</strong> 打断瓶颈前后,肉汤都能接触空气,主要改变的是外界微生物能否进入。</li>
+<li><strong>结论:</strong> 结果支持第三条,即肉汤中的微生物来自已有细胞,而非由无生命物质临时生成。</li>
+<p>注意,该实验并未回答地球上<strong>第一个</strong>细胞如何起源。细胞学说描述的是现今条件下细胞的产生方式。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一:</strong> 病毒含有遗传物质,也能产生后代。它是否推翻了细胞学说?</p>
+<p><strong>思路:</strong> 先检查是否具有细胞结构。病毒没有细胞膜包围的细胞质,也不能独立代谢,必须利用宿主细胞复制,因此通常不被视为生物。它是讨论“生命定义”的边界案例,一般不认为它推翻了细胞学说。</p>
+<p><strong>问题二:</strong> 一个细菌每20分钟分裂一次。假设营养充足且没有细胞死亡,2小时后有多少个细胞?</p>
+<p><strong>思路:</strong> 2小时即120分钟,分裂代数为 $n=120/20=6$。每个新细胞都来自已有细胞,且每代数量加倍,所以</p>
+$$N=N_0\times 2^n=1\times 2^6=64$$
+<p><strong>答题技巧:</strong> 遇到判断题或实验题,可依次追问:研究对象有没有细胞结构?生命活动在哪里进行?新细胞的来源是什么?这三问正好对应学说的三条内容。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

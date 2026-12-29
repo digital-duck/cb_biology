@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macrophage | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="macrophage">Macrophage</h2>
+<p><strong>巨噬细胞</strong>(macrophage)是一种大型吞噬细胞,属于先天免疫系统。血液中的单核细胞进入组织后可分化为巨噬细胞;许多组织中的常驻巨噬细胞(如肝脏的库普弗细胞)则主要起源于胚胎期,并能在原位自我更新。</p>
+<p>巨噬细胞靠<strong>模式识别受体</strong>(PRRs)识别<strong>病原体相关分子模式</strong>(PAMPs)。PAMPs 是一类病原体常见而宿主细胞通常没有的保守分子结构,例如革兰氏阴性菌的脂多糖(LPS)。识别之后,巨噬细胞主要做三件事:</p>
+<li><strong>吞噬杀灭</strong>:将病原体包入吞噬体,吞噬体再与溶酶体融合,利用水解酶和活性氧等进行降解。</li>
+<li><strong>发出警报</strong>:分泌 TNF-α、IL-1、IL-6 等细胞因子,引发炎症。</li>
+<li><strong>呈递抗原</strong>:通过 MHC II 类分子向 $\text{CD4}^+$ T 细胞展示抗原片段,衔接适应性免疫。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>:皮肤伤口感染了大肠杆菌。请按顺序说明组织中的巨噬细胞如何应对。</p>
+<p><strong>解析</strong>:</p>
+<li><strong>识别</strong>:大肠杆菌是革兰氏阴性菌,其 LPS 被 TLR4 受体复合物识别。</li>
+<li><strong>信号传导</strong>:TLR4 激活 NF-κB 等通路,上调细胞因子基因的表达。</li>
+<li><strong>吞噬</strong>:清道夫受体等介导摄取细菌;若细菌表面已结合抗体或补体(调理作用),吞噬效率更高。</li>
+<li><strong>清除与协作</strong>:吞噬溶酶体降解细菌;细胞因子和趋化因子招募中性粒细胞;抗原片段可呈递给 T 细胞。</li>
+<p>注意:TLR4 主要负责"报警",识别并不等于吞噬。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>:研究者比较野生型小鼠与 TLR4 基因敲除小鼠的巨噬细胞,分别加入纯化的 LPS 或细菌脂蛋白(由 TLR2 识别),然后测量 TNF-α 分泌量。请预测结果。</p>
+<p><strong>思路</strong>:先确定每种配体对应的受体,再判断该受体是否缺失。</p>
+<p>| 刺激物 | 野生型 | TLR4 敲除 | |---|---|---| | LPS | 高 | 极低或无 | | 细菌脂蛋白 | 高 | 高 |</p>
+<p><strong>结论</strong>:敲除型细胞并非丧失全部免疫功能,而是特异性地对 LPS 失去反应。脂蛋白组是关键对照,它证明细胞仍有能力合成和分泌 TNF-α。</p>
+<p><strong>拓展思考</strong>:结核分枝杆菌能阻止吞噬体与溶酶体融合。因此,"被吞噬"不代表"被杀死"。此时需要 $\text{CD4}^+$ T 细胞分泌 IFN-γ,进一步激活巨噬细胞,增强其杀菌能力。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

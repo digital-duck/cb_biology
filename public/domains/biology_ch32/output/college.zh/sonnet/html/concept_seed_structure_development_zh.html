@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seed Structure Development | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="seed-structure-development">Seed Structure Development</h2>
+<p><strong>种子结构发育</strong>是指被子植物的胚珠在<strong>双受精</strong>之后发育为成熟种子的过程。分析种子时，关键是追踪每一部分的来源：</p>
+<p>| 发育前 | 发育后 | 倍性 | 遗传来源 | |---|---|---|---| | 珠被 | 种皮 | $2n$ | 仅母本 | | 受精卵（卵细胞 + 精子） | 胚（含子叶、胚芽、胚轴、胚根） | $2n$ | 母本、父本各一套 | | 受精的中央细胞（两个极核 + 精子） | 胚乳 | $3n$ | 母本两套、父本一套 |</p>
+<p>子叶是胚的一部分。单子叶与双子叶植物的主要区别之一是子叶数目（一片或两片），储藏养分的部位也常常不同：</p>
+<li><strong>玉米、小麦等单子叶植物</strong>：成熟时通常保留发达的胚乳；唯一的子叶（盾片）在萌发时从胚乳吸收养分，转运给胚。</li>
+<li><strong>菜豆、豌豆等双子叶植物</strong>：胚乳在发育中多被子叶吸收，成熟种子由两片肥厚的子叶储存养分。</li>
+<p>这只是常见规律，例如蓖麻是双子叶植物，成熟种子仍有发达的胚乳。</p>
+<h3 id="例题">例题</h3>
+<p>玉米体细胞 $2n=20$。紫色等位基因 $R$ 对无色 $r$ 为显性（假设不考虑基因印记等效应）。以 $rr$ 植株为母本、$RR$ 植株为父本杂交，求所结种子的种皮、胚、胚乳的染色体数和基因型。</p>
+<p><strong>解题步骤：</strong></p>
+<li><strong>种皮</strong>由母本珠被直接发育而来，未经受精：20 条，$rr$。</li>
+<li><strong>胚</strong>来自卵细胞（$r$）与精子（$R$）结合：20 条，$Rr$。</li>
+<li><strong>胚乳</strong>来自两个极核（$r$、$r$）与另一个精子（$R$）结合：30 条，$Rrr$。</li>
+<p>可见，同一粒种子中包含三种遗传组成不同的组织。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某学生解剖一粒未知种子，发现两片薄如纸的子叶，周围包着大量富含油脂的组织。它是单子叶还是双子叶植物？养分储存在哪里？</p>
+<p><strong>分析</strong>：</p>
+<li>判断类群看<strong>子叶数目</strong>：两片子叶，属于双子叶植物。</li>
+<li>判断储藏部位看<strong>哪种结构体积大、养分多</strong>：子叶很薄，外围组织发达，说明养分主要在胚乳中。</li>
+<li>结论：这是一粒有胚乳的双子叶植物种子，蓖麻就是典型例子。</li>
+<p><strong>易错提醒</strong>：不要仅凭“有胚乳”就断定是单子叶植物。另外，一粒玉米“种子”严格来说是一个果实（颖果），其果皮与种皮紧密愈合。</p>
+<p><strong>自测</strong>：若将上述杂交的父母本互换（母本 $RR$，父本 $rr$），胚乳基因型是什么？（答案：$RRr$）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

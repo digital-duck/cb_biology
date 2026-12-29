@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conceptual Model | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="conceptual-model">Conceptual Model</h2>
+<p>A <strong>conceptual model</strong> is a simplified diagram of how a system works. In ecology, it is usually a flow chart in which <strong>compartments</strong> (boxes) hold energy or matter and <strong>flows</strong> (arrows) show transfers between them. Compartments may be living (producers, consumers, decomposers) or nonliving (sunlight, soil nutrients, atmospheric $\text{CO}_2$).</p>
+<p>To build one, set the system boundary, choose the compartments that matter for your question, and connect them with labeled arrows. For any compartment,</p>
+$$\text{change in storage} = \text{inputs} - \text{outputs}$$
+<p>If storage stays constant, the compartment is at <strong>steady state</strong>, and inputs equal outputs. Energy flows one way and eventually leaves as heat, while nutrients such as nitrogen and phosphorus can be recycled.</p>
+<pre class="mermaid">flowchart LR
+    S[Sunlight] -->|energy captured| P[Producers]
+    N[Soil nutrients] -->|uptake| P
+    P -->|feeding| H[Herbivores]
+    H -->|feeding| C[Carnivores]
+    P -->|dead material| D[Detritus and decomposers]
+    H -->|wastes and remains| D
+    C -->|wastes and remains| D
+    D -->|mineralization| N
+    P -->|respiration| Q[Heat]
+    H -->|respiration| Q
+    C -->|respiration| Q
+    D -->|respiration| Q</pre>
+<p><em>A compartment model of an ecosystem: nutrients cycle back to producers, but energy lost as heat does not return.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In a grassland, producers capture $20{,}000\ \text{kJ m}^{-2}\text{yr}^{-1}$ (gross primary production) and respire $12{,}000$. Herbivores eat $1{,}000$, egest $400$, and respire $480$.</p>
+<p><strong>Net primary production</strong> is the energy left for growth:</p>
+$$\text{NPP} = 20{,}000 - 12{,}000 = 8{,}000$$
+<p><strong>Herbivore production</strong> is what remains of the food eaten:</p>
+$$1{,}000 - 400 - 480 = 120$$
+<p>If producer biomass is at steady state, the flow from producers to detritus (assuming no other losses) is $8{,}000 - 1{,}000 = 7{,}000$. Most of this grassland's net production therefore passes to decomposers, not grazers.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A lake receives $50$ kg of phosphorus per year from streams. Each year, $20$ kg leaves through the outlet and a net $25$ kg settles into the sediment. Is phosphorus in the water at steady state?</p>
+<p><strong>Solution:</strong> Define the compartment as the lake water, including its organisms. Sediment lies outside this boundary.</p>
+$$\Delta P = 50 - (20 + 25) = +5\ \text{kg yr}^{-1}$$
+<p>The water is gaining phosphorus, which could promote algal blooms. To reach steady state with the other flows unchanged, stream input must fall to $45$ kg per year, a $10\%$ reduction.</p>
+<p>The model also shows what to check next: in a real lake, outflow and settling may change as phosphorus levels change. A conceptual model is a testable hypothesis about a system, so revise it when measurements disagree with its predictions.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

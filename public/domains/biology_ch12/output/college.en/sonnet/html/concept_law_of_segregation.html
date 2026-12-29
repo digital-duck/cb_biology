@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,19 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="law-of-segregation">Law Of Segregation</h2>
-<p>Gregor Mendel's Law of Segregation states that every organism carries two alleles for each gene — one inherited from each parent — and that during gamete formation these two alleles separate ("segregate") from one another, so each sperm or egg cell receives only one allele. Because the separation is unbiased, an individual with two different alleles (a heterozygote) produces gametes carrying each allele in roughly equal proportions. This happens because homologous chromosomes, which carry the paired alleles, physically separate during meiosis I.</p>
-<p><strong>Worked example.</strong> Consider seed shape in pea plants, Mendel's classic case. The allele for round seeds ($R$) is dominant over the allele for wrinkled seeds ($r$). A heterozygous plant has genotype $Rr$. When this plant forms gametes, the $R$ and $r$ alleles segregate, so half the gametes carry $R$ and half carry $r$. If we cross two $Rr$ plants, we can predict offspring genotypes using a Punnett square:</p>
-$$
-\begin{array}{c|cc}
- & R & r \\\hline
-R & RR & Rr \\
-r & Rr & rr
-\end{array}
-$$
-<p>This gives a genotype ratio of $1\,RR : 2\,Rr : 1\,rr$. Since $R$ is dominant, both $RR$ and $Rr$ produce round seeds, yielding the famous phenotypic ratio of $3$ round to $1$ wrinkled — the observable signature of segregation acting on a single gene.</p>
-<p><strong>Problem-solving application.</strong> The law becomes a predictive tool once you treat each parent's allele pair as an independent coin flip. Suppose a heterozygous carrier of a recessive disorder ($Aa$) has children with another carrier ($Aa$). What is the probability a child is affected (genotype $aa$)? Each parent contributes $a$ with probability $\tfrac{1}{2}$, and because the two alleles segregate independently of each other, the joint probability is $\tfrac{1}{2} \times \tfrac{1}{2} = \tfrac{1}{4}$. This same reasoning scales to genetic counseling: given parental genotypes, you can compute exact probabilities for each possible offspring outcome rather than relying on vague notions of "likely" or "unlikely" inheritance. Recognizing which parent is heterozygous versus homozygous is the key first step in any such calculation, since only heterozygotes segregate two distinct alleles into their gametes.</p>
+<p><strong>Definition.</strong> The law of segregation states that a diploid organism carries two alleles for each gene, and these alleles separate during gamete formation, so each gamete receives only one. The physical basis is meiosis: homologous chromosomes, each carrying one allele, are pulled into different cells at anaphase I. (If crossing over has occurred between the gene and the centromere, the two alleles finally separate at anaphase II.) A heterozygote ($Aa$) therefore produces $A$ and $a$ gametes in equal proportions, each with probability $\tfrac{1}{2}$.</p>
+<pre class="mermaid">flowchart TD
+    P["Parent cell: Aa"] --> R["DNA replication: AA aa"]
+    R --> M1["Meiosis I: homologs separate"]
+    M1 --> C1["Cell with AA"]
+    M1 --> C2["Cell with aa"]
+    C1 --> G1["Gametes: A, A"]
+    C2 --> G2["Gametes: a, a"]</pre>
+<p><em>Segregation of alleles during meiosis, shown without crossing over: half the gametes carry A and half carry a.</em></p>
+<p><strong>Worked example.</strong> In pea plants, purple flowers ($P$) are dominant to white ($p$). Cross two heterozygotes, $Pp \times Pp$. Each parent contributes $P$ or $p$ with equal probability:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The genotype ratio is $1\,PP : 2\,Pp : 1\,pp$, and the phenotype ratio is $3$ purple $: 1$ white. The white trait reappears because the $p$ allele was never blended or lost; it was simply masked in heterozygotes.</p>
+<p><strong>Problem-solving application.</strong> Cystic fibrosis is autosomal recessive. Two unaffected parents have an affected child. What is the probability that their next child is unaffected <em>and</em> a carrier? If that next child is unaffected, what is the probability of being a carrier?</p>
+<li><strong>Infer genotypes.</strong> The affected child is $cc$ and received one $c$ from each parent. Both parents are unaffected, so both are $Cc$.</li>
+<li><strong>Apply segregation.</strong> The offspring probabilities are $\tfrac{1}{4}\,CC$, $\tfrac{1}{2}\,Cc$, and $\tfrac{1}{4}\,cc$.</li>
+<li><strong>Answer the first question.</strong> $P(\text{carrier}) = \tfrac{1}{2}$, and every $Cc$ child is unaffected.</li>
+<li><strong>Condition on the new information.</strong> Knowing the child is unaffected eliminates $cc$:</li>
+$$P(Cc \mid \text{unaffected}) = \frac{1/2}{3/4} = \frac{2}{3}$$
+<p>Each birth is an independent event, so having one affected child does not change the risk for the next.</p>
+<p><strong>Try it.</strong> A $Pp$ plant is testcrossed with a $pp$ plant. Segregation predicts a $1:1$ ratio of purple to white offspring. If instead the purple parent were $PP$, every offspring would be purple.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

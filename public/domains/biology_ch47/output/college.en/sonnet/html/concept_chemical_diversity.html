@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Diversity | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-diversity">Chemical Diversity</h2>
+<p><strong>Chemical diversity</strong> is the variety of metabolic compounds produced by different organisms. All species share core <em>primary metabolites</em> such as glucose, amino acids, and nucleotides. Much of the variety lies in <em>specialized</em> (secondary) <em>metabolites</em>, which often help organisms defend themselves, compete, or communicate. Because genes encode the enzymes that build these compounds, chemical diversity serves as a measurable proxy for genetic diversity.</p>
+<p>It also matters for medicine. The cancer drug paclitaxel was discovered in the Pacific yew, the antimalarial artemisinin in sweet wormwood, and the painkiller ziconotide is based on a cone snail toxin. When a species goes extinct, any undiscovered compounds unique to it may be lost.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A lab can afford to screen only two of three plant species for new antibiotics. Chemical analysis detects these compounds, labeled by number:</p>
+<p>| Species | Compounds detected | |---|---| | A | 1, 2, 3, 4, 5, 6 | | B | 1, 2, 3, 4, 5, 7 | | C | 1, 2, 8, 9, 10 |</p>
+<p>One way to compare two species is the <strong>Jaccard similarity</strong>, the number of shared compounds divided by the total number of different compounds in the pair:</p>
+$$J = \frac{\text{shared}}{\text{total distinct}}$$
+<p>For A and B, $J = 5/7 \approx 0.71$. For A and C, $J = 2/9 \approx 0.22$, and B and C give the same value.</p>
+<p>Screening A and B tests only 7 distinct compounds, while A and C tests 9. <strong>Choose C plus either A or B.</strong> Species C has the fewest compounds but contributes the most new chemistry to the pair.</p>
+<h3 id="apply-it">Apply It</h3>
+<p><strong>Problem:</strong> A student detects 40 compounds in leaves from species X and 25 in leaves from species Y, and concludes that X has greater genetic diversity. X was sampled during a caterpillar outbreak, while Y was sampled from healthy greenhouse plants. Is the conclusion justified?</p>
+<p><strong>Solution:</strong> No. Many defensive compounds are <em>induced</em>: the genes for them are switched on only under stress. The difference could therefore reflect gene expression rather than gene content. A fairer test would grow both species under the same conditions, sample the same tissues at the same life stage, and use the same detection method. Genome sequencing could then check for genes that make compounds but were inactive during sampling.</p>
+<p>Even a controlled comparison measures differences <em>between</em> two species. To estimate genetic diversity <em>within</em> either one, you would need to sample many individuals. When using any proxy, ask what else could change the measurement.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

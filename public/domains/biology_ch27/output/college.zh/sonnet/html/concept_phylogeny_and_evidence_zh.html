@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phylogeny And Evidence | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phylogeny-and-evidence">Phylogeny And Evidence</h2>
+<p><strong>定义</strong></p>
+<p>系统发育（phylogeny）是指生物类群在演化中的分支关系，通常用系统发育树表示。树的末端是现存或已灭绝的类群，节点代表最近共同祖先，共享同一节点的两支互为<strong>姐妹群</strong>。一个祖先及其全部后代构成<strong>单系群</strong>（演化支）。</p>
+<p>推断亲缘关系主要依靠三类证据：</p>
+<li><strong>形态学</strong>：比较同源结构。只有<strong>共有衍征</strong>（新出现并由后代共享的性状）能支持分组；趋同演化造成的相似（如鸟翼与昆虫翅）会误导判断。</li>
+<li><strong>化石</strong>：提供灭绝类群的性状组合，以及某一支系出现时间的下限。</li>
+<li><strong>分子</strong>：比较 DNA 或蛋白质序列。数据量大，但快速演化的位点可能发生多次替换，掩盖历史信号。</li>
+<p>读树时要看分支顺序，而不是末端的左右排列：绕任一节点旋转两支，关系并不改变。</p>
+<p><strong>例题</strong></p>
+<p>根据下表推断四个类群的关系（1 表示衍生状态，0 表示祖先状态），以七鳃鳗为外群。</p>
+<p>| 类群 | 颌 | 四肢 | 羊膜卵 | |---|---|---|---| | 七鳃鳗 | 0 | 0 | 0 | | 鲈鱼 | 1 | 0 | 0 | | 蛙 | 1 | 1 | 0 | | 蜥蜴 | 1 | 1 | 1 |</p>
+<p><strong>解</strong>：颌为鲈鱼、蛙、蜥蜴共有，三者构成一支；四肢进一步把蛙与蜥蜴归为一支；羊膜卵只见于蜥蜴，属于独有衍征，不能用来分组。</p>
+<pre class="mermaid">flowchart LR
+    R["共同祖先"] --> L["七鳃鳗（外群）"]
+    R --> J["出现颌"]
+    J --> P["鲈鱼"]
+    J --> T["出现四肢"]
+    T --> F["蛙"]
+    T --> Z["蜥蜴（羊膜卵）"]</pre>
+<p><em>图：依据共有衍征建立的系统发育树，分支长度不代表时间。</em></p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：鲸的亲缘关系应如何判断？它体形似鱼，却用肺呼吸并哺乳；DNA 分析显示它与河马最近；早期鲸类化石具有偶蹄类特有的“双滑车”距骨。</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>排除趋同</strong>：流线型身体和鳍状肢是适应水生生活的结果，不足以说明鲸与鱼近缘。</li>
+<li><strong>寻找共有衍征</strong>：乳腺和毛发表明鲸属于哺乳动物。</li>
+<li><strong>交叉验证</strong>：分子证据与距骨化石相互独立，却都把鲸置于偶蹄类之内。</li>
+<li><strong>得出结论</strong>：鲸与河马互为现存姐妹群。因此，不包含鲸的传统“偶蹄目”不是单系群，应合并为鲸偶蹄目。</li>
+<p>注意，这并不表示鲸由河马演化而来，而是二者拥有一个较近的共同祖先。遇到证据冲突时，应检查趋同、性状丢失和取样不足，并增加独立数据，而不是简单地按相似性状的数量下结论。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

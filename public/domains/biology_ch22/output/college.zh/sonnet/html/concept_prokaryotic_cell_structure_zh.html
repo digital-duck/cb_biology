@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryotic Cell Structure | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="原核细胞结构">原核细胞结构</h2>
+<p><strong>原核细胞</strong>（细菌和古菌）是没有细胞核、也没有膜包被细胞器的细胞，直径通常为 0.1–5 μm。分析它的结构时，可以分成“基本配置”和“可选装备”两类。</p>
+<p><strong>基本配置</strong></p>
+<li><strong>质膜</strong>：磷脂为主的选择透过性屏障。细菌的呼吸电子传递链也位于质膜上。</li>
+<li><strong>细胞质</strong>：水、酶和代谢物组成的胶状环境，是多数代谢反应的场所。</li>
+<li><strong>拟核</strong>：DNA 集中的区域，<strong>没有核膜</strong>。染色体通常是一个环状 DNA 分子。</li>
+<li><strong>核糖体</strong>：合成蛋白质，类型为 70S（由 50S 和 30S 亚基组成）。S 是沉降系数，不能直接相加。</li>
+<p><strong>可选装备</strong></p>
+<p>| 结构 | 主要功能 | |---|---| | 细胞壁 | 维持形状，防止吸水胀破；细菌细胞壁通常含肽聚糖 | | 荚膜 | 帮助黏附、抗干燥、抵御吞噬 | | 鞭毛 | 运动 | | 菌毛 | 黏附；性菌毛参与接合，传递 DNA | | 质粒 | 独立复制的小型 DNA，常携带抗药基因等 |</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某细菌新菌株能在低渗液体中存活，会朝营养物质游动，不易被白细胞吞噬，并能把氨苄青霉素抗性传给其他细菌。它可能具有哪些结构？</p>
+<p><strong>分析：</strong> 从每项功能反推结构。</p>
+<li>在低渗环境中不胀破：很可能有<strong>细胞壁</strong>。</li>
+<li>定向游动：最可能依靠<strong>鞭毛</strong>，还需要感应化学信号的系统。</li>
+<li>抵御吞噬：很可能有<strong>荚膜</strong>。</li>
+<li>传递抗性：抗性基因可能位于<strong>质粒</strong>上，通过<strong>性菌毛</strong>接合转移。</li>
+<p>注意，第 4 项只是最可能的解释。抗性基因也可能通过转化或转导传播，需要实验加以区分。</p>
+<h3 id="解题应用-抗生素为何能-选择性打击">解题应用：抗生素为何能“选择性打击”？</h3>
+<p>解题思路是比较病原体与人体细胞的结构差异。</p>
+<li><strong>青霉素</strong>阻碍肽聚糖交联。人体细胞没有肽聚糖；正在生长的细菌则会因细胞壁变弱而裂解。</li>
+<li><strong>链霉素</strong>结合细菌核糖体的 30S 亚基，干扰翻译。人体细胞质核糖体为 80S，因此受影响小得多。但线粒体核糖体与细菌的相似，这有助于理解某些药物的副作用。</li>
+<p><strong>练习：</strong> 支原体是一类没有细胞壁的细菌。青霉素对它有效吗？链霉素所针对的靶点是否存在？</p>
+<p><strong>答案：</strong> 青霉素无效，因为缺少它作用的肽聚糖合成过程。支原体仍有 70S 核糖体，所以链霉素的靶点存在；实际疗效还取决于药物摄取和耐药性，临床用药需依据具体证据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

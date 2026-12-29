@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="peptide-hormone">Peptide Hormone</h2>
-<p>A peptide hormone is a signaling molecule built from a chain of amino acids linked by peptide bonds, synthesized on ribosomes and secreted by endocrine cells into the bloodstream. Because peptide chains carry many polar and charged side groups, these hormones are water-soluble. This solubility dictates their entire mechanism of action: they cannot cross the lipid bilayer of a target cell's plasma membrane, so they must bind receptors on the cell surface, triggering an intracellular signaling cascade (a "second messenger" system) rather than entering the cell directly. This contrasts with steroid hormones, which are lipid-derived, cross membranes freely, and bind receptors inside the cell.</p>
-<p><strong>Worked example.</strong> Insulin, secreted by pancreatic beta cells, is a peptide hormone composed of two chains (51 amino acids total) joined by disulfide bonds. When blood glucose rises after a meal, insulin is released and binds to insulin receptors embedded in the membranes of liver, muscle, and fat cells. Binding activates a tyrosine kinase cascade inside the cell, ultimately causing glucose transporter proteins (GLUT4) to move to the cell surface and pull glucose out of the blood. Note the logic: insulin itself never enters the cell — the message is relayed by a chain of intracellular proteins, and the whole process can happen within seconds to minutes because no gene transcription is required for the immediate effect.</p>
-<p><strong>Problem-solving application.</strong> Suppose a patient has normal insulin levels but persistently high blood glucose. Two hypotheses could explain this: (1) the pancreas is producing insulin, but insulin receptors on target cells are unresponsive (as in Type 2 diabetes), or (2) something is degrading insulin before it reaches its receptor. To distinguish these experimentally, you could measure insulin receptor binding directly using labeled insulin on isolated cells: if labeled insulin binds normally but glucose uptake still fails, the defect lies downstream in the signaling cascade, not at the receptor itself. This kind of reasoning — tracing a signal from secretion, to receptor binding, to intracellular response — is the general strategy for diagnosing any peptide hormone disorder, since the water-soluble, receptor-mediated mechanism means the fault must lie in one of exactly three stages: production, receptor binding, or downstream signal transduction.</p>
+<p>A <strong>peptide hormone</strong> is a chemical messenger made of a chain of amino acids joined by peptide bonds, released by one set of cells to regulate target cells, usually by way of the bloodstream. They range from three amino acids (thyrotropin-releasing hormone) to roughly 200 (growth hormone); longer ones are often called protein hormones. Examples include insulin, glucagon and oxytocin.</p>
+<p>Because most of their surfaces are polar or charged, peptide hormones are <strong>water-soluble</strong>. This property predicts much of their behavior:</p>
+<li><strong>Synthesis and storage:</strong> They are translated on the rough endoplasmic reticulum, typically as larger inactive precursors, then trimmed and packaged into vesicles.</li>
+<li><strong>Release:</strong> A signal triggers exocytosis of the stored hormone.</li>
+<li><strong>Transport:</strong> Most dissolve directly in blood plasma.</li>
+<li><strong>Reception:</strong> They cannot readily cross the lipid bilayer, so they bind receptors on the target cell's surface.</li>
+<h3 id="worked-example-glucagon-raises-blood-glucose">Worked Example: Glucagon Raises Blood Glucose</h3>
+<p>Between meals, falling blood glucose causes pancreatic alpha cells to secrete glucagon, a 29-amino-acid peptide.</p>
+<li>Glucagon binds a G protein-coupled receptor on a liver cell.</li>
+<li>The activated G protein stimulates adenylyl cyclase.</li>
+<li>Adenylyl cyclase converts ATP to cyclic AMP (cAMP), a <em>second messenger</em>.</li>
+<li>cAMP activates protein kinase A.</li>
+<li>A phosphorylation cascade activates glycogen phosphorylase, which breaks down glycogen, and the liver releases glucose.</li>
+<p>The hormone never enters the cytoplasm to do its signaling. Its message is relayed and <strong>amplified</strong>: one occupied receptor can activate many G proteins, and each activated enzyme can process many substrate molecules.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem 1.</strong> Insulin has a plasma half-life of about 5 minutes. If secretion stopped, what fraction of circulating insulin would remain after 20 minutes?</p>
+<p><strong>Solution.</strong> Assuming first-order clearance, 20 minutes is $20/5 = 4$ half-lives:</p>
+$$\left(\tfrac{1}{2}\right)^{4} = \tfrac{1}{16} \approx 6\%$$
+<p>Rapid clearance lets the body adjust the signal quickly as blood glucose changes.</p>
+<p><strong>Problem 2.</strong> Why is insulin usually injected rather than swallowed?</p>
+<p><strong>Solution.</strong> Start with its chemical class. Insulin is a protein, so digestive proteases would break its peptide bonds. Its size and water solubility also hinder absorption across the intestinal lining. Injection bypasses both barriers.</p>
+<p><strong>Try it:</strong> A drug blocks adenylyl cyclase in liver cells. Predict its effect on glucagon action. Trace the pathway: glucagon still binds its receptor, but less cAMP forms, so protein kinase A activation and glucose release decline. Normal hormone levels therefore do not guarantee a normal response.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

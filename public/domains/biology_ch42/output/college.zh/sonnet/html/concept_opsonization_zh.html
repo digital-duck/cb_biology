@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opsonization | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="opsonization">Opsonization</h2>
+<p><strong>调理作用</strong>（opsonization）是指宿主蛋白包被在病原体表面，使吞噬细胞更容易识别并吞噬它的过程。这类蛋白称为<strong>调理素</strong>（opsonin），作用像“把手”：一端结合病原体，另一端结合吞噬细胞上的受体。最重要的两类是：</p>
+<li><strong>IgG抗体</strong>：Fab段结合抗原，Fc段结合吞噬细胞的Fcγ受体。</li>
+<li><strong>补体片段C3b及iC3b</strong>：共价连接在病原体表面，分别主要由补体受体CR1和CR3识别。</li>
+<p>调理作用对有荚膜的细菌（如肺炎链球菌）尤其关键，因为荚膜会阻碍吞噬细胞直接识别和附着。</p>
+<h3 id="例题">例题</h3>
+<p>将肺炎链球菌与正常中性粒细胞混合，分别加入不同液体，测定平均每个细胞吞入的细菌数。“免疫血清”取自已对该菌产生抗体的个体；56°C加热30分钟可灭活补体，但基本保留IgG。</p>
+<p>| 组别 | 条件 | 吞菌数 | |---|---|---| | A | 缓冲液 | 0.2 | | B | 新鲜非免疫血清 | 1.0 | | C | 加热后的免疫血清 | 2.5 | | D | 新鲜免疫血清 | 6.0 |</p>
+<p><strong>问：抗体与补体是否有协同作用？</strong></p>
+<p><strong>解：</strong>以A组为基线。B组主要反映补体的作用，增量为 $1.0-0.2=0.8$；C组主要反映抗体的作用，增量为 $2.5-0.2=2.3$。若两者只是简单相加，D组应约为 $0.2+0.8+2.3=3.3$。实测值6.0明显更高，说明两者有<strong>协同作用</strong>。原因之一是结合在菌体上的IgG能激活补体经典途径，沉积更多C3b；同时Fc受体与补体受体共同参与，增强吞噬。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>某患儿反复发生荚膜细菌感染。如何判断问题出在血清还是吞噬细胞？</p>
+<p><strong>思路：</strong>做交叉实验，每次只更换一个因素。</p>
+<li><strong>患儿细胞＋正常免疫血清</strong>：若吞噬仍低，提示细胞有缺陷。</li>
+<li><strong>正常细胞＋患儿血清</strong>：若吞噬低，提示血清中调理素不足。</li>
+<li>若为血清问题，再向患儿血清中分别补充<strong>纯化IgG</strong>（针对该菌）或<strong>纯化C3</strong>：哪一种能恢复吞噬，就提示缺少哪一种。</li>
+<p>例如，第1组正常、第2组偏低，且只有补充C3后恢复，则最可能是<strong>C3缺陷</strong>。</p>
+<p><strong>易错提醒：</strong>调理作用本身并不杀死病原体，它只是提高吞噬效率；杀灭主要发生在吞噬之后的吞噬溶酶体内。因此，吞入细菌数正常，并不代表杀菌功能一定正常。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

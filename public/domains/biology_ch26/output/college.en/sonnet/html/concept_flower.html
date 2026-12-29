@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="flower">Flower</h2>
-<p>A flower is a specialized reproductive shoot found in angiosperms (flowering plants), composed of four whorls of modified leaves arranged around a shortened stem tip called the receptacle. From outside in, these whorls are the sepals (collectively the calyx, which protect the developing bud), the petals (collectively the corolla, often colorful to attract pollinators), the stamens (the male reproductive structures, each consisting of a filament and a pollen-producing anther), and the carpels (the female reproductive structures, together forming the pistil, which includes the stigma, style, and ovary). The ovary encloses one or more ovules, each containing an egg cell; after fertilization, the ovule becomes a seed and the ovary matures into a fruit. This arrangement — gametes protected inside tissue rather than exposed, as in the cones of gymnosperms — is a defining innovation of flowering plants and a major reason they dominate most terrestrial ecosystems today.</p>
-<p><strong>Worked example.</strong> Consider a lily flower, which has 3 sepals, 3 petals, 6 stamens, and a pistil made of 3 fused carpels. If you dissect the flower and count 6 anthers, you know pollen is being produced at 6 separate sites. If you then slice the ovary crosswise and count 3 internal chambers (locules), this confirms the pistil is compound, formed from 3 carpels fused together rather than 3 separate pistils. This kind of structural count — sepals, petals, stamens, carpels — is exactly how botanists classify plant families; the "floral formula" for a lily is written as 3 sepals + 3 petals + 6 stamens + 3 fused carpels, and comparing this formula across species reveals evolutionary relationships.</p>
-<p><strong>Problem-solving application.</strong> Suppose you're given an unlabeled flower and asked to determine whether it can self-pollinate. You would examine whether stamens and carpels are both present (a "perfect" flower) and whether the anthers release pollen before, during, or after the stigma of the same flower becomes receptive. If stamens mature and shed pollen while the stigma is still immature (a timing mismatch called protandry), self-pollination within that flower is prevented even though both organs are present — forcing you to look for cross-pollination instead. This kind of reasoning — mapping structure to function and function to reproductive outcome — is the core skill flowers are used to teach: predicting a plant's breeding strategy directly from its floral anatomy.</p>
+<p>A <strong>flower</strong> is a specialized reproductive shoot of angiosperms whose modified leaves are arranged in four concentric rings, or <strong>whorls</strong>. From outside to inside they are:</p>
+<li><strong>Sepals</strong>, which protect the bud.</li>
+<li><strong>Petals</strong>, which often attract pollinators.</li>
+<li><strong>Stamens</strong>, each an anther on a filament. Anthers produce pollen, which carries sperm.</li>
+<li><strong>Carpels</strong>, each typically with a stigma, style, and ovary. The ovary encloses ovules, and each ovule houses an egg.</li>
+<p>A <strong>complete</strong> flower has all four whorls. A <strong>perfect</strong> flower has both stamens and carpels, whether or not it has sepals and petals.</p>
+<p>The <strong>ABC model</strong> explains how each whorl gets its identity. Three classes of genes act in overlapping regions: A alone specifies sepals, A + B petals, B + C stamens, and C alone carpels. A and C also repress each other, so if one is lost, the other expands into its territory.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> Predict the flower of a mutant that lacks B function.</p>
+<p><strong>Solution:</strong> Work whorl by whorl, removing B from the normal pattern.</p>
+<p>| Whorl | Normal genes | Mutant genes | Mutant organ | |---|---|---|---| | 1 | A | A | Sepal | | 2 | A + B | A | Sepal | | 3 | B + C | C | Carpel | | 4 | C | C | Carpel |</p>
+<p>The result is sepal, sepal, carpel, carpel. With no stamens, the plant cannot make pollen, but it may still set seed if pollen arrives from another plant.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A pea pod contains 7 seeds. What is the minimum number of pollen grains and sperm cells needed to produce them?</p>
+<p><strong>Strategy:</strong> Trace each seed back to the events that formed it. Each seed develops from one fertilized ovule. Angiosperms undergo <strong>double fertilization</strong>: one pollen tube delivers two sperm to an ovule. One sperm fertilizes the egg, forming the diploid ($2n$) zygote. The other fuses with the central cell, which has two nuclei, forming triploid ($3n$) endosperm, a nutritive tissue.</p>
+<p><strong>Solution:</strong> Seven seeds require at least 7 ovules, 7 pollen grains, and $7 \times 2 = 14$ sperm cells. The pod itself is the mature ovary, or <strong>fruit</strong>.</p>
+<p><strong>Try it:</strong> A mutant lacks C function. Predict its first three whorls, and decide whether it can reproduce sexually.</p>
+<p><strong>Check:</strong> The whorls are sepal, petal, petal, because A expands inward. The fourth position becomes sepals, often followed by repeating sets of organs. With neither stamens nor carpels, the plant is sexually sterile.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

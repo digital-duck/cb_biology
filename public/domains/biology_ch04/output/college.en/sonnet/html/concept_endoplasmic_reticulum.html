@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="endoplasmic-reticulum">Endoplasmic Reticulum</h2>
-<p>The endoplasmic reticulum (ER) is a continuous network of membrane-bound sacs and tubules extending from the nuclear envelope throughout the cytoplasm. It exists in two functionally distinct regions. Rough ER, studded with ribosomes on its cytoplasmic face, folds and chemically modifies proteins destined for secretion, the plasma membrane, or other organelles. Smooth ER, lacking ribosomes, synthesizes lipids and steroid hormones and detoxifies drugs and metabolic byproducts. Because the two regions share one continuous membrane, molecules can move between them without crossing a membrane barrier — a key efficiency in the cell's production line.</p>
-<p>The one concept worth naming explicitly here is the <strong>quality-control checkpoint</strong>: a stage at which the ER inspects newly made proteins and only releases the ones that are folded correctly, holding back and eventually destroying the rest.</p>
-<p><strong>Worked example.</strong> Consider a pancreatic cell producing insulin for export. A ribosome on the rough ER feeds the growing insulin protein directly into the ER's interior, where it folds into its working three-dimensional shape and picks up small chemical modifications that stabilize that shape. This is where the quality-control checkpoint acts: correctly folded insulin is packaged into a transport vesicle that buds off the ER and travels to the Golgi apparatus for further processing before secretion, while misfolded copies are set aside and broken down rather than shipped onward. Meanwhile, in a liver cell, smooth ER enzymes modify a lipid-soluble drug molecule so that it becomes water-soluble enough to be excreted — the basis of hepatic drug detoxification, and a separate job from the checkpoint described above.</p>
-<p><strong>Problem-solving application.</strong> Suppose a mutation disables the ER's quality-control checkpoint. Predict the consequence: proteins that would normally be caught and corrected instead pile up inside the ER, and severely misfolded ones that should be exported get stuck and degraded even if their basic function would otherwise be fine. This is the mechanism underlying diseases like cystic fibrosis, where a misfolded chloride channel protein (CFTR) is held back and destroyed by the checkpoint instead of reaching the plasma membrane. Recognizing that the problem is the protein's <em>location</em> — never leaving the ER — rather than its <em>function</em> is essential when evaluating potential therapies: some experimental cystic fibrosis drugs work by helping the mutant protein pass the checkpoint and reach the cell surface, rather than by changing the protein's sequence at all.</p>
+<p><strong>Definition.</strong> The endoplasmic reticulum (ER) is a network of connected membrane sacs and tubes in eukaryotic cells. Its membrane is continuous with the outer membrane of the nucleus and encloses its own internal space. The ER has two regions:</p>
+<li><strong>Rough ER</strong> is studded with ribosomes. Proteins bound for secretion, membranes, or certain organelles are folded here, stabilized by links between sulfur atoms (disulfide bonds), and often tagged with sugar chains.</li>
+<li><strong>Smooth ER</strong> lacks ribosomes. It makes lipids, including membrane lipids and steroids, breaks down drugs (notably in liver cells), and stores calcium ions.</li>
+<pre class="mermaid">flowchart LR
+    N[Nuclear envelope] --- R[Rough ER]
+    R --- S[Smooth ER]
+    R -->|folded proteins in vesicles| G[Golgi apparatus]
+    S -->|lipids| G
+    G --> M[Plasma membrane or secretion]
+    G --> L[Lysosomes]</pre>
+<p><em>The ER is continuous with the nuclear envelope and supplies proteins and lipids to the Golgi apparatus (the cell's sorting center) and beyond.</em></p>
+<p><strong>Worked example.</strong> A cell in the pancreas secretes the protein hormone insulin. Trace its path.</p>
+<li>A ribosome floating free in the cytosol starts building the protein.</li>
+<li>The first part of the chain acts as an "address label" that directs the ribosome to the rough ER.</li>
+<li>The growing chain enters the ER's internal space, where the label is cut off.</li>
+<li>The protein folds and forms three disulfide bonds.</li>
+<li>Small membrane sacs (vesicles) carry it to the Golgi and then into storage vesicles, where an internal segment is removed to produce mature insulin.</li>
+<p>A ribosome is not permanently attached to the ER: the protein being made determines where the ribosome goes.</p>
+<p><strong>Problem-solving application.</strong> To predict which ER type is abundant in a cell, ask what the cell mainly makes or processes.</p>
+<p><em>Problem:</em> Which ER type should be especially abundant in an antibody-secreting immune cell, a testosterone-producing cell in the testis, and a liver cell from an animal given repeated doses of a sedative?</p>
+<p><em>Solution:</em> Antibodies are secreted proteins, so the immune cell has extensive rough ER. Testosterone is a steroid, so the testis cell has abundant smooth ER. Repeated sedative doses can cause the liver cell's smooth ER and its drug-processing enzymes to increase. The drug is then broken down faster, so the same dose has a weaker effect. Other drugs handled by those enzymes may also be cleared faster.</p>
+<p><em>Try it:</em> A mutation deletes the "address label" of a normally secreted enzyme. Where will the enzyme end up? (Answer: it is built entirely on a free ribosome and remains in the cytosol, so it is not secreted.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

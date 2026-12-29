@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Clotting Cascade | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blood-clotting-cascade">Blood Clotting Cascade</h2>
+<p><strong>凝血级联反应</strong>是血管受损后，多种凝血因子依次激活的过程：前一步生成的活化因子（多为蛋白酶，用下标 a 表示）催化下一步反应，最终生成<strong>凝血酶</strong>。凝血酶把可溶的纤维蛋白原切割成纤维蛋白，XIIIa 再将纤维蛋白交联成稳固的网。</p>
+<p>主要步骤如下：</p>
+<li><strong>启动</strong>：受损组织暴露出组织因子（TF），它与 VIIa 结合，激活 X 和 IX，产生少量凝血酶。</li>
+<li><strong>放大</strong>：这些凝血酶激活血小板以及因子 V、VIII、XI。</li>
+<li><strong>爆发</strong>：在活化血小板表面，IXa–VIIIa 复合物大量生成 Xa，Xa–Va 复合物再大量生成凝血酶。这些步骤需要 $\text{Ca}^{2+}$ 参与。</li>
+<p>凝血酶反过来促进自身的生成，这是典型的<strong>正反馈</strong>。抗凝血酶和蛋白 C 系统则限制反应范围，防止血栓扩散到完好的血管。</p>
+<h3 id="例题-级联为何能放大信号">例题：级联为何能放大信号？</h3>
+<p><strong>问题</strong>：假设一个简化的三级级联中，每个活化酶分子在下一级激活 100 个分子。1 个起始酶分子最终能产生多少个第三级活化分子？</p>
+<p><strong>解</strong>：逐级相乘：</p>
+$$1 \times 100 \times 100 \times 100 = 10^{6}$$
+<p>微弱的损伤信号因此能迅速转化为大量产物。注意，级联本身只提供逐级放大；凝血酶回头激活上游因子，才构成正反馈。数值 100 仅为示意。</p>
+<h3 id="解题应用-定位缺陷环节">解题应用：定位缺陷环节</h3>
+<p>两项常用化验可以帮助推理：<strong>PT</strong>（凝血酶原时间）主要检测外源途径与共同途径，<strong>APTT</strong>（活化部分凝血活酶时间）主要检测内源途径与共同途径。</p>
+<p><strong>情境</strong>：一名男童反复关节出血，PT 正常，APTT 延长。将其血浆与正常血浆等量混合后，APTT 恢复正常。最可能的问题是什么？</p>
+<p><strong>分析</strong>：</p>
+<li>PT 正常，说明 VII 和共同途径（X、V、II、纤维蛋白原）大致正常。</li>
+<li>APTT 延长，提示 VIII、IX、XI 或 XII 异常。</li>
+<li>混合后得到纠正，说明是<strong>缺乏某种因子</strong>，而不是存在抑制物。</li>
+<li>男性且关节出血，最符合<strong>血友病 A</strong>（缺 VIII）或<strong>血友病 B</strong>（缺 IX）。XII 缺乏通常不引起出血。</li>
+<p><strong>结论</strong>：应进一步测定 VIII 和 IX 的活性加以区分。</p>
+<p><strong>自测</strong>：华法林抑制维生素 K 依赖因子（II、VII、IX、X）的合成。为什么服药后不会立即产生完全的抗凝效果？（提示：血液中已合成的因子需要时间才能被清除。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

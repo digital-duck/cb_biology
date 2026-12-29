@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selective Permeability | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="selective-permeability">Selective Permeability</h2>
+<p><strong>选择透过性</strong>（selective permeability）是指细胞膜让某些物质容易通过、同时限制另一些物质通过的特性。它主要由两部分决定：<strong>磷脂双分子层</strong>的疏水核心，以及膜上的<strong>转运蛋白</strong>。判断一种物质能否直接穿过磷脂双层，可依次看三点：</p>
+<p>| 物质类型 | 例子 | 直接穿过磷脂双层 | |---|---|---| | 小的非极性分子 | $O_2$、$CO_2$ | 很容易 | | 小的不带电极性分子 | $H_2O$、尿素 | 可以，但较慢 | | 大的极性分子 | 葡萄糖 | 极难 | | 离子 | $Na^+$、$Cl^-$ | 几乎不能 |</p>
+<p>不易穿过双层的物质，可借助通道蛋白或载体蛋白过膜，例如水通过水通道蛋白。因此，膜的通透性会随细胞所含蛋白质的种类和数量而改变。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 将 $O_2$、葡萄糖和 $Na^+$ 按穿过纯磷脂双层的速率从快到慢排序。</p>
+<p><strong>分析：</strong> $O_2$ 小且非极性，能溶入疏水核心；葡萄糖较大，且带有多个亲水的羟基；$Na^+$ 虽然很小，但带电荷，并被水分子紧密包围，进入疏水区需要很高的能量。</p>
+<p><strong>答案：</strong> $O_2 >$ 葡萄糖 $> Na^+$。可见，判断时不能只看大小，电荷的影响往往更大。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 把红细胞分别放入 $300\ \text{mmol/L}$ 的尿素溶液和 $150\ \text{mmol/L}$ 的 NaCl 溶液中。两者的渗透浓度都约为 $300\ \text{mOsm/L}$，与细胞内液相近。细胞会发生什么变化？</p>
+<p><strong>第一步：比较渗透浓度。</strong> NaCl 解离成 $Na^+$ 和 $Cl^-$，因此 $150 \times 2 = 300\ \text{mOsm/L}$；尿素不解离，仍为 $300\ \text{mOsm/L}$。</p>
+<p><strong>第二步：判断溶质能否进入细胞。</strong> 红细胞膜上有尿素转运蛋白，尿素会顺浓度梯度迅速进入细胞。$Na^+$ 进入很慢，少量进入的 $Na^+$ 又会被钠钾泵排出。</p>
+<p><strong>第三步：推断水的流向。</strong> 尿素进入后，细胞内溶质总浓度升高，水随之流入，细胞膨胀并破裂（溶血）。在 NaCl 溶液中，水没有净流动，细胞体积基本不变。</p>
+<p><strong>结论：</strong> “等渗”不一定“等张”。预测细胞体积变化时，除了比较浓度，还必须考虑<strong>溶质能否透过膜</strong>。</p>
+<p><strong>自测：</strong> 若换成 $300\ \text{mmol/L}$ 蔗糖溶液呢？（提示：蔗糖不能透过红细胞膜，所以细胞体积基本不变。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

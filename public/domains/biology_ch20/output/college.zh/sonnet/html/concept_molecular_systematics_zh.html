@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molecular Systematics | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="分子系统学">分子系统学</h2>
+<h3 id="定义">定义</h3>
+<p><strong>分子系统学</strong>（molecular systematics）利用 DNA、RNA 或蛋白质序列推断生物之间的<strong>系统发育关系</strong>，并以此指导分类学和生物地理学研究。它的基本逻辑是：源自共同祖先的同源序列在分开后各自积累突变，因此在其他条件相近时，两条序列差异越小，分化往往越晚。</p>
+<p>研究流程通常是：选择同源基因 → 测序 → 序列比对 → 建树 → 评估可靠性（如自展法）。基因要与问题相匹配：线粒体基因（如 <em>COI</em>）进化较快，适合区分近缘种；核糖体 RNA 基因（如 16S、18S rRNA）高度保守，适合比较远缘类群。</p>
+<h3 id="例题">例题</h3>
+<p>四个物种的一段同源 DNA 长 100 bp，两两差异位点数如下：</p>
+<p>| | B | C | D | |---|---|---|---| | A | 4 | 12 | 20 | | B | | 12 | 20 | | C | | | 20 |</p>
+<p><strong>第一步：</strong> 计算差异比例 $p=\dfrac{\text{差异位点数}}{\text{比对位点总数}}$。例如 $p_{AB}=4/100=0.04$。</p>
+<p><strong>第二步：</strong> 从差异最小的一对开始聚类。A 与 B 最接近，互为姐妹群。</p>
+<p><strong>第三步：</strong> C 与 (A,B) 的差异为 0.12，小于 D 的 0.20，因此 C 是下一个分支，D 位于最外侧。树可写作 $(((A,B),C),D)$。</p>
+<p>这种按距离聚类的方法假设各支系进化速率大致相同。若某一支系进化特别快，结果可能出错，此时应改用邻接法、最大似然法等方法。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某大陆上的蜥蜴 X 与海岛上的蜥蜴 Y、Z 外形分类如下：X 与 Y 相似，被归为一属；Z 体型特殊，单列一属。DNA 分析却显示 Y 与 Z 的差异为 2%，二者与 X 的差异均为 9%。已知该类群序列差异每百万年约增加 2%，海岛形成于 500 万年前。应得出什么结论？</p>
+<p><strong>分析：</strong></p>
+<li><strong>关系：</strong> Y 与 Z 互为姐妹群。X 与 Y 的相似可能是保留的祖先特征或趋同进化所致；Z 的特殊体型是近期演化出来的。</li>
+<li><strong>分类：</strong> 原来包含 X 和 Y、却排除 Z 的属不是单系群，应当修订。</li>
+<li><strong>时间：</strong> Y 与 Z 约在 $2/2=1$ 百万年前分化；岛屿支系与 X 约在 $9/2=4.5$ 百万年前分化。</li>
+<li><strong>生物地理：</strong> 分化时间晚于海岛形成。最简约的解释是：祖先从大陆扩散到岛上一次，之后在岛上分化为 Y 和 Z。</li>
+<p><strong>注意：</strong> 一个基因的树未必等于物种树（不完全谱系分选、杂交或基因水平转移都可能造成冲突）。可靠的结论应结合多个基因、形态和化石证据；分子钟也需要校准，不能假定所有类群速率相同。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

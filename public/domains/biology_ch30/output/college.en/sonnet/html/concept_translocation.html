@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translocation | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="translocation">Translocation</h2>
+<p>A <strong>translocation</strong> is a chromosome rearrangement in which a segment breaks off one chromosome and attaches to a different, nonmatching chromosome. Here we focus on the case where two such chromosomes swap segments.</p>
+<p>If no significant genetic material is gained or lost, the carrier is often healthy. Problems can arise, however, if a break disrupts a gene or joins two genes. In chronic myeloid leukemia, a swap between chromosomes 9 and 22 joins parts of two genes, <em>BCR</em> and <em>ABL1</em>. The combined gene makes an overactive enzyme that drives cell division.</p>
+<pre class="mermaid">flowchart LR
+    A["Normal chromosome A: 1-2-3-4"] --> C["Breaks and exchange"]
+    B["Normal chromosome B: 5-6-7-8"] --> C
+    C --> D["Rearranged A': 1-2-7-8"]
+    C --> E["Rearranged B': 5-6-3-4"]</pre>
+<p><em>A translocation swaps end segments between chromosomes A and B.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A healthy person carries this translocation and has four relevant chromosomes: A, B, A′, and B′. Which gametes get exactly one copy of every segment?</p>
+<p>During meiosis I, all four chromosomes pair as one group and usually separate two and two.</p>
+<li><strong>Pattern 1:</strong> {A, B} and {A′, B′}. Both gametes have every segment exactly once, so both are complete.</li>
+<li><strong>Pattern 2:</strong> {A, B′} and {A′, B}. The first has segments 3–4 twice and lacks 7–8; the second has the reverse. Both are incomplete.</li>
+<p>A rarer pattern, {A, A′} and {B, B′}, also gives incomplete gametes. These outcomes explain why healthy carriers may experience reduced fertility or recurrent miscarriage.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> The carrier has a child with a partner who has normal chromosomes. Consider only Patterns 1 and 2, and assume all four gamete types are equally likely. What fraction of zygotes will have a complete chromosome set (apart from the usual two copies)? What fraction of those will be carriers?</p>
+<p><strong>Solution:</strong></p>
+<li>List the gamete types: (A, B), (A′, B′), (A, B′), and (A′, B).</li>
+<li>Add the partner's normal A and B to each.</li>
+<li>Only the first two produce zygotes with exactly two copies of every segment: $\frac{2}{4} = \frac{1}{2}$.</li>
+<li>Of these two, (A, B) gives a child with normal chromosomes and (A′, B′) gives a carrier. Therefore, $\frac{1}{2}$ of the complete zygotes are carriers.</li>
+<p>Real risks differ from this model because the separation patterns are not equally frequent and many embryos with missing or extra segments do not survive. Genetic counselors therefore consider the specific chromosomes, break locations, and family history.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

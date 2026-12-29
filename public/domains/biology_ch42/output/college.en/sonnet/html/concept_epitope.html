@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="epitope">Epitope</h2>
-<p>An epitope is the specific molecular region of an antigen that an antibody, B cell receptor, or T cell receptor actually binds. Antigens — whether a viral protein, a pollen grain protein, or a bacterial toxin — are typically far too large for any single immune receptor to grip in their entirety. Instead, the immune system recognizes small, distinct patches on the antigen's surface, usually five to fifteen amino acids for a protein antigen. Each such patch is an epitope, and a single antigen commonly displays several different epitopes, each capable of being recognized by a different antibody or receptor.</p>
-<p>Epitopes come in two structural types. A linear (sequential) epitope is a continuous stretch of amino acids along the protein chain; it can often be recognized even if the protein is denatured, because the sequence itself is the signature. A conformational epitope, by contrast, is built from amino acids that are far apart in the linear sequence but are brought into proximity by the way the protein folds in three dimensions; if the protein unfolds, this epitope is destroyed even though every amino acid is still present. This distinction matters practically: a diagnostic test using a short synthetic peptide will only detect antibodies against linear epitopes, missing any response directed at conformational ones.</p>
-<p>Consider a worked example from vaccine design. The spike protein of a virus is the antigen. Researchers scanning it for good vaccine targets look for epitopes that are (a) accessible on the exposed surface of the folded protein, (b) conserved across viral strains, and (c) capable of provoking a strong antibody or T cell response. A region buried inside the protein's core, even if unique to that virus, is a poor epitope target because antibodies cannot reach it in the intact virus.</p>
-<p>This generates a real design problem: given a candidate protein sequence and known 3D structure data, how would you predict which stretches are likely epitopes? The applied strategy is to combine three data types — surface accessibility scores (is the region exposed?), sequence variability across known strains (is it conserved?), and known binding assay data (has an antibody already been shown to bind there?) — and rank candidate regions accordingly. This same logic underlies peptide-based vaccine design, monoclonal antibody development, and the interpretation of ELISA and Western blot diagnostic results.</p>
+<p>An <strong>epitope</strong> (antigenic determinant) is the specific part of an antigen that is bound by an antibody, a B cell receptor, or a T cell receptor. A large protein usually carries many epitopes, and each lymphocyte clone typically recognizes only one.</p>
+<li><strong>Linear epitopes</strong> are consecutive amino acids in the polypeptide chain.</li>
+<li><strong>Conformational epitopes</strong> are residues that may be far apart in the sequence but are brought together by protein folding.</li>
+<p>B cell receptors and antibodies can bind either type on an intact antigen, and antigens need not be proteins (polysaccharides are common examples). Conventional T cells instead recognize processed peptides displayed on major histocompatibility complex (MHC) molecules. CD8⁺ T cells see peptides of about 8–11 amino acids on MHC class I, while CD4⁺ T cells see longer peptides, about 13–25 amino acids, on MHC class II.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A researcher wants to find which 9-amino-acid segment of a 50-amino-acid viral protein activates a patient's CD8⁺ T cells. How many overlapping 9-mers, each shifted by one residue, must be tested?</p>
+<p><strong>Solution:</strong> A protein of length $L$ contains $L - k + 1$ consecutive segments of length $k$:</p>
+$$50 - 9 + 1 = 42$$
+<p>The peptides cover residues 1–9, 2–10, and so on through 42–50. If only peptides 20 and 21 (residues 20–28 and 21–29) activate the cells, their shared region, residues 21–28, is a strong candidate for the core of the epitope. Testing shorter and longer variants would define its exact boundaries, since activation by both peptides does not prove that eight residues are sufficient.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> Antibody A and antibody B both bind a viral protein in its native form. After the protein is heated with a detergent (SDS) and a reducing agent, only antibody A still binds. What can you conclude?</p>
+<p><strong>Reasoning:</strong></p>
+<li>The treatment unfolds the protein and breaks disulfide bonds but leaves peptide bonds intact.</li>
+<li>Antibody A still binds, so its epitope survives unfolding. It is most likely <strong>linear</strong>.</li>
+<li>Antibody B loses binding, so its epitope probably depends on folding. It is most likely <strong>conformational</strong>.</li>
+<p><strong>Apply it further:</strong> Suppose a vaccine uses only short synthetic peptides. It could elicit antibodies like A, but it would be unlikely to elicit antibodies like B, because free short peptides rarely hold the native shape. If protection depends on antibody B's target, a better design would present the correctly folded protein or a stabilized domain of it. When solving problems like this, always ask two questions: <em>Which receptor is doing the recognizing</em>, and <em>does recognition depend on the antigen's shape?</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

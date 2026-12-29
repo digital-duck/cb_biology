@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,20 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cleavage">Cleavage</h2>
-<p>Once a sperm and egg fuse to form a zygote, the single-celled embryo does not simply grow larger before dividing — it divides first, repeatedly, without growing at all. This process is called cleavage: a rapid series of mitotic cell divisions that partitions the large volume of egg cytoplasm into progressively smaller, more numerous cells called blastomeres. Because there is little time for gap phases ($G_1$ and $G_2$) between divisions, cleavage cycles consist almost entirely of S phase (DNA replication) and M phase (mitosis), allowing the cell number to double every 20–90 minutes depending on the species — far faster than typical somatic cell cycles.</p>
-<p><strong>Worked example.</strong> Consider a sea urchin zygote undergoing synchronous cleavage. After the first division, the zygote becomes a 2-cell embryo; the second division yields 4 cells; the third yields 8. If divisions remain synchronous, the number of blastomeres after $n$ rounds of cleavage is $2^n$. By the time the embryo reaches the 128-cell stage, it has undergone $n = \log_2(128) = 7$ divisions. Note that total cytoplasmic volume stays essentially constant throughout — cleavage repartitions mass rather than creating it, so the cell-to-cytoplasm ratio rises steadily, which is thought to help trigger the transition to the next developmental stage.</p>
-<p>As cleavage continues, the embryo passes through two recognizable milestones. The <strong>morula</strong> is a solid ball of 16–32 blastomeres, compacted tightly together, resembling a mulberry (the term's Latin root). Continued division and fluid accumulation transform the morula into the <strong>blastula</strong>, a hollow sphere of cells surrounding a fluid-filled cavity called the blastocoel (in mammals, this stage is called the blastocyst).</p>
-<p><strong>Problem-solving application.</strong> Suppose an embryologist tracks a mammalian embryo and observes it reach the 64-cell stage after 6 hours of synchronous cleavage, starting from a single zygote. To estimate the average cell-cycle length, first find the number of divisions: $64 = 2^n \Rightarrow n = 6$. Dividing the elapsed time by the number of divisions gives an average cycle length of $6\text{ h}/6 = 1\text{ h}$ per division — consistent with the unusually short, growth-free cycles characteristic of early cleavage.</p>
+<p><strong>Cleavage</strong> is the series of rapid mitotic divisions that subdivides the fertilized egg (zygote) into progressively smaller cells called <strong>blastomeres</strong>. Unlike ordinary cell division, cleavage involves little or no growth between divisions. Early cell cycles consist mostly of S phase and M phase, with very short or absent $G_1$ and $G_2$ phases, so the embryo gains cells and nuclei while its total size stays about the same.</p>
+<p>Cleavage first produces a solid ball of cells, the <strong>morula</strong>, and then a <strong>blastula</strong>, which typically surrounds a fluid-filled cavity called the <strong>blastocoel</strong>. In mammals, the corresponding stage is the <strong>blastocyst</strong>.</p>
+<p>Yolk strongly influences the division pattern because it impedes cytokinesis. Eggs with little or moderate yolk (sea urchins, frogs, mammals) undergo <strong>holoblastic</strong> (complete) cleavage. Very yolky eggs undergo <strong>meroblastic</strong> (incomplete) cleavage, as in birds, where division is confined to a small disc of cytoplasm.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A spherical frog egg 1.2 mm in diameter completes 12 rounds of cleavage. Assuming synchronous divisions, equal-sized spherical cells, and constant total cell volume, how large is each blastomere?</p>
+<p>The number of cells is $N = 2^{12} = 4096$. Each cell has $1/4096$ of the original volume, and volume scales with diameter cubed:</p>
+$$d = \frac{d_0}{\sqrt[3]{N}} = \frac{1.2\ \text{mm}}{\sqrt[3]{4096}} = \frac{1.2\ \text{mm}}{16} = 0.075\ \text{mm}$$
+<p>Each blastomere is about $75\ \mu\text{m}$ across. Total membrane area has increased 16-fold, so cleavage requires a large supply of new membrane. It also raises the ratio of nuclear to cytoplasmic material, bringing each cell closer to typical somatic proportions. Real frog blastomeres vary in size, since yolk-rich cells at the vegetal pole are larger.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You add a transcription inhibitor to frog zygotes. They cleave normally for several hours but then fail to gastrulate. Why doesn't division stop immediately?</p>
+<p><strong>Approach:</strong> Ask where the proteins needed for early division come from. The egg is stockpiled with maternal mRNAs and proteins, so early cleavage does not depend on transcribing the embryo's own genes. Around the 12th division, frog embryos reach the <strong>midblastula transition</strong>: cell cycles lengthen, divisions lose synchrony, and large-scale zygotic transcription begins. The inhibitor's effects become visible once the embryo needs these new gene products.</p>
+<p><strong>Transfer:</strong> Do not assume the same timing in every species. Human embryos activate their genomes much earlier, around the four- to eight-cell stage, so blocking transcription would disrupt development after far fewer divisions.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

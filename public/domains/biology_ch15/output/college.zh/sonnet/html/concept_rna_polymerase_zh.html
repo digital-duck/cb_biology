@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Polymerase | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-polymerase">Rna Polymerase</h2>
+<p><strong>RNA 聚合酶</strong>（RNA polymerase）是以 DNA 为模板、按 $5' \to 3'$ 方向合成 RNA 的酶。它读取模板链的方向是 $3' \to 5'$，依碱基配对原则（A–U、T–A、G–C、C–G）逐个添加核糖核苷三磷酸，并且<strong>不需要引物</strong>就能起始合成。</p>
+<p>原核生物只有一种核心酶（$\alpha_2\beta\beta'\omega$），它结合 σ 因子形成全酶后，才能特异性识别启动子。真核生物的细胞核中有三种主要的聚合酶：</p>
+<p>| 酶 | 主要产物 | 对 α-鹅膏蕈碱的敏感性（以哺乳动物为例） | |---|---|---| | RNA 聚合酶 I | 大部分 rRNA（28S、18S、5.8S） | 不敏感 | | RNA 聚合酶 II | mRNA 及多种非编码 RNA | 高度敏感 | | RNA 聚合酶 III | tRNA、5S rRNA | 中等敏感 |</p>
+<pre class="mermaid">flowchart LR
+    A["聚合酶结合启动子"] --> B["DNA 局部解旋"]
+    B --> C["起始：无需引物"]
+    C --> D["延伸：RNA 按 5' 到 3' 生长"]
+    D --> E["终止：释放 RNA"]</pre>
+<p><em>转录的基本流程：从识别启动子到释放 RNA 产物。</em></p>
+<h3 id="例题">例题</h3>
+<p>某基因的模板链片段为 $3'\text{-TACGGCATT-}5'$。写出转录出的 mRNA。</p>
+<p><strong>解：</strong> RNA 与模板链反向平行且互补，并用 U 代替 T：</p>
+$$5'\text{-AUGCCGUAA-}3'$$
+<p>其中 AUG 是起始密码子，CCG 编码脯氨酸，UAA 是终止密码子。检查方法：mRNA 序列应与编码链一致，只是 T 换成 U。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 研究者向哺乳动物细胞提取液中加入低浓度 α-鹅膏蕈碱，发现某种 RNA 的合成几乎完全停止，而 rRNA 前体和 tRNA 的合成基本正常。被抑制的最可能是哪种酶和哪类 RNA？</p>
+<p><strong>分析思路：</strong></p>
+<li>rRNA 前体照常合成，说明聚合酶 I 仍有活性。</li>
+<li>tRNA 照常合成，说明低浓度毒素未明显抑制聚合酶 III。</li>
+<li>因此受抑制的是对毒素最敏感的聚合酶 II，停止合成的很可能是 mRNA。</li>
+<p><strong>延伸思考：</strong> 误食毒鹅膏后，症状往往延迟出现。原因之一是已有的 mRNA 和蛋白质仍能暂时维持细胞功能；随着它们逐渐降解而得不到补充，代谢活跃的肝细胞便会严重受损。</p>
+<p>解这类题时，先确认模板链及其方向，再判断涉及哪种聚合酶，最后推断下游蛋白质合成会受到什么影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

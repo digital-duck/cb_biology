@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="octet-rule">Octet Rule</h2>
-<p>Atoms other than hydrogen and helium tend to be most stable when their valence (outermost) shell holds eight electrons — an arrangement that mimics the electron configuration of the nearest noble gas. This tendency, called the octet rule, explains why atoms form the specific number of bonds they do and why certain ions carry the charges they carry. Electrons in a full octet fill the $s$ and $p$ orbitals of the valence shell, producing a configuration with unusually low energy and little tendency to react further — the same reason noble gases like neon and argon exist as stable, unreactive single atoms.</p>
-<p>Consider sodium chloride, $\text{NaCl}$. A neutral sodium atom has the configuration $[\text{Ne}]3s^1$: one lone electron sits outside a complete neon-like core. Rather than trying to gain seven more electrons, sodium loses that single electron, becoming $\text{Na}^+$ with the stable $[\text{Ne}]$ configuration. Chlorine, with configuration $[\text{Ne}]3s^23p^5$, is one electron short of an octet; it readily accepts sodium's donated electron to become $\text{Cl}^-$, matching the configuration of argon. The transferred electron leaves both ions with full octets, and the resulting electrostatic attraction forms an ionic bond.</p>
-<p>The octet rule is equally useful for predicting covalent bonding patterns. Carbon, with four valence electrons, needs four more to reach eight; it achieves this by forming four shared bonding pairs, as in methane, $\text{CH}_4$. To apply the rule as a problem-solving tool, count each atom's valence electrons, determine how many more are needed to reach eight (or two, for hydrogen), and use that deficit to predict the number of bonds or the ionic charge. For example, oxygen (six valence electrons) is predicted to form two bonds or gain two electrons to become $\text{O}^{2-}$ — consistent with water's two O–H bonds and with the formula of magnesium oxide, $\text{MgO}$.</p>
-<p>The rule has known exceptions — boron compounds with fewer than eight electrons, sulfur or phosphorus compounds with expanded octets, and odd-electron radicals like $\text{NO}$ — but as a first approximation it remains the fastest way to predict formulas, charges, and bonding patterns across the periodic table.</p>
+<p><strong>Definition.</strong> The <strong>octet rule</strong> states that main-group atoms tend to gain, lose, or share electrons until they have eight valence electrons, matching the $ns^2np^6$ configuration of a noble gas. Atoms transfer electrons to form ionic bonds or share them to form covalent bonds. Hydrogen is a key exception: it seeks only two electrons (a "duet"), like helium.</p>
+<p>To apply the rule to a Lewis structure, count the shared electrons as belonging to <em>both</em> bonded atoms. Each single bond contributes 2 electrons, a double bond 4, and a triple bond 6.</p>
+<p><strong>Worked example: Draw the Lewis structure of $\text{CO}_2$.</strong></p>
+<li><strong>Count valence electrons:</strong> $4 + 2(6) = 16$.</li>
+<li><strong>Build the skeleton:</strong> Carbon is central, giving $\text{O–C–O}$. This uses 4 electrons, leaving 12.</li>
+<li><strong>Complete the outer atoms:</strong> Place three lone pairs on each oxygen, using all 12.</li>
+<li><strong>Check the center:</strong> Carbon has only 4 electrons.</li>
+<li><strong>Fix the shortage:</strong> Move one lone pair from each oxygen into a bond, giving $\text{O=C=O}$.</li>
+<p>Each oxygen now has $4$ nonbonding $+\,4$ bonding $= 8$ electrons, and carbon has $8$ bonding electrons. All octets are satisfied.</p>
+<pre class="mermaid">flowchart TD
+    A[Count valence electrons] --> B[Connect atoms with single bonds]
+    B --> C[Add lone pairs to outer atoms]
+    C --> D[Put leftover electrons on central atom]
+    D --> E{Central atom has an octet?}
+    E -- Yes --> F[Check formal charges]
+    E -- No --> G[Convert outer lone pairs to multiple bonds]
+    G --> F</pre>
+<p><em>A procedure for building Lewis structures using the octet rule.</em></p>
+<p><strong>Problem-solving application: Predict the formula of the compound formed by magnesium and chlorine.</strong></p>
+<p>Magnesium has 2 valence electrons, so losing both exposes a filled inner shell, forming $\text{Mg}^{2+}$. Chlorine has 7, so it needs 1 more, forming $\text{Cl}^-$. Charges must balance, so two chloride ions accompany each magnesium ion: $\text{MgCl}_2$.</p>
+<p><strong>Know the limits.</strong> The rule is a guideline, most reliable for C, N, O, and F.</p>
+<li><strong>Incomplete octets:</strong> Boron in $\text{BF}_3$ is commonly drawn with 6 electrons.</li>
+<li><strong>Odd-electron species:</strong> $\text{NO}$ has 11 valence electrons, so both atoms cannot have octets.</li>
+<li><strong>Expanded octets:</strong> Elements in period 3 and below can exceed eight, as in $\text{SF}_6$, where the Lewis structure shows 12 electrons around sulfur.</li>
+<p><strong>Try it:</strong> Draw $\text{N}_2$. With 10 valence electrons, how many bonds are needed? <em>(Answer: a triple bond, plus one lone pair on each nitrogen.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

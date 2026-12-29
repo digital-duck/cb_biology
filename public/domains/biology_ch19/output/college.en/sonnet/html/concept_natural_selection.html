@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="natural-selection">Natural Selection</h2>
-<p>Natural selection is the process by which individuals whose heritable traits better suit them to their environment tend to survive and reproduce more than individuals with less-suited traits, causing those favorable traits to become more common in the population over successive generations. Four conditions must hold for selection to operate: individuals vary in their traits, at least some of that variation is heritable, more offspring are produced than the environment can support (so not all survive to reproduce), and the variation affects survival or reproductive success. When all four are present, the population's genetic makeup shifts over time — this cumulative shift is evolution by natural selection.</p>
-<p>Consider a population of beetles with a heritable trait for color, ranging from light green to dark green. Birds prey on beetles more easily against a light-colored leaf background. If the leaves darken due to pollution or plant change, dark-green beetles become harder for birds to spot, so they survive longer and produce more offspring than light-green beetles. Because color is heritable, the next generation contains a higher proportion of dark-green beetles. Repeated over many generations, the average color of the population shifts toward dark green — not because any individual beetle changed color, but because darker individuals consistently left more descendants.</p>
-<p>Applying this concept to problem-solving means being able to predict or explain population-level change from information about a trait, an environment, and reproductive outcomes. Suppose a bacterial population is exposed to a new antibiotic, and 2% of cells carry a pre-existing resistance mutation. After treatment, susceptible cells die before dividing, while resistant cells continue reproducing at their normal rate. Given an initial population size and a doubling time for the resistant subpopulation, you can calculate how many generations are needed before resistant bacteria dominate the culture — the same logic used to design antibiotic rotation strategies in medicine or to interpret pesticide-resistance data in agriculture. A key skill is distinguishing selection from other evolutionary forces: if allele frequencies change due to random survival unrelated to the trait (say, a flood killing beetles regardless of color), that is genetic drift, not selection, because the fourth condition — trait-linked reproductive advantage — is missing. Correctly identifying whether a described scenario satisfies all four conditions is the core diagnostic skill tested when applying natural selection to real biological or epidemiological data.</p>
+<p><strong>Natural selection</strong> is the process by which individuals with certain heritable traits leave more offspring than others <em>because of</em> those traits, so the traits become more common over generations. It requires three conditions:</p>
+<li><strong>Variation:</strong> individuals in a population differ in a trait.</li>
+<li><strong>Heritability:</strong> offspring tend to inherit that trait.</li>
+<li><strong>Differential reproductive success:</strong> the trait affects how many offspring an individual leaves.</li>
+<p><strong>Fitness</strong> means reproductive success, not strength. Surviving matters only insofar as it leads to reproduction. Selection acts on individuals, but it is the <em>population</em> that evolves. An environmental change can shift which traits are favored, but selection does not create traits on demand.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A population of 1,000 bacteria contains 100 antibiotic-resistant cells and 900 susceptible cells. During treatment, 90% of resistant cells and 10% of susceptible cells survive, and each survivor divides once.</p>
+<p>| Type | Before | Survivors | After division | |---|---|---|---| | Resistant | 100 | 90 | 180 | | Susceptible | 900 | 90 | 180 |</p>
+<p>The frequency of resistance rises from 10% to $180/360 = 50\%$ in one generation.</p>
+<p><strong>Relative fitness</strong> $(w)$ compares each type's reproductive output with that of the most successful type. Resistant cells average $1.8$ offspring per starting cell and susceptible cells average $0.2$, so $w_R = 1$ and $w_S = 0.2/1.8 \approx 0.11$.</p>
+<p>If conditions stay the same for another generation, resistance reaches $324/360 = 90\%$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> After a drought, the offspring of a finch population have deeper beaks, on average, than the population had before the drought. Small seeds became scarce, leaving mostly large, hard ones. A student concludes, "The finches grew deeper beaks to crack the seeds, then passed them on." Evaluate this claim.</p>
+<p><strong>Solution:</strong> Test each condition.</p>
+<li><em>Variation:</em> Did beak depth differ among birds <em>before</em> the drought?</li>
+<li><em>Heritability:</em> Do deep-beaked parents tend to have deep-beaked offspring, even when raised under similar conditions?</li>
+<li><em>Differential success:</em> Did deeper-beaked birds survive and reproduce more during the drought?</li>
+<p>If all three hold, natural selection explains the change: deep-beaked birds contributed more offspring to the next generation. The student's explanation is wrong because individual birds did not reshape their beaks in response to need. Traits acquired through use are generally not passed on genetically.</p>
+<p><strong>Predict:</strong> If rains return and small seeds become abundant, deep beaks may lose their advantage. Average beak depth would decrease only if shallower-beaked birds then left more offspring and the relevant genetic variation remained. Selection has no long-term goal; it reflects current conditions.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

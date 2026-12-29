@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mhc-molecules">Mhc Molecules</h2>
-<p>Major histocompatibility complex (MHC) molecules are membrane-bound proteins that sit on the surface of cells and display short peptide fragments to the immune system, functioning as a molecular "identity check." Every nucleated cell in the body continuously breaks down a sample of its internal proteins and loads fragments of them onto MHC molecules, which then carry the fragments to the cell surface for inspection by T cells. There are two main classes with distinct roles: MHC class I molecules, found on nearly all nucleated cells, display peptides derived from proteins made <em>inside</em> the cell (including viral proteins if the cell is infected); MHC class II molecules, restricted mainly to specialized immune cells like dendritic cells, macrophages, and B cells, display peptides derived from material engulfed from <em>outside</em> the cell, such as bacteria.</p>
-<p><strong>Worked example.</strong> Suppose a cell is infected by a virus. Inside the cytoplasm, the cell's proteasome chops up some newly made viral proteins into short peptides (roughly 8–10 amino acids long). These peptides are transported into the endoplasmic reticulum, loaded onto MHC class I molecules, and carried to the cell surface. A patrolling cytotoxic T cell (CD8+) uses its T-cell receptor to scan surface MHC-I molecules; if it recognizes a viral peptide bound to MHC-I as foreign, it triggers the infected cell to self-destruct via apoptosis. If the cell instead displayed only normal "self" peptides, healthy MHC-I signaling tells the T cell "no threat here," and the cell is left alone.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are designing a diagnostic test to detect early viral infection in a tissue sample using antibodies that recognize MHC-I-peptide complexes. What could go wrong, and how would you troubleshoot it? One issue: since every nucleated cell displays MHC-I regardless of infection status, your antibody must be specific to the <em>particular viral peptide</em> bound to MHC-I, not just to MHC-I itself — otherwise you cannot distinguish infected from healthy cells. A second issue: MHC molecules are highly polymorphic (thousands of variants exist across a population), so a peptide-MHC complex recognized in one individual's MHC-I allele may not form — or may not be recognized by the same antibody — in another individual with a different allele. A robust diagnostic therefore needs either a peptide-MHC pair matched to the patient's specific MHC genotype, or a panel covering the most common alleles in the target population — illustrating why MHC diversity, while essential for population-wide immune coverage against pathogens, complicates the design of universal MHC-based tools.</p>
+<p><strong>Definition.</strong> Major histocompatibility complex (MHC) molecules are cell-surface glycoproteins that hold short peptide fragments in a groove and display them to T cells. In humans they are called human leukocyte antigens (HLA). A T cell receptor recognizes the peptide and the MHC molecule together.</p>
+<p>| Feature | MHC class I | MHC class II | |---|---|---| | Found on | Nearly all nucleated cells | Professional antigen-presenting cells (dendritic cells, macrophages, B cells) | | Peptide source | Mainly proteins made or present in the cytosol | Mainly material taken in from outside | | Typical peptide length | 8–10 amino acids | 13–25 amino acids | | Read by | CD8⁺ cytotoxic T cells | CD4⁺ helper T cells | | Usual outcome | Abnormal cell is killed | Other immune cells are activated |</p>
+<p>Class I works as a status report. Healthy cells display self peptides, which T cells normally ignore. Infected or cancerous cells may display unfamiliar ones.</p>
+<pre class="mermaid">flowchart TD
+    A[Cytosolic protein] --> B[Proteasome cuts it]
+    B --> C[TAP moves peptides into ER]
+    C --> D[Peptide loads on MHC I]
+    D --> E[CD8 T cell]
+    F[Extracellular antigen] --> G[Endocytosis and digestion]
+    G --> H[Peptide loads on MHC II]
+    H --> I[CD4 T cell]</pre>
+<p><em>The two main antigen presentation pathways: class I for internal proteins and class II for ingested material.</em></p>
+<p><strong>Worked example.</strong> A virus infects a lung epithelial cell. Which MHC class alerts the immune system, and what happens?</p>
+<li><em>Locate the antigen.</em> Viral proteins are made in the infected cell's cytosol.</li>
+<li><em>Choose the pathway.</em> The proteasome cuts them, TAP carries the peptides into the endoplasmic reticulum, and they load onto class I.</li>
+<li><em>Identify the reader.</em> A CD8⁺ T cell, previously activated by a dendritic cell, recognizes the viral peptide–MHC I complex.</li>
+<li><em>Predict the result.</em> The T cell induces apoptosis in the infected cell, limiting viral spread.</li>
+<p><strong>Problem-solving application.</strong> Some herpesviruses make proteins that block TAP. Predict the consequences.</p>
+<p>Start with the step that fails: most peptides cannot reach class I molecules in the endoplasmic reticulum. Without a peptide, class I molecules are unstable and few reach the surface, so CD8⁺ T cells have difficulty detecting the infection. However, natural killer (NK) cells monitor for <em>missing</em> class I. Losing it removes an inhibitory signal, which, combined with activating signals from the stressed cell, can trigger NK killing. Class II presentation does not depend on TAP, so dendritic cells that ingest viral debris can still activate CD4⁺ helper T cells.</p>
+<p>A useful strategy for similar problems is to trace source, processing, MHC class, and responding cell, then ask which link has changed.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

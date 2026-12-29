@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecosystem Dynamics | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecosystem-dynamics">Ecosystem Dynamics</h2>
+<p><strong>生态系统动态</strong>（ecosystem dynamics）研究生态系统的结构（物种组成、数量、营养关系等）如何随时间变化。变化的驱动力分两类：<strong>外部干扰</strong>，如火灾、干旱、污染和人类开发；<strong>内部过程</strong>，如竞争、捕食，以及生物对自身环境的改造。</p>
+<p>分析时常用以下概念：</p>
+<li><strong>抵抗力</strong>：受到干扰时维持原状的能力。</li>
+<li><strong>恢复力</strong>：受到干扰后回到原状态的能力，常用恢复速度衡量。</li>
+<li><strong>演替</strong>：群落随时间发生的有序更替。<strong>初生演替</strong>始于没有土壤的基质（如新生熔岩），<strong>次生演替</strong>始于保留了土壤的地区（如火烧迹地）。</li>
+<p>生态系统并不总能复原。干扰过强时，它可能越过阈值，进入另一种稳定状态。</p>
+<h3 id="例题-比较两块草地">例题：比较两块草地</h3>
+<p>甲、乙两块草地干旱前的植物生物量均为 $500\ \text{g/m}^2$。干旱后，甲降至 $200\ \text{g/m}^2$，2年后复原；乙降至 $350\ \text{g/m}^2$，5年后复原。哪块抵抗力强？哪块恢复力强？</p>
+<p><strong>第一步：比较抵抗力</strong>，即计算生物量保留比例。</p>
+$$\text{甲}:\frac{200}{500}=40\%,\qquad \text{乙}:\frac{350}{500}=70\%$$
+<p>乙保留得更多，抵抗力更强。</p>
+<p><strong>第二步：比较恢复力</strong>，即计算平均恢复速率。</p>
+$$\text{甲}:\frac{500-200}{2}=150\ \text{g/(m}^2\cdot\text{年)}$$
+$$\text{乙}:\frac{500-350}{5}=30\ \text{g/(m}^2\cdot\text{年)}$$
+<p>甲恢复得更快，用时也更短，恢复力更强。可见抵抗力强不等于恢复力强。还要注意，生物量复原不代表物种组成也复原，需另行调查。</p>
+<h3 id="解题应用-追踪因果链">解题应用：追踪因果链</h3>
+<p><strong>问题</strong>：某海域的海獭数量锐减，随后海藻林大面积消失。请提出解释并设计检验方法。</p>
+<p><strong>思路</strong>：</p>
+<li><strong>确定营养关系</strong>：海獭捕食海胆，海胆啃食海藻。</li>
+<li><strong>推导因果链</strong>：海獭减少 → 海胆增多 → 海藻减少。这种沿食物链逐级传递的效应称为<strong>营养级联</strong>。</li>
+<li><strong>提出可检验的预测</strong>：若解释成立，海獭减少的海域应出现海胆密度上升；在试验样方中移除海胆后，海藻应逐渐恢复。</li>
+<li><strong>设置对照</strong>：保留条件相近但不移除海胆的样方，并设置多个重复，以排除水温、污染等因素造成的差异。</li>
+<p><strong>举一反三</strong>：遇到生态变化题，先找出干扰源，再沿食物网区分直接与间接影响，最后用数据和对照实验检验，不要仅凭两个现象先后出现就断定因果关系。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

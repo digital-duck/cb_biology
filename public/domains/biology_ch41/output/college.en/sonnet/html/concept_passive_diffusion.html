@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="passive-diffusion">Passive Diffusion</h2>
-<p>Passive diffusion is the movement of water or solute molecules across a biological membrane driven entirely by a concentration gradient, requiring no expenditure of metabolic energy (no ATP). Molecules move spontaneously from a region of higher concentration to a region of lower concentration, a direct consequence of random thermal motion: particles collide and scatter in all directions, and because there are simply more molecules on the crowded side, net movement statistically favors the less crowded side until concentrations equalize. This distinguishes passive diffusion from active transport, which moves substances against their gradient using energy, and from facilitated diffusion, which is passive but requires a channel or carrier protein because the molecule (e.g., glucose or an ion) cannot cross the lipid bilayer unassisted.</p>
-<p>Consider a small, nonpolar molecule like oxygen. Inside a cell, oxygen is consumed continuously by mitochondria, keeping its intracellular concentration low. Outside the cell, in the blood, oxygen concentration is high. Because $O_2$ is small and lipid-soluble, it slips directly through the phospholipid bilayer, moving down its gradient from blood into cell — no transporter, no energy cost. This is why red blood cells and lung alveoli are so thin: diffusion distance matters enormously, since the rate of diffusion falls off sharply as distance increases (a relationship formalized by Fick's law, though the key takeaway for problem-solving is qualitative: short distances and large surface areas favor efficient diffusion).</p>
-<p>Now apply this to a design problem. Suppose you are asked why emphysema (which destroys alveolar surface area) reduces blood oxygen levels even though the concentration gradient between air and blood is unchanged. The answer lies in recognizing which variable changed: not the gradient, but the surface area available for diffusion and, in scarred tissue, the diffusion distance itself. Similarly, if a patient's cells are swelling with water, you should ask whether water is moving passively down its own concentration gradient (osmosis, a special case of passive diffusion) from a dilute extracellular fluid into a more concentrated cytoplasm. Framing problems this way — identifying the gradient, the membrane properties, and the distance/surface area — is the practical skill this concept is meant to build.</p>
+<p><strong>Passive diffusion</strong> is the net movement of a substance from a region of higher concentration to one of lower concentration, driven by random molecular motion and requiring no cellular energy such as ATP. Across membranes, the term usually means <em>simple diffusion</em>: molecules pass directly through the lipid bilayer without a transport protein. Small nonpolar molecules such as $O_2$ and $CO_2$ cross readily, while ions and large polar molecules such as glucose cross very poorly.</p>
+<p>Molecules move in both directions at all times. At equilibrium, movement continues, but the <em>net</em> flux is zero. (For ions, electrical charge also affects the direction of movement.)</p>
+<p>Water follows the same principle in <strong>osmosis</strong>: it moves across a selectively permeable membrane toward the side with the higher effective solute concentration. Much of this water movement passes through channel proteins called aquaporins, still without energy input.</p>
+<p>For an uncharged solute, the rate of diffusion is</p>
+$$\text{Rate} = P \times A \times (C_{out} - C_{in})$$
+<p>where $P$ is the membrane's permeability to the solute and $A$ is the membrane area.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A cell with area $5 \times 10^{-6}\ \text{cm}^2$ is exposed to a drug with $P = 2 \times 10^{-4}\ \text{cm/s}$. The concentration is 5 mM outside and 1 mM inside. How fast does the drug enter?</p>
+<p>First, convert the concentration difference into units compatible with centimeters:</p>
+$$\Delta C = 4\ \text{mM} = 4 \times 10^{-6}\ \text{mol/cm}^3$$
+<p>Then substitute:</p>
+$$\text{Rate} = (2 \times 10^{-4})(5 \times 10^{-6})(4 \times 10^{-6}) = 4 \times 10^{-15}\ \text{mol/s}$$
+<p>When the internal concentration rises to 3 mM, the difference is halved, so the rate falls to $2 \times 10^{-15}\ \text{mol/s}$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Neither solute below is actively transported. Which one enters by simple diffusion?</p>
+<p>| External concentration (mM) | 1 | 2 | 4 | 8 | |---|---|---|---|---| | Uptake rate of X (units/s) | 3 | 6 | 12 | 24 | | Uptake rate of Y (units/s) | 10 | 17 | 25 | 33 |</p>
+<p><strong>Strategy:</strong> Check what happens each time the concentration doubles (measuring initial rates, when little solute is inside).</p>
+<p><strong>Solution:</strong> The rate for X doubles every time, a linear relationship consistent with simple diffusion. The rate for Y rises by progressively smaller proportions, suggesting <strong>saturation</strong>. Y likely uses <strong>facilitated diffusion</strong>, in which a limited number of membrane proteins become increasingly occupied. It is still passive, but it is not simple diffusion.</p>
+<p><strong>Check your reasoning:</strong> Would a brief treatment that blocks ATP production immediately stop either process? No, because neither directly uses ATP. Over longer periods, however, the cell's damaged condition could alter concentration gradients and therefore uptake.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="signaling-pathway">Signaling Pathway</h2>
-<p>A signaling pathway is the sequence of molecular events inside a cell that converts a signal arriving at the membrane into a specific biological response. It begins when a signaling molecule binds a receptor on the cell surface, changing the receptor's shape and activating it on the inside of the cell. The activated receptor then triggers a chain reaction: each protein in the chain switches on the next one, often by adding a phosphate group to it. Along the way, the signal is frequently relayed through a <strong>second messenger</strong>—a small molecule made inside the cell (such as cyclic AMP or calcium ions) that spreads the signal quickly to many targets at once. The chain ends at effector proteins—enzymes, transcription factors, or ion channels—that carry out the cell's response, such as gene expression, muscle contraction, or secretion.</p>
-<p><strong>Worked example.</strong> Consider the epinephrine (adrenaline) pathway in a liver cell during a "fight or flight" response. Epinephrine binds a receptor on the cell surface, activating it. The activated receptor turns on an enzyme that produces the second messenger cyclic AMP (cAMP) from ATP. cAMP then activates a chain of enzymes inside the cell, each one switching on the next, until the final enzyme in the chain breaks down glycogen into glucose, which the cell releases into the bloodstream for quick energy. A single epinephrine molecule binding one receptor can, through this chain, trigger the release of thousands of glucose molecules—illustrating why signaling pathways are built as multi-step relays rather than single one-to-one conversions: each step in the chain multiplies the signal.</p>
-<p><strong>Problem-solving application.</strong> Suppose a drug blocks the enzyme that produces cAMP. Predict the downstream effect on glycogen breakdown, and explain why blocking a step early in the pathway has a larger effect than blocking a step near the end. Because each step in the chain activates many copies of the next protein, an early block prevents the second messenger from ever being made, halting the entire chain that follows—no glucose is released regardless of epinephrine levels. A block near the end, such as partially inhibiting the final glycogen-breaking enzyme, only reduces output proportionally, since all the amplification that happened upstream is unaffected. This reasoning—identifying where in a cascade a disruption occurs and tracing its downstream consequences—is the same logic pharmacologists use to design and evaluate drugs that target specific signaling steps.</p>
+<p>A <strong>signaling pathway</strong> is a chain of molecular interactions that carries a signal, usually from an activated receptor, to the proteins that produce a cellular response. Its relay components include proteins and small, diffusible <strong>second messengers</strong> such as cyclic AMP (cAMP) and $\text{Ca}^{2+}$. Each step changes the activity, location, or concentration of the next. <strong>Protein kinases</strong> add phosphate groups to target proteins, while <strong>phosphatases</strong> remove them, helping switch the signal off. Pathways can also <strong>amplify</strong> a signal, because one active enzyme can act on many molecules.</p>
+<h3 id="worked-example-releasing-glucose">Worked Example: Releasing Glucose</h3>
+<p>When epinephrine binds its G protein-coupled receptor on a liver cell, the pathway runs:</p>
+<p>receptor → G protein → adenylyl cyclase → cAMP → protein kinase A (PKA) → phosphorylase kinase → glycogen phosphorylase → glycogen breakdown</p>
+<p>Suppose one receptor activates 10 G proteins, each G protein activates one adenylyl cyclase, and each cyclase makes 100 cAMP. How many active PKA catalytic subunits can result?</p>
+<li>cAMP produced: $10 \times 100 = 1000$ molecules.</li>
+<li>Each inactive PKA binds 4 cAMP and releases 2 catalytic subunits.</li>
+<li>If all the cAMP binds PKA: $(1000 / 4) \times 2 = 500$ active subunits.</li>
+<p>One receptor has produced a 500-fold increase in active molecules by the PKA step, and later kinase steps can amplify it further. These numbers are simplified for illustration.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>To predict the effect of a mutation or drug, locate the affected step, decide whether it increases or decreases activity, and trace the consequences downstream.</p>
+<p><strong>Problem:</strong> A liver cell has a mutant G protein that cannot hydrolyze its bound GTP. What happens after epinephrine is removed? Would a drug that blocks the epinephrine receptor help?</p>
+<p><strong>Solution:</strong> GTP hydrolysis normally turns the G protein off. Once activated, the mutant stays on, so adenylyl cyclase keeps making cAMP, PKA remains active, and glycogen breakdown continues even without epinephrine. A receptor blocker would not switch off an already activated mutant, because the defect lies <em>downstream</em> of the receptor. A better target would be adenylyl cyclase or PKA.</p>
+<p><strong>Try it:</strong> Caffeine at high concentrations inhibits phosphodiesterase, the enzyme that degrades cAMP. Predict how this would affect the duration of the response. Then explain why it would have little effect in a cell that was making no cAMP at all.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

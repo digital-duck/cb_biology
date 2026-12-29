@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autotroph | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="autotroph-自养生物">Autotroph（自养生物）</h2>
+<p><strong>定义</strong>：自养生物是能以无机碳（主要是 $\mathrm{CO_2}$）为碳源、自行合成有机物的生物。按能量来源可分为两类：</p>
+<li><strong>光能自养生物</strong>：利用光能，如植物、藻类和蓝细菌。</li>
+<li><strong>化能自养生物</strong>：利用氧化无机物释放的化学能，如硝化细菌和某些硫细菌。</li>
+<p>判断时要抓住两个独立的问题：<strong>能量从哪里来？碳从哪里来？</strong> 异养生物的碳来自现成的有机物。自养生物则是多数食物链的起点（生产者）。</p>
+<p><strong>例题</strong>：某植物通过光合作用净合成了 $90\ \mathrm{g}$ 葡萄糖，至少需要固定多少克 $\mathrm{CO_2}$？</p>
+$$6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} \xrightarrow{\text{光能，叶绿体}} \mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2}$$
+<p><strong>解</strong>：葡萄糖的摩尔质量为 $180\ \mathrm{g/mol}$，因此</p>
+$$n(\text{葡萄糖}) = \frac{90}{180} = 0.50\ \mathrm{mol}$$
+<p>由化学计量比 $1:6$ 可知，需要 $3.0\ \mathrm{mol}$ 的 $\mathrm{CO_2}$，质量为 $3.0 \times 44 = 132\ \mathrm{g}$。</p>
+<p><strong>解题应用</strong>：深海热液喷口没有阳光，却有丰富的生物群落。其中某种细菌进行如下反应：</p>
+$$\mathrm{CO_2} + 4\,\mathrm{H_2S} + \mathrm{O_2} \rightarrow \mathrm{CH_2O} + 4\,\mathrm{S} + 3\,\mathrm{H_2O}$$
+<p>（$\mathrm{CH_2O}$ 代表糖类的基本单位。）它属于哪种营养类型？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>找碳源</strong>：碳来自 $\mathrm{CO_2}$，所以是自养。</li>
+<li><strong>找能源</strong>：能量来自 $\mathrm{H_2S}$ 的氧化，而不是光，所以是化能。</li>
+<li><strong>得结论</strong>：该细菌是化能自养生物，是喷口食物网的重要生产者。</li>
+<p>注意，这里消耗的 $\mathrm{O_2}$ 主要来自海水表层生物的光合作用。因此，“生活在黑暗中”并不等于“完全不依赖阳光”。</p>
+<p><strong>自测</strong>：某种紫色细菌利用光能，但必须从乙酸等有机物中获取碳。它是自养生物吗？</p>
+<p><strong>答案</strong>：不是。它虽能利用光能，碳源却是有机物，应归为<strong>光能异养生物</strong>。可见，“能利用光”不足以证明一种生物是自养生物，关键还要看它能否以无机碳构建自身的有机物。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

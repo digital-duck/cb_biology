@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="heritable-variation">Heritable Variation</h2>
-<p>Heritable variation refers to differences among individuals in a population that arise from differences in their genes and can be transmitted from parent to offspring. Not all variation qualifies: a bodybuilder's enlarged muscles or a suntan are phenotypic changes acquired during life, but they are not encoded in the DNA passed to the next generation, so they are not heritable. Height differences caused partly by childhood nutrition are not heritable either, even though they're visible. Only variation rooted in an individual's genotype counts, because only DNA is copied and transmitted through gametes.</p>
-<p>This kind of variation arises mainly from new mutations in DNA sequence and from the reshuffling of existing genetic variants that happens during reproduction. Reproduction doesn't create new genetic variants by itself, but it combines existing ones in new ways each generation — a key reason variation persists even in stable populations.</p>
-<p><strong>Worked example</strong>: Suppose a beetle population has a gene controlling shell color, and most beetles appear black because the black version of the gene masks the effect of a rarer brown version whenever both are present in an individual. Two black-shelled parents can still carry one copy each of the brown version without showing it themselves. When their offspring inherit two copies of the brown version, the brown shell reappears — even though neither parent displayed it. This illustrates a critical point: heritable variation can be invisible in the current generation, masked by the presence of another version of the gene, yet still transmissible to offspring.</p>
-<p><strong>Problem-solving application</strong>: Biologists and breeders use evidence of heritable variation to predict how traits will respond to selection. If a wheat breeder wants to increase grain yield, they first need to confirm that yield differences among plants are heritable rather than purely environmental (e.g., due to soil quality). This is typically assessed by comparing trait variation in genetically identical plants grown in different environments versus genetically diverse plants grown in the same environment. If most of the variation tracks genotype rather than environment, artificial selection — breeding only the highest-yield plants — will shift the population's average yield over generations. If the variation is mostly environmental, selection will fail no matter how carefully parents are chosen, because there is nothing heritable to select for. This distinction is the practical foundation of both selective breeding and evolutionary biology's predictions about natural selection.</p>
+<p><strong>Heritable variation</strong> consists of differences among individuals in a population that are caused at least partly by genetic differences and can be passed from parents to offspring. It arises originally from <strong>mutation</strong>, which creates new alleles. In sexual organisms, crossing over, independent assortment, and fertilization then shuffle alleles into new combinations. Only changes carried in the germ line (cells that give rise to eggs or sperm) can be inherited by an animal's offspring. A mutation in your skin cells cannot.</p>
+<p>This matters because natural selection can act on any difference in survival or reproduction, but a population evolves in response only if the difference is heritable.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A gardener finds that some plants of one species are tall and others short. Is the difference heritable?</p>
+<li><strong>Control the environment.</strong> Collect seeds from tall and short parents and grow them all with the same soil, light, and water.</li>
+<li><strong>Compare offspring.</strong> Suppose offspring of tall parents average 60 cm and offspring of short parents average 42 cm.</li>
+<li><strong>Interpret.</strong> The difference persists in a shared environment, which is evidence that it has a genetic component. If both groups had averaged about 50 cm, the original difference would more likely reflect growing conditions.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>The strength of inheritance can be estimated with the <strong>breeder's equation</strong>:</p>
+$$R = h^2 S$$
+<p>Here $S$ is the selection differential (mean of the breeding parents minus the population mean), $R$ is the response (mean of the offspring minus the original population mean), and $h^2$ is narrow-sense heritability, the proportion of trait variation due to additive genetic effects.</p>
+<p><strong>Problem:</strong> A finch population has a mean beak depth of 9.0 mm. After a drought, the birds that survive and breed average 10.0 mm. Their offspring average 9.7 mm. Find $h^2$.</p>
+<p><strong>Solution:</strong></p>
+$$S = 10.0 - 9.0 = 1.0 \text{ mm}, \qquad R = 9.7 - 9.0 = 0.7 \text{ mm}$$
+$$h^2 = \frac{R}{S} = \frac{0.7}{1.0} = 0.7$$
+<p><strong>Extend it:</strong> If the next breeding group averages 10.5 mm, then $S = 10.5 - 9.7 = 0.8$ mm. Assuming $h^2$ and the environment stay the same, $R = 0.7 \times 0.8 = 0.56$ mm, giving a predicted offspring mean of about 10.3 mm.</p>
+<p><strong>Watch the interpretation:</strong> $h^2 = 0.7$ does <em>not</em> mean that 70% of one bird's beak is due to genes. It describes variation within a particular population in a particular environment.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

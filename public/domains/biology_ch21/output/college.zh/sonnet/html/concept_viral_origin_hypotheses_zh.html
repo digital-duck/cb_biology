@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Origin Hypotheses | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viral-origin-hypotheses">Viral Origin Hypotheses</h2>
+<p><strong>病毒起源假说</strong>是解释“病毒从何而来”的几种竞争性理论。病毒几乎没有化石记录，科学家只能依靠基因序列、蛋白质结构和现存生物间的关系来推断。</p>
+<p>| 假说 | 核心主张 | 主要支持证据 | 主要困难 | |---|---|---|---| | <strong>退化假说</strong>（还原假说） | 病毒由寄生性细胞不断丢失基因演化而来 | 巨型病毒（如拟菌病毒）体型大，带有部分翻译相关基因 | 难以解释衣壳如何产生；小型病毒与细胞差异极大 | | <strong>逃逸假说</strong>（渐进假说） | 细胞内的可移动遗传元件获得“离开细胞”的能力 | 逆转录转座子与逆转录病毒结构相似 | 许多衣壳蛋白找不到明确的细胞来源 | | <strong>病毒先行假说</strong> | 病毒样复制子早于现代细胞，可能源自 RNA 世界 | 一些病毒标志性基因广泛存在于不同病毒中，细胞中却无近缘对应物 | 现存病毒都依赖细胞复制 |</p>
+<p>这三种假说并不完全互斥。病毒很可能有<strong>多个起源</strong>：不同类群走过不同道路。例如，有一种综合观点认为，古老的复制基因来自前细胞时代，而衣壳蛋白是后来多次从细胞中“借来”的。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> LTR 逆转录转座子含有 <em>gag</em> 和 <em>pol</em> 基因，能在基因组内“复制—粘贴”；逆转录病毒除这两者外，通常还有编码包膜蛋白的 <em>env</em> 基因。这最支持哪种假说？</p>
+<p><strong>分析：</strong></p>
+<li>共有 <em>gag</em>、<em>pol</em> 且排列相似，说明二者很可能有共同祖先。</li>
+<li><em>env</em> 使病毒颗粒能进入其他细胞。转座子一旦获得它，就可能从“细胞内移动”变为“细胞间传播”。</li>
+<li>因此，这一证据支持<strong>逃逸假说</strong>。</li>
+<p><strong>注意：</strong> 相似性本身不能说明演化方向，因为逆转录病毒丢失 <em>env</em> 也会变得像转座子。判断方向还需要系统发生树；而且该结论只适用于这一类病毒，不能推广到所有病毒。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者发现一种巨型病毒携带多个氨酰 tRNA 合成酶基因，于是断言它是由细胞退化而来的。如何检验？</p>
+<p><strong>解题思路：</strong> 先列出两种解释的不同预测，再用数据区分。</p>
+<li>若这些基因是<strong>祖先细胞的遗留</strong>，它们应具有大体一致的演化历史，在系统发生树上常位于同一细胞谱系附近或其基部。</li>
+<li>若是通过<strong>水平基因转移</strong>陆续获得的，不同基因应分别嵌在不同宿主类群的分支内部。</li>
+<p>假如结果显示，一个基因最接近变形虫，另一个最接近植物，第三个最接近细菌，那么“陆续获得”是更合理的解释，原断言缺乏支持。</p>
+<p><strong>自测：</strong> 某病毒的衣壳蛋白与一种细胞蛋白具有相似的三维折叠，能否据此否定病毒先行假说？</p>
+<p><strong>参考答案：</strong> 不能。首先要排除趋同演化，并判断转移方向（细胞→病毒，还是病毒→细胞）。即使衣壳确实来自细胞，病毒的复制基因仍可能有更古老的起源。解题时应区分“某个基因的起源”与“整个病毒的起源”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

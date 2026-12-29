@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gastropod Torsion | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gastropod-torsion">Gastropod Torsion</h2>
+<p><strong>定义</strong> 腹足类扭转（torsion）是腹足纲动物（如蜗牛、海螺）在胚胎或幼体（面盘幼虫）阶段发生的一种发育过程：内脏团连同外套膜和壳，相对于头足部<strong>逆时针</strong>（从背面观察）旋转约 $180^\circ$。结果是原本位于身体后方的外套腔、鳃和肛门转到前方，靠近头部上方。</p>
+<p>注意区分两个概念：<strong>扭转</strong>是内脏团相对头足部的旋转；<strong>螺旋卷曲</strong>（coiling）是壳和内脏团盘绕成螺旋形。二者是相互独立的现象。</p>
+<p>扭转的主要后果有：</p>
+<li>左右两侧的内脏器官位置互换；</li>
+<li>两条侧脏神经索交叉成“8”字形（扭神经状态，streptoneury）；</li>
+<li>肛门和排泄孔开口于头部附近，带来潜在的“污损”（fouling）问题。</li>
+<p>许多类群用单向水流、壳缝或孔洞排出废物，以缓解污损。部分类群（如许多后鳃类海蛞蝓）还发生不同程度的<strong>反扭转</strong>（detorsion）。</p>
+<pre class="mermaid">flowchart LR
+    A["扭转前：外套腔与肛门在后方"] --> B["内脏团逆时针旋转约180度"]
+    B --> C["外套腔与肛门位于头部上方"]
+    B --> D["神经索交叉成8字形"]
+    C --> E["潜在污损问题"]
+    C --> F["头部可先缩入外套腔"]</pre>
+<p><em>图：扭转引起的主要结构变化及其功能影响。</em></p>
+<p><strong>例题</strong> 某幼虫扭转前，一个鳃原基位于身体<strong>右后方</strong>。经 $180^\circ$ 扭转后，它在哪里？</p>
+<p><strong>解</strong>：在水平面内旋转 $180^\circ$，前后和左右同时颠倒：后变前，右变左。因此它位于<strong>左前方</strong>。这正是“器官左右互换”的来源。（真实发育中还可能有器官退化或不对称生长，此处只考虑旋转。）</p>
+<p><strong>解题应用</strong> 研究者发现一种海生腹足动物：成体肛门位于身体右侧中后部，神经索不交叉；但其面盘幼虫的肛门曾位于头部上方。如何解释？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>看幼虫</strong>：肛门位于头部上方，说明扭转确实发生过。</li>
+<li><strong>看成体</strong>：肛门后移、神经索解开，说明之后发生了部分逆向旋转。</li>
+<li><strong>下结论</strong>：最合理的解释是<strong>部分反扭转</strong>，而不是“从未扭转”。</li>
+<li><strong>检验假设</strong>：可连续观察发育各阶段肛门的位置，或比较近缘种的胚胎发育。</li>
+<p><strong>要点</strong>：判断一个类群是否经历过扭转，不能只看成体形态，还要结合发育过程与系统发育证据。关于扭转的适应意义（例如让头部能先缩入壳内受到保护），目前仍是有争议的假说。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

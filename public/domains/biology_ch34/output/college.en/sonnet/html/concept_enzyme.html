@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="enzyme">Enzyme</h2>
-<p><strong>Definition.</strong> An enzyme is a protein that speeds up (catalyzes) a specific chemical reaction without being consumed in the process. In digestion, enzymes break the bonds holding large food macromolecules — starches, proteins, and fats — together, splitting them into smaller units small enough to cross the intestinal lining and enter the bloodstream. Each enzyme has an active site, a pocket shaped to fit only its target molecule (the substrate), much like a specific key fits a specific lock. This specificity means the body needs a different enzyme for each type of macromolecule: amylase for starch, proteases (like pepsin and trypsin) for protein, and lipases for fat.</p>
-<p><strong>Worked example.</strong> Consider a slice of bread sitting in your mouth. Saliva contains amylase, which binds to starch molecules — long chains of glucose units — and cleaves the bonds linking them, releasing shorter chains and eventually individual sugar units. If you chew the bread longer, you may notice it starts to taste faintly sweet; this is amylase converting starch into simpler sugars in real time. The reaction would occur without amylase, but at a negligible rate — enzymes typically increase reaction speed by factors of a million or more by lowering the activation energy required for the bond-breaking step, without changing the products formed.</p>
-<p><strong>Problem-solving application.</strong> Suppose a patient's stool sample shows undigested fat, and a doctor suspects a pancreatic enzyme deficiency. Which enzyme should be tested first, and why? Since fat digestion depends specifically on lipase (produced mainly by the pancreas), a clinician would check pancreatic lipase levels rather than amylase or protease, because enzyme specificity means each digestive problem points to a particular missing catalyst. This same logic applies broadly: lactose intolerance arises from insufficient lactase (needed to split lactose into glucose and galactose), and certain infant formulas are engineered around which enzymes a newborn's gut has not yet begun producing. Recognizing that enzymes are substrate-specific — not general-purpose digestive aids — lets you diagnose or design around a digestive bottleneck by asking "which macromolecule isn't being broken down, and which enzyme is responsible for that exact bond?"</p>
+<p>An <strong>enzyme</strong> is a biological catalyst, usually a protein, that speeds up a reaction by lowering its activation energy, $E_a$. It is not consumed, so one molecule can act repeatedly. A substrate binds at the enzyme's <strong>active site</strong>, which stabilizes the high-energy transition state. The enzyme does <em>not</em> change the reaction's free energy change, $\Delta G$, or its equilibrium constant. It speeds the forward and reverse reactions by the same factor, so equilibrium is reached sooner but lies in the same place.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>An enzyme lowers $E_a$ from 75 to 42 kJ/mol at body temperature (310 K). How much faster is the reaction?</p>
+<p>The Arrhenius equation is $k = Ae^{-E_a/RT}$. Assuming $A$ is unchanged,</p>
+$$\frac{k_{\text{cat}}}{k_{\text{uncat}}} = e^{\Delta E_a/RT} = e^{33{,}000/(8.314 \times 310)} = e^{12.8} \approx 3.6 \times 10^5$$
+<p>Here $k_{\text{cat}}$ and $k_{\text{uncat}}$ are the rate constants with and without the enzyme. A modest drop in energy produces a huge gain in speed because the dependence is exponential. A reaction that took 100 hours would now take about 1 second.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>For many enzymes, the initial rate $v$ depends on substrate concentration $[S]$ according to the Michaelis–Menten equation:</p>
+$$v = \frac{V_{\max}[S]}{K_m + [S]}$$
+<p>$V_{\max}$ is the rate at saturation, and $K_m$ is the substrate concentration giving half of $V_{\max}$.</p>
+<p><strong>Problem:</strong> An enzyme has $V_{\max} = 100$ µmol/min and $K_m = 2.0$ mM. Adding a reversible inhibitor cuts the rate at $[S] = 2.0$ mM from 50 to 25 µmol/min. At $[S] = 200$ mM, the inhibited rate is 97 µmol/min. What type of inhibitor is it?</p>
+<p><strong>Strategy:</strong> Check whether excess substrate overcomes the inhibition.</p>
+<li>At high $[S]$, the rate recovers to nearly $V_{\max}$. This indicates <strong>competitive inhibition</strong>, in which the inhibitor and substrate compete for the active site.</li>
+<li>Competitive inhibitors raise the apparent $K_m$. Solve $25 = \dfrac{100(2.0)}{K_m' + 2.0}$ to get $K_m' = 6.0$ mM.</li>
+<li>Check: $v = \dfrac{100(200)}{6.0 + 200} \approx 97$ µmol/min, which matches the data.</li>
+<p>A pure noncompetitive inhibitor, which binds elsewhere and lowers $V_{\max}$, would have limited the rate to about 50 µmol/min no matter how much substrate was added.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

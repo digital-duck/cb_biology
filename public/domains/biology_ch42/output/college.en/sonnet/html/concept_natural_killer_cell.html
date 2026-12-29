@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural Killer Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="natural-killer-cell">Natural Killer Cell</h2>
+<p>A <strong>natural killer (NK) cell</strong> is a lymphocyte of the innate immune system that kills virus-infected and tumor cells without needing prior exposure to a specific antigen. Its decision rests on a balance between two kinds of surface receptors:</p>
+<li><strong>Inhibitory receptors</strong> (such as KIRs in humans and CD94/NKG2A) recognize MHC class I molecules, which nearly all healthy nucleated cells display.</li>
+<li><strong>Activating receptors</strong> (such as NKG2D) recognize stress-induced ligands that appear on infected or transformed cells.</li>
+<p>Many viruses and tumors reduce MHC I to hide from cytotoxic T cells, which need it to see antigen. This removes the NK cell's "stop" signal, a condition called <strong>missing self</strong>. Killing generally also requires a "go" signal. The NK cell then releases <strong>perforin</strong>, which forms pores in the target membrane, and <strong>granzymes</strong>, which enter the target and trigger apoptosis. NK cells also secrete interferon-γ, which activates macrophages.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A herpesvirus infects a fibroblast and blocks transport of MHC I to the surface. The infected cell also displays stress ligands. How do cytotoxic T cells and NK cells respond?</p>
+<p><strong>Solution:</strong></p>
+<li>A cytotoxic ($CD8^+$) T cell must recognize viral peptide bound to MHC I. With little MHC I present, it detects the cell poorly.</li>
+<li>The NK cell's inhibitory receptors find few MHC I partners, so inhibition is weak.</li>
+<li>NKG2D binds the stress ligands, providing activation.</li>
+<li>Activation outweighs inhibition, and the NK cell releases perforin and granzymes.</li>
+<p>The two cell types are complementary: evading one can expose the target to the other.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Researchers incubate NK cells with three target cell lines. Predict which is killed most.</p>
+<p>| Target | MHC I | Stress ligands | |---|---|---| | A | High | Low | | B | Low | High | | C | High | High |</p>
+<p><strong>Approach:</strong> Assess each signal separately, then compare them.</p>
+<li><strong>A:</strong> Strong inhibition and little activation, so the cell is spared. This models a healthy cell.</li>
+<li><strong>B:</strong> Weak inhibition and strong activation, so killing is highest.</li>
+<li><strong>C:</strong> Both signals are strong. The outcome depends on their relative strengths, so some killing may occur, but less than for B.</li>
+<p><strong>Extension:</strong> Suppose you add an antibody that blocks the inhibitory receptors without activating or depleting the NK cells. Killing of C should rise because its "stop" signal can no longer be received. Killing of A should remain low, since it offers little activation. This reasoning underlies checkpoint-blocking therapies being studied to boost NK cell attacks on tumors.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

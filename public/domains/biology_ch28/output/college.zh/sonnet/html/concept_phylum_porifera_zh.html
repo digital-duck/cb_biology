@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phylum Porifera | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phylum-porifera">Phylum Porifera</h2>
+<p><strong>多孔动物门</strong>（Porifera，即海绵）是一类结构简单、营固着生活的滤食性无脊椎动物。它们没有真正的组织和器官，生命活动由几类特化细胞分工完成：</p>
+<li><strong>领细胞</strong>（choanocyte）：摆动鞭毛驱动水流，并用"领"（微绒毛环）截留食物颗粒。</li>
+<li><strong>扁平细胞</strong>（pinacocyte）：覆盖体表。</li>
+<li><strong>变形细胞</strong>（amoebocyte）：在胶状的中胶层中运输养分，可分化为其他细胞，有些还能分泌骨针。</li>
+<p>支撑身体的是钙质或硅质<strong>骨针</strong>，以及<strong>海绵质纤维</strong>。水从众多<strong>入水小孔</strong>进入，流经水沟系，再从<strong>出水口</strong>排出。摄食依靠细胞内消化，气体交换和排泄依靠扩散，因此水流就是海绵的"生命线"。</p>
+<p>水沟系按复杂程度分为三型：单沟型、双沟型和复沟型。复杂程度越高，领细胞的分布面积越大，滤水能力越强。</p>
+<h3 id="例题">例题</h3>
+<p>某海绵出水口的横截面积为 $0.5\ \text{cm}^2$，出水速度为 $8\ \text{cm/s}$。其全部领细胞室的总横截面积为 $2000\ \text{cm}^2$。求每小时滤水量和水流经领细胞室的速度。</p>
+<p><strong>解：</strong> 体积流量为</p>
+$$Q = A v = 0.5 \times 8 = 4\ \text{cm}^3/\text{s}$$
+<p>每小时滤水量为 $4 \times 3600 = 14400\ \text{cm}^3$，即 $14.4\ \text{L}$。</p>
+<p>水近似不可压缩，流经领细胞室的总流量等于出水口流量：</p>
+$$v_{\text{室}} = \frac{Q}{A_{\text{室}}} = \frac{4}{2000} = 0.002\ \text{cm/s}$$
+<p><strong>生物学意义：</strong> 水在领细胞室中流得很慢，有利于捕获食物和交换物质；在出水口流得很快，可把废水喷向远处，减少重复过滤。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 两个海绵体积相近，甲为单沟型，乙为复沟型。哪一个更可能长得更大？为什么？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找限制因素：</strong> 食物和氧气的供应取决于滤水量。</li>
+<li><strong>比较结构：</strong> 单沟型的领细胞只衬在中央腔内壁。体积增大时，需要供养的细胞大致按长度的三次方增加，而内壁面积大致只按平方增加。</li>
+<li><strong>得出结论：</strong> 复沟型把领细胞分布在大量微小的鞭毛室中，单位体积内的过滤面积大得多，因此<strong>乙</strong>更可能长得更大。</li>
+<p><strong>迁移练习：</strong> 若泥沙堵塞了部分入水小孔，请沿"流量下降 → 食物与氧气减少 → 生长和繁殖受影响"的链条，推断沿岸施工对海绵群落的影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

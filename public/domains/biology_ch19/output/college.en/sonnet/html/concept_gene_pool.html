@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,15 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="gene-pool">Gene Pool</h2>
-<p>A gene pool is the complete set of genes and their alleles (alternative versions of a gene) carried by every individual in a population or species at a given time. It is not a physical place but a statistical concept: think of it as the total genetic "inventory" available to be passed on to the next generation. The size and diversity of a gene pool determine how much raw material evolution has to work with — richer variation means greater potential to adapt to new conditions, while a shrunken gene pool limits future options.</p>
-<p><strong>Worked example.</strong> Suppose a population of 500 ladybugs has a single gene controlling wing-case color, with two alleles: $R$ (red, dominant) and $r$ (spotted, recessive). If genotype counts are 320 $RR$, 150 $Rr$, and 30 $rr$, the total number of alleles in the gene pool is $2 \times 500 = 1000$. The frequency of allele $R$ is</p>
-$$
-p = \frac{2(320) + 150}{1000} = \frac{790}{1000} = 0.79,
-$$
-<p>and the frequency of $r$ is $q = 1 - p = 0.21$. These frequencies — not the raw counts — are what define the gene pool's composition, and they are the quantities that change (or stay stable, under Hardy-Weinberg equilibrium) from one generation to the next.</p>
-<p><strong>Problem-solving application.</strong> Ecologists and conservation biologists use gene pool frequencies to diagnose population health. Suppose an isolated population of 40 mountain foxes is threatened by habitat fragmentation. Genetic sampling shows that a coat-color allele found in 15% of a nearby, larger population is entirely absent from this isolated group. This signals a reduced gene pool — likely from a founder effect or genetic drift — which lowers the population's capacity to respond to disease or climate shifts. A conservation plan might calculate the minimum number of individuals needed to reintroduce from the larger population to restore allele frequencies closer to $p \approx 0.15$, using the same frequency formula above applied to combined population counts. This illustrates why gene pool analysis is not just descriptive: it directly informs decisions in breeding programs, endangered species management, and even public health tracking of allele frequencies linked to genetic disorders in human populations.</p>
+<p>A <strong>gene pool</strong> is the complete collection of alleles (gene variants) at all genes among the members of a population. The term can also describe an entire species, but biologists usually apply it to a population: a group of individuals of one species that can interbreed. You can picture it as the genetic supply from which the next generation is drawn.</p>
+<p>A gene pool is described using <strong>allele frequencies</strong>, the proportion of all copies of a gene that are a particular allele. In diploid organisms each individual carries two copies of each autosomal gene, so a population of $N$ individuals has $2N$ copies. A pool with several common alleles has high genetic diversity. An allele with a frequency of 1.0 is <em>fixed</em>, meaning there is no variation at that gene.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In a population of 500 beetles, allele $A$ (green) is dominant to allele $a$ (brown). There are 320 $AA$, 160 $Aa$, and 20 $aa$ beetles. What are the allele frequencies?</p>
+<p>The pool contains $2 \times 500 = 1000$ allele copies. Each homozygote contributes two copies of its allele, and each heterozygote contributes one of each.</p>
+$$p = f(A) = \frac{2(320) + 160}{1000} = 0.80$$
+$$q = f(a) = \frac{2(20) + 160}{1000} = 0.20$$
+<p>As a check, $p + q = 1$. Notice that only 4% of beetles are brown, yet 20% of the alleles are $a$. Most copies of $a$ are hidden in green heterozygotes.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Fifty brown ($aa$) beetles migrate into this population. How does the gene pool change?</p>
+<p><strong>Step 1: Count the new total.</strong> There are now 550 beetles, or 1100 allele copies.</p>
+<p><strong>Step 2: Recount each allele.</strong> The migrants add 100 copies of $a$, raising it from 200 to 300. The number of $A$ copies stays at 800.</p>
+<p><strong>Step 3: Calculate frequencies.</strong></p>
+$$p = \frac{800}{1100} \approx 0.73 \qquad q = \frac{300}{1100} \approx 0.27$$
+<p><strong>Step 4: Interpret.</strong> Allele frequencies changed, so the population has evolved. This movement of alleles between populations is called <strong>gene flow</strong>.</p>
+<p><strong>Step 5: Predict.</strong> If the beetles now mate randomly and the other Hardy-Weinberg conditions hold (large population, no selection, mutation, or further migration), the expected frequency of brown offspring is $q^2 \approx (0.27)^2 \approx 0.074$, or about 7%.</p>
+<p>When solving gene pool problems, count <strong>alleles</strong>, not just individuals or visible traits. Then ask which process could change those counts: mutation, gene flow, natural selection, or genetic drift (random change, strongest in small populations).</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

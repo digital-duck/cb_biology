@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="meiosis-i">Meiosis I</h2>
-<p>Meiosis I is the division that reduces a diploid cell (chromosome number $2n$) to two cells with half as many chromosomes ($n$), though each chromosome still consists of two sister chromatids at this stage. The key event is that this division separates <em>homologous chromosomes</em>—the maternal and paternal copies of each chromosome—rather than separating the sister chromatids within a single chromosome. That distinction is what separates meiosis I from mitosis and from meiosis II, both of which split sister chromatids apart.</p>
-<p>The process unfolds in four phases. In prophase I, each homologous chromosome finds and pairs closely with its partner along its full length. While paired, the two chromosomes can physically trade matching segments of DNA with each other, producing chromosomes that carry new combinations of alleles not present in either parent chromosome. In metaphase I, the paired homologs line up at the cell's equator; critically, which homolog of each pair faces which pole is random and independent of how every other pair is arranged. In anaphase I, whole homologous chromosomes—each still made of two sister chromatids—are pulled to opposite poles. In telophase I, the cell divides into two daughter cells, each now carrying half the original chromosome number, though the chromosomes are still duplicated.</p>
-<p><strong>Worked example.</strong> Suppose a human cell (2n = 46, so 23 homologous pairs) enters meiosis I. Because the orientation of each pair at metaphase I is random and independent, the resulting cells can end up with $2^{23}$ (over 8 million) different combinations of maternal and paternal chromosomes—before the DNA-swapping in prophase I is even factored in. This random sorting is the main engine of genetic variation, more powerful than mutation alone for reshuffling existing alleles.</p>
-<p><strong>Problem-solving application.</strong> If a species has 8 chromosomes (2n = 8, so n = 4 homologous pairs), how many genetically distinct combinations can arise from this random sorting alone during meiosis I? Since each of the 4 pairs independently sends one homolog to a given pole, the number of combinations is $2^4 = 16$. This calculation—$2^n$ for $n$ homologous pairs—lets you quickly estimate the variation-generating potential of meiosis in any organism, before factoring in the additional variation from DNA exchange between homologs.</p>
+<p><strong>Meiosis I</strong> is the first division of meiosis. In it, homologous chromosomes (one maternal, one paternal) separate into two cells. Because each daughter cell receives only one member of each pair, ploidy drops from diploid ($2n$) to haploid ($n$). Each chromosome still consists of two sister chromatids.</p>
+<p>The stages are:</p>
+<li><strong>Prophase I:</strong> Homologs pair up closely, and non-sister chromatids exchange segments. The points of exchange hold the partners together.</li>
+<li><strong>Metaphase I:</strong> Homologous pairs line up at the cell's equator. Each pair's orientation is random and independent of the other pairs.</li>
+<li><strong>Anaphase I:</strong> Homologs move to opposite poles. Sister chromatids stay joined at their centromeres.</li>
+<li><strong>Telophase I and cytokinesis:</strong> Two haploid cells form.</li>
+<pre class="mermaid">flowchart LR
+    A["Diploid cell after S phase"] --> B["Prophase I: homologs pair and exchange segments"]
+    B --> C["Metaphase I: homolog pairs align"]
+    C --> D["Anaphase I: homologs separate"]
+    D --> E["Two haploid cells, chromatids still paired"]</pre>
+<p><em>The sequence of meiosis I, from a replicated diploid cell to two haploid cells.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A fruit fly has $2n = 8$. How many chromosomes and chromatids are in each cell before and after meiosis I?</p>
+<p><strong>Before:</strong> After S phase there are 8 chromosomes, each with 2 chromatids, for 16 chromatids. These form $n = 4$ homologous pairs.</p>
+<p><strong>After:</strong> Each daughter cell has 4 chromosomes and 8 chromatids.</p>
+<p>Count chromosomes by counting centromeres. The number is halved even though each chromosome remains duplicated.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Ignoring segment exchange, how many chromosome combinations can a human ($n = 23$) produce through the random orientation of pairs?</p>
+<p>Each homologous pair can orient two ways, independently of the others, so the number is</p>
+$$2^{23} = 8{,}388{,}608$$
+<p>Segment exchange raises this number enormously by creating new allele combinations within chromosomes.</p>
+<p><strong>Problem:</strong> In a fruit fly, one homologous pair fails to separate during anaphase I, and meiosis II proceeds normally. What gametes result?</p>
+<p>One cell from meiosis I receives both homologs, giving it 5 chromosomes, while the other receives 3. Meiosis II separates sister chromatids, so the four gametes contain 5, 5, 3, and 3 chromosomes. All four are abnormal.</p>
+<p><strong>Strategy:</strong> For any meiosis problem, track homologs and sister chromatids separately. Homologs part in meiosis I; sister chromatids part in meiosis II.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

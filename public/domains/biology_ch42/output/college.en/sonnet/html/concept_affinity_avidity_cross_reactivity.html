@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affinity Avidity Cross Reactivity | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="affinity-avidity-cross-reactivity">Affinity Avidity Cross Reactivity</h2>
+<p><strong>Affinity</strong> is the strength of binding between <em>one</em> antigen-binding site and <em>one</em> epitope (the part of an antigen the antibody recognizes). Binding is noncovalent and reversible, so it is described by the dissociation constant:</p>
+$$K_d = \frac{[\text{Ab site}][\text{Ag}]}{[\text{Ab site·Ag}]}$$
+<p>A <strong>smaller</strong> $K_d$ means <strong>higher</strong> affinity. $K_d$ also equals the free antigen concentration at which half the binding sites are occupied.</p>
+<p><strong>Avidity</strong> is the overall binding strength when several sites attach to the same target. IgG has two binding sites, while secreted pentameric IgM has ten. If one site lets go, the others hold the antibody nearby, so the released site can quickly rebind. Avidity depends on affinity, the number of sites engaged, and the spacing and flexibility of sites and epitopes.</p>
+<p><strong>Cross-reactivity</strong> occurs when an antibody binds an antigen other than the one that triggered its production, usually because the two share an identical or structurally similar epitope.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Antibody X has $K_d = 10^{-9}$ M and antibody Y has $K_d = 10^{-7}$ M. What fraction of each antibody's sites is occupied at a free antigen concentration of $10^{-8}$ M?</p>
+<p>For independent sites, the fraction occupied is</p>
+$$\theta = \frac{[\text{Ag}]}{K_d + [\text{Ag}]}$$
+<li><strong>X:</strong> $\theta = 10^{-8} / (10^{-9} + 10^{-8}) \approx 0.91$</li>
+<li><strong>Y:</strong> $\theta = 10^{-8} / (10^{-7} + 10^{-8}) \approx 0.09$</li>
+<p>A 100-fold difference in affinity produces about 91% occupancy versus 9% under identical conditions.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> Early in an infection, a patient's IgM binds strongly to a virus covered in repeated epitopes, yet each isolated IgM site binds weakly. The IgM also gives a positive result in a test for a related virus. How can you explain this?</p>
+<li><strong>Separate the levels of binding.</strong> Weak single-site binding means low affinity. Strong binding to the whole virus reflects high avidity from multiple attachments.</li>
+<li><strong>Explain the second positive.</strong> The related virus may carry a similar epitope, so cross-reactivity is likely. A positive result alone does not prove which virus is present.</li>
+<li><strong>Design a follow-up.</strong> Add increasing amounts of each virus's soluble antigen as a competitor, then measure binding to the original target. The antigen that inhibits binding at a lower concentration is generally bound more tightly. Testing a second blood sample weeks later can also show which virus-specific antibody level rises.</li>
+<p><strong>Check your reasoning:</strong> Cross-reactivity describes <em>what else</em> an antibody binds, not necessarily how weakly. It can be harmful, as in rheumatic fever, where antibodies against streptococci also attack heart tissue. It can also be protective: immunity to cowpox protects against smallpox.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

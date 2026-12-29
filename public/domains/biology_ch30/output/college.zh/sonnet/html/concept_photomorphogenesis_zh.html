@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photomorphogenesis | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="photomorphogenesis">Photomorphogenesis</h2>
+<p><strong>光形态建成</strong>（photomorphogenesis）是指光作为<strong>环境信号</strong>调控植物生长和发育的过程。这里的光传递的是“周围环境如何”的信息，与光合作用中作为能量来源的角色不同。</p>
+<p>黑暗中萌发的幼苗表现为<strong>暗形态建成</strong>（黄化）：下胚轴细长、顶端弯钩闭合、子叶不展开、不积累叶绿素，把储备用于尽快“钻出土面”。见光后，下胚轴伸长受抑，弯钩打开，子叶展开并变绿。</p>
+<p>| 光受体 | 主要感受光 | 典型功能 | |---|---|---| | 光敏色素（phytochrome） | 红光、远红光 | 种子萌发、去黄化、避荫反应 | | 隐花色素（cryptochrome） | 蓝光、UV-A | 抑制下胚轴伸长、调节生物钟和开花 | | 向光素（phototropin） | 蓝光、UV-A | 向光性、气孔开放、叶绿体运动 |</p>
+<p>光敏色素有两种可互相转换的构象：Pr 吸收红光（约 $660\ \text{nm}$）后变为 Pfr；Pfr 吸收远红光（约 $730\ \text{nm}$）后变回 Pr。</p>
+$$\text{Pr} \underset{\text{远红光}}{\overset{\text{红光}}{\rightleftharpoons}} \text{Pfr}$$
+<p>Pfr 通常是活性形式，它进入细胞核，促使抑制光形态建成的转录因子（PIFs）失活或降解，从而改变基因表达。</p>
+<h3 id="例题-莴苣种子会萌发吗">例题：莴苣种子会萌发吗？</h3>
+<p>对吸水的需光型莴苣种子依次给予短暂闪光（R 为红光，FR 为远红光），之后置于黑暗中。判断以下处理的结果：① R；② R→FR；③ R→FR→R。</p>
+<p><strong>分析：</strong> 在连续的短闪光中，最后一次闪光决定光敏色素的主要状态。</p>
+<li>① 以 R 结束，Pfr 多，<strong>萌发率高</strong>。</li>
+<li>② 以 FR 结束，Pfr 大多变回 Pr，<strong>萌发率低</strong>。</li>
+<li>③ 以 R 结束，<strong>萌发率高</strong>。</li>
+<p>注意前提：FR 必须紧随 R 给予。若间隔数小时，Pfr 可能已启动下游反应，远红光就难以逆转结果。</p>
+<h3 id="解题应用-推断缺陷的光受体">解题应用：推断缺陷的光受体</h3>
+<p><strong>问题：</strong> 某拟南芥突变体在红光下下胚轴异常长，在蓝光下长度与野生型相同，并能正常向蓝光弯曲。最可能缺失哪种光受体？</p>
+<p><strong>推理步骤：</strong></p>
+<li>红光下“看不见光”，提示光敏色素通路受损。</li>
+<li>蓝光抑制伸长正常，说明隐花色素功能基本完好。</li>
+<li>向光弯曲正常，说明向光素功能基本完好。</li>
+<p><strong>结论：</strong> 最可能是光敏色素 B（phyB）缺陷。要进一步验证，可检测 <em>PHYB</em> 基因，或导入正常基因，观察表型能否恢复。</p>
+<p><strong>迁移思考：</strong> 植物冠层下的叶片吸收了大量红光，却让较多远红光透过，因此红光与远红光之比下降，Pfr 比例随之降低。喜阳植物会加快茎伸长以争夺阳光，即<strong>避荫反应</strong>。这也解释了为什么作物种植过密时容易徒长、倒伏。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

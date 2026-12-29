@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Whole Genome Sequencing | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="whole-genome-sequencing">Whole Genome Sequencing</h2>
+<p><strong>全基因组测序</strong>（whole genome sequencing, WGS）是测定一个生物体几乎全部 DNA 序列的技术，包括编码蛋白质的外显子，也包括内含子、调控区等非编码区域。常见的短读长流程是：提取 DNA → 打断成小片段 → 大量并行测序得到“读段”（read）→ 比对到参考基因组 → 找出差异（变异）。</p>
+<p>由于读段随机分布且测序会出错，每个位置需要被多次读取。平均<strong>测序深度</strong>为：</p>
+$$C=\frac{N\times L}{G}$$
+<p>其中 $N$ 为读段数，$L$ 为读段长度，$G$ 为基因组大小。</p>
+<h3 id="例题">例题</h3>
+<p>人类单倍体基因组约 $3.1\times10^9$ bp。若读长为 150 bp，要达到 $30\times$ 深度，需要多少条读段？</p>
+$$N=\frac{C\times G}{L}=\frac{30\times 3.1\times10^9}{150}=6.2\times10^8$$
+<p>即约 6.2 亿条读段。若采用双端测序（每个片段从两端各读 150 bp），则需约 3.1 亿个片段。注意，$30\times$ 只是<strong>平均值</strong>，有些区域的实际深度会低得多。</p>
+<h3 id="解题应用-寻找致病变异">解题应用：寻找致病变异</h3>
+<p>一名患儿有不明原因的癫痫，父母均健康。医生对三人同时测序（“家系三人组”分析），筛选后得到三类候选变异：</p>
+<p>| 候选 | 患儿 | 父亲 | 母亲 | |---|---|---|---| | 甲：基因 1 | 杂合（30 条读段中 14 条含变异） | 无 | 无 | | 乙：基因 2 | 杂合 | 杂合 | 无 | | 丙：基因 3（两个不同位点） | 两处均杂合 | 仅携带位点 1 | 仅携带位点 2 |</p>
+<p><strong>问题：哪些值得进一步研究？</strong></p>
+<p><strong>分析思路：</strong></p>
+<li><strong>甲</strong>：变异读段比例 $14/30\approx47\%$，接近杂合子预期的 50%，不像随机测序错误。父母均无，提示<strong>新发突变</strong>；若基因 1 的致病方式为显性，它是有力候选。</li>
+<li><strong>乙</strong>：父亲携带却健康。若该病为完全外显的显性遗传，乙基本可排除。但若存在不完全外显，则不能直接排除。</li>
+<li><strong>丙</strong>：两个变异分别来自父母，位于同一基因的两个拷贝上，构成<strong>复合杂合</strong>。若两者都损害基因功能，符合常染色体隐性遗传。</li>
+<p>因此应优先研究甲和丙，再结合基因功能、人群中的变异频率和患儿症状进行判断。</p>
+<p><strong>结论的边界：</strong> WGS 找到变异不等于确诊。许多变异属于“意义未明”，短读长测序也难以解析长重复序列和某些结构变异。WGS 本身不治病，但明确病因后，可以帮助医生选择药物、安排监测，并为家庭提供遗传咨询。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

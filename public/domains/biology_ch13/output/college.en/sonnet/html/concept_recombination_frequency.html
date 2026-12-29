@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recombination Frequency | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="recombination-frequency">Recombination Frequency</h2>
+<p><strong>Recombination frequency (RF)</strong> is the proportion of offspring carrying a nonparental (recombinant) combination of alleles:</p>
+$$\text{RF} = \frac{\text{number of recombinant offspring}}{\text{total offspring}} \times 100\%$$
+<p>Recombinants for two linked genes arise when an odd number of crossovers occurs between them during meiosis I. An even number can restore the parental combination. RF therefore <em>estimates</em> the amount of crossing over, but it is not the same as the average number of crossovers, and it undercounts them when genes are far apart. RF cannot meaningfully exceed 50%, the value expected for independent assortment. Over short distances, RF is roughly proportional to the distance between genes, so a larger value indicates genes that are farther apart.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In fruit flies, gray body ($b^+$) is dominant to black ($b$), and normal wings ($vg^+$) are dominant to vestigial ($vg$). A $b^+ vg^+ / b\,vg$ female is testcrossed with a $b\,vg / b\,vg$ male:</p>
+<p>| Offspring phenotype | Count | Class | |---|---|---| | Gray, normal | 415 | Parental | | Black, vestigial | 405 | Parental | | Gray, vestigial | 92 | Recombinant | | Black, normal | 88 | Recombinant |</p>
+$$\text{RF} = \frac{92 + 88}{1000} \times 100\% = 18\%$$
+<p>Because 18% is well below 50%, the genes are linked.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Genes $A$, $B$, and $C$ are on one chromosome. Testcrosses give RF values of $A\text{–}B = 7\%$, $B\text{–}C = 12\%$, and $A\text{–}C = 18\%$. What is their order? In an $AC/ac \times ac/ac$ cross producing 500 offspring, how many should be $Ac$?</p>
+<p><strong>Step 1: Find the outside genes.</strong> The largest RF, $A\text{–}C$, identifies the two genes farthest apart. The order is therefore $A\text{–}B\text{–}C$.</p>
+<p><strong>Step 2: Explain the mismatch.</strong> The short intervals sum to $7\% + 12\% = 19\%$, more than the observed 18%. When crossovers occur on both sides of $B$, $A$ and $C$ can remain in their parental combination, so those crossovers go uncounted. The summed value is the better indicator of the distance from $A$ to $C$.</p>
+<p><strong>Step 3: Predict offspring.</strong> To predict offspring counts, use the observed $A\text{–}C$ RF, not the sum:</p>
+$$0.18 \times 500 = 90 \text{ recombinants}$$
+<p>The two recombinant classes, $Ac$ and $aC$, are expected in equal numbers, giving about <strong>45 $Ac$ offspring</strong>.</p>
+<p><strong>Check your approach:</strong> Always identify the parental arrangement first. If the heterozygous parent had been $Ac/aC$, then $Ac$ would be a <em>parental</em> type, with an expected count of $(0.82 \times 500)/2 = 205$.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

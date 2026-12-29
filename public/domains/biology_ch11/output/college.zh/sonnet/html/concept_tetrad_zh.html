@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tetrad | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tetrad">Tetrad</h2>
+<p><strong>定义</strong></p>
+<p>Tetrad（四分体）是减数第一次分裂前期（前期 I）中，一对已复制的同源染色体配对形成的结构，也称二价体（bivalent）。它包含 2 条同源染色体、4 条染色单体。同源染色体先经联会（synapsis）紧密配对，非姐妹染色单体之间可发生交换（crossing over）。联会复合体解体后，交换位点表现为可见的交叉（chiasma）。交叉与姐妹染色单体间的黏连共同把同源染色体连在一起，使它们能在纺锤体上正确排列和分离。</p>
+<p>计数时要分清：<strong>1 个四分体 = 2 条染色体 = 4 条染色单体 = 4 个 DNA 分子</strong>。染色体数目按着丝粒计算。</p>
+<p><strong>例题</strong></p>
+<p>某动物 $2n = 8$。前期 I 的一个细胞中有多少个四分体、染色单体和着丝粒？</p>
+<li>四分体数等于同源染色体对数：$n = 4$。</li>
+<li>染色单体数：$4 \times 4 = 16$。</li>
+<li>着丝粒数等于染色体数：$2n = 8$。姐妹染色单体此时共用着丝粒区域，按一个功能单位计。</li>
+<p>注意：有丝分裂中同源染色体通常不联会，因此不形成四分体。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 基因型为 $AB/ab$ 的个体，两基因位于同一对染色体上。若某个四分体在两基因之间发生一次交换，会产生哪些配子？若 100 个初级精母细胞中有 20 个发生这种单交换，重组率是多少？（假设其余细胞在该区间无交换。）</p>
+<p><strong>分析：</strong> 单次交换只涉及 4 条染色单体中的 2 条非姐妹染色单体。因此，该四分体产生 $AB$、$Ab$、$aB$、$ab$ 各一个，其中一半为重组型。</p>
+<p><strong>计算：</strong> 100 个细胞共产生 400 个精子，其中重组型为 $20 \times 2 = 40$ 个，所以</p>
+$$\text{重组率} = \frac{40}{400} = 10\%$$
+<p>可见，重组率是发生单交换的细胞比例（20%）的一半。两基因相距约 10 个图距单位（cM）。</p>
+<p><strong>解题提示：</strong> 遇到四分体问题，先数同源染色体对数，再追踪每条染色单体。若交换发生在姐妹染色单体之间，由于两者的等位基因通常完全相同，一般不会产生新的基因组合。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

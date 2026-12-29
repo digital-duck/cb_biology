@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eye Anatomy | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="eye-anatomy">Eye Anatomy</h2>
+<p><strong>定义</strong></p>
+<p>眼球解剖结构中负责在光到达视网膜感光细胞之前对其进行聚焦和调节的部分，依光线路径依次为：</p>
+<li><strong>角膜</strong>：透明的前壁，提供眼睛约三分之二的屈光力（约 40 D，全眼约 60 D）。</li>
+<li><strong>房水</strong>：充满角膜与晶状体之间的液体，为无血管的角膜和晶状体供给营养。</li>
+<li><strong>虹膜与瞳孔</strong>：虹膜是有色的肌性环，瞳孔是其中央开口。瞳孔括约肌（副交感神经支配）使瞳孔缩小，瞳孔开大肌（交感神经支配）使瞳孔散大。</li>
+<li><strong>晶状体</strong>：可改变曲度，实现<strong>调节</strong>。看近物时睫状肌收缩，悬韧带松弛，晶状体依靠自身弹性变凸。</li>
+<li><strong>玻璃体</strong>：胶状物质，维持眼球形状并透光。</li>
+<pre class="mermaid">flowchart LR
+    A["光线"] --> B["角膜"] --> C["房水"] --> D["瞳孔（虹膜控制）"] --> E["晶状体"] --> F["玻璃体"] --> G["视网膜"]
+    H["睫状肌"] -->|经悬韧带调节曲度| E</pre>
+<p><em>光线依次穿过眼的屈光与调光结构，最终到达视网膜。</em></p>
+<p><strong>例题</strong></p>
+<p>某正视眼看无穷远时总屈光力约为 60 D。若改看眼前 25 cm 处的书本，晶状体需增加多少屈光力？</p>
+<p>用薄透镜近似，像距（视网膜位置）固定，因此所需的额外屈光力等于物距（以米为单位）的倒数：</p>
+$$\Delta P = \frac{1}{0.25\ \text{m}} = 4\ \text{D}$$
+<p>总屈光力需达到约 64 D。生理过程为：睫状肌收缩 → 悬韧带松弛 → 晶状体变凸。同时瞳孔缩小以增大景深，双眼向内会聚。</p>
+<p><strong>问题解决应用</strong></p>
+<p><strong>情境一</strong>：一位 50 岁的人需要把菜单拿远才能看清，其最大调节力只有 2 D。最近清晰距离为 $d = 1/2 = 0.5$ m。若想在 25 cm 处阅读，还缺 $4 - 2 = 2$ D，因此可配 +2 D 的老花镜。其原因是晶状体随年龄增长而硬化（老视），而不是眼轴改变。</p>
+<p><strong>情境二</strong>：某学生看不清黑板，但看书正常。这提示近视：眼轴过长或屈光力过强，使远处物体成像在视网膜<strong>前方</strong>。若其裸眼最远清晰距离为 0.5 m，应配 $P = -1/0.5 = -2$ D 的凹透镜（忽略镜片与眼的距离）。</p>
+<p><strong>解题思路</strong>：先判断问题出在哪个结构（角膜、晶状体、眼轴还是瞳孔），再判断像落在视网膜的前方还是后方，最后决定用凹透镜（发散）还是凸透镜（会聚）矫正。</p>
+<p><strong>自测</strong>：若用药物阻断副交感神经，瞳孔和调节会怎样？（答案：瞳孔散大，且难以看清近物，因为瞳孔括约肌和睫状肌都受副交感神经支配。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

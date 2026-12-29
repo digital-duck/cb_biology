@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gametogenesis | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gametogenesis">Gametogenesis</h2>
+<p><strong>配子发生</strong>（gametogenesis）是生殖腺中的生殖细胞经有丝分裂增殖、减数分裂和分化，形成单倍体配子的过程。在睾丸中称为<strong>精子发生</strong>，在卵巢中称为<strong>卵子发生</strong>。减数分裂包含一次DNA复制和两次连续分裂，使染色体数由 $2n=46$ 减为 $n=23$，受精后再恢复为 $46$。</p>
+<p>两者的关键差异如下：</p>
+<p>| 比较项 | 精子发生 | 卵子发生 | |---|---|---| | 起始细胞 | 初级精母细胞 | 初级卵母细胞 | | 细胞质分配 | 均等 | 不均等，产生极体 | | 每个起始细胞的产物 | 4个精子 | 1个卵细胞和2～3个极体 | | 时间特点 | 青春期起持续进行 | 胎儿期开始；停滞于减数第一次分裂前期，排卵前恢复，再停滞于减数第二次分裂中期，受精后完成 |</p>
+<p>卵子发生的不均等分裂把大部分细胞质留给一个细胞，为早期胚胎储备养分和细胞器。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 100个初级精母细胞和100个初级卵母细胞若全部顺利完成减数分裂（卵母细胞均受精），各产生多少个有功能的配子？</p>
+<p><strong>解答：</strong></p>
+<li>精子：$100 \times 4 = 400$ 个。精细胞还需经过变形，才成为具有鞭毛和顶体的精子。</li>
+<li>卵细胞：$100 \times 1 = 100$ 个。其余产物是极体，通常退化。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某男性的基因型为 $AaBb$，两对基因位于不同对的常染色体上。不考虑突变：（1）他的<strong>一个</strong>初级精母细胞能产生几种精子？（2）他全部精子理论上有几种？（3）若减数第一次分裂时含 $A/a$ 的同源染色体未分离，结果如何？</p>
+<p><strong>思路：</strong> 先分清问的是“一个细胞”还是“一个个体”，再追踪染色体去向。</p>
+<li>不考虑交叉互换时，一个细胞中的染色体只能按一种方式排列，因此产生4个精子、<strong>2种</strong>基因型，例如 $AB, AB, ab, ab$。若某一基因与着丝粒之间发生交换，则可能得到4种。</li>
+<li>大量细胞中两种排列方式都会出现，故个体可产生 $2^2=4$ 种：$AB, Ab, aB, ab$。</li>
+<li>该细胞产生的2个精子同时含 $A$ 和 $a$（$n+1=24$ 条染色体），另2个缺少该染色体（$n-1=22$ 条）。</li>
+<p><strong>诊断技巧：</strong> 若异常配子同时带有一对<strong>同源染色体</strong>（如 $Aa$），错误发生在减数第一次分裂；若带有两条来自同一<strong>姐妹染色单体</strong>的拷贝（如 $AA$），通常发生在减数第二次分裂。应用此法时，还须考虑交叉互换是否改变了姐妹染色单体上的等位基因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

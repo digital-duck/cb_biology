@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anabolic Pathway | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="anabolic-pathway">Anabolic Pathway</h2>
+<p><strong>合成代谢途径</strong>（anabolic pathway）是一类需要<strong>输入能量</strong>、把简单分子逐步合成为复杂分子的代谢途径。例如，氨基酸连接成蛋白质，葡萄糖连接成糖原。整个过程由一系列酶促反应组成。</p>
+<p>合成反应本身常常是吸能的（$\Delta G > 0$），细胞要把它与放能反应<strong>偶联</strong>，使总 $\Delta G < 0$。能量通常来自 ATP 或 GTP 水解；构建分子所需的还原力常由 NADPH 提供（糖异生使用 NADH）。与之相对，<strong>分解代谢途径</strong>把复杂分子拆开并释放能量。</p>
+<h3 id="例题-合成一分子葡萄糖要花多少能量">例题：合成一分子葡萄糖要花多少能量？</h3>
+<p>肝细胞可通过<strong>糖异生</strong>，用丙酮酸合成葡萄糖，简化的总反应为：</p>
+$$2\,\text{丙酮酸} + 4\,\text{ATP} + 2\,\text{GTP} + 2\,\text{NADH} + 2\,\text{H}^+ \rightarrow \text{葡萄糖} + 4\,\text{ADP} + 2\,\text{GDP} + 6\,\text{P}_i + 2\,\text{NAD}^+$$
+<p><strong>分析：</strong></p>
+<li>产物比原料复杂：两个三碳分子组成一个六碳分子。</li>
+<li>消耗能量：$4 + 2 = 6$ 个高能磷酸键，另用去 2 个 NADH。</li>
+<li>结论：这是合成代谢途径。</li>
+<p>糖酵解把一分子葡萄糖分解为两分子丙酮酸时，只净生成 2 个 ATP。可见糖异生并非糖酵解的简单逆转：它在几个关键步骤改用不同的酶，多投入能量，使合成方向在热力学上可行。</p>
+<h3 id="解题应用-蛋白质合成的能量预算">解题应用：蛋白质合成的能量预算</h3>
+<p><strong>问题：</strong> 合成一条含 100 个氨基酸的多肽链，至少需要多少个高能磷酸键？</p>
+<p><strong>思路：</strong> 按阶段分别计数（采用简化的翻译模型）。</p>
+<li><strong>氨基酸活化：</strong> 每个氨基酸消耗 1 个 ATP（生成 AMP，相当于 2 个高能键），共 $100 \times 2 = 200$。</li>
+<li><strong>起始：</strong> 1 个 GTP。</li>
+<li><strong>延伸：</strong> 100 个氨基酸形成 99 个肽键，每轮延伸消耗 2 个 GTP，共 $99 \times 2 = 198$。</li>
+<li><strong>终止：</strong> 1 个 GTP。</li>
+$$200 + 1 + 198 + 1 = 400$$
+<p>即平均每个氨基酸约需 <strong>4 个高能磷酸键</strong>。</p>
+<p><strong>迁移练习：</strong> 若细胞的 ATP 供应突然减少，蛋白质合成和葡萄糖分解中，哪一个会先受到直接限制？提示：判断哪条途径必须持续“付出”能量，哪条途径最终能“赚回”能量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

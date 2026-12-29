@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemoautotroph | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemoautotroph">Chemoautotroph</h2>
+<p><strong>化能自养生物</strong>（chemoautotroph）是指通过氧化无机物获得能量，并以无机碳（主要是 $\mathrm{CO_2}$）为碳源合成有机分子的生物。名称可以拆开理解："化能"表示能量来自化学反应而非光，"自养"表示能自己固定碳。已知的化能自养生物都是原核生物（细菌和古菌）。</p>
+<p>其代谢分为两个环节：</p>
+<li><strong>获能</strong>：氧化 $\mathrm{H_2}$、$\mathrm{H_2S}$、$\mathrm{NH_3}$ 或 $\mathrm{Fe^{2+}}$ 等电子供体，释放的能量用于合成 ATP。</li>
+<li><strong>固碳</strong>：利用 ATP 和还原力（如 NADH 或 NADPH），经卡尔文循环等途径把 $\mathrm{CO_2}$ 转化为有机物。</li>
+<h3 id="例题演示">例题演示</h3>
+<p>亚硝化单胞菌（<em>Nitrosomonas</em>）生活在土壤和污水中，通过氧化氨获能：</p>
+$$2\,\mathrm{NH_3} + 3\,\mathrm{O_2} \rightarrow 2\,\mathrm{NO_2^-} + 2\,\mathrm{H^+} + 2\,\mathrm{H_2O}$$
+<p><strong>问题</strong>：它完全氧化 $0.50\ \mathrm{mol}$ 氨时，消耗多少氧气？环境的酸碱性如何变化？</p>
+<p><strong>解答</strong>：由化学计量比 $\mathrm{NH_3}:\mathrm{O_2} = 2:3$ 得</p>
+$$n(\mathrm{O_2}) = 0.50 \times \frac{3}{2} = 0.75\ \mathrm{mol}$$
+<p>同时生成 $0.50\ \mathrm{mol}$ 的 $\mathrm{H^+}$，因此若缓冲不足，环境的 pH 会下降。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断生物的营养类型时，依次问两个问题：</p>
+<li><strong>能量从哪里来？</strong> 光为"光能"，化学反应为"化能"。</li>
+<li><strong>碳从哪里来？</strong> $\mathrm{CO_2}$ 为"自养"，现成有机物为"异养"。</li>
+<p><strong>情境</strong>：研究者在无光的深海热液喷口发现一种细菌。它能在只含无机盐、$\mathrm{H_2S}$、$\mathrm{O_2}$ 和 $\mathrm{CO_2}$ 的培养液中生长；去掉 $\mathrm{H_2S}$ 后停止生长。它属于哪种类型？</p>
+<p><strong>分析</strong>：培养在黑暗中进行，且生长依赖 $\mathrm{H_2S}$ 的氧化，说明它是化能型；培养液中唯一的碳源是 $\mathrm{CO_2}$，说明它是自养型。结论：化能自养生物。</p>
+<p><strong>易错提醒</strong>：不要把"不需要阳光"等同于"完全独立于阳光"。上述细菌使用的 $\mathrm{O_2}$ 主要来自光合作用。另外，仅凭"生活在黑暗中"也不能下结论，因为许多黑暗环境中的生物是异养型。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

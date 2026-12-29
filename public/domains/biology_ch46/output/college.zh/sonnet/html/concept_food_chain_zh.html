@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Chain | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="food-chain">Food Chain</h2>
+<p><strong>食物链（food chain）</strong>是一条线性的取食序列，营养物质和能量沿着它从一个生物传递到下一个生物。链的起点通常是<strong>生产者</strong>（如植物、藻类），它们通过光合作用固定能量；其后依次是<strong>初级消费者</strong>（植食动物）、<strong>次级消费者</strong>和<strong>三级消费者</strong>（肉食或杂食动物）。每一个位置称为一个<strong>营养级</strong>。箭头表示能量流动的方向，即从“被吃者”指向“捕食者”。分解者会分解各营养级的遗体和排泄物，使营养元素回到环境中循环利用；能量则最终以热的形式散失，不能循环。</p>
+<pre class="mermaid">flowchart LR
+    S["太阳能"] --> A["青草（生产者）"]
+    A --> B["蝗虫（初级消费者）"]
+    B --> C["青蛙（次级消费者）"]
+    C --> D["蛇（三级消费者）"]
+    D --> E["鹰（四级消费者）"]</pre>
+<p><em>草原食物链：箭头表示能量传递方向。</em></p>
+<p>相邻营养级之间通常只有一部分能量得以传递，因为大量能量用于呼吸作用、随粪便排出，或存在于未被取食的部分。常用的估算值是约 10%（“十分之一定律”），但它只是经验近似，实际效率随生态系统和物种而异。</p>
+<h3 id="例题">例题</h3>
+<p>假设上述草原中青草固定的能量为 $50{,}000\ \text{kJ}$，传递效率均为 10%。蛇能获得多少能量？</p>
+<p>蛇位于第四营养级，从生产者到蛇共传递 3 次：</p>
+$$E_{\text{蛇}} = 50{,}000 \times (0.10)^3 = 50\ \text{kJ}$$
+<p>鹰只能获得约 $5\ \text{kJ}$。这解释了为什么食物链一般不超过四到五个营养级，以及为什么顶级捕食者数量稀少。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>若农药大量杀死青蛙，短期内蝗虫、青草和蛇会如何变化？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找下游猎物：</strong>青蛙减少，蝗虫的捕食压力下降，数量增加。</li>
+<li><strong>继续向下推：</strong>蝗虫增多，青草被大量啃食，生物量减少。</li>
+<li><strong>找上游捕食者：</strong>蛇的食物减少，数量下降。</li>
+<p>这种影响逐级传递的现象称为<strong>营养级联</strong>。需要注意，这一推断假设各物种只有一种食物来源。现实中多条食物链交织成<strong>食物网</strong>，蛇还可能捕食鼠类，实际变化会受到缓冲。</p>
+<p><strong>自测：</strong>若要让鹰获得 $20\ \text{kJ}$ 能量，按 10% 效率，青草至少需固定多少能量？（答案：$20 \div (0.10)^4 = 2 \times 10^5\ \text{kJ}$）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

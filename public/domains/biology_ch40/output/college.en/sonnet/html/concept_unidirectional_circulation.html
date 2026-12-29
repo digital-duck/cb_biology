@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unidirectional Circulation | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="unidirectional-circulation">Unidirectional Circulation</h2>
+<p><strong>Unidirectional circulation</strong>, more precisely called <em>single circulation</em>, is a pattern in which blood passes through the heart only once during each complete trip around the body. In most fishes, the route is</p>
+$$\text{heart} \rightarrow \text{gill capillaries} \rightarrow \text{body capillaries} \rightarrow \text{heart}$$
+<p>The heart has one main atrium and one main ventricle, and it receives and pumps only oxygen-poor blood. Blood picks up $O_2$ and releases $CO_2$ in the gills, then flows directly to the tissues without returning to the heart for another push. Valves keep it moving in one direction.</p>
+<p>The key consequence is that the gills and body are connected <strong>in series</strong>. The same blood flow passes through both, and pressure drops at each capillary bed. Blood therefore reaches the body at lower pressure than it had when it left the heart.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A resting fish has these illustrative blood pressures: 40 mmHg entering the gills, 28 mmHg leaving them, and 1 mmHg returning to the heart. Which region resists flow more, the gills or the body?</p>
+<p>The pressure drop is $40 - 28 = 12$ mmHg across the gills and $28 - 1 = 27$ mmHg across the body. Resistance is $R = \Delta P / Q$, where $Q$ is blood flow. Because $Q$ is the same through both regions,</p>
+$$\frac{R_{\text{body}}}{R_{\text{gill}}} = \frac{27}{12} = 2.25$$
+<p>The body circuit has 2.25 times the resistance of the gill circuit.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A pollutant narrows the gill vessels, raising gill resistance by 50%. If heart output pressure, venous pressure, and body resistance stay unchanged, what happens to blood flow and to the pressure supplying the body?</p>
+<p><strong>Solution:</strong> Treat the original resistances as 12 and 27 units. Gill resistance becomes $12 \times 1.5 = 18$, so total resistance rises from 39 to 45 units. The total pressure difference is still 39 mmHg, so the new flow relative to the original is</p>
+$$\frac{Q_{\text{new}}}{Q_{\text{old}}} = \frac{39}{45} \approx 0.87$$
+<p>Flow falls by about 13%. The pressure leaving the gills is now</p>
+$$1 + 27(0.87) \approx 24.4 \text{ mmHg}$$
+<p>Damage located in the gills therefore reduces blood delivery to the <em>whole body</em>. Narrowed vessels could also hinder oxygen uptake, compounding the problem.</p>
+<p><strong>Strategy:</strong> For any single-circulation question, trace the route in order, identify what changes at each capillary bed (pressure and gas content), and remember that a series circuit carries one shared flow.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

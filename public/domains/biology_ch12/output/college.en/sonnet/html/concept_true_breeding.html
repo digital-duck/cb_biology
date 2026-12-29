@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="true-breeding">True Breeding</h2>
-<p>A <strong>true-breeding</strong> organism is one that, for a specified trait, is homozygous — it carries two identical alleles at the relevant gene locus. Because it has only one version of that gene to pass on, every offspring produced by self-fertilization or by crossing with another identical true-breeding individual will display the exact same trait as the parent, generation after generation. Gregor Mendel's pea plants were true-breeding lines: a purple-flowered strain, crossed with itself over many generations, always yielded purple-flowered offspring, and a white-flowered strain always yielded white. This reliability is precisely what made them useful as experimental material — true-breeding lines act as a known, fixed genetic baseline against which the effects of crossing can be measured.</p>
-<p><strong>Worked example.</strong> Suppose a pea plant is true-breeding for tall stems, genotype $TT$. Self-fertilizing this plant produces a cross $TT \times TT$. The Punnett square has only one possible allele combination for each gamete pair: $T$ from one parent's gamete and $T$ from the other, giving 100% $TT$ offspring — all tall, matching the parent exactly. Contrast this with a heterozygous plant, $Tt$, which is not true-breeding: $Tt \times Tt$ produces $TT$, $Tt$, and $tt$ offspring in a $1:2:1$ genotype ratio, so the offspring generation is genetically mixed rather than uniform.</p>
-<p><strong>Problem-solving application.</strong> True breeding gives you a diagnostic tool: if you self-cross an organism and <em>all</em> of its offspring show the identical trait as the parent across multiple generations, you can infer the parent is homozygous for that trait, even without directly examining its DNA. This is exactly how a breeder or geneticist establishes a "pure line" before starting a controlled cross. For instance, if you're asked to design an experiment testing whether a red-flowered plant is $RR$ or $Rr$, the correct method is to self-pollinate it and examine the offspring: if all offspring are red, the parent is very likely true-breeding ($RR$); if roughly a quarter of offspring are white, the parent must have been heterozygous ($Rr$). This logic — using offspring ratios to infer unknown parental genotypes — is a foundational problem-solving strategy throughout classical genetics.</p>
+<p><strong>True breeding</strong> describes an organism that, when self-fertilized or crossed with another of the same true-breeding line, produces only offspring with the parent's form of a given trait, generation after generation (barring new mutations or unusual environmental effects). The usual explanation is that the organism is <strong>homozygous</strong> for the relevant gene: it carries two identical alleles, such as $PP$ or $pp$, so every gamete receives the same allele. Repeated inbreeding increases homozygosity, which is why highly inbred lines often breed true. The term applies trait by trait; a plant may breed true for flower color but not for height.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In pea plants, purple flowers ($P$) are dominant to white ($p$). A true-breeding purple plant ($PP$) is self-fertilized. All its gametes carry $P$, so every offspring is $PP$ and purple.</p>
+<p>Compare a heterozygous purple plant ($Pp$). It makes $P$ and $p$ gametes in equal proportions:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>About $\tfrac{1}{4}$ of its offspring are expected to be white. Although it looks identical to the $PP$ parent, it does <strong>not</strong> breed true.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A breeder has a black guinea pig. Black ($B$) is dominant to brown ($b$). How can the breeder determine whether it is $BB$ or $Bb$, and therefore whether it will breed true?</p>
+<p><strong>Strategy:</strong> Perform a <strong>test cross</strong> with a brown ($bb$) animal. The brown parent contributes only $b$, so each offspring's color reveals which allele the black parent passed on.</p>
+<li>If the parent is $BB$, all offspring are $Bb$ (black).</li>
+<li>If the parent is $Bb$, each offspring has a $\tfrac{1}{2}$ chance of being brown.</li>
+<p><strong>Interpreting results:</strong> A single brown offspring shows that the parent is $Bb$. Suppose instead all 6 offspring are black. The probability of a $Bb$ parent producing this result is</p>
+$$\left(\tfrac{1}{2}\right)^6 = \tfrac{1}{64} \approx 1.6\%$$
+<p>The breeder can be reasonably confident, though not absolutely certain, that the animal is $BB$.</p>
+<p><strong>Try it:</strong> How many all-black offspring are needed before this probability falls below 1%? Since $(1/2)^6 \approx 0.016$ and $(1/2)^7 \approx 0.008$, the answer is 7.</p>
+<p>This reasoning explains why Gregor Mendel began his experiments with true-breeding pea lines: knowing the parents' genetic makeup let him attribute patterns in later generations to inheritance rather than to hidden variation in his starting plants.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

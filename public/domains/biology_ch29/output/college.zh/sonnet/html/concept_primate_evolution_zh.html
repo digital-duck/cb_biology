@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primate Evolution | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="primate-evolution">Primate Evolution</h2>
+<p><strong>灵长类演化</strong>是指灵长目在新生代（约6600万年前至今）从原始祖先分化出多个支系的过程。其主要脉络如下（年代均为近似值）：</p>
+<p>| 时间 | 事件 | |---|---| | 6600万–5600万年前 | 更猴类等“近似原始灵长类”繁盛（它们是否属于灵长目仍有争议） | | 约5600万年前 | 真灵长类出现，具有前视的双眼、善抓握的手足和指甲 | | 约4000万年前 | 类人猿类中的阔鼻猴（新世界猴）与狭鼻猴支系分开 | | 约3000万–2500万年前 | 狭鼻猴分为旧世界猴与猿 | | 约700万–600万年前 | 人类支系与黑猩猩支系分开 |</p>
+<p>需要注意，“原猴类”（狐猴、懒猴、眼镜猴）并不是一个单系群：眼镜猴与猴、猿的亲缘关系比它与狐猴的更近。另外，现代猴子并不是猿的祖先，二者只是拥有共同祖先。</p>
+<h3 id="例题-鉴定一块头骨化石">例题：鉴定一块头骨化石</h3>
+<p><strong>题目：</strong> 某灵长类化石的眼眶后部由骨壁封闭，齿式为 $\dfrac{2.1.3.3}{2.1.3.3}$（依次为每侧的门齿、犬齿、前臼齿、臼齿数）。它最可能属于哪一类？</p>
+<p><strong>解答：</strong></p>
+<li>眼眶后部封闭是类人猿类的典型特征，可排除狐猴和懒猴。</li>
+<li>牙齿总数为 $(2+1+3+3)\times 4=36$。</li>
+<li>旧世界猴和猿的齿式为 $2.1.2.3$，共32颗。因此该化石更符合<strong>新世界猴</strong>。</li>
+<p>不过，3枚前臼齿是祖先保留下来的特征，单凭它不能证明亲缘关系，还应结合耳区结构和化石产地等证据。</p>
+<h3 id="解题应用-分子钟">解题应用：分子钟</h3>
+<p><strong>题目：</strong> 假设人与旧世界猴的某段DNA差异为6.4%，化石显示二者在2500万年前分开；人与黑猩猩的差异为1.2%。请估算后者的分化时间。</p>
+<p><strong>思路：</strong> 分开后两个支系各自积累突变，所以差异 $d=2rT$，其中 $r$ 是单一支系的替换速率，$T$ 是分化时间。</p>
+<p>先用化石年代校准速率（时间单位为百万年）：</p>
+$$r=\frac{0.064}{2\times 25}=0.00128$$
+<p>再代入人与黑猩猩的数据：</p>
+$$T=\frac{0.012}{2\times 0.00128}\approx 4.7\ \text{百万年}$$
+<p><strong>检验结果：</strong> 估值明显小于上表中的600万–700万年。一个重要原因是分子钟并不恒定：猿类（尤其是人类支系）的替换速率比旧世界猴慢。用包含旧世界猴支系的平均速率来推算猿类内部的分化，会高估速率、低估时间。解决这类问题时，应选用亲缘关系较近的多个化石校准点，或采用允许各支系速率不同的“宽松分子钟”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="intercellular-signaling">Intercellular Signaling</h2>
-<p>Cells rarely act alone. In multicellular organisms, growth, immune response, and homeostasis all depend on cells coordinating their behavior through <strong>intercellular signaling</strong>: a signaling cell releases a chemical messenger called a <strong>ligand</strong>, which travels to a <strong>target cell</strong> and binds a specific <strong>receptor</strong>, triggering a change in that cell's activity. The distance the ligand travels defines the mode of signaling. In <em>paracrine</em> signaling, ligands diffuse to nearby cells (e.g., growth factors during wound healing). In <em>endocrine</em> signaling, ligands (hormones) enter the bloodstream and act on distant targets (e.g., insulin from the pancreas acting on liver and muscle). In <em>autocrine</em> signaling, a cell responds to ligands it secretes itself, common in immune cells and cancer cells. In <em>synaptic</em> signaling, neurons release neurotransmitters across a narrow synaptic gap to an adjacent cell.</p>
-<p><strong>Worked example.</strong> Consider blood glucose regulation. After a meal, rising glucose triggers pancreatic beta cells to secrete insulin into the bloodstream — an endocrine signal. Insulin travels to liver, muscle, and fat cells, binding insulin receptors on their surfaces. This binding activates intracellular pathways that move glucose transporters to the cell membrane, allowing glucose uptake. Crucially, the same ligand (insulin) produces the same downstream program in every cell that has the receptor — specificity comes not from the ligand traveling to a particular place, but from which cells express the matching receptor.</p>
-<p><strong>Problem-solving application.</strong> Suppose a patient's blood insulin levels are normal, but their cells fail to respond — blood glucose stays elevated. Applying the ligand–receptor framework, you can localize the fault: since the ligand (insulin) is present and functional, the defect must lie downstream, either in the receptor (e.g., a mutated insulin receptor that fails to bind insulin) or in the intracellular signaling cascade the receptor normally activates (e.g., defective glucose transporter mobilization). This reasoning — distinguishing a ligand problem from a receptor or downstream-pathway problem — is exactly the diagnostic logic used to classify Type 1 diabetes (insufficient insulin production, a signaling-cell failure) versus Type 2 diabetes (insulin resistance, a target-cell failure), and it generalizes to diagnosing any hormonal or paracrine signaling disorder by asking: is the ligand missing, or is the target unresponsive?</p>
+<p><strong>Intercellular signaling</strong> is communication in which a <em>signaling cell</em> produces a <strong>ligand</strong> (a signal molecule) that binds a specific <strong>receptor</strong> on or in a <em>target cell</em>, changing what that cell does. A cell can respond only if it has the right receptor, and the same ligand can produce different responses in different cell types. Acetylcholine, for example, stimulates skeletal muscle contraction but slows the heart rate.</p>
+<p>Signaling is often classified by how the ligand reaches its target:</p>
+<p>| Mode | Route | Example | |---|---|---| | Endocrine | Through the bloodstream to distant cells | Insulin | | Paracrine | Diffusion to nearby cells | Growth factors | | Autocrine | Back to the releasing cell | Interleukin-2 in T cells | | Synaptic | Across a narrow synaptic cleft | Neurotransmitters | | Contact-dependent | Membrane-bound ligand touches a neighbor | Delta–Notch |</p>
+<p>Small hydrophobic ligands, such as steroid hormones, can cross the membrane and bind intracellular receptors. Most hydrophilic ligands cannot, so they bind cell-surface receptors.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>For simple, reversible binding at equilibrium, the fraction of receptors occupied is</p>
+$$\theta = \frac{[L]}{[L] + K_d}$$
+<p>where $[L]$ is the free ligand concentration and $K_d$ is the concentration at which half the receptors are occupied. A lower $K_d$ means tighter binding.</p>
+<p><strong>Problem:</strong> A hormone circulates at $[L] = 0.3$ nM, and its receptor has $K_d = 0.9$ nM. What fraction of receptors is occupied?</p>
+$$\theta = \frac{0.3}{0.3 + 0.9} = 0.25$$
+<p>So 25% are occupied. This need not mean a 25% maximal response, since many pathways amplify signals and can respond strongly when few receptors are bound.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher grows cells that secrete factor X. At low density the cells barely divide, but at high density they divide rapidly. Medium taken from dense cultures also makes sparse cells divide. What kind of signaling is involved?</p>
+<p><strong>Reasoning:</strong></p>
+<li>The medium alone works, so the signal is soluble. Direct cell contact is not required.</li>
+<li>The cells that make the factor also respond to it, which indicates autocrine signaling. Neighboring cells also receive it, so there is a paracrine component.</li>
+<li>At high density, more secreting cells share the same volume, raising $[X]$ and therefore receptor occupancy.</li>
+<p><strong>Test it:</strong> Add an antibody that blocks X's receptor. If X drives division, dense cultures should now divide slowly. If they still divide rapidly, look for another signal or a contact-dependent mechanism.</p>
+<p>When analyzing any signaling system, ask four questions: Who sends the signal? How does it travel? Who has the receptor? What changes in the target?</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

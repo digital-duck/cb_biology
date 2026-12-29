@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="helper-t-cell">Helper T Cell</h2>
-<p>A helper T cell is a type of white blood cell, identified by the surface marker CD4, that coordinates the immune response without directly killing infected cells. Instead, it acts as a communications hub: it recognizes fragments of pathogens displayed by antigen-presenting cells (APCs) — such as dendritic cells, macrophages, and B cells — and in response it activates other immune cells by secreting signaling proteins called cytokines or by binding directly to them.</p>
-<p>The recognition step works like a lock-and-key system with an extra layer of verification. An APC that has engulfed a pathogen breaks it into peptide fragments and displays them on its surface. A helper T cell's receptor (TCR) scans these displayed peptides; if the TCR matches the displayed peptide, along with a co-stimulatory signal, the T cell activates. This two-signal requirement (antigen match plus co-stimulation) prevents the immune system from launching a full response to every stray protein fragment it encounters, reducing the risk of autoimmune attack.</p>
-<p>Once activated, a helper T cell does two main jobs. First, it stimulates B cells that have already bound the same antigen, prompting them to proliferate and differentiate into plasma cells that mass-produce antibodies. Second, it secretes cytokines — such as interleukin-2, which drives T-cell proliferation, or interferon-gamma, which boosts macrophage killing power — that amplify the broader immune response, including cytotoxic T cells.</p>
-<p>Applying this concept helps explain clinical phenomena that a purely definitional understanding misses. Consider HIV, which specifically infects and depletes CD4+ helper T cells. As helper T cell counts drop, B cells receive weaker signals to produce antibodies, and cytotoxic T cells receive less cytokine support, so the patient becomes vulnerable to infections that a healthy immune system would easily control. Clinicians therefore track CD4+ T cell count as a direct proxy for immune competence, with counts below 200 cells/µL used as one clinical marker for advanced disease. This illustrates why a single cell type — one that doesn't itself kill pathogens or make antibodies — is nonetheless central to nearly the entire adaptive immune response: it is the coordinator, not the executor.</p>
+<p><strong>Definition.</strong> A helper T cell is a lymphocyte carrying the surface protein CD4. Its T cell receptor (TCR) recognizes a specific peptide displayed on a class II major histocompatibility complex (MHC II) molecule of an antigen-presenting cell (APC), such as a dendritic cell, macrophage or B cell. CD4 binds MHC II and stabilizes the contact. Helper T cells mainly coordinate other immune cells rather than killing infected cells themselves.</p>
+<p>A naive helper T cell typically needs two signals to activate: TCR recognition of peptide–MHC II, and costimulation (CD28 on the T cell binding B7 on the APC). It then proliferates, and surrounding cytokines steer it toward a subset. For example, Th1 cells boost macrophages, Th2 cells help against parasitic worms, Th17 cells recruit neutrophils, and follicular helper (Tfh) cells assist B cells.</p>
+<pre class="mermaid">flowchart TD
+    A[APC presents peptide on MHC II] --> B[Naive CD4+ T cell]
+    C[Costimulation: B7 binds CD28] --> B
+    B --> D[Activation and proliferation]
+    D --> E[Cytokine secretion]
+    D --> F[Tfh cell helps B cell via CD40L]
+    E --> G[Stronger macrophage and other immune responses]
+    F --> H[Class switching and antibody production]</pre>
+<p><em>Activation of a helper T cell and two major ways it directs the immune response.</em></p>
+<p><strong>Worked example.</strong> You receive a tetanus toxoid booster. Dendritic cells take up the toxoid, digest it into peptides and present them on MHC II in a lymph node. Memory helper T cells specific for those peptides respond and expand. B cells that bind the toxoid internalize it and display its peptides on their own MHC II. A Tfh cell recognizing that complex delivers CD40 ligand and cytokines such as IL-21. The B cell then divides, refines its antibody's affinity and produces plasma cells and memory B cells.</p>
+<p><strong>Problem-solving application.</strong> A patient has normal numbers of B cells and CD4⁺ T cells, but high IgM and very little IgG or IgA. Vaccination fails to produce a normal class-switched response. Where is the likely defect?</p>
+<li>B cells exist and make IgM, so antibody production itself works.</li>
+<li>The missing step is class switching.</li>
+<li>Switching to protein antigens usually requires T cell CD40L to engage CD40 on B cells.</li>
+<li>A defect in either molecule is therefore a strong hypothesis (hyper-IgM syndrome).</li>
+<p>To distinguish them, test activated T cells for functional CD40L and B cells for CD40.</p>
+<p><strong>Try it:</strong> HIV infects and depletes CD4⁺ cells. Predict why both antibody responses and cytotoxic T cell responses can weaken. Trace which signals each response loses.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

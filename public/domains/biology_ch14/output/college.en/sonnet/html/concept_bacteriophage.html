@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bacteriophage | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bacteriophage">Bacteriophage</h2>
+<p>A <strong>bacteriophage</strong> (or <strong>phage</strong>) is a virus that infects bacteria. In its simplest form it is a nucleic acid genome (DNA or RNA) enclosed in a protein coat, the <strong>capsid</strong>. A phage has no ribosomes or metabolism of its own, so it can reproduce only inside a host cell. It attaches to specific surface receptors, delivers its genome, and uses the host's machinery to make new phages. In the <strong>lytic cycle</strong>, the host soon bursts (lyses) and releases them. <strong>Temperate</strong> phages can instead enter the <strong>lysogenic cycle</strong>, in which their genetic material is copied along with the host's, often as part of the bacterial chromosome, until something triggers the lytic cycle.</p>
+<h3 id="worked-example-the-hershey-chase-experiment">Worked example: the Hershey–Chase experiment</h3>
+<p>In 1952, Alfred Hershey and Martha Chase asked whether phage T2's genetic material is protein or DNA. Their key insight was that DNA contains phosphorus but no sulfur, while T2's proteins contain sulfur but essentially no phosphorus.</p>
+<li>They labeled one batch of phages with $^{35}\text{S}$ (marking protein) and another with $^{32}\text{P}$ (marking DNA).</li>
+<li>Each batch was allowed to infect unlabeled <em>E. coli</em>.</li>
+<li>A blender sheared the phage coats off the cell surfaces.</li>
+<li>Centrifugation put the heavier bacteria in a pellet and left the lighter phage coats in the supernatant.</li>
+<p>Most of the $^{35}\text{S}$ stayed in the supernatant, while much of the $^{32}\text{P}$ was in the pellet with the cells. Some $^{32}\text{P}$ also appeared in progeny phages. The conclusion was that DNA, not protein, enters the cell and carries the hereditary instructions.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> One phage infects one bacterium. Each lytic cycle takes 30 minutes and releases 100 phages. If every new phage infects a fresh bacterium, how many phages exist after 90 minutes?</p>
+<p><strong>Solution:</strong> Count the cycles: $90/30 = 3$. Each cycle multiplies the phage number by 100, so</p>
+$$N = N_0 \times 100^{3} = 1 \times 10^{6} \text{ phages}$$
+<p>Real cultures fall short of this ideal because host cells run out, some phages fail to infect, and bacteria may evolve resistance.</p>
+<p><strong>Now apply the logic:</strong> Suppose a researcher repeats Hershey and Chase's procedure but skips the blender. Coats remaining attached to cells would sediment with them, so substantial $^{35}\text{S}$ would appear in the pellet. You could no longer tell which molecule had entered the bacteria. The blender step is what separates "stuck to the outside" from "delivered inside."</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

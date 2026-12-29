@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Mediated Immune Response | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-mediated-immune-response">Cell Mediated Immune Response</h2>
+<p>The <strong>cell-mediated immune response</strong> is the branch of adaptive immunity in which T cells act directly against infected, cancerous, or foreign cells. It is especially important against threats hidden <em>inside</em> cells, where antibodies generally cannot reach.</p>
+<p>This section builds on one new idea, <strong>MHC-restricted recognition</strong>: a T cell does not recognize free-floating antigen. Its receptor binds a peptide fragment only when a cell displays it on a <strong>major histocompatibility complex (MHC)</strong> protein. The class of MHC determines which T cell can respond:</p>
+<p>| T cell | Recognizes antigen on | Found on | Main job | |---|---|---|---| | Helper (CD4⁺) | MHC class II | Dendritic cells, macrophages, B cells | Send chemical signals (cytokines) that coordinate other immune cells | | Cytotoxic (CD8⁺) | MHC class I | All nucleated cells | Kill the displaying cell |</p>
+<p>Recognition alone does not activate a new T cell. It also needs a second "go" signal from the presenting cell (<strong>costimulation</strong>), which helps prevent attacks on healthy tissue. Once activated, the T cell repeatedly divides and leaves behind long-lived memory cells.</p>
+<h3 id="following-a-viral-infection">Following a Viral Infection</h3>
+<li>A dendritic cell captures viral material and travels to a lymph node.</li>
+<li>It presents viral peptides on MHC II to helper T cells and on MHC I to cytotoxic T cells.</li>
+<li>Helper T cells release signals such as interleukin-2, which promotes T cell division. They also help the dendritic cell activate cytotoxic T cells.</li>
+<li>Activated cytotoxic T lymphocytes (CTLs) migrate to the infected tissue.</li>
+<li>A CTL binds an infected cell and releases two proteins: <strong>perforin</strong>, which lets <strong>granzymes</strong> enter the target, where they trigger programmed cell death (apoptosis).</li>
+<p>Expansion is rapid. If one T cell and all its descendants divided every 8 hours for 5 days (15 divisions), it could yield $2^{15} \approx 33{,}000$ cells, ignoring cell death.</p>
+<h3 id="applying-the-concept">Applying the Concept</h3>
+<p><strong>Problem:</strong> A virus blocks infected cells from placing MHC I on their surfaces. Predict the effect, and explain how the body might still respond.</p>
+<p><strong>Reasoning:</strong></p>
+<li><em>Identify the broken link.</em> CD8⁺ cells need peptide–MHC I to recognize a target, so CTLs would largely fail to detect these infected cells.</li>
+<li><em>Check what still works.</em> Dendritic cells that engulf viral debris can still present it, so helper T cells and even CTLs can be activated. The problem is target recognition.</li>
+<li><em>Find a backup.</em> Natural killer cells, part of innate immunity, can kill cells with abnormally low MHC I.</li>
+<p><strong>Try it:</strong> HIV destroys CD4⁺ T cells. Explain why this also weakens CTL and antibody responses. (Hint: trace which cells depend on helper T cell signals.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

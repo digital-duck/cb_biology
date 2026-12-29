@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Countercurrent Multiplier Exchanger | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="countercurrent-multiplier-exchanger">Countercurrent Multiplier Exchanger</h2>
+<p><strong>逆流倍增与逆流交换</strong>是肾髓质建立并维持渗透梯度的两套协作机制。梯度从皮质的约 $300\ \mathrm{mOsm/kg}$ 升至内髓尖端的约 $1200\ \mathrm{mOsm/kg}$。</p>
+<li><strong>髓袢是逆流倍增器，负责“建立”梯度。</strong> 降支对水通透，对溶质通透性低；升支不透水，其粗段通过 $\mathrm{Na^+}$-$\mathrm{K^+}$-$2\mathrm{Cl^-}$ 同向转运体（NKCC2）耗能泵出盐。每一水平上的浓度差最多约 $200\ \mathrm{mOsm/kg}$，液体反向流动把它沿纵向逐级放大。</li>
+<li><strong>直小血管是逆流交换器，负责“维持”梯度。</strong> 血液下行时获得溶质、失去水，上行时则相反。这一被动交换使血液带走多余的水和溶质，又不至于冲散梯度。</li>
+<p>此外，尿素从内髓集合管渗出并再循环，是内髓高渗的另一重要来源。</p>
+<h3 id="例题-梯度如何被放大">例题：梯度如何被放大</h3>
+<p>把髓袢简化为上、下两层，初始处处为 $300$。假设两支容积相等，忽略间质容积，且降支与间质始终平衡。</p>
+<p><strong>第一步（泵盐）：</strong> 形成 $200$ 的浓度差，降支和间质为 $400$，升支为 $200$。</p>
+<p><strong>第二步（液体前移一格）：</strong></p>
+<p>| 层次 | 降支 | 升支 | |---|---|---| | 上层 | 300（新液体流入） | 200 | | 下层 | 400 | 400（从降支底部转入） |</p>
+<p><strong>第三步（再次泵盐）：</strong> 设降支浓度为 $x$，则升支为 $x-200$。由每层溶质守恒：</p>
+<li>上层：$x+(x-200)=300+200$，得 $x=350$</li>
+<li>下层：$x+(x-200)=400+400$，得 $x=500$</li>
+<p>仅两轮，间质就出现了上 $350$、下 $500$ 的纵向梯度，而每层两支之间的差仍只有 $200$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 某人每天需排出 $600\ \mathrm{mOsm}$ 溶质。尿液最大浓度为 $1200\ \mathrm{mOsm/kg}$ 时，最少尿量是多少？若梯度受损，最多只能浓缩到 $300$ 呢？（$1\ \mathrm{kg}$ 尿按约 $1\ \mathrm{L}$ 计。）</p>
+<p><strong>解：</strong></p>
+$$V=\frac{600}{1200}=0.5\ \mathrm{L/天},\qquad V'=\frac{600}{300}=2\ \mathrm{L/天}$$
+<p>每天至少多丢失 $1.5\ \mathrm{L}$ 水。注意，高渗间质只提供浓缩的<strong>潜力</strong>；集合管还需抗利尿激素（ADH）插入水通道蛋白，水才能被吸出。</p>
+<p><strong>问题 2：</strong> 呋塞米（速尿）抑制 NKCC2。此时注射 ADH，能否排出高度浓缩的尿？</p>
+<p><strong>解：</strong> 不能。泵盐受阻使倍增器失效，间质渗透压下降。即使集合管对水通透，也缺少足够的驱动力。</p>
+<p><strong>解题思路：</strong> 遇到尿液浓缩问题，依次检查三点：梯度能否建立（髓袢与尿素）、能否保住（直小血管血流过快会造成“冲洗”）、水能否通过（ADH 与集合管）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

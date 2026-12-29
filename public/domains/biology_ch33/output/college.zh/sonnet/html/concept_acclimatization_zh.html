@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acclimatization | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="acclimatization">Acclimatization</h2>
+<p><strong>定义。</strong> 习服（acclimatization）是指个体在环境改变后，经过数天到数周，协调调整多个器官系统，使关键的内环境变量维持在稳态设定点附近。它是可逆的生理变化，不改变基因；而进化意义上的适应（adaptation）是种群经许多世代自然选择的结果。</p>
+<p><strong>示例：登上高原。</strong> 海拔约 4300 m 处，吸入气氧分压明显降低，身体按不同时间尺度作出反应：</p>
+<li><strong>数分钟内</strong>：外周化学感受器感知低氧，使通气加深加快。但 CO₂ 排出过多会引起呼吸性碱中毒，反过来抑制通气。</li>
+<li><strong>数天内</strong>：肾脏增加 HCO₃⁻ 排出，使血液 pH 回落，通气得以进一步增强；血浆量减少，血红蛋白浓度升高。</li>
+<li><strong>数周内</strong>：肾脏分泌的促红细胞生成素（EPO）刺激骨髓，使红细胞总量增加。</li>
+<p><strong>解题应用一：血氧含量。</strong> 每 100 mL 动脉血的含氧量（mL）为</p>
+$$C_{aO_2}=1.34\times[\mathrm{Hb}]\times S_{aO_2}+0.003\times P_{aO_2}$$
+<p>其中 $[\mathrm{Hb}]$ 单位为 g/dL，$S_{aO_2}$ 为血氧饱和度，$P_{aO_2}$ 单位为 mmHg。比较某人的三个状态（示例数据）：</p>
+<p>| 状态 | [Hb] | $S_{aO_2}$ | $P_{aO_2}$ | $C_{aO_2}$ | |---|---|---|---|---| | 海平面 | 15 | 0.97 | 95 | 约 19.8 | | 刚到高原 | 15 | 0.80 | 45 | 约 16.2 | | 习服数周后 | 18 | 0.85 | 50 | 约 20.7 |</p>
+<p>可见，血氧含量能够恢复，主要靠血红蛋白增多，其次靠通气增强提高饱和度。注意 $P_{aO_2}$ 仍远低于海平面值：习服维持了携氧量，却没有让一切指标复原。</p>
+<p><strong>解题应用二：热习服。</strong> 某运动员在炎热环境训练 10 天后，出汗率由 1.0 L/h 升至 1.5 L/h，汗液 Na⁺ 浓度由 60 降至 30 mmol/L。出汗更多，丢盐是否也更多？</p>
+<p>每小时 Na⁺ 丢失量 = 出汗率 × 浓度：</p>
+<li>习服前：$1.0\times60=60$ mmol/h</li>
+<li>习服后：$1.5\times30=45$ mmol/h</li>
+<p>结论：散热能力增强，丢盐反而减少 25%，这与醛固酮促进汗腺重吸收 Na⁺ 有关。但失水增加了 50%，因此习服后<strong>更需要</strong>注意补水。</p>
+<p><strong>解题思路。</strong> 遇到习服问题，依次问四点：哪个变量受到扰动？由什么感受器检测？哪些器官在什么时间尺度上响应？付出了什么代价？例如，高原红细胞增多提高了携氧量，但也使血液黏度升高，加重心脏负担。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

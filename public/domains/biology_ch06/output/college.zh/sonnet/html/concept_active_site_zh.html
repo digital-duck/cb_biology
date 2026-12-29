@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Active Site | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="active-site">Active Site</h2>
+<p><strong>活性部位</strong>（active site）是酶分子上结合底物并催化反应的特定区域。它通常是蛋白质表面的一个凹槽或口袋，只由少数几个氨基酸残基构成。这些残基在一级序列中可能相距很远，经蛋白质折叠后才在空间上靠拢。</p>
+<p>活性部位的功能可分为两部分：</p>
+<li><strong>结合</strong>：通过氢键、离子键、疏水作用等较弱的相互作用识别底物，其形状与化学性质决定了酶的专一性。</li>
+<li><strong>催化</strong>：特定残基（或辅因子）参与反应，稳定过渡态，从而降低活化能。酶不改变反应的 $\Delta G$，也不改变平衡常数。</li>
+<p>“锁钥模型”认为活性部位与底物预先完全互补。“诱导契合模型”则指出，底物结合会引起酶的构象调整，使两者贴合得更紧密。</p>
+<h3 id="例题">例题</h3>
+<p>胰凝乳蛋白酶（chymotrypsin）的催化三联体为 His57、Asp102 和 Ser195。若将 Ser195 突变为丙氨酸，会发生什么？</p>
+<p><strong>分析：</strong></p>
+<li>Ser195 的羟基氧负责亲核进攻肽键的羰基碳。</li>
+<li>丙氨酸的侧链只有甲基，无法承担这一作用。</li>
+<li>底物结合口袋基本未变，因此底物通常仍能结合。</li>
+<p><strong>结论：</strong> 催化速率急剧下降，而结合能力大体保留。可见“能结合”不等于“能催化”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某酶的活性部位中，一个带负电的天冬氨酸与底物上带正电的氨基形成离子键。现有两种突变体：突变体甲将该残基换成谷氨酸，突变体乙换成赖氨酸。哪一种对结合的破坏更大？</p>
+<p><strong>解题思路：</strong> 先比较电荷，再比较大小。</p>
+<li>谷氨酸同样带负电，只是侧链多一个 $-\mathrm{CH_2}-$。离子键可能保留，但位置略有偏移，活性多半减弱。</li>
+<li>赖氨酸带正电，会与底物的氨基相互排斥，且侧链较长，可能造成空间位阻。</li>
+<p>因此，<strong>突变体乙</strong>的破坏通常更大。在动力学上，可预期其米氏常数 $K_m$ 明显升高；不过 $K_m$ 并不单纯等于结合亲和力，严格判断还需直接测定解离常数 $K_d$。</p>
+<p><strong>自测：</strong> 某抑制剂的结构与底物相似，提高底物浓度后其抑制作用减弱。它最可能结合在哪里？（答案：活性部位，属于竞争性抑制。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

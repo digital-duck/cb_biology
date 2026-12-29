@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rhizosphere | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rhizosphere">Rhizosphere</h2>
+<p><strong>根际</strong>（rhizosphere）是指受植物根系分泌物及根周微生物活动直接影响的那一层土壤，通常只从根表向外延伸几毫米。不受根系直接影响的土壤称为<strong>非根际土</strong>（bulk soil）。</p>
+<p>根系向土壤释放糖类、氨基酸、有机酸和黏胶等物质，为微生物提供碳源和能量，使根际成为微生物活动的“热点”。作为成土过程中的生物因素，根际主要通过三条途径改造土壤：</p>
+<li><strong>加速风化</strong>：有机酸和呼吸产生的 $\mathrm{CO_2}$ 促进矿物溶解，有机酸还能螯合 $\mathrm{Fe^{3+}}$、$\mathrm{Al^{3+}}$。</li>
+<li><strong>形成团聚体</strong>：根系黏胶、微生物胞外多糖和菌丝把土粒黏结在一起。</li>
+<li><strong>积累有机质</strong>：脱落的根细胞和微生物残体可转化为土壤有机质。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：每克干土中，小麦根际土含细菌 $1.2\times10^{9}$ 个，非根际土含 $8.0\times10^{7}$ 个。求根土比（R/S），并说明其含义。</p>
+<p><strong>解</strong>：</p>
+$$\mathrm{R/S}=\frac{1.2\times10^{9}}{8.0\times10^{7}}=15$$
+<p>根际细菌数量是非根际土的 15 倍，说明根系对细菌有明显的富集作用。注意，R/S 只反映数量差异，不能说明这些细菌对植物有益还是有害。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某石灰性土壤总磷不少，但作物仍然缺磷，因为磷多以难溶的磷酸钙形式存在。施氮时应优先考虑铵态氮还是硝态氮？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>找限制因素</strong>：问题在于磷的溶解度低，而降低 pH 有利于磷酸钙溶解。</li>
+<li><strong>判断根系反应</strong>：根吸收 $\mathrm{NH_4^+}$ 时倾向于释放 $\mathrm{H^+}$，使根际酸化；吸收 $\mathrm{NO_3^-}$ 时则倾向于使根际 pH 升高。</li>
+<li><strong>估算变化幅度</strong>：由 $\mathrm{pH}=-\log[\mathrm{H^+}]$ 可知，若根际 pH 从 7.8 降至 6.8，$\mathrm{H^+}$ 浓度升为原来的 $10$ 倍。</li>
+<li><strong>得出结论</strong>：可优先考虑铵态氮，并靠近根区施用。但石灰性土壤缓冲能力强，实际降幅可能小于上述假设值，应通过田间试验验证。</li>
+<p><strong>自测</strong>：若根际 pH 比非根际土低 0.3 个单位，前者的 $\mathrm{H^+}$ 浓度是后者的几倍？（答案：$10^{0.3}\approx2$ 倍。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

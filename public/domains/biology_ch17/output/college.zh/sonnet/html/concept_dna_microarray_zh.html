@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Microarray | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-microarray">Dna Microarray</h2>
+<p><strong>DNA 微阵列</strong>（基因芯片）是一种同时检测成千上万个基因表达情况的技术。玻片或硅芯片上有许多微小的点，每个点固定着大量序列相同的单链 DNA <strong>探针</strong>，对应一个特定基因。它的原理是<strong>碱基互补配对</strong>：样本中的核酸只与序列互补的探针稳定杂交。</p>
+<p>比较两种细胞的典型流程是：</p>
+<li>分别提取两种细胞的 mRNA。</li>
+<li>逆转录成 cDNA，并标记不同颜色的荧光染料，例如肿瘤细胞用红色（Cy5），正常细胞用绿色（Cy3）。</li>
+<li>等量混合后加到芯片上杂交，再洗去未结合的分子。</li>
+<li>用激光扫描，测量每个点的红、绿荧光强度。</li>
+<p>结果常用 $\log_2(R/G)$ 表示，其中 $R$、$G$ 分别为红、绿荧光强度。正值表示肿瘤细胞中表达上调，负值表示下调，0 表示无差异。取对数后，“升为 2 倍”（$+1$）和“降为一半”（$-1$）在数值上对称。</p>
+<h3 id="例题">例题</h3>
+<p>假设数据已经过校正，判断下列基因的表达变化。</p>
+<p>| 基因 | $R$ | $G$ | $\log_2(R/G)$ | 结论 | |---|---|---|---|---| | 甲 | 8000 | 1000 | $+3$ | 肿瘤中上调至 8 倍（偏红） | | 乙 | 500 | 2000 | $-2$ | 肿瘤中下调至 1/4（偏绿） | | 丙 | 3000 | 3000 | $0$ | 无差异（黄色） |</p>
+<p>注意：丙呈黄色，说明两种细胞<strong>都表达且水平相近</strong>；若某点几乎全黑，则表明两者的表达量都很低或检测不到。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>某次实验中，红色通道因扫描设置而整体偏强，全部基因 $R/G$ 的中位数为 2。基因丁测得 $R=6000$、$G=1500$。它实际上调了几倍？</p>
+<p><strong>分析：</strong>若可以合理假设大多数基因的表达没有变化，中位数本应为 1，因此须先做<strong>归一化</strong>：</p>
+$$\frac{6000/1500}{2}=2,\qquad \log_2 2=1$$
+<p>所以基因丁实际上调为 2 倍，而不是原始数据显示的 4 倍。</p>
+<p><strong>解读结果时还需注意：</strong></p>
+<li>芯片只能检测与已设计探针互补的序列。</li>
+<li>相似基因之间可能发生交叉杂交，造成假信号。</li>
+<li>mRNA 增多不一定意味着蛋白质或其活性同步增加。重要发现通常需用 RT-qPCR 验证 mRNA 水平，用蛋白质印迹法检测蛋白质水平。</li>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

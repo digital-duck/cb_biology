@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,23 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="population-size-and-density">Population Size And Density</h2>
-<p><strong>Definition.</strong> Population size, denoted $N$, is the total count of individuals of a species living in a defined habitat at a given time. Population density is that count expressed relative to space: individuals per unit area (e.g., deer per square kilometer) or per unit volume (e.g., plankton per liter of water). Formally,</p>
-$$
-D = \frac{N}{A}
-$$
-<p>where $D$ is density, $N$ is population size, and $A$ is the area (or volume) occupied. Size alone tells you <em>how many</em>; density tells you <em>how crowded</em>. A population of 10,000 trees sounds large until you learn it is spread across 50,000 km², yielding a sparse 0.2 trees/km² — far different ecologically from 10,000 trees packed into 5 km² (2,000 trees/km²).</p>
-<p><strong>Worked example.</strong> A wildlife survey counts 340 rabbits within a 17 km² nature reserve. Density is:</p>
-$$
-D = \frac{340}{17} = 20 \text{ rabbits/km}^2
-$$
-<p>Now suppose an adjacent reserve of 25 km² has a density of 12 rabbits/km². Its total population is $N = D \times A = 12 \times 25 = 300$ rabbits. Comparing raw $N$ (340 vs. 300) would wrongly suggest the reserves are similar in "rabbit pressure," but density reveals the first reserve is far more crowded — relevant for predicting resource competition, disease spread, or predator response.</p>
-<p><strong>Problem-solving application.</strong> Ecologists rarely count every individual directly; instead they estimate $N$ using sampling techniques (quadrat counts, mark-recapture) and then compute density to compare habitats of different sizes on equal footing. Suppose a mark-recapture study tags 50 fish in a lake, and a later sample of 80 fish contains 8 tagged individuals. Using the Lincoln-Petersen estimator:</p>
-$$
-N \approx \frac{(\text{tagged}) \times (\text{sample size})}{(\text{tagged in sample})} = \frac{50 \times 80}{8} = 500
-$$
-<p>If the lake covers 2 km², density is $500/2 = 250$ fish/km². This number becomes the input for downstream models — carrying capacity, growth rate, or harvest limits — because density, not raw size, determines whether resources like food and space are strained. When comparing two populations, always ask: same area? If not, density (not $N$) is the meaningful comparison.</p>
+<p><strong>Population size</strong> ($N$) is the total number of individuals of one species living in a defined habitat at a given time. <strong>Population density</strong> ($D$) is the number of individuals per unit of space:</p>
+$$D = \frac{N}{A}$$
+<p>Here $A$ is area. For aquatic or airborne organisms, volume $V$ is often used instead. The two measures answer different questions. Size indicates how many individuals exist, which affects the risk of extinction and the amount of genetic variation. Density indicates how crowded they are, which affects competition, disease transmission, and the chance of finding mates.</p>
+<p>Counting every individual (a <strong>census</strong>) is often impractical, so ecologists sample. For mobile animals, a common method is <strong>mark-recapture</strong>. Capture and mark $M$ individuals, release them, and later capture a second sample of $C$ individuals, of which $R$ carry marks. If the marked fraction of the second sample matches that of the whole population, then</p>
+$$\frac{R}{C} = \frac{M}{N} \quad\Rightarrow\quad N \approx \frac{MC}{R}$$
+<p>This assumes that marks are not lost, marked animals mix back randomly and are as catchable as others, and there are no significant births, deaths, or migration between samples.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In a 5-hectare meadow, a biologist marks 50 field mice. A week later she captures 40 mice, 8 of which are marked.</p>
+$$N \approx \frac{(50)(40)}{8} = 250 \text{ mice}$$
+$$D = \frac{250 \text{ mice}}{5 \text{ ha}} = 50 \text{ mice per hectare}$$
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> You need to estimate the number of dandelions in a 600 m² lawn. You randomly place eight square sampling frames (<strong>quadrats</strong>), each 0.25 m², and count 3, 5, 2, 4, 6, 3, 4, and 5 plants. What are the density and population size?</p>
+<p><strong>Step 1: Find the total area sampled.</strong> $8 \times 0.25 = 2$ m²</p>
+<p><strong>Step 2: Calculate density.</strong> There are 32 plants in total, so $D = 32 / 2 = 16$ plants per m².</p>
+<p><strong>Step 3: Scale up to the whole habitat.</strong> $N \approx D \times A = 16 \times 600 = 9{,}600$ plants</p>
+<p><strong>Step 4: Evaluate the estimate.</strong> The result is reliable only if the quadrats represent the lawn. If dandelions cluster in sunny patches and your quadrats all landed there, you would overestimate $N$. Random placement reduces this bias, and using more quadrats improves precision.</p>
+<p><strong>Try it:</strong> In the mouse study, suppose marked mice learned to avoid traps, so only 5 were recaptured. The estimate becomes $(50)(40)/5 = 400$. The population did not grow; a violated assumption inflated the estimate.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

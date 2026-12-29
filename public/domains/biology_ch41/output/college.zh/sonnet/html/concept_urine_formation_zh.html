@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urine Formation | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="urine-formation">Urine Formation</h2>
+<p><strong>尿液生成</strong>是肾单位把血浆加工成尿液的过程，分为三步：</p>
+<li><strong>肾小球滤过</strong>：在血压驱动下，水、葡萄糖、离子、尿素等从肾小球毛细血管进入肾小囊，形成原尿；血细胞和大部分蛋白质则留在血液中。</li>
+<li><strong>肾小管重吸收</strong>：有用物质从小管液返回血液。近端小管回收约三分之二的水和钠，正常情况下几乎回收全部葡萄糖。</li>
+<li><strong>肾小管分泌</strong>：$\text{H}^+$、$\text{K}^+$ 及某些药物等从血液主动或被动地转入小管液。</li>
+<p>对任一可自由滤过、且不在肾内生成或分解的物质，有：</p>
+$$\text{排泄量}=\text{滤过量}-\text{重吸收量}+\text{分泌量}$$
+<p>其中滤过量 $=\text{GFR}\times P$（GFR 为肾小球滤过率，$P$ 为血浆浓度），排泄量 $=U\times V$（$U$ 为尿中浓度，$V$ 为尿流率）。</p>
+<h3 id="例题">例题</h3>
+<p>某人 GFR 为 $125\ \text{mL/min}$，每天排尿 $1.5\ \text{L}$。求水的重吸收比例。</p>
+<p>每日滤过液量为：</p>
+$$125\ \text{mL/min}\times 1440\ \text{min}=180{,}000\ \text{mL}=180\ \text{L}$$
+<p>重吸收比例为：</p>
+$$\frac{180-1.5}{180}\approx 99.2\%$$
+<p>可见尿量只是滤过液的极小部分，重吸收率的微小变化就会明显改变尿量。例如重吸收率降到 $98\%$，日尿量就变为 $3.6\ \text{L}$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：糖尿病患者为什么出现尿糖？</strong> 设 GFR 为 $125\ \text{mL/min}$，血糖为 $4\ \text{mg/mL}$，葡萄糖最大转运量为 $375\ \text{mg/min}$（简化模型）。</p>
+<li>滤过量：$125\times 4=500\ \text{mg/min}$</li>
+<li>重吸收量：最多 $375\ \text{mg/min}$</li>
+<li>排泄量：$500-375=125\ \text{mg/min}$</li>
+<p>转运蛋白已经饱和，多余的葡萄糖随尿排出。它还会把水留在小管内，造成多尿（渗透性利尿）。</p>
+<p><strong>问题 2：如何判断肾小管对某物质的净处理方式？</strong> 物质 X 可自由滤过，$P=0.2\ \text{mg/mL}$，$U=30\ \text{mg/mL}$，$V=1\ \text{mL/min}$，GFR 仍为 $125\ \text{mL/min}$。</p>
+<li>滤过量：$125\times 0.2=25\ \text{mg/min}$</li>
+<li>排泄量：$30\times 1=30\ \text{mg/min}$</li>
+<p>排泄量大于滤过量，说明 X 存在<strong>净分泌</strong>，至少为 $5\ \text{mg/min}$。</p>
+<p><strong>解题步骤</strong>：先算滤过量，再算排泄量，最后比较。排泄量较小表示净重吸收，较大表示净分泌，两者相等则表示没有净重吸收或净分泌。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessory Organs | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="accessory-organs">Accessory Organs</h2>
+<p><strong>Definition.</strong> Accessory organs are structures that assist digestion by delivering secretions into the digestive tract, although food never passes through them. The main examples are the salivary glands, pancreas, liver, and gallbladder. (The teeth and tongue are also usually classed as accessory structures, though they act mechanically inside the mouth.)</p>
+<p>| Organ | Main contribution | Delivered to | |---|---|---| | Salivary glands | Salivary amylase (starts starch digestion), mucus | Mouth | | Liver | Makes bile | Gallbladder or duodenum | | Gallbladder | Stores and concentrates bile | Duodenum | | Pancreas | Amylase, lipase, proteases, bicarbonate | Duodenum |</p>
+<p>Not every secretion is enzymatic. Bile contains no digestive enzymes; its bile salts <em>emulsify</em> fat, breaking large globules into small droplets. This increases the surface area on which pancreatic lipase can act. Likewise, pancreatic bicarbonate neutralizes acidic material arriving from the stomach, giving intestinal enzymes a suitable pH.</p>
+<pre class="mermaid">flowchart LR
+    SG[Salivary glands] --> M[Mouth]
+    M --> E[Esophagus]
+    E --> S[Stomach]
+    S --> D[Duodenum]
+    L[Liver] --> G[Gallbladder]
+    G --> D
+    L --> D
+    P[Pancreas] --> D</pre>
+<p><em>Food travels from mouth to duodenum, while accessory organs feed secretions into this path from the side.</em></p>
+<p><strong>Worked example.</strong> A person eats buttered toast. Which accessory organs help digest it?</p>
+<li><strong>Identify the nutrients.</strong> Bread is mainly starch with some protein; butter is mainly fat.</li>
+<li><strong>Starch:</strong> Salivary amylase begins breaking it down in the mouth, and pancreatic amylase continues in the duodenum.</li>
+<li><strong>Fat:</strong> The liver makes bile, the gallbladder releases it, and pancreatic lipase digests the emulsified fat.</li>
+<li><strong>Protein:</strong> Pepsin starts digestion in the stomach (not an accessory organ), and pancreatic proteases continue it.</li>
+<p>The intestinal lining then completes the breakdown of sugars and peptides.</p>
+<p><strong>Problem-solving application.</strong> A gallstone lodges where the common bile duct and pancreatic duct join, blocking both. Predict the effects.</p>
+<p><em>Reasoning:</em> Trace what can no longer reach the duodenum.</p>
+<li><strong>No bile:</strong> Fat is poorly emulsified, so more of it remains undigested, producing greasy stools. Bilirubin, a pigment normally excreted in bile, backs up into the blood, causing jaundice and pale stools.</li>
+<li><strong>No pancreatic juice:</strong> Digestion of fat, protein, and starch is impaired. Trapped digestive enzymes can also become active inside the pancreas and damage it (pancreatitis).</li>
+<p><strong>Try it:</strong> How would removing the gallbladder differ? The liver still makes bile, which drips continuously into the duodenum. What is lost is the ability to store a concentrated reserve, so a very fatty meal may be harder to handle.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

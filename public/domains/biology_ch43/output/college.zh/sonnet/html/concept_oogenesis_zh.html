@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oogenesis | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="oogenesis-卵子发生">Oogenesis（卵子发生）</h2>
+<p><strong>定义</strong>：卵子发生是卵巢中由卵原细胞形成成熟卵子的过程。卵原细胞（$2n$）在胎儿期经有丝分裂增殖，并分化为初级卵母细胞（$2n$）。初级卵母细胞随即停滞在减数第一次分裂前期。青春期后，每个周期通常有一个卵母细胞在排卵前恢复分裂，完成减数第一次分裂，产生一个大的次级卵母细胞和一个小的第一极体。次级卵母细胞停滞在减数第二次分裂中期，只有受精后才完成分裂，产生卵子和第二极体。</p>
+<p>两次胞质分裂都是<strong>不均等</strong>的。这样，几乎全部细胞质（线粒体、mRNA、营养物质）都留给一个细胞，用于支持早期胚胎发育。极体则最终退化。</p>
+<pre class="mermaid">flowchart TD
+    A["卵原细胞 2n"] -->|有丝分裂与分化| B["初级卵母细胞 2n（停滞于前期 I）"]
+    B -->|减数第一次分裂| C["次级卵母细胞 n（停滞于中期 II）"]
+    B --> D["第一极体 n"]
+    C -->|受精后完成减数第二次分裂| E["卵子 n"]
+    C --> F["第二极体 n"]
+    D -.->|可能分裂或直接退化| G["极体退化"]</pre>
+<p><em>图：卵子发生中的两次不均等分裂及其停滞点。</em></p>
+<p><strong>例题</strong>：人的体细胞 $2n=46$。求初级卵母细胞、次级卵母细胞和第一极体的染色体数与核 DNA 分子数。</p>
+<p><strong>解</strong>：</p>
+<li>初级卵母细胞已完成 DNA 复制：46 条染色体，每条含两条姐妹染色单体，共 92 个 DNA 分子。</li>
+<li>减数第一次分裂分离同源染色体，因此次级卵母细胞和第一极体各有 23 条染色体、46 个 DNA 分子。</li>
+<p>注意：两者细胞质大小悬殊，但核内遗传物质的<strong>数量</strong>相同。</p>
+<p><strong>解题应用</strong>：某女性的基因型为 $Aa$，所考察的基因在减数分裂中未发生交叉互换和突变。若受精后形成的卵子含 $A$，三个极体的基因型是什么（假设第一极体也完成分裂）？</p>
+<p>分析步骤：</p>
+<li>减数第一次分裂中，含 $A$ 与含 $a$ 的同源染色体分离。</li>
+<li>卵子含 $A$，说明次级卵母细胞得到的是 $A$。</li>
+<li>因此第二极体为 $A$。</li>
+<li>第一极体得到 $a$，它分裂出的两个极体均为 $a$。</li>
+<p>答案：三个极体分别为 $A$、$a$、$a$。</p>
+<p><strong>思考延伸</strong>：若基因与着丝粒之间发生了交叉互换，次级卵母细胞可能同时含有 $A$ 和 $a$。此时卵子与第二极体的基因型不同，上述推理需要从减数第二次分裂重新分析。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

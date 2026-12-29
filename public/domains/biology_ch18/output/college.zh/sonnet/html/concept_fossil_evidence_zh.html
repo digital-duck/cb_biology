@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fossil Evidence | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fossil-evidence">Fossil Evidence</h2>
+<p><strong>化石证据</strong>是指保存在岩层中的生物遗骸、印痕或活动痕迹所提供的演化信息。在未受扰动的沉积岩中，下层通常比上层古老（叠覆律）；结合放射性定年，就能按时间顺序比较生物形态，看出它们在数百万年间的变化。</p>
+<p>演化不一定匀速进行。有些谱系呈现缓慢的渐变，另一些则长期稳定，间有地质尺度上较快的改变（间断平衡）。化石记录也不完整，因为只有少数生物能被保存并被发现。</p>
+<h3 id="例题-鲸的起源">例题：鲸的起源</h3>
+<p>| 化石类群 | 大致年代（百万年前） | 主要特征 | |---|---|---| | 巴基鲸 <em>Pakicetus</em> | 50 | 四肢可在陆地行走，耳部结构似鲸 | | 陆行鲸 <em>Ambulocetus</em> | 49 | 后肢粗壮，能行走也能游泳 | | 罗德侯鲸 <em>Rodhocetus</em> | 47 | 更适应水中生活，踝骨似偶蹄类 | | 矛齿鲸 <em>Dorudon</em> | 37 | 完全水生，后肢极小 |</p>
+<p><strong>问题：</strong> 这组化石支持什么结论？</p>
+<p><strong>分析：</strong> 按年代排列，可以看到后肢逐渐缩小、水生适应增强。踝骨特征又把鲸与偶蹄类联系起来。因此，证据支持“鲸起源于陆生哺乳动物”。但这些类群未必是一脉相承的直系祖先与后代，更适合视为演化树上的近缘分支。</p>
+<h3 id="解题应用-为化石限定年代">解题应用：为化石限定年代</h3>
+<p>某化石位于两层火山灰之间。火山灰锆石中的 $^{235}\text{U}$ 衰变为 $^{207}\text{Pb}$，半衰期 $T = 704$ 百万年。测得下层的子体与母体原子数之比 $D/P = 0.050$，上层为 $0.046$。化石有多古老？</p>
+<p><strong>第一步：</strong> 假设初始不含子体铅，且矿物形成后体系封闭，则</p>
+$$t = T\log_2\left(1+\frac{D}{P}\right)$$
+<p><strong>第二步：</strong> 分别代入数据。</p>
+$$t_{下}=704\log_2(1.050)\approx 49.6\ \text{百万年}$$
+$$t_{上}=704\log_2(1.046)\approx 45.7\ \text{百万年}$$
+<p><strong>第三步：</strong> 化石夹在两层之间，所以年龄约在 4570 万至 4960 万年之间。</p>
+<p><strong>迁移思考：</strong> 如果在早于 6000 万年的地层中发现了结构完全现代的鲸化石，会怎样？应先检查地层是否倒转、化石是否被搬运混入，以及鉴定和定年是否可靠。若结果仍然成立，现有的鲸类演化时间表就必须修改。可见，演化假说能够作出可被化石检验的预测。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

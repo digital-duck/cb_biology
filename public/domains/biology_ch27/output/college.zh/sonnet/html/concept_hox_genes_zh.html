@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hox Genes | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hox-genes">Hox Genes</h2>
+<p><strong>定义</strong> Hox 基因是一类含有<strong>同源异形框</strong>（homeobox）的调控基因。同源异形框是一段约 180 bp 的 DNA 序列，编码约 60 个氨基酸的<strong>同源域</strong>。同源域能结合 DNA，因此 Hox 蛋白作为转录因子，可以开启或关闭大量下游基因。</p>
+<p>Hox 基因在染色体上成簇排列：果蝇的 Hox 基因分为触角足复合体和双胸复合体两部分；人类有 39 个 Hox 基因，分布在 4 个基因簇（HOXA–HOXD）中。它们的核心特征是<strong>共线性</strong>：基因沿 3′→5′ 的排列顺序，大体对应其沿身体前→后轴的表达区域；在脊椎动物中也对应激活的先后顺序。</p>
+<p>需要注意，Hox 基因并不负责“划分”体节（这主要由分节基因完成），而是赋予各区域<strong>身份</strong>，决定这一节长触角、腿还是翅。在四肢中，Hox 基因还参与确定近端到远端等方向的结构模式。</p>
+<pre class="mermaid">flowchart LR
+    A["3′ 端基因"] --> B["中部基因"] --> C["5′ 端基因"]
+    A -.表达于.-> D["身体前部"]
+    B -.表达于.-> E["身体中部"]
+    C -.表达于.-> F["身体后部"]</pre>
+<p><em>图：Hox 基因的共线性，即染色体上的排列顺序与身体前后轴的表达区域相对应。</em></p>
+<p><strong>例题</strong> 果蝇第三胸节（T3）正常长出一对平衡棒，第二胸节（T2）长出一对翅。若 <em>Ultrabithorax</em>（<em>Ubx</em>）基因在 T3 中完全丧失功能，会出现什么表型？</p>
+<p><strong>分析步骤：</strong></p>
+<li>确定正常功能：<em>Ubx</em> 在 T3 中抑制翅的发育程序，使该节形成平衡棒。</li>
+<li>推断缺失后果：失去 <em>Ubx</em> 后，T3 采用更靠前的 T2 的身份。</li>
+<li>得出结论：平衡棒转变为翅，果蝇出现<strong>两对翅</strong>。</li>
+<p>这种“一个身体结构被另一个结构替换”的现象称为<strong>同源异形转化</strong>。</p>
+<p><strong>解题应用</strong> <strong>问题：</strong> 研究者让通常只在胸部起作用的 <em>Antennapedia</em>（<em>Antp</em>）基因在果蝇头部异常表达。请预测结果，并说明推理。</p>
+<p><strong>解题思路：</strong></p>
+<li><em>Antp</em> 正常参与指定胸节（尤其是 T2）的身份，该处长腿。</li>
+<li>这是<strong>功能获得</strong>突变，头部细胞会接收到“胸部”的位置信息。</li>
+<li>预测：原本长触角的位置长出<strong>腿</strong>。</li>
+<p><strong>通用策略：</strong> 先问该基因正常指定哪个区域，再判断突变类型。功能<strong>缺失</strong>时，该区域常变得像更靠前的结构；功能<strong>获得</strong>时，异位表达处常呈现该基因所指定的（通常更靠后的）身份。这是经验规律而非定律，脊椎动物中多个旁系同源基因功能冗余，往往要同时敲除几个，才能看到明显表型。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

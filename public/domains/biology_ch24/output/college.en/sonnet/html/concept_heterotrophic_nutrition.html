@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="heterotrophic-nutrition">Heterotrophic Nutrition</h2>
-<p>Fungi cannot photosynthesize — they lack chlorophyll and any internal mechanism for fixing carbon dioxide into sugar. Instead, they practice heterotrophic nutrition: acquiring both carbon skeletons and chemical energy by breaking down organic molecules that other organisms have already synthesized. What makes fungal heterotrophy distinctive is <em>where</em> digestion happens. Animals digest internally, taking food into a gut cavity before breaking it down. Fungi do the reverse: they secrete digestive enzymes (exoenzymes) into their surroundings, breaking complex polymers into small molecules <em>outside</em> the cell, then absorb those simple molecules directly across the plasma membrane. This strategy is called absorptive heterotrophy.</p>
-<p>Consider a fungus growing on a fallen log. The wood is composed largely of cellulose and lignin — polymers far too large and insoluble to cross a cell membrane. The fungal hyphae (thread-like filaments) release cellulase and lignin-degrading enzymes into the wood. These exoenzymes break the polymers into glucose and smaller phenolic fragments right there in the substrate. The hyphae then absorb these products, using the glucose for both an energy source (via cellular respiration) and a carbon source for building new fungal biomass — chitin, proteins, and nucleic acids.</p>
-<p>This mode of nutrition explains several practical patterns you can predict and test. First, because exoenzymes must reach into the substrate and products must return to the cell, fungi maximize their surface area by growing as branching networks of thin hyphae (a mycelium) rather than as a single compact body — the same surface-area-to-volume logic that governs why small organisms exchange gases efficiently. Second, absorptive nutrition constrains habitat: fungi thrive embedded within or directly against their food source (soil, wood, a host organism) because enzymes and absorbed nutrients cannot travel far. Third, this trait explains fungal ecological roles. Saprotrophic fungi (decomposers) break down dead organic matter, recycling carbon and nitrogen into ecosystems; parasitic fungi secrete exoenzymes into living host tissue; mutualistic fungi, as in mycorrhizae, exchange absorbed soil nutrients for plant-made sugars.</p>
-<p>If you're evaluating whether an organism uses heterotrophic absorptive nutrition, ask two questions: does it lack chlorophyll/chloroplasts, and does it release digestive enzymes into its environment before nutrient uptake? A "yes" to both distinguishes fungi from both autotrophic plants and animals, which digest internally after ingestion.</p>
+<p><strong>Heterotrophic nutrition</strong> is a way of life in which an organism gets its carbon from organic compounds made by other organisms, rather than fixing $\text{CO}_2$ itself. In animals, fungi, and many bacteria, the same organic molecules supply both carbon and energy.</p>
+<p>Fungi show how this works. Unlike most animals, which take in food and then digest it internally, a fungus digests first and absorbs second. Its thread-like filaments grow into a food source and secrete digestive enzymes. These enzymes break molecules too large to cross the cell wall and membrane into small ones: cellulose and starch yield sugars, while proteins yield peptides and amino acids. Transport proteins then carry these products into the cell, often using energy to do so. The branching filaments provide a large surface area for both secretion and uptake.</p>
+<pre class="mermaid">flowchart LR
+    A[Fungal filament] -->|secretes| B[Digestive enzymes]
+    B -->|hydrolyze| C[Large molecules]
+    C --> D[Small soluble molecules]
+    D -->|transported into| A
+    A --> E[Energy via respiration or fermentation]
+    A --> F[Carbon for building molecules]</pre>
+<p><em>External digestion comes before absorption, and absorbed molecules supply both energy and building material.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A mold is growing on bread. How does starch become usable fuel?</p>
+<li>The mold's filaments secrete starch-digesting enzymes into the moist bread.</li>
+<li>The enzymes hydrolyze starch into short sugars and glucose. Complete hydrolysis to glucose can be summarized as:</li>
+$$(\text{C}_6\text{H}_{10}\text{O}_5)_n + n\,\text{H}_2\text{O} \rightarrow n\,\text{C}_6\text{H}_{12}\text{O}_6$$
+<li>The filaments absorb the glucose.</li>
+<li>Some glucose is respired to produce ATP, and some provides carbon for new molecules, such as those in cell walls.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher places a normal fungus and a mutant on two media. The mutant cannot secrete cellulose-digesting enzymes but has normal sugar transporters. Predict growth when the only carbon source is (a) cellulose or (b) glucose.</p>
+<p><strong>Approach:</strong> Ask whether the carbon source must be digested before it can be absorbed.</p>
+<li><strong>(a) Cellulose:</strong> The normal fungus grows. The mutant shows little or no growth because cellulose is too large to absorb.</li>
+<li><strong>(b) Glucose:</strong> Both grow, assuming other required nutrients are present, because glucose can be transported directly.</li>
+<p>This pattern locates the defect in external digestion, not in uptake or metabolism of glucose.</p>
+<p><strong>Try it:</strong> If purified cellulose-digesting enzymes were added to the cellulose medium, what would happen to the mutant? It should grow, provided the added enzymes remain active and together break cellulose all the way down to glucose.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

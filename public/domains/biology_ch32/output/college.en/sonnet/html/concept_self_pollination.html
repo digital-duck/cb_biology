@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self Pollination | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="self-pollination">Self Pollination</h2>
+<p><strong>Definition.</strong> Self-pollination is the transfer of pollen from an anther to a stigma of the same flower (<strong>autogamy</strong>) or of another flower on the same plant (<strong>geitonogamy</strong>). In both cases, a single parent supplies both male and female gametes. Traits that favor autogamy include anthers positioned near the stigma, pollen release that coincides with stigma receptivity, and, in some species, flowers that never open (<strong>cleistogamy</strong>). The payoff is reliable seed set without mates or pollinators. The cost is reduced genetic variation and possible <strong>inbreeding depression</strong>, the lowered fitness that results when harmful recessive alleles become homozygous.</p>
+<p>Self-pollination is not cloning. Meiosis still shuffles the parent's alleles, so offspring of a heterozygous parent can differ from it and from each other.</p>
+<pre class="mermaid">flowchart LR
+    A[Anther of flower 1] -->|autogamy| B[Stigma of flower 1]
+    A -->|geitonogamy| C[Stigma of flower 2, same plant]
+    B --> D[Fertilization with same parent's gametes]
+    C --> D
+    D --> E[Seeds]</pre>
+<p><em>Both routes of self-pollination combine gametes from a single parent plant.</em></p>
+<p><strong>Worked example.</strong> A pea plant heterozygous for flower color ($Pp$, where purple $P$ is dominant to white $p$) self-pollinates. What offspring are expected?</p>
+<p>Both pollen and eggs are $\tfrac12 P$ and $\tfrac12 p$. Combining them gives $\tfrac14 PP$, $\tfrac12 Pp$, and $\tfrac14 pp$. The expected phenotype ratio is therefore 3 purple : 1 white. Heterozygosity has dropped from 100% in the parent to 50% in the offspring.</p>
+<p><strong>Problem-solving application.</strong> A plant breeder starts with $Pp$ plants and lets them self for three generations. What fraction of the third generation is expected to be heterozygous, assuming all genotypes survive and reproduce equally?</p>
+<p><em>Strategy:</em> Homozygotes ($PP$ or $pp$) produce only homozygotes when selfed, barring mutation. Heterozygotes produce heterozygotes half the time. So each generation halves the heterozygous fraction:</p>
+$$H_n = H_0\left(\tfrac12\right)^n$$
+<p>With $H_0 = 1$ and $n = 3$, $H_3 = \tfrac18 = 12.5\%$. The remaining $87.5\%$ splits equally: $43.75\%$ $PP$ and $43.75\%$ $pp$.</p>
+<p><em>Interpretation:</em> Repeated selfing produces increasingly <strong>true-breeding</strong> lines, which is useful for fixing desirable traits. It does not by itself change allele frequencies here: $P$ and $p$ each remain at $0.5$. It changes how alleles are packaged into genotypes.</p>
+<p><strong>Try it:</strong> How many generations of selfing are needed for heterozygosity to fall below 1%? Solve $\left(\tfrac12\right)^n < 0.01$. Since $2^6 = 64$ and $2^7 = 128$, the answer is <strong>7 generations</strong>.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

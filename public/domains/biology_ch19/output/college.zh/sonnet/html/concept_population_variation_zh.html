@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population Variation | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="population-variation">Population Variation</h2>
+<p><strong>种群变异</strong>是指同一种群内不同个体之间表型的差异及其分布。它来自两方面：一是遗传结构（等位基因和基因型的种类与频率），其原始来源是突变，有性生殖中的重组又不断产生新组合；二是环境因素，如温度、营养和光照。</p>
+<p>变异大致分为两类：</p>
+<li><strong>不连续变异</strong>：表型可分为界限清楚的几类，如人的ABO血型，通常由一个或少数几个基因控制，常用各类型的频率描述。</li>
+<li><strong>连续变异</strong>：表型呈连续分布，如身高、产量，通常受多基因和环境共同影响，常用平均值和方差描述。</li>
+<p>若遗传与环境的作用相互独立且可以相加，则表型方差可分解为：</p>
+$$V_P = V_G + V_E$$
+<p>其中遗传方差所占比例 $H^2 = V_G/V_P$ 称为<strong>广义遗传率</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>研究者在同一块田中种植两组小麦。甲组是遗传上完全一致的纯系，株高方差为 $4\ \text{cm}^2$；乙组是遗传混杂的群体，株高方差为 $10\ \text{cm}^2$。求乙组的广义遗传率。</p>
+<p><strong>分析</strong>：甲组个体间没有遗传差异，其方差全部来自环境，故 $V_E = 4$。假设两组受环境影响的程度相同，则乙组：</p>
+$$V_G = V_P - V_E = 10 - 4 = 6\ \text{cm}^2$$
+$$H^2 = \frac{6}{10} = 0.6$$
+<p><strong>结论</strong>：在该环境下，乙组株高的<strong>方差</strong>有60%可归因于遗传差异。这并不表示每株小麦的高度有60%由基因决定。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某种植物在高山上明显比平原上矮。如何判断这种差异来自遗传还是环境？</p>
+<p><strong>思路</strong>：采用<strong>同质园实验</strong>。</p>
+<li>从两地分别采集种子。</li>
+<li>在相同条件下随机混合种植。</li>
+<li>比较两组后代的株高。</li>
+<p><strong>判读</strong>：若差异消失，说明原差异主要由环境引起；若差异完全保留，说明主要源于遗传分化；若差异缩小但仍存在，则两者都有贡献。</p>
+<p>还需注意，同一基因型的反应可能随环境而变（<strong>基因型与环境互作</strong>）。因此，最好在高山和平原两地都设置实验园。如果两个来源的植株高矮排名在两地发生逆转，就不能简单套用 $V_P = V_G + V_E$，遗传率的结论也不能随意推广到其他环境或种群。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menstrual Cycle | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="menstrual-cycle">Menstrual Cycle</h2>
+<p><strong>月经周期</strong>（menstrual cycle）是子宫内膜周期性脱落与再生的过程，由卵巢周期通过激素加以协调。月经第一天记为第 1 天，周期常以 28 天为例，但成人在 21–35 天之间都属常见。</p>
+<p>| 子宫内膜分期（28 天） | 对应卵巢分期 | 主导激素与变化 | |---|---|---| | 月经期（约 1–5 天） | 卵泡期早期 | 雌激素、孕酮处于低水平，内膜功能层脱落 | | 增生期（约 6–14 天） | 卵泡期后期 | 卵泡分泌雌激素，内膜增厚 | | 分泌期（约 15–28 天） | 黄体期 | 黄体分泌孕酮和雌激素，腺体分泌旺盛，利于胚胎着床 |</p>
+<p>理解这一周期的关键是反馈调节。雌激素在多数时间对下丘脑和垂体起<strong>负反馈</strong>作用；但当它持续处于高水平时，会转为<strong>正反馈</strong>，引发黄体生成素（LH）峰，导致排卵。若未怀孕，黄体退化，孕酮和雌激素骤降，内膜的螺旋动脉收缩，功能层缺血脱落。基底层则保留下来，用于再生。若怀孕，胚胎分泌的人绒毛膜促性腺激素（hCG）会维持黄体。</p>
+<h3 id="例题">例题</h3>
+<p>某人的周期稳定为 35 天，估计其排卵日和受孕窗口。</p>
+<p><strong>思路</strong>：黄体期长度相对恒定，约 14 天；周期长短的差异主要来自卵泡期。设周期长度为 $L$，则</p>
+$$\text{排卵日} \approx L - 14 = 35 - 14 = 21$$
+<p>精子在女性生殖道内最多可存活约 5 天，卵子排出后约 12–24 小时内可受精，因此受孕窗口大约是第 16–21 天，并可能延至第 22 天。注意这只是估计值，排卵时间会波动，不能单凭它避孕。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1</strong>：上述患者在第 21 天检测血清孕酮，结果很低。能否判定其没有排卵？</p>
+<p><strong>分析</strong>：不能。孕酮应在黄体功能高峰期检测，即下次月经前约 7 天（$L - 7$）。“第 21 天检测”只适用于 28 天周期；本例应在第 28 天左右复查。第 21 天时她可能刚要排卵，孕酮低是正常的。</p>
+<p><strong>问题 2</strong>：复方口服避孕药含雌激素和孕激素。它为何能避孕？停药间隔期为何出血？</p>
+<p><strong>分析</strong>：持续供给的外源激素通过负反馈抑制促卵泡激素（FSH）和 LH 分泌，使卵泡难以成熟，也不出现 LH 峰。停药后激素水平下降，内膜随之脱落，称为“撤退性出血”。它并非排卵后的自然月经。</p>
+<p><strong>解题要诀</strong>：遇到周期问题，先确定当前处于哪一阶段，再追问激素水平是升是降，最后沿“下丘脑—垂体—卵巢—子宫”轴推断结果。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

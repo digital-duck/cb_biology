@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbon Fixation | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbon-fixation">Carbon Fixation</h2>
+<p><strong>碳固定</strong>（carbon fixation）是指把无机的 $\mathrm{CO_2}$ 气体并入有机分子的过程。在卡尔文循环的第一阶段，<strong>RuBisCO</strong>（核酮糖-1,5-二磷酸羧化酶/加氧酶）催化 $\mathrm{CO_2}$ 与一种五碳糖 <strong>RuBP</strong>（核酮糖-1,5-二磷酸）结合。生成的六碳中间产物很不稳定，立即裂解为两分子三碳化合物 <strong>3-PGA</strong>（3-磷酸甘油酸）：</p>
+$$\mathrm{CO_2 + RuBP + H_2O \xrightarrow{RuBisCO} 2\ (3\text{-}PGA)}$$
+<p>这一反应发生在叶绿体基质中。它不直接消耗 ATP 或 NADPH，但后续的 3-PGA 还原和 RuBP 再生都需要它们。因此，卡尔文循环虽常被称为“暗反应”，实际上仍依赖光反应持续供能。</p>
+<h3 id="例题-追踪碳原子">例题：追踪碳原子</h3>
+<p><strong>问题：</strong> 若 RuBisCO 固定了 3 分子 $\mathrm{CO_2}$，会生成多少分子 3-PGA？碳原子数是否守恒？</p>
+<p><strong>解答：</strong></p>
+<li>每固定 1 分子 $\mathrm{CO_2}$ 需要 1 分子 RuBP，因此共消耗 3 分子 RuBP。</li>
+<li>每次反应生成 2 分子 3-PGA，因此共得到 6 分子。</li>
+<li>反应前的碳原子数为 $3\times1+3\times5=18$，反应后为 $6\times3=18$，碳原子守恒。</li>
+<p>这 6 分子 3-PGA 经还原生成 6 分子 G3P（甘油醛-3-磷酸）。其中只有 1 分子是可输出的净收益，其余 5 分子（共 15 个碳）用于再生 3 分子 RuBP。</p>
+<h3 id="解题应用-预测物质含量的变化">解题应用：预测物质含量的变化</h3>
+<p><strong>情境：</strong> 藻类在光照和充足 $\mathrm{CO_2}$ 下稳定进行光合作用。若突然大幅降低 $\mathrm{CO_2}$ 浓度，短时间内 RuBP 和 3-PGA 的含量将如何变化？</p>
+<p><strong>思路：</strong> 分别分析每种物质的“生成”和“消耗”。</p>
+<li><strong>RuBP：</strong> 固定反应减慢，消耗减少；而现有的 G3P 仍可用于再生 RuBP，所以 RuBP 含量<strong>上升</strong>。</li>
+<li><strong>3-PGA：</strong> 生成减少；而光反应仍提供 ATP 和 NADPH，使它继续被还原，所以 3-PGA 含量<strong>下降</strong>。</li>
+<p><strong>举一反三：</strong> 若 $\mathrm{CO_2}$ 充足但突然停止光照，ATP 和 NADPH 很快减少。此时 3-PGA 难以被还原而积累，RuBP 的再生受阻而下降。</p>
+<p><strong>注意：</strong> RuBisCO 也能催化 RuBP 与 $\mathrm{O_2}$ 反应，引发<strong>光呼吸</strong>，降低固碳效率。高温干旱时，植物气孔关闭，叶内 $\mathrm{CO_2}/\mathrm{O_2}$ 比值下降，这一问题会更加明显。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

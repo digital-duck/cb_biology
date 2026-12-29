@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lysogenic Cycle | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lysogenic-cycle">Lysogenic Cycle</h2>
+<p><strong>溶原周期</strong>（lysogenic cycle）是噬菌体的一种复制方式：病毒 DNA 进入细菌后并不立即大量复制，而是整合到宿主染色体中，成为<strong>原噬菌体</strong>（prophage）。此后，宿主每次分裂前复制自身 DNA 时，原噬菌体也一并被复制并传给子细胞，宿主不会因此裂解死亡。能进行溶原周期的噬菌体称为<strong>温和噬菌体</strong>，携带原噬菌体的细菌称为<strong>溶原菌</strong>。</p>
+<p>以感染大肠杆菌的 λ 噬菌体为例，过程如下：</p>
+<li><strong>吸附与注入</strong>：噬菌体结合细胞表面受体，注入 DNA。</li>
+<li><strong>整合</strong>：DNA 环化，由整合酶插入宿主染色体的特定位点。</li>
+<li><strong>维持</strong>：噬菌体的 CI 阻遏蛋白抑制裂解相关基因的表达。</li>
+<li><strong>诱导</strong>：紫外线等造成的 DNA 损伤激活宿主的 RecA 蛋白，促使 CI 自我切割。原噬菌体随后脱离染色体，进入<strong>裂解周期</strong>。</li>
+<h3 id="例题">例题</h3>
+<p>一个溶原菌每 20 分钟分裂一次。假设期间没有发生诱导，2 小时后有多少细胞携带原噬菌体？</p>
+<p><strong>解：</strong> 2 小时即 120 分钟，细胞分裂代数为 $n = 120/20 = 6$，细胞数为</p>
+$$N = 2^6 = 64$$
+<p>由于原噬菌体随宿主 DNA 一起复制，这 64 个细胞都携带它。可见噬菌体无需产生任何病毒颗粒，就能使自身基因组的拷贝数增加。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 用紫外线照射上述 64 个细胞，其中 25% 被诱导。若每个裂解的细胞释放 100 个噬菌体，共释放多少个？释放出的噬菌体能否裂解其余的溶原菌？</p>
+<p><strong>分析：</strong></p>
+<li>被诱导的细胞数：$64 \times 0.25 = 16$</li>
+<li>释放的噬菌体数：$16 \times 100 = 1600$</li>
+<li>剩余溶原菌数：$64 - 16 = 48$</li>
+<p>这 48 个细胞通常<strong>不会</strong>被同种噬菌体裂解。它们体内的 CI 阻遏蛋白同样能结合新进入的 λ DNA，阻止其裂解基因表达，这称为<strong>超感染免疫</strong>。但如果培养液中还有不带原噬菌体的敏感细菌，释放出的噬菌体就可以感染它们。</p>
+<p><strong>延伸思考：</strong> 某些原噬菌体携带毒素基因，可使原本无毒的细菌获得致病性，称为<strong>溶原性转变</strong>，白喉杆菌和霍乱弧菌的毒素就是典型例子。因此，判断一株细菌是否危险时，不仅要鉴定菌种，还应检测它是否携带毒素基因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

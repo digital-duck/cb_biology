@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gametes | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gametes">Gametes</h2>
+<p><strong>配子</strong>（gamete）是专门用于有性生殖的单倍体细胞，含一套染色体（$n$）。受精时，两个配子融合为二倍体<strong>合子</strong>（zygote）：</p>
+$$n\ (\text{卵子}) + n\ (\text{精子}) = 2n\ (\text{合子})$$
+<p>动物的配子由生殖细胞经<strong>减数分裂</strong>产生：DNA复制一次，细胞连续分裂两次，使染色体数目减半。（植物的配子则由单倍体细胞经有丝分裂产生。）卵子体积大、通常不能自主运动，为早期胚胎提供大部分细胞质；精子体积小、多靠鞭毛游动，主要贡献一套核基因组。</p>
+<h3 id="例题">例题</h3>
+<p>果蝇的体细胞有 $2n=8$ 条染色体。其配子含几条染色体？仅考虑自由组合，一个个体能产生多少种染色体组合？</p>
+<p><strong>解：</strong></p>
+<li>配子是单倍体，所以 $n = 8 \div 2 = 4$ 条。</li>
+<li>减数第一次分裂时，每对同源染色体独立排列，每个配子从每对中获得母源或父源的一条。</li>
+<li>组合数为 $2^n = 2^4 = 16$ 种。</li>
+<p>这里假设每对同源染色体彼此可区分，且不发生交换。实际上，交换会使配子的遗传多样性远高于此值。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 人类 $2n=46$。若某个初级精母细胞在减数第一次分裂时，第21号同源染色体未分离，其余过程正常，会产生怎样的精子？若其中一个异常精子与正常卵子受精，结果如何？</p>
+<p><strong>分析思路：</strong> 先确定错误发生在哪次分裂，再逐步追踪染色体的去向。</p>
+<li>减数第一次分裂后，一个子细胞得到两条21号同源染色体，另一个一条也没有。</li>
+<li>减数第二次分裂正常进行，两个子细胞各自分离姐妹染色单体。</li>
+<li>结果是两个精子为 $n+1=24$，两个为 $n-1=22$，没有正常精子。</li>
+<li>若 $n+1$ 精子与正常卵子结合，合子含 $24+23=47$ 条染色体，即<strong>21三体</strong>，可导致唐氏综合征。</li>
+<p><strong>举一反三：</strong> 如果不分离发生在减数第二次分裂，且只影响两个次级精母细胞中的一个，则四个精子中有两个正常（$n$）、一个 $n+1$、一个 $n-1$。因此，根据异常配子的比例，可以推断错误发生的阶段。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

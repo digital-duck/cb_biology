@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passive Transport | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="passive-transport">Passive Transport</h2>
+<p><strong>被动运输</strong>（passive transport）是指物质顺浓度梯度跨膜移动，即从高浓度一侧向低浓度一侧净移动，细胞不为此直接消耗能量。分子始终在双向随机运动，达到平衡时运动并未停止，只是净移动为零。对于离子，还须同时考虑膜两侧的电位差，即看<strong>电化学梯度</strong>。</p>
+<p>被动运输主要有三种形式：</p>
+<li><strong>简单扩散</strong>：$O_2$、$CO_2$ 等小型非极性分子直接穿过磷脂双分子层。</li>
+<li><strong>协助扩散</strong>：葡萄糖、离子等借助通道蛋白或载体蛋白过膜。</li>
+<li><strong>渗透</strong>：水跨选择透过性膜，从溶质浓度低（水较多）的一侧向溶质浓度高的一侧净移动。</li>
+<h3 id="例题">例题</h3>
+<p>人红细胞内液的渗透浓度约为 $300\ \text{mOsm/L}$。将红细胞放入 $0.45\%$（质量/体积）的 NaCl 溶液中，会发生什么？（NaCl 摩尔质量为 $58.44\ \text{g/mol}$，视为完全解离，且短时间内不能净进入细胞。）</p>
+<p><strong>第一步：换算浓度。</strong> $0.45\%$ 即 $4.5\ \text{g/L}$：</p>
+$$\frac{4.5\ \text{g/L}}{58.44\ \text{g/mol}} \approx 0.077\ \text{mol/L}$$
+<p><strong>第二步：计算渗透浓度。</strong> 每个 NaCl 解离出两个粒子：</p>
+$$0.077 \times 2 = 0.154\ \text{Osm/L} = 154\ \text{mOsm/L}$$
+<p><strong>第三步：判断水的流向。</strong> 外液渗透浓度低于细胞内液，属于低渗溶液。水净流入细胞，细胞膨胀，甚至可能破裂（溶血）。</p>
+<h3 id="解题应用-判断运输方式">解题应用：判断运输方式</h3>
+<p>实验测得两种物质进入细胞的初始速率如下（相对单位，胞内初始浓度为零）：</p>
+<p>| 胞外浓度（mmol/L） | 1 | 2 | 10 | 20 | |---|---|---|---|---| | 物质甲 | 5 | 10 | 50 | 100 | | 物质乙 | 30 | 48 | 80 | 87 |</p>
+<p>加入阻断 ATP 合成的药物后，两者速率短时间内均无明显变化。</p>
+<p><strong>分析：</strong> 甲的速率与浓度成正比，符合简单扩散。乙的速率增幅逐渐减小、趋于饱和，说明转运蛋白数量有限；结合顺梯度进入且不依赖 ATP，最可能是协助扩散。</p>
+<p><strong>解题要点：</strong> 依次检查三项：移动方向是否顺梯度、是否需要膜蛋白、是否依赖能量。注意，“出现饱和”只能说明有蛋白质参与，不能单独证明是被动运输，因为主动运输也会饱和。</p>
+<p><strong>自测：</strong> 若某物质在胞内浓度已高于胞外时仍持续净进入细胞，且该物质不带电、进入后不发生化学变化，它还属于被动运输吗？（答案：不属于。这是逆浓度梯度运输，需要能量驱动。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

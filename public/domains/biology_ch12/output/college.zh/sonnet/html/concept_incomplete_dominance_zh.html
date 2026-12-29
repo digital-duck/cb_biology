@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Incomplete Dominance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="incomplete-dominance-不完全显性">Incomplete Dominance（不完全显性）</h2>
+<p><strong>不完全显性</strong>是指杂合子的表型介于两种纯合亲本表型之间。此时两个等位基因都不能完全掩盖对方。常见原因是<strong>剂量效应</strong>：例如一个功能等位基因合成的色素量，不足以达到两个功能等位基因的效果。</p>
+<p>这并不是"融合遗传"。等位基因本身不会混合或改变，在形成配子时仍按孟德尔分离定律彼此分开，因此亲本表型可以在后代中重新出现。它也不同于<strong>共显性</strong>：共显性的杂合子同时完整表现两种性状（如 AB 血型），而不是呈现中间状态。</p>
+<h3 id="例题-金鱼草的花色">例题：金鱼草的花色</h3>
+<p>金鱼草中，$C^RC^R$ 开红花，$C^WC^W$ 开白花，$C^RC^W$ 开粉花。两株粉花植株杂交，后代的表型比例是多少？</p>
+<p><strong>解：</strong> 每个亲本产生 $C^R$ 和 $C^W$ 两种配子，概率各为 $\tfrac{1}{2}$。</p>
+<p>| | $C^R$ | $C^W$ | |---|---|---| | $C^R$ | $C^RC^R$（红） | $C^RC^W$（粉） | | $C^W$ | $C^RC^W$（粉） | $C^WC^W$（白） |</p>
+<p>因此红 : 粉 : 白 $= 1:2:1$。由于每种基因型对应一种独特表型，<strong>表型比例等于基因型比例</strong>。而在完全显性中，同样的杂交会得到 $3:1$ 的表型比例。</p>
+<h3 id="解题应用-由后代反推亲本">解题应用：由后代反推亲本</h3>
+<p><strong>问题：</strong> 某园艺师将一株花色未知的金鱼草与一株粉花植株杂交，得到 52 株粉花和 48 株白花，没有红花。未知亲本的基因型是什么？若想培育出全部开粉花的种子，应如何选择亲本？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>从后代入手。</strong> 白花后代（$C^WC^W$）必须从两个亲本各获得一个 $C^W$，所以未知亲本至少携带一个 $C^W$。</li>
+<li><strong>检验候选基因型。</strong> 若未知亲本为 $C^RC^W$，应出现约 25% 的红花，与结果不符。若为 $C^WC^W$，预期粉 : 白 $= 1:1$，与 52 : 48 吻合。</li>
+<li><strong>结论：</strong> 未知亲本是白花植株 $C^WC^W$。</li>
+<li><strong>设计育种方案。</strong> 要使后代全部为 $C^RC^W$，应让红花（$C^RC^R$）与白花（$C^WC^W$）杂交。粉花植株自交无法稳定遗传，每代只有约一半后代开粉花。</li>
+<p><strong>解题要点：</strong> 遇到不完全显性问题时，可以直接由表型读出基因型，无需测交来区分纯合子与杂合子。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

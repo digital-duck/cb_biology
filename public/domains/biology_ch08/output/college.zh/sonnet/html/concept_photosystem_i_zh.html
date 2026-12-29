@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photosystem I | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="photosystem-i">Photosystem I</h2>
+<p><strong>光系统 I</strong>（PSI）是位于叶绿体类囊体膜上的色素–蛋白复合体，其反应中心叶绿素对称为 <strong>P700</strong>，因为它的吸收峰在 700 nm。它接收经电子传递链、最后由质体蓝素（PC）送来的电子，利用光能将其再次激发，并经铁氧还蛋白（Fd）和 Fd–NADP⁺ 还原酶（FNR）把 NADP⁺ 还原为 NADPH：</p>
+$$\text{PC} \rightarrow \text{P700} \xrightarrow{\text{光}} \cdots \rightarrow \text{Fd} \xrightarrow{\text{FNR}} \text{NADPH}$$
+$$\text{NADP}^+ + \text{H}^+ + 2e^- \rightarrow \text{NADPH}$$
+<p>P700 失去电子后变成 P700⁺，再由 PC 补充电子。注意，名称中的“I”表示发现顺序；在线性电子流中，PSI 位于光系统 II（PSII）之后。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 卡尔文循环合成 1 分子葡萄糖时，PSI 至少需要吸收多少个光子来提供所需的 NADPH？</p>
+<p><strong>解答：</strong></p>
+<li>固定 1 分子 CO₂ 需要 2 分子 NADPH，因此合成葡萄糖（6 个碳）需要 12 分子 NADPH。</li>
+<li>每分子 NADPH 接收 2 个电子，共需 $12 \times 2 = 24$ 个电子。</li>
+<li>PSI 每吸收 1 个光子，理想情况下推动 1 个电子，所以<strong>至少需要 24 个光子</strong>。</li>
+<p>在线性电子流中，PSII 也要吸收 24 个光子，两个光系统合计 48 个。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者用除草剂 DCMU 处理离体叶绿体，阻断电子从 PSII 流向质体醌。随后加入一种人工电子供体（还原态染料 DCPIP，并用抗坏血酸维持其还原状态），它能把电子交给 PC。光照下，O₂ 释放和 NADPH 生成会怎样变化？</p>
+<p><strong>分析思路：</strong> 先找出阻断点，再分别判断其上游和下游。</p>
+<li><strong>O₂ 释放停止：</strong> 水的裂解发生在 PSII。DCMU 使 PSII 的电子无法送出，PSII 因而不能继续从水中夺取电子。</li>
+<li><strong>NADPH 仍可生成：</strong> 人工供体从阻断点下游提供电子，而 PSI、Fd 和 FNR 均未受影响。</li>
+<p><strong>结论：</strong> NADPH 的生成并不直接依赖水的裂解，只要求 PSI 有光能和电子来源。</p>
+<p><strong>延伸思考：</strong> 当细胞需要更多 ATP 而非 NADPH 时，Fd 可以把电子送回电子传递链，形成<strong>环式电子流</strong>。此时电子传递继续建立质子梯度、驱动 ATP 合成，但不产生 NADPH，也不释放 O₂。做题时，应先判断电子走的是线性还是环式路径，再推断产物。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

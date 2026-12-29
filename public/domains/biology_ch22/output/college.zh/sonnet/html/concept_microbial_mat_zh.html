@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microbial Mat | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microbial-mat">Microbial Mat</h2>
+<p><strong>微生物席</strong>（microbial mat）是由多层原核生物和它们分泌的胞外基质（主要是胞外聚合物 EPS）黏结而成的片状群落，厚度通常为几毫米到几厘米，常见于盐沼、潮间带和温泉。化石记录中的叠层石（stromatolite）部分由古代微生物席层层沉积形成，最早可追溯到约35亿年前，因此微生物席被认为是地球上最早的生命形式之一。</p>
+<p>理解微生物席的关键是<strong>梯度</strong>：从表面向下，光照和氧气逐渐减少，硫化氢（$\mathrm{H_2S}$）通常逐渐增多。各类微生物分布在适合自己的深度，一类的代谢产物又常成为另一类的原料。</p>
+<h3 id="例题">例题</h3>
+<p>切开一块盐沼微生物席，自上而下看到绿色、紫红色、黑色三层。请判断各层的主要类群及代谢方式。</p>
+<p><strong>解：</strong></p>
+<li><strong>绿色层</strong>：蓝细菌。它们进行产氧光合作用：$\mathrm{CO_2 + H_2O \rightarrow CH_2O + O_2}$。</li>
+<li><strong>紫红色层</strong>：紫色硫细菌。这里缺氧但仍有光，尤其是能穿过上层的近红外光。它们以 $\mathrm{H_2S}$ 为电子供体，不释放氧气：$\mathrm{CO_2 + 2H_2S \rightarrow CH_2O + 2S + H_2O}$。</li>
+<li><strong>黑色层</strong>：硫酸盐还原菌。它们分解有机物：$\mathrm{SO_4^{2-} + 2CH_2O \rightarrow H_2S + 2HCO_3^-}$。生成的硫化物与铁结合，形成黑色的硫化亚铁。</li>
+<p>可见硫在层间循环：下层产生 $\mathrm{H_2S}$，中层再将它氧化。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 入夜后，微生物席内的氧气和硫化氢分布会怎样变化？能运动的好氧硫氧化细菌（如 <em>Beggiatoa</em>）应向哪里移动？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找出随光照改变的过程</strong>：产氧光合作用停止。</li>
+<li><strong>判断仍在继续的过程</strong>：呼吸作用继续消耗氧气，硫酸盐还原继续产生 $\mathrm{H_2S}$。</li>
+<li><strong>推断梯度移动</strong>：含氧区变薄，$\mathrm{H_2S}$ 向上扩散。</li>
+<li><strong>结合生物需求</strong>：<em>Beggiatoa</em> 同时需要 $\mathrm{O_2}$ 和 $\mathrm{H_2S}$，因此会向上移动到两者交会处，夜间甚至可到达席面。</li>
+<p><strong>自测：</strong> 如果用不透光的罩子连续遮盖微生物席数天，哪些类群最先受影响？请从能量来源出发，分别分析直接影响（失去光能）和间接影响（有机物供应减少、氧化还原梯度改变）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

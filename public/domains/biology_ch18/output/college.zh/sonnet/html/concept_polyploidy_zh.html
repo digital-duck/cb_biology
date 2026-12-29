@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polyploidy | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="polyploidy">Polyploidy</h2>
+<p><strong>多倍体（polyploidy）</strong>是指生物的体细胞中含有超过正常数目的完整染色体组。大多数动植物是二倍体（$2n$），含两套染色体；含三套的称为三倍体，含四套的称为四倍体，依此类推。它不同于<strong>非整倍体</strong>：后者只是个别染色体增减（如 $2n+1$），而不是整套增加。</p>
+<p>多倍体常见于植物，主要有两类：</p>
+<li><strong>同源多倍体</strong>：各染色体组来自同一物种，常因减数分裂或有丝分裂时染色体未能分开而产生。</li>
+<li><strong>异源多倍体</strong>：染色体组来自不同物种，通常由种间杂交后染色体加倍形成。</li>
+<h3 id="例题-无籽西瓜">例题：无籽西瓜</h3>
+<p>普通西瓜为二倍体，$2n=22$。育种者用秋水仙素处理幼苗，抑制纺锤体形成，使染色体复制后不能分离，得到四倍体（$4n=44$）。再让四倍体与二倍体杂交，子代的染色体数是多少？</p>
+<p><strong>解：</strong>四倍体产生的配子含 $22$ 条染色体，二倍体产生的配子含 $11$ 条，因此子代含</p>
+$$22+11=33$$
+<p>条染色体，即三倍体（$3n$）。减数分裂时，三套同源染色体难以均等分配，多数配子染色体数目异常，所以果实中几乎没有发育成熟的种子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong>上述三西瓜产生染色体组完整的配子（含 $11$ 或 $22$ 条）的概率是多少？假设每组的 $3$ 条同源染色体都随机按 $1:2$ 分离，且各组相互独立。</p>
+<p><strong>分析：</strong>每组进入某一配子的染色体为 $1$ 条或 $2$ 条，概率各为 $\tfrac12$。要得到完整配子，$11$ 组必须全部给 $1$ 条，或全部给 $2$ 条：</p>
+$$P=2\times\left(\frac12\right)^{11}=\frac{1}{1024}$$
+<p>这定量解释了三倍体为何高度不育。</p>
+<p><strong>问题 2：</strong>物种甲（$2n=14$）与物种乙（$2n=22$）杂交，杂种不育。若杂种染色体加倍，结果如何？</p>
+<p><strong>分析：</strong>杂种获得 $7+11=18$ 条染色体，它们缺少同源配对对象，无法正常联会。加倍后为 $36$ 条，每条染色体都有了同源伙伴，育性因而可能恢复。这样的异源四倍体与两个亲本杂交时，后代通常不育，因此可能在短短一两代内形成新物种。</p>
+<p><strong>解题要点：</strong>先确定每个亲本配子的染色体数，再相加得到子代数目，最后检查染色体能否成对，以判断育性。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

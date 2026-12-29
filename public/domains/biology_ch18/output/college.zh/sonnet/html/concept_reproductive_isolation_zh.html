@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reproductive Isolation | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="reproductive-isolation-生殖隔离">Reproductive Isolation（生殖隔离）</h2>
+<p><strong>生殖隔离</strong>是指不同群体在自然条件下无法交配，或者交配后不能产生可存活、可育的后代，从而阻断了彼此间的基因流。按照<strong>生物学物种概念</strong>，群体之间形成生殖隔离，是它们成为独立物种的标志。</p>
+<p>按照作用时间，隔离机制分为两类（以受精形成合子为界）：</p>
+<li><strong>合子前隔离</strong>：阻止交配或受精。包括栖息地隔离、时间隔离（繁殖期不同）、行为隔离（求偶信号不同）、机械隔离（生殖结构不匹配）和配子隔离（精卵无法结合）。</li>
+<li><strong>合子后隔离</strong>：受精已经发生，但杂种无法存活、不育，或其后代的生存力、育性下降（杂种衰败）。</li>
+<p>注意，<strong>地理隔离不等于生殖隔离</strong>。山脉或海洋只是在空间上分开群体，它们重新相遇后仍可能自由交配。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> 马（$2n=64$）与驴（$2n=62$）能交配产下骡子，但骡子几乎总是不育。马和驴是否为同一物种？</p>
+<p><strong>分析：</strong></p>
+<li>马的配子含 $n=32$ 条染色体，驴的配子含 $n=31$ 条，所以骡子的体细胞有 $32+31=63$ 条。</li>
+<li>减数分裂要求同源染色体两两配对。骡子的两套染色体在数目和结构上都有差异，难以正常配对和分离，因而很难形成可育配子。</li>
+<li>两者虽能产生后代，基因却难以通过骡子在马、驴之间传递。</li>
+<p><strong>结论：</strong> 马和驴是不同物种，隔离类型为合子后隔离（杂种不育）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断隔离类型时，依次追问：<strong>能否相遇？能否交配？能否受精？杂种能否存活？杂种及其后代是否健康可育？</strong> 第一个答案为“否”的环节，就指向最先起作用的隔离机制。</p>
+<p><strong>练习：</strong> 两种蛙生活在同一池塘，甲在早春繁殖，乙在夏季繁殖。实验室中人工授精可得到健康、可育的后代。它们之间存在生殖隔离吗？</p>
+<p><strong>解答：</strong> 两种蛙能在空间上相遇，但繁殖期不重叠，自然状态下无法交配，属于<strong>时间隔离</strong>（合子前隔离）。人工授精绕过了这一屏障，不能代表自然条件下的基因交流。因此，若繁殖期差异稳定存在，可判定两者已形成生殖隔离。</p>
+<p><strong>延伸思考：</strong> 如果气候变暖使两者的繁殖期出现部分重叠，且杂种依然可育，基因流就可能恢复。可见生殖隔离有时并不完全，也可能随环境改变。另外，生物学物种概念不适用于无性生殖生物，对化石物种也难以检验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

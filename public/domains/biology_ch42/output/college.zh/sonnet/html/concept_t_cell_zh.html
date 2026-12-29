@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="t-cell-t-淋巴细胞">T Cell（T 淋巴细胞）</h2>
+<p><strong>定义</strong>：T 细胞是在胸腺中发育成熟的淋巴细胞，主导细胞免疫。它用 T 细胞受体（TCR）识别抗原，但通常只认得由主要组织相容性复合体（MHC）呈递在细胞表面的肽段，而不能像抗体那样直接结合游离抗原。这一特性称为 <strong>MHC 限制性</strong>。</p>
+<p>两类主要的 T 细胞：</p>
+<p>| 类型 | 识别对象 | 抗原来源 | 主要功能 | |---|---|---|---| | CD4⁺ 辅助性 T 细胞 | MHC II（树突状细胞、巨噬细胞、B 细胞等） | 多为胞外摄入 | 分泌细胞因子，协调免疫应答 | | CD8⁺ 细胞毒性 T 细胞 | MHC I（几乎所有有核细胞） | 多为胞内合成 | 杀伤感染细胞或肿瘤细胞 |</p>
+<p>胸腺中的<strong>阳性选择</strong>保留能识别自身 MHC 的细胞，<strong>阴性选择</strong>清除对自身抗原反应过强的细胞。初始 T 细胞的充分活化通常需要两个信号：TCR 识别肽–MHC，以及共刺激（如 CD28 结合 B7）。</p>
+<pre class="mermaid">flowchart LR
+    A["胸腺中成熟"] --> B["初始T细胞"]
+    B --> C["信号一：识别肽与MHC"]
+    C --> D["信号二：共刺激"]
+    D --> E["克隆扩增与分化"]
+    E --> F["效应T细胞"]
+    E --> G["记忆T细胞"]</pre>
+<p><em>图示：T 细胞从成熟、活化到分化的过程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某病毒感染了肺上皮细胞。哪种 T 细胞能直接清除这些细胞？过程如何？</p>
+<p><strong>分析</strong>：</p>
+<li>病毒蛋白在上皮细胞<strong>胞质内</strong>合成。</li>
+<li>蛋白经蛋白酶体降解为肽段，转入内质网，装载到 <strong>MHC I</strong> 上。</li>
+<li>已活化的 <strong>CD8⁺ T 细胞</strong>识别该复合物。</li>
+<li>它释放穿孔素和颗粒酶（或通过 Fas 配体途径），诱导靶细胞凋亡。</li>
+<p><strong>结论</strong>：直接执行清除的是 CD8⁺ T 细胞；CD4⁺ T 细胞则提供辅助。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>解题思路</strong>：依次问三个问题：抗原在哪里？由哪类 MHC 呈递？哪种 T 细胞应答？</p>
+<p><strong>情境</strong>：一名患者的 CD4⁺ T 细胞数量严重下降（如晚期 HIV 感染）。为什么抗体反应和细胞毒性反应都会受损？</p>
+<p><strong>推理</strong>：</p>
+<li>多数蛋白抗原引发的高亲和力抗体和类别转换，依赖辅助性 T 细胞对 B 细胞的帮助。</li>
+<li>CD4⁺ T 细胞可通过“许可”树突状细胞和分泌 IL-2 等方式，支持 CD8⁺ T 细胞的活化与记忆形成。</li>
+<li>因此，一类细胞的缺失会同时削弱体液免疫和细胞免疫，使机会性感染风险升高。</li>
+<p><strong>自测</strong>：某肿瘤细胞下调了 MHC I 的表达。它能逃避哪种细胞的识别？又可能更容易被谁攻击？</p>
+<p><strong>答案</strong>：可逃避 CD8⁺ T 细胞；但因“自身缺失”，可能更容易被自然杀伤（NK）细胞攻击。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

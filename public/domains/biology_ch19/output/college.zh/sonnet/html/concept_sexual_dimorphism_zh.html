@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sexual Dimorphism | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sexual-dimorphism">Sexual Dimorphism</h2>
+<p><strong>性二型</strong>（sexual dimorphism）指同一物种的雄性与雌性在生殖器官之外还存在系统性的表型差异，例如体型、体色、装饰结构或行为的不同。其主要成因之一是<strong>性选择</strong>，即个体因获得配偶的能力不同而造成的繁殖成功差异。它通常表现为两种形式：</p>
+<li><strong>同性内竞争</strong>：同一性别（常为雄性）争夺配偶，有利于大体型和武器，如象海豹的庞大身躯、鹿的角。</li>
+<li><strong>异性间选择</strong>：一个性别（常为雌性）挑选配偶，有利于鲜艳装饰或求偶表演，如雄孔雀的尾屏。</li>
+<p>性选择并非唯一原因。两性的生态位分化或繁殖力选择（例如体型大的雌性能产更多卵）也能造成二型性。判断时需要区分这些假说。</p>
+<h3 id="例题">例题</h3>
+<p>某研究测得一种海豹雄性平均体重 $1800\ \text{kg}$，雌性 $600\ \text{kg}$。一头优势雄性独占多头雌性。请量化二型程度并解释。</p>
+<p><strong>解：</strong> 体型比为</p>
+$$\frac{1800}{600} = 3.0$$
+<p>雄性体重是雌性的 3 倍。在“一雄多雌”的交配系统中，少数胜出的雄性获得大部分交配机会，未胜出者可能完全没有后代。因此雄性繁殖成功的方差很大，对大体型的选择很强。只要体型差异可遗传，且增大体型带来的繁殖收益超过生存代价，雄性体型就会逐代增大。</p>
+<pre class="mermaid">flowchart LR
+    A["雌性聚集，少数雄性可独占"] --> B["雄性争斗激烈"]
+    B --> C["大体型雄性交配更多"]
+    C --> D["大体型相关等位基因频率上升"]
+    D --> E["两性体型差异扩大"]
+    F["生存代价：耗能多、易挨饿"] -.限制.-> E</pre>
+<p><em>图：同性内竞争如何推动体型二型性，以及生存代价的制约作用。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某种鸟的雄鸟尾羽远长于雌鸟。如何检验“雌鸟偏好长尾”这一假说？</p>
+<p><strong>思路：</strong></p>
+<li><strong>操纵变量</strong>：随机将雄鸟分为三组：剪短尾羽、接长尾羽、剪断后原样粘回（对照，用于排除操作本身的影响）。</li>
+<li><strong>测量结果</strong>：记录各组的配偶数或巢数。</li>
+<li><strong>预测</strong>：若假说成立，结果应为接长组 > 对照组 > 剪短组。</li>
+<li><strong>排除替代解释</strong>：同时观察雄性间的争斗与领地占有情况。如果尾长只影响领地争夺，则支持同性内竞争而非雌性选择。</li>
+<p>Malte Andersson 对长尾寡妇鸟做过类似实验，发现接长尾羽的雄鸟领地内新巢更多，支持雌性选择。</p>
+<p><strong>解题要诀：</strong> 看到两性差异时，依次追问：谁在竞争？谁在选择？该性状有何代价？有没有生态或繁殖力方面的解释？最后设计能区分这些假说的对照实验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dehydration Synthesis | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dehydration-synthesis">Dehydration Synthesis</h2>
+<p><strong>脱水缩合</strong>（dehydration synthesis）是指两个分子（通常是单体）以共价键相连，同时释放一分子水的反应。一般是一个单体提供羟基（$-\text{OH}$），另一个提供氢原子（$-\text{H}$），两者结合成 $\text{H}_2\text{O}$。反复进行这一过程，单体就能连成多糖、多肽、核酸等聚合物。它的逆反应是<strong>水解</strong>，即加入一分子水使键断开。在细胞中，脱水缩合需要酶催化和能量输入，单体通常要先被活化。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 两分子葡萄糖（$\text{C}_6\text{H}_{12}\text{O}_6$）缩合生成麦芽糖，写出反应式。</p>
+<p><strong>解：</strong> 将两个单体的原子数相加，得 $\text{C}_{12}\text{H}_{24}\text{O}_{12}$，再减去一分子 $\text{H}_2\text{O}$：</p>
+$$2\,\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow \text{C}_{12}\text{H}_{22}\text{O}_{11} + \text{H}_2\text{O}$$
+<p>两个葡萄糖单位之间新形成的共价键称为<strong>糖苷键</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>关键规律：$n$ 个单体连成<strong>一条直链</strong>，形成 $n-1$ 个键，释放 $n-1$ 分子水。若共组成 $k$ 条直链，则释放 $n-k$ 分子水。因此：</p>
+$$M_{\text{聚合物}} = \sum M_{\text{单体}} - (n-k)\times 18.02\ \text{g/mol}$$
+<p><strong>应用一：</strong> 由 1000 个葡萄糖（$180.16\ \text{g/mol}$）组成的直链淀粉，摩尔质量是多少？</p>
+$$M = 1000(180.16) - 999(18.02) \approx 1.62\times10^{5}\ \text{g/mol}$$
+<p>若直接用 $1000 \times 180.16$，会高估约 $1.8\times10^{4}\ \text{g/mol}$。</p>
+<p><strong>应用二：</strong> 人胰岛素含 51 个氨基酸，分为两条肽链。合成这些肽键共释放多少分子水？</p>
+<p>这里 $n=51$，$k=2$，所以释放 $51-2=49$ 分子水。注意，连接两条链的二硫键不是脱水缩合形成的（它由两个 $-\text{SH}$ 氧化而成），不应计入。（在体内，胰岛素由一条较长的前体链剪切而来；本题只计算成品分子中的肽键。）</p>
+<p><strong>自测：</strong> 一个由 6 个单糖组成的<strong>环状</strong>分子，生成时释放几分子水？（答案：6 分子，因为首尾相连多形成了一个键。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

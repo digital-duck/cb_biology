@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Map | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-map">Genetic Map</h2>
+<p>A <strong>genetic map</strong> is a linear diagram showing the order of genes on a chromosome and the relative distances between them, inferred from how often crossing over separates their alleles during meiosis. Each distance comes from the percentage of offspring that are recombinant:</p>
+$$\text{map distance} = \frac{\text{recombinant offspring}}{\text{total offspring}} \times 100$$
+<p>The result is expressed in centimorgans (cM), so over short intervals, 1% recombinant offspring corresponds to about 1 cM. Genes that are farther apart have more room for crossovers, so they recombine more often. The recombinant percentage levels off at 50%, however, which is what genes on different chromosomes show. Long distances are therefore built by adding shorter intervals. A centimorgan is not a fixed number of base pairs, because crossover rates vary along chromosomes and between species.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>In fruit flies, a female heterozygous for body color and wing size ($b^+ vg^+ / b\, vg$) is testcrossed with a $b\, vg / b\, vg$ male:</p>
+<p>| Offspring phenotype | Number | |---|---| | Gray body, normal wings (parental) | 965 | | Black body, vestigial wings (parental) | 944 | | Gray body, vestigial wings (recombinant) | 206 | | Black body, normal wings (recombinant) | 185 |</p>
+$$\frac{206 + 185}{2300} \times 100 = 17$$
+<p>The two genes lie about 17 cM apart.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Genes $A$, $B$, and $C$ are on the same chromosome. Testcrosses give these recombinant percentages: $A$–$B$ = 8%, $B$–$C$ = 13%, and $A$–$C$ = 19%. Determine the gene order and explain any discrepancy.</p>
+<p><strong>Step 1: Find the outside genes.</strong> The largest value, $A$–$C$, identifies the two genes farthest apart.</p>
+<p><strong>Step 2: Place the middle gene.</strong> $B$ must lie between them, giving the order $A$–$B$–$C$.</p>
+<p><strong>Step 3: Build the map.</strong> Add the short intervals: $8 + 13 = 21$ cM.</p>
+<p><strong>Step 4: Explain the gap.</strong> The direct $A$–$C$ value (19%) is less than 21%. Sometimes two crossovers occur, one on each side of $B$. They swap the middle segment but leave $A$ and $C$ in their parental combination. A cross tracking only $A$ and $C$ therefore counts these offspring as parental and underestimates the distance. The summed value is the better estimate.</p>
+<pre class="mermaid">flowchart LR
+    A["Gene A"] ---|"8 cM"| B["Gene B"]
+    B ---|"13 cM"| C["Gene C"]</pre>
+<p><em>Genetic map of three genes, with a total length of 21 cM from A to C.</em></p>
+<p><strong>Check your reasoning:</strong> If a fourth gene $D$ showed 50% recombinant offspring with $A$, you could not conclude that it is on a different chromosome. It might be far away on the same one. Testing $D$ against $C$ and other intermediate genes would settle whether a chain of linkage connects them.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actin Myosin Filaments | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="actin-myosin-filaments">Actin Myosin Filaments</h2>
+<p><strong>肌动蛋白丝与肌球蛋白丝</strong>是肌肉收缩的两种主要肌丝，它们规则排列成重复单位<strong>肌节</strong>（两条Z线之间的部分）。</p>
+<li><strong>细肌丝</strong>：球状肌动蛋白（G-actin）聚合成双螺旋状的纤维（F-actin），上面结合着原肌球蛋白和肌钙蛋白。静息时，原肌球蛋白遮住肌球蛋白结合位点。</li>
+<li><strong>粗肌丝</strong>：由许多肌球蛋白II分子组成。其球状头部伸向外侧，能结合肌动蛋白，并水解ATP。</li>
+<p>收缩时，Ca²⁺与肌钙蛋白结合，使原肌球蛋白移位，暴露结合位点。随后进行<strong>横桥循环</strong>：</p>
+<li>携带ADP和Pi的肌球蛋白头部结合肌动蛋白；</li>
+<li>释放Pi，引发动力冲程，将细肌丝拉向肌节中央（M线），随后释放ADP；</li>
+<li>新的ATP结合，使头部脱离；</li>
+<li>ATP水解，使头部重新“上弦”。</li>
+<p>这就是<strong>肌丝滑行学说</strong>：肌节缩短是因为两种肌丝相对滑动，肌丝本身的长度不变。</p>
+<h3 id="例题">例题</h3>
+<p>某肌节的粗肌丝长 $1.6\ \mu m$，每侧细肌丝长 $1.0\ \mu m$。求肌节长度从 $2.4\ \mu m$ 缩短到 $2.0\ \mu m$ 时各区带的变化（忽略Z线厚度）。</p>
+<p><strong>分析</strong>：A带等于粗肌丝全长；I带（只有细肌丝）等于肌节长度减去A带；H区（只有粗肌丝）等于肌节长度减去两侧细肌丝长度。</p>
+<p>| 长度（$\mu m$） | 舒张时 | 收缩后 | |---|---|---| | 肌节 $L$ | 2.4 | 2.0 | | A带 | 1.6 | 1.6 | | I带 $=L-1.6$ | 0.8 | 0.4 | | H区 $=L-2.0$ | 0.4 | 0 | | 每侧重叠区 $=(1.6-\text{H区})/2$ | 0.6 | 0.8 |</p>
+<p><strong>结论</strong>：A带不变，I带和H区变窄，重叠区增大。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1</strong>：上例中，若肌球蛋白头部每次动力冲程使细肌丝移动约 $10\ nm$，细肌丝至少要经历几次连续冲程？</p>
+<p>每个半肌节缩短 $(2.4-2.0)/2=0.2\ \mu m=200\ nm$，因此需要 $200/10=20$ 次。实际上，众多头部交替工作，使细肌丝不会在某个头部脱离时滑回原位。</p>
+<p><strong>问题2</strong>：向正在收缩的离体肌纤维中加入大量“能结合肌球蛋白、但不能被水解”的ATP类似物，会发生什么？</p>
+<p><strong>推理</strong>：类似物能像ATP一样使头部脱离肌动蛋白（第3步），但无法水解，头部不能重新上弦（第4步）。因此横桥循环停止，肌纤维趋于松弛。对比之下，动物死后ATP耗尽，头部无法脱离肌动蛋白，于是出现<strong>尸僵</strong>。</p>
+<p><strong>解题要诀</strong>：遇到肌肉收缩问题，依次检查三点：Ca²⁺是否暴露了结合位点？ATP能否结合使头部脱离？ATP能否水解为下一次冲程供能？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

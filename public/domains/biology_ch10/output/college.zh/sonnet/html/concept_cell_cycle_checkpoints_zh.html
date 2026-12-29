@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Cycle Checkpoints | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cell-cycle-checkpoints">Cell Cycle Checkpoints</h2>
+<p><strong>细胞周期检查点</strong>（cell cycle checkpoint）是细胞内部的调控节点：只有当条件达标时，细胞周期才会进入下一阶段，否则就暂停。它并非计时器，而是对细胞状态的“质量检查”。三个主要检查点如下：</p>
+<p>| 检查点 | 主要检查内容 | 未通过时的结果 | |---|---|---| | $G_1$ 检查点（$G_1$ 末期） | 细胞大小、营养、生长因子、DNA 是否受损 | 停在 $G_1$，或进入静止期 $G_0$ | | $G_2/M$ 检查点 | DNA 是否完整复制，损伤是否已修复 | 推迟进入有丝分裂 | | 纺锤体检查点（中期） | 每条染色体的动粒是否都正确连接纺锤丝 | 推迟进入后期 |</p>
+<p>在分子层面，周期蛋白依赖性激酶（CDK）与周期蛋白结合后推动周期前进，检查点信号则通过抑制这类“引擎”或其下游步骤来“刹车”。严重损伤若无法修复，细胞可能启动凋亡。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> 一个处于 $G_1$ 期的细胞受到辐射，DNA 发生断裂。接下来会怎样？</p>
+<p><strong>分析：</strong></p>
+<li>DNA 损伤被感应蛋白识别，使 p53 蛋白稳定并积累。</li>
+<li>p53 促进 <em>p21</em> 基因表达。</li>
+<li>p21 蛋白抑制 $G_1$ 期的 CDK，细胞无法进入 S 期。</li>
+<li>若修复成功，抑制解除；若损伤过重，p53 可诱导凋亡。</li>
+<p><strong>意义：</strong> 暂停可避免受损 DNA 被复制并传给子细胞。因此，p53 功能丧失的细胞更容易积累突变，增加癌变风险。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 用某药物处理正在分裂的细胞后，大量细胞停滞。它们的 DNA 含量是 $G_1$ 期细胞的两倍，染色体高度凝缩，但姐妹染色单体尚未分开。细胞最可能停在哪个检查点？</p>
+<p><strong>推理步骤：</strong></p>
+<li>DNA 含量加倍，说明已完成 S 期，可排除 $G_1$ 检查点。</li>
+<li>染色体高度凝缩，说明已进入有丝分裂，而不是停在 $G_2$ 期。</li>
+<li>姐妹染色单体未分开，说明尚未进入后期。</li>
+<p><strong>结论：</strong> 细胞停在纺锤体检查点。该药物可能干扰了微管，例如秋水仙素阻止微管组装，紫杉醇则抑制微管解聚。只要仍有动粒未正确连接，细胞就会持续发出“等待”信号。</p>
+<p><strong>自测：</strong> 若某突变使纺锤体检查点失效，再用秋水仙素处理，结果会有何不同？（提示：细胞可能不再长时间停滞，而是在染色体未正确分配的情况下强行退出有丝分裂，产生染色体数目异常的细胞。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

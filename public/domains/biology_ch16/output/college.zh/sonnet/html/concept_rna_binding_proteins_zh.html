@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Binding Proteins | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna结合蛋白">RNA结合蛋白</h2>
+<p><strong>RNA结合蛋白</strong>（RNA-binding protein, RBP）是能识别并结合RNA上特定序列或结构的蛋白质。许多RBP结合在mRNA的5′或3′非翻译区（UTR），通过招募或阻挡降解酶来改变mRNA的稳定性。mRNA存在得越久，通常能翻译出的蛋白质越多，因此细胞无需改变转录速率，就能调节基因表达。</p>
+<p>常见例子是3′ UTR中富含A和U的元件（ARE）：蛋白TTP结合后会促进脱腺苷化（缩短poly-A尾），加速降解；蛋白HuR结合后则通常使mRNA更稳定。</p>
+<h3 id="例题-细胞缺铁时如何多-进货">例题：细胞缺铁时如何多"进货"？</h3>
+<p>转铁蛋白受体负责把铁运入细胞。其mRNA的3′ UTR含有铁反应元件（IRE），这是一种茎环结构，可被铁调节蛋白（IRP）识别。</p>
+<li><strong>缺铁时</strong>：IRP结合IRE，遮住核酸内切酶的切割位点。mRNA更稳定，受体增多，铁摄入增加。</li>
+<li><strong>铁充足时</strong>：IRP与铁硫簇结合或被降解，不再结合IRE。mRNA被切割降解，铁摄入减少。</li>
+<p>这是一个负反馈回路。注意，结合位置和靶mRNA会影响结果：IRP结合铁蛋白mRNA 5′ UTR的IRE时，主要作用是<strong>阻止翻译起始</strong>，而不是改变稳定性。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：假设某mRNA在没有RBP结合时半衰期为1小时，结合后为4小时。停止转录4小时后，两种情况下各剩多少？</p>
+<p><strong>思路</strong>：mRNA降解可近似为一级衰减：</p>
+$$\frac{N(t)}{N_0}=\left(\frac{1}{2}\right)^{t/t_{1/2}}$$
+<li>未结合：$(1/2)^{4/1}=1/16\approx 6\%$</li>
+<li>结合后：$(1/2)^{4/4}=1/2=50\%$</li>
+<p>结合后的剩余量是未结合时的8倍。若转录持续且速率不变，稳态mRNA量与半衰期成正比，因此两者的稳态水平相差4倍，而不是8倍。解题时要先分清题目问的是"停止转录后的剩余量"还是"稳态水平"。</p>
+<p><strong>进一步思考</strong>：如何检验某段3′ UTR是否介导了去稳定作用？可以把它接到报告基因上，比较该序列完整与突变时mRNA的半衰期。若突变后半衰期明显延长，说明这段序列含有去稳定元件。要确认是哪种RBP在起作用，还需敲低该蛋白，并检测它是否与这段RNA直接结合。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

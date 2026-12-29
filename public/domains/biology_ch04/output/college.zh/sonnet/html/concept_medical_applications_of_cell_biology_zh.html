@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Applications Of Cell Biology | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="medical-applications-of-cell-biology">Medical Applications Of Cell Biology</h2>
+<p><strong>细胞生物学的医学应用</strong>，是指利用细胞结构与功能的知识来识别、解释和处理疾病。分析病例时可以依次追问：哪个结构异常？它原本负责什么？功能受损会引起什么后果？</p>
+<h3 id="实例分析-巴氏涂片">实例分析：巴氏涂片</h3>
+<p>巴氏涂片（Pap smear）从子宫颈表面采集脱落细胞，染色后在显微镜下观察，用于筛查癌前病变和宫颈癌。重要的异常线索包括细胞核增大、染色加深、核形不规则，以及<strong>核质比</strong>升高。</p>
+<p><strong>题目：</strong> 把细胞和细胞核近似为同心圆。细胞甲的细胞直径为 $45\ \mu m$，核直径为 $8\ \mu m$；细胞乙分别为 $24\ \mu m$ 和 $16\ \mu m$。比较两者的核质面积比。</p>
+<p><strong>解答：</strong> 圆面积与直径的平方成正比，细胞质面积等于细胞面积减去核面积：</p>
+$$R_{甲}=\frac{8^2}{45^2-8^2}\approx 0.033,\qquad R_{乙}=\frac{16^2}{24^2-16^2}=0.80$$
+<p>细胞乙的核质比约为甲的24倍，应引起警惕。但单一指标不能确诊癌症，还需结合其他形态特征、HPV检测，必要时做阴道镜和活检。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境一：心力衰竭。</strong> 心肌细胞的肌浆网是一种特化的内质网，负责储存和释放 $Ca^{2+}$。某患者心肌中的钙泵（SERCA2a）活性下降，会发生什么？</p>
+<p><strong>推理：</strong> 钙泵负责把细胞质中的 $Ca^{2+}$ 运回肌浆网。活性下降时，$Ca^{2+}$ 回收变慢，心肌舒张受影响；肌浆网储钙减少，下次收缩时释放量也随之减少，收缩力减弱。因此，一个蛋白的异常可同时损害舒张和收缩。需要注意，心力衰竭病因多样，钙处理异常只是其中一种机制。</p>
+<p><strong>情境二：Lowe综合征。</strong> 一名男婴患有先天性白内障、肌张力低下，尿中丢失蛋白质和其他小分子。基因检测发现 <em>OCRL</em> 基因致病变异。如何解释？若母亲是携带者，下一个儿子的患病概率是多少？</p>
+<p><strong>推理：</strong> <em>OCRL</em> 编码一种位于高尔基体反面网络和内体的磷酸酶，参与调节膜脂 $PIP_2$ 的水平。酶缺乏会扰乱囊泡运输，使肾小管细胞难以有效回收滤液中的物质，晶状体和神经系统也会受累。该病为X连锁隐性遗传，携带者母亲的每个儿子都有 $\frac{1}{2}$ 的概率患病。</p>
+<p><strong>解题要点：</strong> 按“基因或蛋白 → 细胞结构 → 细胞功能 → 临床表现”建立因果链，并区分筛查线索与确诊证据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

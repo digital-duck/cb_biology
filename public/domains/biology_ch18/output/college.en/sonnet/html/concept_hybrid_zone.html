@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hybrid Zone | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hybrid-zone">Hybrid Zone</h2>
+<p>A <strong>hybrid zone</strong> is a geographic area where two genetically distinct populations, often closely related species, meet, mate, and produce at least some offspring of mixed ancestry. Its fate depends largely on <strong>hybrid fitness</strong>, the ability of hybrids to survive and reproduce compared with the parent forms. Three long-term outcomes are commonly described:</p>
+<li><strong>Reinforcement:</strong> hybrids are less fit, so selection favors individuals that avoid mating with the other species. Reproductive barriers strengthen and hybrids become rarer.</li>
+<li><strong>Fusion:</strong> hybrids are about as fit as their parents or fitter, and gene flow erodes the differences until the two groups merge.</li>
+<li><strong>Stability:</strong> hybrids keep forming. This can happen when hybrids have an advantage in the zone's particular habitat, or when parents continually migrate in and replace less-fit hybrids (a <em>tension zone</em>).</li>
+<pre class="mermaid">flowchart TD
+    A[Two diverged populations make contact] --> B[Hybrid offspring form]
+    B --> C{Hybrid fitness and gene flow}
+    C -->|Hybrids less fit, barriers can evolve| D[Reinforcement]
+    C -->|Little or no fitness cost, extensive gene flow| E[Fusion]
+    C -->|Ongoing hybrid production| F[Stable hybrid zone]</pre>
+<p><em>Possible outcomes when two diverged populations meet and interbreed.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In Europe, the fire-bellied toad (<em>Bombina bombina</em>) and the yellow-bellied toad (<em>Bombina variegata</em>) meet in long, narrow hybrid zones. Hybrids have reduced survival, yet the zones persist. Why?</p>
+<li>Low hybrid fitness removes mixed gene combinations from the population.</li>
+<li>Parental toads keep dispersing into the zone from both sides and interbreeding.</li>
+<li>The balance between dispersal and selection keeps the zone narrow and long-lasting, as expected for a tension zone. Differences in habitat preference also help separate the two species.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Two fish species meet in a lake. Females once chose mates by male color, but pollution has made the water murky. Hybrids are now common and reproduce as successfully as either parent. Predict the outcome, and propose a test.</p>
+<p><strong>Approach:</strong></p>
+<li><em>Identify the barrier.</em> Color-based mate choice kept the species apart, and murky water has weakened it.</li>
+<li><em>Assess hybrid fitness.</em> It is equal to parental fitness, so selection is not acting against hybridization.</li>
+<li><em>Predict.</em> If these conditions continue, fusion is likely. Reinforcement is unlikely because avoiding the other species offers no fitness advantage.</li>
+<li><em>Test.</em> Sample genetic markers over several generations. Fusion predicts a growing proportion of mixed-ancestry fish and fewer genetically "pure" parental individuals.</li>
+<p><strong>Try it:</strong> Suppose the water clears and hybrids turn out to be mostly sterile. Which outcome becomes more likely, and what change in female mate preference would you expect where both species live, compared with where only one does?</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="hemoglobin">Hemoglobin</h2>
-<p>Hemoglobin is a protein packed inside red blood cells whose job is to pick up oxygen in the lungs, carry it through the bloodstream, and release it wherever tissues need it. Structurally, it is a tetramer: four separate protein chains (two alpha and two beta subunits in adult humans) bundled together, each cradling a heme group — a ring-shaped molecule with an iron atom at its center. Iron is what actually binds oxygen; each of the four subunits can bind one $O_2$ molecule, so one hemoglobin molecule carries up to four oxygen molecules at a time.</p>
-<p>The key functional feature is that binding is <em>cooperative</em>, not independent. When the first oxygen molecule attaches to one subunit, it triggers a subtle shape change that ripples through the other three subunits, making them bind oxygen more readily. This is why hemoglobin's oxygen-saturation curve is S-shaped (sigmoidal) rather than a simple rising curve: at low oxygen concentration, binding is slow to start, but once it begins, saturation rises steeply, then levels off near 100%. Compare a hypothetical protein that bound oxygen independently at each site — its saturation curve would be a smooth hyperbola, rising quickly at low oxygen and gradually flattening, with no steep middle section.</p>
-<p>This cooperativity has direct physiological payoff. In the oxygen-rich lungs, hemoglobin loads up almost completely. In oxygen-poor tissues, it unloads a large fraction of its cargo over a narrow range of oxygen partial pressure — precisely where the curve is steepest. A non-cooperative carrier would release oxygen more sluggishly and less efficiently across that same pressure range, delivering less oxygen to tissues that need it most.</p>
-<p>This structure-function link is exploited clinically. Carbon monoxide binds the same iron sites far more tightly than oxygen does, and — because of cooperativity — even partial CO binding shifts the whole curve, suppressing oxygen release from the unaffected subunits too. Sickle-cell disease arises from a single amino-acid substitution in the beta chains that causes hemoglobin to polymerize under low-oxygen conditions, distorting red blood cell shape. In both cases, understanding hemoglobin's four-subunit cooperative architecture — not just "it carries oxygen" — is what explains the clinical picture and points toward treatment strategies.</p>
+<p><strong>Hemoglobin</strong> (Hb) is the oxygen-carrying protein in red blood cells. It has four subunits (two α and two β chains in adults), each holding a <strong>heme</strong> group with one iron ion. Each iron, in the $\text{Fe}^{2+}$ state, can reversibly bind one $\text{O}_2$ molecule:</p>
+$$\text{Hb} + 4\,\text{O}_2 \rightleftharpoons \text{Hb(O}_2)_4$$
+<p>Binding is <strong>cooperative</strong>: when one subunit binds $\text{O}_2$, the protein changes shape and the remaining subunits bind it more readily. This gives an S-shaped (sigmoidal) curve of saturation versus oxygen partial pressure ($P_{\text{O}_2}$). Hemoglobin therefore loads well in the lungs and unloads readily in tissues. Lower pH and higher $\text{CO}_2$ reduce its oxygen affinity (the <strong>Bohr effect</strong>), promoting release where metabolism is most active.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>How much oxygen does resting tissue receive from each deciliter (dL) of blood?</strong></p>
+<p>Assume 15 g Hb/dL, with each gram carrying up to 1.34 mL of $\text{O}_2$. Ignore the small amount dissolved in plasma.</p>
+<li>Maximum capacity: $15 \times 1.34 = 20.1$ mL $\text{O}_2$/dL</li>
+<li>Arterial blood ($P_{\text{O}_2} \approx 100$ mmHg, 98% saturated): $0.98 \times 20.1 = 19.7$ mL/dL</li>
+<li>Resting venous blood ($P_{\text{O}_2} \approx 40$ mmHg, 75% saturated): $0.75 \times 20.1 = 15.1$ mL/dL</li>
+<li>Oxygen delivered: $19.7 - 15.1 = 4.6$ mL/dL</li>
+<p>Only about a quarter of the bound oxygen is released, leaving a large reserve. If saturation in blood leaving an exercising muscle falls to 32%, delivery rises to $(0.98 - 0.32) \times 20.1 \approx 13.3$ mL/dL, nearly triple the resting value.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>A patient with anemia has 10 g Hb/dL but normal lungs. What venous saturation would be needed to deliver the same 4.6 mL/dL?</strong></p>
+<p>Arterial saturation can still be 98%, but capacity is now $10 \times 1.34 = 13.4$ mL/dL, so arterial content is $0.98 \times 13.4 = 13.1$ mL/dL.</p>
+<p>Venous content must be $13.1 - 4.6 = 8.5$ mL/dL, giving a saturation of $8.5 / 13.4 \approx 64\%$.</p>
+<p>The tissues must extract a larger fraction of the oxygen, leaving less in reserve. The body can also compensate by increasing cardiac output. Notice that a normal saturation reading does not guarantee a normal oxygen supply: saturation is the <em>percentage</em> of binding sites filled, while oxygen content also depends on <em>how much</em> hemoglobin is present.</p>
+<p><strong>Check yourself:</strong> Carbon monoxide binds heme over 200 times more strongly than $\text{O}_2$ does. Why is this doubly harmful? It occupies oxygen-binding sites, and it also makes the remaining subunits hold their oxygen more tightly, impairing release to tissues.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

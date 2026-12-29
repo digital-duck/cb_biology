@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electron Shell | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electron-shell">Electron Shell</h2>
+<p><strong>电子层</strong>（electron shell）是描述原子结构的一种模型：电子分布在一系列不连续的能级上，每个能级对应离原子核的某一典型距离。电子层用主量子数 $n=1,2,3,\dots$ 编号（也称 K、L、M 层）。$n$ 越大，电子平均离核越远，能量越高。第 $n$ 层最多容纳 $2n^2$ 个电子，因此前三层的容量依次为 2、8、18。最外层的电子称为<strong>价电子</strong>，它们在很大程度上决定元素的化学性质。</p>
+<p>需要注意，电子并不像行星那样沿固定轨道运行。量子力学表明，我们只能描述电子在各处出现的概率。电子层模型是一种简化，但用来预测主族元素的成键行为非常有效。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 写出氯原子（原子序数 17）的电子层排布，并判断它的价电子数。</p>
+<p><strong>解答：</strong></p>
+<li>中性原子的电子数等于质子数，所以氯有 17 个电子。</li>
+<li>由内向外填充：第一层 2 个，第二层 8 个，剩余 $17-2-8=7$ 个进入第三层。</li>
+<li>排布为 $2,8,7$，价电子数为 <strong>7</strong>。</li>
+<p>氯只差 1 个电子就能使最外层达到 8 个电子的稳定结构，因此容易得到 1 个电子，形成 $\mathrm{Cl^-}$。</p>
+<h3 id="解题应用-预测化合物的化学式">解题应用：预测化合物的化学式</h3>
+<p><strong>问题：</strong> 镁（原子序数 12）与氯形成的离子化合物，化学式是什么？</p>
+<p><strong>思路：</strong></p>
+<li>镁的排布为 $2,8,2$。失去最外层的 2 个电子后，形成 $\mathrm{Mg^{2+}}$。</li>
+<li>每个氯原子只需得到 1 个电子，形成 $\mathrm{Cl^-}$。</li>
+<li>化合物整体必须呈电中性：$(+2)+2\times(-1)=0$。</li>
+<p>因此化学式为 $\mathrm{MgCl_2}$。</p>
+<p><strong>解题要诀：</strong> 先排电子层，再看价电子，接着判断得失电子数，最后配平电荷。</p>
+<p><strong>常见陷阱：</strong> “第三层最多 18 个”不代表总是填满 18 个后才开始填第四层。例如钾（原子序数 19）的排布是 $2,8,8,1$，而不是 $2,8,9$。原因是第四层的 4s 亚层能量低于第三层的 3d 亚层，会优先被填充。</p>
+<p><strong>自测：</strong> 氧（原子序数 8）与钠（原子序数 11）会形成什么离子化合物？（答案：$\mathrm{Na_2O}$）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

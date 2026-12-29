@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="viral-receptor">Viral Receptor</h2>
-<p>A viral receptor is a molecule—almost always a protein, though sometimes a glycoprotein or glycolipid—displayed on the surface of a host cell that performs some normal physiological job for the cell (transporting ions, receiving hormonal signals, mediating cell adhesion) but that a virus exploits as a docking site. The virus's own surface glycoproteins recognize and bind this receptor with high specificity, and that binding event initiates attachment and, ultimately, entry into the cell. The receptor did not evolve to serve the virus; the virus evolved to exploit a structure the cell needed for its own purposes. This is why receptor usage is often described as opportunistic mimicry: the viral glycoprotein has evolved a shape that fits the receptor's binding pocket well enough to hijack it.</p>
-<p>A concrete worked example: SARS-CoV-2 uses its spike (S) glycoprotein to bind angiotensin-converting enzyme 2 (ACE2), a membrane protein whose normal job is regulating blood pressure by cleaving angiotensin peptides. ACE2 is abundant on cells lining the lungs, gut, and blood vessels—which is precisely why those tissues are vulnerable to infection. Contrast this with HIV, which requires binding to CD4 (a receptor on immune T-helper cells) plus a co-receptor (CCR5 or CXCR4) before entry can proceed. The difference illustrates that receptor use is not one-size-fits-all: some viruses need a single receptor, others need sequential binding to two molecules, and this directly determines which cell types and tissues a virus can infect—its tropism.</p>
-<p>This concept has direct problem-solving payoff. If you know a virus's receptor, you can predict tropism: tissues expressing high receptor levels are likely infection targets, while receptor-poor tissues are relatively protected. It also explains therapeutic strategy. Drugs can be designed to block the receptor-binding site (e.g., monoclonal antibodies targeting the spike–ACE2 interface) or to saturate the receptor itself, preventing viral attachment before it starts. Genetic variation matters too: individuals carrying a CCR5-delta32 mutation produce a nonfunctional co-receptor and are naturally resistant to most HIV strains—a real-world case where absence of a functional receptor confers immunity. Given a novel virus and a candidate receptor, you should be able to reason from receptor distribution to predicted tissue tropism, and from receptor structure to plausible intervention points.</p>
+<p>A <strong>viral receptor</strong> is a molecule on the host cell surface that a virus binds to in order to attach to and enter the cell. Receptors are not made for viruses. They are ordinary membrane proteins, glycans, or lipids that carry out normal functions such as signaling, adhesion, or nutrient transport. Viruses evolved surface glycoproteins (or capsid proteins in non-enveloped viruses) that mimic or fit the receptor's binding site, so the virus exploits the cell's own machinery.</p>
+<p>Receptor use explains <strong>tropism</strong>, meaning which species, tissues, and cell types a virus can infect. A cell lacking the receptor is generally resistant, however well it could support replication. Binding is usually a multistep process. Some viruses use an attachment factor, such as heparan sulfate, to concentrate on the cell surface. They then engage a specific entry receptor, and sometimes a co-receptor, that triggers uptake or membrane fusion.</p>
+<p>| Virus | Viral protein | Receptor | Normal function of receptor | |---|---|---|---| | SARS-CoV-2 | Spike (S) | ACE2 | Peptidase regulating blood pressure | | HIV-1 | gp120 | CD4 (+ CCR5 or CXCR4) | T-cell signaling; chemokine receptor | | Influenza A | Hemagglutinin | Sialic acid–linked glycans | Component of cell-surface glycoproteins | | Poliovirus | Capsid proteins | CD155 | Cell adhesion |</p>
+<h3 id="worked-example-hiv-1-entry">Worked Example: HIV-1 Entry</h3>
+<li>Glycoprotein gp120 on the viral envelope binds <strong>CD4</strong> on a helper T cell.</li>
+<li>This binding changes gp120's shape and exposes a site that binds a <strong>co-receptor</strong>, CCR5 or CXCR4.</li>
+<li>Co-receptor binding frees the fusion protein gp41, which inserts into the host membrane and pulls the membranes together.</li>
+<li>The viral and cell membranes fuse, and the capsid enters the cytoplasm.</li>
+<p>This sequence explains why people with two copies of the $\Delta 32$ mutation in the <em>CCR5</em> gene, which gives a nonfunctional co-receptor, are highly resistant to the most common HIV-1 strains. It also explains why helper T cells, macrophages, and dendritic cells are targets. They display CD4 and a co-receptor, while most other cells do not.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem.</strong> A new virus infects lung and kidney cells in culture but not liver cells. Antibodies against protein X block infection, and adding soluble protein X to the virus beforehand also reduces infection. How would you test whether X is the receptor?</p>
+<p><strong>Approach.</strong></p>
+<li><em>Necessity:</em> Knock out the gene for X in lung cells. If the cells become resistant, X is required.</li>
+<li><em>Sufficiency:</em> Express X in resistant liver cells. If they become infectable, X is sufficient, at least for entry.</li>
+<li><em>Direct binding:</em> Show that purified viral glycoprotein binds purified X, for example by co-immunoprecipitation or surface plasmon resonance.</li>
+<li><em>Consistency:</em> Check that X is expressed in lung and kidney but not liver.</li>
+<p>If all four tests agree, X is the receptor. If expressing X in liver cells does not rescue infection, look for a missing co-receptor or processing protease.</p>
+<p><strong>Clinical implications.</strong> The same logic guides therapy. Soluble decoy receptors, neutralizing antibodies against the receptor-binding domain, and receptor-blocking drugs such as maraviroc (a CCR5 antagonist) all work by preventing the virus–receptor interaction. Receptor use also helps predict <strong>host-range jumps</strong>. A mutation that lets a viral glycoprotein bind a receptor homolog in a new species can enable zoonotic spillover.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

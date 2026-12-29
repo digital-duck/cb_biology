@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muscle Tension Control | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="muscle-tension-control">Muscle Tension Control</h2>
+<p><strong>Muscle tension</strong> is the pulling force a muscle generates. It depends largely on how many myosin heads are bound to actin as <strong>cross-bridges</strong> at once. The body and the mechanics of the muscle influence force in three main ways:</p>
+<li><strong>Sarcomere length:</strong> Length sets the overlap between thick and thin filaments. At optimal length, the most myosin heads can reach actin. Overstretching reduces overlap, while excessive shortening causes filaments to interfere with one another.</li>
+<li><strong>Motor unit recruitment:</strong> A motor unit is one motor neuron and all the fibers it controls. Activating more units adds force. Small units are generally recruited first and large ones last (the <strong>size principle</strong>).</li>
+<li><strong>Stimulation frequency:</strong> An action potential releases Ca²⁺, which exposes binding sites on actin and produces a twitch. If the next stimulus arrives before relaxation is complete, force builds (<strong>summation</strong>). Very rapid stimulation produces a sustained maximal contraction (<strong>tetanus</strong>).</li>
+<h3 id="worked-example">Worked Example</h3>
+<p>In frog skeletal muscle, tension is maximal at sarcomere lengths of about $2.0$–$2.2\ \mu\text{m}$ and falls roughly linearly to zero at $3.6\ \mu\text{m}$, where overlap disappears. What fraction of maximum active tension is available at $2.9\ \mu\text{m}$?</p>
+$$\frac{T}{T_{\max}} = \frac{3.6 - 2.9}{3.6 - 2.2} = \frac{0.7}{1.4} = 0.50$$
+<p>The fiber can produce only about half its maximum, because fewer cross-bridges can form, even with strong stimulation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A simplified muscle has these motor units, with forces measured in tetanus at optimal length:</p>
+<p>| Unit type | Number | Force each | Total force | |---|---|---|---| | Small | 60 | 0.5 N | 30 N | | Medium | 30 | 2 N | 60 N | | Large | 10 | 8 N | 80 N |</p>
+<p><strong>Problem:</strong> Which units are needed to produce 70 N (a) at optimal length and (b) at $2.9\ \mu\text{m}$?</p>
+<p><strong>(a)</strong> All small units give 30 N. The remaining 40 N requires $40/2 = 20$ medium units. No large units are needed.</p>
+<p><strong>(b)</strong> Each unit now produces half as much force. All small units give 15 N and all medium units give 30 N, for a total of 45 N. The remaining 25 N requires $25/4 = 6.25$, so <strong>7 large units</strong> must be recruited (73 N total). The nervous system could then fine-tune force by adjusting firing frequency.</p>
+<p><strong>Strategy:</strong> First determine how length limits each fiber's force, then work out recruitment in size order. When predicting a change in tension, ask which variable changed: filament overlap, number of active fibers, or force per fiber due to firing rate.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="semi-permeable-membrane">Semi Permeable Membrane</h2>
-<p>A semi-permeable membrane is a barrier that allows some substances to pass through while blocking others, with water and small solutes typically crossing more freely than large molecules or ions. This selectivity arises from the physical structure of the membrane: pore size, chemical composition, and electrical charge all determine which particles can traverse it. Cell membranes, dialysis tubing, and reverse-osmosis filters are all real-world examples of semi-permeable membranes, each tuned to let certain substances through while excluding others.</p>
-<p><strong>Worked example.</strong> Consider dialysis tubing placed in a beaker of pure water, with the tubing containing a solution of salt (NaCl) and starch. The tubing's pores are small enough to let water and salt ions pass but too small for the large starch molecules. Water will diffuse into the tubing (following the concentration gradient of water, which is higher outside), while salt ions diffuse both ways until equilibrium is reached. Starch, however, remains trapped inside no matter how long the system runs. If you tested the water in the beaker afterward, you would detect salt but never starch — a direct consequence of the membrane's size-based selectivity.</p>
-<p><strong>Problem-solving application.</strong> Semi-permeable membranes are central to designing separation processes, and reasoning about them requires tracking what can and cannot cross the barrier. Suppose you are asked to purify seawater using reverse osmosis. The membrane in this system is engineered to block salt ions and other dissolved solids while letting water molecules pass under applied pressure — the reverse of the natural osmotic flow. To solve a design problem here, you must first identify the target solute to exclude (salt), confirm the membrane's pore size is smaller than the hydrated salt ion but comparable to or larger than a water molecule, then calculate the pressure needed to overcome the natural osmotic pressure pushing water back toward the concentrated seawater side. This same reasoning pattern — identify what the membrane excludes, determine the driving force, and calculate the conditions needed to control flow direction — applies whether you're designing a water purification plant, modeling nutrient exchange across a cell membrane, or troubleshooting a dialysis machine used for kidney patients. The key problem-solving skill is recognizing that selectivity, not simple permeability, governs the system: a membrane's usefulness comes precisely from what it refuses to let through.</p>
+<p>A <strong>semipermeable</strong> (selectively permeable) <strong>membrane</strong> is a barrier that lets water and certain solutes cross while blocking others. Selectivity can depend on particle size, charge, solubility in the membrane, or the presence of transport proteins. Cell membranes, for example, pass $\mathrm{O_2}$ and $\mathrm{CO_2}$ readily but greatly restrict ions such as $\mathrm{Na^+}$.</p>
+<p>A permeable solute tends to diffuse from higher to lower concentration. If a solute cannot cross, water still can, and its net movement is toward the side with the higher concentration of trapped solute. This is <strong>osmosis</strong>. The pressure needed to stop it is the osmotic pressure. For dilute solutions,</p>
+$$\Pi = iMRT$$
+<p>where $i$ is the number of particles each formula unit yields, $M$ is molarity, $R = 0.08206\ \mathrm{L\,atm\,mol^{-1}\,K^{-1}}$, and $T$ is temperature in kelvin.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A membrane permeable only to water separates $0.30\ M$ sucrose from $0.10\ M$ sucrose at $298\ \mathrm{K}$. Which way does water move, and what pressure would stop it?</p>
+<p>Water has a net movement into the $0.30\ M$ side. Since sucrose does not dissociate ($i = 1$), the pressure required on that side is</p>
+$$\Delta\Pi = (0.30 - 0.10)(0.08206)(298) \approx 4.9\ \mathrm{atm}$$
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Red blood cells have an internal concentration of about $0.30$ osmol/L. What happens in (a) $0.15\ M$ NaCl and (b) $0.30\ M$ urea?</p>
+<p><strong>Strategy:</strong> First find the total particle concentration, then ask which particles can cross.</p>
+<p><strong>(a)</strong> NaCl gives about two particles per formula unit, so the concentration is $2 \times 0.15 = 0.30$ osmol/L. Its ions are effectively kept outside the cell. There is no net water movement, and the cell keeps its volume. The solution is <strong>isotonic</strong>.</p>
+<p><strong>(b)</strong> This solution is also $0.30$ osmol/L, but urea crosses the red cell membrane readily. As urea enters, the total solute concentration inside rises, and water follows. The cell swells and bursts (<strong>hemolysis</strong>). The solution is <strong>hypotonic</strong>, despite being isosmotic.</p>
+<p><strong>Takeaway:</strong> <em>Osmolarity</em> counts all dissolved particles. <em>Tonicity</em> describes a solution's effect on cell volume and depends on the solutes that cannot cross. When predicting water movement, always check the membrane's permeability before comparing concentrations.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

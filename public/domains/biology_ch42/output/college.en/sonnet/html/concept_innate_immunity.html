@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="innate-immunity">Innate Immunity</h2>
-<p>Innate immunity is the body's built-in, first-line defense system — a set of physical barriers and rapid-response cells that a person is born with, requiring no prior exposure to a specific pathogen. Unlike adaptive immunity, which "learns" to recognize particular invaders after infection or vaccination and improves with repeated exposure, innate immunity responds the same way every time, within minutes to hours. It relies on genetically encoded features shared across broad classes of pathogens rather than pathogen-specific memory.</p>
-<p>Innate defenses operate in layers. The outermost layer is physical and chemical: skin, mucus membranes, stomach acid, and enzymes in tears and saliva block or destroy microbes before they enter tissue. If a pathogen breaches these barriers, cellular defenses activate — white blood cells such as neutrophils and macrophages recognize general molecular patterns common to bacteria and viruses (for example, components of bacterial cell walls) and engulf or destroy the invaders. This engulfing process, called phagocytosis, is accompanied by inflammation: blood vessels dilate and become more permeable, bringing more immune cells to the site and producing the familiar redness, heat, and swelling around a wound.</p>
-<p><strong>Worked example.</strong> Consider a splinter that punctures the skin and introduces bacteria. Within minutes, resident macrophages near the wound detect molecular signatures on the bacterial surface and release signaling proteins that widen nearby blood vessels and recruit more immune cells from the bloodstream to the site, producing swelling and warmth — visible evidence of the innate response mobilizing before any pathogen-specific antibody exists.</p>
-<p><strong>Problem-solving application.</strong> Suppose a patient presents with a localized skin infection that resolved within 48 hours without fever or lymph node swelling. A clinician can reason from the immunology: rapid resolution without systemic symptoms suggests innate mechanisms (barrier repair, phagocytosis, local inflammation) contained the infection before adaptive immunity — which typically takes several days to a week to generate a targeted antibody response — was even engaged. This distinction matters practically: it explains why some minor infections clear without antibiotics or immune memory, while others requiring adaptive involvement, such as identical reinfections producing a faster, stronger response, do not show up until the second exposure.</p>
+<p><strong>Innate immunity</strong> is the body's built-in defense. It depends on inherited genes and normal physiology, and it does not require prior infection or vaccination. It responds within minutes to hours and works through three main layers:</p>
+<li><strong>Barriers:</strong> skin, mucus, tiny moving hairs in the airways, stomach acid, and a bacteria-damaging enzyme in tears</li>
+<li><strong>Cells:</strong> some white blood cells engulf microbes, while others destroy the body's own infected or abnormal cells</li>
+<li><strong>Proteins:</strong> some in the blood tag or rupture microbes, and others released by infected cells help nearby cells resist viruses</li>
+<p>Innate cells use receptors to detect molecular features shared by many microbes. This differs from the body's slower, targeted defenses, which tailor responses to particular targets and form long-term memory. Innate immunity reacts in much the same way to repeat encounters. (Some innate cells can be "trained" to respond more strongly, but this is not memory of a specific target.)</p>
+<h3 id="worked-example-a-dirty-splinter">Worked Example: A Dirty Splinter</h3>
+<p>A splinter pushes bacteria through your skin.</p>
+<li><strong>Barrier breach:</strong> The first line of defense has failed.</li>
+<li><strong>Detection:</strong> White blood cells stationed in the tissue recognize bacterial features, such as a molecule found in the outer layer of certain bacteria.</li>
+<li><strong>Alarm:</strong> Immune cells release chemical signals. Blood vessels widen and become leakier, causing redness, heat, and swelling.</li>
+<li><strong>Recruitment and killing:</strong> More white blood cells leave the blood and engulf bacteria, while blood proteins help mark the bacteria for destruction.</li>
+<p>Pus, if it forms, consists largely of dead white blood cells, bacteria, and tissue debris.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Suppose 100 bacteria enter a wound and double every 30 minutes. With no defenses or resource limits, how many would exist after 6 hours? What does this imply?</p>
+<p><strong>Solution:</strong> Six hours contains 12 doubling periods:</p>
+$$N = 100 \times 2^{12} = 409{,}600$$
+<p>A first-time targeted response takes several days to become substantial. Innate defenses must therefore restrain growth during this gap. Real bacterial growth is usually slower than this idealized model, but the timing problem remains.</p>
+<p><strong>Now you try:</strong> A child has repeated bacterial and fungal infections. Tests of the targeted defenses are normal. The child's white blood cells engulf microbes but cannot kill them efficiently. Where is the defect?</p>
+<p><strong>Reasoning:</strong> Normal test results make a major problem in the targeted defenses less likely. Engulfment works, so the failure occurs <em>after</em> a microbe is taken inside the cell. One strong possibility is an inherited fault that prevents these cells from producing the reactive, oxygen-containing chemicals needed to kill certain microbes.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

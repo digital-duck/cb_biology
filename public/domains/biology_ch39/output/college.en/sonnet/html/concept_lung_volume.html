@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="lung-volume">Lung Volume</h2>
-<p>Lung volume refers to the amount of air moved into or out of the lungs during a single, distinct phase of breathing. Unlike lung <em>capacity</em>, which is the sum of two or more volumes, each lung volume is a discrete, non-overlapping quantity. Pulmonologists recognize four standard volumes: tidal volume (air moved in a normal, quiet breath), inspiratory reserve volume (extra air that can be forcibly inhaled after a normal inhalation), expiratory reserve volume (extra air that can be forcibly exhaled after a normal exhalation), and residual volume (air that remains in the lungs even after maximal exhalation, preventing alveolar collapse). Volumes are measured in liters or milliliters and typically assessed using a spirometer, a device that records the volume and rate of air movement over time.</p>
-<p><strong>Worked example.</strong> Consider a healthy adult with the following measured volumes: tidal volume (TV) = 0.5 L, inspiratory reserve volume (IRV) = 3.0 L, expiratory reserve volume (ERV) = 1.1 L, and residual volume (RV) = 1.2 L. A spirometer trace shows breathing cycling steadily at TV, then a deep forced inhalation adds the IRV on top of the last normal inhalation. To find the vital capacity — the maximum air a person can exhale after maximal inhalation — sum the three volumes a spirometer can actually measure: $VC = TV + IRV + ERV = 0.5 + 3.0 + 1.1 = 4.6\text{ L}$. Residual volume is excluded because it cannot be exhaled, and standard spirometry cannot measure it directly; it requires specialized techniques like helium dilution or body plethysmography.</p>
-<p><strong>Problem-solving application.</strong> Suppose a patient's total lung capacity (TLC), measured by plethysmography, is 6.0 L, and their vital capacity from spirometry is 4.4 L. Since $TLC = VC + RV$, the residual volume can be inferred without direct measurement: $RV = TLC - VC = 6.0 - 4.4 = 1.6\text{ L}$. This kind of reasoning — using measurable volumes to back out an unmeasurable one — is exactly how clinicians screen for conditions like emphysema, where trapped air raises RV, or restrictive diseases like pulmonary fibrosis, where nearly all volumes shrink. Interpreting a spirometry report is fundamentally an exercise in comparing a patient's measured volumes against age-, sex-, and height-adjusted reference values to flag abnormal patterns.</p>
+<p>A <strong>lung volume</strong> is a measurement of the amount of air associated with one respiratory function, such as a single inhalation or exhalation. There are four basic volumes. The values below are approximate figures for a healthy young adult male; they vary with height, age, sex, and health.</p>
+<p>| Volume | Meaning | Typical value | |---|---|---| | Tidal volume (TV) | Air moved in one normal breath | 500 mL | | Inspiratory reserve volume (IRV) | Extra air you can inhale after a normal inhalation | 3,100 mL | | Expiratory reserve volume (ERV) | Extra air you can exhale after a normal exhalation | 1,200 mL | | Residual volume (RV) | Air remaining after a maximal exhalation | 1,200 mL |</p>
+<p>A <strong>lung capacity</strong> is the sum of two or more volumes. For example, vital capacity (VC), the most air you can exhale after a maximal inhalation, is $\text{TV} + \text{IRV} + \text{ERV}$. Total lung capacity (TLC) is $\text{VC} + \text{RV}$.</p>
+<p>A spirometer measures air moving in and out of the mouth. Because residual volume never leaves the lungs, a spirometer cannot measure RV, or any capacity that includes it. These require methods such as helium dilution or body plethysmography.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A patient has $\text{VC} = 4{,}600$ mL, $\text{TV} = 500$ mL, and $\text{ERV} = 1{,}100$ mL. Helium dilution shows that 2,300 mL of air remains after a normal exhalation. This is the functional residual capacity, $\text{FRC} = \text{ERV} + \text{RV}$. Find IRV and TLC.</p>
+$$\text{IRV} = 4{,}600 - 500 - 1{,}100 = 3{,}000 \text{ mL}$$
+$$\text{RV} = 2{,}300 - 1{,}100 = 1{,}200 \text{ mL}$$
+$$\text{TLC} = 4{,}600 + 1{,}200 = 5{,}800 \text{ mL}$$
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Not all inhaled air reaches the gas-exchanging alveoli. About 150 mL stays in the conducting airways, called the <strong>anatomical dead space</strong> (DS). With breathing rate $f$, the fresh air reaching the alveoli each minute is</p>
+$$\text{Alveolar ventilation} = (\text{TV} - \text{DS}) \times f$$
+<p><strong>Problem:</strong> Person A takes 12 breaths per minute at 500 mL each. Person B takes 24 breaths per minute at 250 mL each. Who ventilates their alveoli better?</p>
+<p>Both move the same total air: $6{,}000$ mL/min. However:</p>
+<li>A: $(500 - 150) \times 12 = 4{,}200$ mL/min</li>
+<li>B: $(250 - 150) \times 24 = 2{,}400$ mL/min</li>
+<p>Person A delivers much more fresh air, because B spends a larger share of every breath filling dead space. When analyzing a breathing pattern, check the size of each breath, not just the total air moved per minute.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

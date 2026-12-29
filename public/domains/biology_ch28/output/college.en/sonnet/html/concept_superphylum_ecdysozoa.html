@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="superphylum-ecdysozoa">Superphylum Ecdysozoa</h2>
-<p>Ecdysozoa is a superphylum uniting animal phyla whose members grow by shedding a rigid outer cuticle in a process called ecdysis, or molting. This grouping includes Arthropoda (insects, crustaceans, arachnids), Nematoda (roundworms), Tardigrada (water bears), Onychophora (velvet worms), and several smaller phyla. Because these animals secrete a tough, largely inelastic cuticle over their bodies, they cannot grow continuously the way soft-bodied animals do. Instead, they periodically produce a new, larger cuticle underneath the old one, then split and discard the old covering. The classification of Ecdysozoa as monophyletic — meaning all members descend from a single common ancestor — was established primarily through molecular phylogenetics (comparing ribosomal RNA and other gene sequences) rather than through shared visible anatomy, since a roundworm and a crab look nothing alike.</p>
-<p><strong>Worked example</strong>: Consider a grasshopper nymph. Its exoskeleton, made of chitin, cannot stretch as the insect's internal tissues grow. At intervals, hormones (notably ecdysone) trigger the separation of the old cuticle from the epidermis, secretion of a new, larger cuticle, and absorption of some old material for recycling. The insect then swallows air or water to swell its body, cracks open the old cuticle along weak seams, and pulls free — briefly soft and vulnerable until the new cuticle hardens. A nematode does the same at a much smaller scale, with four larval stages separated by molts before reaching adulthood.</p>
-<p><strong>Problem-solving application</strong>: Given the shared trait of molting, how might a biologist test whether an unfamiliar phylum belongs to Ecdysozoa? Two lines of evidence apply. First, examine developmental biology: does the organism periodically shed a non-cellular cuticle rather than growing continuously or regenerating skin cells? Second, and more decisively, sequence a conserved gene (such as 18S rRNA) and compare it phylogenetically to known Ecdysozoa. Anatomical similarity alone is unreliable — Ecdysozoa notably excludes annelids and mollusks, which molt or grow differently despite superficial resemblances to some ecdysozoans, and it separates arthropods from other "worm-like" invertebrates previously grouped with them under outdated schemes based on body shape. This illustrates a broader principle in modern taxonomy: molecular evidence can override century-old classifications built on visible morphology alone.</p>
+<p><strong>Ecdysozoa</strong> is a monophyletic group (an ancestor and all of its descendants) of protostome animals that have a tough, noncellular <strong>cuticle</strong> and shed it through <strong>ecdysis</strong>, or molting. It includes Arthropoda, Onychophora (velvet worms), Tardigrada (water bears), Nematoda, Nematomorpha (horsehair worms), Priapulida, Kinorhyncha, and Loricifera.</p>
+<p>The group was proposed in 1997 on the basis of 18S rRNA gene sequences and has since been supported by much larger genomic datasets. The cuticle's composition varies: arthropod cuticle is rich in chitin, while the outer cuticle of nematodes is mainly collagen. In arthropods, pulses of <strong>ecdysteroid</strong> hormones trigger molting, but the hormonal control is not necessarily the same in every ecdysozoan phylum.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> Classify each animal as ecdysozoan or not.</p>
+<p>| Animal | Key observations | Conclusion and reasoning | |---|---|---| | A | Microscopic, eight legs, molts its cuticle | <strong>Ecdysozoan</strong> (a tardigrade) | | B | Segmented worm with bristles, grows without molting | <strong>Not ecdysozoan</strong> (an annelid, in Lophotrochozoa) | | C | Unsegmented roundworm, molts four times before adulthood | <strong>Ecdysozoan</strong> (a nematode) | | D | Scaly vertebrate that sheds its skin | <strong>Not ecdysozoan</strong> (a snake, a deuterostome) |</p>
+<p>Animal D shows that shedding alone is not enough. Snake skin shedding evolved independently and is not homologous to cuticular ecdysis. Animal B shows that a worm-like body or segmentation can mislead.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Annelids and arthropods are both segmented, so they were once grouped as "Articulata." Nematodes are unsegmented. Molecular data place nematodes closer to arthropods than annelids are. What does this imply about segmentation?</p>
+<p><strong>Approach:</strong></p>
+<li>Draw the relationship: ((Arthropoda, Nematoda), Annelida).</li>
+<li>Map the traits. Molting is shared by arthropods and nematodes, so it can be explained by a single origin in their common ancestor.</li>
+<li>Consider segmentation. Either it arose separately in annelids and arthropods, or it was present in their shared ancestor and lost in many lineages, including nematodes.</li>
+<p><strong>Conclusion:</strong> Similarity in body plan does not by itself establish close kinship. Because many unsegmented groups branch among and around these segmented ones, independent origins of segmentation require fewer evolutionary changes than repeated losses.</p>
+<p><strong>Try it:</strong> A pesticide blocks chitin synthesis. Would you expect it to disrupt molting more severely in a crop-eating caterpillar or an earthworm? Explain using both cuticle composition and phylogeny.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

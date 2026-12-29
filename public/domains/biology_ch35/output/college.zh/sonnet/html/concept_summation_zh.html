@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summation | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="summation-突触整合-总和">Summation（突触整合：总和）</h2>
+<p><strong>总和</strong>（summation）是指神经元把多个突触后电位叠加起来，并由轴丘（axon hillock）处的最终膜电位决定是否产生动作电位。兴奋性突触后电位（EPSP）使膜去极化，抑制性突触后电位（IPSP）通常使膜超极化或阻碍去极化。只要轴丘处达到阈值，神经元就会“全或无”地放电。</p>
+<p>总和有两种形式：</p>
+<li><strong>空间总和</strong>：不同位置的多个突触几乎同时输入，电位相互叠加。</li>
+<li><strong>时间总和</strong>：同一突触在短时间内连续输入，后一个电位在前一个消退之前叠加上去。</li>
+<p>突触后电位是分级电位，在传向轴丘的途中会逐渐衰减，因此靠近轴丘的突触往往影响更大。</p>
+<h3 id="例题">例题</h3>
+<p>某神经元静息电位为 $-70\ \text{mV}$，阈值为 $-55\ \text{mV}$。三个 EPSP 与一个 IPSP 同时到达，它们在轴丘处的幅度分别为 $+6$、$+7$、$+8$ 和 $-5\ \text{mV}$。神经元是否放电？</p>
+<p>采用简化的线性叠加模型：</p>
+$$V = -70 + (6+7+8-5) = -54\ \text{mV}$$
+<p>由于 $-54\ \text{mV}$ 高于阈值 $-55\ \text{mV}$，神经元<strong>会放电</strong>。若没有任何一个 EPSP，结果都将低于阈值，可见放电依赖多个输入的协同。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 同一突触先后产生两个 EPSP，每个在轴丘处为 $9\ \text{mV}$。假设电位瞬间上升，随后按 $9e^{-t/\tau}$ 衰减，$\tau = 10\ \text{ms}$。两次输入最多相隔多久仍能触发动作电位？</p>
+<p><strong>思路：</strong> 从 $-70\ \text{mV}$ 到阈值需要去极化 $15\ \text{mV}$。第二个 EPSP 到达时，总去极化为第一个的残余量加上新的 $9\ \text{mV}$：</p>
+$$9e^{-\Delta t/10} + 9 \ge 15$$
+$$\Delta t \le 10\ln 1.5 \approx 4.1\ \text{ms}$$
+<p><strong>变式：</strong> 若同时存在一个恒定的 $-3\ \text{mV}$ 抑制作用，则需满足 $9e^{-\Delta t/10} + 9 - 3 \ge 15$，即 $\Delta t = 0$。同一突触的两次输入无法真正同时发生，所以此时还需要其他兴奋性输入参与。</p>
+<p><strong>解题要点：</strong> 先求达到阈值所需的电位变化，再判断哪些输入在时间上重叠，最后计入衰减与抑制。注意，真实神经元的叠加常常是非线性的，例如“分流抑制”可以几乎不改变膜电位，却明显削弱 EPSP 的效果。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endosymbiosis | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endosymbiosis">Endosymbiosis</h2>
+<p><strong>Endosymbiosis</strong> is a relationship in which one organism lives inside the cells or body of another, sometimes to the benefit of both. It explains the origin of two organelles: mitochondria and chloroplasts descend from free-living bacteria taken into host cells. Mitochondria arose from oxygen-using bacteria (alphaproteobacteria), probably in a host from the group called archaea. Chloroplasts arose later from photosynthetic cyanobacteria, in a host that already had mitochondria. Over many generations, the partners became interdependent, and many bacterial genes were lost or transferred to the host nucleus.</p>
+<pre class="mermaid">flowchart LR
+    A[Archaeal host] --> C[Eukaryote with mitochondria]
+    B[Alphaproteobacterium] --> C
+    C --> D[Animals and fungi lineages]
+    C --> F[Photosynthetic eukaryote]
+    E[Cyanobacterium] --> F
+    F --> G[Algae and plant lineages]</pre>
+<p><em>Mitochondria were acquired first, then chloroplasts in one lineage.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Question:</strong> A student claims that mitochondria are simply folded pieces of the cell's own membrane. What evidence favors a bacterial origin?</p>
+<p><strong>Reasoning:</strong> Look for traits expected from bacterial ancestry:</p>
+<li><strong>DNA:</strong> Mitochondria have their own genome, typically circular, as in most bacteria.</li>
+<li><strong>Ribosomes:</strong> Theirs are more closely related to bacterial ribosomes than to those in the cytoplasm, and some antibacterial drugs can inhibit them.</li>
+<li><strong>Reproduction:</strong> New mitochondria come from the growth and division of existing ones.</li>
+<li><strong>Membranes:</strong> A double membrane is consistent with a bacterium that had two membranes.</li>
+<li><strong>Gene comparisons:</strong> Mitochondrial genes group with those of alphaproteobacteria.</li>
+<p><strong>Conclusion:</strong> Gene comparisons are especially strong evidence because they identify a specific bacterial ancestry. A double membrane alone would not be decisive, since other processes can produce one.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A single-celled eukaryote contains a green, membrane-bound body. Is it a temporary meal, a living partner, or a true organelle?</p>
+<p><strong>Strategy:</strong> Test how dependent and integrated the two are.</p>
+<li>A temporary meal is eventually digested and must be replaced by feeding, even if it keeps working for a while.</li>
+<li>A partner that can be isolated and grown alone is still an independent organism.</li>
+<li>An organelle divides in coordination with the host, has a reduced genome, and imports proteins encoded by host nuclear genes.</li>
+<p><strong>Apply it:</strong> Suppose the green body cannot grow alone, is passed to both daughter cells, and relies on imported host-encoded proteins. The best interpretation is an organelle of endosymbiotic origin. To identify its ancestor, compare its ribosomal RNA genes with those of cyanobacteria and algal chloroplasts. A closer match to a particular algal group's chloroplasts would suggest the host engulfed an alga that already had them, so you would also check for extra surrounding membranes.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

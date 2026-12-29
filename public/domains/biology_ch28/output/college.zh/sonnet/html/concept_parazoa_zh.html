@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parazoa | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="parazoa">Parazoa</h2>
+<p><strong>定义</strong></p>
+<p>Parazoa（侧生动物）是传统分类中对最简单的无脊椎动物的统称，包括<strong>多孔动物门</strong>（Porifera，即海绵）和<strong>扁盘动物门</strong>（Placozoa，如丝盘虫 <em>Trichoplax</em>）。它们是多细胞异养生物，但缺少与其他动物在胚胎发育上同源的<strong>真组织</strong>，也没有器官、神经和肌肉。与之相对的是真后生动物（Eumetazoa）。</p>
+<p>需要注意，Parazoa虽常被称为“支系”，但现代系统发育研究表明它并非单系群：扁盘动物与刺胞动物、两侧对称动物的亲缘关系比与海绵更近。因此，它更适合理解为描述身体组织水平的“等级”（grade）。</p>
+<p>两类动物的结构差异很大：</p>
+<li><strong>海绵</strong>：身体多孔，领细胞摆动鞭毛驱动水流并滤食。</li>
+<li><strong>扁盘动物</strong>：扁平的片状身体，仅有少数几类细胞，靠腹面分泌消化酶，在体外消化食物。</li>
+<p><strong>例题</strong></p>
+<p><em>某海洋动物固着生活，体表有许多小孔，顶部有一个大开口，内壁细胞具有领和鞭毛。它属于哪一类？</em></p>
+<p>分析：</p>
+<li>固着、多孔、顶部有出水口，符合水沟系统的特征。</li>
+<li>带领和鞭毛的细胞是领细胞。</li>
+<li>因此它是海绵，属于传统的Parazoa。</li>
+<p>易错点：不能只凭“固着”判断。海葵也固着生活，但它有真组织和神经网，属于真后生动物。</p>
+<p><strong>解题应用</strong></p>
+<p><em>一个海绵的出水口直径为 1.0 cm，出水流速为 10 cm/s。领细胞室内的水流速度为 0.01 cm/s。求每小时滤水量和领细胞室所需的总横截面积。</em></p>
+<p>第一步，计算流量：</p>
+$$Q = Av = \pi(0.50\ \text{cm})^2 \times 10\ \text{cm/s} \approx 7.9\ \text{cm}^3/\text{s}$$
+<p>换算得每小时约 28 L。</p>
+<p>第二步，根据连续性原理，流经领细胞室的总流量等于出水口流量：</p>
+$$A_{\text{室}} = \frac{Q}{v_{\text{室}}} = \frac{7.9}{0.01} \approx 790\ \text{cm}^2$$
+<p>这一面积约为出水口面积的1000倍。</p>
+<p><strong>生物学解释</strong>：大量领细胞室提供了巨大的总横截面积，使水在室内缓慢流过，有利于捕获食物颗粒；水汇集到狭窄的出水口后高速喷出，可减少废水被重新吸入。可见，即使没有真组织和器官，海绵也能依靠细胞分工与身体构型高效完成摄食和排废。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

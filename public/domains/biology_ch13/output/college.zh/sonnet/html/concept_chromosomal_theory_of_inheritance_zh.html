@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromosomal Theory Of Inheritance | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromosomal-theory-of-inheritance">Chromosomal Theory Of Inheritance</h2>
+<p><strong>遗传的染色体学说</strong>认为：基因位于染色体上的特定位置（基因座），染色体是基因的载体；减数分裂中染色体的行为，是孟德尔遗传规律的物理基础。该学说由萨顿（Sutton）和博韦里（Boveri）在1902至1903年间提出。</p>
+<p>基因与染色体的行为高度平行：</p>
+<li><strong>分离定律</strong>：等位基因位于一对同源染色体上，减数第一次分裂后期同源染色体分开，等位基因随之进入不同的子细胞。</li>
+<li><strong>自由组合定律</strong>：减数第一次分裂中期，各对同源染色体的排列方向彼此独立，因此非同源染色体上的基因自由组合。同一染色体上相距较近的基因则倾向于一起遗传，称为<strong>连锁</strong>。</li>
+<h3 id="例题-摩尔根的果蝇实验">例题：摩尔根的果蝇实验</h3>
+<p>红眼（$X^{W}$）对白眼（$X^{w}$）为显性，基因位于X染色体上。红眼雌蝇与白眼雄蝇杂交，F₁再相互交配，F₂的表型如何？</p>
+<li>亲本为 $X^{W}X^{W} \times X^{w}Y$。</li>
+<li>F₁为 $X^{W}X^{w}$ 和 $X^{W}Y$，全部红眼。</li>
+<li>F₂为 $X^{W}X^{W}$、$X^{W}X^{w}$、$X^{W}Y$、$X^{w}Y$，比例为 $1:1:1:1$。</li>
+<p>因此红眼与白眼之比为 $3:1$，但<strong>白眼个体全是雄性</strong>。性状的遗传与特定染色体的传递一致，这为染色体学说提供了有力证据。</p>
+<h3 id="解题应用-解释-例外-后代">解题应用：解释“例外”后代</h3>
+<p><strong>问题</strong>：白眼雌蝇（$X^{w}X^{w}$）与红眼雄蝇（$X^{W}Y$）杂交，通常只得到红眼雌蝇和白眼雄蝇。布里奇斯（Bridges）却发现了极少数白眼雌蝇和红眼雄蝇。如何解释？</p>
+<p><strong>思路</strong>：先找出异常的配子，再追溯减数分裂中的错误。</p>
+<li>白眼雌蝇必须从母方得到两条 $X^{w}$，且不能从父方得到 $X^{W}$。</li>
+<li>所以母方产生了 $X^{w}X^{w}$ 卵细胞，它与含Y的精子结合，形成 $X^{w}X^{w}Y$（果蝇中为雌性）。</li>
+<li>红眼雄蝇的 $X^{W}$ 只能来自父方，说明卵细胞不含X染色体，后代为 $X^{W}O$（雄性，不育）。</li>
+<p><strong>结论</strong>：母方减数分裂时X染色体发生了<strong>不分离</strong>。基因的异常遗传与染色体的异常分配完全对应。</p>
+<p><strong>解题要点</strong>：遇到遗传题时，先把等位基因标在染色体上，再沿减数分裂追踪染色体的去向。例如，某生物 $2n = 6$，若不考虑交叉互换和突变，仅由染色体的自由组合，一个个体最多可产生 $2^{3} = 8$ 种染色体组合不同的配子。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

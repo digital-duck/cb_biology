@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="neuron">Neuron</h2>
-<p>A neuron is a specialized cell that receives, integrates, and transmits signals, serving as the fundamental unit of information processing in the nervous system. Unlike most cells, neurons are built for rapid, long-distance communication: they have a cell body (soma) that houses the nucleus, branching dendrites that receive incoming signals, and a single axon that carries an outgoing signal, often over long distances, to other neurons, muscles, or glands. Communication between neurons occurs at synapses, small gaps where an electrical signal in the sending neuron triggers the release of chemical messengers called neurotransmitters, which bind to receptors on the receiving neuron and influence whether it will fire its own signal.</p>
-<p>Consider a simple reflex: touching a hot stove. Sensory neurons in the skin detect the heat and convert that stimulus into an electrical impulse called an action potential, which travels along the axon toward the spinal cord. There, the sensory neuron releases neurotransmitters onto a motor neuron, which fires its own action potential down to the muscles in your arm, causing you to withdraw your hand — often before the signal even reaches the brain for conscious awareness. This pathway illustrates the basic logic of neural communication: input (dendrites) → integration (soma) → output (axon) → transmission to the next cell (synapse).</p>
-<p>This structure becomes a practical modeling tool in neuroscience and related fields. Suppose researchers want to predict whether a neuron will fire based on the combined strength of multiple incoming signals. Each synaptic input contributes a certain amount of excitation or inhibition; the neuron sums these inputs, and if the total surpasses a threshold, it generates an action potential — otherwise, it stays silent. This "sum, then decide" logic is precisely why early computer scientists used the neuron as inspiration for the artificial neuron in neural networks: an artificial neuron takes weighted inputs, adds them together, and passes the result through a threshold-like function to decide its output. So when you encounter an artificial neural network in a machine-learning course, you can trace its logic directly back to this biological mechanism: real neurons don't calculate in the mathematical sense, but their all-or-nothing firing rule, based on accumulated input, gave engineers a working template for building systems that learn.</p>
+<h3 id="definition">Definition</h3>
+<p>A <strong>neuron</strong> (or <em>unit</em>) is the basic decision-making element of a neural network. It takes inputs $x_1, \dots, x_n$, multiplies each by a weight $w_i$, adds a constant $b$ called the bias, and outputs a yes ($1$) or no ($0$) depending on the sign of the result:</p>
+$$z = \sum_{i=1}^{n} w_i x_i + b = \mathbf{w}\cdot\mathbf{x} + b, \qquad y = \begin{cases} 1 & \text{if } z \ge 0 \\ 0 & \text{if } z < 0 \end{cases}$$
+<p>Each weight sets how strongly, and in which direction, an input influences the output. The bias shifts how easily the neuron outputs $1$.</p>
+<p>The boundary between "yes" and "no" is $\mathbf{w}\cdot\mathbf{x} + b = 0$. With two inputs and at least one nonzero weight, this is a straight line: points on one side (including the line itself) give $1$, and points on the other give $0$.</p>
+<pre class="mermaid">flowchart LR
+    x1["Input x1"] -->|"weight w1"| S["Weighted sum z"]
+    x2["Input x2"] -->|"weight w2"| S
+    b["Bias b"] --> S
+    S --> T["Is z at least 0?"]
+    T --> y["Output y: 1 or 0"]</pre>
+<p><em>A two-input neuron: weighted inputs and a bias are summed, then compared with zero.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A neuron has $w_1 = 2$, $w_2 = -1$, and $b = -1$. For input $(x_1, x_2) = (1.5, 1)$:</p>
+$$z = 2(1.5) + (-1)(1) - 1 = 1$$
+<p>Since $z \ge 0$, the output is $y = 1$. Because $w_2$ is negative, increasing $x_2$ lowers $z$. Raising $x_2$ to $3$ gives $z = -1$, which flips the output to $0$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Design a neuron that computes logical AND for binary inputs.</p>
+<p><strong>Set up constraints.</strong> The output must be $1$ only for $(1,1)$:</p>
+<p>| Input | Requirement | |---|---| | $(0,0)$ | $b < 0$ | | $(1,0)$ | $w_1 + b < 0$ | | $(0,1)$ | $w_2 + b < 0$ | | $(1,1)$ | $w_1 + w_2 + b \ge 0$ |</p>
+<p><strong>Solve.</strong> Choosing $w_1 = w_2 = 1$ and $b = -1.5$ satisfies all four.</p>
+<p><strong>Know the limit.</strong> XOR outputs $1$ only when exactly one input is $1$. It requires $b < 0$, $w_1 + b \ge 0$, $w_2 + b \ge 0$, and $w_1 + w_2 + b < 0$. Adding the middle two gives $w_1 + w_2 + 2b \ge 0$, so $w_1 + w_2 + b \ge -b > 0$. This contradicts the last condition, so no single neuron of this kind can compute XOR.</p>
+<p><strong>Try it:</strong> Find weights and a bias for OR, then for NOT (one input).</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

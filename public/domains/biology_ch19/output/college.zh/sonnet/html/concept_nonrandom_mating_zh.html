@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nonrandom Mating | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nonrandom-mating-非随机交配">Nonrandom Mating（非随机交配）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>非随机交配</strong>是指个体并非随机选择配偶，而是偏好（或因距离、亲缘关系而更容易选到）具有某些表型或基因型的个体。常见形式有：</p>
+<li><strong>正选型交配</strong>：相似者相配，如体型相近的个体结对。</li>
+<li><strong>负选型交配</strong>：相异者相配。</li>
+<li><strong>近亲交配</strong>：亲缘个体之间交配，自交是其极端情形。</li>
+<p>关键在于：非随机交配本身主要改变<strong>基因型频率</strong>，不一定改变<strong>等位基因频率</strong>。正选型交配和近亲交配使纯合子增多、杂合子减少，负选型交配则相反。近亲交配影响整个基因组，选型交配主要影响与择偶性状相关的基因。如果某些表型因此获得更多后代（即性选择），等位基因频率才会随之改变。</p>
+<h3 id="例题">例题</h3>
+<p>某植物种群初始基因型频率为 $AA=0.25$、$Aa=0.50$、$aa=0.25$。若全部严格自交，且各基因型繁殖成功率相同，两代后的频率是多少？</p>
+<p><strong>解</strong>：纯合子自交只产生同型后代；$Aa$ 自交产生 $\tfrac14 AA$、$\tfrac12 Aa$、$\tfrac14 aa$。因此杂合子每代减半：</p>
+<p>| 世代 | $AA$ | $Aa$ | $aa$ | |---|---|---|---| | 0 | 0.25 | 0.50 | 0.25 | | 1 | 0.375 | 0.25 | 0.375 | | 2 | 0.4375 | 0.125 | 0.4375 |</p>
+<p>检验等位基因频率：$p = 0.4375 + \tfrac12(0.125) = 0.5$，与初始值相同。</p>
+<pre class="mermaid">flowchart LR
+    A["非随机交配（自交）"] --> B["杂合子减少"]
+    A --> C["纯合子增多"]
+    B --> D["基因型频率改变"]
+    C --> D
+    A -.->|"繁殖成功率相同时"| E["等位基因频率不变"]</pre>
+<p><em>图：自交对基因型频率与等位基因频率的不同影响。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：调查某种群得 $AA=0.50$、$Aa=0.20$、$aa=0.30$。它是否符合哈迪–温伯格平衡？可能的原因是什么？</p>
+<p><strong>步骤</strong>：</p>
+<li>求等位基因频率：$p = 0.50 + 0.10 = 0.60$，$q = 0.40$。</li>
+<li>求预期杂合子频率：$2pq = 2(0.60)(0.40) = 0.48$。</li>
+<li>比较：观察值 0.20 远低于预期值 0.48。</li>
+<li>推断：杂合子不足与近亲交配或正选型交配一致。但针对杂合子的自然选择，或把两个等位基因频率不同的亚群混合取样，也会造成同样现象。</li>
+<p><strong>解题提示</strong>：单凭一次基因型调查不能证明存在非随机交配，还需要择偶观察、亲缘分析或多代数据来排除其他解释。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

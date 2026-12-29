@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retinal Processing | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="retinal-processing">Retinal Processing</h2>
+<h3 id="定义">定义</h3>
+<p><strong>视网膜处理</strong>（retinal processing）是指视觉信号经视神经传出之前，在视网膜内进行的整合与筛选。视网膜并不是照相底片：约1.2亿个视杆细胞和600万个视锥细胞的信号，最终汇聚到约100万个神经节细胞，因此信息必须经过压缩和提取。</p>
+<li><strong>直接通路</strong>：光感受器 → 双极细胞 → 神经节细胞。</li>
+<li><strong>水平细胞</strong>：在外层横向联系，向光感受器提供反馈抑制，增强明暗对比。</li>
+<li><strong>无长突细胞</strong>：在内层调节双极细胞与神经节细胞，参与运动和时间变化的检测。</li>
+<li><strong>神经节细胞</strong>：以动作电位输出结果，其轴突组成视神经。</li>
+<p>关键点在于，光感受器在<strong>黑暗</strong>中持续释放谷氨酸，光照使其超极化，释放<strong>减少</strong>。双极细胞依靠不同受体，把同一信号分成两路：</p>
+<li><strong>ON型</strong>：带代谢型受体 mGluR6，谷氨酸使其抑制，因此光照时兴奋。</li>
+<li><strong>OFF型</strong>：带离子型受体（AMPA/红藻氨酸受体），谷氨酸使其兴奋，因此光照时抑制。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：一个“ON中心–OFF周边”神经节细胞的感受野受到以下刺激，放电频率如何变化？(a) 光点只照中心；(b) 光环只照周边；(c) 光均匀覆盖整个感受野。</p>
+<p><strong>分析</strong>：</p>
+<li>(a) 中心光感受器的谷氨酸释放减少，ON双极细胞去极化，放电<strong>明显增加</strong>。</li>
+<li>(b) 周边光感受器超极化，水平细胞随之超极化，减轻了对中心光感受器的抑制。中心光感受器因而释放更多谷氨酸，放电<strong>减少</strong>。</li>
+<li>(c) 中心的兴奋与周边的抑制大部分抵消，放电<strong>仅有微弱变化</strong>。</li>
+<p><strong>结论</strong>：该细胞主要报告的是局部<strong>对比度</strong>，而不是绝对亮度。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一</strong>：实验中加入 L-AP4（mGluR6 激动剂），对光反应有何影响？</p>
+<p><strong>思路</strong>：先找药物作用的受体，再沿通路推理。L-AP4 持续激活 mGluR6，使ON双极细胞一直处于抑制状态，无法对光作出反应。OFF双极细胞使用另一类受体，其通路基本保留。因此动物对“变亮”的检测受损，对“变暗”的检测大体正常。</p>
+<p><strong>情境二</strong>：为什么在暗处看微弱的星星，稍微偏开视线反而更清楚？</p>
+<p><strong>思路</strong>：比较信号的会聚程度。中央凹以视锥细胞为主，会聚程度低，分辨率高，但弱光敏感性差。外周区域有大量视杆细胞会聚到同一下游细胞，微弱信号得以累加，敏感性提高，代价是空间分辨率下降。</p>
+<p><strong>解题口诀</strong>：先看光照如何改变递质释放，再看受体决定的符号，最后考虑横向抑制与会聚。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Residence Time | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="residence-time">Residence Time</h2>
+<p><strong>滞留时间</strong>（residence time，$\tau$）是指一个分子在某个储库（如海洋、大气、湖泊）中平均停留的时间。当储库处于<strong>稳态</strong>（流入速率等于流出速率，总量保持不变）时：</p>
+$$\tau=\frac{M}{F}$$
+<p>其中 $M$ 是储库中某物质的总量，$F$ 是它流入或流出的总速率。两者单位要匹配，例如 $\text{km}^3$ 与 $\text{km}^3/\text{年}$。储库越大，滞留时间越长；通量越大，更新越快。注意 $\tau$ 只是平均值，有些分子很快离开，有些则停留很久。</p>
+<h3 id="例题-海洋与大气中的水">例题：海洋与大气中的水</h3>
+<p>海洋储水约 $1.34\times10^9\ \text{km}^3$，每年蒸发约 $4.3\times10^5\ \text{km}^3$：</p>
+$$\tau_{\text{海洋}}=\frac{1.34\times10^9}{4.3\times10^5}\approx 3100\ \text{年}$$
+<p>大气含水约 $1.27\times10^4\ \text{km}^3$，每年降水约 $5.0\times10^5\ \text{km}^3$：</p>
+$$\tau_{\text{大气}}=\frac{1.27\times10^4}{5.0\times10^5}\approx 0.025\ \text{年}\approx 9\ \text{天}$$
+<p>两者相差约十万倍。因此，大气中的水汽能对天气变化迅速作出响应，而海洋的整体变化十分缓慢。</p>
+<h3 id="解题应用-湖泊污染多久能消退">解题应用：湖泊污染多久能消退？</h3>
+<p>某湖泊蓄水 $5.0\times10^8\ \text{m}^3$，每年经河流流出 $1.0\times10^8\ \text{m}^3$，另蒸发 $2.5\times10^7\ \text{m}^3$，流入量与总流出量相等。湖水受到某种不挥发、不降解、不沉积的污染物污染，现已切断污染源。浓度降到原来的 10% 需要多久？</p>
+<p><strong>第一步：找对通量。</strong> 水可以通过流出和蒸发两条途径离开，所以水的滞留时间为</p>
+$$\tau_{\text{水}}=\frac{5.0\times10^8}{1.0\times10^8+2.5\times10^7}=4\ \text{年}$$
+<p>但污染物不随蒸发离开，只能随河水流出：</p>
+$$\tau_{\text{污}}=\frac{5.0\times10^8}{1.0\times10^8}=5\ \text{年}$$
+<p><strong>第二步：建立衰减关系。</strong> 假设湖水充分混合，且湖水体积不变、流入的水不含污染物，则浓度按指数规律下降：</p>
+$$C(t)=C_0\,e^{-t/\tau_{\text{污}}}$$
+<p><strong>第三步：求解。</strong> 令 $C(t)/C_0=0.10$：</p>
+$$t=\tau_{\text{污}}\ln 10\approx 5\times 2.30=11.5\ \text{年}$$
+<p>可见，经过一个滞留时间（5 年）后，污染物并未清空，仍剩约 37%。解这类题时，应先确认研究的是<strong>哪种物质</strong>、它有<strong>哪些离开途径</strong>，再代入公式。若污染物还会沉积或降解，就要把这些清除途径计入 $F$，滞留时间会相应缩短。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

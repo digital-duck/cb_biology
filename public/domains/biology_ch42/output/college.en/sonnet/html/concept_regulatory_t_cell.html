@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regulatory T Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regulatory-t-cell">Regulatory T Cell</h2>
+<p><strong>Definition.</strong> A regulatory T cell (Treg) is a specialized lymphocyte that restrains other immune cells, limiting inflammation and helping maintain <strong>immune tolerance</strong>, the avoidance of harmful responses against the body's own tissues and harmless antigens. Most Tregs carry the surface protein CD4, display high levels of CD25 (part of the high-affinity receptor for the growth factor IL-2), and express the transcription factor <strong>FOXP3</strong>, which directs their suppressive program. Some develop in the thymus, while others arise from conventional T cells in peripheral tissues such as the gut.</p>
+<p>Tregs suppress in several ways:</p>
+<li><strong>Secreting inhibitory cytokines</strong>, such as IL-10, TGF-β, and IL-35</li>
+<li><strong>Consuming IL-2</strong>, leaving less for effector T cells</li>
+<li><strong>Using CTLA-4</strong> to strip the costimulatory molecules CD80 and CD86 from antigen-presenting cells, weakening T cell activation</li>
+<li><strong>Producing adenosine</strong>, an immunosuppressive molecule, from extracellular ATP through the enzymes CD39 and CD73</li>
+<p><strong>Worked example.</strong> A researcher stimulates effector T cells in culture. Without Tregs, 80% of them divide. When Tregs are added at a 1:1 ratio, only 20% divide. How strong is the suppression?</p>
+$$\text{Suppression} = \frac{80\% - 20\%}{80\%} \times 100\% = 75\%$$
+<p>The Tregs prevented three quarters of the expected proliferative response. This number alone does not reveal <em>how</em> they did it.</p>
+<p><strong>Problem-solving application.</strong> The researcher now separates the two cell types with a membrane that lets soluble molecules pass but blocks cell contact. Both compartments receive the same activating stimulus. Suppression falls from 75% to 15%. What can you conclude?</p>
+<li><strong>Compare the conditions.</strong> Removing contact eliminates most of the suppression.</li>
+<li><strong>Infer the mechanism.</strong> In this system, suppression depends largely on contact or very close proximity. CTLA-4 is a strong candidate. Locally concentrated cytokines or adenosine could also contribute.</li>
+<li><strong>Design a test.</strong> Restore contact and add an antibody that blocks CTLA-4, keeping antigen-presenting cells in the culture. A substantial drop in suppression would support a role for CTLA-4.</li>
+<p>The same reasoning applies to disease. Inherited loss-of-function mutations in <em>FOXP3</em> cause IPEX syndrome, a severe disorder featuring autoimmune diarrhea, diabetes, and eczema. Conversely, abundant Tregs inside a tumor can shield cancer cells from immune attack. A therapy should therefore aim to <em>strengthen</em> Treg activity in autoimmunity or organ transplantation, but <em>reduce</em> it within tumors, ideally without triggering autoimmunity elsewhere.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

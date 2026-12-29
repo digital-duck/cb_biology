@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Structure | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-structure">Genetic Structure</h2>
+<p><strong>遗传结构</strong>（genetic structure）是指种群中各种基因型所占比例的分布。对于含两个等位基因 $A$、$a$ 的常染色体基因座，就是 $AA$、$Aa$、$aa$ 三者的频率。</p>
+<p>设 $A$ 的频率为 $p$，$a$ 的频率为 $q$，且 $p+q=1$。如果配子随机结合，后代从父方和母方各获得一个等位基因的过程相互独立，因此：</p>
+$$(p+q)^2 = p^2 + 2pq + q^2 = 1$$
+<p>其中 $p^2$、$2pq$、$q^2$ 分别是 $AA$、$Aa$、$aa$ 的预期频率。杂合子的系数是 2，因为它有两种来源（$A$ 来自父方或母方）。</p>
+<p>这就是<strong>哈迪–温伯格平衡</strong>。它要求随机交配、种群极大，且没有突变、迁移和自然选择。它给出的是理想条件下的<strong>预期</strong>遗传结构，实际种群可能偏离。</p>
+<h3 id="例题">例题</h3>
+<p>某种群处于平衡状态，隐性表型（$aa$）占 9%。求三种基因型的频率。</p>
+<li>从隐性纯合子入手：$q^2=0.09$，所以 $q=0.3$。</li>
+<li>求另一个等位基因频率：$p=1-0.3=0.7$。</li>
+<li>代入公式：$AA=0.49$，$Aa=0.42$，$aa=0.09$。</li>
+<li>检验：$0.49+0.42+0.09=1$。</li>
+<p>注意：隐性个体只占 9%，携带者却高达 42%。</p>
+<h3 id="解题应用-种群是否处于平衡">解题应用：种群是否处于平衡？</h3>
+<p>调查 100 个个体，得到 $AA$ 50 人、$Aa$ 20 人、$aa$ 30 人。</p>
+<p><strong>第一步</strong>，直接数等位基因，不要预先假设平衡：</p>
+$$p=\frac{2(50)+20}{200}=0.6,\qquad q=0.4$$
+<p><strong>第二步</strong>，计算预期人数：$AA=36$，$Aa=48$，$aa=16$。</p>
+<p><strong>第三步</strong>，做卡方检验：</p>
+$$\chi^2=\sum\frac{(O-E)^2}{E}=\frac{14^2}{36}+\frac{(-28)^2}{48}+\frac{14^2}{16}\approx 34.0$$
+<p>自由度为 1，显著性水平 0.05 的临界值是 3.84。由于 $34.0>3.84$，该种群显著偏离平衡。</p>
+<p><strong>第四步</strong>，解释结果：杂合子明显少于预期，可能的原因包括近亲交配、同型交配，或样本混合了等位基因频率不同的亚种群。卡方检验本身不能确定是哪一种，需要进一步调查。</p>
+<p><strong>自测</strong>：某常染色体隐性遗传病的发病率为 $1/2500$。假设种群处于平衡，携带者比例约为多少？（答案：$q=0.02$，$2pq\approx 3.9\%$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

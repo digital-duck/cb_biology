@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life History | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="life-history">Life History</h2>
+<p><strong>生活史</strong>（life history）是指一个物种在一生中如何把有限的资源分配给生长、维持和繁殖，这种分配格局由自然选择塑造。它包括性成熟年龄、每次产仔数、后代大小、繁殖次数和寿命等性状。</p>
+<p>核心概念是<strong>权衡</strong>（trade-off）：用于某一功能的能量和时间，不能同时用于另一功能。例如，早繁殖可能牺牲生长和存活，多产后代往往意味着每个后代得到的投入更少。一生只繁殖一次称为<strong>单次生殖</strong>（如太平洋鲑），多次繁殖称为<strong>多次生殖</strong>（如大象）。</p>
+<h3 id="例题">例题</h3>
+<p>生态学常用净繁殖率衡量一个个体一生平均产生的后代数：</p>
+$$R_0=\sum l_x m_x$$
+<p>其中 $l_x$ 是从出生存活到年龄 $x$ 的概率，$m_x$ 是该年龄的平均产仔数（按雌性个体产雌性后代计算）。某物种的数据如下：</p>
+<p>| 年龄 $x$（年） | 1 | 2 | 3 | |---|---|---|---| | $l_x$ | 0.5 | 0.3 | 0.1 | | $m_x$ | 0 | 4 | 6 |</p>
+$$R_0=(0.5)(0)+(0.3)(4)+(0.1)(6)=1.8$$
+<p>$R_0>1$，说明在这些条件保持不变时，种群会增长。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一种突变型从 1 岁起就繁殖，但存活率随之下降：$l_x$ 为 0.5、0.2、0.04，$m_x$ 为 2、3、3。它会被自然选择淘汰吗？</p>
+<p><strong>第一步：计算 $R_0$。</strong></p>
+$$R_0=1.0+0.6+0.12=1.72$$
+<p>略低于原类型的 1.8。</p>
+<p><strong>第二步：考虑繁殖时间。</strong> $R_0$ 衡量的是每一代的增长，没有反映一代有多长。比较世代重叠种群的增长速度，应使用欧拉–洛特卡方程求年增长倍数 $\lambda$：</p>
+$$1=\sum l_x m_x \lambda^{-x}$$
+<p>代入数据并用试值法求解，得原类型 $\lambda\approx1.29$，突变型 $\lambda\approx1.47$。</p>
+<p><strong>结论：</strong> 在资源充足、不受密度制约的条件下，突变型虽然一生后代较少，但繁殖得早，增长更快，因此在种群中的比例会上升。</p>
+<p><strong>迁移思考：</strong> 如果环境中捕食者主要捕杀成体，推迟繁殖的风险就会增大，选择通常偏向早熟。特立尼达孔雀鱼的研究支持这一预测。解这类题时，可依次追问：哪个年龄段的死亡率变了？什么权衡限制了资源分配？哪种策略在该环境下适合度更高？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

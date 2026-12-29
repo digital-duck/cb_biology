@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Habitat Loss | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="habitat-loss">Habitat Loss</h2>
+<p><strong>栖息地丧失</strong>（habitat loss）是指生态系统被彻底清除，或退化到无法继续支持原有物种生存的程度。常见原因包括开垦农田、砍伐森林、城市扩张、湿地排干和污染。依赖该栖息地的个体可能死亡或被迫迁出；某一物种在当地消失称为<strong>局部灭绝</strong>（extirpation），在全球范围内消失才是<strong>灭绝</strong>（extinction）。栖息地丧失是物种灭绝的主要原因之一。</p>
+<p>生态学常用<strong>物种–面积关系</strong>估算其影响：</p>
+$$S = cA^{z}$$
+<p>其中 $S$ 为物种数，$A$ 为栖息地面积，$c$ 和 $z$ 是经验常数。比较丧失前后，可消去 $c$：</p>
+$$\frac{S_1}{S_0}=\left(\frac{A_1}{A_0}\right)^{z}$$
+<h3 id="例题">例题</h3>
+<p>某森林原有 200 种鸟类，90% 的面积被开垦。设 $z=0.25$，预计最终能保留多少种？</p>
+<p><strong>解：</strong> 剩余面积比例为 0.10，因此</p>
+$$S_1 = 200\times(0.10)^{0.25}\approx 112$$
+<p>即约 88 种（44%）会从该地区消失。注意，面积减少 90% 并不意味着物种减少 90%。另外，这些消失未必立即发生：残存的小种群可能延续数十年后才消亡，这种滞后称为<strong>灭绝债务</strong>（extinction debt）。因此，短期调查可能低估实际损害。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 若要保住至少 80% 的物种，需保留多少面积？</p>
+<p>由 $(A_1/A_0)^{0.25}\ge 0.80$，得 $A_1/A_0\ge 0.80^{4}\approx 0.41$，即至少保留约 41% 的栖息地。</p>
+<p><strong>问题二：</strong> 同样保留 100 km²，一整块正方形与 100 块 1 km² 的正方形，效果相同吗？假设距边缘 100 m 以内受强光、干燥和外来捕食者影响（<strong>边缘效应</strong>）。</p>
+<li>整块：边长 10 km，核心区面积为 $(10-0.2)^2\approx 96$ km²。</li>
+<li>分散：核心区总面积为 $100\times(1-0.2)^2=64$ km²。</li>
+<p>可见，<strong>破碎化</strong>使总面积相同的栖息地损失了更多核心区，还会阻碍个体在斑块间迁移和基因交流。因此，保护方案不能只看保留了多少面积，还要考虑斑块大小、形状以及是否有<strong>生态廊道</strong>相连。物种–面积关系只给出粗略估计，实际结果还取决于哪些区域被保留，以及目标物种的活动范围和扩散能力。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homozygous Heterozygous | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="homozygous-heterozygous">Homozygous Heterozygous</h2>
+<p><strong>定义。</strong> 二倍体生物的常染色体成对存在，一条来自父方，一条来自母方。同一基因座上的不同基因版本称为<strong>等位基因</strong>。两个等位基因相同的个体是<strong>纯合子</strong>（homozygous），如 $PP$ 或 $pp$；两个不同的个体是<strong>杂合子</strong>（heterozygous），如 $Pp$。</p>
+<p>需要区分<strong>基因型</strong>（携带哪些等位基因）与<strong>表现型</strong>（表现出什么性状）。在完全显性的情况下，$PP$ 与 $Pp$ 表现型相同，因此不能仅凭外观判断一个显性个体是否纯合。</p>
+<p><strong>例题。</strong> 豌豆紫花（$P$）对白花（$p$）为完全显性。两株杂合紫花植株杂交（$Pp \times Pp$），后代情况如何？</p>
+<p>每个亲本产生 $P$ 和 $p$ 配子的概率各为 $\tfrac{1}{2}$：</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<li>基因型比例：$PP : Pp : pp = 1:2:1$</li>
+<li>表现型比例：紫花 : 白花 $= 3:1$</li>
+<li>后代为杂合子的概率：$\tfrac{1}{2}$</li>
+<p><strong>解题应用一：条件概率。</strong> 从上述后代中任选一株<strong>紫花</strong>植株，它是杂合子的概率是多少？</p>
+<p>已知它开紫花，就应排除 $pp$。剩下的 $PP$、$Pp$、$Pp$ 三种等可能结果中有两种是杂合子，所以答案是 $\tfrac{2}{3}$，而不是 $\tfrac{1}{2}$。</p>
+<p><strong>解题应用二：测交。</strong> 一株紫花豌豆的基因型未知（$PP$ 或 $Pp$），如何判断？</p>
+<p>让它与隐性纯合子 $pp$ 杂交。$pp$ 只能提供 $p$，所以后代的表现型直接反映待测植株给出了哪种配子：</p>
+<li>若待测植株为 $PP$：后代全部为 $Pp$，都开紫花。</li>
+<li>若待测植株为 $Pp$：每个后代开白花的概率为 $\tfrac{1}{2}$。</li>
+<p>只要出现一株白花后代，就可判定待测植株为杂合子。反之，全为紫花并不能绝对证明它是纯合子。例如，杂合子连续产生 $5$ 个紫花后代的概率为 $\left(\tfrac{1}{2}\right)^5 = \tfrac{1}{32}$。后代越多且全为紫花，"纯合"这一结论就越可靠。</p>
+<p><strong>解题提示：</strong> 先从隐性表现型个体入手，因为它的基因型可以直接确定（$pp$）；它的两个亲本也必定各携带至少一个 $p$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

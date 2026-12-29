@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cochlear Implant | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cochlear-implant">Cochlear Implant</h2>
+<p><strong>人工耳蜗</strong>（cochlear implant）是一种神经假体：它把声音转换为电脉冲，直接刺激听神经纤维，使重度或极重度感音神经性耳聋者获得听觉。它绕过的主要是耳蜗中受损的<strong>毛细胞</strong>（负责把振动转为神经信号），而不是整个耳蜗，因为电极阵列正是插在耳蜗的鼓阶内。</p>
+<p>信号通路为：体外麦克风 → 言语处理器（按频率分成多个通道）→ 头皮外的发射线圈 → 皮下接收刺激器 → 耳蜗内电极 → 听神经 → 大脑。</p>
+<p>它利用了耳蜗的<strong>频率拓扑</strong>（tonotopy）：靠近底部（入口处）的神经元对应高频，靠近顶部的对应低频。因此，刺激不同位置的电极，会让人感知到不同的音高。</p>
+<h3 id="例题">例题</h3>
+<p>某装置每个分析周期从 22 个通道中挑选能量最强的 8 个进行刺激，每个被选通道的刺激速率为 $900$ 脉冲/秒。为避免电场相互干扰，各电极轮流发放脉冲。每个脉冲最多可占用多长时间？</p>
+<p><strong>解：</strong> 总脉冲速率为</p>
+$$8 \times 900 = 7200 \text{ 脉冲/秒}$$
+<p>每个脉冲可用的时间窗为</p>
+$$T = \frac{1}{7200}\ \text{s} \approx 139\ \mu\text{s}$$
+<p>若采用正、负两相各 $25\ \mu\text{s}$、相间间隔 $8\ \mu\text{s}$ 的双相脉冲，共需 $58\ \mu\text{s}$，小于 $139\ \mu\text{s}$，因此可行。双相脉冲使净电荷接近零，可减少组织和电极损伤。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p>判断下列患者是否适合人工耳蜗，关键是找出<strong>听觉通路的哪一环出了问题</strong>。</p>
+<p>| 情境 | 分析 | 结论 | |---|---|---| | 甲：毛细胞广泛受损，听神经完好，助听器效果差 | 故障点可被电极绕过 | 适合进一步评估 | | 乙：中耳听骨固定，内耳正常 | 问题在声音传导 | 优先考虑手术修复或助听装置 | | 丙：双侧听神经缺失 | 电信号无法传到大脑 | 人工耳蜗无效，可评估听觉脑干植入 |</p>
+<p><strong>进一步思考：</strong> 为什么植入者常能在安静环境中听懂言语，却难以欣赏音乐？正常耳蜗约有 3500 个内毛细胞，而电极通常只有十几到二十几个，且电流会在组织液中扩散，使相邻通道重叠。言语理解主要依靠各频带强度随时间的变化，而旋律辨认需要精细的音高信息。</p>
+<p>因此，人工耳蜗并不能“还原”正常听力。术后需要调试参数和听觉训练；对先天性耳聋儿童而言，尽早植入通常更有利于语言发展。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

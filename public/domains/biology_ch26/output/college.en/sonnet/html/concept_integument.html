@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="integument">Integument</h2>
-<p>The integument is the layer of sporophyte (diploid parent plant) tissue that surrounds the megasporangium — the structure inside which the female gametophyte and egg cell develop. In flowering plants and most gymnosperms, the integument does not enclose the megasporangium completely; it leaves a small opening called the micropyle, through which a pollen tube can later enter to deliver sperm cells to the egg. After fertilization, the integument does not disappear — it hardens and transforms into the seed coat, the protective outer shell of the mature seed.</p>
-<p>Consider a garden pea flower as a worked example. Inside each ovule (the structure that will become a seed), a megasporangium is wrapped in integument tissue, with the micropyle left open at one end. When a pollen grain lands on the stigma, it germinates and grows a pollen tube down through the style, into the ovary, and directly through the micropyle. Sperm cells travel through this tube to reach the egg inside. Once fertilization is complete, the ovule matures into a seed: the embryo develops inside, and the integument thickens and dries out, becoming the tough, often brown or speckled pea seed coat you can peel off a soaked pea seed with your fingernail.</p>
-<p>Why does this structure matter for problem-solving in plant biology? Seed coat traits are one of the most common criteria breeders and seed scientists use to predict germination behavior, because the integument's structure directly determines it. A thick, waxy integument-derived seed coat (as in many legumes) can cause "hard seededness," where water cannot penetrate and germination is delayed for months or years until the coat is scarified — scratched or weakened — by weathering, digestion, or fire. Conversely, a thin integument produces a seed coat that imbibes water quickly and germinates readily but offers less protection from pathogens or desiccation. So if you are asked to explain why one crop variety germinates unevenly in the field while another germinates uniformly within days, the integument's thickness and permeability — inherited from the sporophyte parent — is often the first structural feature to examine, and dictates whether a pretreatment such as mechanical or chemical scarification is needed before planting.</p>
+<p><strong>Definition.</strong> An <strong>integument</strong> is a layer of diploid ($2n$) sporophyte tissue that surrounds the megasporangium (nucellus) of a seed plant. The megasporangium plus its integument(s) is an <strong>ovule</strong>. A small opening, the <strong>micropyle</strong>, usually remains at one end. After fertilization, the ovule matures into a seed, and the integument develops into the <strong>seed coat</strong>, which protects the embryo against drying, physical damage, and pathogens. Gymnosperms typically have one integument, while most flowering plants have two.</p>
+<p>The key idea is that a seed combines tissues from different generations. The integument belongs to the <em>parent</em> sporophyte, not to the embryo it protects.</p>
+<pre class="mermaid">flowchart LR
+    A["Integument (2n, maternal)"] --> B["Seed coat"]
+    C["Megasporangium (2n, maternal)"] --> D["Female gametophyte (n) forms inside"]
+    D --> E["Egg (n)"]
+    E -->|"fertilized by sperm (n)"| F["Embryo (2n, new sporophyte)"]</pre>
+<p><em>The fates of ovule tissues: the integument becomes the seed coat, while the embryo arises from the fertilized egg.</em></p>
+<p><strong>Worked example.</strong> A pine has a diploid number of $2n = 24$. How many chromosomes are in a cell of (a) the seed coat, (b) the food-storing tissue of the seed, and (c) the embryo?</p>
+<li>The seed coat comes from the integument, which is maternal sporophyte tissue: $2n = 24$.</li>
+<li>In gymnosperms, the food reserve is the female gametophyte, which is haploid: $n = 12$.</li>
+<li>The embryo comes from the fusion of egg and sperm: $12 + 12 = 24$.</li>
+<p>The seed coat and embryo have the same chromosome <em>number</em> but different <em>genotypes</em>, because the embryo received half its chromosomes from the pollen parent.</p>
+<p><strong>Problem-solving application.</strong> In a certain plant, a dominant allele $B$ gives a brown seed coat and $b$ gives a white one. A $bb$ plant is pollinated by a $BB$ plant. What color are the resulting seeds, and what happens in the next generation?</p>
+<p><em>Strategy:</em> Ask whose tissue shows the trait. The seed coat develops from the mother's integument, so its genotype is $bb$, and <strong>the seeds are white</strong>, even though each embryo inside is $Bb$.</p>
+<p>Now grow those seeds and let the $Bb$ plants self-pollinate. Their integuments are $Bb$, so <strong>all the seeds they produce have brown coats</strong>, even those containing $bb$ embryos. The expected $3:1$ brown-to-white ratio appears one generation later, among the seeds borne by the offspring of those embryos.</p>
+<p>This delay is called a <strong>maternal effect on seed phenotype</strong> (strictly, maternal inheritance of a tissue's traits through the mother's nuclear genotype). When solving seed genetics problems, first identify each tissue's origin, then assign its genotype.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

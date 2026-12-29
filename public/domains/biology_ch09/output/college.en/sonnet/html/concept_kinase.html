@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,13 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="kinase">Kinase</h2>
-<p>A kinase is an enzyme that catalyzes the transfer of a phosphate group from ATP to a specific target molecule, a process called phosphorylation. The reaction releases ATP's terminal phosphate and attaches it — usually to a hydroxyl group on a serine, threonine, or tyrosine residue of a protein, though kinases also phosphorylate sugars, lipids, and other small molecules. The general reaction is:</p>
-$$\text{ATP} + \text{substrate} \xrightarrow{\text{kinase}} \text{ADP} + \text{substrate-P}$$
-<p>Phosphorylation changes the substrate's shape and charge, which can switch it on, switch it off, or create a docking site for other proteins. Because ATP hydrolysis releases energy, kinases couple that energy release to driving a change in their target — this is how the cell "spends" ATP to do biochemical work rather than just heat.</p>
-<p><strong>Worked example.</strong> Consider hexokinase, the first enzyme in glycolysis. It transfers a phosphate from ATP to glucose, producing glucose-6-phosphate. This single step accomplishes two things: it traps glucose inside the cell (phosphorylated glucose cannot cross the membrane back out, since transporters recognize only the uncharged sugar), and it destabilizes the glucose molecule just enough to make the later glycolytic steps favorable. Without this kinase step, glycolysis could not proceed efficiently — the reaction is a checkpoint, not just bookkeeping.</p>
-<p><strong>Problem-solving application.</strong> Suppose a cell has a mutation that produces a hexokinase unable to bind ATP. Predict the downstream effect. Since hexokinase's product, glucose-6-phosphate, is the substrate for all subsequent glycolytic enzymes, a nonfunctional hexokinase blocks glycolysis at step one — the cell cannot generate pyruvate, NADH, or net ATP from glucose oxidation, regardless of how much glucose is available extracellularly. This illustrates a general principle for analyzing any enzymatic pathway: to predict the effect of losing one kinase, identify what it phosphorylates and trace forward — every downstream reaction that depends on that phosphorylated product stalls. This same logic explains why kinases are central drug targets in cancer: many tumors depend on an overactive kinase (e.g., BCR-ABL in some leukemias) to sustain uncontrolled growth signaling, and blocking that one phosphorylation step can halt the entire downstream cascade.</p>
+<p>A <strong>kinase</strong> is an enzyme that transfers a phosphate group, usually the terminal (γ) phosphate of ATP, to another molecule, called the <strong>substrate</strong>. This process is <strong>phosphorylation</strong>:</p>
+$$\text{substrate–OH} + \text{ATP} \xrightarrow{\text{kinase, Mg}^{2+}} \text{substrate–O–PO}_3^{2-} + \text{ADP} + \text{H}^+$$
+<p>The $\text{Mg}^{2+}$ ion helps position ATP and shield its negative charges. A phosphate group adds bulk and negative charge, which can change a protein's shape and activity or keep a small molecule inside the cell. <strong>Protein kinases</strong> typically phosphorylate serine, threonine, or tyrosine side chains. <strong>Phosphatases</strong> reverse the process by removing phosphates with water; they do not regenerate ATP.</p>
+<pre class="mermaid">flowchart LR
+    A[Inactive or active substrate] -->|Kinase: ATP to ADP| B[Phosphorylated substrate]
+    B -->|Phosphatase: releases phosphate| A</pre>
+<p><em>A kinase adds a phosphate and a phosphatase removes it. Whether phosphorylation activates or inhibits depends on the protein.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>In the first step of glycolysis, <strong>hexokinase</strong> phosphorylates glucose. We can estimate the standard free-energy change by splitting the reaction into two parts:</p>
+<p>| Reaction | $\Delta G^{\circ\prime}$ (kJ/mol) | |---|---| | Glucose + $\text{P}_i$ → glucose 6-phosphate + $\text{H}_2\text{O}$ | $+13.8$ | | ATP + $\text{H}_2\text{O}$ → ADP + $\text{P}_i$ | $-30.5$ | | <strong>Glucose + ATP → glucose 6-phosphate + ADP</strong> | $\mathbf{-16.7}$ |</p>
+<p>The negative total shows that coupling makes phosphorylation favorable under standard biochemical conditions. The enzyme speeds the reaction but does not change $\Delta G^{\circ\prime}$. It also transfers phosphate directly to glucose, so free $\text{P}_i$ is never released. The charged product cannot easily leave the cell.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A transcription factor is active only when unphosphorylated. A researcher adds a drug that blocks the kinase acting on it. What happens to target-gene expression, assuming the factor activates those genes and phosphatases still work?</p>
+<p><strong>Solution:</strong> Trace the chain one link at a time.</p>
+<li>Blocking the kinase reduces the addition of phosphates.</li>
+<li>Phosphatases continue removing them, so more of the factor becomes unphosphorylated.</li>
+<li>The unphosphorylated form is active, so target-gene expression <strong>increases</strong>.</li>
+<p>The common mistake is assuming that phosphorylation always switches a protein on. First determine which form is active, then predict how the change in kinase activity shifts the balance between forms.</p>
+<p><strong>Try it:</strong> If the drug instead blocked the phosphatase, what would happen? The phosphorylated, inactive form would accumulate, so expression would decrease.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

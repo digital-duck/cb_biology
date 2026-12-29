@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="invertebrate">Invertebrate</h2>
-<p>An invertebrate is an animal that lacks a cranium and a vertebral column — the bony or cartilaginous spine that runs along the back of vertebrates like fish, reptiles, birds, and mammals. This single missing feature defines a group so vast it includes roughly 97 percent of all known animal species: insects, spiders, mollusks, worms, jellyfish, corals, sea stars, and crustaceans, among many others. Rather than a shared skeleton plan, invertebrates rely on alternative strategies for support and protection — exoskeletons (as in insects and crustaceans), hydrostatic skeletons (fluid-filled body cavities, as in earthworms), or no rigid skeleton at all (as in jellyfish and octopuses).</p>
-<p><strong>Worked example.</strong> Consider classifying an octopus. It has no internal bony skeleton, so it is an invertebrate — specifically a mollusk, in the class Cephalopoda. Its "skeleton" is essentially soft tissue supported by water pressure and muscular hydrostats (its arms work like an elephant's trunk: muscle acting against itself rather than against bone). Compare this to an earthworm, also invertebrate, which uses a fluid-filled coelom and segmented muscles to move — a hydrostatic skeleton rather than the octopus's muscular hydrostat. Both lack a spine, but they solve the "how do I move and stay structurally intact" problem in different ways. This illustrates why "invertebrate" is a negative definition (defined by what's absent) rather than a description of one body plan: the group is unified only by the lack of a backbone, not by shared anatomy.</p>
-<p><strong>Problem-solving application.</strong> Biologists use the vertebrate/invertebrate distinction as a first filter when classifying an unfamiliar organism, but it cannot be the only criterion, because invertebrates are ecologically and structurally diverse. Suppose you're given an unidentified marine animal and told only that it's an invertebrate. That single fact rules out about 3 percent of animal diversity (vertebrates) but leaves open thousands of possible phyla — cnidarian, arthropod, mollusk, echinoderm, and more. The productive next step is to ask follow-up questions that narrow the field: Does it have a segmented body? Jointed appendages? Radial or bilateral symmetry? A hard shell versus soft tissue? Each answer partitions the remaining invertebrate diversity further, which is exactly how taxonomic keys are built — a practical reminder that "invertebrate" is a starting point for classification, not an endpoint.</p>
+<p>An <strong>invertebrate</strong> is an animal that lacks both a cranium and a vertebral column (backbone). Invertebrates make up about 97 percent of animal species and include sponges, cnidarians, flatworms, molluscs, annelids, nematodes, arthropods, and echinoderms.</p>
+<p>The term is defined by what these animals <em>lack</em>, so it does not name a <strong>clade</strong> (an ancestor and all of its descendants). Sea stars, for example, are more closely related to you than to insects. "Invertebrates" is a <strong>paraphyletic</strong> group: it includes the common ancestor of all animals but leaves out one branch of its descendants, the vertebrates.</p>
+<p>Lacking a backbone does not mean lacking support. Earthworms use a <strong>hydrostatic skeleton</strong> (muscles squeezing against fluid), insects and crabs have an <strong>exoskeleton</strong>, and sea urchins have an <strong>endoskeleton</strong> of calcium carbonate plates.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A tide-pool animal has a hard outer covering that it molts, a segmented body, and jointed legs. Is it an invertebrate, and which phylum does it belong to?</p>
+<p><strong>Solution:</strong></p>
+<li>It has no cranium or backbone, so it is an invertebrate. A hard covering is not evidence of a backbone.</li>
+<li>Segmentation occurs in annelids, arthropods, and chordates, so this trait alone is not decisive.</li>
+<li>Jointed appendages and a molted exoskeleton identify it as an <strong>arthropod</strong>. It is likely a crustacean, such as a crab or shrimp.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A student proposes that sea stars and jellyfish are close relatives because both are invertebrates with radial symmetry. Evaluate this claim.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Reject the shared absence.</strong> Lacking a backbone is not evidence of close relationship, since the ancestral animal also lacked one.</li>
+<li><strong>Check development.</strong> Sea star larvae are bilaterally symmetrical, and radial symmetry appears at metamorphosis. Most jellyfish belong to a lineage that branched off before bilateral animals arose.</li>
+<li><strong>Check other traits.</strong> Sea stars are <strong>deuterostomes</strong> (in early development, the first opening, the blastopore, typically becomes the anus) with three germ layers. Jellyfish have two germ layers.</li>
+<p><strong>Conclusion:</strong> The claim is wrong. Sea stars are echinoderms, which are closer to chordates than to cnidarians. Their adult radial symmetry evolved independently.</p>
+<p><strong>Try it:</strong> A soft, wormlike animal is found in soil. What observations would separate an annelid from a nematode? Start with body segmentation: an earthworm's body is divided into repeated rings with internal partitions, while a roundworm's body is unsegmented. Then predict how each moves, given that annelids have both circular and longitudinal muscles but nematodes have only longitudinal ones.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

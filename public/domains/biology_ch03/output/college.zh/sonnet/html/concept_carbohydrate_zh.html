@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbohydrate | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbohydrate">Carbohydrate</h2>
+<p><strong>碳水化合物</strong>（carbohydrate，又称糖类）是由碳、氢、氧组成的生物大分子，许多碳水化合物的原子比约为 $1:2:1$，通式可写作 $(\text{CH}_2\text{O})_n$。它们是多羟基醛、多羟基酮，或水解后能生成这类物质的化合物，主要功能是供能、储能和构成支撑结构。</p>
+<p>按大小可分为三类：</p>
+<li><strong>单糖</strong>：如葡萄糖、果糖（均为 $\text{C}_6\text{H}_{12}\text{O}_6$），是基本单元。</li>
+<li><strong>二糖</strong>：两个单糖经脱水缩合、以糖苷键相连，如蔗糖。</li>
+<li><strong>多糖</strong>：大量单糖聚合而成，如淀粉、糖原、纤维素。其中只有多糖（以及某些较长的寡糖链）通常被视为大分子。</li>
+<p>注意，聚合时每形成一个糖苷键就失去一分子水，因此二糖和多糖并不严格符合 $1:2:1$。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：由10个葡萄糖分子连成一条直链寡糖，其分子式是什么？</p>
+<p><strong>解</strong>：10个单体连成直链需形成 $10-1=9$ 个糖苷键，即脱去9分子水：</p>
+$$10\,\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow \text{C}_{60}\text{H}_{102}\text{O}_{51} + 9\,\text{H}_2\text{O}$$
+<p>检验：氢原子数为 $120-18=102$，氧原子数为 $60-9=51$。推广到 $n$ 个己糖组成的链，分子式为 $\text{C}_{6n}\text{H}_{10n+2}\text{O}_{5n+1}$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：淀粉和纤维素都由葡萄糖构成，为什么人能从米饭中获得能量，却几乎不能从棉花（主要成分为纤维素）中获得？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>比较单体</strong>：两者都是葡萄糖，所以差异不在单体种类。</li>
+<li><strong>比较连接方式</strong>：淀粉含 $\alpha$-糖苷键；纤维素含 $\beta$-1,4-糖苷键。</li>
+<li><strong>联系结构</strong>：直链淀粉呈螺旋状，便于储存和酶解；纤维素链伸直，链间以大量氢键结合成坚韧的微纤维，适合支撑细胞壁。</li>
+<li><strong>联系酶的专一性</strong>：人体淀粉酶能水解淀粉的 $\alpha$-1,4-糖苷键，但人体不产生纤维素酶。</li>
+<p><strong>结论</strong>：糖苷键的构型决定了分子形状，进而决定其功能和可消化性。牛能利用草，是依靠瘤胃中能分泌纤维素酶的微生物。</p>
+<p><strong>自测</strong>：乳糖由葡萄糖和半乳糖经 $\beta$-糖苷键连接而成。乳糖酶不足的人喝牛奶后为何可能腹胀？（提示：未水解的乳糖进入大肠后，会被细菌发酵产生气体，并使肠腔渗透压升高。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

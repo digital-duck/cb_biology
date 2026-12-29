@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shotgun Sequencing | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="shotgun-sequencing">Shotgun Sequencing</h2>
+<p><strong>鸟枪法测序</strong>（shotgun sequencing）是把长DNA随机打断成大量短片段，分别测序，再依靠片段之间的重叠序列拼接成连续序列的方法。拼出的连续序列称为<strong>重叠群</strong>（contig）。之所以要这样做，是因为测序仪单次读出的长度（读长）远小于基因组长度。随机打断同一DNA的许多拷贝，切点各不相同，片段之间才会互相重叠。</p>
+<p>衡量数据量的指标是<strong>覆盖度</strong>：</p>
+$$C=\frac{NL}{G}$$
+<p>其中 $N$ 为读段数，$L$ 为读长，$G$ 为基因组长度。$C=10$ 表示每个碱基平均被读到10次。由于打断是随机的，某些区域仍可能漏测；在理想随机模型下，一个碱基未被覆盖的概率约为 $e^{-C}$。</p>
+<h3 id="例题-手工拼接">例题：手工拼接</h3>
+<p>假设得到三条读段（均来自同一条链，且无测序错误）：</p>
+<li>读段1：<code>TTACGGA</code></li>
+<li>读段2：<code>GGATCCA</code></li>
+<li>读段3：<code>CCAGTAA</code></li>
+<p><strong>第一步</strong>，寻找一条读段的末端与另一条读段开头的重叠。读段1的末尾 <code>GGA</code> 等于读段2的开头；读段2的末尾 <code>CCA</code> 等于读段3的开头。</p>
+<p><strong>第二步</strong>，按顺序合并，重叠部分只保留一次：</p>
+<p><code>TTACGGA</code> + <code>TCCA</code> + <code>GTAA</code> → <code>TTACGGATCCAGTAA</code></p>
+<p>结果是一个长15个碱基的重叠群。实际测序中，软件要处理数以百万计的读段，还需考虑互补链和测序错误。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 细菌基因组长 $4\times10^6$ bp，读长为200 bp，要达到 $10\times$ 覆盖度，需要多少读段？预计有多少碱基未被覆盖？</p>
+$$N=\frac{CG}{L}=\frac{10\times4\times10^6}{200}=2\times10^5$$
+<p>未覆盖碱基数约为 $4\times10^6\times e^{-10}\approx182$ bp。可见即使平均覆盖10次，仍可能留下缺口。</p>
+<p><strong>问题2：</strong> 某基因组含有两段几乎相同的5000 bp重复序列，读长只有200 bp。提高覆盖度能解决拼接问题吗？</p>
+<p><strong>分析：</strong> 通常不能。完全落在重复区内部的读段无法判断来自哪一个拷贝，增加同样长度的读段并不会提供位置信息。应改用能跨越整个重复区及两侧独特序列的长读长测序（如超过5000 bp），或利用<strong>双端测序</strong>：对长度已知的DNA片段两端测序，借两端的距离和方向确定重叠群的排列。若要跨越该重复区，片段长度同样须大于5000 bp。</p>
+<p>解题时请区分两类缺口：<strong>随机漏测</strong>可通过增加数据量减少，<strong>重复序列造成的歧义</strong>则需要更长距离的连接信息。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microcosm | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microcosm">Microcosm</h2>
+<p><strong>定义</strong></p>
+<p><strong>微宇宙</strong>（microcosm，又称微型生态系统）是在实验室中完全人工构建、用来再现某一自然生态系统的缩小体系。研究者把水、沉积物、土壤和生物群落装入容器，控制光照、温度和营养盐，再通过改变一个变量、设置重复组和对照组来检验因果关系。它的优势是可控、可重复；代价是空间小、时间短，常缺少大型捕食者、外来迁入和天气波动，因此结论外推到野外时必须谨慎。</p>
+<p><strong>例题</strong></p>
+<p>问题：磷输入是否限制某池塘的藻类生长？</p>
+<p>设计：取同一池塘的水和浮游生物，分装到 8 个 10 L 玻璃缸中。4 缸为对照，4 缸添加磷酸盐，使磷浓度提高 $50\ \mu\text{g/L}$。各缸的光照和温度相同，位置随机排列。7 天后测量叶绿素 a，以代表藻类生物量。</p>
+<p>结果：对照组平均为 $8\ \mu\text{g/L}$，加磷组平均为 $28\ \mu\text{g/L}$，即</p>
+$$\text{响应比}=\frac{28}{8}=3.5$$
+<p>解释：若统计检验表明组间差异显著，就说明在该实验条件下，磷是限制藻类生长的因素之一。但这并不证明整个池塘会增至 3.5 倍，因为野外还有鱼类摄食、水体交换和沉积物释磷等过程。</p>
+<p><strong>解题应用</strong></p>
+<p>情境：你想知道某种农药是否会间接导致藻类暴发。可按以下步骤思考：</p>
+<li><strong>提出因果链</strong>：农药使浮游动物减少 → 摄食压力下降 → 藻类增多。</li>
+<li><strong>确定组成</strong>：体系中至少要有藻类和植食性浮游动物（如水蚤）。</li>
+<li><strong>设置处理</strong>：设对照和几个农药浓度，每个浓度至少 3 个独立容器。从同一容器中取 3 份水样不算 3 个重复，这种错误称为“伪重复”。</li>
+<li><strong>测量指标</strong>：定期记录农药浓度、水蚤数量和叶绿素 a。</li>
+<li><strong>区分机制</strong>：另设无水蚤的组。如果农药只在有水蚤时使藻类增多，就支持间接效应；如果无水蚤时藻类也增多，则应考虑农药的直接刺激等其他途径。</li>
+<p><strong>自测</strong>：某学生只用一个加药缸和一个对照缸，发现加药缸更绿。能否下结论？不能。没有重复，就无法把处理效应与缸间的偶然差异分开。改进方法是增加独立重复，并随机分配处理和摆放位置。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

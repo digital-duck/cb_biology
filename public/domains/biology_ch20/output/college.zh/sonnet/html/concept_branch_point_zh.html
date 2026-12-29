@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Branch Point | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="branch-point">Branch Point</h2>
+<p><strong>分支点</strong>（branch point），又称<strong>节点</strong>（node），是系统发育树上一条谱系分裂为两条或多条独立后代谱系的位置。它代表这些后代类群的<strong>最近共同祖先</strong>（most recent common ancestor, MRCA），通常对应一次物种形成事件。只分出两支的节点称为<strong>二歧分支</strong>；分出三支及以上的称为<strong>多歧分支</strong>，多歧分支常表示现有数据还不足以确定分裂的先后顺序。</p>
+<p>读树时要抓住两点：第一，判断亲缘远近看的是<strong>共同分支点的新旧</strong>，而不是物种名称在树梢上的左右距离；第二，绕任一节点旋转两侧分支，树所表达的亲缘关系不变。</p>
+<h3 id="例题">例题</h3>
+<p>某树用括号记法写作 $(((人, 黑猩猩), 大猩猩), 猩猩)$。问：黑猩猩与大猩猩的亲缘关系，是否比黑猩猩与人更近？</p>
+<pre class="mermaid">graph TD
+    R(("节点丙")) --> Y(("节点乙"))
+    R --> O["猩猩"]
+    Y --> X(("节点甲"))
+    Y --> G["大猩猩"]
+    X --> H["人"]
+    X --> C["黑猩猩"]</pre>
+<p><em>四种类人猿的系统发育树：圆形节点为分支点，越靠下的节点年代越近。</em></p>
+<p><strong>解题步骤：</strong></p>
+<li>找出黑猩猩与人的最近共同分支点：节点甲。</li>
+<li>找出黑猩猩与大猩猩的最近共同分支点：节点乙。</li>
+<li>比较新旧：节点甲是节点乙的后代，所以甲更晚出现。</li>
+<p><strong>结论：</strong>黑猩猩与人的亲缘关系更近。即使在图上把“人”和“黑猩猩”的位置对调，使黑猩猩紧挨着大猩猩，结论也不会改变。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到系统发育题，可按“追溯—会合—比较”三步处理：从两个类群分别向根部追溯，标出首次会合的节点，再比较各节点的先后。</p>
+<p><strong>练习：</strong>根据上图回答：(1) 大猩猩与人、大猩猩与猩猩，哪一对亲缘更近？(2) 节点乙的全部后代构成什么？</p>
+<p><strong>解答：</strong>(1) 大猩猩与人在节点乙会合，与猩猩则在更古老的节点丙会合，因此大猩猩与人更近。(2) 节点乙及其全部后代（人、黑猩猩、大猩猩，以及甲这一祖先谱系）构成一个<strong>单系群</strong>（clade）。由此可见，在有根树上“剪下”任意一个分支点连同其下游的所有分支，就得到一个单系群。</p>
+<p><strong>常见误区：</strong>分支点上的祖先并不是任何一个现存物种。人并非由黑猩猩演化而来，两者是从节点甲所代表的共同祖先分别演化而来的。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

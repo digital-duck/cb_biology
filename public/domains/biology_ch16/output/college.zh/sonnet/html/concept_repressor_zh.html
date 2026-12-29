@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repressor | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="repressor">Repressor</h2>
+<p><strong>阻遏蛋白（repressor）</strong>是一种能结合到原核基因<strong>操纵序列（operator）</strong>上、阻止转录的调节蛋白。操纵序列通常与启动子重叠或紧邻，阻遏蛋白结合后，RNA 聚合酶便无法结合启动子或无法启动转录。</p>
+<p>许多阻遏蛋白是<strong>别构蛋白</strong>：小分子结合后会改变其构象，从而改变它与 DNA 的亲和力。常见模式有两种：</p>
+<li><strong>诱导型</strong>（如 <em>lac</em> 操纵子）：阻遏蛋白平时结合操纵序列；诱导物（别乳糖）与之结合后，它从 DNA 上脱离。</li>
+<li><strong>阻遏型</strong>（如 <em>trp</em> 操纵子）：阻遏蛋白单独存在时不易结合 DNA；辅阻遏物（色氨酸）与之结合后，它才结合操纵序列。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong>大肠杆菌从无乳糖的培养基转入含乳糖、无葡萄糖的培养基，<em>lac</em> 操纵子如何变化？</p>
+<p><strong>解：</strong></p>
+<li>原先，LacI 阻遏蛋白结合在操纵序列上，转录水平极低。</li>
+<li>少量乳糖进入细胞，部分转化为别乳糖。</li>
+<li>别乳糖结合 LacI，使其构象改变并脱离操纵序列。</li>
+<li>RNA 聚合酶得以转录 <em>lacZ</em>、<em>lacY</em>、<em>lacA</em>。由于缺少葡萄糖，激活蛋白 CAP 还会进一步增强转录。</li>
+<li>乳糖耗尽后，别乳糖减少，LacI 重新结合，转录关闭。</li>
+<h3 id="解题应用-判断突变位置">解题应用：判断突变位置</h3>
+<p>解题时依次问两个问题：突变影响的是<strong>蛋白质</strong>还是 <strong>DNA 位点</strong>？它能否作用于另一个 DNA 分子？</p>
+<p><strong>问：</strong>某突变株在没有乳糖时也持续表达 <em>lacZ</em>。向其中导入带有野生型 <em>lacI</em> 和操纵序列、但 <em>lacZ</em> 失活的质粒后，无乳糖时 <em>lacZ</em> 仍持续表达。突变最可能在哪里？</p>
+<p><strong>分析：</strong></p>
+<li>若是 <em>lacI</em> 功能丧失突变（$lacI^-$），质粒产生的正常阻遏蛋白可扩散到染色体上（<strong>反式作用</strong>），应能恢复阻遏。这与结果不符。</li>
+<li>若是操纵序列突变（$lacO^c$），染色体上的位点无法被正常结合，额外的阻遏蛋白也无济于事。它只影响同一 DNA 分子上的基因（<strong>顺式作用</strong>）。</li>
+<p><strong>结论：</strong>突变最可能是 $lacO^c$。</p>
+<p><strong>练习：</strong>若突变使 LacI 不能结合别乳糖，但仍能结合 DNA（$lacI^S$），加入乳糖后会怎样？（答案：阻遏蛋白无法脱离，操纵子不能被诱导；即使另有野生型 <em>lacI</em>，突变蛋白仍会占据操纵序列，因此通常表现为显性。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

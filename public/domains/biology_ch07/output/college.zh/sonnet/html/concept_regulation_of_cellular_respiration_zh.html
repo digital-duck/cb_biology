@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regulation Of Cellular Respiration | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regulation-of-cellular-respiration">Regulation Of Cellular Respiration</h2>
+<p><strong>细胞呼吸的调控</strong>是指细胞根据能量需求和原料供应，调节葡萄糖分解速率的机制。控制点主要有两类：<strong>葡萄糖转运蛋白</strong>决定葡萄糖进入细胞的快慢；<strong>别构效应物</strong>结合在限速酶活性中心以外的部位，改变酶的活性。</p>
+<p>| 控制点 | 抑制信号 | 激活信号 | |---|---|---| | 己糖激酶 | 葡萄糖-6-磷酸 | — | | 磷酸果糖激酶-1（PFK-1，糖酵解最关键的限速酶） | ATP、柠檬酸 | AMP、ADP、果糖-2,6-二磷酸 | | 丙酮酸激酶 | ATP | 果糖-1,6-二磷酸 | | 丙酮酸脱氢酶复合体 | ATP、NADH、乙酰辅酶A | AMP、NAD⁺、辅酶A | | 异柠檬酸脱氢酶（柠檬酸循环） | ATP、NADH | ADP | | 氧化磷酸化 | ADP不足 | ADP充足 |</p>
+<p>核心逻辑是：<strong>能量充足时刹车，能量不足时加速</strong>。AMP是特别灵敏的“低能量”信号：腺苷酸激酶催化 $2\,\text{ADP} \rightleftharpoons \text{ATP} + \text{AMP}$，ATP稍有下降，AMP的浓度就会成倍上升。</p>
+<h3 id="例题-转运蛋白如何影响葡萄糖摄取">例题：转运蛋白如何影响葡萄糖摄取</h3>
+<p>转运速率可近似表示为</p>
+$$\frac{v}{V_{\max}}=\frac{[S]}{K_m+[S]}$$
+<p>神经元的GLUT3的 $K_m \approx 1\ \text{mM}$，肝细胞的GLUT2的 $K_m \approx 15\ \text{mM}$。当血糖从 5 mM 升至 10 mM 时，两者的摄取速率如何变化？</p>
+<p><strong>解：</strong></p>
+<li>GLUT3：$5/6 \approx 0.83$ 升至 $10/11 \approx 0.91$，仅增加约10%。</li>
+<li>GLUT2：$5/20 = 0.25$ 升至 $10/25 = 0.40$，增加60%。</li>
+<p><strong>结论：</strong> GLUT3接近饱和，保证大脑稳定供能；GLUT2对血糖变化敏感，使肝脏在餐后多摄取葡萄糖。肌肉和脂肪细胞则主要依靠GLUT4，胰岛素促使它转移到细胞膜上。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 肌肉从静息转为冲刺时，糖酵解为何迅速加快？若某突变使PFK-1的别构位点无法结合ATP（催化位点正常），静息时会怎样？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断能量状态：</strong> 冲刺消耗ATP，ADP和AMP升高。</li>
+<li><strong>找出受影响的酶：</strong> AMP激活PFK-1，ATP的抑制减弱，糖酵解通量增大。下游的果糖-1,6-二磷酸随之增多，进一步激活丙酮酸激酶（前馈激活）。</li>
+<li><strong>推断突变后果：</strong> 静息时ATP本应抑制PFK-1。突变后这一刹车减弱，即使能量充足，葡萄糖仍被较快分解。不过柠檬酸等其他调控仍然有效，所以调控并未完全丧失。</li>
+<p><strong>解题要诀：</strong> 依次问三个问题：细胞缺不缺能量？哪种信号分子的浓度变了？它作用于哪个酶？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phagocyte | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phagocyte">Phagocyte</h2>
+<p><strong>吞噬细胞</strong>（phagocyte）是能通过<strong>吞噬作用</strong>摄入并消化病原体、死亡细胞和碎片的免疫细胞，主要包括中性粒细胞、单核细胞、巨噬细胞和树突状细胞。中性粒细胞数量多、到达感染部位快；巨噬细胞寿命较长，兼具清除残骸和呈递抗原的功能；树突状细胞则擅长呈递抗原、激活T细胞。</p>
+<p>吞噬过程可分为五步：</p>
+<li><strong>趋化</strong>：沿化学信号迁移到感染部位。</li>
+<li><strong>识别与黏附</strong>：受体直接识别病原体，或识别包被在其表面的抗体、补体（即<strong>调理作用</strong>）。</li>
+<li><strong>摄入</strong>：伸出伪足包围目标，形成吞噬体。</li>
+<li><strong>杀伤与消化</strong>：吞噬体与溶酶体融合，借助水解酶和活性氧等破坏目标。</li>
+<li><strong>排出或呈递</strong>：排出残渣，部分细胞将抗原片段呈递给T细胞。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：将中性粒细胞与细菌混合温育，分两组，各镜检100个细胞。甲组（无血清）有30个细胞发生吞噬，共吞入60个细菌；乙组（加入含抗体和补体的血清）有80个细胞发生吞噬，共吞入400个细菌。比较两组的吞噬能力。</p>
+<p><strong>解</strong>：这里采用以下定义：</p>
+$$\text{吞噬率}=\frac{\text{发生吞噬的细胞数}}{\text{计数细胞总数}}\times100\%,\qquad \text{吞噬指数}=\frac{\text{吞入细菌总数}}{\text{计数细胞总数}}$$
+<p>甲组吞噬率为 $30\%$，吞噬指数为 $60/100=0.6$；乙组吞噬率为 $80\%$，吞噬指数为 $400/100=4.0$。乙组吞噬指数约为甲组的 $6.7$ 倍，说明血清显著促进了吞噬，这符合调理作用的预期。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某患儿反复感染金黄色葡萄球菌和曲霉菌。其中性粒细胞数量正常，能迁移到感染部位，也能吞入细菌，但杀菌能力很弱。故障最可能出在哪一步？</p>
+<p><strong>分析</strong>：按吞噬步骤逐一排除。能到达感染部位，说明趋化基本正常；能吞入细菌，说明识别与摄入基本正常。问题因此集中在<strong>杀伤阶段</strong>。</p>
+<p>一个典型病因是<strong>慢性肉芽肿病</strong>：NADPH氧化酶存在缺陷，吞噬细胞难以产生超氧阴离子及后续的活性氧。可用二氢罗丹明（DHR）流式检测验证，患者细胞的荧光增强会明显减弱或缺失。</p>
+<p><strong>解题要点</strong>：遇到吞噬细胞功能异常的题目，先确认细胞数量，再沿“迁移→识别→摄入→杀伤”定位缺陷。“吞得进”不等于“杀得死”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

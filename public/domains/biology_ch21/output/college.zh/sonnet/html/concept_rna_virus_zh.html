@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Virus | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-virus">Rna Virus</h2>
+<p><strong>定义</strong></p>
+<p>RNA病毒是以RNA为遗传物质的病毒。宿主细胞通常不能以RNA为模板复制RNA，因此病毒必须自带或编码相应的酶。它们主要分为三类：</p>
+<li><strong>正链RNA（+ssRNA）</strong>：基因组可直接当作mRNA翻译，如脊髓灰质炎病毒和SARS-CoV-2。</li>
+<li><strong>负链RNA（−ssRNA）和双链RNA（dsRNA）</strong>：病毒颗粒须携带RNA依赖的RNA聚合酶（RdRp），进入细胞后先合成mRNA，如流感病毒和轮状病毒。</li>
+<li><strong>逆转录病毒</strong>：用逆转录酶把RNA转为DNA，再整合进宿主基因组，如HIV。</li>
+<p>多数RdRp和逆转录酶缺乏校对功能，因此RNA病毒的突变率通常远高于DNA病毒。冠状病毒是部分例外，它编码具有校对作用的核酸外切酶。</p>
+<pre class="mermaid">flowchart LR
+    A["正链RNA"] -->|直接翻译| P["病毒蛋白"]
+    B["负链RNA或双链RNA"] -->|病毒RdRp转录| M["mRNA"]
+    M --> P
+    C["逆转录病毒RNA"] -->|逆转录酶| D["DNA"]
+    D -->|整合后由宿主转录| M</pre>
+<p><em>图：不同类型RNA病毒从基因组到蛋白质的路径。</em></p>
+<p><strong>例题</strong></p>
+<p>某RNA病毒基因组长 $1.0\times10^4$ 个核苷酸，突变率为每个核苷酸每次复制 $1.0\times10^{-4}$。求每个子代基因组的平均突变数，以及完全无突变的比例。</p>
+<p>平均突变数为：</p>
+$$\mu = 10^4 \times 10^{-4} = 1$$
+<p>假设各位点突变相互独立，突变数近似服从泊松分布，则无突变的比例为：</p>
+$$P(0)=e^{-\mu}=e^{-1}\approx 0.37$$
+<p>即约63%的子代基因组至少带有一个突变。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：某患者体内的病毒每天产生 $10^9$ 个新基因组，突变率同上。若某个特定点突变可导致耐药，每天约产生多少个带该突变的基因组？为什么常采用联合用药？</p>
+<p><strong>分析</strong>：每个位点可突变为另外3种碱基。假设三者概率相等，且每个新基因组只经历一次复制，则特定突变的概率约为 $10^{-4}/3$。每天产生的数量为：</p>
+$$10^9\times\frac{10^{-4}}{3}\approx 3.3\times10^4$$
+<p>可见，耐药突变体很可能在用药前就已存在。若需要两个特定突变同时出现才能抵抗两种药物，则数量约为：</p>
+$$10^9\times\left(\frac{10^{-4}}{3}\right)^2\approx 1.1$$
+<p>若联合三种各需一个独立突变的药物，数量降至约 $3.7\times10^{-5}$，预先存在三重耐药株的可能性极低。这正是HIV联合抗逆转录病毒治疗的重要原理。注意，以上是简化估算，实际情况还受突变适应度代价、重组和患者服药依从性影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

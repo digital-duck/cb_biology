@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immune Tolerance | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="immune-tolerance">Immune Tolerance</h2>
+<p><strong>免疫耐受</strong>（immune tolerance）是指免疫系统对特定抗原（自身抗原或无害物质）后天获得的、具有抗原特异性的"不攻击"状态。它不同于免疫缺陷：耐受个体对其他病原体仍能正常应答。</p>
+<p>耐受主要在两个层次建立：</p>
+<li><strong>中枢耐受</strong>：发生在淋巴细胞成熟的器官。胸腺中与自身抗原结合过强的T细胞大多凋亡（阴性选择），部分分化为<strong>调节性T细胞</strong>（Treg）。骨髓中的自身反应性B细胞则可通过受体编辑、凋亡或失能来处理。</li>
+<li><strong>外周耐受</strong>：处理"漏网"的自身反应性细胞。T细胞完全活化需要两个信号：抗原识别（信号1）和共刺激（信号2，如CD28与B7结合）。只有信号1时，T细胞会进入<strong>失能</strong>状态。此外，Treg可通过IL-10、TGF-β和CTLA-4抑制应答，活化的细胞也可被诱导凋亡。</li>
+<h3 id="例题分析">例题分析</h3>
+<p><strong>问题：</strong> 研究者向小鼠注射一种纯化的无害蛋白，不加佐剂。数周后再次注射该蛋白并加入佐剂，抗体反应仍很弱；而对另一种新蛋白反应正常。如何解释？</p>
+<p><strong>分析：</strong></p>
+<li>佐剂能诱导抗原呈递细胞上调B7。首次注射没有佐剂，T细胞多半只得到信号1。</li>
+<li>因此，特异性T细胞发生失能或被清除，也可能诱生了Treg。</li>
+<li>缺少T细胞辅助，B细胞难以产生大量抗体。</li>
+<li>对新蛋白反应正常，说明这是<strong>抗原特异性耐受</strong>，而非全面免疫抑制。</li>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到耐受相关问题，可依次追问：<strong>哪个环节失效或被利用？属于中枢还是外周？预期后果是什么？</strong></p>
+<p>| 情境 | 受影响的机制 | 结果 | |---|---|---| | <em>AIRE</em>基因突变 | 胸腺中组织特异性抗原表达不足（中枢） | 多器官自身免疫 | | <em>FOXP3</em>基因突变 | Treg功能缺失（中枢产生、外周发挥作用） | 严重自身免疫（IPEX综合征） | | 使用CTLA-4抑制剂治疗癌症 | 解除外周抑制 | 抗肿瘤作用增强，但可能出现自身免疫样副作用 | | 婴儿早期规律摄入花生 | 促进口服耐受 | 花生过敏风险降低 |</p>
+<p>最后一例有临床试验支持：LEAP研究发现，在高风险婴儿中，早期规律食用花生使5岁时的花生过敏率相对降低约80%。但高风险婴儿应先经医生评估，再引入花生。</p>
+<p><strong>自测：</strong> 器官移植患者希望只对供体器官耐受，而保留抗感染能力。为什么这比长期服用免疫抑制剂更理想？请从"抗原特异性"角度作答。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

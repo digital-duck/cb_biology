@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Histone | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="histone">Histone</h2>
+<p><strong>组蛋白</strong>（histone）是一类分子量较小（约 11–22 kDa）、进化上高度保守的碱性蛋白质。DNA 缠绕其上，形成染色体压缩的第一级结构：<strong>核小体</strong>。组蛋白富含赖氨酸和精氨酸，生理 pH 下带正电荷，能与带负电荷的 DNA 磷酸骨架相互吸引。</p>
+<p>核小体的核心是一个<strong>组蛋白八聚体</strong>，由 H2A、H2B、H3、H4 各两个分子组成。约 147 bp 的 DNA 在其表面缠绕约 1.65 圈。相邻核小体之间由连接 DNA 相连，形成“串珠”结构。第五种组蛋白 H1 结合在 DNA 进出核小体的位置，帮助染色质进一步折叠。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 人类二倍体细胞约含 $6.4\times10^{9}$ bp DNA。若平均每 200 bp 形成一个核小体，细胞中约有多少个核心组蛋白分子？</p>
+<p><strong>解答：</strong></p>
+<li>核小体数目：</li>
+$$\frac{6.4\times10^{9}}{200}=3.2\times10^{7}$$
+<li>每个核小体含 8 个核心组蛋白：</li>
+$$3.2\times10^{7}\times8\approx2.6\times10^{8}$$
+<p>因此，细胞约需 2.6 亿个核心组蛋白分子。这也解释了为什么组蛋白主要在 S 期大量合成：新复制的 DNA 需要立即包装。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：分析酶切结果。</strong> 用微球菌核酸酶（优先切割连接 DNA）轻度处理染色质，去除蛋白后电泳，会看到什么？</p>
+<p><strong>思路：</strong> 被组蛋白包裹的 DNA 受到保护。轻度酶切只切开部分连接区，所以会得到约 200、400、600 bp 的“梯状条带”，分别对应一、二、三个核小体。若充分消化，连接 DNA 被降解，主要留下约 147 bp 的核心片段。</p>
+<p><strong>情境二：预测基因表达变化。</strong> 某药物抑制组蛋白去乙酰化酶（HDAC），靶基因的转录可能如何变化？</p>
+<p><strong>思路：</strong> 按以下因果链推理：</p>
+<li>HDAC 受抑制，组蛋白上的乙酰基不易被去除，乙酰化水平升高。</li>
+<li>乙酰化中和赖氨酸的正电荷。</li>
+<li>组蛋白尾部与 DNA 及相邻核小体的作用减弱，染色质变得松散，并可招募相关调控蛋白。</li>
+<li>转录因子更容易接近 DNA，因此转录通常<strong>增强</strong>。</li>
+<p>注意“通常”二字：基因能否表达，还取决于所需转录因子是否存在，以及 DNA 甲基化等其他调控因素。</p>
+<p><strong>解题要点：</strong> 遇到组蛋白问题，先判断条件如何改变 DNA 与组蛋白的结合紧密程度，再推断 DNA 的可接近性。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

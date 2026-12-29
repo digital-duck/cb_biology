@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cohesion">Cohesion</h2>
-<p>Cohesion is the tendency of like molecules to stick to one another. In water, cohesion arises from hydrogen bonding: each water molecule is polar, with a partial negative charge on its oxygen atom and a partial positive charge on its hydrogen atoms. The oxygen of one molecule is weakly attracted to the hydrogen of a neighboring molecule, forming a hydrogen bond. No single hydrogen bond is strong, but water molecules form and re-form these bonds constantly, and collectively they create a network that gives liquid water much of its distinctive behavior — including surface tension, the tendency of the water surface to resist an external force.</p>
-<p><strong>Worked example.</strong> Picture a water strider standing on a pond. At the surface, water molecules experience an imbalance: molecules below them are pulled in all directions by neighbors, but molecules at the very top have no water above them to bond with. The result is a net inward pull at the surface, which pulls the surface molecules tightly together into something like a thin, taut membrane. This membrane resists being stretched or broken, which is why the water strider's weight, spread across its thin legs, is not enough to break through — the insect is literally supported by the cohesive forces between water molecules at the surface.</p>
-<p><strong>Problem-solving application.</strong> Cohesion explains several everyday and biological phenomena, and recognizing it helps you predict behavior in new situations. Consider why a small steel paperclip, denser than water, can float if placed carefully on the surface, while a larger, similarly dense object sinks immediately: the paperclip's weight is distributed across enough surface area that the cohesive "skin" can support it, whereas a larger object exceeds the strength of that skin. The same principle explains why water forms rounded droplets rather than spreading into a flat sheet — cohesion minimizes the surface area of the droplet, pulling it into a shape close to a sphere. In biology, cohesion (paired with adhesion, water's attraction to other surfaces) drives capillary action, helping water rise through the narrow vessels of plants. When you encounter an unfamiliar scenario involving water's surface behavior — insects walking on water, water beading on a waxed car, thin water columns holding together in a straw — ask first whether cohesive forces between water molecules are strong enough to counteract the force in question, such as gravity or an applied weight.</p>
+<p><strong>Cohesion</strong> is the attraction between molecules of the same substance. In water, it comes from <strong>hydrogen bonds</strong>. Oxygen is more electronegative than hydrogen, so each water molecule has a partial negative charge ($\delta^-$) on its oxygen and partial positive charges ($\delta^+$) on its hydrogens. The $\delta^+$ hydrogen of one molecule is attracted to the $\delta^-$ oxygen of a neighbor. Each molecule can form up to four such bonds, which constantly break and re-form in liquid water.</p>
+<p>Cohesion produces <strong>surface tension</strong>, a resistance to increasing surface area. A molecule in the interior is pulled by neighbors in all directions. A molecule at the surface has few water neighbors above it, so it experiences a net inward pull. The liquid therefore tends to minimize its surface, which is why small droplets are nearly spherical.</p>
+<p>Surface tension $\gamma$ can be expressed as force per unit length:</p>
+$$\gamma = \frac{F}{L}$$
+<p>For water at about $20^\circ\text{C}$, $\gamma \approx 0.073\ \text{N/m}$.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A thin, $4.0\ \text{cm}$ needle rests on water. What is the maximum upward force surface tension can provide?</p>
+<p>The water surface contacts the needle along <strong>both</strong> long sides, so the total contact length is $L = 2(0.040\ \text{m}) = 0.080\ \text{m}$. The maximum force occurs when the surface pulls straight upward (ignoring end effects and buoyancy):</p>
+$$F = \gamma L = (0.073\ \text{N/m})(0.080\ \text{m}) = 5.8 \times 10^{-3}\ \text{N}$$
+<p>This can support a mass of $m = F/g \approx 0.60\ \text{g}$. A lighter needle can stay on the surface even though steel is much denser than water.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A drop of detergent is added near the floating needle, lowering $\gamma$ to $0.030\ \text{N/m}$. If the needle's mass is $0.40\ \text{g}$, will it stay afloat?</p>
+<p><strong>Strategy:</strong> Compare the needle's weight with the new maximum supporting force.</p>
+<li>Weight: $(4.0 \times 10^{-4}\ \text{kg})(9.8\ \text{m/s}^2) = 3.9 \times 10^{-3}\ \text{N}$</li>
+<li>Maximum force: $(0.030\ \text{N/m})(0.080\ \text{m}) = 2.4 \times 10^{-3}\ \text{N}$</li>
+<p>The weight exceeds the available force, so the needle <strong>sinks</strong>. Detergent molecules gather at the surface and disrupt hydrogen bonding between surface water molecules.</p>
+<p><strong>Check your reasoning:</strong> Cohesion is water sticking to water. <strong>Adhesion</strong> is water sticking to a different substance, such as glass. In a narrow tube or a plant's xylem, adhesion helps water cling to the walls, while cohesion holds the water column together as it is pulled upward.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

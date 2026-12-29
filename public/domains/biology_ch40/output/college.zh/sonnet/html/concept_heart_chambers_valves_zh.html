@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heart Chambers Valves | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heart-chambers-valves">Heart Chambers Valves</h2>
+<h3 id="定义">定义</h3>
+<p>哺乳动物的心脏有<strong>四个腔室</strong>：右心房、右心室、左心房、左心室。心房接收回心血液，心室把血液泵出。心脏中隔将左右两侧分开，使缺氧血与富氧血不相混合。</p>
+<p>四个<strong>瓣膜</strong>保证血液单向流动：</p>
+<p>| 瓣膜 | 位置 | 关闭时阻止 | |---|---|---| | 三尖瓣 | 右心房与右心室之间 | 血液倒流回右心房 | | 肺动脉瓣 | 右心室与肺动脉之间 | 血液倒流回右心室 | | 二尖瓣 | 左心房与左心室之间 | 血液倒流回左心房 | | 主动脉瓣 | 左心室与主动脉之间 | 血液倒流回左心室 |</p>
+<p>瓣膜的开闭主要由两侧<strong>压力差</strong>决定：上游压力较高时打开，下游压力较高时关闭。腱索和乳头肌并不负责“拉开”瓣膜，而是防止房室瓣在心室收缩时向心房翻转。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某一瞬间，左心房、左心室、主动脉的压力分别为 8、100、90 mmHg。二尖瓣和主动脉瓣处于什么状态？</p>
+<p><strong>分析：</strong></p>
+<li>左心室压力（100）高于左心房（8），血液有倒流趋势，因此二尖瓣<strong>关闭</strong>。</li>
+<li>左心室压力（100）高于主动脉（90），因此主动脉瓣<strong>打开</strong>。</li>
+<p><strong>结论：</strong> 此时处于心室射血期。解题关键是逐个比较每个瓣膜两侧的压力。</p>
+<h3 id="解题应用-二尖瓣关闭不全">解题应用：二尖瓣关闭不全</h3>
+<p><strong>问题：</strong> 某患者左心室舒张末期容积为 130 mL，收缩末期容积为 50 mL，心率为每分钟 75 次。每次收缩有 30 mL 血液经二尖瓣漏回左心房。求实际进入主动脉的心输出量。</p>
+<p><strong>第一步：</strong> 求左心室每次排出的总量。</p>
+$$130 - 50 = 80\ \text{mL}$$
+<p><strong>第二步：</strong> 扣除倒流量，得到有效每搏输出量。</p>
+$$80 - 30 = 50\ \text{mL}$$
+<p><strong>第三步：</strong> 心输出量等于心率乘以有效每搏输出量。</p>
+$$75 \times 50 = 3750\ \text{mL/min} = 3.75\ \text{L/min}$$
+<p><strong>延伸思考：</strong> 若身体需要 5.25 L/min，而每搏量不变，心率须升至</p>
+$$\frac{5250}{50} = 105\ \text{次/分}$$
+<p>这说明瓣膜漏血会迫使心脏代偿，例如加快心率或扩大心室以增加每搏量。长期代偿会加重心脏负担，可能导致心力衰竭。</p>
+<p><strong>自测：</strong> 如果主动脉瓣狭窄（开口变窄），左心室要排出同样多的血液，收缩压需要升高还是降低？长期下来心室壁会怎样变化？（提示：需要升高；心室壁会增厚。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

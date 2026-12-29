@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Drift | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-drift">Genetic Drift</h2>
+<p><strong>遗传漂变（genetic drift）</strong>是指种群中等位基因频率纯粹由于偶然因素而发生的变化，与该等位基因是否带来生存或繁殖优势无关。每一代的配子只是亲代基因库的一个有限样本，样本比例难免偏离原比例。种群越小，这种抽样波动越明显。长期下去，某个等位基因可能<strong>固定</strong>（频率为1）或<strong>丢失</strong>（频率为0），使遗传多样性下降。</p>
+<p>两种典型情形：</p>
+<li><strong>瓶颈效应</strong>：灾害使种群数量骤减，幸存者的基因组成未必能代表原种群。</li>
+<li><strong>奠基者效应</strong>：少数个体迁出建立新种群，只带走了部分遗传变异。</li>
+<h3 id="例题">例题</h3>
+<p>某二倍体种群的下一代只有 $N=5$ 个个体，当前等位基因 $A$ 的频率 $p=0.5$。求下一代中 $A$ 完全丢失的概率。</p>
+<p><strong>解：</strong> 下一代共有 $2N=10$ 个等位基因，可视为从基因库中独立随机抽取10次。$A$ 丢失意味着10次全部抽到另一个等位基因 $a$：</p>
+$$P=(1-p)^{2N}=(0.5)^{10}=\frac{1}{1024}\approx 0.001$$
+<p>若 $p=0.1$，则 $P=(0.9)^{10}\approx 0.35$。可见<strong>稀有等位基因在小种群中很容易仅凭运气消失</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一场风暴后，某岛上的蜥蜴由2000只减至20只。原种群中浅色等位基因频率为0.30，幸存者中为0.55。研究者应如何判断原因是漂变还是自然选择？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>看种群大小：</strong> 仅剩20只（40个等位基因），抽样误差很大，漂变是合理的解释。</li>
+<li><strong>看死亡是否与性状有关：</strong> 若风暴中的死亡与体色无关，则支持漂变；若浅色个体存活率确实更高（例如更易躲避某种风险），则应考虑选择。</li>
+<li><strong>看重复性：</strong> 比较多个受灾岛屿。漂变造成的变化方向是随机的，有的升高、有的降低；若各岛浅色等位基因一致升高，则更可能是选择。</li>
+<li><strong>看其他基因座：</strong> 瓶颈会同时影响整个基因组，多个中性位点的频率波动和多样性下降是其特征；选择主要影响相关基因及其连锁区域。</li>
+<p><strong>结论：</strong> 单凭一次频率变化无法确定原因。“频率上升”并不等于“该性状更有利”。</p>
+<p><strong>自测：</strong> 若风暴后种群迅速恢复到2000只，遗传多样性会立即恢复吗？不会。个体数量可以很快回升，但丢失的等位基因只能通过突变或基因流重新获得，前者通常极为缓慢。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

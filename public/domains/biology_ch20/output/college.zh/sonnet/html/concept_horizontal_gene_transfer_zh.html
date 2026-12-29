@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horizontal Gene Transfer | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="horizontal-gene-transfer">Horizontal Gene Transfer</h2>
+<p><strong>水平基因转移</strong>（horizontal gene transfer, HGT）是指生物不经由亲代到子代的传递，而从另一个个体获得遗传物质。它可以跨越亲缘关系很远的物种，也可以发生在同一物种内部，在细菌和古菌中尤其重要。细菌的三种经典机制是：</p>
+<li><strong>转化</strong>：摄取环境中的游离DNA。</li>
+<li><strong>转导</strong>：由噬菌体将DNA从一个细菌带到另一个细菌。</li>
+<li><strong>接合</strong>：细胞直接接触，通常经由接合装置传递质粒。</li>
+<h3 id="例题-判断转移机制">例题：判断转移机制</h3>
+<p>供体菌抗氨苄青霉素，受体菌对氨苄青霉素敏感，但染色体上带有利福平抗性。将两者混合培养后，涂布在同时含两种抗生素的平板上，长出了菌落。单独培养任一菌株则不长菌落。另有两组实验：</p>
+<li>混合培养时加入DNA酶，仍有菌落。</li>
+<li>用0.22 μm滤膜隔开两菌（DNA和噬菌体可通过，细菌不能），没有菌落。</li>
+<p><strong>分析</strong>：单菌对照说明菌落不太可能来自自发突变。DNA酶会降解游离DNA，因此结果不支持转化。滤膜实验表明转移需要细胞接触，所以最合理的解释是<strong>接合</strong>。</p>
+<p><strong>定量</strong>：取稀释 $10^{-2}$ 倍的混合菌液0.1 mL涂布，得到150个菌落，则接合子浓度为</p>
+$$\frac{150}{0.1\ \text{mL}\times 10^{-2}}=1.5\times10^{5}\ \text{CFU/mL}$$
+<p>若受体菌浓度为 $3\times10^{8}$ CFU/mL，则转移频率为每个受体菌 $5\times10^{-4}$。</p>
+<h3 id="解题应用-追踪耐药基因">解题应用：追踪耐药基因</h3>
+<p><strong>问题</strong>：某医院的两种不同细菌带有序列几乎完全相同的耐药基因，但它们的其他基因差异很大。应如何解释和检验？</p>
+<p><strong>思路</strong>：如果该基因来自久远的共同祖先，两个拷贝通常应像其他基因一样积累了差异。因此，近期发生过HGT是更合理的假设。可以从三方面检验：</p>
+<li><strong>系统发育树</strong>：耐药基因的树是否与物种树明显冲突？</li>
+<li><strong>基因组环境</strong>：基因附近是否有质粒、转座子或整合子的特征序列？</li>
+<li><strong>序列组成</strong>：该区域的GC含量是否明显偏离基因组其余部分？（这只是辅助线索。）</li>
+<p>需要注意，这些证据能支持HGT，却未必能指明转移方向或直接供体。在实际防控中，这意味着医院不仅要追踪耐药<strong>菌株</strong>的传播，还要追踪可在菌株之间移动的耐药<strong>质粒</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

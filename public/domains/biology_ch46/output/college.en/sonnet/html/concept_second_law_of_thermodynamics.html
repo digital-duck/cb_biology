@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="second-law-of-thermodynamics">Second Law Of Thermodynamics</h2>
-<p>The second law of thermodynamics states that in any energy conversion, some usable energy is inevitably converted to a less useful form — typically heat — and the total disorder, or entropy, of a closed system tends to increase. No energy transfer is perfectly efficient; every transformation "leaks" energy in a way that cannot be fully recovered. This law explains why perpetual motion machines are impossible and, in ecology, why energy cannot cycle endlessly through a food web the way matter (like carbon or nitrogen) does. Energy flows through ecosystems in one direction, degrading in quality at each step.</p>
-<p>Consider a trophic transfer: grass captures solar energy through photosynthesis, storing roughly 1% of incoming sunlight as chemical energy in tissue. A rabbit eats the grass, but only about 10% of the energy stored in the grass ends up stored in the rabbit's tissue — the rest is lost as metabolic heat from digestion, movement, and cellular respiration, or is used up before the rabbit is eaten. A fox eating the rabbit again retains only about 10% of what the rabbit had. This "10% rule" is an ecological approximation of the second law: each transfer degrades energy quality and reduces the amount available to the next level. After four or five trophic transfers, so little usable energy remains that supporting another level becomes ecologically unsustainable — which is why food chains rarely exceed four to five links, and why apex predators are always relatively rare compared to producers.</p>
-<p>This principle has direct problem-solving applications in ecology and resource management. Suppose a pasture produces 20,000 kcal of energy per square meter per year. Applying the 10% rule successively: primary consumers (herbivores) have roughly 2,000 kcal available, secondary consumers (carnivores) about 200 kcal, and tertiary consumers about 20 kcal. This calculation lets ecologists estimate how many organisms an ecosystem can support at each level, and explains why agricultural systems are more energy-efficient when humans eat plants directly rather than eating animals that ate the plants — each additional trophic step multiplies the energy loss. Understanding this loss also underlies debates about sustainable land use, aquaculture efficiency, and why large carnivores require vast territories to meet their energy needs.</p>
+<p>The <strong>second law of thermodynamics</strong> states that every spontaneous process increases the total entropy of the universe. Entropy, $S$, measures how widely energy and matter are dispersed among the possible microscopic arrangements. The "universe" is divided into the <strong>system</strong> (what you are studying) and its <strong>surroundings</strong> (everything else):</p>
+$$\Delta S_{univ} = \Delta S_{sys} + \Delta S_{surr}$$
+<p>If $\Delta S_{univ} > 0$, the process is spontaneous. If $\Delta S_{univ} < 0$, it is nonspontaneous (the reverse process is spontaneous). If $\Delta S_{univ} = 0$, the system is at equilibrium.</p>
+<p>A system's entropy <em>can</em> decrease, provided the surroundings gain more than the system loses. At constant temperature and pressure, heat released by the system disperses into the surroundings, so</p>
+$$\Delta S_{surr} = -\frac{\Delta H_{sys}}{T}$$
+<p>where $T$ is in kelvins. "Spontaneous" says nothing about speed: a favorable reaction may be extremely slow.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Does liquid water freeze spontaneously at $-10\,^\circ\text{C}$?</strong> For freezing, $\Delta H_{sys} = -6010\ \text{J/mol}$ and $\Delta S_{sys} = -22.0\ \text{J/(mol·K)}$. Treat both as constant over this small temperature range.</p>
+<li>Convert the temperature: $T = 263\ \text{K}$.</li>
+<li>Find the surroundings term: $\Delta S_{surr} = -(-6010)/263 = +22.9\ \text{J/(mol·K)}$.</li>
+<li>Add the terms: $\Delta S_{univ} = -22.0 + 22.9 = +0.9\ \text{J/(mol·K)}$.</li>
+<p>The result is positive, so water freezes. The liquid becomes more ordered, but the released heat raises the surroundings' entropy by more. Repeating the calculation at $+10\,^\circ\text{C}$ gives $\Delta S_{univ} = -0.8\ \text{J/(mol·K)}$, so freezing does not occur.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Above what temperature does limestone decompose?</strong></p>
+$$\text{CaCO}_3(s) \rightarrow \text{CaO}(s) + \text{CO}_2(g)$$
+<p>Use $\Delta H^\circ = +178.3\ \text{kJ/mol}$ and $\Delta S^\circ_{sys} = +160.5\ \text{J/(mol·K)}$, assumed independent of temperature.</p>
+<p><strong>Strategy:</strong> The crossover occurs where $\Delta S_{univ} = 0$:</p>
+$$0 = \Delta S^\circ_{sys} - \frac{\Delta H^\circ}{T}$$
+$$T = \frac{\Delta H^\circ}{\Delta S^\circ_{sys}} = \frac{178{,}300}{160.5} \approx 1111\ \text{K}$$
+<p>Above about $1111\ \text{K}$ $(838\,^\circ\text{C})$, decomposition is spontaneous under standard conditions ($\text{CO}_2$ at 1 bar). This explains why lime kilns must run very hot.</p>
+<p><strong>Your problem-solving checklist:</strong> convert $\Delta H$ and $\Delta S$ to matching energy units, use kelvins, include <em>both</em> system and surroundings, and then interpret the sign. Multiplying $\Delta S_{univ}$ by $-T$ gives $\Delta G = \Delta H - T\Delta S$, the Gibbs free energy, which packages the same test using only system quantities.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

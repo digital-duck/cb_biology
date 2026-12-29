@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pinocytosis | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pinocytosis">Pinocytosis</h2>
+<p><strong>胞饮作用</strong>（pinocytosis）是胞吞作用的一种：细胞膜向内凹陷，再脱落形成小囊泡，把少量细胞外液连同其中的溶质一起带入细胞，因此常被称为“细胞饮水”。它需要消耗能量。基础的液相胞饮对溶质基本没有选择性：液体里有什么、浓度多高，囊泡就大致按原样装入。囊泡随后通常与内体融合，内容物被分选或送往溶酶体降解，部分膜则循环回到细胞表面。</p>
+<h3 id="例题-细胞-喝-掉了多少膜">例题：细胞“喝”掉了多少膜？</h3>
+<p>假设某细胞表面积为 $1000\ \mu\text{m}^2$，每分钟形成 1000 个直径 $0.1\ \mu\text{m}$ 的球形囊泡。求每分钟摄入的液体体积，以及内吞相当于整个细胞膜面积的膜需要多久。</p>
+<p><strong>体积：</strong></p>
+$$V=1000\times\frac{\pi d^3}{6}=1000\times\frac{\pi(0.1)^3}{6}\approx 0.52\ \mu\text{m}^3/\text{min}$$
+<p><strong>膜面积：</strong></p>
+$$A=1000\times\pi d^2=1000\times\pi(0.1)^2\approx 31\ \mu\text{m}^2/\text{min}$$
+<p><strong>周转时间：</strong></p>
+$$t=\frac{1000}{31}\approx 32\ \text{min}$$
+<p>约半小时就内吞了相当于全部细胞膜的面积，而细胞并没有明显缩小。由此可推断，必然有胞吐和膜回收在持续补充细胞膜。</p>
+<h3 id="解题应用-判断摄取方式">解题应用：判断摄取方式</h3>
+<p>实验测得两种大分子在相同时间内的摄取量（相对单位）如下：</p>
+<p>| 胞外浓度（mg/mL） | 1 | 2 | 4 | |---|---|---|---| | 分子甲 | 5 | 10 | 20 | | 分子乙 | 40 | 60 | 80 |</p>
+<p>两者在 4 °C 下的摄取都几乎停止。它们分别最可能通过什么方式进入细胞？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>看温度：</strong> 低温几乎阻断摄取，符合胞吞这类依赖能量和膜运动的过程。但低温也会减慢其他运输方式，所以仅凭这一点不能下结论。</li>
+<li><strong>看浓度关系：</strong> 甲的摄取量与浓度成正比。浓度加倍，摄取量也加倍，符合液相胞饮：摄取量 ≈ 摄入液体体积 × 溶质浓度。</li>
+<li><strong>看是否趋于饱和：</strong> 乙在低浓度时摄取效率高得多，但浓度加倍后摄取量达不到加倍，提示结合位点有限，最可能是<strong>受体介导的胞吞</strong>。</li>
+<p><strong>进一步验证：</strong> 加入过量的、结构与乙相似且能结合同一受体的未标记分子。如果标记乙的摄取显著下降，而甲基本不变，就支持上述判断。</p>
+<p><strong>易错提醒：</strong> 胞饮摄入的是液体和小液滴中的溶质；<strong>吞噬作用</strong>摄入的则是细菌、细胞碎片等大颗粒。另有一种“巨胞饮”，形成的囊泡明显更大，所以不能认为所有胞饮囊泡都一样小。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

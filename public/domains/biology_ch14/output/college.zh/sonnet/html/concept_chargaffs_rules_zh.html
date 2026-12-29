@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chargaffs Rules | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chargaffs-rules">Chargaffs Rules</h2>
+<p><strong>Chargaff 法则</strong>是指：在双链 DNA 中，腺嘌呤（A）的量等于胸腺嘧啶（T），鸟嘌呤（G）的量等于胞嘧啶（C）：</p>
+$$[A]=[T],\qquad [G]=[C]$$
+<p>由此可得，嘌呤总量等于嘧啶总量：$[A]+[G]=[T]+[C]$。不过，不同物种的 $(A+T)/(G+C)$ 比值可以不同。</p>
+<p>这一规律由 Erwin Chargaff 在 1950 年前后通过实验测得，为 Watson 和 Crick 提出双螺旋模型提供了关键线索。其原因是<strong>碱基互补配对</strong>：一条链上的 A 总与另一条链上的 T 配对（2 个氢键），G 总与 C 配对（3 个氢键）。</p>
+<h3 id="例题">例题</h3>
+<p>某双链 DNA 中 A 占 30%，求其余三种碱基的比例。</p>
+<li>由 $A=T$，得 $T=30\%$。</li>
+<li>G 与 C 合计占 $100\%-60\%=40\%$。</li>
+<li>由 $G=C$，得 $G=C=20\%$。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>应用一：计算氢键数。</strong> 一段 1000 个碱基对的 DNA 含 300 个 A，它有多少个氢键？</p>
+<p>共有 2000 个核苷酸，$T=A=300$，因此 $G=C=(2000-600)/2=700$。A–T 对有 300 个，G–C 对有 700 个，所以氢键总数为</p>
+$$300\times 2+700\times 3=2700$$
+<p>一般来说，长度相同时，GC 含量越高的 DNA 热稳定性越强，解链温度越高。这主要源于碱基堆积作用较强，氢键较多也有贡献。</p>
+<p><strong>应用二：区分单链与双链。</strong> 某病毒 DNA 的组成为 A 28%、T 22%、G 22%、C 28%。由于 $A\neq T$ 且 $G\neq C$，可判断它不是典型的双链 DNA，很可能是单链 DNA。注意反过来并不成立：即使单链恰好满足 $A=T$、$G=C$，也不能据此断定它是双链。</p>
+<p><strong>应用三：由一条链推算整个分子。</strong> 若一条链含 A 30%、T 20%、G 15%、C 35%，则互补链含 T 30%、A 20%、C 15%、G 35%。两条链长度相等，取平均值：</p>
+$$A=\frac{30\%+20\%}{2}=25\%$$
+<p>同理可得 $T=G=C=25\%$。</p>
+<p><strong>解题提示：</strong> 先确认题目给出的百分比是针对<strong>整个双链分子</strong>还是<strong>某一条链</strong>。$A=T$ 可直接用于前者，但一般不能用于后者。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="vascular-tissue">Vascular Tissue</h2>
-<p>Vascular tissue is the transport system that distinguishes vascular plants (tracheophytes) — ferns, gymnosperms, and angiosperms — from mosses and other nonvascular plants confined to a few centimeters of height. It consists of two specialized tissues working in opposite directions: <strong>xylem</strong>, which moves water and dissolved minerals upward from roots to leaves, and <strong>phloem</strong>, which moves sugars produced by photosynthesis from leaves to the rest of the plant. Xylem cells are dead at maturity and reinforced with lignin, a rigid polymer that lets them function as pressurized pipes without collapsing. Phloem cells remain alive, since moving sugar requires active cellular energy.</p>
-<p><strong>Worked example.</strong> Consider a 30-meter-tall redwood. Water must travel from root tips to the topmost needles against gravity, with no pump — the tree has no heart. This is possible because xylem forms a continuous, sealed column of water molecules held together by hydrogen bonds (cohesion) and adhering to the vessel walls (adhesion). As water evaporates from leaf pores (transpiration), it pulls the entire column upward, the way sucking on one end of a full, sealed straw draws liquid up the whole length. Lignified walls keep the narrow tubes from imploding under this tension. Meanwhile, phloem carries the glucose made in those same leaves down to the roots and developing fruit, driven by a pressure gradient: sugar is loaded into phloem cells near the leaves, water follows osmotically, and the resulting pressure pushes the sugar-water mixture toward low-pressure sink tissues like roots.</p>
-<p><strong>Application.</strong> This division of labor explains a common horticultural technique: girdling, where a ring of bark (containing phloem) is stripped from a tree trunk while the inner xylem is left intact. The tree continues receiving water and minerals normally, so leaves stay green, but sugars produced above the girdle can no longer reach the roots — they accumulate above the wound, often boosting fruit size and sweetness there, while the roots slowly starve. Predicting this outcome requires knowing which tissue carries which cargo and in which direction: cut phloem (outer bark) and you block downward sugar flow without touching upward water flow through the xylem beneath it.</p>
+<p><strong>Vascular tissue</strong> is the plant's long-distance transport system, made of two conducting tissues that usually run side by side in vascular bundles. <strong>Xylem</strong> carries water and dissolved minerals from roots to shoots. Its conducting cells (tracheids and vessel elements) are dead at maturity, leaving hollow tubes with <strong>lignin</strong>-reinforced walls that resist collapse under tension. <strong>Phloem</strong> carries sugars, mainly sucrose, in living <strong>sieve-tube elements</strong> supported by <strong>companion cells</strong>.</p>
+<p>The two move material differently. In xylem, evaporation from leaves (transpiration) pulls a continuous water column upward, held together by cohesion between water molecules. In phloem, sugar is loaded at a <strong>source</strong> (such as a photosynthesizing leaf), water follows by osmosis, and the resulting pressure pushes sap toward a <strong>sink</strong> (a root, fruit, or growing bud). This is the <strong>pressure-flow model</strong>. Phloem can therefore run up or down, depending on where the sources and sinks are.</p>
+<pre class="mermaid">flowchart LR
+    Soil["Soil water"] --> Root["Root"]
+    Root -->|"Xylem: water and minerals"| Leaf["Leaf (source)"]
+    Leaf -->|"Transpiration"| Air["Atmosphere"]
+    Leaf -->|"Phloem: sugars"| Sink["Fruit, bud, or root (sink)"]</pre>
+<p><em>Xylem moves water from roots to leaves, while phloem moves sugars from sources to sinks.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A gardener removes a complete ring of bark from a young tree trunk (<strong>girdling</strong>). What happens?</p>
+<li>Bark contains the phloem. The wood inside it is xylem.</li>
+<li>Water still travels up, so the leaves stay green at first.</li>
+<li>Sugars moving downward are blocked, so the bark just <em>above</em> the ring often swells as they accumulate.</li>
+<li>The roots gradually use up their stored carbohydrates. Without a new supply they die, water uptake fails, and eventually the whole tree dies.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>To diagnose a transport problem, ask: <em>What is moving, from where, to where?</em></p>
+<p><strong>Problem:</strong> A cut flower wilts within hours, even though its stem sits in water. Which tissue has most likely failed, and what would help?</p>
+<p><strong>Reasoning:</strong> Wilting means water loss exceeds water supply, which points to xylem. When a stem is cut, air can be drawn into the conducting cells, breaking the water column (<strong>embolism</strong>). Bacteria can also clog the cut end.</p>
+<p><strong>Solution:</strong> Recut the stem underwater to remove the blocked segment, and keep the vase clean.</p>
+<p><strong>Try it:</strong> In early spring, a leafless maple moves sugar from its roots to its opening buds. Identify the source and the sink. (The roots are the source and the buds are the sink. Note that the famous spring maple <em>sap</em> used for syrup flows mainly through xylem, an exception worth remembering.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

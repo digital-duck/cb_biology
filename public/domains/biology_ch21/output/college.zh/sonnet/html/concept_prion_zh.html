@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prion | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prion-朊病毒">Prion（朊病毒）</h2>
+<h3 id="定义">定义</h3>
+<p>Prion（朊病毒，又称朊粒）是一种<strong>不含核酸</strong>的感染性蛋白质颗粒。宿主自身的基因 <em>PRNP</em> 编码正常蛋白 $\mathrm{PrP^C}$，它富含 α 螺旋，可被蛋白酶降解。致病构象 $\mathrm{PrP^{Sc}}$ 的氨基酸序列与之相同，但富含 β 折叠，易聚集，且部分抵抗蛋白酶。</p>
+<p>$\mathrm{PrP^{Sc}}$ 作为模板，诱导 $\mathrm{PrP^C}$ 错误折叠。新生成的 $\mathrm{PrP^{Sc}}$ 又能充当模板，聚集体断裂后产生更多“种子”，使过程不断放大，最终损伤神经元，使脑组织呈海绵状。相关疾病包括克雅氏病（CJD）、库鲁病、疯牛病和羊瘙痒症。</p>
+<pre class="mermaid">flowchart LR
+    A["PRNP 基因"] --> B["正常蛋白 PrPC"]
+    C["致病种子 PrPSc"] --> D["结合并作为模板"]
+    B --> D
+    D --> E["PrPSc 聚集体"]
+    E --> F["断裂成更多种子"]
+    E --> G["神经元损伤"]</pre>
+<p><em>图示：PrPSc 以模板方式转化 PrPC，聚集体断裂后产生更多种子。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 研究者分别用以下方法处理感染脑提取物，再接种给小鼠：(甲) 核酸酶或强紫外线；(乙) 强蛋白变性剂。结果甲组仍发病，乙组感染性大幅下降。这说明什么？</p>
+<p><strong>分析：</strong></p>
+<li>甲类处理会破坏核酸，但感染性保留，说明传播很可能不依赖 DNA 或 RNA。</li>
+<li>乙类处理破坏蛋白质构象，感染性随之下降，说明蛋白质结构对感染至关重要。</li>
+<li><strong>结论：</strong> 结果支持“仅蛋白质假说”。但单凭“破坏核酸无效”不能排除受到严密保护的核酸，还需其他证据，例如用纯化或体外合成的蛋白引发疾病。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 敲除 <em>PRNP</em> 的小鼠接种 $\mathrm{PrP^{Sc}}$，会发病吗？</p>
+<p><strong>思路：</strong> 先问“复制的原料从哪里来”。$\mathrm{PrP^{Sc}}$ 不能自行合成蛋白质，只能转化已有的 $\mathrm{PrP^C}$。敲除小鼠没有这种底物，因此不会产生新的 $\mathrm{PrP^{Sc}}$，也不会患朊病毒病。实验结果与此预测一致。</p>
+<p><strong>迁移练习：</strong> 某外科器械曾用于 CJD 患者，常规高压灭菌是否足够？</p>
+<p><strong>解答：</strong> 不够。$\mathrm{PrP^{Sc}}$ 的聚集结构异常稳定。应按专门规程处理，例如结合浓氢氧化钠或次氯酸钠浸泡与延长时间的高温高压灭菌；高风险器械最好直接焚毁。</p>
+<p><strong>解题要诀：</strong> 遇到朊病毒问题，依次检查三点：有无 $\mathrm{PrP^C}$ 底物、有无错误构象模板、处理方法能否破坏该构象。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

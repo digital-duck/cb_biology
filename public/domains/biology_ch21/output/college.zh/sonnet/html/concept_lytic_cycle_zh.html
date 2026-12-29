@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lytic Cycle | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lytic-cycle-裂解周期">Lytic Cycle（裂解周期）</h2>
+<p><strong>定义</strong>：裂解周期是一种病毒复制方式。病毒劫持宿主细胞的代谢系统，大量制造新的病毒颗粒（virion），最后使宿主细胞破裂（裂解，lysis）而释放子代。以裂解方式增殖的典型例子是感染大肠杆菌的 T4 噬菌体。其过程通常分为五步：</p>
+<li><strong>吸附</strong>：病毒蛋白识别并结合宿主表面的特定受体。</li>
+<li><strong>侵入</strong>：噬菌体将 DNA 注入细胞，蛋白质外壳留在外面。</li>
+<li><strong>合成</strong>：宿主的核糖体、核苷酸和能量被用于复制病毒基因组、合成病毒蛋白。</li>
+<li><strong>装配</strong>：基因组与衣壳组装成完整的病毒颗粒。</li>
+<li><strong>裂解释放</strong>：病毒编码的酶（如溶菌酶）和穿孔蛋白破坏细胞膜与细胞壁，细胞破裂。</li>
+<pre class="mermaid">flowchart LR
+    A[吸附] --> B[侵入] --> C[合成] --> D[装配] --> E[裂解释放]
+    E -->|感染新细胞| A</pre>
+<p><em>图：裂解周期的五个阶段，释放出的病毒可开启下一轮感染。</em></p>
+<p>与之相对，在<strong>溶原周期</strong>中，病毒基因组整合进宿主染色体，随细胞分裂而传递，暂不杀死细胞；在某些条件（如紫外线损伤）下可转入裂解周期。</p>
+<p><strong>例题</strong>：某噬菌体的裂解周期为 30 分钟，每个被感染细胞释放 100 个病毒（称为裂解量）。从 1 个被感染细胞开始，假设宿主充足且每个子代都成功感染一个新细胞，90 分钟后释放出多少个病毒？</p>
+<p><strong>解</strong>：90 分钟包含 $90/30 = 3$ 轮。每轮数量乘以 100，因此</p>
+$$N = 100^3 = 1\times10^6$$
+<p>即约一百万个。实际数量通常更少，因为有些病毒无法找到宿主，宿主也会逐渐耗尽。</p>
+<p><strong>解题应用</strong>：研究者向细菌培养液中加入噬菌体，并立即除去未吸附的病毒，随后测定培养液中的游离病毒数。前 25 分钟几乎测不到，之后数量骤增。如何解释？</p>
+<p><strong>分析思路</strong>：</p>
+<li>前期病毒已进入细胞，正在合成和装配，细胞尚未破裂，所以游离病毒极少。这段时间称为<strong>潜伏期</strong>。</li>
+<li>数量骤增说明许多细胞在相近时间发生裂解，呈现“一步生长曲线”。</li>
+<li>若在第 15 分钟人为打破细胞，可能检出已装配好的病毒；若在刚侵入时打破，则几乎检不到，因为原病毒已脱去外壳（称为<strong>隐蔽期</strong>）。</li>
+<p><strong>自测</strong>：若某突变噬菌体不能合成溶菌酶，会发生什么？病毒仍可在细胞内复制和装配，但难以有效释放，因此培养液中的游离病毒数不会出现正常的骤增。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

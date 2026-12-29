@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbon Dioxide Transport | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbon-dioxide-transport">Carbon Dioxide Transport</h2>
+<p><strong>二氧化碳运输</strong>是指血液将组织细胞呼吸产生的 $CO_2$ 运送到肺部排出的过程，主要有三种形式（比例为近似值）：</p>
+<li><strong>溶解于血浆</strong>（约 7%）：$CO_2$ 直接以气体分子形式溶解。</li>
+<li><strong>氨基甲酰血红蛋白</strong>（约 23%）：$CO_2$ 结合在血红蛋白珠蛋白链的氨基上，而不是结合在与 $O_2$ 结合的血红素铁上。</li>
+<li><strong>碳酸氢根</strong>（约 70%）：在红细胞内，碳酸酐酶催化以下反应：</li>
+$$CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-$$
+<p>生成的 $HCO_3^-$ 运出到血浆，同时 $Cl^-$ 进入红细胞以维持电荷平衡，称为<strong>氯转移</strong>；$H^+$ 则主要由血红蛋白缓冲。</p>
+<p>在组织中，血红蛋白释放 $O_2$ 后，结合 $CO_2$ 和 $H^+$ 的能力增强，这就是<strong>霍尔丹效应</strong>。在肺部，上述过程逆转，$CO_2$ 扩散进入肺泡。</p>
+<h3 id="例题">例题</h3>
+<p>静息时，动脉血和混合静脉血的 $CO_2$ 含量分别约为每 100 mL 血液 48 mL 和 52 mL，心输出量为 5 L/min。每分钟有多少 $CO_2$ 被运到肺部排出？</p>
+<p><strong>解：</strong> 每升血液多携带 $(52-48)\times 10 = 40$ mL $CO_2$，因此</p>
+$$\dot V_{CO_2} = 5\ \text{L/min} \times 40\ \text{mL/L} = 200\ \text{mL/min}$$
+<p>若按上述比例估算，经碳酸氢根、氨基甲酰血红蛋白和溶解形式运输的量分别约为 140、46 和 14 mL/min。</p>
+<p>注意：静脉血中的大部分 $CO_2$ 并未在肺部排出，排出的只是动、静脉之间的差值。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某患者因药物过量导致呼吸变浅，动脉血 $P_{CO_2}$ 从 40 mmHg 升至 60 mmHg。假设 $[HCO_3^-]$ 暂时仍为 24 mmol/L，血液 pH 如何变化？</p>
+<p><strong>思路：</strong> 通气不足使 $CO_2$ 潴留，反应平衡右移，$H^+$ 增多。用亨德森–哈塞尔巴尔赫方程定量计算，其中 $0.03 \times P_{CO_2}$ 表示溶解的 $CO_2$ 浓度（mmol/L）：</p>
+$$pH = 6.1 + \log\frac{[HCO_3^-]}{0.03 \times P_{CO_2}}$$
+<li>正常时：$pH = 6.1 + \log(24/1.2) = 7.40$</li>
+<li>患者：$pH = 6.1 + \log(24/1.8) \approx 7.22$</li>
+<p><strong>结论：</strong> 患者出现<strong>呼吸性酸中毒</strong>，首要处理是恢复通气。肾脏随后会通过保留 $HCO_3^-$ 进行代偿，但通常需要数天。</p>
+<p><strong>举一反三：</strong> 若碳酸酐酶被药物抑制，组织中 $CO_2$ 转化为 $HCO_3^-$ 的速度会减慢，肺部的逆反应也会减慢，结果是 $CO_2$ 排出效率下降，组织内 $CO_2$ 趋于积聚。分析此类问题时，先找出受影响的步骤，再判断平衡或反应速率如何改变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

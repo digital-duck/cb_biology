@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adhesion | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="adhesion">Adhesion</h2>
+<p><strong>附着力（adhesion）</strong>是指水分子与其他分子或表面之间的吸引作用，对方通常带电荷或具有极性。水分子是极性分子：氧端带部分负电荷（$\delta^-$），氢端带部分正电荷（$\delta^+$）。因此，水能与玻璃、纤维素等表面上的含氧基团（如 $-\mathrm{OH}$）形成氢键，也能被离子吸引。</p>
+<p>要注意区分<strong>内聚力（cohesion）</strong>，即水分子之间的相互吸引。水滴在某个表面上的形状，取决于两者的相对强弱：</p>
+<li>附着力相对较强时，水会铺展开，接触角 $\theta < 90^\circ$，称为<strong>亲水</strong>表面，如洁净玻璃。</li>
+<li>附着力相对较弱时，水会聚成珠状，$\theta > 90^\circ$，称为<strong>疏水</strong>表面，如蜡面。</li>
+<h3 id="例题-水在细玻璃管中能爬多高">例题：水在细玻璃管中能爬多高？</h3>
+<p>附着力使水沿管壁向上攀附，内聚力（表现为表面张力）带动下方的水一起上升，直到向上的拉力与水柱重力平衡。这就是<strong>毛细现象</strong>，上升高度为：</p>
+$$h=\frac{2\gamma\cos\theta}{\rho g r}$$
+<p>已知表面张力 $\gamma = 0.072\ \mathrm{N/m}$，洁净玻璃的 $\theta \approx 0^\circ$，水的密度 $\rho = 1000\ \mathrm{kg/m^3}$，$g = 9.8\ \mathrm{m/s^2}$，管半径 $r = 0.10\ \mathrm{mm} = 1.0\times10^{-4}\ \mathrm{m}$。</p>
+$$h=\frac{2(0.072)(1)}{(1000)(9.8)(1.0\times10^{-4})}\approx 0.15\ \mathrm{m}$$
+<p>水可上升约 15 厘米。由于 $h \propto 1/r$，管越细，水升得越高。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong>若把管半径减半，高度如何变化？若改用内壁涂蜡的管子呢？</p>
+<p><strong>分析：</strong>半径减半，高度加倍，约为 30 厘米。蜡面的 $\theta > 90^\circ$，$\cos\theta < 0$，所以 $h$ 为负值，即管内液面反而<strong>低于</strong>管外液面。</p>
+<p><strong>问题 2：</strong>高大树木的水分运输能否只靠毛细作用解释？</p>
+<p><strong>分析：</strong>木质部导管半径约为 $20\ \mathrm{\mu m}$。即使假设 $\theta = 0^\circ$，代入公式也只得到 $h \approx 0.73\ \mathrm{m}$，远不足以到达几十米高的树冠。主要动力是叶片蒸腾产生的拉力：内聚力使水柱保持连续，附着力则让水贴住导管壁，帮助抵抗重力、维持水柱稳定。</p>
+<p><strong>解题要点：</strong>遇到“水为何铺展、爬升或成珠”一类问题，先判断表面是否带电或有极性，再比较附着力与内聚力的相对强弱。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

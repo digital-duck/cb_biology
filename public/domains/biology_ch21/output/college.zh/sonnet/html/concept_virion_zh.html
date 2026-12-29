@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virion | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="virion">Virion</h2>
+<p><strong>病毒粒子</strong>（virion）是存在于宿主细胞外的单个完整病毒颗粒，是病毒在细胞间传播的形式。它的组成可分为：</p>
+<li><strong>核酸核心</strong>：基因组，通常只含 DNA 或 RNA 中的一种；</li>
+<li><strong>衣壳</strong>（capsid）：由许多蛋白质亚基组装成的外壳，保护基因组，常呈二十面体或螺旋对称；</li>
+<li><strong>包膜</strong>（envelope，仅部分病毒具有）：来自宿主细胞膜系统的脂质双层，嵌有病毒编码的蛋白。</li>
+<p>病毒粒子自身不进行代谢，也不能独立复制。它必须识别并进入合适的宿主细胞，利用细胞的核糖体、能量和原料产生子代。注意区分两个词："病毒"泛指这一生物实体及其整个生活周期，"病毒粒子"专指胞外的颗粒形态。</p>
+<h3 id="例题-推断未知病毒的结构">例题：推断未知病毒的结构</h3>
+<p>某病毒粒子有以下实验结果：</p>
+<li>经乙醚处理后失去感染性；</li>
+<li>向完整颗粒加入核酸酶，基因组不被降解；</li>
+<li>提取出的核酸可被 RNA 酶降解，但不被 DNA 酶降解。</li>
+<p><strong>分析：</strong> 乙醚能溶解脂质，因此结果 1 表明该病毒有包膜，且包膜是感染所必需的。结果 2 说明基因组受到外层结构保护。结果 3 说明遗传物质是 RNA。</p>
+<p><strong>结论：</strong> 这是一种有包膜的 RNA 病毒。</p>
+<h3 id="解题应用-颗粒都有感染性吗">解题应用：颗粒都有感染性吗？</h3>
+<p>定量研究中常用<strong>噬斑实验</strong>测定感染性滴度，单位为 PFU/mL（每毫升噬斑形成单位）：</p>
+$$\text{滴度}=\frac{\text{噬斑数}}{\text{稀释度}\times\text{接种体积（mL）}}$$
+<p><strong>问题：</strong> 将病毒原液稀释至 $10^{-6}$，取 $0.1\ \text{mL}$ 接种，得到 45 个噬斑。电子显微镜计数显示原液含 $9.0\times10^{10}$ 个颗粒/mL。求滴度和颗粒与 PFU 之比。</p>
+<p><strong>解：</strong></p>
+$$\text{滴度}=\frac{45}{10^{-6}\times 0.1}=4.5\times10^{8}\ \text{PFU/mL}$$
+$$\frac{\text{颗粒数}}{\text{PFU}}=\frac{9.0\times10^{10}}{4.5\times10^{8}}=200$$
+<p><strong>解释：</strong> 平均每 200 个颗粒才形成 1 个噬斑。原因可能包括基因组缺陷、颗粒受损，或颗粒未能成功感染细胞。因此，电镜看到的"颗粒数"不等于"感染单位数"。</p>
+<p><strong>自测：</strong> 若某消毒剂只破坏脂质，它对无包膜病毒的效果会如何？（提示：衣壳主要由蛋白质构成，所以这类病毒通常对脂溶剂有较强抵抗力。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

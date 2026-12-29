@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="set-point">Set Point</h2>
-<p>A <strong>set point</strong> is the target value a homeostatic system works to maintain — the reference level against which the body's control systems measure current conditions and around which they regulate output. Body temperature, blood glucose, blood pressure, and body weight all have set points: not fixed constants imposed from outside, but internally defined targets that the system actively defends. Crucially, a set point is not permanently fixed; it can be adjusted, a process called <strong>alteration</strong> (or resetting). When the set point itself shifts, the system will defend the <em>new</em> target just as vigorously as it defended the old one, even if that means overriding what "healthy" once meant.</p>
-<p>Consider fever. Normal human core temperature is regulated around a set point near 37°C by the hypothalamus. During infection, immune signaling molecules called pyrogens (e.g., interleukin-1) act on the hypothalamus and raise the set point to, say, 39°C. Critically, the body does not become "broken" at this point — it works correctly, just toward a new target. You feel cold and shiver even though your actual temperature is rising, because your body senses 37°C as <em>too low</em> relative to the new 39°C target. Once the infection clears, the set point drops back to 37°C, and now 39°C feels too hot, triggering sweating and vasodilation until temperature falls back down.</p>
-<p>This distinction matters for problem-solving in physiology: many symptoms are misdiagnosed as failures of regulation when they are actually correct regulation toward an altered target. Apply this to a clinical scenario: a patient has a fever of 38.5°C and is shivering. Should you cool them with ice packs? If the set point is currently elevated to 39°C, the shivering response is appropriate — the body is trying to reach its new target, and external cooling will simply fight the hypothalamus, wasting energy and causing discomfort without addressing the underlying cause (the pyrogen signal itself, best treated with antipyretics like ibuprofen, which act on the hypothalamus to lower the set point back down).</p>
-<p>The general lesson: to intervene effectively in any homeostatic system, first ask whether the deviation reflects a failed control mechanism or a successfully defended, but altered, set point — the appropriate fix differs entirely between the two cases.</p>
+<p>A <strong>set point</strong> is the target value around which a homeostatic system holds a regulated variable, such as body temperature or blood pH. A <em>sensor</em> measures the variable, a <em>control center</em> compares it with the set point, and <em>effectors</em> act to reduce the difference. This is <strong>negative feedback</strong>. We can describe the mismatch, or error, as</p>
+$$\text{error} = \text{actual value} - \text{set point}$$
+<p>The sign of the error tells you which direction the body must push, and its size suggests how strong the response needs to be.</p>
+<p>Real variables fluctuate within a narrow range, so a set point is better pictured as the center of that range than as a perfectly fixed number. It can also be <strong>adjusted</strong>. Daily rhythms, acclimatization, hormones, and illness can shift the target, and the same feedback machinery then defends the new value.</p>
+<h3 id="worked-example-fever">Worked Example: Fever</h3>
+<p>A healthy person has a temperature set point near $37\,^\circ\text{C}$. During an infection, immune signals trigger production of prostaglandin E$_2$ in the hypothalamus, raising the set point to, say, $39\,^\circ\text{C}$.</p>
+<li><strong>Onset:</strong> Body temperature is still $37\,^\circ\text{C}$, so the error is $37 - 39 = -2\,^\circ\text{C}$. The body acts as if it is too cold: skin blood vessels constrict, and the person shivers and feels chilled.</li>
+<li><strong>Plateau:</strong> Temperature reaches $39\,^\circ\text{C}$. The error is now zero, and shivering stops.</li>
+<li><strong>Recovery:</strong> The set point falls back to $37\,^\circ\text{C}$ while the body is still at $39\,^\circ\text{C}$, giving an error of $+2\,^\circ\text{C}$. Sweating and vasodilation release heat.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Two patients each have a temperature of $39.5\,^\circ\text{C}$. Patient A has influenza. Patient B collapsed while running on a hot day. Ibuprofen blocks prostaglandin synthesis. Which patient should it help?</p>
+<p><strong>Strategy:</strong> Ask whether the <em>set point</em> moved or the <em>variable</em> was forced away from an unchanged set point.</p>
+<p><strong>Solution:</strong> Patient A has a fever: the set point is elevated. Ibuprofen lowers it toward normal, and the body then sheds heat. Patient B has hyperthermia: the set point is still about $37\,^\circ\text{C}$, but heat gain has overwhelmed the effectors. Ibuprofen will not correct this. Patient B needs emergency care and rapid physical cooling, such as cold-water immersion.</p>
+<p><strong>Check your reasoning:</strong> Would Patient A feel hot or cold just after the medicine starts working? Since actual temperature now exceeds the lowered set point, Patient A should feel warm and begin to sweat.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

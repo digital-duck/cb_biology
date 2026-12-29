@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transpiration | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transpiration">Transpiration</h2>
+<p><strong>蒸腾作用</strong>（transpiration）是植物体内的水分以水蒸气形式散失到大气中的过程，主要经由叶片的气孔进行。水总是从水势（$\Psi$）较高处移向较低处，典型的梯度为：土壤（约 $-0.3$ MPa）→ 叶（约 $-1$ MPa）→ 大气（20 °C、相对湿度 50% 时约 $-94$ MPa）。叶肉细胞壁表面的水蒸发后经气孔扩散出去，由此产生的张力借助水分子的内聚力，沿木质部把水柱向上拉。这一过程不直接消耗 ATP，能量主要来自太阳辐射。</p>
+<p>气孔由两个保卫细胞围成。保卫细胞吸水膨胀时气孔张开，失水时气孔关闭。植物因此面临权衡：张开气孔才能吸收 $\mathrm{CO_2}$ 进行光合作用，但同时会失水。</p>
+<h3 id="例题">例题</h3>
+<p>将一盆植物的盆土和花盆密封（只让地上部分失水），2 小时后总质量减少 18 g。叶片总面积为 $0.10\ \mathrm{m^2}$，求蒸腾速率 $E$。</p>
+<p><strong>解：</strong> 忽略呼吸和光合作用引起的微小质量变化，减少的质量即为失水量：</p>
+$$n=\frac{18\ \mathrm{g}}{18\ \mathrm{g/mol}}=1.0\ \mathrm{mol}$$
+$$E=\frac{1.0\ \mathrm{mol}}{0.10\ \mathrm{m^2}\times 7200\ \mathrm{s}}\approx 1.4\ \mathrm{mmol\cdot m^{-2}\cdot s^{-1}}$$
+<p>注意两个关键步骤：密封盆土是为了排除土壤蒸发；除以叶面积后，大小不同的植株才能相互比较。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 气温和叶温均为 25 °C。空气相对湿度从 80% 降到 40%，同时植物部分关闭气孔，使气孔导度 $g_s$ 减半。蒸腾速率如何变化？</p>
+<p><strong>思路：</strong> 蒸腾速率近似正比于“气孔导度 × 叶内外水蒸气压差”。叶内空气接近饱和，当叶温等于气温时，压差正比于 $(1-\mathrm{RH})$，其中 $\mathrm{RH}$ 为相对湿度。忽略叶面边界层阻力，则</p>
+$$\frac{E_2}{E_1}=\frac{g_{s2}}{g_{s1}}\times\frac{1-0.40}{1-0.80}=0.5\times 3=1.5$$
+<p><strong>结论：</strong> 即使气孔导度减半，蒸腾速率仍增加 50%。这说明在干燥天气里，部分关闭气孔未必能阻止失水加快。若土壤供水跟不上，叶片就会萎蔫。</p>
+<p><strong>自测：</strong> 上述条件下，$g_s$ 需降到原来的多少，才能使 $E$ 保持不变？（答案：三分之一。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

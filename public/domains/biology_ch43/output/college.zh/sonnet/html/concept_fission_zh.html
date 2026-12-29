@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fission | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fission">Fission</h2>
+<p><strong>分裂生殖</strong>（fission）是一种无性生殖方式：一个母体生物分裂成两个大小相近、彼此独立的子代个体。最常见的形式是原核生物的<strong>二分裂</strong>（binary fission）。细菌通常先复制环状染色体，两个拷贝移向细胞两端；随后细胞中部形成隔膜，细胞一分为二。草履虫等单细胞真核生物也进行二分裂，但要先完成细胞核的分裂。由于没有配子结合，若不发生突变，子代与母体在遗传上基本相同。</p>
+<p>区分时要抓住“大小相近”这一点：酵母的出芽生殖产生一大一小两个个体，不属于这里所说的分裂。</p>
+<pre class="mermaid">flowchart LR
+    A["母细胞"] --> B["DNA复制"]
+    B --> C["细胞伸长，染色体分开"]
+    C --> D["中部形成隔膜"]
+    D --> E["子细胞一"]
+    D --> F["子细胞二"]</pre>
+<p><em>细菌二分裂的主要步骤：一个母细胞产生两个大小相近的子细胞。</em></p>
+<h3 id="例题">例题</h3>
+<p>某细菌每 20 分钟分裂一次。初始有 50 个细胞，在理想条件下，2 小时后有多少个？</p>
+<p><strong>解：</strong> 2 小时即 120 分钟，分裂代数为</p>
+$$n=\frac{120}{20}=6$$
+<p>每分裂一代，数量翻一倍，因此</p>
+$$N=N_0\times 2^n=50\times 2^6=3200$$
+<p>即 3200 个细胞。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某培养液中的细菌在 3 小时内由 $1.0\times10^3$ 个增至 $5.12\times10^5$ 个。假设细胞全部存活并同步分裂，求每代时间。</p>
+<p><strong>第一步</strong>，求增长倍数：</p>
+$$\frac{N}{N_0}=\frac{5.12\times10^5}{1.0\times10^3}=512$$
+<p><strong>第二步</strong>，求代数：由 $2^n=512$ 得 $n=9$。</p>
+<p><strong>第三步</strong>，求每代时间：</p>
+$$g=\frac{180\ \text{分钟}}{9}=20\ \text{分钟}$$
+<p><strong>检验假设：</strong> 实际培养中，营养消耗和代谢废物积累会使增长减慢，所以 $N=N_0\times 2^n$ 一般只适用于指数生长期。若把它外推到很长时间，结果会严重偏大。</p>
+<p><strong>进一步思考：</strong> 如果环境中突然加入一种抗生素，而所有细胞的遗传组成几乎相同，会发生什么？它们很可能表现出相似的敏感性，整个种群可能大量死亡。但少数带有耐药突变的细胞能够存活，并通过分裂迅速扩增。这说明分裂生殖虽然高效，产生遗传变异的途径却比有性生殖有限；细菌还可借助突变和水平基因转移获得新性状。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

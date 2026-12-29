@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delta G | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="delta-g">Delta G</h2>
+<p><strong>吉布斯自由能变</strong> $\Delta G$ 用于判断恒温恒压下一个反应能否自发进行，它综合了焓变与熵变的影响：</p>
+$$\Delta G = \Delta H - T\Delta S$$
+<p>其中 $\Delta H$ 是焓变，$\Delta S$ 是熵变，$T$ 是热力学温度（单位为 K）。</p>
+<li>$\Delta G<0$：正向反应自发；</li>
+<li>$\Delta G>0$：正向反应非自发，逆向反应自发；</li>
+<li>$\Delta G=0$：体系处于平衡。</li>
+<p>注意，“自发”只说明热力学上可行，不代表反应速率快。</p>
+<h3 id="例题">例题</h3>
+<p>碳酸钙分解反应 $\mathrm{CaCO_3(s) \rightarrow CaO(s) + CO_2(g)}$ 的 $\Delta H^\circ = +178.3\ \mathrm{kJ/mol}$，$\Delta S^\circ = +160.5\ \mathrm{J/(mol\cdot K)}$。它在 298 K 时能否自发进行？</p>
+<p><strong>第一步：统一单位。</strong> $\Delta S^\circ = 0.1605\ \mathrm{kJ/(mol\cdot K)}$。</p>
+<p><strong>第二步：代入公式。</strong></p>
+$$\Delta G^\circ = 178.3 - (298)(0.1605) = +130.5\ \mathrm{kJ/mol}$$
+<p>结果为正，所以在室温、标准状态下，该反应不能自发进行。</p>
+<h3 id="解题应用-寻找转折温度">解题应用：寻找转折温度</h3>
+<p><strong>问题：</strong> 石灰窑至少要加热到多少度，碳酸钙的分解才能在标准状态下自发进行？</p>
+<p><strong>思路：</strong> 自发与非自发的分界点是 $\Delta G^\circ = 0$，因此</p>
+$$T = \frac{\Delta H^\circ}{\Delta S^\circ} = \frac{178.3}{0.1605} \approx 1111\ \mathrm{K}$$
+<p>即温度高于约 838 °C 时，分解反应自发。这里假设 $\Delta H^\circ$ 和 $\Delta S^\circ$ 不随温度变化，所以结果是一个估算值。</p>
+<p>解这类题时，可以先根据符号预判温度的影响：</p>
+<p>| $\Delta H$ | $\Delta S$ | 自发条件 | |---|---|---| | 负 | 正 | 任何温度 | | 正 | 负 | 任何温度都不自发 | | 正 | 正 | 高温 | | 负 | 负 | 低温 |</p>
+<p><strong>自测：</strong> 合成氨反应 $\mathrm{N_2(g)+3H_2(g)\rightarrow 2NH_3(g)}$ 的 $\Delta H^\circ=-92.2\ \mathrm{kJ/mol}$，$\Delta S^\circ=-198.7\ \mathrm{J/(mol\cdot K)}$。它在什么温度范围内自发？</p>
+<p><strong>答案：</strong> 两者均为负，故低温有利。转折温度 $T = 92.2/0.1987 \approx 464\ \mathrm{K}$，低于此温度时反应在标准状态下自发。实际工业生产常采用约 700 K 的高温，是为了加快反应速率，并通过高压和不断移走氨来弥补热力学上的不利。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

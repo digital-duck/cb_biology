@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="heterospory">Heterospory</h2>
-<p>Most familiar plants—ferns, mosses, and their relatives—are homosporous: they produce a single kind of spore that grows into a gametophyte bearing both male and female sex organs. Heterospory is different. A heterosporous sporophyte produces two structurally and functionally distinct spore types: megaspores, which are larger, fewer in number, and develop into female gametophytes that produce eggs; and microspores, which are smaller, far more numerous, and develop into male gametophytes that produce sperm. This dual production system is a defining trait of all seed plants (gymnosperms and angiosperms) and also appears in a few seedless lineages, such as the spikemosses (<em>Selaginella</em>) and quillworts (<em>Isoetes</em>), making it a useful marker for tracing the evolutionary steps toward the seed habit.</p>
-<p><strong>Worked example.</strong> Consider a pine tree, a classic seed plant. Its female cones house ovules where a single diploid cell undergoes meiosis to produce four megaspores, but typically only one survives and divides repeatedly to form a multicellular female gametophyte containing the egg. Meanwhile, the male cones contain structures where similar mother cells undergo meiosis to produce vast numbers of microspores. Each microspore develops into a pollen grain—the male gametophyte—which is released and transported (by wind, in pines) to the ovule. This size and number asymmetry is functional: the female gametophyte needs stored resources to nourish the future embryo, favoring a large, resource-rich, low-number strategy, while the male gametophyte only needs to deliver sperm efficiently, favoring a small, high-number, easily dispersed strategy.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are given an unidentified plant specimen and must determine whether it is homosporous or heterosporous using only a light microscope. Your strategy: examine the spore-producing structures for two visibly different types and two correspondingly different spore sizes. If you see uniform spores of one size produced in one type of structure, the species is homosporous. If you find a size dimorphism—many small spores from one structure and few large spores from another—you can classify it as heterosporous. This diagnostic approach is exactly how botanists reconstruct evolutionary relationships in the fossil record, since spore size and the architecture of the structures that produced them often survive as identifiable fossils long after other soft tissues decay.</p>
+<p><strong>Heterospory</strong> is the production of two distinct types of spores by the sporophytes of a plant species. One type, the megaspore, develops into a female (egg-producing) gametophyte. The other, the microspore, develops into a male (sperm-producing) gametophyte. Both form by meiosis, in separate spore-producing structures. The prefixes <em>mega-</em> and <em>micro-</em> reflect a typical size difference, but the key distinction is developmental fate.</p>
+<p>All seed plants are heterosporous, as are some seedless vascular plants such as <em>Selaginella</em>. Most ferns, in contrast, make only one spore type, which often grows into a bisexual gametophyte.</p>
+<p>In seed plants, the megaspore stays inside the parent sporophyte, where the female gametophyte is protected and nourished. The microspore develops into a pollen grain, a small male gametophyte that can travel. This division of labor is central to the evolution of the seed.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A pine has a diploid number of $2n = 24$. Suppose 50 diploid cells on the pollen-producing side and 50 on the egg-producing side undergo meiosis. How many functional spores result, and what is their chromosome number?</p>
+<li><strong>Microspores:</strong> Each meiosis yields four functional cells, so $50 \times 4 = 200$ microspores.</li>
+<li><strong>Megaspores:</strong> Each meiosis yields four cells, but typically three degenerate, so $50 \times 1 = 50$ functional megaspores.</li>
+<li><strong>Chromosome number:</strong> All are haploid, with $n = 12$.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>To trace inheritance in a seed, identify which generation each tissue belongs to.</p>
+<p><strong>Problem:</strong> A pine with genotype $Aa$ is pollinated by an $aa$ tree. A resulting embryo is $Aa$. What is the genotype of the female gametophyte that nourishes it?</p>
+<p><strong>Solution:</strong></p>
+<li>The pollen parent is $aa$, so the sperm must carry $a$.</li>
+<li>The embryo is $Aa$, so the egg must have carried $A$.</li>
+<li>The egg arose by <em>mitosis</em> within the female gametophyte, which itself grew by mitosis from one megaspore.</li>
+<li>The female gametophyte therefore has genotype $A$.</li>
+<p>The same seed contains tissues from three generations: a seed coat from the parent sporophyte ($Aa$), a haploid female gametophyte ($A$), and an embryo of the next sporophyte generation ($Aa$). The seed coat and embryo share a genotype here, but they belong to different individuals.</p>
+<p><strong>Check your reasoning:</strong> If the embryo had been $aa$, what would the female gametophyte be? It would be $a$, because the egg and its surrounding gametophyte descend from the same megaspore.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

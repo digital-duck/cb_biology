@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cuticle-ecdysis">Cuticle Ecdysis</h2>
-<p>The cuticle is a tough, multilayered exoskeleton secreted by the epidermis of arthropods and a few related invertebrates. It provides structural support, prevents water loss, and defends against predators and pathogens — but because it is a rigid, largely non-living secretion, it cannot grow along with the animal's soft tissues. To increase in size, the organism must periodically shed its old cuticle and replace it with a new, larger one. This process is called ecdysis, or molting.</p>
-<p>Ecdysis is not a single event but a coordinated physiological sequence. First, the epidermis detaches from the old cuticle (apolysis) and secretes enzymes into the resulting space that digest the inner cuticle layers while a new cuticle is laid down beneath. The digested material is partially reabsorbed, conserving resources. Once the new cuticle is formed but still soft and flexible, the animal takes up air or water to increase internal pressure, splitting the old cuticle along predetermined weak lines and wriggling free. The new cuticle then hardens and darkens through a chemical cross-linking process called sclerotization.</p>
-<p>Consider a hypothetical scenario used in insect-rearing labs: a lab tracks a mealworm colony and records that larvae molt roughly every 4–7 days, with 9–14 molts before pupation, and cannot survive an interrupted molt if humidity drops below a threshold that prevents cuticle softening. This scenario illustrates why molting is a controlled, resource-costly checkpoint rather than a passive stretching of the shell: an animal that molts too early wastes energy on a cuticle it will soon discard, while one that molts too late outgrows its enclosure and can suffer restricted growth or organ compression.</p>
-<p>This tradeoff makes ecdysis a useful case study in constrained-resource decision-making, applicable beyond biology. A farmer timing when to harvest, or a software team timing when to refactor a codebase before it becomes unmaintainable, faces an analogous problem: act too soon and resources are wasted; act too late and the "shell" (crop losses, technical debt) constrains further growth. In problem sets, students are often asked to reason about ecdysis timing given growth-rate data and hormonal triggers (ecdysone concentration curves), predicting when a molt should occur to maximize growth efficiency without exceeding physiological risk — a practical exercise in interpreting biological signals as decision thresholds rather than memorizing a fixed schedule.</p>
+<p>The <strong>cuticle</strong> is the tough exoskeleton that the epidermis secretes in arthropods such as insects, spiders, and crustaceans. A thin, waxy <strong>epicuticle</strong> (in insects) limits water loss, while the thicker <strong>procuticle</strong>, built of chitin fibers and protein, provides strength. Because hardened cuticle cannot expand much, an animal must periodically replace it in order to grow. <strong>Ecdysis</strong> is the actual shedding of the old cuticle, the climax of a longer <strong>molting</strong> process:</p>
+<li><strong>Apolysis:</strong> the epidermis separates from the old cuticle.</li>
+<li><strong>Protection and digestion:</strong> a new epicuticle forms, then enzymes in the molting fluid digest the inner old cuticle, and the products are recycled.</li>
+<li><strong>Ecdysis:</strong> the animal splits the remaining old cuticle and crawls out.</li>
+<li><strong>Expansion and hardening:</strong> the soft animal swells with air or water, then its new cuticle stiffens (<strong>sclerotization</strong>).</li>
+<p>In insects, a rise in the steroid hormone <strong>20-hydroxyecdysone</strong> initiates the molt, and its later decline permits the release of hormones that trigger ecdysis. <strong>Juvenile hormone</strong> influences the outcome: when its level is high, a larva molts into another larva; when it is very low, metamorphosis proceeds.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Dyar's rule</strong> states that head capsule width often increases by a roughly constant ratio at each larval molt. A caterpillar's head measures 0.40 mm in the first instar (the stage between molts) and 0.56 mm in the second. Predict the width in the fifth instar.</p>
+<p>The growth ratio is $r = 0.56/0.40 = 1.4$. Four molts separate instar 1 from instar 5, so</p>
+$$W_5 = 0.40 \times (1.4)^4 \approx 1.54 \text{ mm}$$
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Suppose your samples from one species measure 0.40, 0.56, and 1.10 mm. Did you miss a stage?</p>
+<p>The last ratio is $1.10/0.56 \approx 1.96$, which is close to $1.4^2$. This suggests one unsampled instar with a width of about $0.56 \times 1.4 = 0.78$ mm. Dyar's rule is only an approximation, so you should confirm this by sampling more larvae.</p>
+<p>Now apply the molting sequence. A pesticide blocks chitin synthesis. Which should be more vulnerable: young larvae or non-molting adults?</p>
+<p>Larvae must build a new procuticle at every molt. With too little chitin, the new cuticle is weak, and they may rupture or fail to complete ecdysis. Adult insects no longer molt, so they are far less likely to be killed directly. Timing therefore matters: apply the pesticide when the pest population consists mainly of young, actively molting larvae.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

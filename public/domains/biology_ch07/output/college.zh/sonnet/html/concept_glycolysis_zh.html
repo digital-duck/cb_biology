@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glycolysis | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glycolysis">Glycolysis</h2>
+<p><strong>糖酵解</strong>（glycolysis）是在细胞质中进行、不需要氧气的代谢途径：1个六碳葡萄糖经10步酶促反应，分解为2个三碳丙酮酸，并净生成2个ATP和2个NADH。总反应式为：</p>
+$$\text{C}_6\text{H}_{12}\text{O}_6 + 2\,\text{NAD}^+ + 2\,\text{ADP} + 2\,\text{P}_i \rightarrow 2\,\text{C}_3\text{H}_3\text{O}_3^- + 2\,\text{NADH} + 2\,\text{H}^+ + 2\,\text{ATP} + 2\,\text{H}_2\text{O}$$
+<p>整个过程分为两个阶段：</p>
+<li><strong>投入阶段</strong>：消耗2个ATP，使葡萄糖磷酸化并活化，最终裂解为两个三碳糖磷酸，二者均可转化为甘油醛-3-磷酸（G3P）。</li>
+<li><strong>回报阶段</strong>：2个G3P被氧化为丙酮酸，共产生4个ATP和2个NADH。</li>
+<p>这里的ATP由酶把底物上的磷酸基团直接转给ADP而生成，称为<strong>底物水平磷酸化</strong>。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 5 mmol葡萄糖全部经糖酵解分解，ATP的总产量和净产量各是多少？还能得到多少NADH和丙酮酸？</p>
+<p><strong>解答：</strong> 先写出每个葡萄糖的收支，再乘以物质的量。</p>
+<li>ATP总产量：$5 \times 4 = 20$ mmol</li>
+<li>ATP消耗量：$5 \times 2 = 10$ mmol</li>
+<li>ATP净产量：$20 - 10 = 10$ mmol</li>
+<li>NADH：$5 \times 2 = 10$ mmol</li>
+<li>丙酮酸：$5 \times 2 = 10$ mmol</li>
+<p>常见错误是忘记“一分为二”：裂解之后的每一步，对每个葡萄糖都要计算两次。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：</strong> 剧烈运动时，肌细胞供氧不足。细胞中的NAD⁺总量很少，糖酵解为什么没有很快停止？</p>
+<p><strong>分析：</strong> G3P的氧化必须以NAD⁺为电子受体。如果NADH不能变回NAD⁺，反应就会在这一步受阻，后续的ATP也无法生成。肌细胞通过<strong>乳酸发酵</strong>解决这个问题：NADH把电子交给丙酮酸，生成乳酸和NAD⁺。发酵本身不产生额外的ATP，它的作用是让糖酵解持续进行。</p>
+<p><strong>情境二：</strong> 若起始原料不是游离葡萄糖，而是肌糖原分解出的葡萄糖单位，每个单位净得多少ATP？</p>
+<p><strong>分析：</strong> 糖原经磷酸解释放出葡萄糖-1-磷酸，再转化为葡萄糖-6-磷酸。这一过程使用无机磷酸，因此跳过了第一步的ATP消耗。投入量由2个降为1个，净产量为 $4 - 1 = 3$ 个ATP。注意，这没有计入先前合成糖原时付出的能量。</p>
+<p><strong>解题思路：</strong> 遇到糖酵解问题，依次确认三点：分子从哪一步进入途径，之后经过哪些耗能和产能步骤，以及NAD⁺能否再生。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

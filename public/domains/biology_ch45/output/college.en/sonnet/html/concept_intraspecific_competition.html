@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intraspecific Competition | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intraspecific-competition">Intraspecific Competition</h2>
+<p><strong>Intraspecific competition</strong> occurs when members of the same species compete for a resource in limited supply, such as food, light, water, territory, nesting sites, or mates. Because these individuals have nearly identical needs, the competition can be intense. Its effects are <strong>density-dependent</strong>: as a population becomes more crowded, each individual gets less, so survival, growth, or reproduction declines.</p>
+<p>Competition takes two broad forms. In <strong>scramble competition</strong>, individuals share the resource roughly equally, as when caterpillars strip the same plant and all may end up undernourished. In <strong>contest competition</strong>, winners secure what they need and losers get little or nothing, as when birds defend territories.</p>
+<p>The logistic model captures the population-level result:</p>
+$$\frac{dN}{dt} = rN\left(1 - \frac{N}{K}\right)$$
+<p>Here $N$ is population size, $r$ is the intrinsic growth rate, and $K$ is the carrying capacity. The term $(1 - N/K)$ shrinks as crowding increases.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A fish population in a pond has $r = 0.5$ per year and $K = 400$. Compare growth at $N = 100$ and $N = 300$.</p>
+<li>At $N=100$: $dN/dt = 0.5(100)(0.75) = 37.5$ fish per year, or $0.375$ per fish.</li>
+<li>At $N=300$: $dN/dt = 0.5(300)(0.25) = 37.5$ fish per year, or $0.125$ per fish.</li>
+<p>The population gains the same number of fish in both cases, but each fish contributes only one third as much at the higher density. To detect competition, look at the <strong>per capita</strong> rate, not just the total.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A student sows one plant species at three densities in identical soil and measures dry mass at harvest.</p>
+<p>| Plants per m² | Mean mass per plant (g) | Total mass (g/m²) | |---|---|---| | 10 | 20.0 | 200 | | 50 | 4.0 | 200 | | 250 | 0.8 | 200 |</p>
+<p><strong>Interpret the pattern.</strong> Mass per plant falls as density rises, while total mass stays level. This pattern, called <strong>constant final yield</strong>, indicates that a fixed supply of resources is being divided among more individuals.</p>
+<p><strong>Predict.</strong> At 500 plants per m², if the pattern holds, mean mass would be $200/500 = 0.4$ g. At very high densities, some plants may also die, a process called <strong>self-thinning</strong>.</p>
+<p><strong>Test the cause.</strong> Which resource is limiting? Repeat the experiment, adding nitrogen to one set of plots and water to another, with untreated controls. If only nitrogen raises total yield, nitrogen was limiting under those conditions. A farmer could then see that sowing more seed would not increase total biomass, whereas improving the nitrogen supply could.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

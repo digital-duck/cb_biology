@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromatin And Chromosomes | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromatin-and-chromosomes">Chromatin And Chromosomes</h2>
+<p><strong>Chromatin</strong> is the complex of DNA and protein (mainly histones) found in eukaryotic nuclei. A <strong>chromosome</strong> is a single linear DNA molecule with its associated proteins. Between divisions, chromosomes are relatively decondensed and are collectively seen as chromatin. During mitosis and meiosis, they condense into compact, visible bodies.</p>
+<p>The basic unit of chromatin is the <strong>nucleosome</strong>: about 147 base pairs (bp) of DNA wrapped around an octamer of histones (two each of H2A, H2B, H3, and H4). Linker DNA joins neighboring nucleosomes, often with histone H1 bound nearby. Further folding and looping compacts the fiber. Packing affects gene activity: loosely packed <strong>euchromatin</strong> is generally accessible for transcription, while densely packed <strong>heterochromatin</strong> is mostly silent.</p>
+<p>After DNA replication, each chromosome consists of two identical <strong>sister chromatids</strong> joined at the <strong>centromere</strong>. It still counts as <em>one</em> chromosome until the sisters separate. <strong>Telomeres</strong> protect the ends.</p>
+<pre class="mermaid">flowchart LR
+    A["DNA double helix"] --> B["Nucleosomes (DNA + histones)"]
+    B --> C["Folded and looped chromatin"]
+    C --> D["Condensed mitotic chromosome"]</pre>
+<p><em>Levels of DNA packaging, from double helix to mitotic chromosome.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A human diploid cell has about $6.4 \times 10^9$ bp of DNA before replication. If one nucleosome occurs every 200 bp (147 bp wrapped plus linker), how many nucleosomes and core histone proteins are needed?</p>
+$$\text{Nucleosomes} = \frac{6.4 \times 10^9}{200} = 3.2 \times 10^7$$
+$$\text{Core histones} = 8 \times 3.2 \times 10^7 = 2.56 \times 10^8$$
+<p>Replication doubles the DNA, so the cell must make roughly another 256 million core histones during S phase. This explains why histone synthesis is tightly coordinated with DNA replication.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A human cell ($2n = 46$) is in metaphase of mitosis. How many chromosomes, chromatids, and DNA molecules does it contain? What changes at anaphase?</p>
+<p><strong>Strategy:</strong> Count chromosomes by centromeres, and count DNA molecules by chromatids.</p>
+<p><strong>Solution:</strong> At metaphase there are 46 chromosomes, each with two sister chromatids, giving 92 chromatids and 92 nuclear DNA molecules. At anaphase the sisters separate, and each now counts as its own chromosome. The cell briefly has 92 chromosomes and still 92 DNA molecules. After cytokinesis, each daughter cell has 46.</p>
+<p><strong>Try it:</strong> A drug blocks histone deacetylases, so acetyl groups accumulate on histones. Acetylation neutralizes positive charges on lysines, weakening histone interactions with negatively charged DNA and neighboring nucleosomes. Would you predict transcription of affected genes to rise or fall? It should generally <em>rise</em>, because the chromatin becomes more accessible, although other regulators still determine which genes are actually transcribed.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grazing Food Web | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="grazing-food-web">Grazing Food Web</h2>
+<p><strong>牧食食物网</strong>（grazing food web，又称捕食食物网）是以<strong>活的</strong>生产者（陆地植物、藻类或浮游植物）为基础，能量依次传给植食动物（初级消费者）和各级肉食动物的取食关系网络。它由许多相互交叉的食物链组成，例如一种浮游动物可被多种鱼取食。与之相对的<strong>碎屑食物网</strong>，起点是枯枝落叶、尸体和粪便等死有机物。两者相互连通：牧食食物网中未被取食或未被同化的有机物会进入碎屑食物网。</p>
+<p>能量在营养级之间传递时，大部分因未被摄食、未被消化或用于呼吸而无法进入下一级。传递效率定义为：</p>
+$$\text{传递效率}=\frac{\text{本营养级的生产量}}{\text{前一营养级的生产量}}\times 100\%$$
+<p>该值常以约 10% 作估算，但实际值随生态系统和生物类群而变化。</p>
+<h3 id="例题">例题</h3>
+<p>某湖泊中浮游植物的净初级生产量为 $8000\ \text{kJ·m}^{-2}\text{·yr}^{-1}$。食物链为“浮游植物 → 浮游动物 → 小鱼 → 大鱼”，各级传递效率依次为 15%、10%、10%。求大鱼的生产量。</p>
+<p><strong>解：</strong></p>
+<li>浮游动物：$8000\times0.15=1200$</li>
+<li>小鱼：$1200\times0.10=120$</li>
+<li>大鱼：$120\times0.10=12\ \text{kJ·m}^{-2}\text{·yr}^{-1}$</li>
+<p>大鱼获得的生产量仅为浮游植物的 $0.15\%$。这说明营养级越高，可用能量越少，食物链长度因而受到限制。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一（逆向推算）：</strong> 若要在上述湖泊中每年收获相当于 $6000\ \text{kJ}$ 生产量的大鱼，至少需要多大水面？</p>
+<p>每平方米最多提供 $12\ \text{kJ}$，故面积为 $6000/12=500\ \text{m}^2$。这里假设大鱼的全部生产量都可被收获，且大鱼只沿这一条食物链取食；实际所需面积通常更大。</p>
+<p><strong>问题二（网络效应）：</strong> 若大鱼被过度捕捞，浮游植物会怎样变化？</p>
+<p>沿食物链逐级推理：大鱼减少 → 小鱼增多 → 浮游动物减少 → 浮游植物增多。这种跨营养级的间接影响称为<strong>营养级联</strong>。不过在真实的食物网中，杂食现象和替代猎物可能减弱这一效应，所以预测时应先找出所有相关的取食路径，再判断主导路径。</p>
+<p><strong>解题要点：</strong> 计算能量时，顺着箭头（由被食者指向捕食者）逐级相乘，逆向推算则逐级相除；分析种群变化时，逐级判断“增”或“减”，并检查是否存在其他路径。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

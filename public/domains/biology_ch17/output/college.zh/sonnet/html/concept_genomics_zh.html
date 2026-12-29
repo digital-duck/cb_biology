@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genomics-基因组学">Genomics（基因组学）</h2>
+<p><strong>定义</strong>：基因组学（genomics）研究一个生物体的<strong>全部</strong>遗传信息，包括基因组的序列、结构组织、基因功能，以及基因之间、物种之间的关系。传统遗传学常聚焦单个或少数基因，基因组学则把整套DNA当作一个系统来分析。其主要分支包括：结构基因组学（测序与组装）、功能基因组学（基因何时、何处表达，起什么作用）和比较基因组学（跨物种比较）。</p>
+<p>测序时，长链DNA通常被打断成大量短片段（reads），分别读取后，再依据重叠区域拼接成更长的序列。衡量数据量的常用指标是<strong>测序深度</strong>（覆盖度）：</p>
+$$C = \frac{N \times L}{G}$$
+<p>其中 $N$ 为读段数，$L$ 为读段长度，$G$ 为基因组大小。</p>
+<p><strong>例题</strong>：某细菌基因组大小为 $4.6\times10^6$ bp，读段长150 bp。要达到 $30\times$ 深度，需要多少条读段？</p>
+$$N = \frac{C \times G}{L} = \frac{30 \times 4.6\times10^6}{150} = 9.2\times10^5$$
+<p>即约92万条。注意 $30\times$ 表示每个位点<strong>平均</strong>被读到30次，并非每个位点都恰好30次。</p>
+<pre class="mermaid">flowchart LR
+    A["提取DNA"] --> B["打断并建库"]
+    B --> C["测序得到读段"]
+    C --> D["组装或比对"]
+    D --> E["基因注释"]
+    E --> F["功能分析"]
+    E --> G["比较基因组分析"]</pre>
+<p><em>典型基因组学研究流程：从样本DNA到功能与进化结论。</em></p>
+<p><strong>解题应用</strong>：医院暴发某种细菌感染，如何判断患者之间是否发生了传播？</p>
+<li><strong>测序</strong>：对每位患者的分离菌株做全基因组测序。</li>
+<li><strong>比对</strong>：将读段比对到同一参考基因组，找出单核苷酸变异（SNV）。</li>
+<li><strong>比较</strong>：假设甲与乙的菌株相差2个SNV，甲与丙相差150个。</li>
+<li><strong>推断</strong>：甲、乙菌株亲缘很近，支持近期传播；丙很可能另有来源。</li>
+<li><strong>核查</strong>：结合住院时间、病房等流行病学记录。序列相近本身不能证明传播方向，判定阈值也因物种而异。</li>
+<p><strong>练习</strong>：人类单倍体基因组约 $3.1\times10^9$ bp。若用同样的150 bp读段达到 $30\times$ 深度，需要多少条？（答案：$6.2\times10^8$ 条。）想一想：如果某段重复序列比读段还长，组装时会遇到什么困难？（提示：无法唯一确定读段的来源位置。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

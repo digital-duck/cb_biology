@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="primate-characteristics">Primate Characteristics</h2>
-<p>Primates are a mammalian order defined not by one trait but by a constellation of anatomical features that evolved together to support life in the trees. Four features stand out as diagnostic: rotating shoulder joints, opposable digits, stereoscopic (forward-facing) vision, and enlarged brains relative to body size. Each solves a specific problem posed by an arboreal habitat, and together they form an integrated toolkit rather than a checklist of unrelated adaptations.</p>
-<p>Consider a squirrel monkey navigating a forest canopy. Branches are irregular, gaps between them vary unpredictably, and a single misjudged reach can be fatal. A rotating shoulder joint (a ball-and-socket design with a wide range of motion) lets the animal reach overhead, sideways, and behind itself to grasp support before committing its weight — critical when the next branch is not directly ahead. Opposable thumbs and big toes let hands and feet encircle a branch and grip it firmly rather than merely resting on it, distributing force so a thin limb won't snap under sudden load. Stereoscopic vision — eyes positioned on the front of the face so their fields of view overlap — gives the depth perception needed to judge the distance to that next branch precisely; a monkey with side-mounted eyes, like a horse, would misjudge gaps and fall. Finally, an enlarged brain, particularly regions handling spatial mapping and fine motor coordination, processes the constant stream of visual and tactile feedback required to plan multi-limb movements in three dimensions at speed.</p>
-<p>The problem-solving payoff of understanding this toolkit is that it lets you predict, not just describe, primate anatomy and behavior from habitat alone. If a species is arboreal, you should expect grasping hands, forward-facing eyes, and flexible shoulders even before dissecting a skeleton; if a species has secondarily become ground-dwelling (as gorillas or baboons have), you can predict which traits would be retained (stereoscopic vision, large brains — still useful for navigating threats and social groups) and which would be modified (less need for extreme shoulder rotation, though the joint's flexibility persists as an evolutionary holdover). This trait-to-function reasoning is the same logic biologists use to reconstruct the lifestyle of an extinct primate from fossilized bones: a wide-ranging shoulder socket or grasping big toe in a fossil skeleton is strong evidence of an arboreal ancestor, even without any preserved soft tissue or behavioral record.</p>
+<p><strong>Primate characteristics</strong> are a set of traits, inherited from common ancestors, that distinguish primates (lemurs, lorises, tarsiers, monkeys, apes, and humans) from most other mammals. Many are interpreted as <strong>arboreal adaptations</strong>, features favored by natural selection in tree-dwelling ancestors:</p>
+<li><strong>Mobile shoulder joints:</strong> A shallow ball-and-socket joint allows the arm to move in many directions. This is most pronounced in apes, which can hang and swing below branches.</li>
+<li><strong>Opposable digits:</strong> A thumb (and, in most nonhuman primates, a big toe) that can press against other digits permits secure grasping. Flat nails and sensitive finger pads improve touch and control.</li>
+<li><strong>Stereoscopic vision:</strong> Forward-facing eyes have overlapping visual fields. The brain compares the two slightly different images to judge depth.</li>
+<li><strong>Enlarged brains:</strong> Relative to body size, primate brains are generally large, supporting visual processing, coordination, learning, and complex social behavior.</li>
+<p>No single trait defines a primate, and not every species shows each one to the same degree.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A monkey leaps to a thin branch and catches it with one hand. Explain how three primate traits contribute.</p>
+<p><strong>Solution:</strong> Break the action into stages and match each to a trait.</p>
+<li><strong>Before the leap:</strong> Stereoscopic vision helps estimate the distance to the branch.</li>
+<li><strong>During the reach:</strong> A mobile shoulder lets the monkey position its arm at the needed angle.</li>
+<li><strong>On contact:</strong> Grasping digits wrap around the branch and prevent a fall.</li>
+<p>The brain coordinates all three, adjusting movement as sensory information arrives.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A fossil mammal has forward-facing eye sockets but claws on all its digits and no opposable thumb or big toe. Should you classify it as a primate?</p>
+<p><strong>Approach:</strong></p>
+<li><strong>List the evidence.</strong> Forward-facing eyes suggest depth perception.</li>
+<li><strong>Consider other explanations.</strong> Cats and owls also have forward-facing eyes, which help them target prey. Similar traits can evolve independently (<strong>convergent evolution</strong>).</li>
+<li><strong>Weigh the missing traits.</strong> There is no evidence of the grasping hands and feet or nails typical of primates.</li>
+<li><strong>State a conclusion.</strong> The evidence is insufficient to classify it as a primate. You would want more data, especially on the ear region, ankle bones, teeth, and braincase.</li>
+<p>This reasoning also shows why scientists debate <em>why</em> primate traits evolved. The <strong>arboreal hypothesis</strong> emphasizes moving through trees, while the <strong>visual predation hypothesis</strong> proposes that grasping and depth perception helped early primates catch insects among fine branches. To test such ideas, ask what each predicts about the order in which traits appear in the fossil record.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

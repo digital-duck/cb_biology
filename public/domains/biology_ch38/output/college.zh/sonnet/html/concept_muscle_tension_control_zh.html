@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muscle Tension Control | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="肌张力控制">肌张力控制</h2>
+<p><strong>肌张力控制</strong>是指机体调节骨骼肌收缩力大小，使其与任务需要相匹配。主动张力来自肌球蛋白头部与肌动蛋白结合形成的<strong>横桥</strong>，因此总力量主要取决于同时做功的横桥数量。影响它的因素主要有三个：</p>
+<li><strong>肌节长度</strong>：决定粗、细肌丝的重叠程度，即一条肌纤维<em>最多</em>能形成多少横桥。过长时重叠减少；过短时细肌丝相互干扰，粗肌丝顶到Z线，张力同样下降。</li>
+<li><strong>刺激频率</strong>：动作电位间隔越短，胞质 Ca²⁺ 越来不及回收，收缩发生叠加（总和），高频时达到<strong>强直收缩</strong>。</li>
+<li><strong>运动单位募集</strong>：一个运动单位包括一个运动神经元及其支配的全部肌纤维。募集越多，力量越大。按照<strong>大小原则</strong>，通常先募集小而耐疲劳的单位，再募集大而有力、易疲劳的单位。</li>
+<h3 id="例题-长度与张力">例题：长度与张力</h3>
+<p>设蛙肌的肌节在 2.2 μm 时重叠最佳，在 3.6 μm 时完全无重叠，其间主动张力线性下降。求肌节长 2.9 μm 时的相对张力。</p>
+$$\frac{F}{F_{\max}}=\frac{3.6-2.9}{3.6-2.2}=0.50$$
+<p>可参与的横桥约减少一半，所以即使刺激足够强，主动张力也只有最大值的 50%。</p>
+<h3 id="解题应用-需要募集多少单位">解题应用：需要募集多少单位？</h3>
+<p>某块肌肉有 50 个小运动单位（每个最大强直张力 0.1 N）和 20 个大运动单位（每个 0.5 N）。假设处于最适长度，各单位力量可直接相加，忽略被动张力。</p>
+<p><strong>问题一：</strong> 产生 9 N 的力，至少要募集哪些单位？</p>
+<p>按大小原则，先动用全部小单位：$50\times0.1=5\ \text{N}$。尚缺 4 N，需要大单位 $4/0.5=8$ 个。因此共募集 58 个单位，且均达到强直收缩。</p>
+<p><strong>问题二：</strong> 若肌节长度变为 2.9 μm，还能产生 9 N 吗？</p>
+<p>全部募集时的最大主动张力为：</p>
+$$0.50\times(50\times0.1+20\times0.5)=7.5\ \text{N}$$
+<p>不能。募集和频率都已达上限，也无法弥补肌丝重叠不足造成的损失。</p>
+<p><strong>解题思路：</strong> 先由长度确定力量上限，再看募集了多少单位，最后检查刺激频率是否足以产生强直收缩。</p>
+<p><strong>自测：</strong> 举重时感到疲劳后，即使负荷不变，肌电活动常常增强。为什么？（提示：已活动纤维的出力下降，神经系统需募集更多单位并提高放电频率。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

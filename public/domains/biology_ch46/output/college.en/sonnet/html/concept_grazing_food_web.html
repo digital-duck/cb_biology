@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grazing Food Web | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="grazing-food-web">Grazing Food Web</h2>
+<p>A <strong>grazing food web</strong> is a network of feeding relationships that begins with <em>living</em> photosynthetic organisms, such as plants, algae or phytoplankton. Herbivores (primary consumers) eat these producers, and carnivores (secondary and tertiary consumers) eat other animals. It differs from a <strong>detrital food web</strong>, which begins with dead organic matter. The two are linked, because dead organisms and wastes from the grazing web feed the detrital web.</p>
+<p>It is a <em>web</em> rather than a single chain because most consumers eat several kinds of food, sometimes from more than one trophic (feeding) level. Energy is lost at each transfer, mainly as heat from cellular respiration, and some food is never eaten or digested. A common approximation is that about 10% of the production at one level becomes production at the next, although real efficiencies vary widely.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Consider an ocean food chain within a larger web:</p>
+<p>phytoplankton → zooplankton → small fish → tuna</p>
+<p>If phytoplankton net primary production is $20{,}000\ \text{kJ m}^{-2}\text{yr}^{-1}$, and each transfer is 10% efficient, how much tuna production can it support?</p>
+<p>There are three transfers:</p>
+$$20{,}000 \times (0.10)^3 = 20\ \text{kJ m}^{-2}\text{yr}^{-1}$$
+<p>Only 0.1% of the original production becomes new tuna tissue.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem 1: Mixed diets.</strong> Suppose half the food energy a tuna eats comes from small fish and half from large zooplankton. How much phytoplankton production supports 1 kJ of tuna production?</p>
+<p>At 10% efficiency, the tuna must eat 10 kJ, or 5 kJ from each source.</p>
+<li>Zooplankton route: $5 \times 10 = 50$ kJ of phytoplankton</li>
+<li>Small fish route: $5 \times 10 \times 10 = 500$ kJ of phytoplankton</li>
+<p>The total is 550 kJ, compared with 1,000 kJ for a diet of only small fish. Feeding lower in the web requires less primary production.</p>
+<p><strong>Problem 2: Predicting disturbances.</strong> In a coastal web, kelp is eaten by sea urchins, which are eaten by sea otters. What happens if otters decline?</p>
+<p>Trace the effects one link at a time. Fewer otters means less predation, so urchin numbers tend to rise. More urchins means more grazing, so kelp declines. This indirect effect of a predator on producers is called a <strong>trophic cascade</strong>.</p>
+<p>In a real web, also check for alternative predators and prey. Another urchin predator, for example, could weaken the cascade.</p>
+<p><strong>Try it:</strong> If orcas began eating many otters, what would you predict for orcas' indirect effect on kelp? Count the links before answering.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

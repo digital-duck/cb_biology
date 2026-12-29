@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polytomy | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="polytomy">Polytomy</h2>
+<p><strong>Polytomy（多歧分支）</strong>是指系统发育树上的一个节点直接分出三条或更多后代支系（以有根树为准）。通常的二歧分支表达“哪两支亲缘关系更近”，多歧分支则表示这一顺序在树上没有被分辨出来。它有两种含义：</p>
+<li><strong>软多歧（soft polytomy）</strong>：实际的分化有先后，但现有数据不足或相互冲突，暂时无法判断。</li>
+<li><strong>硬多歧（hard polytomy）</strong>：多个支系确实几乎同时分化，例如某些快速适应辐射中可能出现的情形。</li>
+<p>因此，看到多歧分支时，不能直接断定这些物种是同时起源的。</p>
+<h3 id="例题">例题</h3>
+<p>研究物种 A、B、C，以 O 为外群。下表中 0 表示祖先状态，1 表示衍生状态。应如何画树？</p>
+<p>| 性状 | O | A | B | C | |---|---|---|---|---| | 1 | 0 | 1 | 1 | 1 | | 2 | 0 | 1 | 1 | 0 | | 3 | 0 | 0 | 1 | 1 | | 4 | 0 | 1 | 0 | 1 |</p>
+<p><strong>解：</strong>性状 1 支持 A、B、C 构成一个单系群。性状 2、3、4 则分别支持 (A,B)、(B,C) 和 (A,C)，彼此冲突。</p>
+<p>用简约法比较三种二歧树：性状 1 在每棵树上都只需 1 次变化；性状 2–4 中，与树形一致的那个需 1 次，另外两个各需 2 次。所以每棵树的总步数都是</p>
+$$1+1+2+2=6$$
+<p>三棵树同样简约，它们的严格合意树为 <code>(O,(A,B,C))</code>，其中 A、B、C 形成多歧分支。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到含多歧分支的树，先区分“能推出什么”和“不能推出什么”。对于上面的结果：</p>
+<li><strong>A、B、C 彼此的关系是否比它们与 O 的关系更近？</strong> 是，这一分组在三棵树中都成立。</li>
+<li><strong>A 与 B 是否比 A 与 C 更近缘？</strong> 无法判断。</li>
+<li><strong>能否认定这是硬多歧？</strong> 不能。这里的性状相互冲突，数据量也很小。</li>
+<p>若要进一步解析，可增加有信息量的性状或基因位点、加入更多相关类群，并检验各分支的支持度。如果大量独立数据仍无法分辨，且内部枝极短，硬多歧或快速连续分化都是可能的解释。此时还应考虑<strong>不完全谱系分选</strong>和基因流，它们会使不同基因呈现不同的树形。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

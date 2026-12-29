@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cytoplasm | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cytoplasm">Cytoplasm</h2>
+<p><strong>细胞质</strong>（cytoplasm）是质膜与核膜之间的全部内容物，主要包括：</p>
+<li><strong>胞质溶胶</strong>（cytosol）：以水为主的胶状液体，溶有离子、小分子和大量蛋白质。</li>
+<li><strong>细胞器</strong>：如线粒体、内质网、高尔基体；细胞核不属于细胞质。</li>
+<li><strong>细胞骨架与内含物</strong>：前者是维持形状、运输物质的蛋白纤维网络，后者如糖原颗粒和脂滴。</li>
+<p>注意区分：胞质溶胶只是细胞质的液体部分。糖酵解发生在胞质溶胶中，而柠檬酸循环主要发生在线粒体基质中；两处都属于细胞质。原核细胞没有细胞核，质膜以内的物质（包括拟核区）通常都算作细胞质。</p>
+<h3 id="例题">例题</h3>
+<p>某肝细胞中，各部分占细胞总体积的比例约为：胞质溶胶 54%，细胞核 6%，其余均为细胞器。求细胞质及其中细胞器所占的比例。</p>
+<p><strong>解：</strong> 细胞质等于整个细胞减去细胞核：</p>
+$$100\% - 6\% = 94\%$$
+<p>其中细胞器（不含细胞核）占：</p>
+$$94\% - 54\% = 40\%$$
+<p>可见细胞器在细胞质中占了相当大的空间，胞质并不是一袋稀薄的液体。</p>
+<h3 id="解题应用-这种酶在哪里">解题应用：这种酶在哪里？</h3>
+<p><strong>问题：</strong> 研究者温和地破碎细胞，再用<strong>差速离心法</strong>逐步提高转速，依次分离出细胞核、线粒体等较大结构和微粒体（内质网碎片等），最后剩下上清液。某种酶的活性分布如下：</p>
+<p>| 组分 | 占总活性比例 | |---|---| | 细胞核沉淀 | 3% | | 线粒体沉淀 | 6% | | 微粒体沉淀 | 4% | | 最终上清液 | 87% |</p>
+<p>该酶最可能位于何处？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断上清液的成分。</strong> 经超速离心后，细胞器和较大颗粒已基本沉降，上清液主要是胞质溶胶。</li>
+<li><strong>寻找活性富集处。</strong> 87% 的活性在上清液中，说明该酶很可能是胞质溶胶酶。</li>
+<li><strong>解释少量信号。</strong> 沉淀中的活性可能来自未破碎的细胞或残留的上清液。</li>
+<li><strong>设计验证。</strong> 洗涤各沉淀后重新测定。若沉淀中的活性明显下降，则支持“污染”这一解释。</li>
+<p><strong>举一反三：</strong> 如果破碎方法过于剧烈，线粒体破裂，基质中的酶也会释放到上清液中，造成误判。因此应同时检测已知的标志酶（如线粒体基质的柠檬酸合酶）：若它也大量出现在上清液中，就不能仅凭这组数据断定目标酶位于胞质溶胶。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

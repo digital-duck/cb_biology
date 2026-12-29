@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="thermoreceptor">Thermoreceptor</h2>
-<p>A thermoreceptor is a sensory receptor that detects changes in temperature and converts that thermal information into electrical signals the nervous system can interpret. Thermoreceptors are distributed across several tissues: free nerve endings in the dermis of the skin sense the external environment, while receptors embedded in skeletal muscle, the liver, and the hypothalamus monitor the body's internal ("core") temperature. This dual placement—peripheral and central—allows the body to compare skin temperature against core temperature and respond appropriately, a process central to thermoregulation.</p>
-<p><strong>Worked example.</strong> Cutaneous thermoreceptors are broadly split into two functional classes: cold receptors, which fire most actively between about 10°C and 35°C and peak around 25°C, and warm receptors, which fire between about 30°C and 45°C and peak near 40°C. Beyond roughly 45°C or below about 10°C, separate nociceptors (pain receptors) take over, which is why extreme heat or cold is perceived as painful rather than simply "hot" or "cold." Suppose you step from a warm shower (40°C water) into a 20°C bathroom. Your dermal cold receptors, previously quiet, begin firing rapidly, sending signals via afferent neurons to the hypothalamus. Simultaneously, internal thermoreceptors in the liver and skeletal muscle report that core temperature is still normal (37°C). The hypothalamus integrates both signals and triggers shivering (skeletal muscle contraction to generate heat) and peripheral vasoconstriction (reducing blood flow to skin to limit heat loss), even though core temperature hasn't actually dropped yet—the skin signal alone is enough to trigger a protective, anticipatory response.</p>
-<p><strong>Problem-solving application.</strong> This layered detection system explains several clinical and everyday observations. Consider a patient with a fever: their hypothalamic "set point" has been raised by pyrogens, so even though their actual body temperature is elevated, their hypothalamus interprets it as "too cold" relative to the new set point, producing shivering and a felt sense of chills despite an already-high temperature. Understanding thermoreceptor logic lets you predict this seemingly paradoxical symptom: the discrepancy is not between actual and normal temperature, but between actual temperature and the (abnormally raised) set point the hypothalamus is using for comparison. Similarly, this framework explains why localized skin cooling (an ice pack) can reduce a fever's felt discomfort without changing core temperature at all—it only quiets the peripheral cold receptors driving the shivering reflex.</p>
+<p><strong>Definition.</strong> A <strong>thermoreceptor</strong> is a sensory receptor, typically a specialized free nerve ending or temperature-sensitive neuron, that changes its firing rate when temperature changes. Those in the skin monitor surface temperature and give early warning of environmental change. Those in the hypothalamus (a control region of the brain), liver, skeletal muscles and other deep tissues monitor internal (core) temperature.</p>
+<p>Some thermoreceptors respond to warming and others to cooling. Many rely on membrane channel proteins that open in particular temperature ranges; some cold-sensitive channels also open in response to menthol, which is why mint feels cool. Thermoreceptors respond strongly to <em>changes</em> in temperature, and their response then partly fades, so a warm bath soon feels less hot.</p>
+<p>The hypothalamus combines these signals, compares them with a target temperature near $37\,^\circ\text{C}$, and directs responses that oppose any departure from it.</p>
+<pre class="mermaid">flowchart LR
+    A[Temperature change] --> B[Skin thermoreceptors]
+    A --> C[Core thermoreceptors]
+    B --> D[Hypothalamus]
+    C --> D
+    D --> E[Blood vessels, sweat glands, muscles]
+    E --> F[Heat lost, conserved, or produced]
+    F -.Counteracts the change.-> C</pre>
+<p><em>Skin and core signals converge on the hypothalamus, whose responses counteract the temperature change.</em></p>
+<p><strong>Worked example.</strong> You step from a $22\,^\circ\text{C}$ room into $2\,^\circ\text{C}$ air. Trace the response.</p>
+<li><strong>Stimulus:</strong> Skin temperature drops quickly, while core temperature is still normal.</li>
+<li><strong>Detection:</strong> Cold-sensitive receptors in the skin increase their firing rate.</li>
+<li><strong>Integration:</strong> The hypothalamus receives this signal before core temperature has fallen.</li>
+<li><strong>Response:</strong> Skin blood vessels constrict, reducing heat loss, and shivering may begin, increasing heat production.</li>
+<p>The body is acting before its core has cooled. Core thermoreceptors then report whether the response is sufficient.</p>
+<p><strong>Problem-solving application.</strong> A runner on a hot day has flushed skin and is sweating heavily. After pouring cold water over their skin, they feel cooler, but their core temperature is still $39\,^\circ\text{C}$. Should they resume hard exercise?</p>
+<p><em>Approach:</em> Identify what each group of thermoreceptors is reporting. The water cools the skin, so cold-sensitive receptors fire more and warm-sensitive receptors fire less, improving the <em>sensation</em> of comfort. Core receptors still detect an elevated temperature because deep tissues have not yet lost the excess heat. Comfort is therefore a poor indicator of safety. The runner should stop, continue cooling, and be checked for heat illness, especially if confusion or dizziness appears.</p>
+<p><strong>Try it:</strong> A fever raises the hypothalamus's target to $39\,^\circ\text{C}$ while core temperature is still $37\,^\circ\text{C}$. Predict whether the person will shiver or sweat. (They will shiver: relative to the new target, the body is "too cold.")</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

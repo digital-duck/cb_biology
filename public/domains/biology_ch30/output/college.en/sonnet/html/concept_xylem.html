@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="xylem">Xylem</h2>
-<p>Xylem is the plant tissue responsible for transporting water and dissolved minerals upward from the roots to the stems, leaves, and reproductive structures. It is one of two long-distance transport tissues in vascular plants (the other, phloem, moves sugars). Xylem is composed of several cell types: tracheids and vessel elements, which are dead, hollow, lignin-reinforced cells that form the actual water-conducting pipeline, and xylem parenchyma, which are living cells that store nutrients and assist in lateral transport and repair. Because the conducting cells are dead at maturity, water moves through xylem passively — it does not require the plant to spend metabolic energy pumping it.</p>
-<p><strong>Worked example.</strong> Consider a 20-meter-tall tree. How does water reach the topmost leaves without a pump? The answer lies in three linked physical mechanisms operating through the xylem's tube network. First, transpiration — the evaporation of water from leaf pores (stomata) — creates a region of low pressure (negative water potential) at the top of the plant. Second, because water molecules hydrogen-bond to each other (cohesion) and to the cellulose walls of the xylem (adhesion), the water column can be pulled upward as a continuous, unbroken thread rather than breaking into droplets. Third, root pressure from active mineral uptake gives an initial push at the base. Together, these three effects are known as the cohesion-tension mechanism, and they explain why a tree does not need a heart-like pump: the "pull" from evaporating leaves is transmitted the entire length of the plant through the connected water column, much like sipping a drink through a very long, very thin straw where surface tension keeps the liquid column from separating.</p>
-<p><strong>Problem-solving application.</strong> Suppose a botanist finds that a plant wilts severely on a hot day but recovers fully once shaded. This points to transpiration outpacing water uptake — the low pressure at the leaves is being generated faster than roots and xylem vessels can supply water, causing xylem tension to rise until the plant loses turgor. A useful diagnostic question for students: if a xylem vessel is severed or air enters it (an air embolism), transport in that vessel stops permanently, because the continuous water column — the basis of cohesion-tension — is broken. This is why understanding xylem structure matters practically: drought stress, freezing (which can introduce air bubbles as ice thaws), and vascular disease all disrupt plant function specifically by interrupting this unbroken column, not by damaging the plant's "pump," since none exists.</p>
+<p><strong>Xylem</strong> is the plant tissue that carries water and dissolved minerals from the roots to the rest of the plant. It has two kinds of conducting cells, both dead and hollow at maturity, with walls strengthened by lignin:</p>
+<li><strong>Tracheids</strong> are narrow, tapered cells. Water passes between them through thin regions called pits.</li>
+<li><strong>Vessel elements</strong> are wider cells joined end to end, with perforated end walls, forming continuous tubes called vessels. They are characteristic of flowering plants.</li>
+<p>Living <strong>xylem parenchyma</strong> cells store materials and move solutes into and out of the conducting cells. Xylem often also contains supportive fibers.</p>
+<p>According to the <strong>cohesion–tension theory</strong>, evaporation from leaves (transpiration) creates tension that pulls water upward. Hydrogen bonds hold water molecules together (cohesion) and attract them to vessel walls (adhesion). Water moves toward lower (more negative) water potential, $\Psi$, so the plant spends no ATP directly on lifting it.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Soil around a 30 m tree has $\Psi = -0.3$ MPa, and its leaves have $\Psi = -1.5$ MPa. Can water reach the top?</p>
+<p>The available difference is</p>
+$$\Delta\Psi = -0.3 - (-1.5) = 1.2 \text{ MPa}$$
+<p>Gravity alone requires about $0.01$ MPa per meter, or $0.3$ MPa for 30 m. This leaves $0.9$ MPa to overcome friction in the xylem and drive flow. Water can therefore move upward, provided the water columns remain unbroken.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Plant A has vessels of radius $20\ \mu\text{m}$, and plant B has vessels of radius $40\ \mu\text{m}$. Compare their water transport and drought risk.</p>
+<p><strong>Flow:</strong> For a narrow tube under the same pressure gradient, Poiseuille's law gives flow rate $Q \propto r^4$. Therefore,</p>
+$$\frac{Q_B}{Q_A} = \left(\frac{40}{20}\right)^4 = 16$$
+<p>One B vessel carries as much as 16 A vessels, while occupying the cross-sectional area of only four.</p>
+<p><strong>Risk:</strong> Under high tension, air can be drawn into a conduit and form a bubble (<strong>embolism</strong>) that blocks flow. Losing one wide vessel removes far more capacity than losing one narrow conduit. Wider vessels are also often more vulnerable to freezing-induced embolism. Drought vulnerability depends strongly on pit structure, so radius alone cannot predict it.</p>
+<p><strong>Conclusion:</strong> B has the advantage when water is plentiful and demand is high. A spreads transport across more conduits to achieve the same flow, which provides backup if some become blocked. When solving similar problems, weigh both <em>efficiency</em> and <em>safety</em>.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

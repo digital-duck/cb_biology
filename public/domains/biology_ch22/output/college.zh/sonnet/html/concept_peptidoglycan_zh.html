@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peptidoglycan | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="peptidoglycan">Peptidoglycan</h2>
+<p><strong>定义</strong>　肽聚糖（peptidoglycan）是细菌细胞壁的主要结构成分，是一张由糖链和短肽交织成的网状大分子。</p>
+<li><strong>糖链</strong>：N-乙酰葡糖胺（NAG）与N-乙酰胞壁酸（NAM）交替排列，以 β-1,4 糖苷键连接。</li>
+<li><strong>肽链</strong>：连在NAM上，含有蛋白质中少见的D-型氨基酸。新合成的前体是五肽，末端为 D-Ala-D-Ala。</li>
+<li><strong>交联</strong>：转肽酶（青霉素结合蛋白，PBP）把一条肽链第4位的 D-Ala 连到相邻肽链第3位的氨基酸上（直接连接或经肽桥），同时释放末端的 D-Ala。</li>
+<p>糖链提供长度方向的强度，肽交联把各条链连成整体，使细胞能承受内部渗透压而不破裂。革兰氏阳性菌的肽聚糖层厚；革兰氏阴性菌的很薄，外面还有一层外膜。</p>
+<p><strong>例题</strong>　某段肽聚糖含1000个 NAG–NAM 二糖单位，每个单位带一条五肽。若其中40%的肽链作为“供体”参与转肽反应，会形成多少个交联？释放多少个 D-Ala？（忽略其他修剪酶。）</p>
+<p><strong>解</strong>　每个供体肽链形成一个交联，并失去一个末端 D-Ala：</p>
+$$N_{\text{交联}} = 1000 \times 40\% = 400$$
+<p>因此形成400个交联，释放400个 D-Ala。注意“受体”肽链在这一步中不会因此失去氨基酸。</p>
+<p><strong>解题应用</strong>　分析作用于细胞壁的物质时，先问两个问题：它破坏的是哪个部位？细菌处于什么环境？</p>
+<p>| 物质 | 作用部位 | 后果 | |---|---|---| | 溶菌酶 | 水解 NAM 与 NAG 间的 β-1,4 键 | 切断已有的糖链 | | 青霉素 | 抑制转肽酶 | 新壁无法交联 | | 万古霉素 | 结合 D-Ala-D-Ala | 阻碍肽聚糖的聚合与交联 |</p>
+<p><strong>情境题</strong>：用溶菌酶分别处理悬浮在纯水和等渗蔗糖溶液中的革兰氏阳性菌，结果有何不同？</p>
+<p><strong>分析</strong>：两种情况下细胞壁都被降解。在纯水中，水大量进入细胞，细胞膜无法独自承受压力，细胞裂解；在等渗溶液中，水没有净流入，细胞存活，变成球形的<strong>原生质体</strong>。</p>
+<p><strong>举一反三</strong>：青霉素主要杀死正在生长的细菌，因为生长中的细胞不断切开旧壁、插入新材料，此时交联受阻就会留下薄弱点。支原体没有细胞壁，所以青霉素对它无效。人体细胞不含肽聚糖，这正是此类抗生素具有选择毒性的重要原因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

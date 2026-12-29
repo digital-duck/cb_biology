@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endomembrane System | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endomembrane-system-内膜系统">Endomembrane System（内膜系统）</h2>
+<p><strong>定义</strong>　内膜系统是真核细胞中一组在结构或功能上相互联系的膜结构，包括核膜、内质网（ER）、高尔基体、溶酶体、囊泡和质膜。它们通过直接相连或囊泡运输，共同完成脂质和蛋白质的合成、修饰、分选、包装与运输。线粒体和叶绿体通常不归入该系统。</p>
+<p>各部分分工如下：</p>
+<li><strong>粗面内质网</strong>：附着核糖体，合成分泌蛋白、膜蛋白等，并进行蛋白质折叠和初步糖基化。</li>
+<li><strong>光面内质网</strong>：合成脂质、解毒、储存 $Ca^{2+}$。</li>
+<li><strong>高尔基体</strong>：从顺面接收物质，进一步修饰和分选，再从反面发出。</li>
+<li><strong>溶酶体</strong>：在酸性环境（pH 约 4.5–5）中消化大分子和衰老细胞器。</li>
+<pre class="mermaid">flowchart LR
+    A[核膜] --- B[粗面内质网]
+    B --- C[光面内质网]
+    B -->|运输囊泡| D[高尔基体]
+    C -->|运输囊泡| D
+    D -->|分泌囊泡| E[质膜]
+    D -->|囊泡| F[溶酶体]
+    E -->|内吞囊泡| F</pre>
+<p><em>图示：实线表示膜的直接连续，箭头表示囊泡运输的主要方向。</em></p>
+<p><strong>例题</strong>　胰腺细胞分泌胰岛素。请写出胰岛素从合成到释放的路径。</p>
+<p><strong>解答</strong>：胰岛素是分泌蛋白，因此：</p>
+<li>核糖体开始翻译，信号肽将其引导至粗面内质网，肽链进入内质网腔。</li>
+<li>在内质网中切除信号肽、折叠并形成二硫键，得到胰岛素原。</li>
+<li>囊泡将胰岛素原运至高尔基体，经分选后装入分泌囊泡。</li>
+<li>在分泌囊泡中，胰岛素原被切割为成熟胰岛素。</li>
+<li>血糖升高时，囊泡与质膜融合，通过胞吐释放胰岛素。</li>
+<p><strong>解题应用</strong>　用放射性氨基酸短暂标记细胞（脉冲），再换成未标记氨基酸（追踪），可以判断蛋白质的移动顺序。</p>
+<p><strong>问题</strong>：某突变细胞中，放射性信号先出现在粗面内质网，之后长时间堆积在内质网与高尔基体之间的小囊泡中。故障最可能在哪一步？</p>
+<p><strong>分析思路</strong>：</p>
+<li>信号出现在内质网，说明翻译和进入内质网基本正常。</li>
+<li>囊泡已经形成，说明从内质网出芽基本正常。</li>
+<li>信号未进入高尔基体，说明问题最可能在<strong>囊泡与高尔基体的识别、锚定或融合</strong>，例如相关的 SNARE 蛋白或拴系因子缺陷。</li>
+<p><strong>自测</strong>：如果囊泡融合时，原本朝向内质网腔的糖链最终到达质膜，它应朝向哪一侧？答案是<strong>细胞外侧</strong>。囊泡出芽和融合保持膜的拓扑方向，内质网腔在拓扑学上等同于细胞外部。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

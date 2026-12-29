@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Types And Function | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-types-and-function">Rna Types And Function</h2>
+<p><strong>RNA (ribonucleic acid)</strong> is a usually single-stranded nucleic acid built from nucleotides containing ribose and the bases A, U, G, and C. Several types cooperate to express genes:</p>
+<p>| Type | Role | |---|---| | <strong>mRNA</strong> (messenger) | Carries the coding sequence from DNA to the ribosome, read in three-base <strong>codons</strong> | | <strong>tRNA</strong> (transfer) | Delivers amino acids; its <strong>anticodon</strong> base-pairs with an mRNA codon | | <strong>rRNA</strong> (ribosomal) | Forms the ribosome's structural and catalytic core, including the site that makes peptide bonds | | <strong>miRNA</strong> (microRNA) | About 22 nucleotides long; guides a protein complex to target mRNAs, blocking translation or promoting degradation |</p>
+<p>Single-stranded does not mean unstructured. An RNA strand can fold back and pair with itself, giving tRNA its cloverleaf pattern and rRNA its elaborate shape.</p>
+<pre class="mermaid">flowchart LR
+    DNA -->|transcription| mRNA
+    mRNA --> R["Ribosome (rRNA + proteins)"]
+    tRNA -->|amino acids| R
+    R -->|translation| P[Protein]
+    miRNA -.->|represses| mRNA</pre>
+<p><em>How the four RNA types interact during gene expression.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A DNA <strong>template strand</strong> reads 3′-TAC GGA TTC ACT-5′. What protein results?</p>
+<li><strong>Transcribe</strong> using complementary pairing (A→U, T→A, G→C, C→G): 5′-AUG CCU AAG UGA-3′.</li>
+<li><strong>Translate</strong> with the codon table: AUG = Met (start), CCU = Pro, AAG = Lys, UGA = stop.</li>
+<li><strong>Result:</strong> Met–Pro–Lys.</li>
+<p>The tRNA carrying proline has the anticodon 3′-GGA-5′, conventionally written 5′-AGG-3′. No tRNA reads UGA; a protein release factor ends translation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Cells are given an artificial miRNA that is complementary to part of the untranslated region at the 3′ end of an enzyme's mRNA. Enzyme levels fall by 70%. Has the gene's DNA changed, and how could you test how the miRNA works?</p>
+<p><strong>Reasoning:</strong> miRNAs act on RNA after transcription, so the DNA sequence should be unchanged. To distinguish mechanisms, measure both mRNA and protein, comparing against cells given a scrambled control miRNA:</p>
+<li>If mRNA also falls by about 70%, degradation can account for most of the effect.</li>
+<li>If mRNA stays near normal while protein falls, translation is being blocked.</li>
+<li>An intermediate drop in mRNA (say 30%) suggests both. The remaining mRNA is 70% of normal but yields only 30% of normal protein, so output per mRNA is $0.30/0.70 \approx 0.43$ of normal.</li>
+<p>To confirm direct targeting, mutate the binding site. If the miRNA acts there, enzyme levels should recover.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

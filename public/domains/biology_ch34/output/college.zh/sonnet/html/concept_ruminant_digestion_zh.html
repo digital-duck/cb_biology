@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruminant Digestion | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ruminant-digestion">Ruminant Digestion</h2>
+<p><strong>反刍消化</strong>（ruminant digestion）是牛、羊、鹿等草食动物借助四室胃和共生微生物，从富含纤维素的粗饲料中获取营养的过程。动物自身不分泌纤维素酶，分解纤维素要靠瘤胃中的细菌、原虫和真菌。</p>
+<p>食物依次经过：</p>
+<li><strong>瘤胃</strong>：最大的发酵罐。微生物把纤维素水解为糖，再发酵成<strong>挥发性脂肪酸</strong>（乙酸、丙酸、丁酸）。这些酸经瘤胃壁吸收，是动物的主要能量来源。</li>
+<li><strong>网胃</strong>：与瘤胃相通，协助分选食糜。较粗的食团返回口腔重新咀嚼（<strong>反刍</strong>），从而增大微生物的作用面积。</li>
+<li><strong>瓣胃</strong>：吸收水分和部分挥发性脂肪酸。</li>
+<li><strong>皱胃</strong>：相当于单胃动物的胃，分泌胃酸和蛋白酶，消化食糜及随之流下的微生物。微生物蛋白是反刍动物重要的氨基酸来源。</li>
+<h3 id="例题-发酵会产生多少甲烷">例题：发酵会产生多少甲烷？</h3>
+<p>瘤胃发酵可用以下简化反应表示（以葡萄糖代表纤维素的水解产物）：</p>
+$$\text{C}_6\text{H}_{12}\text{O}_6+2\text{H}_2\text{O}\rightarrow 2\,\text{乙酸}+2\text{CO}_2+4\text{H}_2$$
+$$\text{C}_6\text{H}_{12}\text{O}_6+2\text{H}_2\rightarrow 2\,\text{丙酸}+2\text{H}_2\text{O}$$
+$$\text{C}_6\text{H}_{12}\text{O}_6\rightarrow \text{丁酸}+2\text{CO}_2+2\text{H}_2$$
+<p>产甲烷古菌利用氢气：$4\text{H}_2+\text{CO}_2\rightarrow\text{CH}_4+2\text{H}_2\text{O}$。</p>
+<p><strong>问</strong>：某牛瘤胃产生乙酸、丙酸、丁酸分别为 65、20、15 mol。若剩余氢气全部用于产甲烷，可生成多少甲烷？</p>
+<p><strong>解</strong>：按化学计量比计算氢气收支：</p>
+<li>生成乙酸释放：$65\times 2=130$ mol</li>
+<li>生成丙酸消耗：$20\times 1=20$ mol</li>
+<li>生成丁酸释放：$15\times 2=30$ mol</li>
+<p>净氢气为 $130-20+30=140$ mol，因此甲烷为 $140/4=35$ mol。</p>
+<h3 id="解题应用-调整饲料能减排吗">解题应用：调整饲料能减排吗？</h3>
+<p><strong>问</strong>：增加精饲料后，三种酸变为 50、35、15 mol。甲烷如何变化？这样做有什么风险？</p>
+<p><strong>分析</strong>：净氢气为 $100-35+30=95$ mol，甲烷为 $23.75$ mol，比原来减少约 32%。两种情况消耗的葡萄糖都是 57.5 mol，因此差异完全来自发酵类型：丙酸生成会消耗氢气，与产甲烷过程“争夺”原料。甲烷既是温室气体，也代表饲料能量的损失。</p>
+<p>但精饲料并非越多越好。淀粉发酵很快，酸可能积累过多，使瘤胃 pH 下降，抑制纤维分解菌，引起<strong>瘤胃酸中毒</strong>。实际配方必须保留足够的粗纤维，以刺激反刍和唾液分泌，而唾液中的碳酸氢盐能缓冲胃酸。</p>
+<p><strong>解题要点</strong>：遇到反刍动物营养问题，先问“微生物得到了什么底物”，再推断产物、pH 和动物所受的影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

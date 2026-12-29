@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ploidy | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ploidy-染色体倍性">Ploidy（染色体倍性）</h2>
+<p><strong>定义</strong>：倍性（ploidy）指一个细胞中完整染色体组的套数。一个染色体组包含该物种每种染色体各一条，其条数记为 $n$。人类 $n=23$。体细胞通常是<strong>二倍体</strong>（$2n=46$），每种染色体有两条同源染色体，分别来自父方和母方。配子（精子、卵细胞）是<strong>单倍体</strong>（$n=23$）。具有三套或更多染色体组的称为<strong>多倍体</strong>，例如普通小麦是六倍体（$6n=42$）。</p>
+<p>需要区分两个概念：倍性数的是染色体组的<strong>套数</strong>，而不是 DNA 分子数。DNA 复制后，每条染色体由两条姐妹染色单体组成，但着丝粒仍连接着它们，染色体数目不变，细胞仍是 $2n$。</p>
+<p><strong>例题</strong>：果蝇体细胞 $2n=8$。求下列细胞的染色体数和 DNA 分子数（只考虑核 DNA）。</p>
+<p>| 细胞 | 倍性 | 染色体数 | DNA 分子数 | |---|---|---|---| | G1 期体细胞 | $2n$ | 8 | 8 | | G2 期体细胞 | $2n$ | 8 | 16 | | 减数第一次分裂结束后的子细胞 | $n$ | 4 | 8 | | 精子 | $n$ | 4 | 4 |</p>
+<p>关键在于：减数第一次分裂分离<strong>同源染色体</strong>，使倍性减半；减数第二次分裂分离<strong>姐妹染色单体</strong>，倍性不变。</p>
+<p><strong>解题应用</strong>：香蕉的许多食用品种是三倍体（$3n=33$）。为什么它们几乎不结种子？</p>
+<li><strong>求 $n$</strong>：$n = 33 \div 3 = 11$，即每种染色体有 3 条。</li>
+<li><strong>分析减数分裂</strong>：同源染色体需要配对并平均分配，但 3 条无法均分，通常一个子细胞得 2 条，另一个得 1 条。</li>
+<li><strong>估算概率</strong>：假设每组的 3 条同源染色体独立地按 2:1 随机分开，那么某个指定子细胞要得到完整的一套（每种恰好 1 条），概率为 $(1/2)^{11}$；得到完整的两套，概率同样是 $(1/2)^{11}$。因此配子染色体组成平衡的概率为</li>
+$$2\times\left(\tfrac{1}{2}\right)^{11}=\tfrac{1}{1024}\approx 0.1\%$$
+<li><strong>结论</strong>：绝大多数配子的染色体数目不平衡，难以形成可育种子，所以这类香蕉主要靠营养繁殖。</li>
+<p><strong>解题要点</strong>：遇到倍性问题，先确定 $n$，再数每种染色体有几条，最后判断分裂过程中分开的是同源染色体还是姐妹染色单体。</p>
+<pre class="mermaid">flowchart TD
+    A["二倍体生殖母细胞 2n=8"] -->|"DNA复制"| B["2n=8，DNA分子16个"]
+    B -->|"减数第一次分裂：同源染色体分离"| C["两个子细胞，各 n=4，DNA分子8个"]
+    C -->|"减数第二次分裂：姐妹染色单体分离"| D["四个配子，各 n=4，DNA分子4个"]
+    D -->|"受精：两个配子结合"| E["受精卵 2n=8"]</pre>
+<p><em>图示：以果蝇为例，减数分裂使倍性由 $2n$ 减为 $n$，受精再恢复为 $2n$。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

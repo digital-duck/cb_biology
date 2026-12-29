@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antibody | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antibody">Antibody</h2>
+<p><strong>定义</strong></p>
+<p>抗体（antibody）又称免疫球蛋白（immunoglobulin, Ig），是机体受抗原刺激后，由浆细胞（活化 B 细胞分化而来）分泌的蛋白质。它通过特异性结合抗原来介导体液免疫。</p>
+<p>典型抗体单体呈"Y"形，由两条相同的重链和两条相同的轻链经二硫键连接而成：</p>
+<li><strong>可变区</strong>：位于"Y"两臂末端，构成两个抗原结合位点，决定特异性。</li>
+<li><strong>恒定区</strong>：决定抗体类别（IgG、IgM、IgA、IgE、IgD）及效应功能；其柄部称为 Fc 段。</li>
+<p>抗体本身通常不直接"杀死"病原体，而是通过<strong>中和</strong>（阻止病毒或毒素结合细胞受体）、<strong>调理</strong>（标记目标，促进吞噬）、<strong>凝集</strong>和<strong>激活补体</strong>来帮助清除抗原。</p>
+<pre class="mermaid">flowchart LR
+    A[抗原] --> B[B细胞活化]
+    T[辅助性T细胞] --> B
+    B --> C[浆细胞]
+    B --> M[记忆B细胞]
+    C --> D[分泌抗体]
+    D --> E[中和]
+    D --> F[调理吞噬]
+    D --> G[激活补体]
+    M -->|再次遇到抗原| C</pre>
+<p><em>图示：抗体的产生过程及主要效应功能。</em></p>
+<p><strong>例题</strong></p>
+<p><strong>问题</strong>：某患者血清中针对某病毒的 IgM 很高，IgG 几乎检测不到；两周后 IgG 明显升高。这说明什么？</p>
+<p><strong>分析</strong>：</p>
+<li>初次免疫应答中，IgM 最先出现。</li>
+<li>随后发生类别转换，IgG 逐渐增多。类别转换只改变重链恒定区，抗原特异性保持不变。</li>
+<li>结论：患者很可能处于该病毒的近期初次感染。若是再次感染，通常 IgG 会迅速大量上升。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>情境</strong>：一种 IgG 单体有 2 个抗原结合位点。现有 $3.0\times10^{12}$ 个 IgG 分子，最多能结合多少个抗原表位？若换成同样数量的五聚体 IgM 呢？</p>
+<p><strong>解答</strong>：</p>
+$$N_{\text{IgG}} = 3.0\times10^{12}\times 2 = 6.0\times10^{12}$$
+<p>五聚体 IgM 理论上有 $5\times2=10$ 个结合位点：</p>
+$$N_{\text{IgM}} = 3.0\times10^{12}\times 10 = 3.0\times10^{13}$$
+<p>注意这只是理论上限。由于空间位阻，IgM 结合大型抗原时往往无法同时用满 10 个位点。不过多点结合仍使它具有很强的总结合力（亲合力），特别擅长凝集病原体。</p>
+<p><strong>思考</strong>：破伤风高危伤口患者若免疫史不明，为何除接种疫苗外还要注射抗毒素抗体？</p>
+<p><strong>提示</strong>：注射现成抗体属于<strong>被动免疫</strong>，起效快但维持时间短；疫苗诱导<strong>主动免疫</strong>，起效较慢，但能形成免疫记忆。两者分别解决"眼前防护"和"长期防护"的问题。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

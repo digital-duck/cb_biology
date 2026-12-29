@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cytokinesis | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cytokinesis">Cytokinesis</h2>
+<p><strong>胞质分裂</strong>（cytokinesis）是将一个细胞的细胞质分开、形成两个子细胞的过程。有丝分裂分配的是细胞核中的染色体，胞质分裂分开的则是整个细胞。它通常始于后期末段，与末期重叠。</p>
+<p>动植物细胞的分裂方式不同：</p>
+<li><strong>动物细胞</strong>：赤道面处的细胞膜下方形成由肌动蛋白丝和肌球蛋白 II 组成的<strong>收缩环</strong>。肌球蛋白拉动肌动蛋白丝，使环像拉紧袋口的绳子一样收缩，产生<strong>分裂沟</strong>，细胞<strong>由外向内</strong>缢裂。</li>
+<li><strong>植物细胞</strong>：坚硬的细胞壁使细胞难以缢缩。来自高尔基体的囊泡沿<strong>成膜体</strong>（以微管为主的结构）运到细胞中央，融合成<strong>细胞板</strong>。细胞板<strong>由内向外</strong>扩展，最终与原有的细胞膜和细胞壁相连。</li>
+<h3 id="例题">例题</h3>
+<p>人的一个体细胞（$2n=46$）在细胞松弛素 B（抑制肌动蛋白聚合）中完成一次 DNA 复制和有丝分裂。结果如何？</p>
+<p><strong>分析步骤：</strong></p>
+<li>判断药物作用对象：肌动蛋白受抑制，收缩环无法正常形成。</li>
+<li>判断哪些过程不受直接影响：纺锤体由微管构成，染色体仍可正常分离。</li>
+<li>计算结果：得到<strong>1 个双核细胞</strong>，每个核有 46 条染色体，全细胞共 92 条。</li>
+<p>若以 $C$ 表示一个单倍染色体组的 DNA 含量，则每个核为 $2C$，全细胞为 $4C$。可见，有丝分裂完成并不代表细胞数目一定增加。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到胞质分裂的实验题，可依次问三个问题：细胞核是否分开？细胞质是否分开？被干扰的是哪种结构？</p>
+<p><strong>练习：</strong>研究者用某药物处理植物根尖，发现分生区出现许多双核细胞，染色体分离看起来正常。该药物更可能阻断了纺锤体形成，还是高尔基体囊泡运输？</p>
+<p><strong>解答：</strong>更可能是囊泡运输。两个细胞核已经形成，说明染色体分离基本未受影响；细胞没有分开，提示细胞板缺乏膜和细胞壁物质。若纺锤体被破坏，染色体通常无法正常分到两极，不会呈现上述结果。要进一步验证，可用荧光标记追踪高尔基体囊泡，观察它们能否到达赤道区并融合。</p>
+<p><strong>易错提醒：</strong>植物细胞也含有肌动蛋白，但它们主要依靠细胞板分裂，而不是靠收缩环缢裂。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

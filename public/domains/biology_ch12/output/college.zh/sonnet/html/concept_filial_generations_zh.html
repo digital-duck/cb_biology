@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filial Generations | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="filial-generations">Filial Generations</h2>
+<p><strong>子代世代</strong>（filial generations，filial 源自拉丁语“儿女”）是遗传杂交实验中用来标记先后各代的一套记号：</p>
+<li><strong>P0（亲本代）</strong>：实验起始的两个亲本，通常是具有相对性状的<strong>纯种</strong>（true-breeding，即自交后代性状稳定不变的纯合子）。</li>
+<li><strong>F1（子一代）</strong>：P0 个体杂交产生的后代。</li>
+<li><strong>F2（子二代）</strong>：F1 自花受粉（或 F1 个体之间相互交配）产生的后代。</li>
+<p>继续自交，依次得到 F3、F4 等。需要注意，F2 特指由 F1 自交或互交得到的后代；F1 与亲本回交的后代不能称为 F2。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆高茎（$T$）对矮茎（$t$）为显性。纯种高茎与纯种矮茎杂交，求 F1 和 F2 的表型。</p>
+<p><strong>P0 → F1</strong>：$TT \times tt$。两亲本分别只产生 $T$ 和 $t$ 配子，所以 F1 全部为 $Tt$，表现为高茎。</p>
+<p><strong>F1 → F2</strong>：$Tt \times Tt$。每个亲本产生 $T$、$t$ 配子的概率各为 $\frac{1}{2}$：</p>
+<p>| | $T$ | $t$ | |---|---|---| | $T$ | $TT$ | $Tt$ | | $t$ | $Tt$ | $tt$ |</p>
+<p>F2 基因型比为 $TT:Tt:tt = 1:2:1$，表型比为高茎 : 矮茎 $= 3:1$。矮茎在 F1 中消失、在 F2 中重现，说明隐性等位基因并未被“融合”或丢失。孟德尔实际得到 787 株高茎和 277 株矮茎，比值约为 $2.84:1$，接近理论预期。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：让上述 F2 中的所有高茎植株分别自交，假设每株产生的种子数相同，F3 中矮茎占多少？</p>
+<p><strong>第一步：确定被选群体。</strong> 已知植株为高茎，即排除了 $tt$。因此其中 $TT$ 占 $\frac{1}{3}$，$Tt$ 占 $\frac{2}{3}$（而不是 $\frac{1}{2}$）。</p>
+<p><strong>第二步：分别计算后代。</strong> $TT$ 自交不产生矮茎；$Tt$ 自交产生矮茎的概率为 $\frac{1}{4}$。</p>
+<p><strong>第三步：加权求和。</strong></p>
+$$P(tt)=\frac{1}{3}\times 0+\frac{2}{3}\times\frac{1}{4}=\frac{1}{6}$$
+<p>所以 F3 中矮茎占 $\frac{1}{6}$，高茎占 $\frac{5}{6}$。</p>
+<p><strong>解题要点</strong>：先写清每一代由谁与谁交配；如果题目筛选了某种表型，必须先在筛选后的群体中重新计算各基因型比例，再推算下一代。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

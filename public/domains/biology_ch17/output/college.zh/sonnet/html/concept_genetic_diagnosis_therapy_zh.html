@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Diagnosis Therapy | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-diagnosis-therapy">Genetic Diagnosis Therapy</h2>
+<p><strong>基因诊断与基因治疗</strong>包含两个相衔接的步骤。<strong>基因诊断</strong>是通过分析DNA或RNA，判断个体是否携带致病变异，常用方法有PCR扩增、限制性酶切、核酸探针杂交和DNA测序。<strong>基因治疗</strong>是将功能正常的基因导入患者细胞，或直接修复缺陷基因（如CRISPR-Cas9），以治疗遗传病。导入方式分两种：<strong>体外法</strong>（取出细胞，改造后回输）和<strong>体内法</strong>（载体直接注入体内）。目前临床应用针对体细胞，改变不会遗传给后代。</p>
+<h3 id="例题">例题</h3>
+<p>镰状细胞贫血为常染色体隐性遗传病，由β-珠蛋白基因的一个点突变引起（密码子GAG变为GTG）。该突变恰好破坏了限制酶MstII的一个识别位点。</p>
+<p>设探针覆盖的区域中，正常等位基因被切成 1.15 kb 和 0.20 kb 两段，突变等位基因则保留为 1.35 kb 一段。探针能检出这三种片段。某家庭三人的电泳结果如下：</p>
+<p>| 个体 | 条带（kb） | 基因型判断 | |---|---|---| | 甲 | 1.15、0.20 | 纯合正常 | | 乙 | 1.35、1.15、0.20 | 杂合携带者 | | 丙 | 1.35 | 纯合突变（患病） |</p>
+<p><strong>解题关键</strong>：突变使酶切位点消失，因此片段变长；出现三条带说明两种等位基因同时存在。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1</strong>：两名携带者生育，孩子患病的概率是多少？</p>
+<p>设正常基因为 $A$，突变基因为 $a$。$Aa \times Aa$ 的后代比例为 $AA:Aa:aa = 1:2:1$，故患病概率为 $\frac{1}{4}$。若产前诊断已确认胎儿未患病，则其为携带者的条件概率是 $\frac{2}{3}$。</p>
+<p><strong>问题2</strong>：某患者因腺苷脱氨酶（ADA）缺乏而免疫缺陷，应如何设计治疗方案？</p>
+<li><strong>确诊</strong>：测序找出ADA基因的致病变异。</li>
+<li><strong>取细胞</strong>：采集患者的造血干细胞。干细胞能自我更新，疗效可长期维持。</li>
+<li><strong>导入基因</strong>：用改造过的病毒载体（如慢病毒）送入正常ADA基因。</li>
+<li><strong>回输与监测</strong>：检测酶活性和免疫细胞数量，并追踪插入位点。</li>
+<p><strong>思考风险</strong>：整合型载体若插在原癌基因附近，可能激活它并诱发白血病，因此需要评估载体安全性。另外，若致病机制是<strong>显性负效应</strong>（异常蛋白干扰正常蛋白），仅添加正常基因往往不够，还需沉默或编辑突变等位基因。</p>
+<pre class="mermaid">flowchart LR
+    A["基因诊断：找出致病变异"] --> B["采集患者造血干细胞"]
+    B --> C["病毒载体导入正常基因"]
+    C --> D["筛查与扩增细胞"]
+    D --> E["回输患者体内"]
+    E --> F["监测疗效与安全性"]</pre>
+<p><em>图示：体外基因治疗从诊断到随访的基本流程。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

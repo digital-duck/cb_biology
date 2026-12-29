@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="hair-cell">Hair Cell</h2>
-<p>A <strong>hair cell</strong> is a specialized mechanoreceptor found in the inner ear, named for the tuft of hair-like projections, called <strong>stereocilia</strong>, that extends from its apical surface. Hair cells do not fire action potentials themselves; instead, they convert mechanical displacement of their stereocilia into a graded electrical signal, a process called <strong>mechanotransduction</strong>. This same cell type, with only minor structural variations, underlies both hearing (in the cochlea) and balance/motion sensing (in the vestibular organs of the semicircular canals and otolith organs).</p>
-<p>The stereocilia are arranged in rows of increasing height, connected to their neighbors by fine protein filaments. When a sound wave or head movement causes the stereocilia bundle to bend toward its tallest member, these filaments stretch, mechanically pulling open ion channels at the tips of the shorter stereocilia. Potassium and calcium ions flood into the cell, depolarizing it. This depolarization triggers the release of neurotransmitter at the base of the hair cell, exciting an adjacent sensory neuron whose axon carries the signal into the brain via the auditory or vestibular nerve. Bending in the opposite direction closes the channels, hyperpolarizing the cell and reducing neurotransmitter release. This bidirectional response allows hair cells to encode not just the presence of stimulation but its direction — critical for localizing sound and detecting the direction of head rotation or tilt.</p>
-<p><strong>Worked example:</strong> Suppose a hair cell bundle is displaced by 100 nanometers toward the tallest stereocilium. Because the mechanotransduction channels open within microseconds of this stretching, the resulting receptor potential change is far faster than the millisecond-scale signaling typical of channels gated by intracellular chemical messengers (as in photoreceptors, by contrast). This speed is what allows the auditory system to track sound frequencies up to 20 kHz — a chemical cascade could not keep pace.</p>
-<p><strong>Problem-solving application:</strong> Clinically, hair cells are irreplaceable in humans; once destroyed by loud noise, ototoxic drugs, or aging, hearing loss is permanent because mammalian hair cells do not regenerate. This explains why cochlear implants bypass hair cells entirely, electrically stimulating the auditory nerve directly, and why hearing-protection guidelines emphasize <em>prevention</em> — limiting decibel-time exposure — over treatment, since no biological repair mechanism exists to fall back on.</p>
+<p>A <strong>hair cell</strong> is a sensory cell in the inner ear that converts mechanical bending into an electrical signal, serving both hearing and balance. On top sits a bundle of hair-like projections arranged in rows of increasing height. Fine protein threads join each shorter projection to its taller neighbor, and pulling on a thread tugs open an ion channel.</p>
+<p>Bending the bundle <strong>toward the tallest row</strong> tightens the threads and opens more channels. Positive ions, mainly $\text{K}^+$, flow in from the surrounding fluid and depolarize the cell. This lets $\text{Ca}^{2+}$ enter, increasing neurotransmitter release onto sensory neurons. Bending <strong>away</strong> slackens the threads, closes channels, and reduces release. Because some channels are open at rest, one cell can signal both directions of movement. The hair cell produces graded potentials, and the neurons fire the action potentials.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Why does $\text{K}^+$ <em>enter</em> a hair cell, when it usually leaves cells?</strong></p>
+<p>In the hearing organ, the fluid around the bundle is rich in $\text{K}^+$, so concentrations inside and outside are similar and there is little concentration gradient. The driving force is therefore mainly electrical. This fluid sits near $+80\ \text{mV}$ and the cell interior near $-60\ \text{mV}$, both measured relative to ordinary extracellular fluid. The potential difference across the channel is</p>
+$$\Delta V = V_{\text{inside}} - V_{\text{fluid}} = -60 - (+80) = -140\ \text{mV}$$
+<p>The negative sign means positive ions are strongly pulled inward.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A drug lowers the fluid's potential from $+80$ to $+20\ \text{mV}$. Assume the cell stays at $-60\ \text{mV}$ and the same number of channels open. What happens to hearing?</p>
+<p><strong>Solution:</strong></p>
+<li>Find the new driving force: $-60 - (+20) = -80\ \text{mV}$.</li>
+<li>Current is proportional to driving force when channel conductance is unchanged: $80/140 \approx 0.57$.</li>
+<li>Interpret: each sound produces only about 57% of the original current. The voltage response shrinks, less neurotransmitter is released in response, and sounds must be louder to be detected.</li>
+<p>The key diagnostic point is that hearing can fail even when hair cells are structurally intact. Certain diuretics ("water pills") can cause temporary hearing loss this way.</p>
+<p><strong>Try it:</strong> Loud noise breaks a cell's connecting threads. Predict the effect of bending its bundle. <em>(Without the threads, movement cannot pull the channels open, so the stimulus produces no electrical response. Restoring the fluid's potential would not help.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

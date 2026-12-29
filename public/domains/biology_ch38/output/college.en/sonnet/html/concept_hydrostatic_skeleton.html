@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydrostatic Skeleton | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hydrostatic-skeleton">Hydrostatic Skeleton</h2>
+<p>A <strong>hydrostatic skeleton</strong> is a fluid-filled compartment, under pressure and enclosed by a flexible body wall, that provides support and transmits muscle force. It is found in sea anemones, nematodes, and earthworms, and the same principle operates in the human tongue and an octopus arm, where the "fluid" is the water within the muscle tissue itself (a <em>muscular hydrostat</em>).</p>
+<p>The key property is that water is nearly incompressible. A sealed compartment can change <strong>shape</strong>, but its <strong>volume</strong> stays essentially constant, so squeezing it in one direction forces it to expand in another. Muscles can only pull, and the fluid lets one muscle group restretch another. In an earthworm:</p>
+<li><strong>Circular muscles</strong> contract, making a segment thinner and longer.</li>
+<li><strong>Longitudinal muscles</strong> contract, making it shorter and wider.</li>
+<p>These two layers act as <strong>antagonists</strong>, much like the biceps and triceps acting across a bony joint.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Model an earthworm segment as a cylinder with radius $r = 3.0$ mm and length $L = 2.0$ mm. Its circular muscles contract, reducing the radius to 2.5 mm. How long does the segment become?</p>
+<p>Because volume is constant,</p>
+$$\pi r_1^2 L_1 = \pi r_2^2 L_2$$
+$$L_2 = L_1\left(\frac{r_1}{r_2}\right)^2 = 2.0\left(\frac{3.0}{2.5}\right)^2 = 2.9\ \text{mm}$$
+<p>A 17% decrease in radius produces a 44% increase in length, because volume depends on the <em>square</em> of the radius.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An earthworm's body is divided by internal walls (septa) into segments. Predict how locomotion would change if these septa were absent.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Identify what is conserved.</strong> With septa, each segment holds a nearly fixed volume of fluid.</li>
+<li><strong>Trace the pressure.</strong> Septa confine a pressure increase largely to the segments whose muscles are contracting.</li>
+<li><strong>Remove the constraint.</strong> Without septa, fluid could flow along the body, and pressure from one region would spread to others, making them bulge wherever muscles were relaxed.</li>
+<li><strong>Predict the outcome.</strong> Independent control of body regions would be reduced. The worm would have difficulty anchoring one section while extending another, so crawling and burrowing by waves of contraction would be less precise.</li>
+<p><strong>Try it:</strong> A nematode has longitudinal muscles but no circular muscles, and its tough, elastic cuticle resists expansion. What movement results when the muscles on only one side contract? <em>(Hint: Consider what can restretch those muscles afterward. The cuticle, fluid pressure, and muscles on the opposite side all play a role.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="viviparity">Viviparity</h2>
-<p>Viviparity is a reproductive strategy in which offspring develop inside the mother's body and receive nourishment directly from her through a placenta, rather than from a stored yolk supply or an external environment. This is the reproductive mode of nearly all mammals (including humans), as well as many sharks, some reptiles, and even a few fish and amphibians. The placenta is a temporary organ that fuses maternal and fetal blood supplies closely enough for gases, nutrients, and waste products to diffuse across, while typically keeping the two bloodstreams separate. This contrasts with oviparity (egg-laying, where the embryo relies entirely on yolk) and ovoviviparity (eggs that hatch inside the mother but without a placental nutrient supply).</p>
-<p><strong>Worked example.</strong> Consider a comparison biologists use to evaluate reproductive strategies: energy investment per offspring versus number of offspring produced. A fish that lays 10,000 eggs might have a 0.1% survival rate per egg, since each receives no parental protection and only a small yolk. A viviparous mammal that gives birth to a single offspring might have a 60% survival rate, because the placenta supplies continuous nourishment and the mother can regulate the intrauterine environment (temperature, oxygen, immune protection) throughout development. If we calculate expected surviving offspring: the fish yields $10{,}000 \times 0.001 = 10$ survivors, while the mammal yields $1 \times 0.60 = 0.6$ survivors per reproductive event — but the mammal can reproduce many times over a long lifespan with low per-event energy cost relative to the fish's massive one-time investment. This illustrates why viviparity favors long-term parental investment strategies rather than sheer numerical output.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are given life-history data for two related lizard species — one oviparous, one viviparous — living in the same habitat, and you must explain why the viviparous species is more common at high altitude. Apply the framework above: at high altitude, external egg incubation is unreliable because ambient temperatures are too cold and variable for embryos laid in nests. Viviparity solves this by letting the mother thermoregulate (e.g., basking in the sun) to maintain a stable internal temperature for developing embryos, and the placenta lets her supply oxygen and nutrients throughout, even when foraging conditions are poor. This reasoning — matching a reproductive trait to the specific environmental constraint it overcomes — is the core skill for interpreting comparative life-history data.</p>
+<p><strong>Viviparity</strong> is a reproductive strategy in which the embryo develops inside the female's body, receives nourishment from her during development, and is born live. In placental mammals, the nourishment comes through a <strong>placenta</strong>, an organ built from both fetal and maternal tissue. It brings the two blood supplies close together, usually without mixing them, so that O₂ and nutrients pass to the fetus while CO₂ and urea pass back.</p>
+<p>Live birth alone is not the key test. Ask two questions: <em>Where does the embryo develop?</em> and <em>What feeds it?</em> In <strong>oviparity</strong>, eggs develop outside the mother. In <strong>ovoviviparity</strong> (often called yolk-sac viviparity), eggs are retained inside her, but yolk supplies most of the nourishment. Placentas are not exclusive to mammals: some sharks and lizards have them too, and some viviparous animals feed their young in other ways.</p>
+<pre class="mermaid">flowchart TD
+    A{Where does the embryo develop?} -->|Outside the mother| B[Oviparity]
+    A -->|Inside the mother| C{Main source of nourishment?}
+    C -->|Egg yolk| D[Ovoviviparity]
+    C -->|Mother, during development| E[Viviparity]
+    E -->|Via a placenta| F[Placental viviparity]
+    E -->|Other routes| G[e.g., uterine secretions]</pre>
+<p><em>Classifying reproductive strategies by site of development and source of nutrients.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A female shark carries her young internally. Early on, each embryo lives on yolk. Later, the empty yolk sac attaches to the uterine wall and transfers nutrients from the mother. How should this be classified?</p>
+<p><strong>Solution:</strong></p>
+<li>Development is internal, which rules out oviparity.</li>
+<li>Yolk feeds the embryo only at first.</li>
+<li>Most later growth depends on maternal supply through a yolk-sac placenta.</li>
+<p>This is <strong>placental viviparity</strong>. It evolved independently of the mammalian placenta, an example of <strong>convergent evolution</strong>.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A biologist studies two live-bearing fish. In species X, a fertilized egg has a dry mass of 2.0 g and the newborn 1.4 g. In species Y, the egg is 0.02 g and the newborn 1.0 g. Which species more likely relies on maternal nourishment?</p>
+<p><strong>Solution:</strong> Calculate the ratio of newborn to egg dry mass:</p>
+$$\text{X: } \frac{1.4}{2.0} = 0.7 \qquad \text{Y: } \frac{1.0}{0.02} = 50$$
+<p>An embryo living only on yolk loses dry mass, because some is consumed in respiration. Species X fits this pattern. Species Y gained 50-fold, so nearly all its material must have come from the mother, indicating viviparity. The ratio alone does not show that a placenta is involved; you would need anatomical evidence.</p>
+<p><strong>Trade-off to consider:</strong> Viviparity protects embryos and can buffer them from temperature swings and predators, but it costs the mother energy and mobility and often limits the number of offspring.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

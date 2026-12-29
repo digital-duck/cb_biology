@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Retinal Processing | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="retinal-processing">Retinal Processing</h2>
+<p><strong>Retinal processing</strong> is the filtering and reorganizing of visual signals by the retina's neural circuits before they travel down the optic nerve. Photoreceptors (rods and cones) convert light into changes in membrane voltage. <strong>Bipolar cells</strong> relay these signals to <strong>ganglion cells</strong>, whose axons form the optic nerve. Along the way, <strong>horizontal cells</strong> compare neighboring photoreceptor inputs, and <strong>amacrine cells</strong> shape communication between bipolar and ganglion cells, contributing to motion and timing detection. With about 100 million photoreceptors but only about 1 million ganglion cells, the retina must compress information, emphasizing <em>differences</em> over raw brightness.</p>
+<p>A key result is the <strong>center–surround receptive field</strong>. A ganglion cell responds to a small patch of the visual field. In an ON-center cell, light in the center increases firing, while light in the surrounding ring suppresses it. OFF-center cells do the reverse. Horizontal cells help create this antagonism through <strong>lateral inhibition</strong>.</p>
+<p>Photoreceptors release <em>more</em> glutamate in the dark. ON bipolar cells are inhibited by glutamate, so light excites them; OFF bipolar cells are excited by glutamate, so light quiets them.</p>
+<pre class="mermaid">flowchart TD
+    P[Photoreceptors] --> B[Bipolar cells]
+    H[Horizontal cells] <--> P
+    B --> G[Ganglion cells]
+    A[Amacrine cells] <--> B
+    A --> G
+    G --> O[Optic nerve]</pre>
+<p><em>Signals flow from photoreceptors to the optic nerve, with horizontal and amacrine cells providing lateral interactions.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> An ON-center ganglion cell is exposed to (a) a spot filling only its center, (b) light on only its surround, and (c) uniform light over both. Predict its firing.</p>
+<p><strong>Solution:</strong></p>
+<li>(a) Center excitation occurs without surround inhibition, so firing rises strongly.</li>
+<li>(b) Only inhibition is active, so firing falls below baseline.</li>
+<li>(c) Excitation and inhibition largely cancel, so firing stays near baseline.</li>
+<p>The cell therefore reports <strong>contrast</strong> much better than uniform illumination.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A drug blocks horizontal cell feedback. How would an ON-center cell's responses change, and what might the person notice?</p>
+<p><strong>Approach:</strong></p>
+<li>Identify the component's job: horizontal cells supply much of the surround antagonism.</li>
+<li>Remove it: the surround weakens, though amacrine cells may preserve some inhibition.</li>
+<li>Predict the cell's response: uniform light now cancels less of the center signal, so firing increases more than normal.</li>
+<li>Connect to perception: responses to edges stand out less from responses to uniform areas, so contrast sensitivity would likely decline, making boundaries harder to distinguish.</li>
+<p>Use this same strategy for any circuit question: trace the sign of each connection, remove or alter the affected step, then compare the output across stimuli.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

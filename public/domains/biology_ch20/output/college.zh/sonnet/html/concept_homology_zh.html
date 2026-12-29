@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Homology | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="homology">Homology</h2>
+<h3 id="定义">定义</h3>
+<p><strong>同源性（homology）</strong>是指不同生物的某些特征因继承自<strong>共同祖先</strong>而具有的对应关系。它既可以体现在解剖结构和胚胎发育上，也可以体现在基因和蛋白质序列上。</p>
+<p>同源不等于"长得像"或"功能相同"。鸟和昆虫的翅膀都用于飞行，但二者作为翅膀是各自独立演化出来的，属于<strong>同功</strong>（analogy），是趋同演化的结果。反过来，同源结构的功能可以差别很大。</p>
+<p>还要注意，同源是一个"是或否"的判断：两个基因要么源自同一祖先基因，要么不是。"序列一致性为 80%"是正确说法，"同源性为 80%"则不准确。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 人的手臂、鲸的鳍肢和蝙蝠的翼是否同源？</p>
+<p><strong>分析：</strong></p>
+<li><strong>比较结构：</strong> 三者都有肱骨、桡骨、尺骨、腕骨、掌骨和指骨，排列顺序一致，只是长短和粗细不同。</li>
+<li><strong>比较功能：</strong> 抓握、游泳、飞行，功能各不相同。</li>
+<li><strong>结合系统发育：</strong> 三者都是哺乳动物，其共同祖先已具有这种前肢骨骼模式。</li>
+<p><strong>结论：</strong> 它们作为<strong>前肢</strong>是同源的。功能差异反映了同一祖先结构在不同环境选择压力下的分化。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 比对某基因中长度为 20 个核苷酸的一段序列（无空位），物种 A 与 B 有 2 个位点不同，A 与 C 有 6 个位点不同。哪个物种与 A 的亲缘关系可能更近？</p>
+<p><strong>第一步：</strong> 计算序列一致性。</p>
+$$\text{一致性} = \frac{\text{相同位点数}}{\text{比对总位点数}} \times 100\%$$
+<p>A–B：$\dfrac{18}{20} \times 100\% = 90\%$</p>
+<p>A–C：$\dfrac{14}{20} \times 100\% = 70\%$</p>
+<p><strong>第二步：</strong> 作出推断。若这些序列是同源的，且各谱系的突变速率相近，那么差异越少，通常意味着分化时间越晚。因此 B 与 A 的亲缘关系可能比 C 更近。</p>
+<p><strong>第三步：</strong> 检查局限。20 个核苷酸太短，偶然因素影响很大；同一位点也可能发生多次突变，掩盖真实的变化次数。可靠的结论需要更长的序列、多个基因以及形态或化石证据。</p>
+<p>还应区分比较的是哪类同源基因：由物种分化产生的是<strong>直系同源</strong>基因，由基因复制产生的是<strong>旁系同源</strong>基因。推断物种间关系时应优先使用直系同源基因，否则可能把更古老的基因复制事件误当作物种分化事件。</p>
+<p><strong>解题要诀：</strong> 遇到相似特征时，先问"这种相似是否来自共同祖先"，再用结构对应、发育来源、序列数据和系统发育树互相验证。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

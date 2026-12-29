@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="oral-cavity">Oral Cavity</h2>
-<p>The oral cavity is the entry point of the digestive system, where food undergoes both mechanical breakdown and the first stage of chemical digestion before being shaped into a swallowable mass called a bolus. Mechanical processing occurs through mastication (chewing): the teeth shear, crush, and grind food, while the tongue repositions it between the teeth and mixes it with saliva. This increases the surface area of food particles, which matters directly for digestion efficiency—chemical enzymes act on surfaces, so more surface area means faster and more complete enzymatic breakdown downstream. Saliva, secreted by three pairs of salivary glands (parotid, submandibular, and sublingual), contributes water, mucus, and the enzyme salivary amylase, which begins breaking down starch into shorter polysaccharides and maltose. Saliva also contains lysozyme, an antimicrobial compound, and buffers that keep oral pH stable, protecting teeth and tissue from acid damage.</p>
-<p><strong>Worked example.</strong> Consider two identical crackers, each with the same mass of starch. Cracker A is swallowed after only three chews; Cracker B is chewed thoroughly for 30 seconds. Because thorough chewing increases both the particle surface area and the contact time with salivary amylase, Cracker B arrives in the stomach with a significantly higher fraction of its starch already converted to maltose. This is why very rapid eating is often associated with digestive discomfort: the stomach and small intestine must compensate for chemical digestion that should have started in the mouth, and larger food particles also take longer for gastric enzymes to act upon later.</p>
-<p><strong>Problem-solving application.</strong> Suppose a clinician is evaluating a patient with reduced saliva production (xerostomia, often a side effect of certain medications or head/neck radiation therapy). Using what you know about oral cavity function, predict at least three consequences: (1) impaired starch digestion beginning later than normal, shifting more carbohydrate breakdown to intestinal amylase; (2) difficulty forming a cohesive bolus, increasing choking or aspiration risk; (3) elevated risk of dental caries and oral infection due to loss of saliva's buffering and antimicrobial functions. This kind of reasoning—tracing a single altered input (saliva volume) through its multiple downstream physiological roles—is the core skill for analyzing digestive-system case studies.</p>
+<p>The <strong>oral cavity</strong> (mouth) is the first chamber of the digestive tract. It is bounded by the lips, cheeks, palate, and floor of the mouth, and it turns food into a <strong>bolus</strong>, a soft, moist mass that can be swallowed safely. Two processes happen at once:</p>
+<li><strong>Mechanical digestion:</strong> Teeth cut, tear, and grind food, while the tongue mixes it and pushes it between the chewing surfaces. An adult has up to 32 teeth: 8 incisors (cutting), 4 canines (tearing), 8 premolars and 12 molars (crushing and grinding).</li>
+<li><strong>Chemical digestion:</strong> Salivary glands (parotid, submandibular, sublingual, and many minor glands) secrete saliva. Its <strong>salivary amylase</strong> breaks $\alpha$-1,4 glycosidic bonds in starch, producing maltose and short glucose chains. <strong>Lingual lipase</strong>, from glands on the tongue, acts on fats mainly after reaching the stomach.</li>
+<p>Saliva also contains water to dissolve taste molecules, mucus to lubricate the bolus, bicarbonate to buffer acids, and lysozyme and antibodies to limit microbes. Protein digestion by enzymes does not begin here; it starts in the stomach.</p>
+<h3 id="worked-example-why-chewing-matters">Worked Example: Why Chewing Matters</h3>
+<p>A food cube with 1 cm edges is chewed into cubes with 0.25 cm edges. How much more surface can enzymes reach?</p>
+<p>The original surface area is $6(1)^2 = 6 \text{ cm}^2$. The number of small cubes is $(1/0.25)^3 = 64$, so their total area is</p>
+$$64 \times 6(0.25)^2 = 24 \text{ cm}^2$$
+<p>Surface area increases <strong>fourfold</strong>, while total food volume is unchanged. Chewing does not break starch's chemical bonds, but it gives amylase many more places to work.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A student chews an unsweetened cracker for two minutes and notices it begins to taste sweet. A patient with very low saliva production (xerostomia) tries the same test. Predict and explain the patient's experience.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Identify the source of sweetness.</strong> Amylase hydrolyzes starch into smaller sugars, including maltose, which can stimulate sweet taste receptors.</li>
+<li><strong>Identify what is missing.</strong> Low saliva means less amylase and less water.</li>
+<li><strong>Predict the effects.</strong> Sweetness should be weaker or delayed. Taste overall may be dulled because fewer molecules dissolve and reach taste buds. The dry crumbs will also be hard to form into a bolus and swallow.</li>
+<li><strong>Extend the reasoning.</strong> With less buffering and rinsing, acids linger on teeth, raising the risk of tooth decay.</li>
+<p><strong>Check your understanding:</strong> Why does amylase activity fade after the bolus reaches the stomach? Its optimum pH is near neutral, so stomach acid denatures it as the acid penetrates the bolus.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

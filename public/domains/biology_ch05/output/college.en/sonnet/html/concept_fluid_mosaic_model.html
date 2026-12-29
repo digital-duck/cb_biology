@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluid Mosaic Model | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fluid-mosaic-model">Fluid Mosaic Model</h2>
+<p><strong>Definition.</strong> The fluid mosaic model, proposed by Singer and Nicolson in 1972, describes the plasma membrane as a two-dimensional fluid: a phospholipid bilayer with a mosaic of proteins embedded in it or attached to its surfaces. Phospholipids are amphipathic, so their hydrophilic heads face the watery environments while their hydrophobic tails cluster inward. Cholesterol (in animal cells) sits among the tails, and carbohydrates attach to lipids and proteins on the outer face. "Fluid" means that many components drift sideways, although flipping from one layer to the other is rare without enzyme help.</p>
+<p>Fluidity depends on how tightly the tails pack:</p>
+<li><strong>Unsaturated tails</strong> have kinks (typically from <em>cis</em> double bonds) that loosen packing and increase fluidity.</li>
+<li><strong>Longer tails</strong> interact more strongly and decrease fluidity.</li>
+<li><strong>Cholesterol</strong> acts as a buffer, restraining movement at high temperatures and preventing tight packing at low temperatures.</li>
+<pre class="mermaid">flowchart TD
+    M[Plasma membrane] --> P[Phospholipid bilayer]
+    M --> C[Cholesterol]
+    M --> R[Proteins]
+    M --> S[Carbohydrates]
+    P --> P1[Barrier and fluid matrix]
+    C --> C1[Buffers fluidity]
+    R --> R1[Transport, signaling, enzymes]
+    S --> S1[Cell recognition]</pre>
+<p><em>The main membrane components and their principal roles.</em></p>
+<p><strong>Worked example.</strong> A researcher fuses a mouse cell with a human cell, labeling each cell's surface proteins with a different fluorescent color. At first, the hybrid cell shows two separate colored halves. After 40 minutes at $37^\circ\text{C}$, the colors are intermixed. At $4^\circ\text{C}$, they remain largely separate.</p>
+<p><em>Interpretation:</em> Intermixing shows that membrane proteins can move laterally. Cooling reduces molecular motion and makes the bilayer more gel-like, which slows diffusion. This is the logic of the classic Frye–Edidin experiment (1970).</p>
+<p><strong>Problem-solving application.</strong> A bacterial culture is moved from $37^\circ\text{C}$ to $15^\circ\text{C}$. How should its membrane lipids change to maintain normal function?</p>
+<li><strong>Identify the disturbance:</strong> Lower temperature makes phospholipids pack more tightly, reducing fluidity.</li>
+<li><strong>Identify the goal:</strong> The cell must restore fluidity so transport proteins and enzymes keep working.</li>
+<li><strong>Choose adjustments:</strong> Increase the proportion of unsaturated fatty acids, shorten the tails, or both.</li>
+<li><strong>Predict a test:</strong> Lipid analysis after adaptation should show a higher unsaturated-to-saturated ratio. A mutant unable to make unsaturated fatty acids (and given none in its medium) should grow poorly in the cold.</li>
+<p><strong>Try it:</strong> Two artificial membranes are identical except that one has saturated tails and the other unsaturated tails. Which lets a small nonpolar molecule cross faster at the same temperature? <em>Answer:</em> The unsaturated membrane, because looser packing creates more transient gaps for the molecule to pass through.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

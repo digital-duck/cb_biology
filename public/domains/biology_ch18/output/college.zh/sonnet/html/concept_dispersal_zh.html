@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dispersal | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dispersal">Dispersal</h2>
+<p><strong>扩散（dispersal）</strong> 是异域物种形成（allopatric speciation）的一种途径：某一物种的<strong>少数个体</strong>迁移到新的地理区域，建立新种群，并与原种群之间形成地理隔离。隔离使两个种群间的基因流大幅减少甚至中断，此后各自独立演化：</p>
+<li><strong>奠基者效应</strong>：少数"开拓者"只携带原种群的一部分遗传变异，新种群的等位基因频率可能从一开始就明显不同。</li>
+<li><strong>遗传漂变</strong>：种群很小时，等位基因频率容易发生较大的随机波动。</li>
+<li><strong>自然选择与突变</strong>：新环境的选择压力不同，新突变也在两地分别积累。</li>
+<p>当差异积累到两个种群即使重新接触也无法产生可育后代时（生殖隔离），新物种便形成了。</p>
+<p>注意区分它与<strong>地理分隔（vicariance）</strong>：扩散是生物<strong>越过</strong>已有的屏障；地理分隔则是新出现的屏障（如山脉隆起、河流改道）把原本连续的种群<strong>切开</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>一场风暴把 10 只二倍体雀鸟从大陆吹到远方海岛。大陆种群中某等位基因 $a$ 的频率为 $0.05$。假设这 10 只鸟是随机样本，它们完全没有携带 $a$ 的概率是多少？</p>
+<p>10 只二倍体个体共有 $20$ 个等位基因拷贝，因此</p>
+$$P(\text{不含 } a) = (1-0.05)^{20} = 0.95^{20} \approx 0.36$$
+<p>即约有 36% 的可能性，这个等位基因在建群时就已丢失。反过来，如果其中恰好有 2 只杂合子，岛上 $a$ 的频率就是 $2/20 = 0.10$，为大陆的两倍。可见，仅仅"谁被带走"就能改变种群的遗传组成，并不需要自然选择。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某群岛由海底火山喷发形成，约有 200 万年历史。岛上一种不会长距离飞行的甲虫与大陆某种甲虫亲缘关系最近。这是扩散还是地理分隔造成的？如何检验？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>比较时间</strong>：群岛从未与大陆相连，岛上种群只能是后来到达的。若分子钟估计两者的分化时间不早于约 200 万年，就与扩散假说吻合。</li>
+<li><strong>寻找遗传痕迹</strong>：奠基者事件常使岛屿种群的遗传多样性低于大陆种群。</li>
+<li><strong>检查系统发育树</strong>：岛屿谱系通常嵌套在大陆种群的分支之内。</li>
+<li><strong>提出机制</strong>：不善飞行不等于无法扩散，甲虫可能藏身于漂流木中渡海。</li>
+<li><strong>验证物种地位</strong>：地理隔离本身不代表已形成新物种，还需通过杂交实验或基因组数据判断是否存在生殖隔离。</li>
+<p><strong>结论</strong>：扩散是最合理的解释。解答此类问题的关键是先问：<strong>屏障和种群，哪一个先出现？</strong></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

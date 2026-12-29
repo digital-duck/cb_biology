@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecosystem Ecology | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecosystem-ecology">Ecosystem Ecology</h2>
+<p><strong>Ecosystem ecology</strong> studies how energy and matter are stored in, and move among, the living (<strong>biotic</strong>) and nonliving (<strong>abiotic</strong>) parts of an area. It treats a forest, lake, or field as a system with <strong>pools</strong> (stores, such as carbon in wood) and <strong>fluxes</strong> (movements between pools, such as photosynthesis).</p>
+<p>Two principles organize the field. <strong>Energy flows</strong> through an ecosystem: it usually enters as sunlight, passes along food chains, and leaves as heat. <strong>Nutrients cycle</strong>: atoms such as carbon, nitrogen, and phosphorus are reused, although some enter or leave the system.</p>
+<p>Producers capture energy at a total rate called <strong>gross primary production (GPP)</strong>. They use some in their own respiration $(R_a)$, leaving <strong>net primary production (NPP)</strong> for growth and for consumers:</p>
+$$NPP = GPP - R_a$$
+<h3 id="worked-example">Worked Example</h3>
+<p>A grassland has a GPP of $20{,}000$ and a producer respiration of $12{,}000\ \text{kcal/m}^2/\text{yr}$. Estimate the energy that becomes new biomass in secondary consumers, assuming 10% transfer efficiency between trophic levels.</p>
+<li><strong>Producers:</strong> $NPP = 20{,}000 - 12{,}000 = 8{,}000$</li>
+<li><strong>Primary consumers:</strong> $8{,}000 \times 0.10 = 800$</li>
+<li><strong>Secondary consumers:</strong> $800 \times 0.10 = 80\ \text{kcal/m}^2/\text{yr}$</li>
+<p>Only 1% of NPP reaches this level as production. The rest is not eaten, is not digested, or is used in respiration. This loss helps explain why food chains are short. Real efficiencies vary, so 10% is only a rule of thumb.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An intact forest receives $8$ kg of nitrogen per hectare per year and loses $3$ in stream water and gases. After clear-cutting, inputs stay the same, but losses rise to $45$. Assuming these are the only fluxes (no nitrogen removed in timber), how does the ecosystem's nitrogen store change, and why?</p>
+<p><strong>Strategy:</strong> Define the system boundary, then apply a mass balance:</p>
+$$\Delta \text{storage} = \text{inputs} - \text{outputs}$$
+<li><strong>Intact:</strong> $8 - 3 = +5$ kg/ha/yr, so nitrogen accumulates.</li>
+<li><strong>Clear-cut:</strong> $8 - 45 = -37$ kg/ha/yr, so nitrogen is being depleted.</li>
+<p><strong>Interpretation:</strong> Removing trees sharply reduces plant uptake. Decomposers continue releasing nitrogen from dead material, and soil microbes convert much of it to nitrate, which water readily washes away. Experiments at Hubbard Brook Experimental Forest in New Hampshire demonstrated this effect.</p>
+<p><strong>Apply it:</strong> To limit losses, a manager could leave vegetated strips along streams and promote rapid regrowth. To test the plan, compare stream nitrate in treated and untreated watersheds.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

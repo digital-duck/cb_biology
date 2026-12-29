@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mitosis">Mitosis</h2>
-<p><strong>Definition.</strong> Mitosis is the phase of the cell cycle in which a cell's duplicated chromosomes are separated into two genetically identical nuclei. It proceeds through five stages: prophase, prometaphase, metaphase, anaphase, and telophase. In prophase, chromatin condenses into visible chromosomes, each consisting of two sister chromatids joined at a centromere, and the mitotic spindle begins to form. In prometaphase, the nuclear envelope breaks down and spindle microtubules attach to kinetochores on each chromatid. In metaphase, chromosomes align along the cell's equatorial plane (the metaphase plate). In anaphase, sister chromatids separate and are pulled toward opposite poles. In telophase, chromosomes decondense and two new nuclear envelopes form, completing division of the nucleus. Mitosis is typically followed by cytokinesis, which divides the cytoplasm to produce two daughter cells.</p>
-<p><strong>Worked example.</strong> Consider a human somatic cell entering mitosis with 46 chromosomes, each already duplicated during S phase (so each chromosome consists of two sister chromatids, giving 92 chromatids total, but still 46 chromosomes). At metaphase, all 46 duplicated chromosomes line up singly at the cell's center — not 92, because sister chromatids are still counted as one chromosome until they separate. At anaphase, the 92 chromatids split apart, one from each pair moving to each pole. By telophase, each pole has 46 individual chromosomes, and after cytokinesis, each daughter cell has a nucleus with 46 chromosomes — identical in genetic content to the parent cell. This distinguishes mitosis from meiosis, which produces four cells with half the chromosome number.</p>
-<p><strong>Problem-solving application.</strong> Suppose a researcher observes a tissue sample under a microscope and needs to determine what stage of mitosis a given cell is in. The diagnostic cues are structural: if chromosomes are condensed but scattered with an intact nuclear envelope, the cell is in prophase; if the envelope is gone and chromosomes are being captured by spindle fibers, it is prometaphase; if chromosomes are aligned in a single plane, it is metaphase; if two distinct chromosome clusters are moving apart, it is anaphase; if two separate nuclei are re-forming, it is telophase. This kind of staging is used clinically and in research — for example, calculating a "mitotic index" (the fraction of cells in mitosis within a sample) is a standard method for assessing tumor growth rate, since rapidly dividing cancer cells show an elevated proportion of cells captured in these visible mitotic stages.</p>
+<p><strong>Mitosis</strong> is the division of a eukaryotic nucleus that separates duplicated chromosomes into two genetically identical nuclei, barring mutations or segregation errors. DNA is copied beforehand, during interphase (the period between divisions), so each chromosome enters mitosis as two identical copies, called sister chromatids, joined at a region called the centromere. The rest of the cell divides by a separate process that usually overlaps the end of mitosis.</p>
+<p>| Stage of mitosis | Key events | |---|---| | Prophase | Chromosomes condense; a spindle of protein fibers begins to form | | Prometaphase | Nuclear envelope breaks down; spindle fibers attach to the chromosomes at their centromeres | | Metaphase | Chromosomes line up across the middle of the cell | | Anaphase | Sister chromatids separate and move to opposite ends of the cell | | Telophase | Nuclear envelopes re-form; chromosomes decondense |</p>
+<h3 id="worked-example-counting-chromosomes">Worked example: counting chromosomes</h3>
+<p>A human body cell has 46 chromosomes. How many chromosomes and chromatids are present at metaphase and at anaphase?</p>
+<p>The key rule is to <strong>count chromosomes by counting centromeres</strong>.</p>
+<li><strong>Metaphase:</strong> Sister chromatids are still joined, giving 46 chromosomes and $46 \times 2 = 92$ chromatids.</li>
+<li><strong>Anaphase:</strong> Once separated, each former chromatid counts as its own chromosome, so the cell briefly contains <strong>92 chromosomes</strong>, 46 moving toward each end.</li>
+<p>Each daughter nucleus therefore receives 46 chromosomes.</p>
+<h3 id="problem-solving-application-timing-the-stages">Problem-solving application: timing the stages</h3>
+<p>In a population of cells dividing out of step with one another, the fraction of cells seen in a stage approximates the fraction of the cell cycle spent there. Suppose you examine 200 cells from an onion root tip with a 20-hour cell cycle and find 168 in interphase, 18 in prophase, 4 in prometaphase, 5 in metaphase, 2 in anaphase, and 3 in telophase.</p>
+<p>First, find the fraction of cells in mitosis:</p>
+$$\frac{200 - 168}{200} = 0.16$$
+<p>Mitosis therefore lasts about $0.16 \times 20 = 3.2$ hours. For metaphase alone, $(5/200) \times 20 = 0.5$ hour, or 30 minutes. These estimates assume that all the sampled cells are actively cycling.</p>
+<p><strong>Now predict:</strong> The drug colchicine prevents spindle fibers from assembling. What happens to the fraction of cells in mitosis shortly after treatment?</p>
+<p>Cells can still enter mitosis, but their chromosomes cannot attach to a spindle properly. A built-in control then delays anaphase. Cells accumulate in a prometaphase-like state, so the fraction in mitosis rises. A higher fraction here does <em>not</em> mean cells are proliferating faster; they are stuck. When interpreting such data, always ask whether cells are entering mitosis more often or leaving it more slowly.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

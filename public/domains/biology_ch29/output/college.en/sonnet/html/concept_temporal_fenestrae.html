@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="temporal-fenestrae">Temporal Fenestrae</h2>
-<p>Temporal fenestrae are openings in the skull roof located behind the eye socket (orbit), bordered by bone on all sides. They exist because jaw-closing muscles are more effective when they can bulge outward through a gap and anchor along its rim, rather than being confined beneath a solid sheet of bone. The number of these openings on each side of the skull is one of the most reliable traits paleontologists use to classify amniotes (reptiles, birds, and mammals) into three major groups: anapsids (zero fenestrae), synapsids (one fenestra, positioned low on the skull), and diapsids (two fenestrae, one upper and one lower).</p>
-<p><strong>Worked example.</strong> Suppose you are handed three fossil skulls, each missing its lower jaw but with the rest of the cranium intact, and asked to classify them. Skull A has a solid temporal region with no openings behind the orbit — this is the anapsid condition, seen in early reptiles and, controversially, in turtles. Skull B has a single opening low on the side of the skull, roofed by bone above — this is the synapsid condition, found in mammals and their extinct relatives (like <em>Dimetrodon</em>). Skull C has two clearly separated openings stacked vertically, separated by a bony bar — this is the diapsid condition, characteristic of lizards, snakes, crocodilians, dinosaurs, and birds.</p>
-<p><strong>Problem-solving application.</strong> In practice, fenestra counting is rarely this clean, because fossils are crushed, incomplete, or have fused bony bars. A paleontologist must reconstruct the original architecture from fragments: Is that gap in the bone a genuine fenestra, or post-mortem breakage? Does a bony bridge represent a secondarily closed fenestra (as in some plant-eating dinosaurs where the lower opening became covered) or an ancestral absence? This is why fenestra classification is always combined with other cranial evidence — bone texture at the margins (broken edges look different from smooth natural rims) and comparison to closely related, better-preserved specimens. The practical skill being tested is inference under incomplete data: using a diagnostic trait correctly requires knowing not just its definition but the failure modes that can mimic or obscure it, which is exactly the kind of reasoning required when classifying any fragmentary fossil into its correct evolutionary group.</p>
+<p><strong>Temporal fenestrae</strong> (singular <em>fenestra</em>, Latin for "window") are openings in the temporal region of an amniote skull, behind the eye socket (orbit). They give jaw-closing muscles room to bulge when they contract, and their rims provide strong edges for muscle attachment.</p>
+<p>The number and position of these openings define three classic skull patterns:</p>
+<p>| Skull type | Openings per side | Examples | |---|---|---| | <strong>Anapsid</strong> | None | Early reptiles such as <em>Captorhinus</em> | | <strong>Synapsid</strong> | One, low on the skull | <em>Dimetrodon</em>, mammals | | <strong>Diapsid</strong> | Two, upper and lower | Crocodilians, dinosaurs, lizards, birds |</p>
+<p>Count openings on <strong>one side only</strong>, and do not count the orbit, nostril, or other openings such as the antorbital fenestra in front of the eye.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A fossil skull has, on its left side, a nostril, an opening between the nostril and orbit, the orbit, and two openings behind the orbit, one above the other and separated by a bar of bone. How should you classify it?</p>
+<li><strong>Locate the orbit.</strong> It is your landmark.</li>
+<li><strong>Ignore everything in front of it.</strong> The nostril and antorbital fenestra are not temporal openings.</li>
+<li><strong>Count openings behind it.</strong> There are two.</li>
+<p>The skull is <strong>diapsid</strong>. The additional antorbital fenestra suggests it may be an archosaur, the group that includes crocodilians, pterosaurs, and dinosaurs.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Skull type is evidence about ancestry, but openings can be modified or lost, so anatomy must be weighed alongside other data.</p>
+<p><strong>Problem:</strong> A turtle skull has no temporal fenestrae. A student concludes that turtles branched off before the ancestor of lizards, crocodilians, and birds. Is this justified?</p>
+<p><strong>Approach:</strong> There are two competing explanations for the missing openings:</p>
+<li><strong>Ancestral absence:</strong> turtles never had fenestrae in their lineage.</li>
+<li><strong>Secondary loss:</strong> turtle ancestors were diapsids, and the openings later closed.</li>
+<p>To decide, look for independent evidence. Genomic studies consistently place turtles <em>within</em> Diapsida, most closely related to archosaurs. The fossil <em>Eunotosaurus</em>, a likely early turtle relative, also shows evidence of diapsid-like openings. Secondary loss is therefore the better-supported explanation, and the student's conclusion is not justified.</p>
+<p><strong>Try it:</strong> Your own cheekbone (zygomatic arch) forms part of the lower border of an ancient synapsid opening. Clench your teeth while touching your temple. Which muscle do you feel, and why does it need that space? (It is the temporalis, which passes beneath the arch to the lower jaw and thickens as it contracts.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

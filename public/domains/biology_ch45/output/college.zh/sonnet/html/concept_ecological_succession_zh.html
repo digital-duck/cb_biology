@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecological Succession | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecological-succession">Ecological Succession</h2>
+<p><strong>生态演替</strong>（ecological succession）是指群落受到干扰后，物种随时间依次出现、被取代或消失，使群落组成与结构发生变化的过程。</p>
+<li><strong>初生演替</strong>：起点没有土壤，如新凝固的熔岩或冰川退去后的裸岩。</li>
+<li><strong>次生演替</strong>：干扰（火灾、弃耕、砍伐）毁掉了原有植被，但土壤和部分种子、根系仍保留，因此恢复通常快得多。</li>
+<p>先到物种对后来者的影响有三种经典机制：<strong>促进</strong>（改善环境，利于后来者）、<strong>抑制</strong>（阻碍后来者定居）和<strong>耐受</strong>（影响很小，后来者凭借耐受低资源的能力逐渐占优）。三者可在同一演替中同时起作用。演替的终点也未必是固定不变的"顶极群落"，反复的干扰可能使群落长期停留在某一阶段。</p>
+<h3 id="实例分析-冰川湾的初生演替">实例分析：冰川湾的初生演替</h3>
+<p>在美国阿拉斯加的冰川湾，离冰川前缘越远的地面，裸露时间越长。生态学家据此用不同地点代表不同时间阶段（<strong>时间序列法</strong>，即"以空间代时间"）：</p>
+<li>地衣、苔藓等先锋生物定居于裸露地表；</li>
+<li>仙女木（<em>Dryas</em>）等低矮植物扩展；</li>
+<li>桤木成为优势种，其根部共生菌固定大气中的氮，使土壤含氮量上升；</li>
+<li>云杉、铁杉随后形成森林。</li>
+<p>桤木增加土壤氮，有利于云杉生长，体现了促进作用；但它的遮荫和落叶也可能抑制部分植物。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某弃耕地中，一年生草本先占优势，约 5 年后多年生草本增多，约 20 年后松树成林，但林下几乎只见栎树幼苗，少见松树幼苗。请判断演替类型，并预测无新干扰时的变化。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>看起点</strong>：弃耕地保有土壤，属于次生演替。</li>
+<li><strong>看幼苗</strong>：林下幼苗预示下一代林冠。松树幼苗需要强光，在自身树荫下难以更新；栎树幼苗较耐阴。</li>
+<li><strong>作预测</strong>：老松树死亡后，栎树等阔叶树将逐渐占优。</li>
+<p><strong>进一步思考：</strong> 如何检验松树是否<em>促进</em>了栎树定居？可设置多组随机样地，一组移除松树，一组保留，比较栎树幼苗的存活率。若移除后存活率下降，支持促进作用；若上升，支持抑制作用；若无明显差异，则与耐受模型相符。注意，移除松树会同时改变光照和土壤湿度，需一并测量，才能解释造成差异的原因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

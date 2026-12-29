@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blastula And Blastocyst | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blastula-and-blastocyst">Blastula And Blastocyst</h2>
+<p><strong>定义。</strong> 受精卵经过<strong>卵裂</strong>（连续的有丝分裂，期间胚胎总体积基本不增大）形成细胞团，随后内部出现充满液体的腔。许多动物（如海胆、蛙）此时的胚胎称为<strong>囊胚（blastula）</strong>，其腔称为囊胚腔。哺乳动物的对应阶段称为<strong>胚泡（blastocyst）</strong>，细胞已分化为两群：</p>
+<li><strong>内细胞团</strong>：聚集在腔的一侧，将发育为胎儿本体，以及羊膜、卵黄囊等部分胚外结构。</li>
+<li><strong>滋养层</strong>：外围的一层细胞，参与着床并形成胎盘的胎儿部分。</li>
+<p>人类胚胎约在受精后第 5 天形成胚泡，第 6 至 7 天开始着床。</p>
+<p><strong>例题。</strong> 某海胆受精卵直径为 $100\ \mu\text{m}$。假设它同步卵裂 7 次，细胞总体积不变，求此时的细胞数和单个细胞的等效直径（即同体积球体的直径）。</p>
+<li>细胞数：$N = 2^7 = 128$。</li>
+<li>单个细胞体积：$V = V_0/128$。</li>
+<li>球体体积与直径的立方成正比，所以</li>
+$$d = \frac{100\ \mu\text{m}}{\sqrt[3]{128}} \approx 20\ \mu\text{m}$$
+<p>细胞变小后，表面积与体积之比增大到原来的约 5 倍，有利于物质交换。注意，哺乳动物的卵裂并不同步，细胞数不一定是 2 的整数次幂。</p>
+<p><strong>解题应用。</strong> 分析胚胎问题时，先判断涉及哪一群细胞，再推断后果。</p>
+<p><em>问题 1：</em> 胚胎植入前遗传学检测通常从胚泡取几个细胞，应取哪里？</p>
+<p><em>分析：</em> 通常取滋养层细胞，因为内细胞团将形成胎儿，应尽量避免损伤。但两群细胞的染色体组成偶尔不一致（嵌合现象），所以检测结果不能完全代表胎儿。</p>
+<p><em>问题 2：</em> 一对同卵双胞胎共用一个绒毛膜，但各有自己的羊膜囊。胚胎最可能在何时分开？</p>
+<p><em>分析：</em> 绒毛膜来自滋养层及胚外中胚层。共用绒毛膜说明分开时滋养层已经形成；羊膜各自独立说明羊膜尚未形成。因此最可能是内细胞团在胚泡阶段一分为二，大约在受精后第 4 至 8 天。</p>
+<p><strong>自测：</strong> 若某胚泡的滋养层功能缺陷，而内细胞团正常，最先受影响的是什么？（提示：考虑着床，以及维持早孕的激素 hCG 由哪类细胞分泌。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

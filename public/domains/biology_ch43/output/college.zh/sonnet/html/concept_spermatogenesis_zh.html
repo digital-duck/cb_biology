@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spermatogenesis | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="精子发生">精子发生</h2>
+<p><strong>精子发生</strong>（spermatogenesis）是在睾丸曲细精管内，由二倍体精原细胞形成单倍体精子的过程。人类完成一轮约需64–74天，分为三个阶段：</p>
+<li><strong>增殖</strong>：精原细胞进行有丝分裂，既补充干细胞，又产生初级精母细胞。</li>
+<li><strong>减数分裂</strong>：1个初级精母细胞经减数第一次分裂形成2个次级精母细胞，再经减数第二次分裂形成4个精细胞。</li>
+<li><strong>精子形成</strong>（spermiogenesis）：精细胞不再分裂，而是变形为精子，形成顶体和鞭毛，并丢弃大部分细胞质。</li>
+<p>解题时要分清染色体数与DNA含量（$c$ 表示一个单倍体基因组的DNA量）：</p>
+<p>| 细胞（人类） | 染色体数 | DNA含量 | |---|---|---| | 初级精母细胞（复制后） | 46 | $4c$ | | 次级精母细胞 | 23 | $2c$ | | 精细胞 | 23 | $1c$ |</p>
+<p>关键在于：减数第一次分裂分离<strong>同源染色体</strong>，减数第二次分裂分离<strong>姐妹染色单体</strong>。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问</strong>：200个初级精母细胞正常完成精子发生，可得到多少个精子？其中含Y染色体的有多少个？</p>
+<p><strong>解</strong>：每个初级精母细胞产生4个精子，故共有 $200 \times 4 = 800$ 个。X与Y是一对性染色体，在减数第一次分裂时分离，因此含X和含Y的精子各占一半，即含Y的精子为400个。</p>
+<h3 id="解题应用-判断分裂错误发生在哪一步">解题应用：判断分裂错误发生在哪一步</h3>
+<p><strong>问</strong>：某初级精母细胞在减数分裂中发生一次性染色体不分离，产生的4个精子分别含有 YY、无性染色体、X、X。错误发生在何时？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>看正常的精子</strong>：有两个含X的正常精子，说明X与Y在减数第一次分裂时已正确分开。</li>
+<li><strong>看异常的组合</strong>：YY是两条相同的染色体，来自同一条染色体的两条姐妹染色单体。</li>
+<li><strong>得出结论</strong>：含Y的次级精母细胞在<strong>减数第二次分裂</strong>时，姐妹染色单体未分离。</li>
+<p>若YY精子与正常的含X卵细胞结合，受精卵为XYY。</p>
+<p><strong>对比</strong>：如果错误发生在减数第一次分裂（X与Y未分开），而第二次分裂正常，则4个精子应为 XY、XY、无、无。</p>
+<p><strong>自测</strong>：一个精子同时含有X和Y染色体，错误最可能发生在哪一步？（答案：减数第一次分裂，因为X与Y这对同源染色体没有分离。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

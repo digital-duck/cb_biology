@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Septum | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="septum">Septum</h2>
+<p><strong>Definition.</strong> A <strong>septum</strong> (plural <em>septa</em>) is a crosswall that divides a fungal hypha into compartments. It grows inward from the lateral wall, built largely of chitin and glucans. In many fungi it keeps a central <strong>pore</strong>, so cytoplasm, and sometimes organelles including nuclei, can pass between compartments. Many ascomycetes have a simple pore that can be plugged by a protein-dense <strong>Woronin body</strong>. Many basidiomycetes have a more elaborate <strong>dolipore septum</strong>, with a barrel-shaped swelling around the pore. Solid septa commonly seal off reproductive structures or old, emptied regions. Groups such as Mucoromycota are largely <strong>coenocytic</strong>, forming few septa during vegetative growth.</p>
+<pre class="mermaid">flowchart LR
+    A["Older compartment"] -->|"cytoplasm flows"| P(("Open septal pore"))
+    P --> B["Growing tip"]
+    I["Injured compartment"] -.-> W["Woronin body plugs pore"]
+    W -.->|"leak blocked"| H["Intact neighbor"]</pre>
+<p><em>An open pore permits transport toward the tip, while a plugged pore isolates damage.</em></p>
+<p><strong>Worked example.</strong> A hypha has 10 compartments in a row, numbered from the base (1) to the tip (10), separated by 9 perforated septa. A grazing mite ruptures compartment 6. What is lost?</p>
+<li>Without plugging, pressurized cytoplasm would stream out of the wound, draining neighboring compartments through their open pores.</li>
+<li>Woronin bodies seal the two septa bordering compartment 6 (the 5–6 and 6–7 septa).</li>
+<li>Only 1 of 10 compartments, or 10% of the hypha (assuming equal sizes), is lost. Compartments 1–5 and 7–10 survive.</li>
+<p>Note that compartments 7–10 are now cut off from the base through this hypha. They must rely on stored reserves, their own nutrient uptake, or a side connection formed by hyphal fusion.</p>
+<p><strong>Problem-solving application.</strong> You are comparing a wild-type mold with a mutant that lacks Woronin bodies. Both grow normally on agar, but after you slice through each colony with a blade, the mutant leaks far more cytoplasm and regrows slowly. How would you explain this?</p>
+<p>Reason from structure to function. Normal growth shows that the mutant can still transport materials, so its pores are open. The defect appears only after injury, which points to a failure to <em>close</em> pores rather than to build septa. A good test is to stain cell walls with calcofluor white to confirm that septa are present, then use microscopy to check whether the pores next to cut compartments are plugged.</p>
+<p>Now try predicting: how would a mutant with completely solid septa behave? It should resist leakage well, but long-distance delivery of cytoplasm to the growing tips would be severely restricted, likely slowing colony expansion. The perforated septum balances these two demands: sharing resources and limiting damage.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

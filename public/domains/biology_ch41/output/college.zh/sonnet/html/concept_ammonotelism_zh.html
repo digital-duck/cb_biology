@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ammonotelism | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ammonotelism">Ammonotelism</h2>
+<p><strong>排氨型代谢</strong>（ammonotelism）指动物将含氮废物主要以<strong>氨</strong>的形式直接排出体外。采用这种方式的动物称为排氨动物，包括大多数硬骨鱼、许多水生无脊椎动物和两栖类的蝌蚪。</p>
+<p>氨主要来自氨基酸的脱氨基作用。它毒性很强，但极易溶于水，在体液中大多以铵离子 $\mathrm{NH_4^+}$ 存在。鱼类主要通过鳃将氨排入周围水体。这种方式的取舍是：</p>
+<li><strong>节能</strong>：无需耗能把氨合成为尿素或尿酸。</li>
+<li><strong>耗水</strong>：必须用大量水稀释和带走氨，因此主要适合水生环境。</li>
+<h3 id="例题">例题</h3>
+<p>一条鱼分解了 $2.0\ \mathrm{g}$ 蛋白质。蛋白质含氮约 16%，若氮全部以氨排出，与合成尿素相比可节省多少 ATP？（每合成 1 mol 尿素约消耗 4 mol ATP 当量。）</p>
+<p><strong>解：</strong></p>
+<li>氮的质量：$2.0 \times 16\% = 0.32\ \mathrm{g}$</li>
+<li>氮的物质的量：$0.32 / 14 \approx 0.023\ \mathrm{mol}$</li>
+<li>每分子尿素 $\mathrm{CO(NH_2)_2}$ 含 2 个氮原子，故应生成尿素约 $0.0115\ \mathrm{mol}$</li>
+<li>节省的 ATP：$0.0115 \times 4 = 0.046\ \mathrm{mol}$</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某水族箱水温 25 °C，总氨浓度不变，pH 从 7.25 升到 8.25。鱼的氨中毒风险如何变化？</p>
+<p><strong>思路：</strong> 分子态 $\mathrm{NH_3}$ 比 $\mathrm{NH_4^+}$ 更容易穿过细胞膜，毒性更大，所以要计算 $\mathrm{NH_3}$ 所占比例。25 °C 时 $\mathrm{NH_4^+}$ 的 $\mathrm{p}K_a \approx 9.25$：</p>
+$$f_{\mathrm{NH_3}} = \frac{1}{1 + 10^{\,\mathrm{p}K_a - \mathrm{pH}}}$$
+<li>pH 7.25：$f = 1/(1+10^{2}) \approx 1.0\%$</li>
+<li>pH 8.25：$f = 1/(1+10^{1}) \approx 9.1\%$</li>
+<p><strong>结论：</strong> pH 只升高 1 个单位，$\mathrm{NH_3}$ 浓度就升至原来的约 9 倍。高 pH 还会阻碍鱼经鳃排氨。因此养鱼时应同时监测总氨和 pH，发现氨超标时应换水，并避免使 pH 骤然升高。</p>
+<p><strong>迁移思考：</strong> 蝌蚪变态为陆生的蛙后，为什么通常转为排尿素？因为陆地上可用于排泄的水有限，而尿素毒性低得多，可以在体内暂存并浓缩排出。为此付出的 ATP 是节水的代价。分析任何动物的排氮方式时，都可以从<strong>毒性、耗水量、耗能</strong>三方面权衡。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

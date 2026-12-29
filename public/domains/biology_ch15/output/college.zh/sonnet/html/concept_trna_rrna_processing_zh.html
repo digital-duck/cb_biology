@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trna Rrna Processing | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="trna-rrna-processing">Trna Rrna Processing</h2>
+<p><strong>tRNA 与 rRNA 加工</strong>是指初级转录本（前体 RNA）经过切割、修剪、化学修饰和折叠，成为有功能的结构 RNA 的过程。</p>
+<li><strong>rRNA</strong>：细菌的 30S 前体经 RNase III 等酶切割，产生 16S、23S 和 5S rRNA。真核生物在核仁中将一条长前体（哺乳动物为 47S）切成 18S、5.8S 和 28S rRNA，5S rRNA 则单独转录。</li>
+<li><strong>tRNA</strong>：RNase P（一种核酶，即具催化活性的 RNA）切除 5′ 前导序列；3′ 尾随序列由核酸内切酶和外切酶去除。真核生物的 tRNA 还需添加 3′ 端 CCA，部分前体需剪接去除内含子。</li>
+<li><strong>修饰与折叠</strong>：常见修饰有甲基化和假尿苷化。真核生物的 C/D 盒 snoRNA 通过碱基配对指导 2′-O-甲基化，H/ACA 盒 snoRNA 指导假尿苷化。tRNA 折叠成三叶草形二级结构和 L 形三级结构。</li>
+<h3 id="例题">例题</h3>
+<p>某酵母前体 tRNA 含 10 nt 的 5′ 前导序列、37 nt 的 5′ 外显子、14 nt 的内含子、36 nt 的 3′ 外显子和 2 nt 的 3′ 尾随序列。求前体与成熟 tRNA 的长度。</p>
+<p><strong>解：</strong></p>
+<p>前体长度为各段之和：</p>
+$$10+37+14+36+2=99\ \text{nt}$$
+<p>成熟过程要去掉前导序列、内含子和尾随序列，再添加 CCA：</p>
+$$99-10-14-2+3=76\ \text{nt}$$
+<p>注意：CCA 不由该基因编码，计算时容易漏掉。它是氨基酸的连接部位，缺少它的 tRNA 无法携带氨基酸。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 某大肠杆菌的 RNase P 为温度敏感型突变体。升至限制温度后，用针对某 tRNA 成熟区的探针做 Northern 印迹，预期看到什么？</p>
+<p><strong>分析：</strong> RNase P 只负责 5′ 端成熟。因此会积累比成熟 tRNA 更长、带 5′ 前导序列的分子，成熟条带则因不再得到补充而相对减少。3′ 端加工大体仍可进行。</p>
+<p><strong>问题 2：</strong> 某 C/D 盒 snoRNA 的向导序列发生突变，不能再与 rRNA 配对。rRNA 会发生什么变化？</p>
+<p><strong>分析：</strong> 对应位点的 2′-O-甲基化会丢失，其他由不同 snoRNA 指导的位点一般不受影响。长度未必改变，所以仅靠凝胶电泳难以发现，应采用质谱或甲基化特异性测序。但少数 snoRNA（如 U3）主要参与前体切割，其缺失会阻碍 rRNA 成熟。</p>
+<p><strong>解题思路：</strong> 先判断缺陷影响的是“切割、添加、剪接”还是“修饰”，再推断分子的长度、末端或化学结构如何变化，最后选择能检测这种变化的实验方法。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regulatory T Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regulatory-t-cell">Regulatory T Cell</h2>
+<p><strong>调节性T细胞</strong>（regulatory T cell, Treg）是一类专门抑制免疫反应的淋巴细胞。它限制局部炎症，压制刺激性免疫因子，从而维持<strong>免疫耐受</strong>，即免疫系统不攻击自身组织，也不对无害抗原过度反应。典型的Treg表型为 $\text{CD4}^+\text{CD25}^{\text{高}}\text{FOXP3}^+$，其中转录因子FOXP3决定其发育和功能。Treg既可在胸腺中产生，也可在外周组织中由初始T细胞分化而来。</p>
+<p>Treg主要通过四条途径发挥抑制作用：</p>
+<li><strong>分泌抑制性细胞因子</strong>：如IL-10、TGF-β和IL-35。</li>
+<li><strong>争夺生长信号</strong>：高表达的CD25（IL-2受体α链）大量摄取IL-2，使效应T细胞得不到足够的增殖信号。</li>
+<li><strong>干扰抗原呈递</strong>：表面的CTLA-4结合并移除抗原呈递细胞上的CD80/CD86，削弱T细胞活化所需的第二信号。</li>
+<li><strong>代谢抑制</strong>：借助CD39和CD73将胞外ATP转化为具有抑制作用的腺苷。</li>
+<h3 id="例题-量化抑制能力">例题：量化抑制能力</h3>
+<p>体外实验中，效应T细胞单独培养时，有 $80\%$ 发生增殖；按 $1:1$ 加入Treg后，只有 $20\%$ 增殖。求抑制率。</p>
+$$\text{抑制率}=\frac{80\%-20\%}{80\%}\times 100\%=75\%$$
+<p>注意分母是对照组的增殖比例。结果表示增殖反应被削弱了四分之三，而不是有 $75\%$ 的细胞死亡。</p>
+<h3 id="解题应用-从机制推断表现">解题应用：从机制推断表现</h3>
+<p><strong>问题1</strong>：一名男婴出现严重腹泻、湿疹和1型糖尿病，基因检测发现<em>FOXP3</em>突变。如何解释？</p>
+<p><strong>分析</strong>：FOXP3缺陷使Treg缺失或失能，自身反应性淋巴细胞不受约束，于是肠道、皮肤和胰腺等多个器官同时受攻击。这就是IPEX综合征。它呈X连锁遗传，因此患者多为男性。</p>
+<p><strong>问题2</strong>：某肿瘤内浸润了大量Treg。清除这些细胞可能带来什么益处和风险？</p>
+<p><strong>分析</strong>：益处是解除对抗肿瘤T细胞的抑制，增强杀伤作用；风险是全身耐受同时受损，引发结肠炎、皮炎等自身免疫反应。因此，理想策略应尽量只针对肿瘤内的Treg。</p>
+<p><strong>解题思路</strong>：先判断Treg功能是增强还是减弱，再推断免疫反应的变化方向，最后结合具体组织预测结果。一般而言，Treg不足倾向于导致自身免疫或过敏，Treg过多则可能妨碍机体清除肿瘤或病原体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

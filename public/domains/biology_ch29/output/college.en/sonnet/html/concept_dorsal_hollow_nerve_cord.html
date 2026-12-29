@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,20 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="dorsal-hollow-nerve-cord">Dorsal Hollow Nerve Cord</h2>
-<p><strong>Definition.</strong> One of the four defining features of the phylum Chordata (alongside the notochord, pharyngeal slits, and post-anal tail), the dorsal hollow nerve cord is a tube of nervous tissue that runs along the back (dorsal side) of the embryo, positioned directly above the notochord. It forms during gastrulation when a strip of ectoderm along the embryo's dorsal midline folds inward and pinches closed into a hollow cylinder — a process called neurulation. This is the structure that develops into the brain and spinal cord in vertebrates. The "hollow" part matters biologically: the internal cavity persists into adulthood as the fluid-filled ventricles of the brain and the central canal of the spinal cord, through which cerebrospinal fluid circulates.</p>
-<p><strong>Worked example.</strong> Compare chordates to other animal phyla with nerve cords. Insects (arthropods) and earthworms (annelids) also have a nerve cord, but theirs is solid and ventral — running along the belly, beneath the gut. If you dissect an earthworm, the nerve cord sits underneath the digestive tract; in a fish, the spinal cord sits above the notochord, protected dorsally by bony structures that develop later. This single positional and structural difference (dorsal + hollow vs. ventral + solid) is one reason chordates and arthropods are classified in separate phyla despite both being bilaterally symmetric, segmented animals with through-guts.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are given an unlabeled embryo cross-section and asked to determine whether the organism is a chordate. You locate a rod-like structure (the notochord) and observe a tube of nervous tissue immediately dorsal to it, with a visible internal lumen. You can conclude this is consistent with chordate identity — but confirm rather than assume, because notochords are sometimes reduced later in development. A useful diagnostic follow-up: check for pharyngeal slits at the embryonic stage, since a hollow dorsal nerve cord alone is necessary but not sufficient for identification — in practice, though, no non-chordate organism produces this combination of dorsal placement and hollow architecture. This trait-based reasoning is exactly how comparative embryologists assign fossil or ambiguous specimens to the correct phylum before genetic sequencing is possible or available.</p>
+<p>The <strong>dorsal hollow nerve cord</strong> is a fluid-filled tube of nervous tissue that runs along the back of a chordate embryo, just above (dorsal to) the notochord, a supporting rod. It is one of the defining chordate traits. In vertebrates, its front end becomes the brain and the rest becomes the spinal cord. The hollow center persists as fluid-filled spaces inside both.</p>
+<p>The cord forms from ectoderm, the embryo's outer layer, through a folding process:</p>
+<li>Signals from the notochord cause the overlying ectoderm to thicken into a flat plate.</li>
+<li>The plate's edges rise as folds, leaving a groove between them.</li>
+<li>The folds meet and fuse, creating a tube that separates from the surface ectoderm.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> An unknown animal has a solid nerve cord running along its belly. A second animal has a hollow nerve cord along its back, but only as a larva. Which could be a chordate?</p>
+<p><strong>Solution:</strong> Check position and structure. A solid cord along the belly is typical of insects and earthworms, so the first animal does not show the chordate pattern. The second does. A trait needs to appear at only <em>some</em> life stage, so loss in the adult does not rule it out. Sea squirts are a good example: their swimming larvae have the cord, but it is largely broken down as they mature into adults.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> A researcher observes that in one chick embryo, the folds fuse along most of the back but remain open at the rear end. Predict which structure will be affected and explain why.</p>
+<p><strong>Reasoning:</strong> Work from position. The front of the tube forms the brain and the rest forms the spinal cord, so an opening at the rear disrupts the lower spinal cord. Tissue that should be enclosed stays exposed, where it can be damaged.</p>
+<p><strong>Now try a clinical case:</strong> In a human embryo, this tube normally closes by about day 28 after fertilization. What happens if closure fails at the rear end versus the front end? Rear failure can cause <strong>spina bifida</strong>, in which the spinal cord and surrounding bone develop incompletely. Front failure causes <strong>anencephaly</strong>, in which much of the brain is missing. Because closure occurs so early, often before a pregnancy is recognized, folic acid supplements, which reduce the risk of these defects, are recommended <em>before</em> conception.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

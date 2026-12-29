@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proteomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="proteomics">Proteomics</h2>
+<p><strong>蛋白质组学</strong>（proteomics）研究<strong>蛋白质组</strong>（proteome）的功能。蛋白质组是指一个细胞、组织或生物体在特定条件下表达的全部蛋白质。基因组在体内各细胞间基本相同，蛋白质组却随细胞类型、时间和环境而变化。可变剪接和翻译后修饰（如磷酸化）还使一个基因能产生多种蛋白质形式。因此，基因组学提出的假设（"这个基因参与某种疾病"），需要在蛋白质水平上检验：蛋白质是否真的产生了？含量多少？是否被修饰？与谁结合？</p>
+<p>常用工具是<strong>质谱</strong>：先用胰蛋白酶把蛋白质切成肽段，再测量肽段离子的质荷比 $m/z$，最后与由基因组预测的肽段数据库比对。</p>
+<h3 id="例题">例题</h3>
+<p>某肽段离子带 2 个正电荷（$z=2$），测得 $m/z = 785.42$。在癌细胞样本中，同时出现一个 $m/z = 825.40$（$z=2$）的信号。如何解释？</p>
+<p><strong>第一步：求肽段质量。</strong> 质子质量约为 $1.007\ \text{Da}$，所以</p>
+$$M = z\,(m/z) - z(1.007) = 2(785.42) - 2(1.007) \approx 1568.83\ \text{Da}$$
+<p><strong>第二步：求质量差。</strong></p>
+$$\Delta M = 2 \times (825.40 - 785.42) = 79.96\ \text{Da}$$
+<p><strong>第三步：解释。</strong> 磷酸化使质量增加约 $79.97\ \text{Da}$，与结果吻合。这提示癌细胞中该蛋白有一部分被磷酸化。要确认修饰位于哪个氨基酸，还需用串联质谱（MS/MS）把肽段进一步打碎分析。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 基因表达数据显示，药物处理后基因 X 的 mRNA 增加到 4 倍，但细胞反应几乎没有变化。你会如何排查？</p>
+<p>按"从基因到功能"的顺序逐层提出可检验的假设：</p>
+<p>| 假设 | 检验方法 | 支持该假设的结果 | |---|---|---| | mRNA 未被有效翻译 | 定量质谱或蛋白质印迹 | 蛋白 X 含量基本不变 | | 蛋白合成后被迅速降解 | 加蛋白酶体抑制剂后再定量 | 蛋白 X 明显积累 | | 蛋白存在但未被激活 | 磷酸化蛋白质组学（适用于靠磷酸化激活的蛋白） | 总量上升，磷酸化形式不增加 | | 缺少结合伙伴 | 免疫共沉淀结合质谱 | 检测不到应有的相互作用蛋白 |</p>
+<p>关键思路是：<strong>mRNA 水平不等于蛋白质含量，蛋白质含量也不等于蛋白质活性。</strong> 设计实验时，应设置未处理对照和生物学重复，并明确每项测量究竟回答了哪一层问题。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

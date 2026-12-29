@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Pressure | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="blood-pressure-血压">Blood Pressure（血压）</h2>
+<p><strong>血压</strong>是血液对血管壁单位面积施加的压力，临床上通常指体循环动脉血压，单位为毫米汞柱（mmHg），记作“收缩压/舒张压”。<strong>收缩压</strong>（SBP）是心室收缩射血时动脉压的最高值，<strong>舒张压</strong>（DBP）是心室舒张时的最低值。两者之差称为<strong>脉压</strong>。</p>
+<p>一个心动周期内的平均压力称为<strong>平均动脉压</strong>（MAP）。安静心率下，舒张期比收缩期长，因此可估算为：</p>
+$$\text{MAP}\approx \text{DBP}+\frac{1}{3}(\text{SBP}-\text{DBP})$$
+<p>从生理机制看，MAP 主要取决于心输出量（CO，等于心率 HR × 每搏输出量 SV）和总外周阻力（TPR）。忽略很小的中心静脉压时：</p>
+$$\text{MAP}\approx \text{CO}\times\text{TPR}$$
+<p>小动脉口径变小会使 TPR 升高。</p>
+<h3 id="例题">例题</h3>
+<p>某人静息血压为 128/82 mmHg，求脉压和 MAP。</p>
+<li>脉压：$128-82=46\ \text{mmHg}$</li>
+<li>MAP：$82+\dfrac{46}{3}\approx 97\ \text{mmHg}$</li>
+<p>按美国 ACC/AHA 标准，舒张压 80–89 mmHg 属于1级高血压；按中国常用指南，该读数属于“正常高值”（高血压界值为 140/90 mmHg）。判读时须注明标准，且不能凭单次测量确诊。</p>
+<h3 id="解题应用-失血后如何维持血压">解题应用：失血后如何维持血压？</h3>
+<p>某人原本 HR = 70 次/分，SV = 70 mL，MAP = 93 mmHg。失血后 SV 降至 50 mL。</p>
+<p><strong>第一步：求原来的状态。</strong> CO $=70\times 0.070=4.9$ L/min，故 TPR $=93/4.9\approx 19$ mmHg·min/L。</p>
+<p><strong>第二步：假设没有任何代偿。</strong> CO $=70\times 0.050=3.5$ L/min，MAP $\approx 19\times 3.5\approx 66$ mmHg，血压明显下降。</p>
+<p><strong>第三步：加入压力感受性反射。</strong> 颈动脉窦和主动脉弓的感受器察觉血压下降后，交感神经活动增强。若心率升至 90 次/分，则 CO $=90\times 0.050=4.5$ L/min。要使 MAP 恢复到 93 mmHg，需要：</p>
+$$\text{TPR}=\frac{93}{4.5}\approx 20.7\ \text{mmHg·min/L}$$
+<p>即外周阻力还需升高约 9%，这主要靠小动脉收缩实现。</p>
+<p><strong>解题要点：</strong> 遇到血压变化问题，先判断 HR、SV、TPR 中哪个最先改变，再分析其余变量如何代偿。血压正常并不代表血容量正常，心率加快可能是早期失血的线索。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

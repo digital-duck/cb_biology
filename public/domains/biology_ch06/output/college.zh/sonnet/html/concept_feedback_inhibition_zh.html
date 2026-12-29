@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback Inhibition | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="feedback-inhibition">Feedback Inhibition</h2>
+<p><strong>反馈抑制</strong>（feedback inhibition）是指代谢途径的终产物反过来抑制该途径上游某个酶的活性，从而限制自身的过量合成。被抑制的通常是分支点之后的第一个<strong>关键步骤（committed step）</strong>。产物常结合在酶的<strong>别构位点</strong>而非活性位点上，使酶构象改变、活性下降。这种结合是可逆的：产物浓度下降后，它从酶上解离，途径重新开启。</p>
+<h3 id="示例分析">示例分析</h3>
+<p>细菌由苏氨酸合成异亮氨酸，共经五步酶促反应：</p>
+$$\text{苏氨酸} \xrightarrow{E_1} A \xrightarrow{E_2} B \xrightarrow{E_3} C \xrightarrow{E_4} D \xrightarrow{E_5} \text{异亮氨酸}$$
+<p>其中 $E_1$ 是苏氨酸脱氨酶。异亮氨酸是它的别构抑制剂。</p>
+<li><strong>异亮氨酸充足时</strong>：它结合 $E_1$，使整条途径减速，苏氨酸得以留作他用，中间产物也不会堆积。</li>
+<li><strong>异亮氨酸被蛋白质合成大量消耗时</strong>：它从 $E_1$ 上解离，酶活性恢复，产量回升。</li>
+<pre class="mermaid">flowchart LR
+    T["苏氨酸"] -->|"E1 苏氨酸脱氨酶"| A["中间产物 A"]
+    A -->|"E2 至 E4"| D["中间产物 D"]
+    D -->|"E5"| I["异亮氨酸"]
+    I -.->|"别构抑制"| T</pre>
+<p><em>图示：异亮氨酸（虚线）抑制途径第一步的酶 E1。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某分支途径为 $X \xrightarrow{E_1} Y$，随后 $Y \xrightarrow{E_2} M \to P$，以及 $Y \xrightarrow{E_3} N \to Q$。细胞中 $P$ 过量而 $Q$ 不足。$P$ 应抑制哪个酶最合理？若某突变使该酶的别构位点无法结合 $P$，会怎样？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>找分支点</strong>：$Y$ 是两条支路的共同前体。</li>
+<li><strong>判断抑制目标</strong>：若 $P$ 抑制 $E_1$，$Y$ 的供应减少，$Q$ 会更缺。若抑制 $E_2$，则只关闭通向 $P$ 的支路，$Y$ 可更多地流向 $Q$。因此应抑制 $E_2$。</li>
+<li><strong>预测突变后果</strong>：活性位点完好，$E_2$ 仍能催化，但不再“感知” $P$。于是 $P$ 持续过量生产，并与 $Q$ 的支路争夺 $Y$。</li>
+<p><strong>解题要点</strong>：遇到此类题目，先画出途径，标出分支点，再问“抑制哪一步能只减少过剩产物，而不影响其他产物？”同时要区分别构位点突变（失去调控）与活性位点突变（失去催化能力）：前者使产物过量，后者使产物缺乏。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

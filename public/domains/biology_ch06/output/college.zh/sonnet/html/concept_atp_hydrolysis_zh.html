@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atp Hydrolysis | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="atp-hydrolysis">Atp Hydrolysis</h2>
+<p><strong>定义</strong></p>
+<p>ATP 水解（ATP hydrolysis）是指腺苷三磷酸（ATP）与水反应，断开末端磷酸酐键，生成腺苷二磷酸（ADP）和无机磷酸（$\text{P}_i$）的放能反应：</p>
+$$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_i \qquad \Delta G^{\circ\prime} \approx -30.5\ \text{kJ/mol}$$
+<p>能量并非来自“断键”本身，因为断键总是需要吸收能量。净放能的原因是产物比反应物更稳定：三个磷酸基团间的负电荷排斥得到缓解，$\text{P}_i$ 具有更多共振结构，产物的水合作用也更充分。</p>
+<p>细胞通过<strong>能量偶联</strong>利用这部分能量：常见方式是把磷酸基团转移给底物或蛋白质，形成反应性更高的磷酸化中间体。若只让 ATP 在水中水解，能量主要以热的形式散失。</p>
+<p><strong>例题</strong></p>
+<p>谷氨酸与氨合成谷氨酰胺是吸能反应（$\Delta G^{\circ\prime} = +14.2$ kJ/mol）。它与 ATP 水解偶联后能否自发进行？</p>
+<li>第一步：谷氨酸 + ATP → 谷氨酰磷酸 + ADP</li>
+<li>第二步：谷氨酰磷酸 + $\text{NH}_3$ → 谷氨酰胺 + $\text{P}_i$</li>
+<p>总反应的自由能变化等于两个过程之和：</p>
+$$\Delta G^{\circ\prime}_{\text{总}} = (+14.2) + (-30.5) = -16.3\ \text{kJ/mol}$$
+<p>结果为负，因此偶联反应在标准条件下可自发进行。关键在于两步共享中间体“谷氨酰磷酸”。</p>
+<p><strong>解题应用</strong></p>
+<p>细胞内的实际自由能变化取决于浓度：</p>
+$$\Delta G = \Delta G^{\circ\prime} + RT\ln\frac{[\text{ADP}][\text{P}_i]}{[\text{ATP}]}$$
+<p>设某细胞在 $37^\circ\text{C}$（310 K）时，[ATP] = 5 mM，[ADP] = 0.5 mM，[$\text{P}_i$] = 5 mM。代入时浓度须以 mol/L 为单位（相对于 1 M 标准态）：</p>
+$$\frac{(5\times10^{-4})(5\times10^{-3})}{5\times10^{-3}} = 5\times10^{-4}$$
+$$\Delta G = -30.5 + (0.008314)(310)\ln(5\times10^{-4}) \approx -50.1\ \text{kJ/mol}$$
+<p>可见细胞内 ATP 水解释放的可用能量远大于标准值，原因是细胞持续再生 ATP，使 $[\text{ATP}]/[\text{ADP}]$ 远离平衡。</p>
+<p><strong>自测</strong>：若剧烈运动使 [ADP] 和 [$\text{P}_i$] 升高、[ATP] 略降，$\Delta G$ 会如何变化？（答：比值增大，$\Delta G$ 的负值变小，每摩尔 ATP 能做的功减少。）</p>
+<pre class="mermaid">flowchart LR
+    A["分解代谢（如细胞呼吸）"] -->|提供能量| B["ADP + 磷酸"]
+    B -->|合成| C["ATP"]
+    C -->|水解放能| B
+    C -->|偶联| D["细胞做功：合成、运输、运动"]</pre>
+<p><em>图示：ATP 循环将分解代谢释放的能量传递给各类细胞活动。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

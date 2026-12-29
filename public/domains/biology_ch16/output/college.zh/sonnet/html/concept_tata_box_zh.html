@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tata Box | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tata-box">Tata Box</h2>
+<p><strong>定义</strong></p>
+<p>TATA框（TATA box）是某些真核生物基因核心启动子中的一段富含A–T的DNA序列，其共有序列为 5′-TATAWAWR-3′（W = A或T，R = A或G）。在动物细胞中，它通常位于转录起始位点（TSS，记作 $+1$）上游约 25–35 bp 处。</p>
+<p>通用转录因子复合物TFIID通过其中的TATA结合蛋白（TBP）识别该序列。TBP结合在DNA小沟上，使DNA弯折约 $80^\circ$。随后，其他通用转录因子与RNA聚合酶II依次或协同装配，形成转录前起始复合物。因此，TATA框的主要作用是帮助<strong>确定转录从哪里开始</strong>，同时影响<strong>起始效率</strong>。</p>
+<p>需要注意，多数人类启动子并没有典型的TATA框。这类启动子可依靠起始子（Inr）、下游启动子元件（DPE）等招募TFIID。</p>
+<p><strong>例题</strong></p>
+<p>某基因非模板链上 $-35$ 至 $-20$ 区段如下，请找出TATA框及其位置。</p>
+<p>5′-GGGCTATAAAAGGGCG-3′</p>
+<p><strong>解题步骤：</strong></p>
+<li>对照共有序列TATAWAWR，可找到 TATAAAAG。</li>
+<li>逐位核对：第5位A和第7位A符合W，第8位G符合R。</li>
+<li>从左端的 $-35$ 开始计数，前四个碱基 GGGC 占据 $-35$ 至 $-32$。</li>
+<li>因此TATA框位于 <strong>$-31$ 至 $-24$</strong>。</li>
+<p><strong>解题应用</strong></p>
+<p>分析启动子突变题时，可依次追问：突变改变的是结合<strong>强度</strong>，还是结合<strong>位置</strong>？</p>
+<p><strong>情境1：</strong> 将 TATAAAAG 突变为 TGTAAAAG，mRNA产量会怎样？</p>
+<p>第2位的A变为G，偏离了共有序列。小沟中新增的鸟嘌呤氨基会妨碍TBP贴合与DNA弯折，因此预期前起始复合物形成减少，mRNA产量下降。编码区序列未变，所以产生的蛋白质序列通常不变，但蛋白质的量可能减少。</p>
+<p><strong>情境2：</strong> 将TATA框整体向下游移动 10 bp，其他条件尽量不变，会怎样？</p>
+<p>TFIID的定位点随之移动，预期TSS也向下游移动约 10 bp。不过，如果启动子还含有位置固定的Inr或DPE，元件间距被打乱后，可能出现转录减弱或多个起始位点。</p>
+<p><strong>实验验证：</strong> 可构建野生型与突变型启动子驱动的荧光素酶报告基因，比较荧光强度以评估启动子活性；再用 5′ RACE 测定mRNA的 $5'$ 端，判断TSS是否移动。两种测量分别回答“转录了多少”和“从哪里开始”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

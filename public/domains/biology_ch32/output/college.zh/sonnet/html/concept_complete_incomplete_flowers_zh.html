@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Incomplete Flowers | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="complete-incomplete-flowers">Complete Incomplete Flowers</h2>
+<p><strong>定义</strong></p>
+<p>典型的花从外到内有四轮结构：花萼（萼片）、花冠（花瓣）、雄蕊群（雄蕊）和雌蕊群（心皮）。</p>
+<li><strong>完全花</strong>：四轮俱全。</li>
+<li><strong>不完全花</strong>：缺少任意一轮或几轮。</li>
+<p>另一组概念只看生殖器官：雄蕊群与雌蕊群都存在的花是<strong>两性花</strong>；只有其中一种的是<strong>单性花</strong>。由此可得：</p>
+<li>完全花一定是两性花。</li>
+<li>两性花不一定是完全花，例如缺少花瓣的两性花仍是不完全花。</li>
+<li>单性花一定是不完全花。</li>
+<pre class="mermaid">flowchart TD
+    A["观察一朵花"] --> B{"四轮是否俱全"}
+    B -->|是| C["完全花，同时也是两性花"]
+    B -->|否| D["不完全花"]
+    D --> E{"雄蕊和雌蕊是否都有"}
+    E -->|是| F["两性的不完全花"]
+    E -->|否| G["单性花或无性花"]</pre>
+<p><em>图：先判断是否完全，再判断性别类型。</em></p>
+<p><strong>例题</strong></p>
+<p>某植物的花有 5 枚萼片、0 枚花瓣、10 枚雄蕊和 1 枚雌蕊。它属于哪类花？</p>
+<li>逐轮清点：花萼有，花冠无，雄蕊群有，雌蕊群有。</li>
+<li>判断完全性：缺少花冠，所以是<strong>不完全花</strong>。</li>
+<li>判断性别：雄蕊与雌蕊都有，所以是<strong>两性花</strong>。</li>
+<p>结论：这是一朵两性的不完全花。</p>
+<p><strong>解题应用</strong></p>
+<p>育种者要让两种植物进行杂交，需防止母本自花传粉：</p>
+<li>植物甲：完全花（如豌豆）。</li>
+<li>植物乙：雄花和雌花分开，长在同一植株上（如玉米）。</li>
+<p><strong>问题：</strong> 两者的处理方法有何不同？</p>
+<p><strong>分析：</strong> 豌豆花是两性花，且通常在开放前就已自花传粉。因此必须在花药散粉前剥开花蕾，<strong>去雄</strong>，再套袋，之后人工授以父本花粉。</p>
+<p>玉米的花是单性花，因而必然是不完全花。只需摘除母本植株顶端的雄花序（去雄穗），无须逐朵处理小花。但要注意，邻近植株的花粉仍可随风飘来，所以还需套袋或隔离种植。</p>
+<p><strong>解题要诀</strong></p>
+<p>按固定顺序提问：</p>
+<li>四轮齐全吗？这决定“完全”或“不完全”。</li>
+<li>雄蕊和雌蕊都有吗？这决定“两性”或“单性”。</li>
+<p><strong>自测：</strong> “某花是不完全花，因此它一定是单性花。”这句话对吗？</p>
+<p><strong>答案：</strong> 不对。它可能只缺花瓣或萼片，仍同时具有雄蕊和雌蕊。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

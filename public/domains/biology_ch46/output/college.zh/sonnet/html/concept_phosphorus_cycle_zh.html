@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phosphorus Cycle | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phosphorus-cycle">Phosphorus Cycle</h2>
+<p><strong>磷循环</strong>是指磷元素在岩石、土壤、水体与生物体之间迁移转化的生物地球化学循环。磷主要以磷酸根（如 $\mathrm{PO_4^{3-}}$、$\mathrm{HPO_4^{2-}}$、$\mathrm{H_2PO_4^-}$）的形式存在，是 DNA、RNA、ATP 和细胞膜磷脂的组成成分。与碳、氮循环不同，磷循环几乎没有气态阶段，仅有少量磷随粉尘经大气搬运。</p>
+<p>主要过程如下：含磷岩石经<strong>风化</strong>释放出磷酸盐；植物和藻类吸收磷酸盐，再沿食物链传递；排泄物和遗体经<strong>分解者</strong>矿化，磷回到土壤或水中；部分磷随径流入海，沉积成岩，经漫长的地质抬升才重新露出地表。土壤中的磷还容易与 $\mathrm{Ca^{2+}}$、$\mathrm{Fe^{3+}}$、$\mathrm{Al^{3+}}$ 结合成难溶物，因此磷常常限制初级生产力，在淡水湖泊中尤为明显。</p>
+<pre class="mermaid">flowchart LR
+    A[含磷岩石] -->|风化| B[土壤与水中的磷酸盐]
+    B -->|吸收| C[植物与藻类]
+    C -->|摄食| D[动物]
+    C -->|死亡| E[分解者]
+    D -->|排泄与死亡| E
+    E -->|矿化| B
+    B -->|径流| F[海洋]
+    F -->|沉积| G[海底沉积物]
+    G -->|成岩与抬升| A</pre>
+<p><em>图示：磷在岩石、土壤、水体与生物之间的循环路径，其中没有重要的气态环节。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某农田每公顷收获玉米籽粒 $8000\ \mathrm{kg}$（干重），籽粒含磷质量分数为 $0.30\%$。若要补回被带走的磷，需施用多少含 $\mathrm{P_2O_5}$ $46\%$ 的重过磷酸钙？（假设肥料中的磷全部被利用。）</p>
+<p><strong>解：</strong></p>
+<li>带走的磷：$8000 \times 0.0030 = 24\ \mathrm{kg}$</li>
+<li>换算为 $\mathrm{P_2O_5}$（摩尔质量 $142\ \mathrm{g/mol}$，含两个磷原子）：$24 \times \dfrac{142}{62} \approx 55\ \mathrm{kg}$</li>
+<li>所需肥料：$55 \div 0.46 \approx 120\ \mathrm{kg}$</li>
+<p>实际上，由于土壤固定和流失，当季利用率远低于 $100\%$，因此不能把理论值直接当作施肥方案，还应结合土壤测试结果。</p>
+<h3 id="解决问题的应用">解决问题的应用</h3>
+<p><strong>情境：</strong> 某湖泊夏季频繁暴发藻华，周围有农田和生活污水排放口。如何诊断并治理？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找限制因子：</strong> 测定总氮与总磷。若氮磷质量比明显高于约 $16:1$，通常提示磷限制（这只是经验判据，可用营养添加实验验证）。</li>
+<li><strong>追踪来源：</strong> 分别估算污水（点源）与农田径流（面源）的磷负荷，负荷 = 浓度 × 流量。</li>
+<li><strong>对症下药：</strong> 污水增加除磷工艺；农田按土壤测试施肥，并设置植被缓冲带。</li>
+<li><strong>预判滞后：</strong> 沉积物在缺氧时会重新释放磷（<strong>内源负荷</strong>），所以即使切断外源，湖泊也可能多年后才恢复。</li>
+<p><strong>练习：</strong> 若污水流量为 $2000\ \mathrm{m^3/d}$，总磷从 $5\ \mathrm{mg/L}$ 降至 $0.5\ \mathrm{mg/L}$，每天少排多少磷？（答案：$9\ \mathrm{kg}$）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,35 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="primary-producer">Primary Producer</h2>
-<p>A primary producer is any organism that occupies the first trophic level of a food chain by synthesizing its own organic matter from non-living sources of energy and carbon, rather than consuming other organisms. Most primary producers are photoautotrophs — plants, algae, and cyanobacteria — that use sunlight to drive photosynthesis, converting carbon dioxide and water into glucose. A smaller but ecologically critical group are chemoautotrophs, which oxidize inorganic compounds such as hydrogen sulfide or ammonia to generate energy. Because every other trophic level — herbivores, carnivores, and the decomposers that break down producer-derived biomass — ultimately depends on the energy producers capture, they form the energetic and structural base of virtually all food webs.</p>
-<p>Consider a temperate lake ecosystem. Phytoplankton floating near the surface absorb sunlight and dissolved CO₂ to produce biomass; zooplankton graze on the phytoplankton; small fish eat the zooplankton; and larger predatory fish eat the small fish. If a drought or pollution event causes phytoplankton populations to crash, the effect cascades upward: zooplankton starve, fish populations decline, and the entire food web contracts. This illustrates why producers are described as the "base" of the pyramid — not because they are the largest group numerically at every moment, but because their productivity sets an upper limit on the energy available to every level above them.</p>
-<p>This ceiling effect has direct problem-solving value in ecosystem management. Because only roughly 10% of energy transfers efficiently from one trophic level to the next, an ecosystem's total producer biomass largely determines how many higher-level consumers it can sustainably support. If you're estimating carrying capacity for a fishery, restoring a wetland, or diagnosing why a coral reef is losing fish diversity, the first diagnostic question should be about the producers: Is light penetration, nutrient availability, or temperature limiting photosynthetic output? For example, nutrient runoff that triggers algal blooms can initially look like a producer surplus, but the subsequent decomposition consumes dissolved oxygen and collapses the system from the bottom up — a reminder that managing the top of a food chain (say, protecting apex predators) is often futile if the producer base supporting it is being altered or destroyed. Identifying and protecting the producer layer is therefore usually the most cost-effective intervention point in ecosystem restoration.</p>
+<p>A <strong>primary producer</strong> (or <strong>autotroph</strong>) is an organism that builds its own organic molecules from inorganic carbon, usually $CO_2$, using energy from a nonliving source. Producers form the first feeding level of a food web, supplying chemical energy and carbon to the organisms that eat them.</p>
+<li><strong>Sunlight users</strong> (plants, algae, cyanobacteria) run photosynthesis: $6CO_2 + 6H_2O \rightarrow C_6H_{12}O_6 + 6O_2$</li>
+<li><strong>Chemical users</strong> (certain bacteria and archaea, such as those at hydrothermal vents) get energy by oxidizing inorganic substances such as $H_2S$.</li>
+<p>Organisms that feed on dead or decaying material sometimes appear at the base of food chains that start with that material. However, they are <em>not</em> primary producers, because they reuse organic matter that producers originally made.</p>
+<p>Producers capture energy, but they also spend some of it on their own cellular respiration. Only the energy left over, stored in their tissues, is available to organisms that eat them or break down their remains:</p>
+$$\text{energy left over} = \text{energy captured} - \text{energy respired}$$
+<p>Ecologists usually measure these quantities as rates, per unit area per year.</p>
+<pre class="mermaid">flowchart LR
+    S[Sunlight or inorganic chemicals] --> P[Primary producers]
+    P --> C1[Plant eaters]
+    C1 --> C2[Predators]
+    P --> D[Dead organic matter]
+    C1 --> D
+    C2 --> D
+    D --> X[Organisms that feed on dead matter]</pre>
+<p><em>Energy enters this food web through producers, and dead material from every level feeds other organisms.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A grassland receives $1{,}000{,}000\ \text{kcal/m}^2/\text{yr}$ of sunlight. Its plants capture 1% of this and respire 40% of what they capture. How much energy is left over?</p>
+<li>Captured: $0.01 \times 1{,}000{,}000 = 10{,}000\ \text{kcal/m}^2/\text{yr}$</li>
+<li>Respired: $0.40 \times 10{,}000 = 4{,}000\ \text{kcal/m}^2/\text{yr}$</li>
+<li>Left over: $10{,}000 - 4{,}000 = 6{,}000\ \text{kcal/m}^2/\text{yr}$</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Using this grassland, estimate the energy that becomes new tissue in predators that eat the plant eaters. Assume about 10% of the energy at one feeding level becomes new tissue at the next. (This is a rule of thumb; real values vary widely.)</p>
+<p><strong>Strategy:</strong> Start from the producers' leftover energy, not sunlight or captured energy, then apply the 10% once per step.</p>
+<li>Plant eaters: $0.10 \times 6{,}000 = 600\ \text{kcal/m}^2/\text{yr}$</li>
+<li>Predators: $0.10 \times 600 = 60\ \text{kcal/m}^2/\text{yr}$</li>
+<p><strong>Check your reasoning:</strong> If drought cut the producers' leftover energy in half, predator production would also fall by half, to $30\ \text{kcal/m}^2/\text{yr}$, assuming the percentages stayed constant. Changes at the producer level ripple through the entire food web, and top predators, with the least available energy, are especially vulnerable.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

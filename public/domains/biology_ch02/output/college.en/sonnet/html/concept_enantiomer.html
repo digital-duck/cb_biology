@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enantiomer | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enantiomer">Enantiomer</h2>
+<p>An <strong>enantiomer</strong> is one of a pair of molecules that have the same atoms connected in the same order but are non-superimposable mirror images, like your left and right hands. Such molecules are <strong>chiral</strong>. The most common source of chirality is a <strong>stereocenter</strong>: a carbon bonded to four <em>different</em> groups, labeled $R$ or $S$.</p>
+<p>Enantiomers share melting point, boiling point, density and solubility in ordinary (achiral) solvents. They differ in two main ways: they rotate plane-polarized light by equal amounts in opposite directions, and they can behave differently in chiral environments such as enzymes and receptors. For example, $(R)$-carvone smells like spearmint, while $(S)$-carvone smells like caraway. Note that $R/S$ does not predict the direction of rotation, $(+)$ or $(-)$; that must be measured.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Is 2-butanol, $\mathrm{CH_3CH(OH)CH_2CH_3}$, chiral?</strong></p>
+<li>Find a carbon with four groups. C2 is bonded to $-\mathrm{OH}$, $-\mathrm{H}$, $-\mathrm{CH_3}$ and $-\mathrm{CH_2CH_3}$.</li>
+<li>Check that they differ. All four are distinct, so C2 is a stereocenter.</li>
+<li>Conclude. With one stereocenter, the molecule is chiral and exists as two enantiomers, $(R)$- and $(S)$-2-butanol.</li>
+<p>Compare 2-propanol, $\mathrm{CH_3CH(OH)CH_3}$. Its central carbon carries two identical methyl groups, so its mirror image is superimposable and it has no enantiomer.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>A sample of 2-butanol has an observed specific rotation of $+6.76^\circ$. Pure $(S)$-2-butanol rotates $+13.52^\circ$. What is the sample's composition?</strong></p>
+<p>The <strong>enantiomeric excess</strong> ($ee$) compares the observed rotation with that of the pure enantiomer:</p>
+$$ee = \frac{[\alpha]_{\text{observed}}}{[\alpha]_{\text{pure}}}\times 100\% = \frac{6.76}{13.52}\times 100\% = 50\%$$
+<p>The positive sign shows that $S$ is in excess. The excess 50% is pure $S$. The remaining 50% is a <strong>racemic mixture</strong> (equal parts $R$ and $S$, with zero net rotation), contributing 25% of each. Therefore:</p>
+$$\%S = 50 + 25 = 75\%, \qquad \%R = 25\%$$
+<p><strong>Check:</strong> $75\% - 25\% = 50\%\ ee$.</p>
+<p><strong>Strategy for new problems:</strong> First identify stereocenters and test the mirror image for superimposability. A molecule with several stereocenters may be <strong>meso</strong> (achiral because of internal symmetry). If all stereocenters are inverted and the result is a different molecule, you have its enantiomer. If only some are inverted, you have a <strong>diastereomer</strong>, a stereoisomer that is not a mirror image.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

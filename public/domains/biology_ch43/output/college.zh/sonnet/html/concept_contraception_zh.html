@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contraception | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="contraception">Contraception</h2>
+<p><strong>避孕</strong>（contraception）是指通过阻止受精或受精卵着床来预防妊娠的方法。按作用机制可分为：</p>
+<li><strong>屏障法</strong>：如避孕套，阻止精子与卵子相遇。</li>
+<li><strong>激素法</strong>：如短效口服避孕药、皮下埋植剂，主要通过抑制排卵和使宫颈黏液变稠起作用。</li>
+<li><strong>宫内节育器（IUD）</strong>：含铜型主要损害精子功能，也可干扰着床；激素型主要使宫颈黏液变稠。</li>
+<li><strong>绝育手术</strong>：切断或阻塞输精管或输卵管。</li>
+<p>避孕效果常用<strong>年失败率</strong>表示，即使用某方法第一年内意外怀孕的比例。它分为“完美使用”（每次都正确使用）和“常规使用”（包括漏服、操作失误等实际情况）。</p>
+<h3 id="例题">例题</h3>
+<p>短效口服避孕药的常规使用年失败率约为 7%，皮下埋植剂约为 0.1%。若连续使用 5 年，至少怀孕一次的概率各是多少？</p>
+<p><strong>思路</strong>：假设各年相互独立且失败率 $p$ 不变（这是简化模型），先求 5 年都未怀孕的概率，再取补事件：</p>
+$$P=1-(1-p)^5$$
+<li>口服避孕药：$P = 1-0.93^5 \approx 30\%$</li>
+<li>皮下埋植剂：$P = 1-0.999^5 \approx 0.5\%$</li>
+<p><strong>结论</strong>：看似很小的年失败率，长期累积后可能相当可观。埋植剂放置后无需每天操作，因此人为失误极少。</p>
+<h3 id="应用-如何选择方法">应用：如何选择方法</h3>
+<p><strong>情境</strong>：一位 37 岁女性每天吸烟 20 支，希望至少 3 年内不怀孕，但以后仍想生育，且经常忘记按时服药。应如何分析？</p>
+<li><strong>排除禁忌</strong>：35 岁以上且每天吸烟不少于 15 支者，不应使用含雌激素的方法（如复方口服避孕药），因为血栓、心肌梗死和中风风险明显升高。</li>
+<li><strong>匹配生育计划</strong>：她以后想生育，所以不选绝育手术。</li>
+<li><strong>考虑依从性</strong>：她容易漏服，应优先选择长效可逆方法，即宫内节育器或皮下埋植剂。</li>
+<li><strong>考虑感染风险</strong>：上述方法都不能预防性传播感染。如有感染风险，应同时使用避孕套。</li>
+<p>最终选择还需结合病史，由她与医生共同决定。</p>
+<p><strong>易错提醒</strong>：紧急避孕药主要通过推迟排卵起作用，对已经着床的妊娠无效，不等于药物流产，也不宜作为常规避孕方法。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

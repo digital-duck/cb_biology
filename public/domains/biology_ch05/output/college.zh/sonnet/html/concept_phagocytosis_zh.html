@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phagocytosis | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phagocytosis">Phagocytosis</h2>
+<p><strong>吞噬作用（phagocytosis）</strong>是胞吞作用的一种：细胞伸出细胞膜，将细菌、凋亡细胞等大颗粒（直径通常大于 $0.5\ \mu\text{m}$）包裹进囊泡。这个囊泡称为<strong>吞噬体（phagosome）</strong>，它随后与溶酶体融合，形成<strong>吞噬溶酶体</strong>，内容物在其中被分解。</p>
+<p>这一过程需要 ATP，依赖肌动蛋白细胞骨架的重排，通常由受体识别目标而触发。在人体中，主要由巨噬细胞、中性粒细胞等专职吞噬细胞完成；变形虫则借此摄食。</p>
+<pre class="mermaid">flowchart LR
+    A["受体识别并结合颗粒"] --> B["伪足伸出并包围颗粒"]
+    B --> C["膜融合形成吞噬体"]
+    C --> D["与溶酶体融合"]
+    D --> E["水解酶等分解内容物"]
+    E --> F["吸收养分或排出残渣"]</pre>
+<p><em>吞噬作用的主要步骤：从识别目标到降解与处理产物。</em></p>
+<h3 id="例题演示">例题演示</h3>
+<p><strong>问题：</strong>一个巨噬细胞遇到一个表面覆盖着抗体的细菌。请说明细菌如何被清除。</p>
+<p><strong>分析：</strong></p>
+<li><strong>识别：</strong>巨噬细胞的 Fc 受体结合抗体的 Fc 段。抗体像“标签”一样促进吞噬，称为<strong>调理作用</strong>。</li>
+<li><strong>吞入：</strong>受体信号使肌动蛋白聚合，推动伪足包围细菌。</li>
+<li><strong>成熟：</strong>吞噬体与溶酶体融合。质子泵消耗 ATP，将 $\text{H}^+$ 泵入腔内，使 pH 降至约 4.5–5。</li>
+<li><strong>降解：</strong>酸性水解酶分解细菌的蛋白质、脂质和核酸，活性氧等物质也参与杀菌。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>研究者用三组巨噬细胞吞噬荧光标记的细菌，结果如下。</p>
+<p>| 组别 | 处理 | 细胞内有细菌 | 细菌被降解 | |---|---|---|---| | 对照 | 无 | 是 | 是 | | 甲 | 药物 X | 否（停留在细胞表面） | 否 | | 乙 | 药物 Y | 是 | 否 |</p>
+<p><strong>问题：</strong>X 和 Y 可能分别阻断了哪一步？</p>
+<p><strong>思路：</strong>先找出过程在哪里中断，再推断该步骤依赖的结构。</p>
+<li><strong>甲组：</strong>细菌能附着但不能进入，说明识别与结合仍可发生，吞入受阻。X 可能抑制了肌动蛋白聚合（如细胞松弛素）。</li>
+<li><strong>乙组：</strong>吞入正常但降解失败，问题出在下游。Y 可能阻止了吞噬体与溶酶体融合，或抑制了质子泵。</li>
+<p><strong>进一步区分：</strong>同时标记溶酶体与细菌。若两种荧光不重合，提示融合受阻；若重合，则应测量腔内 pH，pH 偏高说明酸化出了问题。结核分枝杆菌正是通过阻止吞噬体成熟，得以在巨噬细胞内存活。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

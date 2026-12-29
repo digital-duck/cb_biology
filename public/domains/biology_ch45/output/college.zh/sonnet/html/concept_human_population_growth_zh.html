@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human Population Growth | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="human-population-growth">Human Population Growth</h2>
+<p><strong>人口增长</strong>是指全球人口数量随时间的变化。过去几百年间，人口呈现近似指数式的增长：公元1800年约10亿，1927年约20亿，1974年约40亿，2022年突破80亿。指数增长的关键特征是增长量与现有人口成正比：</p>
+$$N(t)=N_0e^{rt}$$
+<p>其中 $N_0$ 为初始人口，$r$ 为人均增长率（出生率减死亡率，忽略迁移），$t$ 为时间。由此可得<strong>倍增时间</strong> $t_d=\ln 2/r\approx 70/(\text{年增长百分数})$，即“70法则”。</p>
+<p>一般种群受<strong>环境承载力</strong> $K$（环境能长期支持的最大个体数）限制，增长会趋缓，形成S形的逻辑斯谛曲线。人类的特殊之处在于，技术不断抬高了 $K$：农业革命增加了食物供给；哈伯–博施法合成氨与高产作物品种大幅提高了粮食产量；卫生设施、疫苗和抗生素则显著降低了死亡率，使 $r$ 上升。需要注意，$K$ 并非无限可扩，淡水、耕地和气候等仍构成约束。</p>
+<h3 id="例题">例题</h3>
+<p>某国人口为5000万，年增长率为2%。若增长率保持不变，70年后人口是多少？</p>
+<p><strong>解：</strong> 倍增时间 $t_d\approx 70/2=35$ 年。70年包含2个倍增周期，因此</p>
+$$N\approx 5000\text{万}\times 2^2=2\text{亿}$$
+<p>用公式验证：$N=5000\text{万}\times e^{0.02\times 70}\approx 2.03$ 亿，两者吻合。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 全球年增长率在20世纪60年代达到峰值，约2.1%，如今已降至约0.9%。有同学说：“增长率下降了，所以世界人口正在减少。”请判断并说明理由。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>区分增长率与人口数量。</strong> 只要 $r>0$，人口就仍在增加；$r$ 下降只表示增长变慢。</li>
+<li><strong>估算年增量。</strong> 增量约为 $rN$。1963年：$0.021\times 32\text{亿}\approx 6700$ 万；如今：$0.009\times 82\text{亿}\approx 7400$ 万。</li>
+<li><strong>得出结论。</strong> 该说法错误。由于基数大得多，如今每年新增人口仍然很多。</li>
+<li><strong>解释趋势。</strong> <strong>人口转变模型</strong>指出，随着经济发展，死亡率先下降，出生率随后下降。教育（尤其是女性教育）和避孕普及推动了生育率降低。此外，年轻人口比例高的国家即使生育率下降，人口仍会因<strong>人口惯性</strong>继续增长一段时间。</li>
+<p>联合国2024年的预测认为，世界人口可能在2080年代中期达到约103亿的峰值，之后缓慢下降。因此，不能把历史上的指数趋势无限外推。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

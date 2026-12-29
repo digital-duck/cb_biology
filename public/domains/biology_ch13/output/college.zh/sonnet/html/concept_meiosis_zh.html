@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meiosis | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="meiosis">Meiosis</h2>
+<p><strong>定义</strong>:减数分裂(meiosis)是一种核分裂过程:DNA 复制一次,细胞连续分裂两次,由一个二倍体($2n$)细胞产生四个单倍体($n$)细胞。</p>
+<li><strong>减数第一次分裂</strong>:<strong>同源染色体</strong>分离,染色体数目减半。前期 I 中,同源染色体联会,非姐妹染色单体之间可发生<strong>交叉互换</strong>。</li>
+<li><strong>减数第二次分裂</strong>:<strong>姐妹染色单体</strong>分离,过程类似有丝分裂。两次分裂之间不再复制 DNA。</li>
+<p>交叉互换与同源染色体的<strong>独立分配</strong>使四个子细胞通常在遗传上各不相同。</p>
+<p><strong>例题</strong>:人体细胞 $2n=46$。设 G1 期核 DNA 含量为 $2c$,追踪各阶段每个细胞的变化。</p>
+<p>| 阶段 | 染色体数 | DNA 含量 | |---|---|---| | G1 期 | 46 | $2c$ | | S 期之后 | 46 | $4c$ | | 减数第一次分裂之后 | 23 | $2c$ | | 减数第二次分裂之后 | 23 | $c$ |</p>
+<p>解题关键:染色体数按<strong>着丝粒</strong>计算。复制后 DNA 加倍,但姐妹染色单体仍连在一起,所以染色体数仍是 46。</p>
+<p>仅考虑独立分配,一个人可产生的配子染色体组合数为 $2^{23}=8{,}388{,}608$。交叉互换会使实际的多样性远高于此。</p>
+<p><strong>解题应用:判断不分离发生在哪一步</strong></p>
+<p>某男性的性染色体为 XY,产生了一个同时含 X 和 Y 的精子。错误发生在哪次分裂?</p>
+<li><strong>确定异常配子含什么</strong>:X 与 Y 是一对同源染色体(尽管大部分区域并不相同)。</li>
+<li><strong>回忆分离时间</strong>:同源染色体在第一次分裂分开,姐妹染色单体在第二次分裂分开。</li>
+<li><strong>得出结论</strong>:X 和 Y 进入同一精子,说明<strong>减数第一次分裂</strong>发生了不分离。</li>
+<p>若精子含 XX 或 YY,则是<strong>减数第二次分裂</strong>时姐妹染色单体未分开。</p>
+<p>再看整体结果(假设只发生一次不分离):</p>
+<li>第一次分裂出错:四个配子全部异常,两个为 $n+1$,两个为 $n-1$。</li>
+<li>第二次分裂某一个细胞出错:两个正常($n$),一个 $n+1$,一个 $n-1$。</li>
+<p><strong>练习</strong>:一个 XY 型精子与一个正常卵细胞(含 X)受精,子代的性染色体组成是什么?答案是 XXY,即克兰费尔特综合征(Klinefelter syndrome)。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryote Eukaryote | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prokaryote-eukaryote">Prokaryote Eukaryote</h2>
+<p><strong>原核细胞</strong>（prokaryote）是没有由膜包被的细胞核的细胞，DNA 集中在称为<strong>拟核</strong>的区域。<strong>真核细胞</strong>（eukaryote）的 DNA 则包在核膜内，并具有内质网、高尔基体、线粒体等膜性细胞器。细菌和古菌属于原核生物；动物、植物、真菌和原生生物属于真核生物。</p>
+<p>两类细胞都有细胞膜、细胞质、DNA 和核糖体。主要区别如下：</p>
+<p>| 特征 | 原核细胞 | 真核细胞 | |---|---|---| | 细胞核 | 无 | 通常有 | | 膜性细胞器 | 一般没有 | 有 | | 典型直径 | 约 $0.1$–$5\ \mu m$ | 约 $10$–$100\ \mu m$ | | 染色体 | 多为环状 | 核内为线状 | | 细胞质核糖体 | 70S | 80S |</p>
+<h3 id="例题">例题</h3>
+<p><strong>题目：</strong> 将两个细胞近似为球体，半径分别为 $1\ \mu m$（细菌）和 $10\ \mu m$（动物细胞）。比较它们的表面积与体积比。</p>
+<p><strong>解：</strong></p>
+$$\frac{S}{V}=\frac{4\pi r^2}{\frac{4}{3}\pi r^3}=\frac{3}{r}$$
+<p>细菌为 $3\ \mu m^{-1}$，动物细胞为 $0.3\ \mu m^{-1}$，前者是后者的 $10$ 倍。因此，单位体积的细菌拥有更多膜面积用于物质交换。真核细胞体积较大，则依靠内膜系统分隔功能、运输物质。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断未知细胞时，按以下顺序分析：</p>
+<li><strong>看结构证据</strong>：有核膜或线粒体，即可判为真核细胞。</li>
+<li><strong>避免单一特征误判</strong>：细胞壁不能用来区分，因为细菌、植物和真菌都有细胞壁。核糖体也要注意来源：线粒体和叶绿体内含有 70S 型核糖体。</li>
+<li><strong>考虑特例</strong>：人的成熟红细胞没有细胞核，但它由有核的前体细胞发育而来，仍属于真核细胞。</li>
+<p><strong>练习：</strong> 某单细胞生物有细胞壁和核糖体，直径为 $4\ \mu m$，它一定是细菌吗？</p>
+<p><strong>分析：</strong> 不一定。细胞壁和核糖体不足以作出判断，大小也只能提供线索：有些酵母（真菌）同样很小。应进一步观察是否有核膜。若有，则为真核生物；若无，则为原核生物，但还需分析细胞壁和膜的化学组成或基因序列，才能区分细菌与古菌。例如，细胞壁含肽聚糖是细菌的有力证据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="pathogen">Pathogen</h2>
-<p>A <strong>pathogen</strong> is any biological agent — a bacterium, virus, fungus, protozoan, or prion — capable of causing disease in a host organism. Pathogens differ fundamentally in structure and strategy: bacteria are free-living single-celled organisms that can reproduce independently and are often treatable with antibiotics; viruses are non-living particles that hijack a host cell's machinery to replicate and require antivirals or immune clearance rather than antibiotics; fungi and protozoa occupy a middle ground, sometimes causing chronic or opportunistic infections in hosts with weakened defenses. What unites all pathogens is not their biology but their relationship to the host: they exploit host resources in a way that damages tissue, disrupts normal function, or triggers a harmful immune response.</p>
-<p><strong>Worked example.</strong> Consider <em>Mycobacterium tuberculosis</em>, the bacterium that causes tuberculosis, versus influenza virus, which causes the flu. Both are pathogens, but they invite very different clinical responses. <em>M. tuberculosis</em> is a living cell with its own metabolism and cell wall; an antibiotic like isoniazid works by disrupting bacterial cell-wall synthesis — a process the bacterium performs itself. Influenza has no independent metabolism to disrupt; it inserts its genetic material into a host lung cell and forces the cell to manufacture new viral particles. Treating influenza therefore means either blocking viral entry/replication machinery (e.g., oseltamivir, which inhibits an enzyme viral particles need to exit host cells) or supporting the immune system in clearing infected cells outright. Misapplying an antibiotic to a viral infection fails because there is no bacterial cell wall or ribosome to target — a common real-world diagnostic error.</p>
-<p><strong>Problem-solving application.</strong> Suppose a clinic reports a cluster of patients with fever and cough, and you must decide whether to prescribe antibiotics while lab results are pending. The reasoning skill this concept demands is diagnostic triage: distinguishing pathogen <em>class</em> from symptom overlap. Ask what evidence discriminates bacterial from viral causes — for example, elevated neutrophil counts and localized bacterial cultures point toward bacteria, while lymphocyte predominance and rapid person-to-person spread during flu season point toward a virus. This same triage logic scales up to public health decisions: classifying an emerging pathogen (bacterial, viral, or other) determines whether containment relies on antibiotics, vaccines, quarantine, or vector control, making correct pathogen identification the first and most consequential step in any outbreak response.</p>
+<p>A <strong>pathogen</strong> is an infectious agent that causes harm or disease in its host. Pathogens include bacteria, viruses, fungi, protozoa, parasitic worms, and prions (misfolded proteins). The term describes what an organism <em>does</em> in a particular host, not what it <em>is</em>. Most bacteria are harmless or beneficial, and some normally harmless ones become <strong>opportunistic pathogens</strong> when immunity weakens or they reach the wrong tissue.</p>
+<p>Two related ideas help compare pathogens. <strong>Pathogenicity</strong> is the ability to cause disease at all. <strong>Virulence</strong> is the degree of harm caused. A common measure is the $LD_{50}$, the dose that kills 50% of test hosts; a <em>lower</em> $LD_{50}$ indicates <em>higher</em> virulence.</p>
+<p>To cause disease, a pathogen typically must enter a host, attach, evade defenses, multiply, damage tissue (directly or through toxins), and spread to a new host. Blocking any step can prevent or limit disease.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Researchers inject groups of mice with two bacterial strains. Strain A has an $LD_{50}$ of $10^{2}$ cells, and strain B has an $LD_{50}$ of $10^{6}$ cells. Which is more virulent, and by how much in terms of dose?</p>
+<p>Strain A needs fewer cells to kill half the hosts, so it is more virulent. The ratio of doses is</p>
+$$\frac{10^{6}}{10^{2}} = 10^{4}$$
+<p>Strain B requires 10,000 times as many cells to produce the same outcome under these conditions. This does not mean A spreads more easily, since virulence and transmissibility are different properties.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A hospital patient on broad-spectrum antibiotics develops severe diarrhea caused by <em>Clostridioides difficile</em>. Some people carry this bacterium without symptoms. Why did disease appear now?</p>
+<li><strong>Identify the change.</strong> Antibiotics killed many normal gut bacteria.</li>
+<li><strong>Link it to the pathogen.</strong> Those bacteria had limited <em>C. difficile</em> by competing for nutrients and space and by altering chemicals such as bile acids.</li>
+<li><strong>Explain the harm.</strong> With less competition, <em>C. difficile</em> multiplies and releases toxins that damage the colon lining.</li>
+<li><strong>Propose a response.</strong> Clinicians may stop the triggering antibiotic if possible, give a drug targeting <em>C. difficile</em>, and, for recurrent cases, restore the gut community through microbiota transplantation.</li>
+<p>The general strategy is to ask three questions: What is the agent, what is the condition of the host, and what in the environment changed? Disease results from their interaction, so the presence of a potential pathogen alone does not guarantee illness.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

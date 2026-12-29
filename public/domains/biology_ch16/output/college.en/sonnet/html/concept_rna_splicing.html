@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Splicing | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-splicing">Rna Splicing</h2>
+<p><strong>RNA splicing</strong> is the step in eukaryotic gene expression that removes <strong>introns</strong> (intervening sequences) from a pre-mRNA and joins the <strong>exons</strong> (sequences retained in the mature mRNA). It occurs in the nucleus, often while the RNA is still being transcribed.</p>
+<p>The work is done by the <strong>spliceosome</strong>, a large complex of proteins and small nuclear ribonucleoproteins (snRNPs U1, U2, U4, U5, and U6). Its RNA components recognize short signals in the intron: typically <strong>GU</strong> at the 5′ end, <strong>AG</strong> at the 3′ end, and an internal <strong>branch point</strong> adenine. Splicing takes two reactions:</p>
+<li>The branch point A attacks the 5′ splice site, forming a loop called a <strong>lariat</strong>.</li>
+<li>The freed end of the upstream exon attacks the 3′ splice site, joining the two exons and releasing the lariat.</li>
+<p>Through <strong>alternative splicing</strong>, one gene can yield several mRNAs, and therefore several proteins, by including different combinations of exons.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A pre-mRNA has this structure (lengths in nucleotides, nt):</p>
+<p>| Exon 1 | Intron 1 | Exon 2 | Intron 2 | Exon 3 | |---|---|---|---|---| | 150 | 900 | 90 | 1200 | 210 |</p>
+<p><strong>How long is the spliced mRNA, ignoring the 5′ cap and poly-A tail?</strong></p>
+<p>The full pre-mRNA is $2550$ nt. Removing both introns leaves $150 + 90 + 210 = 450$ nt.</p>
+<p><strong>What if exon 2 is skipped?</strong></p>
+<p>The mRNA is $450 - 90 = 360$ nt. If exon 2 is entirely coding sequence, the protein loses $90 / 3 = 30$ amino acids. Because 90 is divisible by 3, the downstream reading frame is preserved.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A mutation changes the GU at the start of intron 2 to AU. Cells carrying it produce a 360-nt mRNA instead of the 450-nt one. Explain why.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Locate the defect.</strong> The mutation destroys the 5′ splice site of intron 2, so U1 snRNP binds it poorly.</li>
+<li><strong>List possible outcomes.</strong> The intron could be retained ($450 + 1200 = 1650$ nt), a nearby "cryptic" splice site could be used (length depends on its position), or exon 2 could be skipped ($360$ nt).</li>
+<li><strong>Match the data.</strong> A 360-nt product indicates exon skipping: exon 1 is joined directly to exon 3.</li>
+<p><strong>Try it:</strong> Suppose exon 2 were 100 nt long. Would skipping it preserve the reading frame? Since $100 = 3(33) + 1$, it would not. The resulting <strong>frameshift</strong> would alter the downstream amino acids and would likely introduce a premature stop codon, typically causing more damage than an in-frame deletion.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

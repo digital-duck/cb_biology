@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="baltimore-classification">Baltimore Classification</h2>
-<p>Viruses lack ribosomes and metabolic machinery, so every virus must ultimately produce messenger RNA (mRNA) that a host cell's ribosomes can read. In 1971, David Baltimore proposed organizing all viruses into seven groups based on two features: the type of nucleic acid that makes up their genome (DNA or RNA; single-stranded or double-stranded) and the specific enzymatic pathway each uses to synthesize mRNA. This scheme is more useful than classifying viruses by shape or host, because it directly predicts how a virus replicates and how drugs might interrupt that process.</p>
-<p>The seven groups are: <strong>I</strong> – double-stranded DNA (dsDNA), which transcribes mRNA directly, much like host genes; <strong>II</strong> – single-stranded DNA (ssDNA), converted to dsDNA before transcription; <strong>III</strong> – double-stranded RNA (dsRNA), transcribed by a virus-carried RNA-dependent RNA polymerase; <strong>IV</strong> – positive-sense single-stranded RNA (+ssRNA), which acts as mRNA itself; <strong>V</strong> – negative-sense single-stranded RNA (-ssRNA), which must be transcribed into a complementary +sense strand before translation; <strong>VI</strong> – +ssRNA retroviruses, reverse-transcribed into DNA that integrates into the host genome; and <strong>VII</strong> – dsDNA viruses (like hepatitis B) that replicate through an RNA intermediate via reverse transcription.</p>
-<p>Consider SARS-CoV-2. Its genome is a single strand of +sense RNA. Because +sense RNA already has the same polarity as mRNA, host ribosomes can translate it immediately upon cell entry — placing it in Group IV. This single fact explains why the virus does not need to carry its own polymerase into the cell (though it soon builds one) and why it replicates so quickly.</p>
-<p>To apply this framework: given an unfamiliar virus, ask two questions. First, is the genome DNA or RNA? Second, could ribosomes translate it directly, or must it be converted first? Influenza has -ssRNA genome segments; since ribosomes cannot read negative-sense RNA directly, it must belong to Group V, and you can predict it must carry an RNA polymerase to make usable mRNA. HIV, with +ssRNA that undergoes reverse transcription into integrated DNA, is Group VI — explaining why antiretroviral drugs target reverse transcriptase specifically. This diagnostic reasoning — genome type plus mRNA pathway — lets you classify any virus and immediately infer its replication strategy and likely drug targets.</p>
+<p>The <strong>Baltimore classification</strong>, proposed by David Baltimore in 1971, sorts viruses into seven groups according to their genome type and how they produce messenger RNA (mRNA). Every virus must make mRNA that host ribosomes can translate. By convention, mRNA is <strong>positive-sense</strong> $(+)$, and its complement is <strong>negative-sense</strong> $(-)$.</p>
+<p>| Group | Genome | Route to mRNA | Example | |---|---|---|---| | I | dsDNA | DNA → mRNA | Herpesvirus | | II | ssDNA | ssDNA → dsDNA → mRNA | Parvovirus | | III | dsRNA | dsRNA → mRNA | Rotavirus | | IV | $(+)$ssRNA | Genome serves directly as mRNA | Poliovirus | | V | $(-)$ssRNA | $(-)$RNA → mRNA | Influenza virus | | VI | $(+)$ssRNA with reverse transcriptase (RT) | RNA → DNA → mRNA | HIV | | VII | dsDNA with RT | DNA → mRNA (genome copied through an RNA intermediate) | Hepatitis B virus |</p>
+<p>The key to using this system is asking which enzymes the virus needs. Uninfected host cells generally cannot supply an enzyme that copies viral RNA into more RNA or into DNA, so the virus must encode it.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A new virus has a genome containing 31% A, 19% U, 28% G, and 22% C. Its virions carry an RNA-dependent RNA polymerase, purified genomes are not infectious, and no DNA intermediate forms. Which group is it?</p>
+<li>Uracil indicates an RNA genome.</li>
+<li>Because $\%A \neq \%U$ and $\%G \neq \%C$, the RNA is single-stranded.</li>
+<li>A $(+)$ genome could be translated directly and would usually be infectious on its own. This one needs a packaged polymerase first.</li>
+<li>No DNA intermediate rules out Group VI.</li>
+<p>The virus belongs to <strong>Group V</strong>. If part of its genome reads $3'\text{-UACGGAUUC-}5'$, the corresponding mRNA is $5'\text{-AUGCCUAAG-}3'$, which begins with a start codon.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Classification helps predict drug targets. Suppose a compound specifically blocks reverse transcriptase. Which groups could it affect?</p>
+<p>Only Groups VI and VII use this enzyme, so they are the candidates. The timing differs, however. In HIV, reverse transcription occurs early, before viral DNA integrates into the host chromosome, so the drug can prevent a new infection from becoming established. In hepatitis B, it occurs late, while new genomes are being made. The drug can reduce production of new virions but does not directly remove the viral DNA already in the nucleus.</p>
+<p><strong>Try it:</strong> A DNA virus has unequal percentages of A and T. Which group is the best prediction, and what must happen before transcription? <em>(Answer: Group II; the host must first convert the single-stranded genome into double-stranded DNA.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

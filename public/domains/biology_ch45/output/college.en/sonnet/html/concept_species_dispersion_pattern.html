@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Species Dispersion Pattern | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="species-dispersion-pattern">Species Dispersion Pattern</h2>
+<p><strong>Species dispersion pattern</strong> is the way members of a population are spaced relative to one another within their habitat. It differs from <em>density</em>, which is how many individuals occupy a given area: two populations can have equal densities but very different arrangements. There are three basic patterns:</p>
+<li><strong>Clumped:</strong> individuals gather in patches. This is the most common pattern in nature, usually caused by patchy resources, social grouping, or limited offspring dispersal (elk herds, mushrooms on a rotting log).</li>
+<li><strong>Uniform:</strong> individuals are more evenly spaced than expected by chance, often because of competition or territoriality (nesting penguins).</li>
+<li><strong>Random:</strong> each individual's position is independent of the others, which requires fairly homogeneous conditions and little attraction or repulsion (some wind-dispersed plants, such as dandelions).</li>
+<p>Ecologists often count individuals in equal-sized sample plots (quadrats) and compare the variance of the counts, $s^2$, with their mean, $\bar{x}$:</p>
+$$\frac{s^2}{\bar{x}} \approx 1 \text{ (random)}, \quad <1 \text{ (uniform)}, \quad >1 \text{ (clumped)}$$
+<h3 id="worked-example">Worked Example</h3>
+<p>A student counts a plant species in five $1\ \text{m}^2$ quadrats and records 0, 1, 9, 0, and 10.</p>
+<li><strong>Mean:</strong> $\bar{x} = 20/5 = 4$</li>
+<li><strong>Squared deviations:</strong> $16, 9, 25, 16, 36$, which sum to $102$</li>
+<li><strong>Sample variance:</strong> $s^2 = 102/(5-1) = 25.5$</li>
+<li><strong>Ratio:</strong> $s^2/\bar{x} = 25.5/4 \approx 6.4$</li>
+<p>The ratio is far above 1, so the plants are <strong>clumped</strong>: most quadrats are nearly empty, while a few are crowded.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Creosote bushes in one desert plot yield quadrat counts of 4, 5, 4, 3, and 4. Identify the pattern, propose a cause, and design a test.</p>
+<p><strong>Solution:</strong> The mean is $4$ and the variance is $(0+1+0+1+0)/4 = 0.5$, giving a ratio of $0.125$. This indicates <strong>uniform</strong> spacing. A reasonable hypothesis is that roots compete for scarce water, preventing bushes from establishing or surviving close together.</p>
+<p>To test it, remove neighbors around some randomly chosen bushes and leave others as controls. If competition for water matters, bushes without neighbors should show improved water status or growth. Note that the spatial pattern alone suggests a mechanism but does not prove it.</p>
+<p><strong>Watch for scale:</strong> wolves may be clumped within packs, while the packs themselves are spaced fairly uniformly across territories. Always state the spatial scale of your conclusion, and remember that quadrat size can change the result.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

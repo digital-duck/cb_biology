@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nondisjunction | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nondisjunction">Nondisjunction</h2>
+<p><strong>不分离（nondisjunction）</strong>是指细胞分裂时同源染色体或姐妹染色单体未能正常分开，使子细胞得到异常的染色体数目。本节关注减数分裂。若配子多一条染色体（$n+1$）或少一条（$n-1$），它与正常配子（$n$）结合后，会形成三体（$2n+1$）或单体（$2n-1$）合子。这种个别染色体数目的增减称为<strong>非整倍性</strong>。</p>
+<p>发生时期决定结果：</p>
+<li><strong>减数第一次分裂</strong>：一对同源染色体进入同一极。四个配子全部异常：两个 $n+1$，两个 $n-1$。</li>
+<li><strong>减数第二次分裂</strong>：某个次级细胞中的姐妹染色单体未分开。四个配子中两个正常，一个 $n+1$，一个 $n-1$。</li>
+<pre class="mermaid">flowchart TD
+    A["初级性母细胞"] -->|"减一不分离"| B["两个 n+1，两个 n−1"]
+    A -->|"减一正常"| C["两个次级细胞"]
+    C -->|"其中一个减二不分离"| D["两个 n，一个 n+1，一个 n−1"]</pre>
+<p><em>图：单对染色体在两个时期发生不分离所产生的配子类型。</em></p>
+<h3 id="例题">例题</h3>
+<p>人类 $2n=46$。某精母细胞在减数第一次分裂时，21号同源染色体未分离。求各精子的染色体数；若含两条21号染色体的精子与正常卵细胞受精，结果如何？</p>
+<p><strong>解：</strong></p>
+<li>正常单倍体数 $n=23$。</li>
+<li>减一不分离使两个精子含 $24$ 条染色体，两个含 $22$ 条。</li>
+<li>$24+23=47$，合子含三条21号染色体，即21三体（唐氏综合征）。</li>
+<h3 id="解题应用-追溯错误来源">解题应用：追溯错误来源</h3>
+<p>遗传标记可帮助判断不分离发生的时期和亲本。设某基因紧邻着丝粒（可忽略交换），父亲基因型为 $A_1A_2$，母亲为 $A_3A_4$，三体孩子为 $A_1A_3A_3$。</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找亲本</strong>：孩子有两份 $A_3$、一份 $A_1$，多出的染色体来自母亲。</li>
+<li><strong>判时期</strong>：同源染色体携带不同等位基因（$A_3$ 与 $A_4$），姐妹染色单体携带相同等位基因。母亲传递了两份 $A_3$，说明是姐妹染色单体未分开。</li>
+<li><strong>结论</strong>：错误发生在母亲的减数第二次分裂。</li>
+<p>若孩子是 $A_1A_3A_4$，则母亲传递了一对同源染色体，应判断为减数第一次分裂不分离。</p>
+<p><strong>自测：</strong>孩子基因型为 $A_1A_2A_4$，错误发生在哪里？（答案：父亲的减数第一次分裂，因为孩子同时得到了父亲的两条同源染色体。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nociceptor Pain | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nociceptor-pain">Nociceptor Pain</h2>
+<p><strong>Nociceptors</strong> are sensory neurons whose free nerve endings detect stimuli that damage, or threaten to damage, tissue. These stimuli may be mechanical (crushing, cutting), thermal (extreme heat or cold), or chemical (acids, inflammatory molecules). <strong>Nociception</strong> is the detection and transmission of these signals. <strong>Pain</strong> is the conscious experience the brain constructs from them.</p>
+<p>The signal follows a relay. A stimulus opens ion channels in the nerve ending, such as TRPV1, which responds to capsaicin and to heat above about $43\,^\circ\text{C}$. If the resulting depolarization reaches threshold, action potentials travel to the dorsal horn of the spinal cord (or, for the face, to the brainstem). There the neuron releases glutamate and substance P onto a second neuron, which crosses to the opposite side and ascends to the thalamus. Thalamic neurons then relay the signal to the cortex and limbic areas, which register its location, intensity, and unpleasantness.</p>
+<p>Two main fiber types carry the message. Thin, myelinated <strong>Aδ fibers</strong> produce fast, sharp, well-localized pain. Unmyelinated <strong>C fibers</strong> produce slow, dull, aching or burning pain.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>You stub your toe, $1.5\ \text{m}$ along the nerve pathway from your brain. Why do you feel two waves of pain? Assume conduction speeds of $15\ \text{m/s}$ for Aδ fibers and $1\ \text{m/s}$ for C fibers, and ignore synaptic delays.</p>
+$$t = \frac{d}{v}$$
+$$t_{A\delta} = \frac{1.5}{15} = 0.1\ \text{s} \qquad t_C = \frac{1.5}{1} = 1.5\ \text{s}$$
+<p>A sharp "first pain" arrives almost immediately, and a throbbing "second pain" follows about $1.4\ \text{s}$ later.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A day after a sunburn, a warm shower that normally feels pleasant now hurts. Explain why, and predict how ibuprofen and lidocaine would act.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Identify the change.</strong> The water is the same, so the response of the sensory system must have changed.</li>
+<li><strong>Find the mechanism.</strong> Damaged tissue releases prostaglandins, bradykinin, and other inflammatory chemicals. These lower nociceptor activation thresholds, so TRPV1 can open at normally harmless temperatures. This is <strong>peripheral sensitization</strong>, and the resulting pain from a non-painful stimulus is called <strong>allodynia</strong>.</li>
+<li><strong>Locate each drug's target.</strong> Ibuprofen inhibits cyclooxygenase (COX) enzymes, reducing prostaglandin synthesis and therefore sensitization. Lidocaine blocks voltage-gated $\text{Na}^+$ channels, preventing action potentials from propagating.</li>
+<li><strong>Predict.</strong> Ibuprofen should reduce tenderness but leave you able to feel a pinprick. Enough lidocaine at the site should numb the area, temporarily blocking pain and possibly other sensations.</li>
+<p>When analyzing any pain scenario, ask <em>where along the pathway</em> the change occurs: detection, conduction, spinal transmission, or brain processing.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

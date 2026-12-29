@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sister Chromatids | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sister-chromatids">Sister Chromatids</h2>
+<p><strong>姐妹染色单体</strong>是一条染色体经 S 期 DNA 复制后形成的两份拷贝，由<strong>黏连蛋白（cohesin）</strong>连在一起，在<strong>着丝粒</strong>处结合得最紧密。除复制错误外，两者的 DNA 序列相同（减数分裂中的交叉互换会使它们出现差异）。</p>
+<p>计数时抓住两条规则：</p>
+<li><strong>数染色体，就是数着丝粒。</strong> 相连的两条姐妹染色单体只算一条染色体。</li>
+<li><strong>分开即“改名”。</strong> 姐妹染色单体一旦分离，各自就成为一条独立的染色体。</li>
+<p>还要区分<strong>同源染色体</strong>：它们一条来自父方，一条来自母方，携带相同的基因位点，但等位基因可能不同，并不是复制出的拷贝。</p>
+<h3 id="例题">例题</h3>
+<p>人类体细胞中 $2n = 46$。求有丝分裂中期和后期的染色体数与染色单体数。</p>
+<p><strong>解：</strong></p>
+<li><strong>中期：</strong> DNA 已复制，姐妹染色单体尚未分离。染色体数为 $46$，染色单体数为 $46 \times 2 = 92$。</li>
+<li><strong>后期：</strong> 分离酶（separase）切割黏连蛋白，姐妹染色单体被拉向两极。整个细胞暂时有 $92$ 条染色体；由于已无相连的拷贝，染色单体数通常记为 $0$。</li>
+<li><strong>胞质分裂后：</strong> 每个子细胞得到 $46$ 条染色体。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 某生物 $2n = 8$。减数第二次分裂中期的一个细胞中，有多少条染色体和染色单体？</p>
+<p><strong>思路：</strong> 减数第一次分裂分开的是<strong>同源染色体</strong>，姐妹染色单体仍然相连。因此细胞进入减数第二次分裂时，染色体数已减半为 $n = 4$，染色单体数为 $4 \times 2 = 8$。</p>
+<p><strong>问题 2：</strong> 若某条染色体的黏连蛋白在有丝分裂中期之前就完全丧失，会发生什么？</p>
+<p><strong>思路：</strong> 黏连蛋白的作用是抵抗纺锤丝的拉力，使两侧动粒之间产生张力，细胞借此确认染色体已正确连接。失去黏连后，两条染色单体过早分开，无法保证各去一极。它们可能进入同一个子细胞，使一个子细胞多一条染色体（$47$），另一个少一条（$45$）。这种染色体数目异常称为<strong>非整倍体</strong>。纺锤体检查点通常能察觉未正确连接的动粒并推迟后期，但它无法让已经丧失的黏连自动恢复。</p>
+<p><strong>解题口诀：</strong> 先判断处于哪个分裂阶段，再问“姐妹分开了吗”，最后数着丝粒。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

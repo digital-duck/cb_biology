@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pamp | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pamp">Pamp</h2>
+<p><strong>病原体相关分子模式</strong>（pathogen-associated molecular pattern，PAMP）是一类常见于微生物、而宿主正常细胞没有或极少以同样形式呈现的分子特征。先天免疫细胞依靠<strong>模式识别受体</strong>（PRR）识别它们，从而迅速判断“有入侵者”。PAMP 通常为一大类微生物所共有，并且对其生存或复制很重要，因此不易通过突变丢失。</p>
+<p>| PAMP 类型 | 实例 | 主要受体（位置） | |---|---|---| | 糖类及含糖分子 | 脂多糖（LPS，革兰氏阴性菌） | TLR4（细胞表面） | | 糖类 | β-葡聚糖（真菌细胞壁） | Dectin-1（细胞表面） | | 多肽 | 鞭毛蛋白（细菌鞭毛） | TLR5（细胞表面） | | 核酸 | 双链 RNA（许多病毒复制时产生） | TLR3（内体） | | 核酸 | 非甲基化 CpG DNA（细菌、部分病毒） | TLR9（内体） |</p>
+<p>需要注意，无害的共生菌也带有这些分子，所以 PAMP 标志的是“微生物”，并不能单独证明“致病”。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 巨噬细胞遇到一种革兰氏阴性杆菌。该菌有鞭毛，哪些 PAMP 和受体可能参与识别？</p>
+<p><strong>分析：</strong></p>
+<li>“革兰氏阴性”说明外膜含 LPS，可由 TLR4 识别（需辅助蛋白 MD-2 和 CD14 参与）。</li>
+<li>“有鞭毛”提示鞭毛蛋白可激活 TLR5。</li>
+<li>细菌被吞噬降解后释放 DNA，其中的非甲基化 CpG 序列可在内体中激活 TLR9。</li>
+<p><strong>结论：</strong> 多种受体可同时发出信号，促使细胞分泌 TNF-α、IL-6 等细胞因子，引发炎症。具体使用哪些受体，还取决于细胞类型及其受体表达情况。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者用三种刺激物分别处理正常小鼠和 TLR4 缺失小鼠的巨噬细胞，测定 TNF-α 分泌量（“+”表示明显升高，“−”表示无明显升高）。</p>
+<p>| 刺激物 | 正常细胞 | TLR4 缺失细胞 | |---|---|---| | 甲 | + | − | | 乙 | + | + | | 丙 | − | − |</p>
+<p><strong>推理：</strong> 甲的反应依赖 TLR4，很可能是 LPS。乙不依赖 TLR4，说明它通过其他受体起作用，例如它可能是 CpG DNA。丙在正常细胞中也无反应，可能不含可被识别的 PAMP，也可能是这种细胞缺少相应受体，或实验剂量不足。</p>
+<p><strong>解题要点：</strong> 按“分子特征 → 受体及其位置 → 细胞反应”的顺序推理；用基因缺失对照判断某个受体是否<strong>必需</strong>。若要进一步确认乙的身份，可改用 TLR9 缺失细胞重复实验：若反应消失，就支持乙经由 TLR9 被识别。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

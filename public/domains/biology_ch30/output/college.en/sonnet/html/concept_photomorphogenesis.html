@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photomorphogenesis | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="photomorphogenesis">Photomorphogenesis</h2>
+<p><strong>Photomorphogenesis</strong> is light-directed growth and development, in which light acts as an <em>information signal</em> rather than only an energy source for photosynthesis. Plants detect its color, intensity, direction, and duration with photoreceptor proteins:</p>
+<li><strong>Phytochromes</strong> sense red and far-red light. Red light (~660 nm) converts the inactive Pr form to the active Pfr form; far-red light (~730 nm) converts it back.</li>
+<li><strong>Cryptochromes</strong> sense blue/UV-A light and help inhibit stem elongation and set the circadian clock.</li>
+<li><strong>Phototropins</strong> sense blue/UV-A light and control phototropism, stomatal opening, and chloroplast movement.</li>
+<p>A seedling germinating in darkness is <strong>etiolated</strong>: it has a long, pale hypocotyl (embryonic stem), a protective apical hook, and small, closed cotyledons (seed leaves). Light triggers <strong>de-etiolation</strong>: elongation slows, the hook opens, cotyledons expand, and chlorophyll accumulates.</p>
+<pre class="mermaid">flowchart LR
+    R[Red light] --> Pfr[Phytochrome Pfr]
+    FR[Far-red or darkness] --> Pr[Phytochrome Pr]
+    B[Blue light] --> C[Cryptochrome]
+    B --> P[Phototropin]
+    Pfr --> D[De-etiolation]
+    C --> D
+    P --> T[Bending toward light]</pre>
+<p><em>Major photoreceptors and the responses they promote. Red and far-red light switch phytochrome between its two forms.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Lettuce seeds of a light-sensitive variety receive brief flashes, then stay in darkness. Will they germinate at a high rate after each sequence (R = red, FR = far-red)?</p>
+<li>R</li>
+<li>R → FR</li>
+<li>R → FR → R</li>
+<p><strong>Reasoning:</strong> The flashes are reversible, so the <em>last</em> one largely determines how much Pfr remains. Pfr promotes germination.</p>
+<li>Ends in R: Pfr is high, so germination is <strong>high</strong>.</li>
+<li>Ends in FR: Pfr is mostly reverted, so germination is <strong>low</strong>.</li>
+<li>Ends in R: Pfr is restored, so germination is <strong>high</strong>.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A tomato grower notices that crowded seedlings become tall and spindly, even though the tops of the plants receive sunlight. Explain why, and propose a fix.</p>
+<p><strong>Solution:</strong> Leaves absorb red light strongly but transmit and reflect most far-red. Neighboring plants therefore lower the red:far-red ratio. This shifts phytochrome toward Pr, which the plant reads as "competitors nearby." The resulting <strong>shade-avoidance response</strong> puts resources into stem elongation, often at the expense of leaf growth and sturdiness.</p>
+<p>The grower could space the seedlings farther apart or add supplemental light rich in red and blue. Spacing raises the red:far-red ratio each plant receives, while added blue light further restrains stem elongation.</p>
+<p><strong>Check your reasoning:</strong> To test whether light quality, not just dimness, causes the stretching, compare two groups given equal photosynthetically useful light (400–700 nm), adding extra far-red to only one. If that group grows taller, the red:far-red signal is responsible.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

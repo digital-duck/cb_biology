@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fungal Decomposition Ecology | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fungal-decomposition-ecology">Fungal Decomposition Ecology</h2>
+<p><strong>真菌分解生态学</strong>研究腐生真菌如何分解死亡有机物，以及这一过程怎样影响生态系统的物质循环。真菌靠<strong>吸收营养</strong>生活：菌丝先向体外分泌酶，把大分子切成小分子，再吸收进细胞。纤维素酶分解纤维素，漆酶和过氧化物酶氧化结构复杂的木质素。其中，<strong>白腐真菌</strong>能分解木质素和纤维素，<strong>褐腐真菌</strong>主要分解纤维素和半纤维素，留下经过化学修饰的褐色木质素残渣。</p>
+<p>分解过程中，一部分碳经呼吸作用以 $\mathrm{CO_2}$ 返回大气，一部分构成真菌自身；氮、磷等元素则可转化为植物能利用的无机形式（<strong>矿化</strong>），也可暂时固定在微生物体内（<strong>固持</strong>）。</p>
+<h3 id="例题-凋落物分解有多快">例题：凋落物分解有多快？</h3>
+<p>凋落物分解常用指数衰减模型近似描述：$M_t = M_0e^{-kt}$。一袋 100 g 的落叶在林地放置 1 年后剩余 60 g。求分解常数 $k$，以及剩余 10 g 所需的时间。</p>
+<p><strong>解：</strong> 由 $60 = 100e^{-k(1)}$，得</p>
+$$k=-\ln 0.60\approx 0.511\ \text{年}^{-1}$$
+<p>再由 $0.10=e^{-0.511t}$，得</p>
+$$t=\frac{\ln 10}{0.511}\approx 4.5\ \text{年}$$
+<p>注意，不能按“每年减少 40 g”来推算，因为模型假定每年损失的是<em>剩余量</em>的固定比例。</p>
+<h3 id="解题应用-秸秆还田为何可能导致缺氮">解题应用：秸秆还田为何可能导致缺氮？</h3>
+<p>农田中加入含碳 100 g 的麦秸，其碳氮比（C:N）为 80。设真菌的碳利用效率为 0.40，菌体 C:N 为 10。这些碳被完全利用时，土壤中的无机氮会增加还是减少？</p>
+<li><strong>秸秆供氮：</strong> $100/80=1.25\ \text{g}$</li>
+<li><strong>形成菌体的碳：</strong> $100\times0.40=40\ \text{g}$</li>
+<li><strong>菌体需氮：</strong> $40/10=4.0\ \text{g}$</li>
+<li><strong>氮收支：</strong> $1.25-4.0=-2.75\ \text{g}$</li>
+<p>结果为负，说明真菌还需从土壤中固持 2.75 g 氮，可能与作物争氮。若用含氮 46% 的尿素补足，在不计氮损失时约需 $2.75/0.46\approx6.0\ \text{g}$。</p>
+<p>由此可得，本题条件下净固持与净矿化的临界 C:N 为 $10/0.40=25$。高于 25 倾向于固持，低于 25 倾向于矿化。固持的氮并未消失，菌体死亡并被分解后可重新释放。</p>
+<p><strong>自测：</strong> 若改用含碳 100 g、C:N 为 15 的豆科绿肥，结果如何？（答：供氮约 6.67 g，需氮 4.0 g，净释放约 2.67 g。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

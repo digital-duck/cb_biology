@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intraspecific Competition | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intraspecific-competition">Intraspecific Competition</h2>
+<p><strong>种内竞争</strong>（intraspecific competition）是指同一物种的个体之间争夺有限资源（食物、空间、光照、水分、配偶等）的现象。由于同种个体的生态需求几乎完全相同，这种竞争往往十分激烈。它是典型的<strong>密度制约因素</strong>：种群密度越高，每个个体分到的资源越少，出生率下降或死亡率上升，种群增长随之放缓。</p>
+<p>竞争有两种常见形式：</p>
+<li><strong>争夺型</strong>（scramble）：资源被大家分摊，密度过高时可能人人都吃不饱。</li>
+<li><strong>格斗型</strong>（contest）：胜者独占资源（如领域行为），败者几乎一无所获。</li>
+<p>种内竞争对增长的限制常用逻辑斯谛方程描述：</p>
+$$\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$$
+<p>其中 $N$ 为种群数量，$r$ 为内禀增长率，$K$ 为环境容纳量。因子 $\left(1-\frac{N}{K}\right)$ 代表尚未被利用的“剩余空间”比例。</p>
+<h3 id="例题">例题</h3>
+<p>某池塘中鱼群的 $r=0.4\ \text{年}^{-1}$，$K=1000$ 条。分别求 $N=100$、$500$、$900$ 时的种群增长速率。</p>
+<p>| $N$ | $1-N/K$ | $dN/dt$（条/年） | 人均增长率（$\text{年}^{-1}$） | |---|---|---|---| | 100 | 0.9 | 36 | 0.36 | | 500 | 0.5 | 100 | 0.20 | | 900 | 0.1 | 36 | 0.04 |</p>
+<p><strong>解读</strong>：人均增长率随密度增加持续下降，说明竞争在不断加剧。种群总增长速率则在 $N=K/2$ 时最大：个体少时“繁殖者少”，个体多时“资源紧张”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：可持续捕捞。</strong> 若要长期获得最大捕捞量，应把上述鱼群维持在多少条？每年最多捕多少？</p>
+<p>应维持在 $K/2=500$ 条，此时每年新增约 100 条，即理论最大可持续产量。实际管理中通常会留出余量，因为若按 100 条定额捕捞，而种群意外降到 500 条以下，新增量将少于捕捞量，种群会持续衰退。</p>
+<p><strong>情境二：实验设计。</strong> 某学生在相同大小的花盆中分别播种 5、20、80 粒同种种子，每盆给予等量的水和肥。预期结果是什么？</p>
+<p>密度越高，单株平均干重越小，部分幼苗还可能死亡（称为“自疏”）。要把差异归因于种内竞争，必须控制土壤、光照和浇水量一致，每个密度设多个重复，并记录<strong>单株</strong>生物量，而不只是整盆总量。</p>
+<p><strong>思考题</strong>：若向池塘持续投喂饲料，使 $K$ 升至 1500，当 $N=900$ 时增长速率变为多少？（答案：$0.4\times900\times0.4=144$ 条/年。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

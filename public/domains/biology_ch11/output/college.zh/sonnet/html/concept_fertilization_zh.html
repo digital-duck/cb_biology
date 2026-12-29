@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fertilization | Biology Ch11</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fertilization">Fertilization</h2>
+<p><strong>受精（fertilization）</strong>是两个单倍体配子（精子与卵细胞，各含 $n$ 条染色体）融合，形成一个二倍体合子（$2n$）的过程。减数分裂使染色体数目减半，受精使其恢复，因此有性生殖物种的染色体数目能代代保持稳定：</p>
+$$n\ (\text{精子}) + n\ (\text{卵细胞}) \rightarrow 2n\ (\text{合子})$$
+<p>以哺乳动物为例，受精大致依次经历：精子穿过卵丘细胞层；与透明带结合并发生顶体反应，释放水解酶；精卵质膜融合；卵细胞发生皮质反应，改变透明带，阻止多精受精；卵细胞完成减数第二次分裂；最后雌雄原核的染色体在第一次有丝分裂时合到一起。</p>
+<p>受精的意义不仅是恢复二倍体：来自双亲的染色体组合在一起，加上配子随机结合，增加了后代的遗传多样性。</p>
+<h3 id="例题">例题</h3>
+<p>果蝇的体细胞有 $2n = 8$ 条染色体。求精子、卵细胞和合子的染色体数；若不考虑交叉互换，并假设各对同源染色体均为杂合，一对亲本理论上能产生多少种配子组合？</p>
+<p><strong>解：</strong></p>
+<li>配子为单倍体，$n = 4$，即精子和卵细胞各含 4 条染色体。</li>
+<li>合子含 $4 + 4 = 8$ 条染色体。</li>
+<li>根据自由组合，每个亲本可产生 $2^4 = 16$ 种配子。</li>
+<li>雌雄配子随机结合，组合数为 $16 \times 16 = 256$。</li>
+<p>注意：256 是按染色体来源区分的组合数。交叉互换会使实际多样性远高于此。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某动物 $2n = 20$。一个卵细胞因皮质反应失败，被两个正常精子进入。合子有多少条染色体？后果如何？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>确定单倍体数：</strong> $n = 10$。</li>
+<li><strong>累加各配子的贡献：</strong> $10 + 10 + 10 = 30$，即三倍体（$3n$）。</li>
+<li><strong>推断后果：</strong> 在动物中，多出的精子通常还会带入额外的中心体，导致纺锤体异常、染色体分配紊乱，胚胎往往早期死亡。</li>
+<p><strong>自测：</strong> 若精子正常，但卵细胞在减数分裂中整套染色体未分离，形成 $2n$ 卵细胞，合子的染色体数是多少？（答案：$20 + 10 = 30$。）两种情况都得到三倍体，但额外染色体组的来源不同：前者来自父方，后者来自母方。解这类题时，应先追踪每个配子带入几套染色体，再求和。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

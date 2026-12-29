@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuron Types | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="neuron-types">Neuron Types</h2>
+<h3 id="定义">定义</h3>
+<p>神经元可按<strong>从胞体直接伸出的突起数目及排列方式</strong>分为四类。突起包括树突（通常接收信号）和轴突（通常传出信号）。</p>
+<p>| 类型 | 胞体发出的突起 | 典型例子 | 常见功能 | |---|---|---|---| | 单极神经元 | 1 个 | 多见于无脊椎动物 | 因细胞而异 | | 双极神经元 | 2 个：1 个树突、1 个轴突 | 视网膜双极细胞、嗅觉感受神经元 | 特殊感觉 | | 多极神经元 | 3 个及以上：多个树突、通常 1 个轴突 | 运动神经元、锥体细胞、浦肯野细胞 | 整合与输出 | | 假单极神经元 | 1 个，随即分为两支 | 背根神经节神经元 | 躯体感觉 |</p>
+<p>假单极神经元在发育早期有两个突起，后来二者的起始段融合。它的<strong>外周支</strong>通向皮肤、肌肉等处，<strong>中枢支</strong>进入脊髓或脑干。有些教材把它直接称为"单极神经元"，阅读时需留意。</p>
+<p>注意：这是<strong>结构</strong>分类；"感觉、运动、中间神经元"是<strong>功能</strong>分类，两者并非一一对应。</p>
+<h3 id="例题">例题</h3>
+<p><strong>题目：</strong> 显微镜下，某神经元的胞体呈圆形，只伸出一条短突起，该突起呈 T 形分叉，一支通向皮肤，另一支进入脊髓。它属于哪一类？</p>
+<p><strong>分析：</strong></p>
+<li>数胞体上的突起：只有 1 个，排除双极和多极。</li>
+<li>看是否分叉为外周支和中枢支：是。</li>
+<li>结论：<strong>假单极神经元</strong>，功能上属于感觉神经元。</li>
+<p>这种结构使动作电位可以从外周支直接传向中枢支，不必经过胞体。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一名患者受伤后手部某区域完全失去感觉。神经传导检查却显示，该区域的感觉神经仍能正常传导电信号。损伤更可能在背根神经节的哪一侧？</p>
+<p><strong>解题思路：</strong></p>
+<li>关键原理：轴突的存活依赖胞体供应物质；与胞体断开的部分会发生变性。</li>
+<li>假设损伤在<strong>外周支</strong>：远端与胞体分离而变性，数天至一两周后，传导信号应减弱或消失。这与检查结果不符。</li>
+<li>假设损伤在<strong>中枢支</strong>（神经节与脊髓之间）：外周支仍与胞体相连，所以能正常传导；但信号无法进入脊髓，患者感觉不到。</li>
+<p><strong>结论：</strong> 损伤位于背根神经节的<strong>中枢侧</strong>，例如神经根从脊髓撕脱。</p>
+<p><strong>自测：</strong> 运动神经元的胞体位于脊髓前角。若同一患者的运动神经根也被撕脱，肢体中的运动轴突能否保持传导？（提示：先判断轴突与胞体是否仍然相连。答案：不能，远端轴突会变性。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

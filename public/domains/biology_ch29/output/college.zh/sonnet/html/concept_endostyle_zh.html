@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endostyle | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endostyle">Endostyle</h2>
+<p><strong>內柱（endostyle）</strong> 是位於咽部底壁（腹側中線）的一條縱向溝狀組織，具有纖毛細胞與分泌黏液的腺細胞。它見於尾索動物（如海鞘）、頭索動物（如文昌魚），以及七鰓鰻的幼體（沙隱蟲，ammocoete）。</p>
+<p>它的主要功能是<strong>濾食</strong>：腺細胞分泌含蛋白質的黏液，纖毛將黏液向兩側推上咽壁，形成一層「黏液網」。水流穿過咽裂排出時，食物顆粒被網截留，再由纖毛捲成食物索送入消化道。</p>
+<p>內柱中某些細胞還能濃縮<strong>碘</strong>，並表現甲狀腺過氧化物酶（TPO），把碘接到蛋白質的酪胺酸殘基上。因此，內柱被視為脊椎動物<strong>甲狀腺</strong>的同源構造。最直接的證據是七鰓鰻變態時，幼體的內柱有一部分會轉變為成體的甲狀腺濾泡。</p>
+<pre class="mermaid">flowchart LR
+    A["內柱"] --> B["分泌黏液"]
+    B --> C["纖毛推送成黏液網"]
+    C --> D["截留食物顆粒"]
+    D --> E["食物索進入消化道"]
+    A --> F["濃縮碘並碘化蛋白質"]
+    F -.同源關係.-> G["脊椎動物甲狀腺"]</pre>
+<p><em>內柱兼具濾食與碘代謝功能，後者是它與甲狀腺同源的重要線索。</em></p>
+<h3 id="範例解析">範例解析</h3>
+<p><strong>問題：</strong> 研究者將文昌魚放入含放射性碘 $^{131}\mathrm{I}^-$ 的海水中，一段時間後發現放射訊號集中在咽底的特定細胞帶。這支持什麼推論？</p>
+<p><strong>解析：</strong></p>
+<li>訊號集中而非均勻分布，表示這些細胞會<strong>主動攝取並保留</strong>碘。</li>
+<li>主動濃縮碘是甲狀腺濾泡細胞的關鍵特徵。</li>
+<li>因此，結果支持內柱與甲狀腺具有功能上的相似性。</li>
+<li>但單憑功能相似<strong>不足以證明同源</strong>，因為趨同演化也可能造成類似功能。還需要發育來源、基因表現（如 <em>TTF-1/Nkx2-1</em>、<em>TPO</em>）及親緣分布等證據。</li>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong> 某實驗以藥物抑制七鰓鰻幼體的 TPO。請預測對濾食與碘代謝的影響。</p>
+<p><strong>思路：</strong> 先把內柱的兩類功能分開考慮。</p>
+<li><strong>碘代謝：</strong> TPO 負責碘的氧化與結合，受抑制後，碘化酪胺酸及甲狀腺激素的合成應下降。</li>
+<li><strong>濾食：</strong> 黏液分泌與纖毛擺動並不直接依賴 TPO，短期內濾食大致可維持。</li>
+<li><strong>長期效應：</strong> 激素濃度改變可能影響生長與變態。要注意，七鰓鰻的變態與甲狀腺激素的關係不同於蝌蚪：其變態開始時，血中甲狀腺激素反而<strong>下降</strong>，某些抑制甲狀腺的藥物甚至能誘發變態。因此不可直接套用兩棲類的結論。</li>
+<p><strong>解題要訣：</strong> 遇到同源構造的題目，應分別回答「現在做什麼」（功能）與「從何演化而來」（同源），再檢查不同類群的調控方式是否一致。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

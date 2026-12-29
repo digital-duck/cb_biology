@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gas Pressure Gradient Exchange | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gas-pressure-gradient-exchange">Gas Pressure Gradient Exchange</h2>
+<p><strong>Gas pressure gradient exchange</strong> is the passive diffusion of a gas from where its partial pressure is higher to where it is lower. A gas's partial pressure is its share of the total pressure: $P_{gas} = F_{gas} \times P_{total}$, where $F_{gas}$ is its fraction of the dry mixture. Each gas follows its <em>own</em> gradient, so O₂ and CO₂ can cross the same membrane in opposite directions.</p>
+<p>| Typical values at sea level (mmHg) | $P_{O_2}$ | $P_{CO_2}$ | |---|---|---| | Alveolar air | 100 | 40 | | Blood entering lung capillaries | 40 | 45 | | Systemic tissues | 40 or lower | 45 or higher |</p>
+<p>In the lungs, O₂ enters the blood and CO₂ leaves it. In the tissues, where cells consume O₂ and produce CO₂, both directions reverse.</p>
+<p>The diffusion rate follows Fick's law:</p>
+$$\text{Rate} \propto \frac{A \times D \times \Delta P}{T}$$
+<p>Here $A$ is surface area, $T$ is membrane thickness, $\Delta P$ is the partial pressure difference, and $D$ is a diffusion constant that depends largely on the gas's solubility.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> CO₂ has a $D$ about 20 times that of O₂. Which gas initially diffuses faster as blood enters a lung capillary?</p>
+<p><strong>Solution:</strong> The gradients are $\Delta P_{O_2} = 100 - 40 = 60$ mmHg and $\Delta P_{CO_2} = 45 - 40 = 5$ mmHg. Since $A$ and $T$ are the same for both:</p>
+$$\frac{\text{Rate}_{CO_2}}{\text{Rate}_{O_2}} = \frac{20 \times 5}{1 \times 60} \approx 1.7$$
+<p>CO₂ diffuses faster despite its much smaller gradient. This ratio applies only at the capillary's start, because the gradients shrink as blood approaches equilibrium with alveolar air.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A climber ascends to where barometric pressure is 450 mmHg. Alveolar $P_{O_2}$ falls to about 47 mmHg, and the $P_{O_2}$ of blood entering the lungs falls to 30 mmHg. How is O₂ uptake affected?</p>
+<p><strong>Step 1: Compare gradients.</strong> At altitude, $\Delta P = 47 - 30 = 17$ mmHg, compared with 60 mmHg at sea level.</p>
+<p><strong>Step 2: Apply Fick's law.</strong> With $A$, $D$, and $T$ unchanged, the initial diffusion rate is $17/60 \approx 28\%$ of the sea-level value.</p>
+<p><strong>Step 3: Predict consequences.</strong> Blood takes longer to equilibrate. During exercise, when it rushes through lung capillaries, it may leave before equilibrating, lowering arterial O₂ levels.</p>
+<p><strong>Step 4: Evaluate responses.</strong> Faster, deeper breathing raises alveolar $P_{O_2}$, and supplemental oxygen raises it further by increasing $F_{O_2}$. Both steepen the gradient.</p>
+<p><strong>Try this:</strong> Pulmonary edema thickens the barrier with fluid. If $T$ doubles and nothing else changes, what happens to the diffusion rate? (It halves.) Which gas would you expect to cause trouble first? (Usually O₂, since CO₂ diffuses much more readily.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

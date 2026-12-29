@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photosystem | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="photosystem">Photosystem</h2>
+<p><strong>光系统</strong>（photosystem）是嵌在类囊体膜中的多蛋白复合体，负责把光能转化为高能电子。它由两部分组成：</p>
+<li><strong>捕光复合体</strong>：大量叶绿素和类胡萝卜素结合在蛋白质上，像“天线”一样吸收光子，并通过共振能量转移把<strong>能量</strong>（而不是电子）逐步传给反应中心。</li>
+<li><strong>反应中心</strong>：含有一对特殊的叶绿素 a 和一个原初电子受体。特殊叶绿素对被激发后，把<strong>电子</strong>交给受体，光能由此转化为化学能。</li>
+<p>光合作用的光反应依靠两个串联的光系统。电子先经过<strong>光系统 II</strong>（反应中心为 P680），它从水中夺取电子并释放 $O_2$；再经电子传递链到达<strong>光系统 I</strong>（P700），被再次激发，最终用于生成 NADPH。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> P680 吸收一个 680 nm 的光子，获得多少能量？</p>
+<p><strong>解：</strong></p>
+$$E=\frac{hc}{\lambda}\approx\frac{1240\ \text{eV·nm}}{680\ \text{nm}}\approx 1.82\ \text{eV}$$
+<p>换算为每摩尔光子，约为 $176\ \text{kJ/mol}$。</p>
+<p>叶绿素吸收蓝光（约 430 nm）时，光子能量更高，但多出的部分会很快以热的形式散失，电子回落到较低的激发态。因此，一个蓝光光子和一个红光光子通常都只能引发一次电荷分离。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：</strong> 按线性电子传递计算，释放 1 分子 $O_2$ 至少需要吸收多少个光子？</p>
+<p><strong>分析：</strong> $2H_2O \rightarrow O_2 + 4H^+ + 4e^-$，即需要移走 4 个电子。每个电子要在两个光系统中各被激发一次，所以至少需要 $4\times 2=8$ 个光子。实际需要量通常更高，因为存在能量损失和环式电子传递。</p>
+<p><strong>情境二：</strong> 除草剂 DCMU 能阻止电子从光系统 II 传给质体醌。加入后会发生什么？</p>
+<p><strong>推理步骤：</strong></p>
+<li><strong>找到阻断点：</strong> 光系统 II 的电子无法向下游传递。</li>
+<li><strong>看上游：</strong> P680 不能持续完成电荷分离，水的裂解和 $O_2$ 释放随之停止。吸收的光能更多以荧光和热的形式放出，所以叶绿素荧光增强。</li>
+<li><strong>看下游：</strong> 光系统 I 得不到来自水的电子，NADPH 的生成基本停止。</li>
+<li><strong>考虑旁路：</strong> 光系统 I 仍可进行环式电子传递，因此在合适条件下还能产生一些 ATP，但不产生 NADPH 和 $O_2$。</li>
+<p><strong>解题要点：</strong> 遇到抑制剂或突变类问题时，先画出电子路径“水 → 光系统 II → 电子传递链 → 光系统 I → NADPH”，标出断点，再分别推断上游、下游和旁路的变化。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

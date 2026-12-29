@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amphibian Life Cycle | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="amphibian-life-cycle">Amphibian Life Cycle</h2>
+<p><strong>Definition.</strong> Most amphibians (frogs, toads, salamanders) have a life cycle split between water and land. A typical frog lays jelly-coated eggs in water. These hatch into aquatic <strong>larvae</strong> (tadpoles) with gills and a finned tail. <strong>Metamorphosis</strong>, driven mainly by thyroid hormone, then remodels the larva into a juvenile: limbs grow, lungs mature, the tail is resorbed, and the gut shortens as the diet shifts from mostly plants and algae to animal prey. Adults keep thin, moist, permeable skin that supports <strong>cutaneous respiration</strong>, the diffusion of O₂ and CO₂ directly between the environment and blood vessels in the skin. Some species depart from this pattern, for example by developing directly from egg to miniature adult.</p>
+<pre class="mermaid">flowchart LR
+    A["Eggs (water)"] --> B["Tadpole: gills, tail"]
+    B --> C["Metamorphosis: legs grow, tail shrinks"]
+    C --> D["Juvenile froglet"]
+    D --> E["Adult: lungs and moist skin"]
+    E -->|reproduction| A</pre>
+<p><em>A typical frog life cycle, moving from aquatic larva to semi-terrestrial adult and back to water to breed.</em></p>
+<p><strong>Worked example.</strong> <em>A researcher places tadpoles in two tanks and adds a drug that blocks thyroid hormone synthesis to one. What should happen?</em></p>
+<li>Identify the control signal: thyroid hormone triggers metamorphosis.</li>
+<li>Predict the effect: treated tadpoles cannot make enough hormone, so they keep growing but remain larvae, often becoming unusually large. Untreated tadpoles transform normally.</li>
+<li>Test the explanation: adding thyroid hormone to the treated water should restore metamorphosis. If it does, the arrest was caused by the missing hormone rather than by general poisoning.</li>
+<p><strong>Problem-solving application.</strong> Skin that lets gases through also lets water and dissolved chemicals through. Use this trade-off to analyze field situations.</p>
+<p><em>Scenario:</em> Frogs near a farm pond decline during a hot, dry summer, while nearby lizards do not.</p>
+<li><strong>Water loss:</strong> Permeable skin dries quickly. Frogs must stay in damp refuges, which limits their feeding time. A dry skin surface also exchanges gases poorly.</li>
+<li><strong>Chemical exposure:</strong> Pesticides in runoff can cross the skin, and eggs and larvae are immersed in them continuously.</li>
+<li><strong>Two habitats:</strong> Losing <em>either</em> the breeding pond <em>or</em> the surrounding moist land can break the cycle.</li>
+<li><strong>Why lizards differ:</strong> Their scaly, relatively waterproof skin and shelled eggs reduce these risks.</li>
+<p>To distinguish among causes, compare pond duration with time needed for metamorphosis, test water for pesticides, and measure humidity in adult shelters. If the pond dries in 6 weeks but tadpoles need 10, reproduction fails even if the water is clean.</p>
+<p><strong>Try it:</strong> A salamander species has no lungs. What habitat would you predict, and why? <em>(Answer: cool, moist or well-oxygenated places, because it relies on gas exchange across its skin and mouth lining. Cool conditions also lower its oxygen demand.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

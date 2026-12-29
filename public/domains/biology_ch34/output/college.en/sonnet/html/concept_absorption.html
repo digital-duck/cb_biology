@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="absorption">Absorption</h2>
-<p>Absorption is the process by which the small molecules produced by digestion — glucose, amino acids, fatty acids, monoglycerides, vitamins, minerals, and water — cross the epithelial lining of the digestive tract and enter the bloodstream or lymphatic system, where they become available to the body's cells. Digestion breaks food down into pieces small enough to cross a cell membrane; absorption is the actual crossing.</p>
-<p>Most absorption happens in the small intestine, whose inner wall is folded into circular folds, covered in finger-like projections called villi, and studded on each villus with microscopic microvilli on the epithelial cells. This three-tiered folding increases the surface area available for absorption by roughly 600-fold compared to a smooth tube of the same length. Each villus also contains a capillary network and a small vessel that drains into the lymphatic system, positioning transport routes immediately beneath the absorptive cells.</p>
-<p>Different nutrients cross this surface differently, and this matters for problem-solving because it explains what can go wrong. Glucose and amino acids are water-soluble, so they need help getting through the fatty membrane of each epithelial cell: they are ferried across by carrier proteins, some of which use energy and some of which simply follow a concentration gradient. Once through, they enter the capillaries and travel directly into the bloodstream. Fatty acids and monoglycerides, being fat-soluble, simply diffuse through the membrane on their own, get reassembled into fat droplets inside the epithelial cells, and — because these droplets are too large to enter capillaries — pass instead into the lymphatic vessel of the villus before eventually reaching the bloodstream. Water and minerals move passively, following the concentration gradients that nutrient absorption creates.</p>
-<p>Consider a diagnostic scenario: a patient has damage to the villi of the small intestine, as occurs in celiac disease. Predict the physiological consequence. Because villi damage reduces surface area, the rate of nutrient absorption drops even though digestion (breakdown) may proceed normally. The patient can therefore show symptoms of malnutrition, weight loss, and vitamin deficiencies despite eating adequate food — because the bottleneck is absorption, not digestion. This distinction is the key problem-solving tool: symptoms of nutrient deficiency point first to where in the digestion–absorption pipeline the failure occurs.</p>
+<p><strong>Absorption</strong> is the movement of digested nutrients from the lumen (inner space) of the digestive tract, across the epithelium, and into the body's circulation. It occurs mainly in the small intestine, where folds, villi, and microvilli greatly enlarge the surface area.</p>
+<p>A nutrient usually crosses two membranes: the <strong>apical</strong> membrane facing the lumen and the <strong>basolateral</strong> membrane facing the tissue fluid. The route depends on the molecule's size and solubility.</p>
+<p>| Nutrient form | Entry into epithelial cell | Destination | |---|---|---| | Glucose, galactose | Cotransport with $\text{Na}^+$ (SGLT1) | Blood | | Fructose | Facilitated diffusion (GLUT5) | Blood | | Amino acids, di- and tripeptides | Mostly carrier-mediated cotransport | Blood | | Fatty acids, monoglycerides | Largely diffusion from micelles | Lymph (lacteals), then blood |</p>
+<p>Water follows absorbed solutes by osmosis.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> How much ATP does an intestinal cell spend to absorb 300 glucose molecules by the SGLT1 pathway?</p>
+<li>SGLT1 brings in 2 $\text{Na}^+$ with each glucose, so $300 \times 2 = 600\ \text{Na}^+$ enter.</li>
+<li>The basolateral $\text{Na}^+/\text{K}^+$ pump removes 3 $\text{Na}^+$ per ATP, so $600 / 3 = 200$ ATP are used.</li>
+<li>Glucose leaves through the basolateral transporter GLUT2 by facilitated diffusion, which requires no ATP.</li>
+<p><strong>Answer:</strong> 200 ATP. This is <strong>secondary active transport</strong>: ATP does not move glucose directly, but maintains the $\text{Na}^+$ gradient that does.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> A patient with severe diarrhea is losing water and salt. Why might a solution of salt <em>and</em> glucose rehydrate them better than salt water alone?</p>
+<p><strong>Strategy:</strong> Trace the solutes, then follow the water.</p>
+<li>SGLT1 needs both $\text{Na}^+$ and glucose, so supplying both increases uptake of each.</li>
+<li>The absorbed solutes raise the solute concentration on the tissue side of the epithelium.</li>
+<li>Water follows by osmosis, moving toward the blood.</li>
+<p>This is the basis of <strong>oral rehydration solution</strong>. More sugar is not necessarily better: a very concentrated drink can hold or draw water into the lumen and worsen diarrhea.</p>
+<p><strong>Try it:</strong> A toxin blocks the $\text{Na}^+/\text{K}^+$ pump. Would glucose absorption continue?</p>
+<p><strong>Solution:</strong> Only briefly. $\text{Na}^+$ would accumulate inside the cell, the gradient driving SGLT1 would collapse, and glucose uptake by this route would largely stop. When analyzing any transport problem, identify the energy source, even if it acts at a different membrane.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

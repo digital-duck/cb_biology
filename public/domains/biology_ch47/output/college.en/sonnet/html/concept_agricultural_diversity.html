@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agricultural Diversity | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="agricultural-diversity">Agricultural Diversity</h2>
+<p><strong>Agricultural diversity</strong> is the genetic variety found among cultivated crops, including modern bred varieties, traditional farmer-developed <em>landraces</em>, and the <em>crop wild relatives</em> (wild species closely related to crops). This variation is the raw material for natural and artificial selection. If every plant in a field carries the same susceptibility allele, a single pathogen strain can infect them all. A diverse gene pool is more likely to contain alleles for resistance to disease, drought, heat, or salinity, which breeders can move into high-yielding crops.</p>
+<p>Diversity can be lost when a few elite varieties replace many local ones, a process called <em>genetic erosion</em>. In 1970, Southern corn leaf blight destroyed about 15% of the U.S. maize crop. Most hybrids shared the same Texas male-sterile cytoplasm, which made them highly vulnerable to one race of the fungus.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A wheat breeder has a high-yielding variety that is susceptible to a rust fungus. A wild relative carries a dominant resistance allele, $R$, and can cross with wheat. How can the breeder transfer resistance while keeping the high yield?</p>
+<li><strong>Cross</strong> the elite wheat ($rr$) with the resistant donor, represented here as $RR$. The $F_1$ offspring are resistant but inherit about 50% of their nuclear genome from the wild parent, including undesirable traits.</li>
+<li><strong>Backcross</strong> resistant offspring to the elite parent, selecting plants that carry $R$ in each generation.</li>
+<li><strong>Estimate recovery.</strong> After $n$ backcrosses, the expected fraction of elite-parent genome is $1 - (1/2)^{n+1}$. For $n = 4$, this is $1 - 1/32 \approx 96.9\%$.</li>
+<li><strong>Self-pollinate</strong> and select $RR$ plants so the resistance breeds true.</li>
+<p>Genes located close to $R$ on the chromosome may travel with it (<em>linkage drag</em>), so the actual result must be checked through field trials or DNA markers. This example also assumes normal chromosome pairing, which is not guaranteed in crosses with wild species.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A region plants one rice variety on 90% of its farmland, and a new virulent pathogen strain appears nearby. Propose a response.</p>
+<li><strong>Immediate:</strong> Monitor fields and increase the area planted to varieties known to resist the strain.</li>
+<li><strong>Medium-term:</strong> Screen seed bank collections, landraces, and wild relatives by exposing them to the pathogen.</li>
+<li><strong>Long-term:</strong> Combine several resistance genes in one variety (<em>pyramiding</em>) and grow a mix of varieties. A pathogen then has difficulty overcoming every defense at once.</li>
+<p>To judge a plan, ask whether its varieties differ in their <em>resistance genes</em>, not merely in their names. Ten closely related cultivars may provide less protection than three genetically distinct ones.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

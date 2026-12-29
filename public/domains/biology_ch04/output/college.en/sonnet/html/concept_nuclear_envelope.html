@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="nuclear-envelope">Nuclear Envelope</h2>
-<p><strong>Definition.</strong> The nuclear envelope is a double-membrane structure — two concentric phospholipid bilayers separated by a fluid-filled space called the perinuclear space — that encloses the nucleus and separates its contents (chromatin, nucleolus, nucleoplasm) from the cytoplasm. The outer membrane is physically continuous with the rough endoplasmic reticulum (ER), meaning ribosomes can be found studding its surface and its lumen connects directly to the ER lumen. The inner membrane faces the nucleoplasm and is lined by a protein meshwork called the nuclear lamina, which gives the nucleus mechanical stability and organizes chromatin at its periphery. Embedded across both membranes are nuclear pore complexes (NPCs) — large multi-protein channels that regulate traffic between nucleus and cytoplasm.</p>
-<p><strong>Worked example.</strong> Consider a liver cell actively synthesizing the enzyme catalase. The mRNA for catalase is transcribed in the nucleus, then must reach ribosomes in the cytoplasm for translation, while newly imported transcription factors must travel the opposite direction to reach DNA. This bidirectional traffic passes through NPCs, which allow passive diffusion of small molecules and ions but require active transport for large cargo like proteins over ~40 kDa or mRNA-protein complexes. This selectivity is why the envelope is described as a regulated barrier rather than a simple wall: it compartmentalizes transcription and translation, a hallmark distinction between eukaryotes and prokaryotes.</p>
-<p><strong>Problem-solving application.</strong> Suppose a mutation disrupts genes encoding lamin proteins (as occurs in laminopathies such as Hutchinson-Gilford progeria syndrome). Predict the cellular consequences: without a functional lamina, the nuclear envelope loses structural support, leading to abnormally shaped, blebbing nuclei; chromatin organization at the periphery is disrupted, altering gene expression patterns; and nuclear pore distribution may become uneven, impairing transport. This reasoning illustrates a general problem-solving strategy in cell biology — when analyzing a structural defect, trace its effects through the three linked functions of that structure (here: mechanical support, compartmentalization, and transport) rather than treating them as isolated properties.</p>
+<p>The <strong>nuclear envelope</strong> is the boundary of the eukaryotic nucleus, made of two concentric membranes, each a phospholipid bilayer. The outer membrane is continuous with the rough endoplasmic reticulum (ER) and carries ribosomes. The inner membrane has its own set of proteins and is supported by a meshwork of proteins just inside it. The space between the two membranes is continuous with the ER lumen.</p>
+<p>Large protein-lined openings span the envelope where the inner and outer membranes join. Ions and small molecules diffuse through them freely. Proteins larger than about 40 kDa generally cross slowly or not at all unless carrier proteins take them through. A protein bound for the nucleus typically has a short amino acid sequence that acts as an address tag, which these carriers recognize. The size cutoff is approximate, since molecular shape also matters.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> How many lipid bilayers must a molecule cross to get from (a) the ER lumen to the space between the nuclear membranes, and (b) the ER lumen to the nuclear interior by moving directly across the envelope?</p>
+<p><strong>Solution:</strong></p>
+<li>The ER lumen and the space between the membranes are one connected compartment, so (a) requires crossing <strong>zero</strong> bilayers.</li>
+<li>From that space, the molecule reaches the nuclear interior by crossing the inner membrane, so (b) requires <strong>one</strong> bilayer.</li>
+<p>Notice that traveling from the cytosol to the nuclear interior through an opening requires crossing <strong>zero</strong> bilayers, even though the envelope has two membranes.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> A researcher produces three fluorescent proteins in human cells and observes them between cell divisions. Predict where each appears.</p>
+<p>| Protein | Size | Address tag? | |---|---|---| | A: one green fluorescent protein | 27 kDa | No | | B: three linked green fluorescent proteins | 81 kDa | No | | C: three linked green fluorescent proteins | about 82 kDa | Yes |</p>
+<p><strong>Reasoning:</strong> Ask two questions: Is the protein small enough to diffuse through the openings? If not, does it have a tag that lets carriers take it in?</p>
+<li><strong>A</strong> is small enough to diffuse, so it appears in both cytoplasm and nucleus.</li>
+<li><strong>B</strong> is too large and lacks a tag, so it stays mainly in the cytoplasm.</li>
+<li><strong>C</strong> is large but can be imported, so it accumulates in the nucleus.</li>
+<p><strong>Extend it:</strong> During mitosis in human cells, the envelope breaks down, helped by the addition of phosphate groups to the supporting proteins, which loosens their meshwork. Where would protein B be then? With no intact barrier, it can mix with the chromosomal region. After the envelope reassembles, would all of B be excluded? Mostly, although any molecules trapped inside could remain for some time. Comparing its location before and after division would test this prediction.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

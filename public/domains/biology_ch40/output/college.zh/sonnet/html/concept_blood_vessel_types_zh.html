@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blood Vessel Types | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="血管类型">血管类型</h2>
+<p><strong>血管</strong>主要分为三类，结构与功能高度匹配。动脉和静脉的管壁都分三层：内膜（内皮）、中膜（平滑肌与弹性纤维）和外膜（结缔组织）。</p>
+<p>| 类型 | 血流方向 | 结构特点 | 主要功能 | |---|---|---|---| | 动脉 | 离开心脏 | 壁厚，中膜发达，管腔相对较小 | 承受并缓冲高压 | | 毛细血管 | 连接小动脉与小静脉 | 仅一层内皮细胞及基膜 | 物质交换 | | 静脉 | 流回心脏 | 壁薄，管腔大，四肢静脉常有瓣膜 | 回流与储血 |</p>
+<p>注意：动脉和静脉按<strong>血流方向</strong>区分，而不是按含氧量。例如，肺动脉运送的是含氧量低的血液。</p>
+<h3 id="例题-为什么毛细血管里血流最慢">例题：为什么毛细血管里血流最慢？</h3>
+<p>设心输出量 $Q = 5\ \text{L/min} \approx 83\ \text{cm}^3/\text{s}$，主动脉横截面积约 $4\ \text{cm}^2$，全身毛细血管<strong>总</strong>横截面积约 $2500\ \text{cm}^2$。求两处的平均流速。</p>
+<p>由 $v = Q/A$ 得：</p>
+$$v_{\text{主动脉}} = \frac{83}{4} \approx 21\ \text{cm/s}, \qquad v_{\text{毛细血管}} = \frac{83}{2500} \approx 0.033\ \text{cm/s}$$
+<p>单根毛细血管虽然极细，但数量极多，总横截面积远大于主动脉，因此流速降至约 $1/600$。若毛细血管长 $1\ \text{mm}$，血液通过约需 $3$ 秒，为气体和营养物质扩散留出了时间。</p>
+<h3 id="解题应用-小动脉如何调节血流">解题应用：小动脉如何调节血流？</h3>
+<p><strong>问题：</strong> 某小动脉因平滑肌收缩，半径减小 $20\%$。若两端压力差和血液黏度不变，血流量如何变化？</p>
+<p><strong>思路：</strong> 根据泊肃叶定律，层流时流量 $Q \propto r^4$（阻力 $R \propto 1/r^4$）。</p>
+$$\frac{Q_{\text{新}}}{Q_{\text{原}}} = (0.8)^4 \approx 0.41$$
+<p><strong>结论：</strong> 半径只缩小 $20\%$，血流量却减少约 $59\%$。因此，富含平滑肌的小动脉是调节血压和分配血流的关键部位。</p>
+<p><strong>自测：</strong> 显微切片中有两条伴行血管，甲管壁厚、管腔圆；乙管壁薄、管腔大而塌陷。哪条是静脉？（答案：乙。静脉中膜薄，缺少支撑，制片时容易塌陷。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

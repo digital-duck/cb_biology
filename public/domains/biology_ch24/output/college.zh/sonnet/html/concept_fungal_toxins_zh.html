@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fungal Toxins | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fungal-toxins">Fungal Toxins</h2>
+<p><strong>定义</strong>：真菌毒素中毒是指人或动物摄入真菌产生的有毒物质而发病，主要分两类。<strong>霉菌毒素中毒</strong>（mycotoxicosis）来自被霉菌污染的食物或饲料，如黄曲霉（<em>Aspergillus flavus</em>）产生的黄曲霉毒素。<strong>毒蕈中毒</strong>（mycetismus）来自直接误食毒蘑菇，如毒鹅膏（<em>Amanita phalloides</em>）所含的 α-鹅膏蕈碱。两类毒素大多耐热，普通烹调不能可靠地将其破坏。</p>
+<p>| 毒素 | 来源 | 主要作用机制 | 主要危害 | |---|---|---|---| | 黄曲霉毒素 B₁ | 曲霉属 | 经肝脏代谢活化后与 DNA 结合 | 急性肝损伤、肝癌 | | α-鹅膏蕈碱 | 鹅膏属等 | 抑制 RNA 聚合酶 II | 肝、肾衰竭 | | 毒蝇碱 | 丝盖伞属等 | 激活毒蕈碱型乙酰胆碱受体 | 流涎、出汗、瞳孔缩小 | | 麦角生物碱 | 麦角菌 | 作用于多种神经递质受体，收缩血管 | 坏疽、抽搐 |</p>
+<p><strong>例题</strong>：某批玉米的黄曲霉毒素含量为 $80\ \mu\text{g/kg}$，限量标准为 $20\ \mu\text{g/kg}$。若用不含毒素的玉米稀释，$100\ \text{kg}$ 污染玉米至少需要掺入多少？</p>
+<p>由毒素总量守恒：</p>
+$$80 \times 100 = 20 \times (100 + m)$$
+<p>解得 $m = 300\ \text{kg}$。但要注意，许多国家的食品法规<strong>禁止</strong>用掺混稀释的方式使超标食品“达标”。此计算只说明污染的严重程度，实际应将该批次扣留，按规定处置。预防的关键是收获后迅速干燥，并在低湿环境中储存。</p>
+<p><strong>问题解决应用</strong>：一家人晚餐吃了自采蘑菇，约 10 小时后出现剧烈呕吐和水样腹泻，次日症状缓解。能否认为已经康复？</p>
+<p>分析步骤如下：</p>
+<li><strong>看潜伏期</strong>：进食 6 小时以后才出现胃肠症状，提示可能是鹅膏毒肽类中毒。多数单纯刺激胃肠的毒蘑菇在数小时内即发作。</li>
+<li><strong>联系机制</strong>：RNA 聚合酶 II 被抑制后，细胞无法合成 mRNA，蛋白质逐渐耗竭。肝细胞合成活跃，又经胆汁反复摄取毒素，因此受损严重。</li>
+<li><strong>识别“假愈期”</strong>：症状暂时减轻时，肝损伤可能仍在进展，随后可出现黄疸、凝血障碍和肝衰竭。</li>
+<li><strong>作出决策</strong>：绝不能居家观察。应立即就医，携带剩余蘑菇或照片，监测肝功能和凝血指标；所有共同进食者即使没有症状，也应接受评估。</li>
+<p><strong>思考</strong>：若另一人进食 30 分钟后就大量流汗、流涎，最可能是哪种毒素？（提示：毒蝇碱；阿托品可拮抗其作用。但混食多种蘑菇时，早发症状不能排除鹅膏中毒。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

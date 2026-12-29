@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gametangium | Biology Ch25</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gametangium">Gametangium</h2>
+<p><strong>配子囊（gametangium，复数 gametangia）</strong>是植物配子体上产生配子的结构。苔藓和蕨类的配子囊为多细胞结构，外面有一层不育细胞保护内部的生殖细胞。它分为两类：</p>
+<li><strong>精子器（antheridium）</strong>：产生大量精子，苔藓和蕨类的精子具鞭毛，需要借助水游向卵。</li>
+<li><strong>颈卵器（archegonium）</strong>：呈烧瓶状，由细长的颈部和膨大的腹部组成，腹部内通常只有一个卵。受精发生在颈卵器内，胚也在其中开始发育。</li>
+<p>关键在于：配子体本身是单倍体（$n$），因此配子囊通过<strong>有丝分裂</strong>而非减数分裂产生配子。减数分裂发生在孢子体的孢子囊中，产物是孢子。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某种藓类的孢子体细胞含 $2n = 26$ 条染色体。其精子、卵、颈卵器壁细胞和受精卵各含多少条染色体？</p>
+<p><strong>分析</strong>：</p>
+<li>由 $2n = 26$ 得 $n = 13$。</li>
+<li>颈卵器长在配子体上，其壁细胞为单倍体，含 13 条。</li>
+<li>卵和精子由有丝分裂产生，染色体数不减半，各含 13 条。</li>
+<li>受精卵由精卵融合形成：$13 + 13 = 26$ 条。</li>
+<p><strong>易错点</strong>：如果认为“产生配子必须经过减数分裂”，就会错误地把精子的染色体数算成 6.5 条。这是把动物的生活史套用到了植物上。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：一位学生发现，某片雌雄异株的藓类群落中，雌株与雄株都发育正常，但在持续干旱的季节里几乎不长出孢子体。请解释原因，并设计实验验证。</p>
+<p><strong>推理</strong>：孢子体来自受精卵。精子必须经由水膜或雨滴飞溅才能到达颈卵器。干旱时，即使两种配子囊都已成熟，受精仍会受阻。</p>
+<p><strong>实验设计</strong>：选取条件相似的多个样方，随机分为两组。实验组在配子囊成熟期定时喷水，对照组不喷水，其余条件保持一致。之后统计每组中长出孢子体的雌株比例。若实验组明显更高，则支持“缺水限制受精”的假说。</p>
+<p><strong>解题思路</strong>：遇到配子囊相关问题，依次确认三点：它位于哪个世代（配子体，$n$）、通过何种分裂产生配子（有丝分裂）、受精需要什么条件（苔藓和蕨类需要水）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

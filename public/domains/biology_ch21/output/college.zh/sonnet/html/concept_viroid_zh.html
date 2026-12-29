@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viroid | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viroid">Viroid</h2>
+<p><strong>类病毒（viroid）</strong>是一类很小的单链环状RNA病原体，主要感染植物。它没有衣壳，也<strong>不编码任何蛋白质</strong>，长度约246–401个核苷酸，远小于病毒基因组。分子内部大量碱基配对，使其折叠成紧密的杆状或分支结构，有助于抵抗核酸酶降解。</p>
+<p>由于自身不产生酶，类病毒完全依赖宿主。多数成员（马铃薯纺锤块茎类病毒科）在细胞核内借用宿主的RNA聚合酶II，以“滚环”方式复制；另一些（鳄梨日斑类病毒科）在叶绿体内复制，并靠自身的核酶结构切割RNA。致病的一个重要机制是：类病毒RNA被宿主切成小RNA，进而通过RNA沉默干扰宿主基因的表达。</p>
+<pre class="mermaid">flowchart LR
+    A["环状类病毒RNA进入细胞"] --> B["宿主RNA聚合酶滚环复制"]
+    B --> C["长串联RNA"]
+    C --> D["切割并环化"]
+    D --> E["新的类病毒"]
+    E --> F["经胞间连丝和韧皮部扩散"]
+    E --> G["产生小RNA，干扰宿主基因"]
+    G --> H["植株矮化、畸形"]</pre>
+<p><em>类病毒的复制、扩散与致病过程（简化示意）。</em></p>
+<h3 id="例题">例题</h3>
+<p>某类病毒基因组长359个核苷酸。假设它按三联密码子翻译，最多能编码多少个氨基酸？这是否说明它会合成蛋白质？</p>
+<p><strong>解：</strong> $359 \div 3 \approx 119.7$，所以一个阅读框最多容纳119个完整密码子。但这只是长度上的<strong>理论上限</strong>。实际上类病毒并不被翻译成蛋白质。结论：序列“够长”不等于“具有编码功能”，其作用来自RNA本身的序列和结构。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境：</strong> 某温室的番茄出现矮化和叶片卷曲。提取病株汁液，分成三份，处理后分别接种健康番茄：</p>
+<p>| 处理 | 接种结果 | |---|---| | 蛋白酶 | 发病 | | DNA酶 | 发病 | | RNA酶（在低盐条件下） | 不发病 |</p>
+<p><strong>推理：</strong></p>
+<li>蛋白酶处理后仍能致病，说明感染性不依赖蛋白质。</li>
+<li>DNA酶无效，说明遗传物质不是DNA。</li>
+<li>RNA酶使感染性消失，说明病原体依赖RNA。</li>
+<p>但这些结果还不能排除RNA病毒，因为蛋白酶未必能破坏完整的衣壳。要确认是类病毒，还需证明：感染性RNA在不含蛋白外壳时即可存在，分子呈环状，且测序显示它很小、不编码蛋白质（可用RT-PCR扩增并测序）。</p>
+<p><strong>防控启示：</strong> 类病毒常通过污染的刀具、植株接触和繁殖材料传播，部分还可经种子传播。目前没有实用的治疗药剂，因此应使用经检测的无病种苗、拔除病株，并用含有效氯的漂白剂消毒工具。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

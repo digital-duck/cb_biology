@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rna Stability | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rna-stability">Rna Stability</h2>
+<p><strong>RNA stability</strong> is how long an RNA molecule remains intact before it is degraded. For a messenger RNA (mRNA), a longer lifetime gives ribosomes more time to translate it, so each transcript can yield more protein.</p>
+<p>In eukaryotes, the 5′ cap and 3′ poly(A) tail protect mRNA from exonucleases. Degradation often begins when the tail is gradually shortened, followed by cap removal and digestion. Sequences in the 3′ untranslated region (UTR) also matter. AU-rich elements and microRNA binding sites often speed decay, while certain stabilizing proteins slow it.</p>
+<p>Decay is commonly approximated as first-order:</p>
+$$N(t) = N_0e^{-kt}, \qquad t_{1/2} = \frac{\ln 2}{k}$$
+<p>Here $N_0$ is the starting amount, $k$ is the decay constant, and $t_{1/2}$ is the half-life. If a cell makes an mRNA at a constant rate $\alpha$, the amount levels off when synthesis equals decay ($\alpha = kN$), giving $N_{ss} = \alpha/k$.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A researcher blocks transcription and finds that 25% of an mRNA remains after 4 hours. What is its half-life?</p>
+<p>Since $25\% = (1/2)^2$, two half-lives have passed:</p>
+$$t_{1/2} = \frac{4\ \text{h}}{2} = 2\ \text{h}$$
+<p>The decay constant is $k = \ln 2 / 2 \approx 0.35\ \text{h}^{-1}$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose a mutation deletes an AU-rich element from this mRNA's 3′ UTR, raising its half-life to 6 hours. Transcription is unchanged. How will protein production be affected?</p>
+<li><strong>Relate half-life to amount.</strong> $N_{ss} = \alpha/k = \alpha t_{1/2}/\ln 2$, so the steady-state amount is proportional to half-life.</li>
+<li><strong>Compare.</strong> The half-life increased from 2 to 6 hours, so the mRNA level rises $6/2 = 3$-fold.</li>
+<li><strong>Predict output.</strong> If translation per mRNA and protein degradation are unchanged, the steady-state protein level also rises about 3-fold.</li>
+<li><strong>Consider timing.</strong> The change is not instantaneous. After a change in decay rate, mRNA covers half the gap to its new steady state in one <em>new</em> half-life (6 hours here).</li>
+<p>This reveals a tradeoff. Stable mRNAs support sustained protein production, as needed for many "housekeeping" functions. Unstable mRNAs let a cell shut production down or adjust it quickly, which is useful for signaling proteins such as cytokines. A mutation that overstabilizes such a transcript could prolong a signal that should have been brief.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

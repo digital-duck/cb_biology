@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,13 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="dehydration-synthesis">Dehydration Synthesis</h2>
-<p><strong>Definition.</strong> Dehydration synthesis is a chemical reaction in which two smaller molecules, called monomers, combine to form a larger molecule, a polymer, by creating a new covalent bond between them. The reaction gets its name from what is removed in the process: for every bond formed, one water molecule ($\text{H}_2\text{O}$) is released. One monomer contributes a hydroxyl group (–OH), and the other contributes a hydrogen atom (–H); these combine to form the departing water, while the atoms left behind on each monomer bond directly to one another. This reaction is the fundamental mechanism cells use to build the macromolecules of life — proteins, carbohydrates, nucleic acids, and lipids — from their individual building blocks.</p>
-<p><strong>Worked example.</strong> Consider two glucose molecules ($\text{C}_6\text{H}_{12}\text{O}_6$) joining to form the disaccharide maltose. Each glucose molecule has multiple hydroxyl groups. During dehydration synthesis, the –OH group on carbon 1 of one glucose reacts with the –H from the hydroxyl group on carbon 4 of the second glucose. A covalent bond (called a glycosidic bond) forms between the two carbons, and the leftover –OH and –H combine to form one water molecule:</p>
-$$\text{C}_6\text{H}_{12}\text{O}_6 + \text{C}_6\text{H}_{12}\text{O}_6 \rightarrow \text{C}_{12}\text{H}_{22}\text{O}_{11} + \text{H}_2\text{O}$$
-<p>Notice that the product, maltose, has exactly two fewer hydrogen atoms and one fewer oxygen atom than the sum of the two glucose molecules — accounting precisely for the water lost. This same pattern — lose one $\text{H}$, one $\text{OH}$, gain one bond and one $\text{H}_2\text{O}$ — applies whether you are linking amino acids into a protein via a peptide bond, nucleotides into DNA via a phosphodiester bond, or fatty acids to glycerol to form a fat.</p>
-<p><strong>Problem-solving application.</strong> Because the stoichiometry is so regular, you can predict molecular formulas for polymers without memorizing each reaction. If $n$ glucose monomers join into a single starch chain, they form $n-1$ bonds — not $n$, since a chain of $n$ units has only $n-1$ connections between them — releasing $n-1$ water molecules along the way. For example, a starch chain of 500 glucose units releases 499 water molecules, a count you can verify by comparing the total atoms in 500 separate glucose molecules to the atoms actually present in the final polysaccharide chain: the difference is exactly 499 water molecules' worth of hydrogen and oxygen. The same reasoning generalizes directly to any monomer-polymer system, including proteins built from amino acids and nucleic acids built from nucleotides — count the bonds in the finished chain, and that number tells you how many water molecules were released to build it.</p>
+<p><strong>Dehydration synthesis</strong> (also called a <strong>condensation reaction</strong>) joins two monomers with a new covalent bond while releasing one water molecule. Typically, one monomer contributes a hydroxyl group ($-\text{OH}$) and the other contributes a hydrogen atom ($-\text{H}$). These leave as $\text{H}_2\text{O}$, and the monomers bond at the sites left open. In cells, enzymes catalyze the process, and it requires an input of energy. The reaction can also be reversed: adding water back breaks the bond.</p>
+<p>The same logic builds several major biological molecules:</p>
+<p>| Monomers | Product | |---|---| | Monosaccharides | Polysaccharide | | Amino acids | Polypeptide | | Nucleotides | Nucleic acid | | Glycerol + fatty acids | Triglyceride (not a true polymer) |</p>
+<pre class="mermaid">flowchart LR
+    A["Monomer with -OH"] --> C["Enzyme-catalyzed reaction"]
+    B["Monomer with -H"] --> C
+    C --> D["Covalently bonded product"]
+    C --> E["Water released"]</pre>
+<p><em>Two monomers lose the parts of one water molecule as they become covalently linked.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Two glucose molecules ($\text{C}_6\text{H}_{12}\text{O}_6$) combine to form maltose. What is maltose's molecular formula?</p>
+<li>Add the atoms of both monomers: $\text{C}_{12}\text{H}_{24}\text{O}_{12}$.</li>
+<li>Subtract one $\text{H}_2\text{O}$.</li>
+$$2\,\text{C}_6\text{H}_{12}\text{O}_6 \rightarrow \text{C}_{12}\text{H}_{22}\text{O}_{11} + \text{H}_2\text{O}$$
+<p>Maltose is $\text{C}_{12}\text{H}_{22}\text{O}_{11}$. Checking that atoms balance on both sides confirms the result.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A linear polypeptide contains 50 amino acids with an average molar mass of 110 g/mol each. Estimate the polypeptide's molar mass.</p>
+<p><strong>Strategy:</strong> Count the bonds first. A linear chain of $n$ monomers has $n - 1$ bonds, so it releases $n - 1$ water molecules.</p>
+<p><strong>Solution:</strong></p>
+<li>Water molecules released: $50 - 1 = 49$</li>
+<li>Total mass of free amino acids: $50 \times 110 = 5500$ g/mol</li>
+<li>Mass lost as water: $49 \times 18 = 882$ g/mol</li>
+<li>Polypeptide mass: $5500 - 882 = 4618$ g/mol</li>
+<p>A common mistake is to report 5500 g/mol, which ignores the lost water.</p>
+<p><strong>Try it:</strong> A linear starch fragment is made from 100 glucose molecules. How many water molecules were released, and what is its formula? You should get 99 water molecules and $\text{C}_{600}\text{H}_{1002}\text{O}_{501}$. Note that closing a chain into a ring adds one more bond and releases one more water. Branching alone does not change the count.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

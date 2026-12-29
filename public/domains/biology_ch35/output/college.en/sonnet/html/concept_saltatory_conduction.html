@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saltatory Conduction | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="saltatory-conduction">Saltatory Conduction</h2>
+<p><strong>Saltatory conduction</strong> is the propagation of an action potential along a myelinated axon by regeneration at successive <strong>nodes of Ranvier</strong>, the short gaps in the myelin sheath (from Latin <em>saltare</em>, "to leap").</p>
+<p>Myelin, formed by Schwann cells in the peripheral nervous system and oligodendrocytes in the central nervous system, wraps the axon in many layers of membrane. In the wrapped segments, called <strong>internodes</strong>, this insulation reduces current leakage and lowers membrane capacitance, so less charge is needed to change the voltage. Voltage-gated $\text{Na}^+$ channels are concentrated at the nodes.</p>
+<p>When $\text{Na}^+$ enters at one node, the added positive charge spreads rapidly through the cytoplasm to the next. The signal weakens with distance but still depolarizes the next node to threshold, where a full-sized action potential is generated. Nothing physically jumps: passive current covers the internodes, and active regeneration occurs at the nodes. This is faster than regenerating the signal at every patch of membrane, and it uses less ATP because less $\text{Na}^+$ must later be pumped out.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A motor axon is $1.0\ \text{m}$ long, conducts at $100\ \text{m/s}$, and has nodes spaced $1\ \text{mm}$ apart. How long does a signal take to travel its length, and what is the average time per internode?</p>
+$$t = \frac{d}{v} = \frac{1.0\ \text{m}}{100\ \text{m/s}} = 0.010\ \text{s} = 10\ \text{ms}$$
+<p>There are about $1.0\ \text{m} / 0.001\ \text{m} = 1000$ internodes, so each takes $10\ \text{ms}/1000 = 10\ \mu\text{s}$.</p>
+<p>An action potential lasts about $1\ \text{ms}$, roughly 100 times longer. Therefore, about 100 consecutive nodes are in some phase of the action potential at once. The signal does not wait for one node to finish before starting the next.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A disease such as multiple sclerosis strips myelin from several consecutive internodes. Predict the effect.</p>
+<p><strong>Reasoning:</strong></p>
+<li>Bare membrane has higher capacitance and leaks more current.</li>
+<li>Less charge therefore reaches the next node, and it arrives more slowly.</li>
+<li>The exposed membrane has few $\text{Na}^+$ channels, so it cannot readily regenerate the signal.</li>
+<p><strong>Prediction:</strong> Mild damage delays conduction because nodes take longer to reach threshold. Severe damage blocks it entirely, even though the axon is still intact.</p>
+<p><strong>Try it:</strong> A local anesthetic blocks $\text{Na}^+$ channels at only one node. Will the signal stop? Usually not, because current from the preceding node can still bring a node farther along to threshold. This reserve is called the <strong>safety factor</strong>. Reliable block generally requires inactivating about three consecutive nodes.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

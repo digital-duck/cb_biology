@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tumor Suppressor Genes | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tumor-suppressor-genes">Tumor Suppressor Genes</h2>
+<p><strong>肿瘤抑制基因</strong>（抑癌基因）是正常细胞中限制异常增殖的基因。它们的产物可以阻止细胞周期推进、修复 DNA 损伤或启动细胞凋亡，作用好比汽车的“刹车”。与之相对，<strong>原癌基因</strong>好比“油门”，突变后功能增强，通常一个等位基因改变就能产生效应。抑癌基因的致癌突变多为功能丧失型，一般需要<strong>两个等位基因都失活</strong>，细胞才会失去这道防线。</p>
+<p>最著名的例子是 <em>TP53</em>，其产物 p53 蛋白在约一半的人类肿瘤中发生突变。DNA 受损时，p53 积累并激活 <em>p21</em> 基因，使细胞停在 G1 期等待修复；若损伤过重，则诱导凋亡。需要注意，某些突变型 p53 会干扰同一细胞中的正常 p53（显性负效应），因此是“两次打击”规律的重要例外。</p>
+<h3 id="例题-视网膜母细胞瘤">例题：视网膜母细胞瘤</h3>
+<p><strong>问题：</strong> 为什么遗传性视网膜母细胞瘤患儿发病早，且常双眼患病，而散发性病例通常只累及单眼？</p>
+<p><strong>分析：</strong> Knudson 的“两次打击假说”认为，<em>RB1</em> 的两个拷贝都失活后才可能形成肿瘤。设发育中的视网膜细胞数 $N=10^7$，每个等位基因在每个细胞中发生失活的概率 $\mu=5\times10^{-7}$（简化的示意值）。</p>
+<li><strong>遗传性：</strong> 每个细胞出生时已有一次打击，预期发生第二次打击的细胞数为 $N\mu=5$，因此很可能出现多个肿瘤。</li>
+<li><strong>散发性：</strong> 同一细胞须先后获得两次打击，预期细胞数约为 $N\mu^2=2.5\times10^{-6}$，因此发病罕见，几乎不会双眼同时发生。</li>
+<p><strong>结论：</strong> 抑癌基因突变在细胞水平上通常是隐性的，但遗传性癌症易感性在家系中常呈显性遗传，因为携带者体内极可能有某些细胞发生第二次打击。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某肿瘤细胞的一个 <em>TP53</em> 等位基因带有无义突变，另一个序列正常。能否断定 p53 通路仍然有效？</p>
+<p><strong>解题步骤：</strong></p>
+<li><strong>判断突变后果：</strong> 无义突变常使该等位基因丧失功能。</li>
+<li><strong>寻找第二次打击：</strong> 检查是否存在染色体片段缺失（杂合性丢失），或启动子高度甲基化导致的基因沉默。后者不改变编码序列。</li>
+<li><strong>检查通路其他环节：</strong> 例如 MDM2 蛋白促进 p53 降解，它若过量表达，正常的 p53 也会失效。</li>
+<li><strong>功能验证：</strong> 用辐射造成 DNA 损伤，检测 p21 表达是否上升、细胞是否停滞于 G1 期。</li>
+<p>因此，仅凭一个等位基因序列正常，<strong>不能</strong>断定通路完好。分析抑癌基因时，应依次追问：两个拷贝是否都在？是否表达？蛋白及其通路是否真正起作用？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

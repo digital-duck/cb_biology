@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,37 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="probability-basics">Probability Basics</h2>
-<p>Probability is a numerical measure, between 0 and 1, of how likely an event is to occur. A probability of 0 means the event never happens; a probability of 1 means it always happens. There are two ways to obtain this number. <strong>Theoretical probability</strong> is calculated from the structure of a situation, before any data is collected: $P(E) = \frac{\text{number of favorable outcomes}}{\text{number of possible outcomes}}$, assuming all outcomes are equally likely. <strong>Empirical probability</strong> is calculated after the fact, from observed data: $P(E) \approx \frac{\text{number of times } E \text{ occurred}}{\text{total number of trials}}$. As the number of trials grows large, empirical probability tends to converge toward the theoretical value — a pattern known as the law of large numbers.</p>
-<p><strong>Worked example.</strong> A single gene has two alleles, $A$ (dominant) and $a$ (recessive). Cross two heterozygous parents ($Aa \times Aa$). Each parent contributes one allele at random, so the possible offspring genotypes, listing all equally likely combinations, are $AA$, $Aa$, $aA$, $aa$ — four outcomes total. Theoretical probability gives $P(AA) = \frac{1}{4}$, $P(Aa \text{ or } aA) = \frac{2}{4} = \frac{1}{2}$, $P(aa) = \frac{1}{4}$. Since $A$ is dominant, genotypes $AA$, $Aa$, and $aA$ all produce the same observable trait, so $P(\text{dominant phenotype}) = \frac{3}{4}$ and $P(\text{recessive phenotype}) = \frac{1}{4}$ — the classic 3:1 ratio Mendel reported from his pea-plant crosses.</p>
-<p><strong>Problem-solving application.</strong> Mendel didn't derive the 3:1 ratio from theory alone — he counted thousands of actual pea plants and compared the observed proportions to the theoretical prediction. Suppose a real cross produces 705 plants with the dominant trait and 224 with the recessive trait, out of 929 total. The empirical probability of the recessive trait is $\frac{224}{929} \approx 0.241$, remarkably close to the theoretical $\frac{1}{4} = 0.25$. This comparison — predicted probability versus observed frequency — is the core move of statistical inference: it lets a researcher judge whether a proposed genetic model (like simple dominant/recessive inheritance) actually explains the data, or whether the discrepancy is too large to be chance and some other mechanism must be at work.</p>
+<p><strong>Probability</strong> measures how likely an event is, on a scale from 0 (impossible) to 1 (certain). <strong>Theoretical probability</strong> comes from reasoning about equally likely outcomes:</p>
+$$P(\text{event}) = \frac{\text{number of favorable outcomes}}{\text{total number of equally likely outcomes}}$$
+<p><strong>Empirical probability</strong> comes from observation: the number of times an event occurred divided by the number of trials. With more trials, the empirical value tends to approach the theoretical one.</p>
+<p>Two rules do most of the work in genetics:</p>
+<li><strong>Product rule:</strong> for independent events, $P(A \text{ and } B) = P(A) \times P(B)$.</li>
+<li><strong>Sum rule:</strong> for mutually exclusive events, $P(A \text{ or } B) = P(A) + P(B)$.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p>In pea plants, purple flowers ($P$) are dominant to white ($p$). Cross two heterozygotes, $Pp \times Pp$. Each parent passes on $P$ or $p$ with probability $\tfrac{1}{2}$.</p>
+<li>$P(pp) = \tfrac{1}{2} \times \tfrac{1}{2} = \tfrac{1}{4}$ (product rule)</li>
+<li>$P(Pp) = \tfrac{1}{4} + \tfrac{1}{4} = \tfrac{1}{2}$, since $P$ can come from either parent (sum rule)</li>
+<li>$P(\text{purple}) = P(PP) + P(Pp) = \tfrac{1}{4} + \tfrac{1}{2} = \tfrac{3}{4}$</li>
+<p>This predicts a 3:1 ratio of purple to white. Mendel counted 705 purple and 224 white offspring, so the empirical probability of purple was $705/929 \approx 0.759$, close to the theoretical 0.75.</p>
+<pre class="mermaid">flowchart TD
+    A["Pp × Pp"] -->|"1/2"| B["First parent gives P"]
+    A -->|"1/2"| C["First parent gives p"]
+    B -->|"1/2"| D["PP: 1/4, purple"]
+    B -->|"1/2"| E["Pp: 1/4, purple"]
+    C -->|"1/2"| F["pP: 1/4, purple"]
+    C -->|"1/2"| G["pp: 1/4, white"]</pre>
+<p><em>Probability tree for a monohybrid cross: multiply along a path, then add the paths that give the same phenotype.</em></p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In a cross $AaBb \times AaBb$, with independently assorting genes and complete dominance, what is the probability that an offspring shows the dominant trait for <em>exactly one</em> of the two genes?</p>
+<p><strong>Strategy:</strong> Treat each gene separately, combine with the product rule, then add the alternative cases.</p>
+<p>For each gene, $P(\text{dominant}) = \tfrac{3}{4}$ and $P(\text{recessive}) = \tfrac{1}{4}$.</p>
+<li>Dominant for A only: $\tfrac{3}{4} \times \tfrac{1}{4} = \tfrac{3}{16}$</li>
+<li>Dominant for B only: $\tfrac{1}{4} \times \tfrac{3}{4} = \tfrac{3}{16}$</li>
+<p>These cases cannot both occur, so:</p>
+$$P(\text{exactly one}) = \tfrac{3}{16} + \tfrac{3}{16} = \tfrac{3}{8}$$
+<p><strong>Check yourself:</strong> Among 160 offspring, you would expect about $160 \times \tfrac{3}{8} = 60$ to fit this description. The actual count may differ because of chance.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basic Science | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="基础科学">基础科学</h2>
+<p><strong>基础科学</strong>（basic science，也称基础研究）是指以扩展知识、理解自然规律为主要目标的科学研究，不以短期应用为出发点。它追问的是“这是什么？”“它为什么会这样？”；<strong>应用科学</strong>追问的则是“怎样用已有知识解决某个实际问题？”。</p>
+<p>区分两者，关键看研究的<strong>直接目标</strong>，而不是研究对象、实验地点或使用的技术。同样是研究细菌，探究它如何在高温下存活属于基础研究，设法用它改进某种工业生产则属于应用研究。基础研究并非“没有用”，只是它的用途往往事先无法预料。</p>
+<h3 id="实例-从温泉细菌到dna扩增">实例：从温泉细菌到DNA扩增</h3>
+<p>20世纪60年代，微生物学家托马斯·布洛克（Thomas Brock）研究美国黄石公园温泉中的生命，想知道生物能在多高的温度下生存。他和合作者描述了一种嗜热细菌：<em>Thermus aquaticus</em>（水生栖热菌）。</p>
+<p>多年后，从这种细菌中分离出的耐热DNA聚合酶（Taq酶）成为聚合酶链式反应（PCR）的关键工具。PCR需要反复加热到约95 °C以分开DNA双链，普通聚合酶会因此失活，Taq酶则能在多轮循环中保持活性。理想情况下，$n$ 轮循环后的DNA拷贝数为</p>
+$$N = N_0 \times 2^n$$
+<p>其中 $N_0$ 是起始拷贝数。仅1个DNA分子经过30轮循环，理论上可得到 $2^{30} \approx 1.07 \times 10^9$ 个拷贝。布洛克当初并不是为了发明检测技术，但他的发现后来支撑了基因检测、法医鉴定和病原体诊断。</p>
+<h3 id="解题应用-判断研究类型">解题应用：判断研究类型</h3>
+<p><strong>问题：</strong> 判断下列研究属于基础研究还是应用研究。</p>
+<li>(a) 探究某种水母为什么会发光。</li>
+<li>(b) 改造一种荧光蛋白，用于追踪肿瘤细胞。</li>
+<li>(c) 测定某种病毒的蛋白质结构，以了解它如何组装。</li>
+<p><strong>思路：</strong> 依次提问：研究的直接目标是理解现象，还是解决特定的实际问题？</p>
+<p><strong>解答：</strong></p>
+<li>(a) <strong>基础研究</strong>：目标是解释一种自然现象。下村脩对水母发光的研究就发现了绿色荧光蛋白（GFP）。</li>
+<li>(b) <strong>应用研究</strong>：有明确的实用目标，即追踪肿瘤细胞。</li>
+<li>(c) <strong>基础研究</strong>：目标是理解组装机制。即使研究对象与疾病有关，也不能仅凭这一点归为应用研究。如果题目改为“以便设计阻止组装的药物”，则应归为应用研究。</li>
+<p><strong>迁移练习：</strong> 针对“植物如何感知重力”，分别写出一个基础研究问题和一个应用研究问题，并说明前者的成果可能怎样为后者提供依据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

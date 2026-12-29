@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -28,6 +30,10 @@ footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
 footer.spl-credit a{color:#2563eb;text-decoration:none}
 footer.spl-credit span{display:block}
 footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -37,10 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="macromolecule">Macromolecule</h2>
-<p>A macromolecule is a large molecule built from repeating structural units called monomers, linked together through covalent bonds in a process called polymerization. The resulting polymer can range from a few hundred to millions of daltons in molecular weight. Biology recognizes four major classes of macromolecules: carbohydrates (built from monosaccharide monomers), proteins (built from amino acids), nucleic acids (built from nucleotides), and lipids, which are technically not true polymers since they lack a repeating monomer-linkage pattern but are grouped with macromolecules due to their size and biological role.</p>
-<p>The chemistry behind assembling most macromolecules is dehydration synthesis (also called a condensation reaction): each time two monomers join, a water molecule is released, and a new covalent bond — a glycosidic bond in carbohydrates, a peptide bond in proteins, a phosphodiester bond in nucleic acids — forms between them. The reverse process, hydrolysis, breaks these bonds by adding water back, which is how digestion disassembles dietary macromolecules into absorbable monomers.</p>
-<p>Consider glucose polymerizing into starch. Each glucose unit joins the growing chain by losing an –OH from one carbon and an –H from the neighboring glucose's –OH group, releasing H₂O and forming an α-1,4-glycosidic bond. Repeat this thousands of times and you get amylose, a storage polysaccharide. The same monomer, glucose, linked with a different bond geometry (β-1,4) produces cellulose — a structural polysaccharide that most animals cannot digest because they lack the enzyme to cleave that particular bond. This illustrates a key problem-solving principle: a macromolecule's function is determined not just by which monomers compose it, but by the specific bond type and three-dimensional arrangement linking them.</p>
-<p>This principle has direct diagnostic value. If you're given an unknown macromolecule and told it is broken down by amylase but not cellulase, you can infer it contains α-linkages, not β-linkages, even without seeing its full structure. Similarly, when analyzing a protein's function, you must look beyond "it's made of amino acids" to the specific sequence and resulting folded shape, since a single amino acid substitution (as in sickle-cell hemoglobin) can alter an entire macromolecule's behavior despite negligible change in composition.</p>
+<p>A <strong>macromolecule</strong> is a very large molecule, typically containing thousands of atoms or more. Most are <strong>polymers</strong>, chains built by linking smaller subunits called <strong>monomers</strong>. Proteins are made from amino acids, nucleic acids such as DNA from nucleotides, and polysaccharides such as starch from simple sugars. Lipids are often grouped with these biological macromolecules, but they are generally much smaller and are not true polymers.</p>
+<p>Cells usually join monomers by <strong>dehydration synthesis</strong> (condensation): a covalent bond forms and one water molecule is released. <strong>Hydrolysis</strong> reverses this, using one water molecule to break each bond. Although cells must supply energy to build these polymers, the same basic pattern of linking and breaking lets them recycle monomers from food into their own macromolecules.</p>
+<p>For a single linear chain of $n$ monomers, there are $n - 1$ links, so</p>
+$$M_{\text{polymer}} = n\,M_{\text{monomer}} - (n-1)(18.02\ \text{g/mol})$$
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> Amylose is an essentially unbranched polymer of glucose ($\mathrm{C_6H_{12}O_6}$, $180.16\ \text{g/mol}$). Find the molecular formula and molar mass of an amylose chain of 500 glucose units.</p>
+<p><strong>Solution:</strong> A linear chain of 500 units has 499 glycosidic bonds, so 499 water molecules are released.</p>
+<li>Carbon: $500 \times 6 = 3000$</li>
+<li>Hydrogen: $500 \times 12 - 499 \times 2 = 5002$</li>
+<li>Oxygen: $500 \times 6 - 499 = 2501$</li>
+<p>The formula is $\mathrm{C_{3000}H_{5002}O_{2501}}$. The molar mass is</p>
+$$M = 500(180.16) - 499(18.02) \approx 8.11 \times 10^4\ \text{g/mol}$$
+<p>Simply multiplying $500 \times 180.16$ would overestimate the mass by about $9{,}000\ \text{g/mol}$.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A protein is a single polypeptide with a molar mass of about $33{,}000\ \text{g/mol}$. Estimate its number of amino acids, and the number of water molecules needed to hydrolyze it completely.</p>
+<p><strong>Strategy:</strong> Inside a chain, each amino acid is a <em>residue</em> that has already lost the atoms of water. An average residue has a mass of about $110\ \text{g/mol}$.</p>
+$$n \approx \frac{33{,}000}{110} = 300 \text{ amino acids}$$
+<p>Complete hydrolysis breaks $300 - 1 = 299$ peptide bonds, requiring <strong>299 water molecules</strong>.</p>
+<p><strong>Check your reasoning:</strong> If the protein instead consisted of two separate chains totaling 300 amino acids, it would have only 298 peptide bonds. Always count the chains before counting bonds. Branching alone does not change the rule: a branched, tree-like molecule of $n$ monomers still has $n - 1$ links, but rings add extra ones.</p>
   </main>
   <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>

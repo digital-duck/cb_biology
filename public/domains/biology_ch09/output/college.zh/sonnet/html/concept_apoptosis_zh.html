@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apoptosis | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="apoptosis">Apoptosis</h2>
+<p><strong>细胞凋亡（apoptosis）</strong>是一种受基因调控、消耗能量的程序性细胞死亡。细胞皱缩、染色质凝集、DNA 被切成片段，细胞膜起泡并形成有膜包裹的<strong>凋亡小体</strong>；膜外侧暴露的磷脂酰丝氨酸则招引吞噬细胞将其清除。由于内容物基本不外泄，通常不引起炎症。这与细胞肿胀破裂的<strong>坏死</strong>明显不同。</p>
+<p>执行凋亡的主要是一类蛋白酶——<strong>胱天蛋白酶（caspase）</strong>。它们平时以无活性的酶原存在，经“起始者”激活“执行者”，逐级放大信号。常见的启动途径有两条：</p>
+<li><strong>内源性（线粒体）途径</strong>：DNA 损伤等内部压力使促凋亡蛋白 Bax、Bak 在线粒体外膜上形成孔道，释放细胞色素 c；后者与 Apaf-1 组装成凋亡体，激活 caspase-9。Bcl-2 蛋白能抑制这一步。</li>
+<li><strong>外源性（死亡受体）途径</strong>：胞外配体（如 FasL）结合细胞表面受体（Fas），经接头蛋白 FADD 激活 caspase-8。</li>
+<p>两条途径最终都激活 caspase-3 等执行者。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong>皮肤细胞受强紫外线照射，DNA 严重受损。它如何走向凋亡？</p>
+<p><strong>分析：</strong></p>
+<li>判断信号来源：DNA 损伤来自细胞内部的检查点监测，主要走内源性途径。</li>
+<li>追踪调控：p53 蛋白积累，先使细胞周期暂停以便修复；若损伤无法修复，则上调 Bax 等促凋亡蛋白。</li>
+<li>推出结果：细胞色素 c 释放 → caspase-9 激活 → caspase-3 激活 → 细胞解体并被吞噬。</li>
+<p><strong>意义：</strong>清除带有严重突变的细胞，可降低癌变风险。晒伤后的脱皮就与大量细胞凋亡有关。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>某肿瘤细胞系过量表达 Bcl-2。药物甲通过损伤 DNA 杀伤细胞；药物乙能激活 Fas 受体（假设该细胞表达 Fas，且其 caspase-8 可直接充分激活 caspase-3）。哪种药物更可能有效？</p>
+<p><strong>解题思路：</strong>先定位“阻断点”，再看各药物的信号是否经过它。</p>
+<li>Bcl-2 阻止线粒体释放细胞色素 c，而药物甲依赖这一步，因此效果会减弱。</li>
+<li>在题设条件下，药物乙绕过线粒体，仍可诱导凋亡，所以<strong>乙更可能有效</strong>。</li>
+<p><strong>检验推理：</strong>若同时加入广谱 caspase 抑制剂，乙诱导的凋亡应明显减少。但细胞未必存活，因为它可能转向其他死亡方式（如坏死性凋亡）。</p>
+<p><strong>举一反三：</strong>有些细胞的外源性途径需要借助蛋白 Bid 经线粒体放大信号。若本题细胞属于这一类型，Bcl-2 过量也会削弱药物乙的作用。可见，预测结果时必须先弄清细胞依赖哪条通路。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

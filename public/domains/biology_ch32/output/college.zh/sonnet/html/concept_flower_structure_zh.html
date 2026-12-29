@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower Structure | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="flower-structure">Flower Structure</h2>
+<p><strong>定义</strong></p>
+<p>花是被子植物的生殖器官，可以看作一段节间极度缩短的变态枝条。各部分着生在花托上，典型的花由外向内排成四轮：</p>
+<li><strong>花萼</strong>：由萼片组成，多为绿色，主要保护花蕾。</li>
+<li><strong>花冠</strong>：由花瓣组成，常以颜色和气味吸引传粉者。</li>
+<li><strong>雄蕊群</strong>：每枚雄蕊包括花丝和花药，花药产生花粉。</li>
+<li><strong>雌蕊群</strong>：由一个或多个心皮构成，雌蕊通常分为柱头、花柱和子房，子房内有胚珠。</li>
+<p>花萼和花冠不直接产生配子，雄蕊和雌蕊才是生殖的核心。四轮俱全的花称为<strong>完全花</strong>，缺少任意一轮的是<strong>不完全花</strong>。同时具有雄蕊和雌蕊的是<strong>两性花</strong>，只具其一的是<strong>单性花</strong>。</p>
+<p><strong>例题</strong></p>
+<p>某种花有5枚萼片、5枚花瓣和10枚雄蕊，没有雌蕊。请判断它的类型。</p>
+<li>缺少雌蕊群，四轮不全，所以是不完全花。</li>
+<li>只有雄蕊，所以是单性花（雄花）。</li>
+<li>它不能结果，因为果实通常由子房发育而来。</li>
+<p>注意：完全花一定是两性花，但两性花不一定完全。例如，小麦的花没有典型的花萼和花冠，却同时有雄蕊和雌蕊。</p>
+<p><strong>解题应用</strong></p>
+<p>花器官的身份可用 <strong>ABC模型</strong> 解释。三类基因的组合决定每一轮发育成什么：</p>
+<p>| 轮次（由外向内） | 表达的基因 | 器官 | |---|---|---| | 第1轮 | A | 萼片 | | 第2轮 | A + B | 花瓣 | | 第3轮 | B + C | 雄蕊 | | 第4轮 | C | 心皮 |</p>
+<p><strong>问题</strong>：某突变体的B类基因完全失去功能，四轮会发育成什么？</p>
+<p><strong>分析步骤</strong>：</p>
+<li>从每一轮中去掉B：四轮依次只表达A、A、C、C。</li>
+<li>对照上表：A单独决定萼片，C单独决定心皮。</li>
+<li>结论：由外向内为<strong>萼片、萼片、心皮、心皮</strong>。</li>
+<p>该突变体没有雄蕊，无法自花传粉。若胚珠发育正常，接受其他植株的花粉后仍可能结实。</p>
+<p><strong>练习</strong>：若C类基因失活，结果如何？提示：在经典模型中，A与C相互抑制，因此C缺失后，A会扩展到全部四轮。先写出各轮的基因组合，再推断器官类型，并思考这种花为什么常呈“重瓣”外观。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

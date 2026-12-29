@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mixotroph | Biology Ch23</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mixotroph">Mixotroph</h2>
+<p><strong>混合营养生物</strong>（mixotroph）是既能进行光合自养（利用光能固定 $\mathrm{CO_2}$），又能进行异养（利用现成有机物）的生物。两条途径可以同时运行，各自所占比重随光照、有机物和无机养分的供应而变化。异养方式主要有两种：<strong>渗透营养</strong>（吸收溶解的有机物）和<strong>吞噬营养</strong>（吞食细菌等颗粒）。</p>
+<p>判断时要抓住关键：该生物从外界获取了什么？光只提供能量，$\mathrm{CO_2}$ 或有机物可提供碳，猎物还可能提供氮、磷。因此，“能光合作用”并不等于“只靠光合作用”。</p>
+<h3 id="例题">例题</h3>
+<p>将纤细裸藻（<em>Euglena gracilis</em>）接种到含无机盐和必需维生素的培养液中，分四组培养，结果如下（有机物为乙酸钠，各组均通气并防止杂菌污染）：</p>
+<p>| 组别 | 光照 | 有机物 | 种群增长 | |---|---|---|---| | 甲 | 有 | 无 | 增长 | | 乙 | 无 | 有 | 增长 | | 丙 | 无 | 无 | 不增长 | | 丁 | 有 | 有 | 增长最快 |</p>
+<p><strong>问：</strong> 裸藻属于哪种营养类型？</p>
+<p><strong>分析：</strong></p>
+<li>甲组没有外加有机碳源仍能增长，说明它能光合自养。</li>
+<li>乙组在黑暗中能增长，说明它能异养。</li>
+<li>丙组是对照，排除了“无光且无有机物也能增长”的可能。</li>
+<li>因此裸藻是混合营养生物。丁组增长最快，提示两条途径可能同时起作用，但单凭增长速率无法算出各自的贡献。</li>
+<h3 id="解题应用">解题应用</h3>
+<p>某湖泊鞭毛藻每个细胞每天光合固定碳 $8\ \mathrm{pg}$，同时吞食 200 个细菌，每个细菌含碳 $20\ \mathrm{fg}$。异养来源占其总碳摄入的多少？</p>
+<p>先计算吞食获得的碳（$1\ \mathrm{pg}=1000\ \mathrm{fg}$）：</p>
+$$200\times 20\ \mathrm{fg}=4000\ \mathrm{fg}=4\ \mathrm{pg}$$
+<p>再计算比例：</p>
+$$\frac{4}{8+4}\approx 33\%$$
+<p>注意，这是<strong>摄入量</strong>的比例，不一定等于新增生物量中的比例，因为两种来源的碳经呼吸消耗和同化的效率可能不同。</p>
+<p><strong>延伸思考：</strong> 若湖水变浑浊、光照减弱，而细菌仍然充足，混合营养者往往比纯光合藻类更有优势，因为它还有另一条获取碳和能量的途径。但维持两套营养机构也有代价，所以在光照和无机养分都充足时，专一的光合生物可能增长得更快。分析生态题时，应同时比较收益与成本。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

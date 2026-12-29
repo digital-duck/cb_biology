@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bone Cell Types | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bone-cell-types">Bone Cell Types</h2>
+<h3 id="定义">定义</h3>
+<p>骨组织是不断更新的活组织，由四类细胞协同完成再生、建造、维持和吸收。</p>
+<p>| 细胞 | 来源与位置 | 主要功能 | |---|---|---| | <strong>骨原细胞</strong>（成骨前体细胞） | 来自间充质干细胞；位于骨外膜和骨内膜 | 分裂并分化为成骨细胞（<strong>再生</strong>） | | <strong>成骨细胞</strong> | 来自骨原细胞；位于骨表面 | 分泌类骨质（主要为 I 型胶原）并促进矿化（<strong>建造</strong>） | | <strong>骨细胞</strong> | 被基质包埋的成骨细胞；位于骨陷窝内 | 经骨小管相互联系，感受力学负荷，调控骨重塑（<strong>维持</strong>） | | <strong>破骨细胞</strong> | 由单核细胞系前体融合而成的多核细胞 | 分泌 $\mathrm{H^+}$ 溶解矿物质，分泌组织蛋白酶 K 降解胶原（<strong>吸收</strong>） |</p>
+<p>骨矿物质的主要成分是羟基磷灰石 $\mathrm{Ca_{10}(PO_4)_6(OH)_2}$，因此骨吸收会向血液释放钙和磷酸盐。</p>
+<pre class="mermaid">flowchart LR
+    A["间充质干细胞"] --> B["骨原细胞"]
+    B --> C["成骨细胞"]
+    C --> D["骨细胞"]
+    E["单核细胞系前体"] --> F["破骨细胞"]
+    C -- "分泌 RANKL" --> E
+    D -- "分泌 RANKL" --> E
+    C --> G["新骨基质"]
+    F --> H["骨吸收，释放钙"]</pre>
+<p><em>图示：成骨谱系与破骨谱系来源不同，但通过 RANKL 信号相互联系。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 血钙浓度下降时，骨细胞群如何反应？</p>
+<p><strong>分析：</strong></p>
+<li>甲状旁腺分泌甲状旁腺激素（PTH）。</li>
+<li>PTH 主要作用于成骨细胞和骨细胞，而非直接作用于成熟破骨细胞。</li>
+<li>这些细胞提高 RANKL 水平，并减少骨保护素（OPG，可结合并阻断 RANKL）。</li>
+<li>破骨细胞的生成和活性增强，骨吸收加快。</li>
+<li>$\mathrm{Ca^{2+}}$ 释放入血，血钙回升。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一位骨质疏松患者使用地舒单抗（一种抗 RANKL 抗体）。请预测其对骨吸收、骨形成和血钙的影响。</p>
+<p><strong>解题思路：</strong> 先找药物靶点，再沿细胞间的联系逐步推理。</p>
+<li><strong>直接效应：</strong> RANKL 被阻断，破骨细胞的分化与存活减少，骨吸收下降。</li>
+<li><strong>间接效应：</strong> 骨吸收与骨形成相互偶联，所以随后骨形成也会减慢。由于吸收受到强烈抑制，骨密度仍可增加。</li>
+<li><strong>风险判断：</strong> 从骨中释放的钙减少，可能出现低钙血症，肾功能严重受损者尤其需要监测。</li>
+<p><strong>自测：</strong> 若某人的破骨细胞无法分泌 $\mathrm{H^+}$，骨骼会更致密还是更疏松？是否一定更结实？</p>
+<p><strong>答案：</strong> 矿物质无法正常溶解，骨会异常致密（骨硬化症）。但旧骨和微损伤不能及时清除，骨反而容易骨折。可见<strong>骨密度高不等于骨质量好</strong>，健康的骨依赖建造与吸收的平衡。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuclear Envelope | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="核膜">核膜</h2>
+<p><strong>定义</strong>：核膜是包围细胞核的双层膜结构，由<strong>外核膜</strong>和<strong>内核膜</strong>组成，每一层都是一个磷脂双分子层。两层膜之间的腔隙称为<strong>核周隙</strong>。外核膜与内质网膜直接相连，表面常附有核糖体，因此核周隙与内质网腔相通。内核膜内侧衬有由核纤层蛋白构成的<strong>核纤层</strong>，起支撑核膜、固定染色质的作用。内外膜在<strong>核孔</strong>处相互融合，核孔中嵌有<strong>核孔复合体</strong>，控制细胞核与细胞质之间的物质运输。小分子和较小的蛋白质（约 40 kDa 以下）可较自由地扩散通过；更大的蛋白质通常需要带有特定的信号序列，由转运受体协助通过。</p>
+<p><strong>例题</strong>：下列两种分子各需穿过几层磷脂双分子层？ （1）一个 mRNA 从细胞核进入细胞质； （2）一个位于内质网腔的小分子进入核质，且全程不经过细胞质。</p>
+<p><strong>解析</strong>： （1）mRNA 经核孔复合体输出，穿过的是蛋白质构成的通道，因此为 <strong>0 层</strong>。 （2）内质网腔与核周隙相通，小分子可直接扩散到核周隙，此时尚未跨膜；再从核周隙进入核质，需穿过内核膜，因此为 <strong>1 层</strong>。</p>
+<p>解题关键是先判断起点和终点位于哪个区室，再确认路径是否经过核孔。“核膜有两层”并不意味着进出细胞核一定要跨两层膜。</p>
+<p><strong>解题应用</strong>：研究者向细胞质中注入三种蛋白质，一段时间后观察它们的位置：</p>
+<p>| 蛋白质 | 大小 | 核定位信号 | 结果 | |---|---|---|---| | 甲 | 27 kDa | 无 | 细胞质和细胞核中都有 | | 乙 | 130 kDa | 无 | 仅在细胞质 | | 丙 | 130 kDa | 有 | 主要在细胞核 |</p>
+<p><strong>分析</strong>：甲足够小，可以扩散通过核孔。比较乙和丙：假设二者除信号序列外完全相同，则差异说明核定位信号使大蛋白得以主动输入细胞核。</p>
+<p><strong>进一步预测</strong>：如果阻断细胞内 GTP 的供能循环（Ran-GTP 系统），丙的核内积累会明显减少，因为持续的定向输入依赖该系统使转运受体释放货物并循环利用；甲的扩散则基本不直接受影响。</p>
+<p><strong>联系细胞分裂</strong>：在动物细胞有丝分裂前期末，核纤层蛋白发生磷酸化，核纤层解聚，核膜随之解体，纺锤体微管才能接触染色体。由此可推测：若核纤层蛋白突变后无法被磷酸化，核纤层将难以解聚，细胞分裂会受阻。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

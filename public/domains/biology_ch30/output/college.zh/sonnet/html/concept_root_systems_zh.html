@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Root Systems | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="root-systems">Root Systems</h2>
+<p><strong>根系</strong>是植物全部根的总称，主要功能是固定植株、吸收水分和矿质离子，并储存养分。常见的结构类型有两种：</p>
+<li><strong>直根系</strong>：由胚根发育成的<strong>主根</strong>持续向下生长，主根上再分出较细的侧根。它是许多双子叶植物的特征，如蒲公英、胡萝卜，有利于利用较深层的水分，固着力也较强。</li>
+<li><strong>须根系</strong>：胚根形成的初生根生长有限或早期退化，主要由茎基部长出的大量<strong>不定根</strong>组成，粗细相近。它是许多单子叶植物的特征，如小麦、水稻和草坪草，通常密集分布于浅层土壤，能迅速吸收雨水并固持表土。</li>
+<p>需要注意，"直根深、须根浅"只是一般规律。实际根深还受物种、土壤紧实度和地下水位影响，例如一些多年生禾草的须根可深达 2 米以上。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一场小雨只湿润了表层 10 cm 土壤。植物甲（直根系）和植物乙（须根系）各有总长 200 m 的根，位于这一层的比例分别为 25% 和 70%。哪一种植物接触湿润土壤的根更多？</p>
+<p><strong>解：</strong></p>
+$$L_{\text{甲}} = 200 \times 25\% = 50\ \text{m}$$
+$$L_{\text{乙}} = 200 \times 70\% = 140\ \text{m}$$
+<p>乙在湿润层中的根长是甲的 $140/50 = 2.8$ 倍。若其他条件（根的粗细、根毛数量、吸收能力等）相同，乙更能利用这场小雨。但这并不表示须根系总是更优：如果表土干透而深层仍有水，根扎得深的植物甲可能更占优势。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某处缓坡的表土常被雨水冲走，现有一种密生须根的禾草和一种单一粗主根的草本植物可供种植，应优先选哪一种？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>明确问题</strong>：流失的是表层土壤，而不是深层滑坡。</li>
+<li><strong>匹配结构</strong>：密集的浅层须根交织成网，能包裹并固定土粒。</li>
+<li><strong>得出结论</strong>：优先选禾草，同时其地上部分还能减缓雨滴冲击和地表径流。</li>
+<li><strong>检查条件</strong>：若目标改为稳定较深的土层，则应考虑深根植物，常将草本与灌木、乔木搭配种植。</li>
+<p><strong>自测：</strong> 拔起一株幼苗，看到许多粗细相近的根从茎基部长出。它更可能是单子叶还是双子叶植物？（答：更可能是单子叶植物；但应结合叶脉、子叶数目等特征确认。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="allele">Allele</h2>
-<p>An allele is a variant form of a gene — one of possibly several versions of the same stretch of DNA that occupies a specific location, or locus, on a chromosome. Because most organisms are diploid, carrying two copies of each chromosome, they carry two alleles for every gene: one inherited from each parent. These alleles may be identical (a homozygous genotype) or different (a heterozygous genotype), and their combination determines which version of a trait — the phenotype — an organism displays.</p>
-<p>Consider pea plants, the classic example from Gregor Mendel's experiments. The gene controlling flower color has two alleles: one for purple ($P$) and one for white ($p$). The purple allele is dominant, meaning it produces the purple phenotype whenever at least one copy is present; the white allele is recessive, producing white flowers only when both copies are the recessive form. A plant with genotype $PP$ or $Pp$ appears purple, while only $pp$ appears white. Note that dominance describes how alleles interact functionally — not which allele is "stronger" or more common in a population; that distinction matters for the next section on genotype versus phenotype.</p>
-<p>Understanding alleles lets you predict inheritance outcomes. Suppose two heterozygous ($Pp$) plants are crossed. Each parent contributes one allele at random to each offspring, so the possible offspring genotypes are $PP$, $Pp$, $Pp$, and $pp$, occurring in a $1:2:1$ ratio. Since $P$ is dominant, three of these four combinations ($PP$, $Pp$, $Pp$) produce purple flowers, and only $pp$ produces white — giving the familiar $3:1$ phenotypic ratio.</p>
-<p>This framework extends to real problem-solving in genetic counseling and agriculture. If a breeder wants to determine whether a purple-flowered plant is $PP$ or $Pp$, they can perform a test cross: breeding it with a known $pp$ (white) plant. If any white offspring appear, the purple parent must have carried a hidden recessive allele ($Pp$); if all offspring are purple, the parent is very likely $PP$. This same allele-tracking logic underlies modern applications like predicting inherited disease risk, designing crop varieties, or interpreting paternity and ancestry tests — all of which rely on tracing how allele combinations pass from one generation to the next.</p>
+<p><strong>Definition.</strong> An allele is one of the variant forms of a gene. A <em>gene</em> occupies a particular position (<em>locus</em>) on a chromosome and influences a <em>character</em>, such as flower color. Its alleles differ in DNA sequence and can produce different <em>traits</em>, such as purple or white flowers. A diploid organism inherits two alleles for each autosomal gene, one from each parent. Matching alleles make it <strong>homozygous</strong>; different alleles make it <strong>heterozygous</strong>. A <strong>dominant</strong> allele shows its effect in a heterozygote, while a <strong>recessive</strong> allele is masked there. Dominance does not mean an allele is more common or beneficial.</p>
+<p><strong>Worked example.</strong> In pea plants, let $P$ (purple) be dominant to $p$ (white). Cross two heterozygotes, $Pp \times Pp$. Each parent passes $P$ or $p$ to a gamete with probability $\tfrac{1}{2}$.</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The expected <em>genotype</em> ratio is $1\,PP : 2\,Pp : 1\,pp$. The expected <em>phenotype</em> ratio is 3 purple : 1 white. These are probabilities, so a small set of offspring may deviate from them.</p>
+<pre class="mermaid">flowchart TD
+    A["Parent: Pp"] --> C["Gametes: 1/2 P, 1/2 p"]
+    B["Parent: Pp"] --> D["Gametes: 1/2 P, 1/2 p"]
+    C --> E["Random fertilization"]
+    D --> E
+    E --> F["1/4 PP: purple"]
+    E --> G["1/2 Pp: purple"]
+    E --> H["1/4 pp: white"]</pre>
+<p><em>Alleles separate into gametes and recombine at fertilization.</em></p>
+<p><strong>Problem-solving application.</strong> A purple-flowered plant could be $PP$ or $Pp$. How can you find out which?</p>
+<li><strong>Choose a test cross.</strong> Mate it with a white plant ($pp$), which can contribute only $p$. Each offspring's color therefore reveals the allele received from the purple parent.</li>
+<li><strong>Predict each case.</strong> $PP \times pp$ gives all $Pp$ (purple). $Pp \times pp$ gives an expected 1 purple : 1 white.</li>
+<li><strong>Interpret the data.</strong> Even one white offspring ($pp$) shows that the purple parent carries $p$, so it is $Pp$.</li>
+<li><strong>Judge the uncertainty.</strong> If all offspring are purple, $PP$ is supported but not proven. A $Pp$ parent would produce 8 purple offspring in a row with probability $(\tfrac{1}{2})^8 = \tfrac{1}{256}$.</li>
+<p>Not every gene follows this simple pattern. In <em>incomplete dominance</em>, heterozygotes are intermediate; in <em>codominance</em>, both alleles are expressed, as in human AB blood type. A population can also have more than two alleles for a gene ($I^A$, $I^B$, and $i$), although each diploid individual carries at most two.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

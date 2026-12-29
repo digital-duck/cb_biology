@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Incomplete Dominance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="incomplete-dominance">Incomplete Dominance</h2>
+<p><strong>Incomplete dominance</strong> is an inheritance pattern in which a heterozygote has a phenotype intermediate between those of the two homozygotes. Neither allele fully masks the other. A common reason is <strong>dosage</strong>: if one allele makes a functional pigment-producing enzyme and the other does not, a single functional copy may yield only enough pigment for an intermediate color.</p>
+<p>The alleles themselves do not blend. They remain distinct and separate during meiosis, so the parental phenotypes can reappear in later generations. Because each genotype has its own phenotype, you can read a plant's genotype directly from its appearance.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In snapdragons, $C^RC^R$ plants are red, $C^WC^W$ plants are white, and $C^RC^W$ plants are pink. What offspring do you expect from crossing two pink plants?</p>
+<p>Each parent produces $C^R$ and $C^W$ gametes, each with probability $\tfrac{1}{2}$.</p>
+<p>| | $C^R$ | $C^W$ | |---|---|---| | $C^R$ | $C^RC^R$ (red) | $C^RC^W$ (pink) | | $C^W$ | $C^RC^W$ (pink) | $C^WC^W$ (white) |</p>
+<p>The expected ratio is $1$ red : $2$ pink : $1$ white. The genotypic and phenotypic ratios match, unlike the $3:1$ phenotypic ratio of a complete-dominance monohybrid cross.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A grower crosses a pink snapdragon with a plant of unknown color. The offspring include 102 pink and 98 white plants, with no red. Identify the unknown parent. Then determine how to produce a crop that is entirely pink.</p>
+<p><strong>Step 1: Use the offspring as clues.</strong> White offspring ($C^WC^W$) received one $C^W$ allele from each parent, so the unknown parent carries at least one $C^W$.</p>
+<p><strong>Step 2: Test the candidates.</strong> A pink unknown parent ($C^RC^W$) should produce some red offspring, about $\tfrac{1}{4}$ of the total. A white parent ($C^WC^W$) predicts $\tfrac{1}{2}$ pink and $\tfrac{1}{2}$ white, which closely fits 102 : 98. The unknown parent is white.</p>
+<p><strong>Step 3: Design the all-pink cross.</strong> Every offspring must receive $C^R$ from one parent and $C^W$ from the other. This is guaranteed only by crossing red with white:</p>
+$$C^RC^R \times C^WC^W \rightarrow 100\%\ C^RC^W$$
+<p>Crossing two pink plants would give only about 50% pink, so the grower should maintain separate red and white breeding stocks.</p>
+<p><strong>Strategy to remember:</strong> Start with the homozygous offspring, since each one reveals an allele contributed by <em>both</em> parents.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

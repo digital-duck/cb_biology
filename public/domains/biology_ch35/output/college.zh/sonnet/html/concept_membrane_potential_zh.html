@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membrane Potential | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="membrane-potential">Membrane Potential</h2>
+<p><strong>膜电位</strong>（membrane potential）是细胞膜内外两侧的电位差，通常以膜外为零来表示膜内的电位。神经元静息时约为 $-70\ \text{mV}$，即膜内比膜外更负。</p>
+<p>它的形成依靠两个条件：</p>
+<li><strong>离子浓度不等</strong>：钠钾泵每消耗 1 分子 ATP，泵出 3 个 $\text{Na}^+$、泵入 2 个 $\text{K}^+$，使细胞内高钾、细胞外高钠。</li>
+<li><strong>膜的选择通透性</strong>：静息时膜对 $\text{K}^+$ 的通透性远大于 $\text{Na}^+$。$\text{K}^+$ 顺浓度梯度外流，留下不能随之外出的负电荷（如带负电的蛋白质），膜内因此变负。</li>
+<p>当电场的向内吸引力与浓度梯度的向外驱动力抵消时，该离子的净流动为零。此时的电位称为<strong>平衡电位</strong>，可用能斯特方程计算。在 $37^\circ\text{C}$ 下：</p>
+$$E_{\text{ion}} = \frac{61.5\ \text{mV}}{z}\log_{10}\frac{[\text{离子}]_{\text{外}}}{[\text{离子}]_{\text{内}}}$$
+<p>其中 $z$ 是离子所带电荷数。</p>
+<h3 id="例题">例题</h3>
+<p>某神经元的 $[\text{K}^+]_{\text{内}}=140\ \text{mM}$，$[\text{K}^+]_{\text{外}}=5\ \text{mM}$；$[\text{Na}^+]_{\text{内}}=15\ \text{mM}$，$[\text{Na}^+]_{\text{外}}=145\ \text{mM}$。求两种离子的平衡电位。</p>
+$$E_{\text{K}} = 61.5\log_{10}\frac{5}{140}\approx -89\ \text{mV}$$
+$$E_{\text{Na}} = 61.5\log_{10}\frac{145}{15}\approx +61\ \text{mV}$$
+<p><strong>解读</strong>：实际静息电位（$-70\ \text{mV}$）靠近 $E_{\text{K}}$，说明静息膜主要由 $\text{K}^+$ 通透性决定；它比 $E_{\text{K}}$ 略高，是因为有少量 $\text{Na}^+$ 内漏。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某患者血钾升高，使细胞外 $[\text{K}^+]$ 从 $5\ \text{mM}$ 升至 $10\ \text{mM}$。神经元和心肌细胞会受什么影响？</p>
+<p><strong>第一步：重新计算。</strong></p>
+$$E_{\text{K}} = 61.5\log_{10}\frac{10}{140}\approx -70\ \text{mV}$$
+<p><strong>第二步：判断方向。</strong> $E_{\text{K}}$ 升高了约 $19\ \text{mV}$。钾的浓度梯度变小，外流倾向减弱，膜内保留了更多正电荷，因此静息电位也会上移，即发生<strong>去极化</strong>（实际变化幅度略小于 $E_{\text{K}}$ 的变化）。</p>
+<p><strong>第三步：推断后果。</strong> 短期内，膜电位更接近阈值，细胞更容易兴奋。但若去极化持续存在，部分电压门控 $\text{Na}^+$ 通道会进入失活状态，动作电位反而难以产生，传导减慢。因此严重高血钾可导致致命的心律失常。</p>
+<p><strong>解题要诀</strong>：遇到“某离子浓度改变”的题目，先求该离子的平衡电位如何移动，再看膜对它的通透性有多大。通透性越大，膜电位受它的影响就越强。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

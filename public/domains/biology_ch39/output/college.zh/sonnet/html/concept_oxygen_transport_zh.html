@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oxygen Transport | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="oxygen-transport">Oxygen Transport</h2>
+<p><strong>氧运输</strong>（oxygen transport）是血液把氧从肺部送到全身组织的过程。血液中的氧有两种存在形式：约 98.5% 与红细胞内的<strong>血红蛋白</strong>（Hb）结合，约 1.5% 直接溶解在血浆中。每个血红蛋白分子有 4 个血红素基团，最多结合 4 个 $O_2$。一个亚基结合氧后，其余亚基对氧的亲和力随之升高（协同效应），因此氧解离曲线呈 S 形：在氧分压高的肺部，血红蛋白大量装载氧；在氧分压低的组织，则释放氧。活跃组织中 $CO_2$ 增多、pH 下降、温度升高，会使曲线右移，促进放氧（pH 与 $CO_2$ 的影响称为<strong>波尔效应</strong>）。</p>
+<p>每 100 mL 血液的氧含量（mL）可用下式估算：</p>
+$$C_{O_2} = 1.34 \times [\text{Hb}] \times S_{O_2} + 0.003 \times P_{O_2}$$
+<p>其中 [Hb] 的单位为 g/dL，$S_{O_2}$ 是血氧饱和度（用小数表示），$P_{O_2}$ 是氧分压（mmHg）。第一项是结合氧，第二项是溶解氧。</p>
+<h3 id="例题">例题</h3>
+<p>某健康人 [Hb] = 15 g/dL，动脉血 $S_{O_2}=0.98$，$P_{O_2}=100$ mmHg。求动脉血氧含量。</p>
+<li>结合氧：$1.34 \times 15 \times 0.98 \approx 19.7$ mL/dL</li>
+<li>溶解氧：$0.003 \times 100 = 0.3$ mL/dL</li>
+<li>总含量：约 <strong>20.0 mL/dL</strong></li>
+<p>可见，若没有血红蛋白，血液的携氧能力会极低。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 一位贫血患者 [Hb] = 7.5 g/dL，$S_{O_2}$ 和 $P_{O_2}$ 均正常。血氧仪读数为 98%，能否说明其供氧正常？</p>
+<p><strong>分析：</strong> $C_{O_2} = 1.34 \times 7.5 \times 0.98 + 0.3 \approx 10.1$ mL/dL，仅约为正常值的一半。饱和度表示血红蛋白被占据的<strong>比例</strong>，并不反映血红蛋白的<strong>总量</strong>，所以不能只凭血氧仪判断。</p>
+<p><strong>问题 2：</strong> 上述健康人心输出量为 5 L/min，静脉血 $S_{O_2}=0.75$，$P_{O_2}=40$ mmHg。全身每分钟消耗多少氧？</p>
+<p><strong>分析：</strong></p>
+<li>静脉血氧含量：$1.34 \times 15 \times 0.75 + 0.003 \times 40 \approx 15.2$ mL/dL</li>
+<li>动静脉氧差：$20.0 - 15.2 = 4.8$ mL/dL，即 48 mL/L</li>
+<li>耗氧量：$5 \times 48 = 240$ mL/min</li>
+<p>这说明静息时组织只提取了约四分之一的氧。运动时，身体可以同时提高心输出量和氧提取比例，以满足增加的需求。</p>
+<p><strong>解题要点：</strong> 先分清题目问的是分压、饱和度、含量还是每分钟输送量，再选择相应的关系式，并注意 dL 与 L 的换算。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

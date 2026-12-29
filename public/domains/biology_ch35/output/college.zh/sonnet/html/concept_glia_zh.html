@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glia | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glia">Glia</h2>
+<p><strong>神经胶质细胞</strong>（glia，又称 neuroglia）是神经系统中的非神经元细胞。它们一般不产生动作电位，但为神经元提供营养、结构支持、髓鞘和废物清除。在人脑中，胶质细胞与神经元的数量大致相当（约 1∶1）。主要类型如下：</p>
+<p>| 细胞类型 | 所在部位 | 主要功能 | |---|---|---| | 星形胶质细胞 | 中枢（脑和脊髓） | 供给乳酸等营养、回收 $\mathrm{K^+}$ 和谷氨酸、参与维持血脑屏障 | | 少突胶质细胞 | 中枢 | 形成髓鞘，一个细胞可包裹多条轴突 | | 施万细胞 | 外周 | 形成髓鞘，一个细胞只包裹一条轴突的一个节段 | | 小胶质细胞 | 中枢 | 免疫防御，吞噬碎片和病原体 | | 室管膜细胞 | 脑室与中央管内壁 | 参与脑脊液的产生和流动 |</p>
+<p>髓鞘起电绝缘作用，使动作电位只需在郎飞结处再生，从一个结“跳”到下一个结（跳跃式传导），因而传导大大加快。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一条运动神经轴突长 $1.0\ \mathrm{m}$。有髓鞘时传导速度为 $100\ \mathrm{m/s}$；假设髓鞘完全丧失后降为 $2\ \mathrm{m/s}$。信号传导时间增加了多少？</p>
+<p><strong>解：</strong> 由 $t = d/v$：</p>
+$$t_{\text{有髓}} = \frac{1.0}{100} = 0.010\ \mathrm{s} = 10\ \mathrm{ms}$$
+$$t_{\text{脱髓}} = \frac{1.0}{2} = 0.50\ \mathrm{s} = 500\ \mathrm{ms}$$
+<p>传导时间增加了 $490\ \mathrm{ms}$，是原来的 50 倍。可见胶质细胞虽不发出信号，却决定着信号到达的快慢。实际脱髓鞘时，传导还可能完全阻滞。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某患者出现视力模糊和肢体无力，影像显示脑和脊髓白质有多处脱髓鞘病灶，而外周神经正常。哪种胶质细胞最可能受累？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>定位：</strong> 病灶在中枢，外周正常。</li>
+<li><strong>定功能：</strong> 症状与影像指向髓鞘损伤。</li>
+<li><strong>配对：</strong> 中枢的髓鞘由少突胶质细胞形成，而非施万细胞。</li>
+<p><strong>结论：</strong> 受损的是少突胶质细胞及其髓鞘，这符合多发性硬化的典型特征。反之，吉兰–巴雷综合征的脱髓鞘型主要攻击外周的施万细胞髓鞘。</p>
+<p><strong>自测：</strong> 若某药物阻断了星形胶质细胞对谷氨酸的回收，突触会发生什么？（提示：谷氨酸在突触间隙中积聚，使突触后神经元过度兴奋，可导致兴奋性毒性损伤。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

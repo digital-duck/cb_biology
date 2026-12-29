@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="dermal-tissue">Dermal Tissue</h2>
-<p>Dermal tissue is the outermost layer of cells covering a plant, forming the interface between the plant's internal tissues and the external environment. In young, non-woody organs — leaves, herbaceous stems, roots, flowers, fruits — this layer is called the <strong>epidermis</strong>, typically a single layer of tightly packed, flattened cells with no chloroplasts (except in guard cells). Its two jobs are protection and controlled exchange: it keeps the plant from drying out and fending off pathogens, while still allowing carbon dioxide in and oxygen and water vapor out.</p>
-<p>Two structural features solve this apparent contradiction. First, epidermal cells secrete a waxy, hydrophobic layer called the <strong>cuticle</strong> on their outer surface. The cuticle is essentially waterproofing — it blocks uncontrolled water loss and blocks entry of many fungal spores and bacteria. Second, scattered across the epidermis (especially on leaf undersides) are <strong>stomata</strong>: pores each flanked by a pair of kidney-shaped <strong>guard cells</strong>. Guard cells change shape by taking up or releasing water and ions, which opens or closes the pore. This is the plant's throttle for gas exchange — open stomata let in $\text{CO}_2$ for photosynthesis but also lose water vapor through transpiration; closed stomata conserve water but halt photosynthetic gas uptake.</p>
-<p><strong>Worked example.</strong> Consider a leaf epidermis viewed under a microscope, showing 40 stomata per $\text{mm}^2$ on the lower surface and 5 per $\text{mm}^2$ on the upper surface. This asymmetry is functional, not incidental: the lower surface receives less direct sun and heat, so placing most stomata there reduces water loss while still permitting adequate $\text{CO}_2$ uptake. A plant adapted to arid climates would be expected to show even fewer stomata overall, sunk into pits, and a thicker cuticle — all strategies that lower the ratio of water lost to $\text{CO}_2$ gained.</p>
-<p><strong>Problem-solving application.</strong> If you're given a leaf cross-section and asked to identify which surface faces upward, count stomatal density on each face — the surface with fewer stomata and a thicker, shinier cuticle is the upper (adaxial) surface. This kind of reasoning — linking a tissue's structural details to the environmental trade-off it manages — is the practical skill dermal tissue is meant to teach: structure follows the functional demand of protection versus exchange.</p>
+<p><strong>Dermal tissue</strong> is the plant's outer covering, the boundary between its internal cells and the environment. In young (primary) plant bodies it is the <strong>epidermis</strong>, usually a single layer of tightly packed living cells with few or no chloroplasts, so light passes through to the photosynthetic tissue beneath. Although often grouped with simple permanent tissues, the epidermis contains several specialized cell types:</p>
+<li><strong>Pavement cells</strong> form a continuous protective sheet. On shoots they secrete a waxy <strong>cuticle</strong> that limits water loss.</li>
+<li><strong>Guard cells</strong> occur in pairs around pores called <strong>stomata</strong>. They contain chloroplasts and regulate gas exchange: $\text{CO}_2$ enters, while $\text{O}_2$ and water vapor leave.</li>
+<li><strong>Trichomes</strong> (leaf hairs) can reduce water loss, reflect light, or deter herbivores.</li>
+<li><strong>Root hairs</strong> increase the surface area for absorbing water and minerals.</li>
+<p>Guard cells work by <strong>turgor pressure</strong>. When they accumulate $\text{K}^+$ and other solutes, water follows by osmosis, the cells swell and bow apart, and the pore opens. When solutes leave, the cells go limp and the pore closes. In woody stems and roots, the epidermis is replaced by <strong>periderm</strong>, which includes protective cork.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A student paints clear nail polish on a leaf's lower surface, peels it off, and counts 36 stomata in a microscope field of area $0.12\ \text{mm}^2$. What is the stomatal density?</p>
+$$\text{Density} = \frac{\text{number of stomata}}{\text{area}} = \frac{36}{0.12\ \text{mm}^2} = 300\ \text{stomata/mm}^2$$
+<p>The upper surface gives 6 stomata in the same area, or $50\ \text{stomata/mm}^2$. The lower surface therefore has six times the density. This is a common adaptation: the shaded underside is cooler, so less water evaporates through its pores.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A water lily has leaves that float on a pond. Where would you expect its stomata, and why? What would happen if the upper surfaces were coated with petroleum jelly?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Stomata exchange gases most effectively when exposed to air.</li>
+<li>The lower surface touches water, where $\text{CO}_2$ diffuses about 10,000 times more slowly than in air.</li>
+<li>So stomata should be concentrated on the <strong>upper</strong> surface, unlike in most land plants.</li>
+<li>Petroleum jelly would block these pores, sharply reducing $\text{CO}_2$ uptake and therefore photosynthesis. Transpiration would also fall.</li>
+<p><strong>Try it:</strong> A desert shrub and a rainforest herb are moved into the same dry greenhouse. Predict which loses water faster, and justify your answer using cuticle thickness, stomatal placement, and trichomes.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

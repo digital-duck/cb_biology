@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="macronutrient">Macronutrient</h2>
-<p>A macronutrient is an essential element that a plant needs in relatively large quantities to complete its life cycle — grow tissue, produce energy, and reproduce. Plants require nine macronutrients: carbon, hydrogen, and oxygen, which they pull from air and water, plus nitrogen, phosphorus, potassium, calcium, magnesium, and sulfur, which come primarily from the soil. Each plays a structural or metabolic role that no other element can substitute for. Nitrogen builds amino acids and chlorophyll; phosphorus is central to ATP and DNA; potassium regulates water balance and enzyme activation; calcium reinforces cell walls; magnesium sits at the core of the chlorophyll molecule; sulfur is part of certain amino acids and vitamins. Because they are needed in bulk — often measured in percent of dry plant weight, versus parts per million for micronutrients like zinc or boron — a deficiency in any one macronutrient shows up quickly and visibly.</p>
-<p>Consider a corn field with yellowing lower leaves that start at the tip and move inward in a V-shaped pattern, while the plant overall looks stunted. This is the classic signature of nitrogen deficiency: since nitrogen is mobile within the plant, it is withdrawn from older leaves and redirected to new growth, so symptoms appear oldest-leaf-first. Contrast this with calcium deficiency, which is immobile in the plant and therefore damages new growth first — visible as deformed young leaves or blossom-end rot in tomatoes, since calcium cannot be relocated from older tissue to fix the problem.</p>
-<p>This distinction between mobile and immobile macronutrients is a practical diagnostic tool. If a farmer or agronomist sees a nutrient-deficiency symptom, the first question is: where on the plant does it appear? Old leaves first suggests a mobile nutrient (nitrogen, phosphorus, potassium, magnesium); new leaves or growing tips first suggests an immobile one (calcium, sulfur, often reported as intermediate). Applying this logic, suppose a greenhouse tomato crop shows interveinal yellowing on new leaves while veins stay green — magnesium deficiency is mobile and would hit old leaves, so this pattern points instead toward an immobile-nutrient problem, prompting a soil test for calcium or sulfur rather than a blanket nitrogen fertilizer application. Matching symptom location to nutrient mobility turns a vague "yellow leaves" observation into a targeted, testable hypothesis before any fertilizer is applied.</p>
+<p>A <strong>macronutrient</strong> is an essential element that a plant needs in relatively large amounts, typically at least 1,000 mg per kg of dry mass (0.1%). An element is <em>essential</em> if the plant cannot complete its life cycle without it and no other element can fully substitute for it. The nine plant macronutrients are carbon (C), hydrogen (H), oxygen (O), nitrogen (N), phosphorus (P), potassium (K), calcium (Ca), magnesium (Mg), and sulfur (S).</p>
+<p>C, H, and O come mainly from $\text{CO}_2$ and water and make up most of a plant's dry mass. The other six are usually absorbed by roots as dissolved ions. Each has characteristic roles:</p>
+<p>| Element | Main form absorbed | Key role | |---|---|---| | N | $\text{NO}_3^-$, $\text{NH}_4^+$ | Proteins, nucleic acids, chlorophyll | | P | $\text{H}_2\text{PO}_4^-$, $\text{HPO}_4^{2-}$ | ATP, DNA, membranes | | K | $\text{K}^+$ | Stomatal opening, enzyme activation | | Ca | $\text{Ca}^{2+}$ | Cell walls, signaling | | Mg | $\text{Mg}^{2+}$ | Center of chlorophyll, enzyme activation | | S | $\text{SO}_4^{2-}$ | Amino acids cysteine and methionine |</p>
+<pre class="mermaid">flowchart LR
+    A["Air: CO2"] --> P["Plant"]
+    W["Water: H and O"] --> P
+    S["Soil ions: N, P, K, Ca, Mg, S"] --> R["Roots"]
+    R --> P</pre>
+<p><em>Sources of the nine plant macronutrients.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A gardener applies 2.0 kg of fertilizer labeled 10-5-8. How much nitrogen, phosphorus, and potassium does it supply?</p>
+<p>The label gives mass percentages of N, $\text{P}_2\text{O}_5$, and $\text{K}_2\text{O}$, not of pure P and K.</p>
+<li>N: $2.0 \times 0.10 = 0.20$ kg</li>
+<li>P: $2.0 \times 0.05 = 0.10$ kg of $\text{P}_2\text{O}_5$. Since P makes up about 44% of that compound, $0.10 \times 0.44 = 0.044$ kg.</li>
+<li>K: $2.0 \times 0.08 = 0.16$ kg of $\text{K}_2\text{O}$. Since K makes up about 83%, $0.16 \times 0.83 \approx 0.13$ kg.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A tomato plant's <em>older, lower</em> leaves are turning yellow between the veins, while the veins and young leaves stay green. Which macronutrient is most likely deficient?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Yellowing (chlorosis) indicates reduced chlorophyll, which suggests N or Mg, among other possibilities.</li>
+<li>Symptoms in older leaves point to a <em>mobile</em> nutrient, one the plant can move from old tissue to new growth. Both N and Mg are mobile.</li>
+<li>Nitrogen deficiency usually yellows the whole leaf fairly evenly. Magnesium deficiency typically causes <em>interveinal</em> chlorosis.</li>
+<p><strong>Conclusion:</strong> Magnesium is the most likely cause. A soil or leaf-tissue test should confirm this, since high $\text{K}^+$ levels can also restrict $\text{Mg}^{2+}$ uptake. If confirmed, Epsom salt ($\text{MgSO}_4 \cdot 7\text{H}_2\text{O}$) can supply magnesium.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

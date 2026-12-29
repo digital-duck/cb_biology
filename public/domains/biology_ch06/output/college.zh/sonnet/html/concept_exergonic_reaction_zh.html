@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exergonic Reaction | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="exergonic-reaction-放能反应">Exergonic Reaction（放能反应）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>放能反应</strong>是吉布斯自由能变化为负（$\Delta G<0$）的反应。在恒温恒压下，这类反应能自发进行，并释放可用于做功的自由能。$\Delta G$ 由焓变、熵变和热力学温度共同决定：</p>
+$$\Delta G=\Delta H-T\Delta S$$
+<p>注意两个常见误区：</p>
+<li><strong>放能不等于放热。</strong> 放热指 $\Delta H<0$，放能指 $\Delta G<0$。</li>
+<li><strong>自发不等于快速。</strong> $\Delta G$ 不反映反应速率，速率还取决于活化能。葡萄糖氧化是强放能反应，但糖在室温空气中可以长期存放。</li>
+<h3 id="例题">例题</h3>
+<p>合成氨反应 $\mathrm{N_2(g)+3H_2(g)\rightarrow 2NH_3(g)}$ 的 $\Delta H^\circ=-92.2\ \mathrm{kJ/mol}$，$\Delta S^\circ=-198.7\ \mathrm{J/(mol\cdot K)}$。它在 298 K、标准状态下是否放能？</p>
+<p><strong>解：</strong> 先统一单位：$\Delta S^\circ=-0.1987\ \mathrm{kJ/(mol\cdot K)}$。</p>
+$$\Delta G^\circ=-92.2-(298)(-0.1987)=-33.0\ \mathrm{kJ/mol}$$
+<p>$\Delta G^\circ<0$，因此该反应是放能反应。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：升温到什么程度，该反应不再放能？</strong></p>
+<p>假设 $\Delta H^\circ$ 和 $\Delta S^\circ$ 不随温度变化，令 $\Delta G^\circ=0$：</p>
+$$T=\frac{\Delta H^\circ}{\Delta S^\circ}=\frac{-92.2}{-0.1987}\approx 464\ \mathrm{K}$$
+<p>高于约 464 K 时，$\Delta G^\circ>0$，标准状态下正反应不再自发。工业合成氨仍采用更高温度，是为了让催化剂有效工作、提高速率，同时用高压来弥补产率损失。</p>
+<p><strong>问题二：细胞如何驱动不自发的反应？</strong></p>
+<p>由谷氨酸和氨合成谷氨酰胺的 $\Delta G^{\circ\prime}=+14.2\ \mathrm{kJ/mol}$，是吸能反应。ATP 水解的 $\Delta G^{\circ\prime}=-30.5\ \mathrm{kJ/mol}$。两者通过共同中间体（谷氨酰磷酸）偶联后：</p>
+$$\Delta G^{\circ\prime}_{\text{总}}=(+14.2)+(-30.5)=-16.3\ \mathrm{kJ/mol}$$
+<p>总反应是放能的，因此可以自发进行。</p>
+<p><strong>解题要点：</strong> 先统一能量单位，再判断 $\Delta G$ 的符号；还要看清条件，因为 $\Delta G^\circ$ 只对应标准状态，实际方向由实际浓度或分压下的 $\Delta G$ 决定。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

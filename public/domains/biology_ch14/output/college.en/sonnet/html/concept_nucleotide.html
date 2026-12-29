@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="nucleotide">Nucleotide</h2>
-<p>A nucleotide is the basic building block of DNA and RNA, made of three linked parts: a nitrogenous base, a five-carbon sugar, and a phosphate group. The sugar sits in the middle, bonded to the base on one side and the phosphate on the other. In DNA the sugar is deoxyribose; in RNA it is ribose, which carries one extra oxygen atom. The nitrogenous base is one of four types — in DNA: adenine (A), thymine (T), guanine (G), cytosine (C); in RNA, uracil (U) replaces thymine. Chains of nucleotides link together through their sugar and phosphate groups, forming the backbone of a nucleic acid strand, with the bases sticking out to the side where they can pair with bases on a complementary strand.</p>
-<p><strong>Worked example.</strong> Suppose a short single strand of DNA reads 5′-A-T-G-C-3′. Each letter represents one nucleotide, not just a base — so this strand actually contains four complete nucleotides, each with its own sugar-phosphate backbone unit plus one of the four bases. To find the complementary strand, pair each base with its partner: A pairs with T, and G pairs with C. Reading the template 5′-A-T-G-C-3′, the complementary strand (written 3′ to 5′ to align antiparallel to the original) is T-A-C-G, which conventionally is written 5′-G-C-A-T-3′. Notice that the pairing rule depends entirely on the base component of the nucleotide — the sugar and phosphate are identical building blocks regardless of which base is attached.</p>
-<p><strong>Problem-solving application.</strong> Base pairing lets you predict sequences and estimate molecular quantities. If a double-stranded DNA segment has 60 nucleotide pairs, and you're told 40% of the bases are adenine, you can calculate the full base composition: since A pairs only with T, T also makes up 40%. That leaves 20% split evenly between G and C (10% each, since G pairs only with C). So the segment contains 24 A's, 24 T's, 6 G's, and 6 C's — for a total of 60 nucleotides per strand pair, matching the given count. This kind of reasoning — using the fixed A–T and G–C pairing ratios — is the core tool for solving problems involving DNA composition, replication, and even estimating molecular weight, since each nucleotide type has a known mass contributed by its specific base, sugar, and phosphate.</p>
+<p>A <strong>nucleotide</strong> is the monomer of nucleic acids (DNA and RNA). It has three parts:</p>
+<li><strong>A nitrogenous base:</strong> either a two-ringed <strong>purine</strong> (adenine, A; guanine, G) or a one-ringed <strong>pyrimidine</strong> (cytosine, C; thymine, T; uracil, U).</li>
+<li><strong>A pentose (five-carbon) sugar:</strong> <strong>ribose</strong> in RNA, or <strong>deoxyribose</strong> in DNA, which has $\text{H}$ instead of $\text{OH}$ on the 2′ carbon.</li>
+<li><strong>One or more phosphate groups</strong>, usually attached to the 5′ carbon.</li>
+<p>The base bonds to the sugar's 1′ carbon. A base plus a sugar, with no phosphate, is a <strong>nucleoside</strong>.</p>
+<p>In a nucleic acid, a <strong>phosphodiester bond</strong> links the 3′ carbon of one sugar to the phosphate on the 5′ carbon of the next. This gives each strand a direction, written 5′ → 3′. Free nucleotides also have other jobs; for example, ATP carries usable energy in cells.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>A molecule contains adenine, deoxyribose, and three phosphates. Identify it and predict its role.</strong></p>
+<li>Adenine joined to a sugar forms an adenine nucleoside.</li>
+<li>The sugar is deoxyribose, so it is a DNA building block.</li>
+<li>Three phosphates make it a triphosphate.</li>
+<p>The molecule is <strong>deoxyadenosine triphosphate (dATP)</strong>. DNA polymerase uses it to add A to a growing strand. Two phosphates are released as pyrophosphate, and the remaining one becomes part of the sugar-phosphate backbone. Hydrolysis of the released pyrophosphate helps drive the reaction forward.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>A linear, double-stranded DNA molecule has 1,000 base pairs, and 30% of its bases are adenine. Find the number of each base, the number of hydrogen bonds between bases, and the number of phosphodiester bonds.</strong></p>
+<p><strong>Base counts.</strong> There are $2 \times 1000 = 2000$ nucleotides. A pairs with T, so</p>
+$$A = T = 0.30 \times 2000 = 600$$
+<p>The remaining $2000 - 1200 = 800$ bases are split equally between G and C, so $G = C = 400$.</p>
+<p><strong>Hydrogen bonds.</strong> Each A–T pair has two and each G–C pair has three:</p>
+$$(600 \times 2) + (400 \times 3) = 2400$$
+<p><strong>Phosphodiester bonds.</strong> A linear strand of $n$ nucleotides has $n - 1$ such bonds. With two strands:</p>
+$$2 \times (1000 - 1) = 1998$$
+<p><strong>Check your reasoning:</strong> Would these base rules apply to single-stranded RNA? Not necessarily. Without a complementary strand, the amount of A need not equal the amount of U. When solving composition problems, first determine whether the molecule is single- or double-stranded.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

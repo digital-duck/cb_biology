@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="monohybrid-cross">Monohybrid Cross</h2>
-<p>A monohybrid cross examines inheritance of a single trait by crossing two true-breeding (homozygous) parents that differ at one gene locus. "True-breeding" means each parent, when self-crossed, always produces offspring identical to itself for that trait — so each parent is homozygous, either $AA$ or $aa$. When these parents are crossed, every offspring in the first filial generation ($F_1$) inherits one allele from each parent, making all $F_1$ individuals heterozygous ($Aa$). If one allele is dominant, all $F_1$ individuals display that dominant phenotype, masking the recessive allele entirely.</p>
-<p><strong>Worked example:</strong> Gregor Mendel crossed true-breeding tall pea plants ($TT$) with true-breeding short plants ($tt$). Every $F_1$ plant was $Tt$ and tall, since tallness is dominant. Mendel then self-pollinated the $F_1$ plants to produce an $F_2$ generation. A Punnett square — a grid pairing each parent's possible gametes ($T$ or $t$) — predicts the $F_2$ genotypes: $TT$, $Tt$, $Tt$, $tt$, each with probability $\frac{1}{4}$. Combining genotypes into phenotypes gives a $3:1$ ratio of tall to short plants, since $TT$ and both $Tt$ combinations are tall, while only $tt$ is short. Mendel's actual counts (787 tall, 277 short) closely matched this predicted ratio, providing strong evidence for particulate inheritance rather than a "blending" of traits.</p>
-<p><strong>Problem-solving application:</strong> The Punnett square becomes a practical tool for predicting real outcomes. Suppose a breeder crosses two heterozygous ($Aa$) plants for seed color, where $A$ (yellow) is dominant over $a$ (green). To find the probability that a given offspring is green, list all four equally likely gamete combinations ($AA$, $Aa$, $aA$, $aa$); only the $aa$ combination is green, giving a probability of $\frac{1}{4}$. If instead you're asked how many green plants to expect among 200 offspring, multiply the ratio by the sample size: $200 \times \frac{1}{4} = 50$. These calculations extend directly to human genetics counseling — for instance, predicting the chance that two carriers of a recessive disease allele will have an affected child — making the monohybrid cross a foundational quantitative tool, not just a historical experiment.</p>
+<p><strong>Definition.</strong> A <strong>monohybrid cross</strong> follows the inheritance of one characteristic controlled by one gene. It classically starts with two true-breeding (homozygous) parents showing different forms of that trait (the P generation). Their offspring (F₁) are then crossed with each other to produce the F₂ generation. An allele is <strong>dominant</strong> if it determines the phenotype of a heterozygote and <strong>recessive</strong> if its effect is hidden there. The pattern reflects Mendel's <strong>law of segregation</strong>: a diploid parent's two alleles separate during meiosis, so each gamete receives only one.</p>
+<p><strong>Worked example.</strong> In pea plants, purple flowers ($P$) are dominant over white ($p$). A true-breeding purple plant ($PP$) is crossed with a white one ($pp$). Every F₁ plant is $Pp$ and purple. Crossing two F₁ plants gives this Punnett square:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The F₂ <strong>genotypic ratio</strong> is $1\,PP : 2\,Pp : 1\,pp$, and the <strong>phenotypic ratio</strong> is $3$ purple $: 1$ white. White flowers reappear because the recessive allele was carried, unchanged, through the F₁.</p>
+<pre class="mermaid">flowchart TD
+    A["P: PP (purple)"] --> C["F1: all Pp (purple)"]
+    B["P: pp (white)"] --> C
+    C -->|"Pp × Pp"| D["F2: 1 PP (purple)"]
+    C --> E["F2: 2 Pp (purple)"]
+    C --> F["F2: 1 pp (white)"]</pre>
+<p><em>A monohybrid cross from true-breeding parents through the F₂ generation.</em></p>
+<p><strong>Problem-solving application.</strong> A purple-flowered plant could be $PP$ or $Pp$. How can you tell which?</p>
+<li><strong>Choose a test cross.</strong> Cross it with a $pp$ plant, which can contribute only $p$, so each offspring's phenotype reveals the allele it received from the unknown parent.</li>
+<li><strong>Predict each case.</strong> $PP \times pp$ gives all purple offspring. $Pp \times pp$ gives an expected $1:1$ ratio of purple to white.</li>
+<li><strong>Interpret the data.</strong> Even one white offspring shows the parent is $Pp$. If all offspring are purple, the parent is probably $PP$, but chance matters. A $Pp$ parent produces $n$ purple offspring in a row with probability $\left(\tfrac{1}{2}\right)^n$. For $n = 10$, this is $\tfrac{1}{1024}$, or about $0.1\%$.</li>
+<p><strong>Try it.</strong> Two purple plants produce 74 purple and 26 white offspring. What are the parents' genotypes? White offspring ($pp$) must receive $p$ from both parents, and both parents are purple, so each is $Pp$. For 100 offspring, the expected counts are 75 and 25. The observed numbers differ only slightly, as expected from random fertilization.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

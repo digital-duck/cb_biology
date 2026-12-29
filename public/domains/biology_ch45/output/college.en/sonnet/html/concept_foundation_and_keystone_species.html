@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foundation And Keystone Species | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="foundation-and-keystone-species">Foundation And Keystone Species</h2>
+<p><strong>Definition.</strong> Some species shape their communities far more than others do. A <strong>foundation species</strong> provides the physical structure or basic conditions that many other species depend on. It is usually abundant and large in total biomass, such as reef-building corals, kelp, mangroves, or hemlock trees. A <strong>keystone species</strong> has an effect on community structure that is disproportionately large relative to its abundance or biomass. It often works through interactions such as predation. The sea star <em>Pisaster ochraceus</em> and the sea otter are classic examples.</p>
+<p>The key distinction is <em>how</em> influence arises. Foundation species matter largely because there is so much of them. Keystone species matter because of what each relatively scarce individual does. Some species, such as beavers, are also called <strong>ecosystem engineers</strong> because they physically modify habitat. Beavers are often considered keystone species too, so these categories can overlap.</p>
+<p><strong>Worked example.</strong> In the 1960s, Robert Paine removed <em>Pisaster</em> from a stretch of rocky intertidal shore in Washington State and left a nearby stretch untouched. Where sea stars were removed, the mussel <em>Mytilus californianus</em> spread over the rock and crowded out other organisms. The number of species in the study food web fell from 15 to 8, while the control area stayed essentially unchanged.</p>
+<p>The reasoning follows a causal chain: <em>Pisaster</em> eats mussels, mussels are the strongest competitor for space, so predation keeps space open for weaker competitors. A relatively uncommon predator therefore maintains diversity.</p>
+<pre class="mermaid">flowchart LR
+    P[Pisaster sea star] -->|eats| M[Mussels]
+    M -->|outcompete for space| O[Barnacles, algae, other species]
+    R[Sea star removed] --> E[Mussels take over]
+    E --> L[Diversity declines]</pre>
+<p><em>Predation on the dominant competitor keeps space available for other species.</em></p>
+<p><strong>Problem-solving application.</strong> Suppose an ecologist studies a salt marsh with three species:</p>
+<p>| Species | Share of community biomass | Species richness after removal | |---|---|---| | Cordgrass | 70% | 30 → 8 | | Predatory crab | 2% | 30 → 14 | | Small snail | 5% | 30 → 28 |</p>
+<p>To classify each, compare the size of its effect with its abundance. A rough index is the percentage of species lost divided by the percentage of biomass removed.</p>
+<li>Cordgrass: $73\% / 70\% \approx 1.0$. The effect is huge but proportional to its biomass. Since it also provides habitat, it is a <strong>foundation species</strong>.</li>
+<li>Crab: $53\% / 2\% \approx 27$. The effect is far out of proportion to its biomass, so it is a <strong>keystone species</strong>.</li>
+<li>Snail: $7\% / 5\% \approx 1.3$. The index is near 1 and the total effect is small, so it is <strong>neither</strong>.</li>
+<p>Notice that the index alone is not enough: cordgrass and the snail score similarly, so you must also consider total effect and ecological role. For conservation, protecting the crab preserves diversity at low biomass, while restoring cordgrass rebuilds the habitat on which the community depends.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

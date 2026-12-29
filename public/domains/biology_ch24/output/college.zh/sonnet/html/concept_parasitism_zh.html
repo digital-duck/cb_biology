@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parasitism | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="parasitism-寄生">Parasitism（寄生）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>寄生</strong>是一种共生关系：一方（<strong>寄生物</strong>）从另一方（<strong>宿主</strong>）获取营养或栖息场所而受益，宿主则受到损害。这里的"共生"指两种生物长期密切地生活在一起，并不意味着双方都受益。</p>
+<p>损害不一定表现为<strong>疾病</strong>。肠道中少量的蛔虫可能不引起任何症状，但仍在消耗宿主资源；当虫体数量多、宿主营养不良或免疫力低下时，才更容易发病。因此，"被寄生（感染）"与"患病"应当分开判断。</p>
+<p>按寄生部位，可分为<strong>体外寄生物</strong>（如虱、蜱）和<strong>体内寄生物</strong>（如绦虫、疟原虫）。许多寄生物还有复杂的生活史：<strong>终宿主</strong>是其成虫期或有性生殖所在的宿主，<strong>中间宿主</strong>则承载幼虫期或无性生殖阶段。</p>
+<h3 id="例题">例题</h3>
+<p><strong>情境：</strong>疟原虫通过按蚊叮咬进入人体，先在肝细胞、再在红细胞内增殖，引起周期性发热。请分析其中的关系。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>谁受益？</strong> 疟原虫从人体细胞获得营养和繁殖场所。</li>
+<li><strong>谁受害？</strong> 人的红细胞被破坏，可导致贫血。</li>
+<li><strong>宿主类型？</strong> 疟原虫在蚊体内完成有性生殖，所以按蚊是终宿主，人是中间宿主。</li>
+<p><strong>结论：</strong>人与疟原虫是寄生关系。注意，不能仅凭体型大小或"对人类的重要性"来判定终宿主。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>研究者调查某种鱼的肠道蠕虫。感染组与未感染组都没有明显病症，但在食物相同的条件下，感染组平均增重 $12\ \mathrm{g}$，未感染组平均增重 $20\ \mathrm{g}$。能否判断为寄生？</p>
+<p><strong>解法：</strong></p>
+<p>先计算感染组增重的相对减少量：</p>
+$$\frac{20-12}{20}\times 100\% = 40\%$$
+<p>蠕虫生活在肠道内并从中获益，而感染与生长下降相关，这<strong>支持</strong>寄生关系；没有病症并不能否定它。</p>
+<p>但相关不等于因果：也可能是体弱的鱼本来就更容易被感染。更严谨的做法是将健康状况相近的鱼<strong>随机分组</strong>，一组人为感染，另一组不感染，控制食物、水温等条件，再比较增重。若感染组仍显著偏低，才能更有把握地说蠕虫损害了宿主。</p>
+<p><strong>判断要诀：</strong>依次问"谁获益、谁受损、证据是什么"。若一方获益而另一方基本不受影响，应考虑<strong>偏利共生</strong>；若双方获益，则是<strong>互利共生</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

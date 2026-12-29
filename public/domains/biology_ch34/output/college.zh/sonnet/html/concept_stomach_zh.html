@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stomach | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="stomach">Stomach</h2>
+<p><strong>胃（stomach）</strong>是消化道中呈囊状、内部强酸性的器官，位于食管与小肠之间。它暂时储存食物，通过肌肉收缩进行机械搅拌，并分泌胃液开始分解蛋白质。食物与胃液混合后形成的半流体糊状物称为<strong>食糜（chyme）</strong>，经幽门括约肌分批送入十二指肠。</p>
+<p>胃黏膜的主要分泌细胞分工如下：</p>
+<li><strong>壁细胞</strong>：分泌盐酸（HCl），使胃腔 pH 约为 1.5–3.5；还分泌内因子，它是回肠吸收维生素 B₁₂ 所必需的。</li>
+<li><strong>主细胞</strong>：分泌无活性的胃蛋白酶原。</li>
+<li><strong>黏液细胞</strong>：分泌黏液和碳酸氢盐，保护胃壁免受自身消化。</li>
+<p>胃酸使蛋白质变性、展开肽链，并将胃蛋白酶原激活为胃蛋白酶；已激活的胃蛋白酶又能激活更多酶原（正反馈）。胃蛋白酶只把蛋白质切成较短的多肽，蛋白质的彻底消化主要在小肠完成。</p>
+<pre class="mermaid">flowchart LR
+    A["食物经食管进入胃"] --> E["搅拌混合"]
+    B["壁细胞分泌盐酸"] --> C["胃蛋白酶原被激活为胃蛋白酶"]
+    D["主细胞分泌胃蛋白酶原"] --> C
+    B --> F["蛋白质变性"]
+    C --> G["蛋白质分解为多肽"]
+    F --> G
+    E --> H["食糜"]
+    G --> H
+    H --> I["经幽门进入十二指肠"]</pre>
+<p><em>图：胃内的机械消化与化学消化共同产生食糜。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 胃液 pH 为 2，进入十二指肠后被中和到 pH 6。氢离子浓度降低为原来的多少？</p>
+<p><strong>解：</strong> 由 $\text{pH} = -\log_{10}[\text{H}^+]$ 得：</p>
+$$\frac{[\text{H}^+]_{\text{胃}}}{[\text{H}^+]_{\text{肠}}} = \frac{10^{-2}}{10^{-6}} = 10^{4}$$
+<p>即浓度降为原来的万分之一。这一中和主要靠胰液中的碳酸氢盐完成。胃蛋白酶在这样的环境中基本失去活性，而胰蛋白酶等肠内酶则适宜在弱碱性条件下工作。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某患者长期服用质子泵抑制剂（如奥美拉唑）。请预测它对胃内蛋白质消化的影响。</p>
+<p><strong>分析思路：</strong> 沿因果链逐步推理。</p>
+<li><strong>确定靶点：</strong> 药物抑制壁细胞上的 H⁺/K⁺-ATP 酶（质子泵）。</li>
+<li><strong>直接后果：</strong> 盐酸分泌减少，胃内 pH 升高。</li>
+<li><strong>连锁效应：</strong> 胃蛋白酶原激活减少，胃蛋白酶活性下降，蛋白质变性也减弱。</li>
+<li><strong>整体判断：</strong> 胃内蛋白质消化减弱，但胰腺和小肠的蛋白酶仍可发挥作用，所以蛋白质吸收通常不会严重受损。</li>
+<p><strong>自测：</strong> 若胃被全部切除，为什么患者需要补充维生素 B₁₂？（提示：考虑壁细胞的另一种分泌物。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

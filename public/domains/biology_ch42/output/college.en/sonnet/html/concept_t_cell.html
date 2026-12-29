@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="t-cell">T Cell</h2>
-<p>A T cell is a type of lymphocyte — a white blood cell of the adaptive immune system — that matures in the thymus (the "T" in its name) and specializes in recognizing and responding to specific threats inside infected or abnormal cells. Unlike B cells, which secrete antibodies that neutralize pathogens circulating in blood and tissue fluid, T cells carry out cell-mediated immunity: they detect danger signals displayed on the surface of other cells and act directly on those cells. Each T cell displays thousands of copies of a surface protein called the T cell receptor (TCR). A TCR does not recognize a free-floating antigen; it recognizes a small fragment of antigen only when that fragment is presented on a host cell's surface bound to a marker protein called MHC (major histocompatibility complex) — the cell's way of displaying a sample of its internal contents on the outside. This "antigen-plus-MHC" requirement is what makes T cell recognition fundamentally different from antibody-antigen binding.</p>
-<p><strong>Worked example.</strong> Suppose a cell is infected by a virus. Inside the infected cell, viral proteins are broken into short peptide fragments, loaded onto MHC molecules, and displayed on the cell surface. A cytotoxic T cell (CD8+) patrolling the tissue uses its TCR to scan these MHC-peptide complexes. If a TCR's shape matches the displayed viral peptide, the T cell binds tightly, becomes activated, and releases proteins that trigger the infected cell to die — destroying the virus's replication factory before it can produce more virions. A second class, helper T cells (CD4+), recognize antigen displayed on MHC found mainly on other immune cells (such as macrophages) and respond not by killing but by releasing signaling molecules that activate and coordinate other immune cells, including B cells and cytotoxic T cells.</p>
-<p><strong>Problem-solving application.</strong> This antigen-plus-MHC logic explains real clinical puzzles. Organ transplant rejection occurs because a recipient's T cells recognize donor MHC molecules themselves as foreign, triggering an attack on transplanted tissue — which is why immunosuppressive drugs targeting T cell activation are standard after transplantation. Similarly, HIV specifically infects and depletes CD4+ helper T cells; tracking a patient's CD4+ count is a direct, quantitative way to monitor immune system collapse and guide treatment timing.</p>
+<p><strong>Definition.</strong> A T cell is a lymphocyte that matures in the thymus and recognizes antigen through its T cell receptor (TCR). Unlike an antibody, a TCR does not normally bind free antigen. It binds a peptide fragment displayed on a major histocompatibility complex (MHC) molecule on another cell's surface.</p>
+<p>Two major classes follow a matching rule:</p>
+<li><strong>CD8⁺ cytotoxic T cells</strong> recognize peptide on <strong>MHC class I</strong>, found on nearly all nucleated cells. These peptides usually come from proteins made inside the cell. The T cell kills the displaying cell.</li>
+<li><strong>CD4⁺ helper T cells</strong> recognize peptide on <strong>MHC class II</strong>, found mainly on dendritic cells, macrophages, and B cells. These peptides usually come from material taken in from outside. The T cell releases cytokines that direct other immune cells.</li>
+<p>In the thymus, developing T cells are kept if they can recognize self-MHC (positive selection) and are generally eliminated or diverted to a regulatory role if they bind self-antigen too strongly (negative selection). A naive T cell usually needs two signals to activate: TCR binding to peptide–MHC, and costimulation (such as CD28 binding B7).</p>
+<p><strong>Worked example.</strong> A virus infects a cell lining your airway. Which T cell can kill it, and why?</p>
+<li>The virus uses the host's ribosomes, so viral proteins are made in the cytosol.</li>
+<li>The proteasome cuts some of them into peptides.</li>
+<li>These are loaded onto MHC class I and carried to the surface.</li>
+<li>An activated CD8⁺ T cell with a matching TCR binds the complex.</li>
+<li>It releases perforin and granzymes, triggering apoptosis of the infected cell.</li>
+<p>Before this can happen, a dendritic cell must first activate the matching naive CD8⁺ cell in a lymph node, often with help from CD4⁺ cells.</p>
+<p><strong>Problem-solving application.</strong> A patient has a genetic defect that prevents MHC class II expression. Predict the effects.</p>
+<p><em>Strategy:</em> trace which cells depend on the missing molecule.</p>
+<li><strong>Thymus:</strong> CD4⁺ cells cannot be positively selected, so their numbers fall sharply.</li>
+<li><strong>Antibodies:</strong> B cells receive little helper signal, so class switching and high-affinity antibody production are severely impaired.</li>
+<li><strong>CD8⁺ cells:</strong> They still develop using MHC class I, but some responses and memory are weakened without CD4⁺ help.</li>
+<p>The result is a severe combined immunodeficiency, even though the T cells themselves carry no genetic fault affecting their receptors.</p>
+<p><strong>Try it:</strong> A tumor stops expressing MHC class I. It can now evade CD8⁺ cells, but which lymphocyte can detect this "missing self"? <em>(Answer: the natural killer cell.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

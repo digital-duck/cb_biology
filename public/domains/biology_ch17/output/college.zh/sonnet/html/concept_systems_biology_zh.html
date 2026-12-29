@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Systems Biology | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="systems-biology">Systems Biology</h2>
+<p><strong>系统生物学</strong>（systems biology）把细胞或生物体当作一个相互作用的网络来研究，关注基因组、蛋白质组等整体层面的组分如何相互影响，并产生单个分子所不具备的<strong>涌现性质</strong>（emergent properties），例如稳定性、振荡和开关行为。</p>
+<p>研究通常是一个循环：用高通量方法（如基因组测序、质谱）测量大量组分，建立网络模型，预测扰动（如敲除基因）的后果，再用实验检验并修正模型。网络中的<strong>节点</strong>代表分子，<strong>连线</strong>代表激活、抑制或结合等相互作用。</p>
+<pre class="mermaid">flowchart LR
+    G["基因"] -->|转录| M["mRNA"]
+    M -->|翻译| P["蛋白质 P"]
+    P -.->|抑制转录| G</pre>
+<p><em>图示：一个负反馈回路，蛋白质 P 抑制编码它自身的基因。</em></p>
+<h3 id="例题">例题</h3>
+<p>某蛋白质 P 抑制自身的合成。把转录和翻译合并为一步，其数量变化可写为：</p>
+$$\frac{dP}{dt}=\frac{k}{1+P/K}-dP$$
+<p>其中最大合成速率 $k=200$ 分子/分钟，抑制常数 $K=10$ 分子，降解速率常数 $d=1\ \text{min}^{-1}$。求稳态时的 $P$。</p>
+<p><strong>解：</strong> 稳态时合成与降解相等，即 $dP/dt=0$：</p>
+$$\frac{200}{1+P/10}=P \;\Rightarrow\; P^2+10P-2000=0$$
+<p>取正根，得 $P=40$ 分子。若没有反馈，稳态值应为 $k/d=200$ 分子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某突变使 $k$ 减半至 100。负反馈能否缓冲这一扰动？</p>
+<p><strong>分析：</strong> 分别计算有、无反馈时的新稳态。</p>
+<li><strong>无反馈：</strong> $P=100/1=100$，比原来下降 50%。</li>
+<li><strong>有反馈：</strong> $P^2+10P-1000=0$，得 $P\approx 27$，比原来的 40 下降约 32%。</li>
+<p><strong>结论：</strong> 合成能力减半，但有反馈的系统输出下降不到一半。原因是 P 减少后，对基因的抑制随之减弱，部分抵消了突变的影响。这种<strong>稳健性</strong>（robustness）来自组分之间的连接方式，只研究基因或蛋白质本身是看不出来的。</p>
+<p><strong>解题思路：</strong> 遇到系统生物学问题时，先画出网络并标明激活或抑制关系，再确定扰动改变了哪个环节，最后沿回路追踪影响，必要时用稳态条件定量比较。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

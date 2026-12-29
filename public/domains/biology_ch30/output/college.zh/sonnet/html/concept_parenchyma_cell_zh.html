@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parenchyma Cell | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="parenchyma-cell">Parenchyma Cell</h2>
+<p><strong>薄壁细胞</strong>（parenchyma cell）是植物体内数量最多、分布最广的细胞类型，也是许多代谢活动的主要场所。它的典型特征是：</p>
+<li><strong>成熟时仍然存活</strong>，保有细胞核和完整的代谢能力；</li>
+<li>通常只有<strong>薄而柔韧的初生壁</strong>（木质部中的部分薄壁细胞例外）；</li>
+<li>常有一个<strong>大型中央液泡</strong>，可储存水、离子和其他物质；</li>
+<li>许多细胞保留<strong>分裂与脱分化能力</strong>，可参与伤口愈合和组织再生。</li>
+<p>结构相似的薄壁细胞可以承担不同功能：叶肉细胞富含叶绿体，进行光合作用；马铃薯块茎细胞富含淀粉体，储存淀粉；水生植物的通气组织则有发达的细胞间隙，便于气体运输。</p>
+<h3 id="例题-根据特征判断细胞类型与功能">例题：根据特征判断细胞类型与功能</h3>
+<p><strong>题目：</strong> 显微镜下有两种活细胞，细胞壁都很薄。细胞甲含大量绿色颗粒；细胞乙几乎无色，内部颗粒遇碘液变为蓝黑色。它们分别是什么细胞？</p>
+<p><strong>分析：</strong></p>
+<li>活细胞、薄细胞壁，说明两者很可能都是薄壁细胞。</li>
+<li>甲的绿色颗粒是叶绿体，因此甲主要进行光合作用，可能来自叶肉。</li>
+<li>碘液使淀粉呈蓝黑色，因此乙的颗粒是储存淀粉的淀粉体，乙可能来自块茎或根等储藏组织。</li>
+<p><strong>结论：</strong> 细胞类型要依据结构判断，具体功能则要结合细胞器和所在部位推断。“薄壁细胞”并不等于只有一种功能。</p>
+<h3 id="解题应用-测定储藏组织的水势">解题应用：测定储藏组织的水势</h3>
+<p><strong>问题：</strong> 将马铃薯薄壁组织条放入一系列蔗糖溶液中。在 $25^\circ\text{C}$、常压下，组织条在 $0.30\ \text{mol/L}$ 溶液中质量不变。求该组织的水势。</p>
+<p><strong>思路：</strong> 质量不变表示没有水的净移动，因此组织水势等于外界溶液水势。敞口溶液的压力势为零，蔗糖不电离（$i=1$）：</p>
+$$
+\psi=\psi_s=-iCRT
+$$
+$$
+\psi=-(1)(0.30)(0.00831)(298)\approx -0.74\ \text{MPa}
+$$
+<p>其中 $R=0.00831\ \text{L·MPa·mol}^{-1}\text{·K}^{-1}$。</p>
+<p><strong>延伸判断：</strong> 若把组织条放入 $0.50\ \text{mol/L}$ 蔗糖溶液，外界水势更低，水会净流出细胞。组织条因此变轻、变软；失水严重时，细胞发生<strong>质壁分离</strong>。</p>
+<p><strong>易错提醒：</strong> $-0.74\ \text{MPa}$ 是组织的总水势，不一定等于细胞液的溶质势，因为细胞内还存在压力势：$\psi=\psi_s+\psi_p$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

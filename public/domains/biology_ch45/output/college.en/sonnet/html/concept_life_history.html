@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life History | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="life-history">Life History</h2>
+<p>An organism has a limited budget of energy, nutrients, and time. <strong>Life history</strong> is the evolutionarily shaped pattern of how a species divides that budget among growth, maintenance, and reproduction over its lifetime. Its key traits include age at maturity, number and size of offspring, frequency of reproduction, and lifespan.</p>
+<p>Because resources spent on one function cannot be spent on another, life histories involve <strong>trade-offs</strong>. Producing many seeds usually means making smaller ones, and heavy reproduction now can reduce later survival. Natural selection favors the combination that leaves the most descendants in a particular environment. <strong>Semelparous</strong> organisms, such as Pacific salmon, reproduce once and die. <strong>Iteroparous</strong> organisms, such as humans and oak trees, can reproduce repeatedly.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Let $l_x$ be the probability of surviving from birth to age $x$, and $m_x$ the average number of daughters produced at that age. The expected number of daughters per female over her lifetime is $R_0=\sum l_x m_x$.</p>
+<p>| Strategy | Age (years) | $l_x$ | $m_x$ | $l_x m_x$ | |---|---|---|---|---| | A: breeds once | 1 | 0.20 | 10 | 2.0 | | B: breeds repeatedly | 1 | 0.20 | 6 | 1.2 | | | 2 | 0.10 | 6 | 0.6 | | | 3 | 0.05 | 6 | 0.3 |</p>
+<p>Thus $R_0=2.0$ for A and $2.1$ for B. B leaves slightly more daughters per lifetime, but A's population grows faster. A doubles every year. B's annual growth factor $\lambda$ satisfies $1 = 1.2/\lambda + 0.6/\lambda^2 + 0.3/\lambda^3$, giving $\lambda \approx 1.67$. <em>Timing matters</em>: daughters born earlier begin reproducing earlier, so their contribution compounds.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An annual plant makes 100 seeds and dies. A perennial makes 60 seeds per year and survives to the next year with probability 0.5. Both mature at one year, and their seeds survive to maturity with probability $s$. When is the annual strategy favored?</p>
+<p><strong>Solution:</strong> Count each strategy's contribution to next year's population. For simplicity, treat every seed as able to found a new individual (asexual seed production).</p>
+$$\lambda_{\text{annual}}=100s \qquad \lambda_{\text{perennial}}=60s+0.5$$
+<p>The annual grows faster when $100s > 60s+0.5$, or $s>0.0125$.</p>
+<p><strong>Interpretation:</strong> If more than 1.25% of seeds survive to maturity, the extra 40 seeds are worth more than the parent's chance of living another year. Harsh conditions for seedlings favor the perennial. Conversely, heavy adult mortality lowers the perennial's advantage and favors investing everything in current reproduction.</p>
+<p>When solving life-history problems, ask what is traded, which ages face the greatest mortality, and which strategy produces the highest growth rate under those conditions.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

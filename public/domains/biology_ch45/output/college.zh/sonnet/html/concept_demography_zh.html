@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demography | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="demography-人口统计学">Demography（人口统计学）</h2>
+<p><strong>定义</strong>：人口统计学是用统计方法研究人口规模、结构及其随时间变化的学科。在生态学和生物学中，它关注出生、死亡、迁入和迁出如何决定种群大小。常用指标如下（通常按每年每1000人计算）：</p>
+<li><strong>粗出生率（CBR）</strong> = 年出生数 ÷ 年中人口 × 1000</li>
+<li><strong>粗死亡率（CDR）</strong> = 年死亡数 ÷ 年中人口 × 1000</li>
+<li><strong>自然增长率</strong> $r = (\text{CBR} - \text{CDR})/1000$</li>
+<li><strong>预期寿命</strong>：按当前各年龄段死亡率推算，某年龄的人平均还能存活的年数</li>
+<p>种群变化的基本关系为：</p>
+$$\Delta N = (B - D) + (I - E)$$
+<p>其中 $B$、$D$、$I$、$E$ 分别表示出生、死亡、迁入和迁出人数。</p>
+<pre class="mermaid">flowchart LR
+    B["出生"] -->|增加| N["种群大小"]
+    I["迁入"] -->|增加| N
+    N -->|减少| D["死亡"]
+    N -->|减少| E["迁出"]</pre>
+<p><em>图：决定种群大小变化的四个过程。</em></p>
+<p><strong>例题</strong>：某城市年中人口为 200,000，一年内出生 3,000 人，死亡 1,600 人，迁入 2,500 人，迁出 1,900 人。</p>
+<li>$\text{CBR} = 3000/200000 \times 1000 = 15$（‰）</li>
+<li>$\text{CDR} = 1600/200000 \times 1000 = 8$（‰）</li>
+<li>$r = (15 - 8)/1000 = 0.007$，即每年 0.7%</li>
+<li>$\Delta N = (3000-1600) + (2500-1900) = 2000$ 人</li>
+<p>总增长率为 $2000/200000 = 1\%$，其中 0.7% 来自自然增长，0.3% 来自净迁移。</p>
+<p><strong>解题应用</strong>：若增长率保持不变，人口翻倍时间可用“70法则”估算：</p>
+$$T_d \approx \frac{70}{\text{增长率（百分数）}}$$
+<p>本例中 $T_d \approx 70/1 = 70$ 年。如果净迁移降为零，增长率变为 0.7%，翻倍时间就延长到约 100 年。可见较小的增长率差异，长期影响很大。</p>
+<p><strong>常见陷阱</strong>：比较两地死亡率时，不能只看粗死亡率。假设甲国 CDR 为 10‰，乙国为 6‰，这并不说明乙国医疗条件更好。甲国可能只是老年人比例更高。正确做法是比较<strong>年龄别死亡率</strong>、年龄标准化死亡率或预期寿命，并查看<strong>年龄金字塔</strong>：底部宽大的人口结构，即使每对夫妇生育数下降，人口仍可能因大量年轻人进入育龄期而持续增长，这称为<strong>人口惯性</strong>。</p>
+<p><strong>练习</strong>：某岛屿年中人口 50,000，出生 600 人，死亡 450 人，净迁出 250 人。人口如何变化？（答案：$\Delta N = 600 - 450 - 250 = -100$ 人。虽然自然增长为正，总人口仍在减少。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veterinary Medicine | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="veterinary-medicine-兽医学">Veterinary Medicine（兽医学）</h2>
+<p><strong>定义</strong> 兽医学是诊断、治疗和预防动物（主要是脊椎动物）疾病与损伤的应用学科。它的难点在于“一门医学，多种身体”：犬、猫、马、牛、鸟和爬行动物的解剖与生理差异很大，因此兽医必须以比较解剖学为基础。例如，犬是单胃动物；牛有瘤胃、网胃、瓣胃和皱胃四个胃室；鸟类有气囊，气体在肺内基本单向流动。同一症状在不同物种中可能意味着不同的病因，同一种药物也可能对一个物种安全、对另一个物种致命。</p>
+<p>临床推理通常按以下步骤进行：病史 → 体格检查 → 鉴别诊断（列出可能病因）→ 检验与影像 → 治疗与随访。</p>
+<p><strong>示例演算：补液与给药</strong> 一只体重 $20\ \text{kg}$ 的犬因呕吐和腹泻就诊，估计脱水 $7\%$。</p>
+<li><strong>缺失液量</strong>：按 $1\ \text{kg}$ 体液约等于 $1\ \text{L}$ 计算，</li>
+$$20 \times 0.07 = 1.4\ \text{L}$$
+<li><strong>维持量</strong>：采用常用估算值 $60\ \text{mL/(kg·d)}$，得 $20 \times 60 = 1200\ \text{mL/d}$。</li>
+<li><strong>首个 24 小时总量</strong>（暂不计持续丢失）：$1400 + 1200 = 2600\ \text{mL}$，平均约 $108\ \text{mL/h}$。</li>
+<p>若医嘱使用止吐药马罗匹坦（maropitant），剂量 $1\ \text{mg/kg}$，皮下注射，药液浓度 $10\ \text{mg/mL}$，则抽取体积为</p>
+$$V=\frac{20 \times 1}{10}=2\ \text{mL}$$
+<p>实际治疗中需反复评估体重、尿量和心肺状态，并据此调整输液速度。</p>
+<p><strong>问题解决应用</strong> <strong>情境</strong>：一只猫发热，主人打算喂家里的对乙酰氨基酚，理由是“按体重减量就安全”。这个推理对吗？</p>
+<p><strong>分析</strong>：不对。猫对该药的葡萄糖醛酸结合能力很弱，更多药物会转为毒性代谢物，损伤红细胞（高铁血红蛋白血症）和肝脏。即使小剂量也可能致命，所以问题不在剂量换算，而在<strong>物种代谢差异</strong>。正确做法是不给药并尽快就医；若已误服，应立即送诊，兽医可使用解毒剂乙酰半胱氨酸。</p>
+<p><strong>自测</strong>：一头牛左侧腹部迅速膨大、呼吸困难，你首先怀疑哪个器官？ <strong>思路</strong>：瘤胃位于牛腹腔左侧，应首先考虑瘤胃臌气。这是急症，需尽快排气。可见，解剖位置知识能直接指导诊断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

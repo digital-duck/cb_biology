@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatty Acid | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fatty-acid">Fatty Acid</h2>
+<p><strong>脂肪酸</strong>（fatty acid）是由一条长烃链和一端的羧基（$-\text{COOH}$）组成的有机酸。天然脂肪酸的碳原子数多为偶数，常见的是 12 到 20 个。羧基具有亲水性，长烃链则具有疏水性。</p>
+<p>按烃链结构，脂肪酸分为两类：</p>
+<li><strong>饱和脂肪酸</strong>：碳原子之间只有单键，通式为 $\text{C}_n\text{H}_{2n}\text{O}_2$。链较直，分子能紧密堆积，熔点较高。</li>
+<li><strong>不饱和脂肪酸</strong>：含一个或多个 $\text{C}=\text{C}$ 双键，每个双键使氢原子数减少 2。天然双键多为<strong>顺式</strong>，会使链弯折，分子难以紧密排列，因此熔点较低。</li>
+<p>三分子脂肪酸与一分子甘油发生脱水缩合，形成三个酯键，生成一分子<strong>甘油三酯</strong>（脂肪）和三分子水。</p>
+<h3 id="例题-从分子式判断饱和度">例题：从分子式判断饱和度</h3>
+<p><strong>问题</strong>：某直链脂肪酸的分子式为 $\text{C}_{18}\text{H}_{34}\text{O}_2$，链中不含环或三键。它含几个碳碳双键？</p>
+<p><strong>解答</strong>：含 18 个碳的饱和脂肪酸应为 $\text{C}_{18}\text{H}_{36}\text{O}_2$。实际分子少了 2 个氢，因此双键数为</p>
+$$\frac{36-34}{2}=1$$
+<p>它是单不饱和脂肪酸，例如橄榄油中富含的油酸。羧基里的 $\text{C}=\text{O}$ 不计入烃链的不饱和度。</p>
+<h3 id="解题应用-油脂氢化">解题应用：油脂氢化</h3>
+<p><strong>问题</strong>：将 100 g 三油酸甘油酯完全氢化，需要多少克氢气？</p>
+<p><strong>第一步</strong>：写出酯化反应，确定油脂的分子式。</p>
+$$\text{C}_3\text{H}_8\text{O}_3 + 3\,\text{C}_{18}\text{H}_{34}\text{O}_2 \rightarrow \text{C}_{57}\text{H}_{104}\text{O}_6 + 3\,\text{H}_2\text{O}$$
+<p><strong>第二步</strong>：每条脂肪酸链有 1 个双键，三条链共 3 个，故 1 mol 油脂消耗 3 mol $\text{H}_2$。</p>
+<p><strong>第三步</strong>：三油酸甘油酯的摩尔质量约为 885.4 g/mol，因此</p>
+$$m(\text{H}_2)=\frac{100}{885.4}\times 3\times 2.016\approx 0.68\ \text{g}$$
+<p><strong>结果解读</strong>：完全氢化后，弯折的不饱和链变成较直的饱和链，液态的油会变为固态脂肪。工业上的部分氢化则可能使一些顺式双键异构为反式双键，产生对心血管健康不利的<strong>反式脂肪</strong>。</p>
+<p><strong>自测</strong>：亚油酸的分子式为 $\text{C}_{18}\text{H}_{32}\text{O}_2$。它有几个双键？1 mol 由三分子亚油酸形成的甘油三酯需要多少 $\text{H}_2$ 才能完全氢化？（答案：2 个；6 mol。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

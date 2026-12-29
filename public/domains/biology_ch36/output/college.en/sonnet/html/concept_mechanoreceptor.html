@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mechanoreceptor">Mechanoreceptor</h2>
-<p>A mechanoreceptor is a sensory receptor cell that detects mechanical stimuli—touch, pressure, stretch, vibration, or sound waves—by converting physical deformation of its plasma membrane into an electrical signal. The membrane contains mechanically gated ion channels: proteins that stay closed under normal conditions but pop open when the membrane is stretched, compressed, or bent. This is a direct, structural form of sensory transduction—no intermediate chemical messenger is required, unlike the G-protein cascades used by many chemoreceptors and photoreceptors. When the channel opens, ions (typically Na⁺ or Ca²⁺) flow into the cell, producing a local depolarization called a receptor potential. If that depolarization is large enough, it triggers action potentials that travel to the central nervous system.</p>
-<p>Consider the Pacinian corpuscle, a mechanoreceptor in human skin responsible for detecting vibration and deep pressure. It consists of a nerve ending wrapped in concentric layers of connective tissue, resembling an onion in cross-section. When you press on the skin above it, the layers compress and transmit that force directly to the membrane of the nerve ending, stretching it and opening mechanically gated channels. The resulting receptor potential is graded: light pressure opens a few channels and produces a small depolarization, while firm pressure opens more channels and produces a larger one. Only past a threshold does the neuron fire actual action potentials, and firing frequency increases with stimulus intensity—this is how the nervous system encodes "how hard" without needing a separate signal for every possible pressure level.</p>
-<p>Understanding this mechanism lets you solve a broader design problem: why do different mechanoreceptors respond to different stimuli despite using the same basic channel logic? The answer lies in accessory structures, not the channel protein itself. The Pacinian corpuscle's layered capsule is itself the clue: because those layers dissipate steady, unchanging pressure but readily transmit rapid vibration, the corpuscle responds only to fast changes in force and quickly stops firing under constant load—a property called rapid adaptation. Other mechanoreceptors, such as Merkel cells, lack this capsule altogether; sitting bare near the skin surface, they instead adapt slowly and continue firing as long as pressure is applied, making them suited to sustained texture detection rather than vibration. When analyzing any sensory system—including engineered ones, like MEMS accelerometers, which use a similar strain-to-signal principle—the diagnostic question is the same: what physical deformation opens the channel, and what structural filter around it shapes which stimuli reach threshold?</p>
+<p>A <strong>mechanoreceptor</strong> is a sensory receptor that detects physical deformation of its plasma membrane, such as stretch, pressure, vibration, or bending. The deformation changes the shape of ion channels, or pulls on proteins tethered to them, and opens them. Cations (mainly $\text{Na}^+$, or $\text{K}^+$ in inner-ear hair cells) then flow in and depolarize the cell by a graded amount: a stronger stimulus opens more channels and gives a larger voltage change. If threshold is reached, action potentials are generated, either in the receptor itself or in a neuron it synapses with. Stimulus strength is then conveyed mainly by how often these fire and how many receptors respond, not by action potential size.</p>
+<pre class="mermaid">flowchart LR
+    A[Mechanical stimulus] --> B[Membrane deforms]
+    B --> C[Ion channels open]
+    C --> D[Cations enter]
+    D --> E[Cell depolarizes]
+    E --> F{Threshold reached?}
+    F -->|Yes| G[Action potentials to CNS]
+    F -->|No| H[No signal sent]</pre>
+<p><em>How a mechanoreceptor converts a physical force into a nerve signal.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A pressure receptor deep in the skin is a nerve ending wrapped in layers of connective tissue. When a probe presses on it and is held still, the neuron fires briefly at the start and again at release, but not in between. Explain why.</p>
+<p><strong>Solution:</strong></p>
+<li>At the start, the force travels through the layers and deforms the nerve ending, opening channels. The neuron fires.</li>
+<li>During the hold, the fluid-filled layers slide and redistribute, relieving strain on the ending. The channels close, even though the probe is still pressing.</li>
+<li>At release, the layers spring back, deforming the ending again. The neuron fires again.</li>
+<p>This receptor reports <em>changes</em> in force, which makes it well suited to sensing vibration.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher records from two skin mechanoreceptors during a 2-second steady press. Receptor X fires at 50 Hz at first, then settles to 30 Hz until release. Receptor Y fires only during the first and last 0.05 s. Which would better help you hold a cup without dropping it, and what would happen if a drug blocked the deformation-sensitive channels in both?</p>
+<p><strong>Reasoning:</strong></p>
+<li>X keeps reporting how hard you are pressing.</li>
+<li>Y signals contact, release, and sudden changes, such as the cup starting to slip.</li>
+<li>For maintaining a steady grip force, X is more useful, although real grip control relies on both.</li>
+<li>With the channels blocked, pressing could not depolarize either receptor enough to make it fire. The axons could still conduct action potentials if stimulated electrically, because conduction depends on voltage-gated channels.</li>
+<p><strong>Strategy:</strong> For any mechanoreceptor question, trace the chain from force to membrane to channel to voltage change to firing pattern, then identify which link the scenario changes.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

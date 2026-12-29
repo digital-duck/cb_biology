@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boyles Law | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="boyles-law">Boyles Law</h2>
+<p><strong>定义</strong>　波义耳定律指出：一定量的气体在<strong>温度不变</strong>时，压强 $P$ 与体积 $V$ 成反比：</p>
+$$PV = k \qquad \text{或} \qquad P_1V_1 = P_2V_2$$
+<p>其中常数 $k$ 取决于气体的物质的量和温度。注意，仅仅“密闭”是不够的：密闭保证气体的量不变，但温度也必须保持恒定。</p>
+<p>从微观上看，气体压强来自分子对器壁的碰撞。温度不变时，分子的平均动能不变；体积减半后，单位体积内的分子数加倍，单位时间撞击单位面积器壁的次数也加倍，因此压强加倍。该定律对理想气体严格成立，对常温、低压下的实际气体是很好的近似。</p>
+<p><strong>例题</strong>　注射器内封有 $60.0\ \text{mL}$ 空气，压强为 $101\ \text{kPa}$。堵住出口，缓慢推动活塞至 $20.0\ \text{mL}$。求此时的压强。</p>
+<p>“缓慢推动”意味着气体有时间与环境换热，温度可视为不变。</p>
+$$P_2 = \frac{P_1V_1}{V_2} = \frac{101\ \text{kPa} \times 60.0\ \text{mL}}{20.0\ \text{mL}} = 303\ \text{kPa}$$
+<p>检验：体积变为原来的 $1/3$，压强应变为 $3$ 倍，结果合理。</p>
+<p><strong>解题应用</strong>　解题时可按四步进行：确认气体的量和温度不变；列出初、末状态；统一单位并使用<strong>绝对压强</strong>；最后判断结果的变化方向是否合理。</p>
+<p><strong>情境一：潜水气泡。</strong> 潜水员在水下 $20\ \text{m}$ 处呼出一个 $2.0\ \text{mL}$ 的气泡，它升到水面时体积多大？（设水温均匀，忽略气体溶解。）</p>
+<p>关键在于水下的总压强包括大气压。每 $10\ \text{m}$ 水深约增加 $1\ \text{atm}$，故 $P_1 = 1 + 2 = 3\ \text{atm}$，$P_2 = 1\ \text{atm}$：</p>
+$$V_2 = \frac{3\ \text{atm} \times 2.0\ \text{mL}}{1\ \text{atm}} = 6.0\ \text{mL}$$
+<p>这也说明潜水员上升时不能屏住呼吸：肺内气体膨胀可能造成肺部损伤。</p>
+<p><strong>情境二：连通容器。</strong> $2.0\ \text{L}$ 容器内气体压强为 $3.0\ \text{atm}$，打开阀门使其与 $4.0\ \text{L}$ 的真空容器连通。温度恢复原值后，压强是多少？</p>
+<p>易错点是末体积应为两容器之和，即 $6.0\ \text{L}$，而不是 $4.0\ \text{L}$：</p>
+$$P_2 = \frac{3.0\ \text{atm} \times 2.0\ \text{L}}{6.0\ \text{L}} = 1.0\ \text{atm}$$
+<p><strong>自测</strong>　某轮胎压力表读数为 $200\ \text{kPa}$。能否直接把它代入公式？不能。表压是高出大气压的部分，绝对压强约为 $200 + 101 = 301\ \text{kPa}$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

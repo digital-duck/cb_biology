@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Postsynaptic Potentials | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="postsynaptic-potentials">Postsynaptic Potentials</h2>
+<p>A <strong>postsynaptic potential</strong> is a brief change in the membrane voltage of a receiving neuron, caused by neurotransmitter binding to receptors and changing the flow of ions.</p>
+<li>An <strong>excitatory postsynaptic potential (EPSP)</strong> makes firing more likely, usually by depolarizing the membrane. A common cause is glutamate opening channels that let in more $\text{Na}^+$ than they let out $\text{K}^+$.</li>
+<li>An <strong>inhibitory postsynaptic potential (IPSP)</strong> makes firing less likely, often by hyperpolarizing the membrane. For example, GABA can open $\text{Cl}^-$ channels, or trigger events that open $\text{K}^+$ channels.</li>
+<p>Unlike action potentials, these potentials are <strong>graded</strong>: their size varies with the amount of transmitter and the number of receptors activated. They also fade as they spread and over time. The neuron adds them together, and if the voltage at the axon initial segment reaches threshold, an action potential fires. <strong>Spatial summation</strong> combines inputs from different synapses, while <strong>temporal summation</strong> combines inputs that arrive in rapid succession.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A neuron rests at $-70\ \text{mV}$ and has a threshold of $-55\ \text{mV}$. Five synapses fire simultaneously, each producing a $+4\ \text{mV}$ EPSP at the initial segment. Two others each produce a $-3\ \text{mV}$ IPSP. Does the neuron fire?</p>
+<p>Assuming the potentials add linearly (a useful approximation):</p>
+$$V = -70 + 5(4) + 2(-3) = -56\ \text{mV}$$
+<p>The voltage is $1\ \text{mV}$ short of threshold, so <strong>no action potential</strong> occurs. Without the inhibition, the voltage would reach $-50\ \text{mV}$ and the neuron would fire.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In a certain neuron, opening $\text{Cl}^-$ channels <em>depolarizes</em> the membrane from $-70$ toward $-60\ \text{mV}$. Is this input necessarily excitatory?</p>
+<p><strong>Strategy:</strong> Compare the channel's <strong>reversal potential</strong> (the voltage toward which it drives the membrane) with threshold, not only with the resting potential.</p>
+<p><strong>Solution:</strong> The reversal potential here is $-60\ \text{mV}$, which is below the $-55\ \text{mV}$ threshold. On its own, this input cannot make the neuron fire. Now suppose strong EPSPs push the voltage toward $-50\ \text{mV}$. Open $\text{Cl}^-$ channels pull it back toward $-60\ \text{mV}$, opposing the excitation. This effect is called <strong>shunting inhibition</strong>.</p>
+<p>The input is therefore depolarizing when the cell is at rest, yet can be inhibitory during strong excitation. When solving synapse problems, ask: <em>Does this input move the neuron closer to firing under the conditions given?</em> The direction of the initial voltage change alone does not always answer that question.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="histone">Histone</h2>
-<p>A histone is a small, positively charged protein that DNA wraps around to form the basic packaging unit of chromatin, called a nucleosome. DNA itself carries a strong negative charge, because its sugar-phosphate backbone is studded with phosphate groups. Histones counteract this charge with an abundance of the amino acids lysine and arginine, both positively charged at physiological pH. The electrostatic attraction between the two molecules lets roughly 147 base pairs of DNA coil almost twice around a cluster of eight histone proteins — two copies each of H2A, H2B, H3, and H4 — forming what is called a histone octamer. A fifth type, H1, sits outside the core and helps lock the DNA in place, like a clasp on a spool.</p>
-<p>Think of a nucleosome as thread wound around a spool: without the spool, the thread (DNA, about 2 meters of it per human cell) would tangle hopelessly. With spools, it compacts into a manageable, organized structure — chromatin — that fits inside a nucleus only a few micrometers wide.</p>
-<p>Histones are not passive storage devices, though. Their protruding tails can be chemically modified — for example, acetylated — and this changes how tightly DNA is held. Acetylation neutralizes some of the histone's positive charge, loosening its grip on DNA and making nearby genes more accessible for transcription. Removing an acetyl group has the opposite effect, restoring the charge and tightening the grip. This tunable system is a key mechanism of epigenetic regulation: it allows cells with identical DNA to express different genes depending on which regions are "unspooled."</p>
-<p>Applying this concept: suppose a biologist observes that a gene is transcriptionally silent in liver cells but active in neurons, despite both cell types carrying identical DNA sequences. Rather than looking for a DNA mutation, the correct hypothesis is a difference in chromatin state — likely a difference in histone acetylation altering nucleosome accessibility at that gene's promoter. A researcher could test this by treating liver cells with a histone deacetylase inhibitor, which increases acetylation and loosens DNA packaging, and checking whether the silent gene becomes expressed. If it does, the silencing was epigenetic, not genetic — a direct, testable consequence of histone chemistry rather than the underlying sequence.</p>
+<p>A <strong>histone</strong> is a small (about 11–22 kDa), highly conserved protein that packages DNA in eukaryotic cells. Histones are rich in the amino acids lysine and arginine, whose positively charged side chains attract the negatively charged phosphate backbone of DNA.</p>
+<p>Two copies each of four types (H2A, H2B, H3, and H4) form an eight-protein spool. About 147 base pairs (bp) of DNA wrap roughly 1.7 times around this core. Short stretches of DNA connect neighboring spools, producing a "beads on a string" structure that is the first level of chromosome compaction. A fifth type, H1, binds where DNA enters and exits a spool and helps stabilize further folding.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A human diploid cell has about $6.4 \times 10^9$ bp of DNA. If there is one histone spool every 200 bp, how many core histone molecules (H2A, H2B, H3, and H4) are needed?</p>
+<p><strong>Solution:</strong> First, find the number of spools:</p>
+$$\frac{6.4 \times 10^9 \text{ bp}}{200 \text{ bp per spool}} = 3.2 \times 10^7 \text{ spools}$$
+<p>Each spool contains 8 histones:</p>
+$$(3.2 \times 10^7)(8) = 2.6 \times 10^8 \text{ histone molecules}$$
+<p>When the cell replicates its DNA, it must make about this many <em>new</em> core histones to package the second copy. This explains why most histone synthesis is tightly coordinated with the DNA-copying phase (S phase) of the cell cycle.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> Cells can attach small chemical tags, called acetyl groups, to histones and later remove them. Researchers treat cells with a drug that blocks removal. What would you predict happens to transcription?</p>
+<p><strong>Reasoning strategy:</strong> Trace the effect from chemistry to structure to function.</p>
+<li><strong>Chemistry:</strong> An acetyl tag neutralizes the positive charge on a lysine. Many tagged lysines are on histone "tails" that stick out from the spool. With removal blocked, tags accumulate.</li>
+<li><strong>Structure:</strong> Less positive charge weakens histone interactions with DNA and with neighboring spools, loosening the packaging.</li>
+<li><strong>Function:</strong> The transcription machinery can access DNA more easily. Tagged lysines also serve as docking sites for proteins that promote transcription.</li>
+<p><strong>Prediction:</strong> Transcription of many genes should increase. However, not every gene will respond, and some may decrease, because gene expression also depends on the regulatory proteins available, chemical marks on DNA and histones, and indirect effects of the genes that do change.</p>
+<p><strong>Try it:</strong> How would blocking the <em>attachment</em> of acetyl tags likely affect DNA packaging and transcription? Apply the same three steps.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

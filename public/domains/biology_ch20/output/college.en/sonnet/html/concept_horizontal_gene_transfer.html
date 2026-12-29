@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="horizontal-gene-transfer">Horizontal Gene Transfer</h2>
-<p>Most genetic material moves vertically: parent to offspring, generation after generation. Horizontal gene transfer (HGT) breaks that pattern — an organism acquires DNA from another, often unrelated, organism during its own lifetime, and that acquired DNA becomes a permanent, heritable part of its genome. In prokaryotes, three well-documented mechanisms drive this: transformation (uptake of naked DNA from the environment), transduction (DNA delivered by a bacteriophage that mistakenly packages host genes), and conjugation (direct DNA transfer through a physical bridge between two bacterial cells, often carrying a plasmid). HGT is not restricted to bacteria — eukaryotes have also acquired genes from viruses, bacteria, and even distantly related eukaryotes — but it is overwhelmingly more common and more consequential among microbes.</p>
-<p><strong>Worked example.</strong> Consider a hospital where a strain of <em>Klebsiella pneumoniae</em> carries a plasmid encoding an enzyme that destroys carbapenem antibiotics. Through conjugation, that plasmid transfers into a coexisting strain of <em>E. coli</em> in a patient's gut. The <em>E. coli</em> was never exposed to carbapenem-resistance genes through its own lineage — it inherited resistance sideways, in real time, from a different species. Within days, the <em>E. coli</em> population under antibiotic pressure can expand because it now carries the same resistance trait. This is precisely how multidrug resistance spreads across bacterial species faster than mutation and vertical inheritance alone could explain.</p>
-<p><strong>Problem-solving application.</strong> Suppose a clinical microbiologist sequences two bacterial species from the same patient and finds a nearly identical 12,000-base-pair resistance cassette in both genomes, despite the species having diverged roughly 500 million years ago. How would you argue this is HGT rather than shared ancestry? The key diagnostic tools are: (1) phylogenetic incongruence — build a gene tree for the cassette and compare it to the accepted species tree; if the gene tree groups these two distantly related species together while the rest of their genomes follow expected lineages, that mismatch signals transfer; (2) sequence identity that is implausibly high given divergence time, since neutral mutation accumulates at a roughly predictable rate; and (3) atypical GC content or codon usage relative to the rest of the host genome, since transferred DNA often still reflects its donor's compositional signature before it "ameliorates" to match the new host. Applying all three lines of evidence together — not any single one — is the standard approach epidemiologists use to track how resistance genes move through microbial communities, which directly informs infection-control policy.</p>
+<p><strong>Horizontal gene transfer (HGT)</strong>, also called lateral gene transfer, is the movement of genetic material between organisms by routes other than parent-to-offspring inheritance, often between unrelated species. It is especially common in bacteria and archaea, which have three classic mechanisms:</p>
+<li><strong>Transformation:</strong> a cell takes up naked DNA from its environment.</li>
+<li><strong>Transduction:</strong> a bacteriophage (a virus that infects bacteria) carries DNA from one cell to another.</li>
+<li><strong>Conjugation:</strong> a donor transfers DNA, often a plasmid, to a recipient through direct cell contact.</li>
+<p>Transferred DNA persists only if it can replicate on its own, as many plasmids do, or if it is integrated into the recipient's chromosome.</p>
+<pre class="mermaid">flowchart LR
+    A[Lysed donor cell] -->|Transformation: free DNA| R[Recipient cell]
+    B[Infected donor cell] -->|Transduction: phage| R
+    C[Living donor cell] -->|Conjugation: cell contact| R
+    R --> S[DNA maintained and inherited by daughter cells]</pre>
+<p><em>The three classic routes of horizontal gene transfer in prokaryotes.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A researcher mixes ampicillin-resistant, streptomycin-sensitive <em>E. coli</em> (strain A) with ampicillin-sensitive, streptomycin-resistant <em>E. coli</em> (strain B). Colonies then grow on agar containing both antibiotics. Which mechanism moved the resistance gene? Three follow-up tests give these results:</p>
+<li>Adding DNase, which destroys exposed DNA, does not reduce the number of colonies. This argues against transformation.</li>
+<li>Separating the strains with a filter that blocks cells but passes viruses and DNA eliminates the colonies. Cell contact is required.</li>
+<li>Strain A carries a plasmid, and the doubly resistant colonies now carry it too.</li>
+<p><strong>Conclusion:</strong> conjugation transferred a resistance plasmid from A to B. The controls matter: plating each strain alone on the double-antibiotic agar should yield essentially no colonies, showing that spontaneous mutation is unlikely to explain the result.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A hospital finds the same carbapenem-resistance gene in <em>Klebsiella</em> and <em>Enterobacter</em> from one ward. Did each species evolve resistance independently, or was the gene shared?</p>
+<p>Apply this reasoning:</p>
+<li><strong>Compare sequences.</strong> Nearly identical resistance genes in species whose other genes differ substantially point to HGT.</li>
+<li><strong>Examine the surroundings.</strong> If the gene sits on the same plasmid in both, plasmid transfer is the leading explanation.</li>
+<li><strong>Choose an intervention.</strong> Isolating infected patients limits the spread of bacteria, but the plasmid may already be in other species. Surveillance should therefore track the gene and plasmid, not just one pathogen, alongside careful antibiotic use and disinfection of reservoirs such as sink drains.</li>
+<p><strong>Try it:</strong> Resistance moves between two strains across a cell-blocking filter, even with DNase present. Which mechanism is most likely? (<em>Transduction: phage particles pass through the filter and protect their DNA from DNase.</em>)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

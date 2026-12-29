@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obesity | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="肥胖">肥胖</h2>
+<p><strong>肥胖</strong>是指体内脂肪过度积累、以致损害健康的慢性疾病。其基础是长期的能量正平衡：</p>
+$$\Delta E_{\text{储存}} = E_{\text{摄入}} - E_{\text{消耗}} > 0$$
+<p>多余的能量主要以甘油三酯形式储存在脂肪细胞中，使细胞体积增大、数量增多。高热量饮食和久坐是常见诱因，遗传、睡眠、药物和社会环境也有影响。脂肪过多（尤其是内脏脂肪）会引起慢性低度炎症和胰岛素抵抗，增加2型糖尿病、高血压、冠心病和脂肪肝的风险。</p>
+<p>临床上常用体重指数（BMI）进行筛查：</p>
+$$\text{BMI} = \frac{\text{体重（kg）}}{[\text{身高（m）}]^2}$$
+<p>中国成人标准为：$24 \le \text{BMI} < 28$ 属超重，$\text{BMI} \ge 28$ 属肥胖；世界卫生组织的对应界值为25和30。</p>
+<h3 id="例题">例题</h3>
+<p>某成年男性身高1.70 m，体重85 kg，腰围94 cm。请评估其体重状况。</p>
+<p><strong>解：</strong></p>
+$$\text{BMI} = \frac{85}{1.70^2} \approx 29.4$$
+<p>按中国标准属于肥胖，按世界卫生组织标准则属于超重。其腰围达到了中国男性中心型肥胖的界值（≥90 cm；女性为≥85 cm），提示内脏脂肪偏多，应进一步检查血压、血糖和血脂。</p>
+<p>注意：BMI不能区分肌肉与脂肪，肌肉发达者可能被高估，因此需结合腰围或体脂率判断。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 上例中的男性希望把BMI降到28。若每天制造500 kcal的能量缺口，大约需要多久？（按每千克脂肪组织约7700 kcal估算）</p>
+<p><strong>第一步：求目标体重。</strong></p>
+$$m = 28 \times 1.70^2 \approx 80.9\ \text{kg}$$
+<p>需减重约 $85 - 80.9 = 4.1$ kg。</p>
+<p><strong>第二步：求总能量缺口。</strong></p>
+$$4.1 \times 7700 \approx 3.16 \times 10^4\ \text{kcal}$$
+<p><strong>第三步：求所需时间。</strong></p>
+$$t = \frac{3.16 \times 10^4}{500} \approx 63\ \text{天}$$
+<p><strong>第四步：检验假设。</strong> 63天只是粗略估计。体重下降后，能量消耗会减少，机体还会出现适应性代偿（如食欲增强），早期减掉的体重中也包含水分和糖原。因此实际进程通常不是线性的，长期减重往往比这一算式的预测更慢。</p>
+<p>合理的方案应同时包括适度控制热量、保证蛋白质和膳食纤维摄入、有氧运动结合力量训练，以及充足睡眠；必要时在医生指导下采用药物或代谢手术治疗。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allele Frequency | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="allele-frequency">Allele Frequency</h2>
+<p><strong>等位基因频率</strong>（allele frequency）是指某一等位基因在种群中所占的比例，即该等位基因的拷贝数除以该基因所有等位基因的总拷贝数。对常染色体上的基因，二倍体个体各携带两份拷贝，因此 $N$ 个个体共有 $2N$ 份。若某基因只有 $A$ 和 $a$ 两种等位基因，则：</p>
+$$p=f(A)=\frac{2N_{AA}+N_{Aa}}{2N},\qquad q=f(a)=1-p$$
+<p>其中 $N_{AA}$、$N_{Aa}$ 表示相应基因型的个体数。注意，等位基因频率统计的是“基因拷贝”，而不是“个体”。</p>
+<h3 id="例题">例题</h3>
+<p>某植物种群共 200 株，其中 $AA$ 90 株、$Aa$ 80 株、$aa$ 30 株。求 $p$ 和 $q$。</p>
+<li>总拷贝数：$2\times200=400$</li>
+<li>$A$ 的拷贝数：$2\times90+80=260$</li>
+<li>$p=260/400=0.65$，$q=1-0.65=0.35$</li>
+<p>隐性表型（$aa$）个体占 $30/200=15\%$，但 $a$ 的频率是 $35\%$，因为杂合子也携带 $a$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>应用一：判断种群是否发生变化。</strong> 假设上述种群中的 $aa$ 植株全部在繁殖前死亡，那么在剩下的 170 株（可繁殖个体）中：</p>
+$$q'=\frac{80}{2\times170}\approx0.235$$
+<p>$q$ 从 0.35 降至约 0.235。等位基因频率随世代发生改变，正是微进化的标志。$a$ 没有消失，因为它仍“藏”在杂合子中。</p>
+<p><strong>应用二：由发病率估算携带者比例。</strong> 某常染色体隐性遗传病的发病率为 $1/2500$。如果种群符合哈迪–温伯格平衡（随机交配、种群很大，且没有显著的选择、突变和迁移），基因型频率满足：</p>
+$$p^2+2pq+q^2=1$$
+<p>于是：</p>
+<li>$q^2=1/2500$，所以 $q=0.02$</li>
+<li>$p=1-q=0.98$</li>
+<li>携带者频率 $2pq=2\times0.98\times0.02\approx0.039$</li>
+<p>即大约每 26 人中就有 1 名携带者，远多于患者人数。</p>
+<p><strong>解题提示：</strong> 如果题目给出了全部基因型的个体数，直接数等位基因即可，无需任何平衡假设。如果只知道隐性表型的比例，则必须先确认可以假设哈迪–温伯格平衡，才能用 $q=\sqrt{q^2}$ 求解。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

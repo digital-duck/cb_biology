@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ovarian Cycle | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ovarian-cycle">Ovarian Cycle</h2>
+<p><strong>卵巢周期</strong>（ovarian cycle）是卵巢周期性地培育卵母细胞、排卵，并把排卵后的卵泡转变为黄体的过程。典型周期约28天，按惯例以月经第一天为第1天，分为三个阶段：</p>
+<li><strong>卵泡期</strong>：FSH（卵泡刺激素）促使一批卵泡发育，通常只有一个成为优势卵泡。卵泡膜细胞在LH（黄体生成素）作用下合成雄激素，颗粒细胞在FSH作用下将其转化为雌激素。</li>
+<li><strong>排卵</strong>：雌激素较低时对垂体起负反馈；当它持续处于高水平时，则转为<strong>正反馈</strong>，引发LH峰。LH峰使初级卵母细胞完成减数第一次分裂，成为停滞于减数第二次分裂中期的次级卵母细胞，并在峰开始后约36小时排出。</li>
+<li><strong>黄体期</strong>：残留卵泡转变为黄体，分泌孕酮和雌激素，维持子宫内膜，并抑制FSH与LH。若未受孕，黄体退化，激素下降，引发月经。</li>
+<p>解题关键：<strong>黄体期较稳定（约14天），周期长短的差异主要来自卵泡期。</strong></p>
+<h3 id="例题">例题</h3>
+<p>某人的周期规律，为35天。预计何时排卵？若要抽血检测孕酮以确认排卵，应选哪一天？</p>
+<p><strong>解：</strong> 排卵日约为周期长度减去黄体期：</p>
+$$35 - 14 = 21$$
+<p>即约第21天排卵。孕酮在黄体中期（排卵后约7天）达到高峰，因此应在第 $21 + 7 = 28$ 天左右抽血。若套用"第21天查孕酮"的常规做法，此时刚刚排卵，孕酮尚低，可能被误判为无排卵。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某药物从卵泡早期起持续给予合成雌激素和孕激素（复方口服避孕药的原理）。它为什么能阻止怀孕？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找调控点</strong>：外源激素作用于下丘脑和垂体，产生持续的负反馈。</li>
+<li><strong>推直接后果</strong>：FSH降低，优势卵泡难以成熟；LH峰被抑制。</li>
+<li><strong>推最终结果</strong>：没有LH峰就没有排卵，也不会形成黄体。</li>
+<p><strong>结论：</strong> 主要机制是抑制排卵。孕激素还使宫颈黏液变稠，阻碍精子通过。</p>
+<p><strong>自测：</strong> 若受孕成功，为什么黄体不会按时退化？（提示：早期胚胎分泌的hCG能模拟LH的作用，使黄体继续分泌孕酮。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

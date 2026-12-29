@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intracellular Hormone Receptor | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intracellular-hormone-receptor-胞内激素受体">Intracellular Hormone Receptor（胞内激素受体）</h2>
+<h3 id="定义">定义</h3>
+<p>胞内激素受体是位于细胞质或细胞核内的蛋白质，能结合脂溶性激素（如皮质醇、雌激素、睾酮等类固醇激素，以及甲状腺激素），进而调节特定基因的转录。这类激素疏水，可穿过磷脂双分子层（甲状腺激素主要借助膜转运蛋白），因此受体不必位于细胞表面。</p>
+<p>典型受体属于<strong>核受体</strong>家族，包含两个关键部分：<strong>配体结合域</strong>负责识别激素；<strong>DNA结合域</strong>（常含锌指结构）负责识别DNA上的<strong>激素反应元件</strong>（HRE）。激素与受体结合后引起构象改变，使受体招募辅激活因子或辅抑制因子，从而上调或下调转录。</p>
+<p>受体的初始位置因类型而异：糖皮质激素受体平时在细胞质中与热休克蛋白结合，结合激素后才入核；甲状腺激素受体则通常已结合在DNA上。</p>
+<pre class="mermaid">flowchart TD
+    A["脂溶性激素（皮质醇）"] --> B["穿过细胞膜"]
+    B --> C["结合胞质受体"]
+    C --> D["热休克蛋白解离"]
+    D --> E["复合物进入细胞核"]
+    E --> F["结合激素反应元件"]
+    F --> G["调节基因转录"]
+    G --> H["蛋白质合成改变"]
+    H --> I["细胞反应"]</pre>
+<p><em>图：糖皮质激素经胞内受体调节基因表达的过程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 用皮质醇处理肝细胞，数小时后糖异生酶增多。若同时加入转录抑制剂放线菌素D，结果会怎样？</p>
+<p><strong>分析：</strong></p>
+<li>皮质醇是类固醇激素，经胞内受体起作用。</li>
+<li>受体复合物通过促进转录来增加酶的mRNA。</li>
+<li>放线菌素D阻止RNA合成，即使激素与受体正常结合、入核，也无法产生新的mRNA。</li>
+<p><strong>结论：</strong> 酶量的诱导性增加基本被阻断。这说明该反应依赖新基因的转录，也解释了类固醇激素起效较慢（通常需数十分钟到数小时）但作用持久。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某患者为遗传学男性（46,XY），睾酮水平正常或偏高，外表却呈女性特征。如何解释？</p>
+<p><strong>推理步骤：</strong></p>
+<li>激素并不缺乏，问题应出在<strong>靶细胞的应答</strong>环节。</li>
+<li>睾酮及其衍生物双氢睾酮依赖胞内的雄激素受体。</li>
+<li>若受体基因突变导致功能完全丧失，靶基因便无法被激活。</li>
+<p>这就是<strong>完全型雄激素不敏感综合征</strong>。由此可知，单纯补充睾酮无效。</p>
+<p><strong>通用诊断思路：</strong> 遇到“激素水平正常但无反应”，应依次检查受体结合激素、入核、结合DNA、招募辅因子这几个环节。例如，若受体能结合激素并入核，却不能启动转录，应优先怀疑DNA结合域或转录激活区域的缺陷。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

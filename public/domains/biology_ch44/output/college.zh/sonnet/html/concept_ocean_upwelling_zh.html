@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ocean Upwelling | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="海洋上升流">海洋上升流</h2>
+<p><strong>定义</strong>：海洋上升流是指深层的低温、富营养盐海水上升到表层的过程。最典型的是沿岸上升流：盛行风沿海岸线吹拂，受地球自转产生的科里奥利效应影响，表层海水的<strong>净输送</strong>方向与风向大致成 $90^\circ$ 角（北半球偏右，南半球偏左），这称为<strong>埃克曼输送</strong>。当净输送指向外海时，近岸表层水被带走，下层海水便上升补充。硝酸盐、磷酸盐等营养盐随之进入透光层，促进浮游植物生长，进而支撑起高产渔场。</p>
+<p>单位长度海岸线上的埃克曼体积输送为</p>
+$$M=\frac{\tau}{\rho f},\qquad f=2\Omega\sin\varphi$$
+<p>其中 $\tau$ 为沿岸风应力，$\rho$ 为海水密度，$\Omega$ 为地球自转角速度，$\varphi$ 为纬度。</p>
+<p><strong>例题</strong>：北纬 $35^\circ$ 处某南北走向的西海岸吹北风，$\tau=0.10\ \mathrm{N/m^2}$，$\rho=1025\ \mathrm{kg/m^3}$，$\Omega=7.29\times10^{-5}\ \mathrm{s^{-1}}$。假设上升流集中在离岸 $20\ \mathrm{km}$ 的带内，求平均上升速度。</p>
+<li><strong>判断方向</strong>：北风向南吹，北半球输送偏右，即向西（离岸），因此产生上升流。</li>
+<li><strong>计算参数</strong>：$f=2\Omega\sin35^\circ\approx8.36\times10^{-5}\ \mathrm{s^{-1}}$。</li>
+<li><strong>计算输送量</strong>：$M=\dfrac{0.10}{1025\times8.36\times10^{-5}}\approx1.17\ \mathrm{m^2/s}$。</li>
+<li><strong>应用质量守恒</strong>：离岸流出的水量等于从下方补充的水量，故 $w=\dfrac{M}{L}=\dfrac{1.17}{2.0\times10^4}\approx5.8\times10^{-5}\ \mathrm{m/s}$，约为每天 $5\ \mathrm{m}$。</li>
+<p>这个速度看似缓慢，但持续数周就足以把几十米以下的营养盐带到表层。</p>
+<p><strong>解题应用</strong>：秘鲁位于南半球，海岸在大洋东侧。什么风向有利于上升流？厄尔尼诺期间渔获量为何下降？</p>
+<p><strong>分析</strong>：要使表层水离岸，输送方向须向西。南半球输送偏向风向左侧，所以风应向北吹（即南风）。厄尔尼诺期间，东太平洋暖水层增厚，温跃层和营养盐跃层加深。即使沿岸风仍在吹，上升的也多是贫营养的暖水，于是浮游植物减少，鳀鱼等鱼类因食物不足而减产或迁移。</p>
+<p><strong>解题要诀</strong>：依次确认半球、风的去向和海岸位置，再判断表层水是离岸（上升流）还是向岸（下降流）。注意“北风”是指<strong>从北方吹来</strong>的风。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

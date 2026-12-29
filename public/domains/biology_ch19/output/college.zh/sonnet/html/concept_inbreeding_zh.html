@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inbreeding | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="inbreeding">Inbreeding</h2>
+<p><strong>近亲交配</strong>（inbreeding，简称近交）是指亲缘关系较近的个体之间的交配。近亲双方可能从共同祖先那里继承到同一个等位基因，因此后代更容易成为纯合子。罕见的有害隐性等位基因平时多藏在杂合子中，近交会使它们更容易配对并表现出来，导致生存力或繁殖力下降，即<strong>近交衰退</strong>（inbreeding depression）。</p>
+<p><strong>近交系数</strong> $F$ 表示个体某一基因座上两个等位基因"同源相同"（来自共同祖先的同一个拷贝）的概率。设隐性等位基因频率为 $q$，$p=1-q$，则隐性纯合子的概率为：</p>
+$$P(aa)=q^2+pqF$$
+<p>需要注意，近交本身主要改变<strong>基因型频率</strong>（纯合子增多，杂合子减少），并不直接改变等位基因频率。</p>
+<h3 id="例题">例题</h3>
+<p>某隐性遗传病的致病等位基因频率 $q=0.01$。比较随机婚配与表亲婚配（$F=1/16$）时子女的患病概率。</p>
+<li>随机婚配：$P=q^2=0.0001$</li>
+<li>表亲婚配：$P=0.0001+(0.99)(0.01)(1/16)\approx 0.00072$</li>
+<p>表亲婚配子女的患病风险约为随机婚配的 <strong>7.2 倍</strong>，但绝对风险仍低于 0.1%。解题时应同时报告相对风险和绝对风险。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某植物初始种群全部为杂合子 $Aa$，连续自交 3 代后，杂合子比例是多少？</p>
+<p><strong>思路：</strong> $Aa$ 自交的后代中只有一半仍是杂合子，而纯合子自交只产生纯合子。因此每自交一代，杂合子比例减半：</p>
+$$H_t=H_0\left(\tfrac{1}{2}\right)^t$$
+<p><strong>解答：</strong> $H_3=1\times(1/2)^3=1/8$。其余 $7/8$ 为纯合子，在无选择的情况下，$AA$ 与 $aa$ 各占 $7/16$。</p>
+<p><strong>延伸思考：</strong> 一个孤立的小型豹群出现精子畸形和幼崽存活率下降，保护人员应怎么办？由于小种群中近亲交配难以避免，可以从其他种群引入无亲缘关系的个体。其后代的杂合度升高，有害隐性性状被显性等位基因掩盖，这称为<strong>遗传拯救</strong>（genetic rescue）。不过还应评估引入个体是否适应当地环境，并持续监测，因为后代之间再次近交时，问题可能重新出现。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Humoral Immune Response | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="体液免疫应答">体液免疫应答</h2>
+<p><strong>体液免疫应答</strong>是由活化的B细胞及其分泌的抗体介导的适应性免疫，主要对付细胞外的病原体和毒素。</p>
+<p>其基本过程如下：</p>
+<li><strong>识别</strong>：B细胞用表面的B细胞受体结合特定抗原，将其内吞加工后，通过MHC II类分子呈递。</li>
+<li><strong>辅助</strong>：辅助性T细胞识别该复合物，通过CD40配体（CD40L）和细胞因子激活B细胞。少数抗原（如细菌多糖）可不依赖T细胞。</li>
+<li><strong>克隆扩增与分化</strong>：被选中的B细胞大量增殖，分化为分泌抗体的<strong>浆细胞</strong>和长期存活的<strong>记忆B细胞</strong>。</li>
+<li><strong>优化</strong>：在生发中心发生<strong>亲和力成熟</strong>和<strong>类别转换</strong>（如由IgM转为IgG）。</li>
+<p>抗体通过<strong>中和</strong>（阻止病毒或毒素结合细胞）、<strong>调理</strong>（促进吞噬）、<strong>凝集</strong>和<strong>激活补体</strong>来清除目标。</p>
+<h3 id="例题">例题</h3>
+<p>新生儿体内来自母体的IgG半衰期约为21天。假设只考虑降解，出生90天后还剩多少？</p>
+<p><strong>解</strong>：剩余比例为</p>
+$$\frac{N}{N_0}=\left(\frac{1}{2}\right)^{90/21}\approx 0.05$$
+<p>即只剩约5%。而婴儿自身合成IgG的能力尚在发育中，因此出生后数月是感染的易感期。这种由母体提供的保护属于<strong>被动免疫</strong>，不会产生记忆细胞。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境</strong>：一名患儿反复发生细菌感染。检查显示B细胞数量正常，IgM正常或偏高，但IgG、IgA极低。问题最可能出在哪一步？</p>
+<p><strong>分析思路</strong>：</p>
+<li>B细胞数量正常，说明B细胞的发育大体无碍。</li>
+<li>能产生IgM，说明B细胞可以被激活并分泌抗体。</li>
+<li>缺少IgG和IgA，说明<strong>类别转换</strong>失败。</li>
+<li>类别转换通常需要T细胞通过CD40L与B细胞的CD40结合。</li>
+<p><strong>结论</strong>：最可能是CD40L–CD40信号缺陷，即<strong>高IgM综合征</strong>的常见病因。</p>
+<p><strong>练习</strong>：某人接种疫苗数年后再次接触同一抗原。请预测抗体出现的速度、数量和主要类别，并说明原因。（提示：记忆B细胞使再次应答比初次应答更快、更强，且以高亲和力的IgG为主；黏膜部位则常以IgA为重要成分。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

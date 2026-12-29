@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Evolution | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="adaptive-evolution">Adaptive Evolution</h2>
+<p><strong>适应性进化</strong>（adaptive evolution）是指自然选择使种群中有益等位基因的频率上升、有害等位基因的频率下降，从而使种群逐渐适应所处环境的过程。“有益”与否取决于环境，衡量标准是<strong>适合度</strong>（fitness），即某种基因型对下一代的相对繁殖贡献。进化的单位是种群，个体本身不会因为“需要”而产生有利突变；选择只能作用于已经存在的可遗传变异。</p>
+<h3 id="例题-计算一代选择后的频率">例题：计算一代选择后的频率</h3>
+<p>某种甲虫的深色等位基因 $A$ 对浅色等位基因 $a$ 为显性。在深色树皮环境中，$AA$、$Aa$、$aa$ 的相对适合度分别为 $1$、$1$、$0.8$。若 $A$ 的初始频率 $p=0.2$（$q=0.8$），且种群很大、随机交配、无突变和迁移，求下一代的 $p'$。</p>
+<p><strong>第一步</strong>，求平均适合度：</p>
+$$\bar{w}=p^2(1)+2pq(1)+q^2(0.8)=0.04+0.32+0.512=0.872$$
+<p><strong>第二步</strong>，求选择后 $A$ 的频率。$AA$ 贡献的全是 $A$，$Aa$ 贡献一半：</p>
+$$p'=\frac{p^2(1)+pq(1)}{\bar{w}}=\frac{0.04+0.16}{0.872}\approx 0.229$$
+<p>$A$ 的频率在一代内从 $0.200$ 升至约 $0.229$。若环境保持不变，这一趋势会持续下去。</p>
+<h3 id="解题应用-为什么有害隐性基因难以清除">解题应用：为什么有害隐性基因难以清除？</h3>
+<p><strong>问题：</strong> 某隐性等位基因 $a$ 纯合致死（$aa$ 适合度为 $0$，其余为 $1$），当前频率 $q=0.01$。下一代的频率是多少？</p>
+<p><strong>分析：</strong> 此时 $\bar{w}=1-q^2$，存活者中的 $a$ 全部来自杂合子：</p>
+$$q'=\frac{pq}{1-q^2}=\frac{q}{1+q}=\frac{0.01}{1.01}\approx 0.0099$$
+<p>频率几乎没有变化。原因是当 $q$ 很小时，绝大多数 $a$ 藏在表型正常的杂合子中，选择“看不见”它们。</p>
+<p><strong>解题思路：</strong> 遇到此类问题，依次确认三点：</p>
+<li>哪种表型受到选择？</li>
+<li>各基因型的适合度是多少？</li>
+<li>目标等位基因是否被显性基因掩盖？</li>
+<p>还要注意，并非所有频率变化都是适应性的。在小种群中，<strong>遗传漂变</strong>的随机作用可能盖过选择，使有益等位基因丢失，或使轻度有害的等位基因固定。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

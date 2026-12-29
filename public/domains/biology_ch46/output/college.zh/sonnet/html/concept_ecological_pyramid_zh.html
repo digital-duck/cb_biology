@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecological Pyramid | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecological-pyramid">Ecological Pyramid</h2>
+<p><strong>生态金字塔</strong>（ecological pyramid）是一种图形模型，它按营养级自下而上（生产者 → 初级消费者 → 次级消费者 → 三级消费者）比较生态系统中的某个量，每一层的宽度代表该量的大小。常见类型有三种：</p>
+<li><strong>能量金字塔</strong>：表示各营养级在单位面积、单位时间内固定或同化的能量，单位如 $\mathrm{kJ\,m^{-2}\,yr^{-1}}$。它总是正立的，因为能量沿食物链单向流动，每一级都有大量能量经呼吸作用以热的形式散失，或随未被取食、未被同化的部分流向分解者。</li>
+<li><strong>生物量金字塔</strong>：表示某一时刻各营养级的有机物干重，可能倒置。例如在某些海洋中，浮游植物现存量小于浮游动物，但浮游植物繁殖快、周转迅速，一年的总产量仍然更大。</li>
+<li><strong>数量金字塔</strong>：表示个体数目，也可能倒置，例如一棵大树供养成千上万只昆虫。</li>
+<p>相邻营养级间的能量传递效率为：</p>
+$$\text{传递效率}=\frac{\text{下一营养级的同化量}}{\text{上一营养级的同化量}}\times 100\%$$
+<p>其数值常以约 10% 作估算，实际随生态系统和生物类群而有明显差异。</p>
+<pre class="mermaid">graph BT
+    A["生产者（草）：20000"] --> B["初级消费者（蝗虫）：2000"]
+    B --> C["次级消费者（蛙）：240"]
+    C --> D["三级消费者（蛇）：24"]</pre>
+<p><em>某草地的能量流动（单位：kJ·m⁻²·yr⁻¹），箭头指向更高营养级。</em></p>
+<p><strong>例题</strong>：根据上图数据，求各级传递效率。</p>
+<li>草 → 蝗虫：$2000/20000=10\%$</li>
+<li>蝗虫 → 蛙：$240/2000=12\%$</li>
+<li>蛙 → 蛇：$24/240=10\%$</li>
+<p>可见能量逐级锐减，蛇获得的能量仅为生产者的 $24/20000=0.12\%$。这解释了食物链为何通常较短。</p>
+<p><strong>解题应用</strong>：某湖泊生产者固定能量为 $50000\ \mathrm{kJ\,m^{-2}\,yr^{-1}}$，食物链为“藻类 → 水蚤 → 小鱼 → 大鱼”。若传递效率均为 10%–20%，大鱼最多和最少能同化多少能量？</p>
+<p><strong>思路</strong>：从藻类到大鱼经过 3 次传递（不是 4 次）。</p>
+<li>最多：$50000\times(0.2)^3=400\ \mathrm{kJ\,m^{-2}\,yr^{-1}}$</li>
+<li>最少：$50000\times(0.1)^3=50\ \mathrm{kJ\,m^{-2}\,yr^{-1}}$</li>
+<p><strong>延伸思考</strong>：若人类改为直接食用水蚤这一级的生物，而非大鱼，可利用能量有何变化？水蚤位于第二营养级，比大鱼低两级。按 10% 效率计算，可利用的能量上限为原来的 $10^2=100$ 倍。这说明缩短食物链能提高能量利用率。解题时应先确认营养级位置和传递次数，再判断题目问的是“最多”还是“最少”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

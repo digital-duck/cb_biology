@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Negative Feedback Loop | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="negative-feedback-loop">Negative Feedback Loop</h2>
+<p><strong>负反馈回路</strong>（negative feedback loop）是一种稳态调节机制：当某个变量偏离<strong>设定点</strong>（set point）时，系统产生与偏离方向<strong>相反</strong>的反应，把变量拉回正常范围。“负”不代表“有害”或“数值下降”，而是指反应<strong>抵消</strong>原来的变化：偏高就调低，偏低就调高。</p>
+<p>一个回路通常包含以下环节：<strong>刺激 → 感受器 → 控制中心 → 效应器 → 反应</strong>，而反应又会反过来削弱最初的刺激。</p>
+<h3 id="例题-进餐后的血糖调节">例题：进餐后的血糖调节</h3>
+<p>健康成人的空腹血糖约为 $3.9$–$6.1\ \text{mmol/L}$。饭后血糖升高，身体如何应对？</p>
+<li><strong>刺激</strong>：葡萄糖被吸收入血，血糖升高。</li>
+<li><strong>感受器与控制中心</strong>：胰岛 β 细胞检测到升高，分泌胰岛素。在这里，同一种细胞兼任两个角色。</li>
+<li><strong>效应器</strong>：肌肉和脂肪组织摄取更多葡萄糖；肝脏合成糖原，并减少葡萄糖输出。</li>
+<li><strong>反馈</strong>：血糖回落，对 β 细胞的刺激减弱，胰岛素分泌随之减少。</li>
+<p>第 4 步是关键：反应会“关闭”引发自己的信号。反之，血糖过低时，胰岛 α 细胞分泌胰高血糖素，促使肝脏释放葡萄糖。</p>
+<h3 id="解题应用-判断故障出在哪一环">解题应用：判断故障出在哪一环</h3>
+<p>甲状腺激素受如下轴线调节：下丘脑分泌 TRH → 垂体分泌 TSH → 甲状腺分泌 T₄ 和 T₃。T₄ 和 T₃ 又会<strong>抑制</strong>下丘脑和垂体。</p>
+<p><strong>问题</strong>：某患者 T₄ 偏低，TSH 明显偏高。故障最可能在垂体还是甲状腺？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>先预测正常反应</strong>：T₄ 偏低时，对垂体的抑制减弱，TSH 应当升高。</li>
+<li><strong>对照实际结果</strong>：TSH 确实升高，说明垂体能感知不足并作出反应。</li>
+<li><strong>定位故障</strong>：甲状腺接收到强烈信号，却没有产生足够的 T₄，因此问题最可能在<strong>甲状腺</strong>（原发性甲状腺功能减退）。</li>
+<p><strong>举一反三</strong>：若 T₄ 偏低，而 TSH 也偏低或处于“正常”水平，则应怀疑垂体或下丘脑。此时的“正常”TSH 其实并不正常，因为 T₄ 不足时它本应升高。</p>
+<p><strong>解题口诀</strong>：先找受控变量，再沿回路推断每一环“本应”如何变化；实际表现与预期首次不符之处，就是故障的可疑位置。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

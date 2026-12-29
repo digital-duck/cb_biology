@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Negative Feedback | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="负反馈-negative-feedback">负反馈（Negative Feedback）</h2>
+<p><strong>定义</strong></p>
+<p>负反馈是一种调节机制：某种激素的血中浓度升高后，会反过来抑制自身的进一步释放；浓度下降时，抑制减弱，分泌随之回升。这样，激素水平就能在设定范围附近小幅波动。分析任何反馈回路时，可以依次问三个问题：谁在感受浓度？它控制谁？信号是促进还是抑制？</p>
+<p><strong>示例：甲状腺轴</strong></p>
+<p>下丘脑分泌促甲状腺激素释放激素（TRH），促使垂体分泌促甲状腺激素（TSH），TSH 再刺激甲状腺分泌甲状腺激素（$\mathrm{T_3}$、$\mathrm{T_4}$）。$\mathrm{T_3}$ 和 $\mathrm{T_4}$ 又会抑制下丘脑和垂体。</p>
+<p>假设某人的甲状腺激素水平暂时偏高：</p>
+<li>下丘脑和垂体感受到这一变化；</li>
+<li>TRH 和 TSH 分泌减少；</li>
+<li>甲状腺受到的刺激减弱，激素释放减少；</li>
+<li>血中原有激素逐渐被代谢清除，浓度回落。</li>
+<p>注意，抑制作用只减少<strong>新的</strong>分泌，并不能立即移除血液中已有的激素，因此调节存在时间延迟。</p>
+<p><strong>解题应用：定位病变部位</strong></p>
+<p>解题时，先假设病变在某一环节，再沿回路推断其他激素如何变化。</p>
+<p>| 化验结果 | 推理 | 最可能的情况 | |---|---|---| | $\mathrm{T_4}$ 低，TSH 高 | 垂体在“加大催促”，甲状腺却无法响应 | 原发性甲状腺功能减退 | | $\mathrm{T_4}$ 低，TSH 低或“正常” | 垂体本应升高 TSH，却没有做到 | 垂体或下丘脑病变 | | $\mathrm{T_4}$ 高，TSH 低 | 反馈正常，但激素来源不受垂体控制 | 原发性甲亢（如格雷夫斯病）或服用过量甲状腺激素 | | $\mathrm{T_4}$ 高，TSH 高 | 高浓度激素未能抑制 TSH | 如分泌 TSH 的垂体瘤 |</p>
+<p><strong>迁移练习：</strong> 患者长期大剂量服用泼尼松（一种糖皮质激素药物），为什么不能突然停药？</p>
+<p><strong>分析：</strong> 身体把泼尼松当作大量皮质醇，因而持续抑制促肾上腺皮质激素释放激素（CRH）和促肾上腺皮质激素（ACTH）的分泌。肾上腺皮质长期缺少 ACTH 刺激而萎缩。突然停药后，外来激素消失，但这一轴系可能需要数周至数月才能恢复，患者会出现危险的肾上腺皮质功能不全。因此应在医生指导下逐步减量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

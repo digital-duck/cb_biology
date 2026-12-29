@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcription Factor | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transcription-factor">Transcription Factor</h2>
+<p><strong>转录因子</strong>（transcription factor）是一类能结合到基因启动子或增强子区域的 DNA 上、从而影响该基因转录的蛋白质。促进转录的称为<strong>激活因子</strong>，抑制转录的称为<strong>阻遏因子</strong>。真核生物中还有一类<strong>通用转录因子</strong>，它们在启动子处协助 RNA 聚合酶 II 组装，是多数蛋白质编码基因转录所必需的。</p>
+<p>典型的特异性转录因子至少有两个功能部分：<strong>DNA 结合结构域</strong>负责识别特定的碱基序列；<strong>调控结构域</strong>负责招募辅激活因子、辅阻遏因子等其他蛋白。增强子即使距离基因数万个碱基对，也能通过 DNA 成环靠近启动子。</p>
+<h3 id="例题-皮质醇如何开启基因">例题：皮质醇如何开启基因</h3>
+<p><strong>问题：</strong> 饥饿时血液中皮质醇升高，肝细胞如何据此增强葡萄糖合成？</p>
+<p><strong>分析：</strong></p>
+<li>皮质醇是脂溶性激素，可穿过细胞膜，与细胞质中的糖皮质激素受体（一种转录因子）结合。</li>
+<li>受体构象改变，脱离伴侣蛋白，进入细胞核。</li>
+<li>两个受体形成二聚体，结合到目标基因调控区的糖皮质激素应答元件上。</li>
+<li>受体招募辅激活因子，使糖异生相关酶（如葡萄糖-6-磷酸酶）的基因转录增强。</li>
+<p><strong>结论：</strong> 转录因子把细胞外的信号转换成了基因表达的变化。</p>
+<h3 id="解题应用-从实验数据推断调控元件">解题应用：从实验数据推断调控元件</h3>
+<p>研究者把某基因的调控序列连接到荧光素酶报告基因上，再导入肝细胞。以下为假想数据（完整序列的活性设为 100）：</p>
+<p>| 构建体 | 相对活性 | |---|---| | 完整序列 | 100 | | 删除区域 A | 20 | | 删除区域 B | 250 | | 删除启动子 | 约 0 |</p>
+<p><strong>推理方法：</strong> 比较“删除后”与“完整序列”。删除 A 后活性下降，说明 A 在正常情况下促进转录，很可能结合激活因子。删除 B 后活性上升，说明 B 很可能结合阻遏因子。删除启动子后几乎无转录，因为转录起始复合物无法正常组装。</p>
+<p><strong>练习 1：</strong> 完整序列在肌细胞中的活性只有 5。DNA 序列相同，为什么结果不同？</p>
+<p><strong>答：</strong> 两种细胞表达或激活的转录因子组合不同。例如，肌细胞可能缺少结合区域 A 的激活因子。</p>
+<p><strong>练习 2：</strong> 某突变使激活因子仍能结合 DNA，却无法提高转录。哪个部分最可能受损？</p>
+<p><strong>答：</strong> 调控结构域（此处即激活结构域）。DNA 结合正常，说明结合结构域仍有功能，但激活因子可能无法招募辅激活因子。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

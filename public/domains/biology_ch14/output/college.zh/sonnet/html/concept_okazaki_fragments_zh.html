@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Okazaki Fragments | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="okazaki-fragments">Okazaki Fragments</h2>
+<p><strong>定义</strong>：冈崎片段（Okazaki fragments）是 DNA 复制时在<strong>后随链</strong>上不连续合成的短 DNA 片段。它的出现源于两个限制：DNA 双链反向平行，而 DNA 聚合酶只能沿 $5' \to 3'$ 方向延伸，且不能从头起始。因此，一条新链（前导链）可以朝复制叉前进方向连续合成；另一条（后随链）只能背向复制叉，一段一段地合成。</p>
+<p>每个片段的形成步骤如下（以细菌为例）：</p>
+<li>引物酶合成一小段 RNA 引物；</li>
+<li>DNA 聚合酶 III 从引物的 $3'$ 端延伸 DNA；</li>
+<li>DNA 聚合酶 I 切除前方的 RNA 引物，并用 DNA 填补；</li>
+<li>DNA 连接酶封闭相邻片段间的切口，形成磷酸二酯键。</li>
+<p>细菌的冈崎片段长约 1000–2000 个核苷酸，真核生物的约为 100–200 个。真核生物主要由 DNA 聚合酶 δ 延伸片段，引物由 FEN1 等酶去除。</p>
+<p><strong>例题</strong>：大肠杆菌基因组约为 $4.6 \times 10^6$ bp，从单一起点双向复制。若冈崎片段平均长 1500 nt，复制一次约产生多少个片段？</p>
+<p><strong>解</strong>：有两个复制叉，每个复制叉走过基因组的一半，即 $2.3 \times 10^6$ bp。每个复制叉上只有一条后随链，所以后随链合成的 DNA 总量为</p>
+$$2 \times 2.3 \times 10^6 = 4.6 \times 10^6 \text{ nt}$$
+<p>片段数为</p>
+$$\frac{4.6 \times 10^6}{1500} \approx 3.1 \times 10^3$$
+<p>即约 3000 个。注意：新合成的 DNA 共 $9.2 \times 10^6$ nt，其中只有一半是不连续合成的。</p>
+<p><strong>解题应用</strong>：某温度敏感型大肠杆菌突变株在高温下 DNA 连接酶失活。用放射性胸苷短暂标记后，再用大量未标记胸苷“追踪”，然后在碱性条件下（使双链分开）按大小分离 DNA。预期结果是什么？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>正常细胞</strong>：脉冲标记后，放射性出现在短链和长链两类分子中；追踪后，短片段被连接起来，标记转移到长链。</li>
+<li><strong>突变株</strong>：引物仍能合成和切除，缺口也能填补，但切口无法封闭。因此追踪后，后随链的标记仍停留在短片段中，前导链的标记则位于长链中。</li>
+<p><strong>举一反三</strong>：如果失活的是 DNA 聚合酶 I 的 $5' \to 3'$ 外切酶活性，片段上会残留 RNA 引物，连接同样受阻。判断此类问题时，应依次追问：引发、延伸、去引物、连接，究竟哪一步被打断？该步之前的产物就会积累。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="heterotroph">Heterotroph</h2>
-<p>A heterotroph is an organism that cannot manufacture its own food from inorganic sources and must instead obtain energy and carbon by consuming organic matter — other organisms or their remains. This places heterotrophs in contrast with autotrophs (like plants and cyanobacteria), which build organic molecules from carbon dioxide using light or chemical energy. Every animal, fungus, and most bacteria and protists are heterotrophic; humans, mushrooms, and lions all fall into this category, regardless of how differently they acquire their meals.</p>
-<p><strong>Worked example.</strong> Consider a food web in a temperate forest. Grass converts sunlight into glucose via photosynthesis — it is the autotroph, the producer. A rabbit eats the grass; it cannot make glucose itself, so it breaks down the plant's stored carbohydrates through cellular respiration to release usable energy. A fox then eats the rabbit, extracting energy that was originally captured by the grass and passed along two trophic levels. Both the rabbit and the fox are heterotrophs, but they occupy different feeding roles: the rabbit is a primary consumer (herbivore), the fox a secondary consumer (carnivore). Decomposers such as fungi and bacteria are also heterotrophs — they break down dead organic material, recycling nutrients back into the soil where autotrophs can use them again.</p>
-<p><strong>Problem-solving application.</strong> Suppose you're given an unfamiliar organism and asked to classify it as autotroph or heterotroph. The diagnostic question is: can it fix carbon from an inorganic source (CO₂) using an external energy input (light or chemical reactions), or must it ingest/absorb preformed organic molecules? Apply this to energy-flow calculations in ecosystems: because heterotrophs only capture roughly 10% of the energy available at the trophic level below them (the rest is lost as heat or unused biomass), you can estimate how much biomass a given predator population can sustain. For instance, if a meadow produces 10,000 kg of plant biomass per year, the herbivore population it supports is capped near 1,000 kg, and the carnivores feeding on those herbivores near 100 kg — explaining why food chains rarely extend beyond four or five links and why apex predators are always comparatively rare.</p>
+<p>A <strong>heterotroph</strong> is an organism that cannot build its organic molecules from carbon dioxide alone, so it must obtain carbon from compounds made by other organisms. Most heterotrophs, including animals, fungi, and many bacteria, also get their energy from those compounds. They break them down and capture some of the released energy in a form their cells can use. Animals usually <em>ingest</em> food and then digest it, while fungi secrete enzymes and <em>absorb</em> the products.</p>
+<p>Plants and algae, by contrast, can make their own organic molecules from $\text{CO}_2$. To decide whether an organism is a heterotroph, focus on where its carbon comes from. Then ask separately where its energy comes from, because the two sources are not always the same. Some bacteria, for example, get energy from light but still need organic compounds for carbon. They are heterotrophs too.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>In a meadow, grass grows using sunlight and $\text{CO}_2$. Grasshoppers eat the grass, and frogs eat the grasshoppers. Which of these organisms are heterotrophs?</p>
+<li><strong>Grass:</strong> It builds organic molecules from $\text{CO}_2$, so it is not a heterotroph.</li>
+<li><strong>Grasshoppers:</strong> Their carbon comes from compounds in the grass, so they are heterotrophs.</li>
+<li><strong>Frogs:</strong> Their carbon comes from compounds in the grasshoppers, so they are also heterotrophs.</li>
+<p>Notice that a frog does not need to eat plants to depend on them. Carbon that the grass took from $\text{CO}_2$ can reach the frog by way of the grasshopper.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> You isolate an unknown microbe. It grows in the dark on a medium containing glucose and mineral salts. It does not grow, in light or dark, when glucose is replaced with $\text{CO}_2$. Is it a heterotroph, and what supplies its energy?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Growth in the dark shows that light is not required for energy. Glucose is the only substantial energy source in the medium.</li>
+<li>Failure to grow on $\text{CO}_2$ in the light suggests it cannot use light to build its organic molecules from $\text{CO}_2$.</li>
+<li>Glucose therefore appears to supply both energy and carbon.</li>
+<p><strong>Conclusion:</strong> The microbe behaves as a <strong>heterotroph</strong> under these conditions, obtaining its energy from a chemical compound rather than from light.</p>
+<p><strong>Check your thinking:</strong> A Venus flytrap digests insects. Is it a heterotroph? It performs photosynthesis, obtaining its carbon mainly from $\text{CO}_2$, and uses prey largely as a source of nitrogen and other nutrients. It is therefore not classified as a heterotroph. Eating another organism is not enough to settle the classification; you must identify where the carbon comes from.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

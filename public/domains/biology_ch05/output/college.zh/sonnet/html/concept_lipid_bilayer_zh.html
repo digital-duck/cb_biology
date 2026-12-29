@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lipid Bilayer | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lipid-bilayer">Lipid Bilayer</h2>
+<p><strong>脂双层</strong>（lipid bilayer）是由两层磷脂分子构成的薄膜，厚约 4–5 nm，是细胞膜的基本结构。磷脂是<strong>两亲性</strong>分子：磷酸基团组成的头部亲水，两条脂肪酸尾部疏水。在水中，磷脂会自发排成两层，尾部相对、藏在内部，头部朝外接触两侧的液体。其主要驱动力是<strong>疏水效应</strong>：疏水尾部聚在一起后，原本在其周围被迫有序排列的水分子得以释放，体系熵增大。</p>
+<p>脂双层具有<strong>选择透过性</strong>。小的非极性分子（如 $O_2$、$CO_2$）容易通过；水等小的极性分子可以少量通过；葡萄糖等较大的极性分子很难通过；$Na^+$、$K^+$ 等离子几乎不能直接穿过疏水核心，需要膜蛋白协助。</p>
+<h3 id="例题-一个红细胞膜含有多少磷脂">例题：一个红细胞膜含有多少磷脂？</h3>
+<p>设人红细胞表面积约为 $140\ \mu m^2$，每个磷脂头部占 $0.70\ nm^2$，暂时忽略膜蛋白和胆固醇所占面积。</p>
+<p><strong>第一步</strong>，统一单位：$140\ \mu m^2 = 1.4\times10^{8}\ nm^2$。</p>
+<p><strong>第二步</strong>，计算单层分子数：</p>
+$$N_{\text{单层}}=\frac{1.4\times10^{8}}{0.70}=2.0\times10^{8}$$
+<p><strong>第三步</strong>，脂双层有两层，所以总数约为 $4.0\times10^{8}$ 个。</p>
+<p>注意：真实膜中蛋白质和胆固醇也占面积，因此实际磷脂数会少于此估算值。</p>
+<h3 id="解题应用-设计药物载体">解题应用：设计药物载体</h3>
+<p><strong>脂质体</strong>是由脂双层围成的中空小球。现要用它同时运送药物甲（易溶于水）和药物乙（脂溶性），两者应分别装在哪里？</p>
+<p><strong>分析思路</strong>：先判断药物的极性，再寻找性质相匹配的区域。</p>
+<li>药物甲应包裹在<strong>中央的水腔</strong>中，疏水核心会阻碍它向外渗漏。</li>
+<li>药物乙应嵌在<strong>两层尾部之间</strong>的疏水区。</li>
+<p><strong>进一步思考</strong>：若脂质体在储存时渗漏过快，可以怎样改进？在常见的液态膜中，可提高饱和脂肪酸尾部的比例，或加入适量胆固醇。饱和尾部较直，排列更紧密；胆固醇能限制尾部运动。两者通常都能降低膜的通透性。</p>
+<p><strong>自测</strong>：如果把磷脂放进非极性溶剂（如己烷）中，分子会如何排列？提示：此时应是亲水头部躲避溶剂，因而倾向于形成头部向内、尾部向外的<strong>反胶束</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

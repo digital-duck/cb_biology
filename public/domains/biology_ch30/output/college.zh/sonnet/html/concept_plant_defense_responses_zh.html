@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plant Defense Responses | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plant-defense-responses-植物防御反应">Plant Defense Responses（植物防御反应）</h2>
+<p><strong>植物防御反应</strong>是植物抵御植食者和病原体的一系列结构与化学机制。植物无法逃跑，因此依靠多层防线：</p>
+<li><strong>物理屏障</strong>：角质层、细胞壁、表皮毛和刺，阻碍取食与入侵。</li>
+<li><strong>化学防御</strong>：次生代谢物，如生物碱（尼古丁）、萜类和酚类，可产生毒性或驱避作用。有些始终存在（组成型），有些受攻击后才大量合成（诱导型）。</li>
+<li><strong>寡糖素（oligosaccharins）</strong>：具有信号功能的寡糖片段，来自真菌细胞壁（如几丁质片段）或受损的植物细胞壁（如果胶片段）。细胞识别后启动防御，例如合成植保素。</li>
+<li><strong>茉莉素（jasmonates）</strong>：以茉莉酸及其衍生物为代表的激素。活性形式 JA-Ile 与受体 COI1 结合，促使抑制蛋白 JAZ 降解，从而开启防御基因。</li>
+<p>一般而言，茉莉素途径主要应对咀嚼式昆虫和死体营养型病原体；水杨酸途径主要应对活体营养型病原体。两条途径常相互拮抗。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：毛虫啃食番茄的一片叶子后，未受伤的叶片也开始积累蛋白酶抑制剂。请解释这一过程及其作用。</p>
+<p><strong>解答</strong>：</p>
+<li><strong>识别</strong>：植物感知机械损伤和昆虫唾液中的化学成分。</li>
+<li><strong>局部信号</strong>：伤口处的肽类信号系统素（systemin）促进茉莉酸合成。</li>
+<li><strong>长距离传递</strong>：茉莉素信号经维管系统传到远端叶片。</li>
+<li><strong>响应</strong>：远端叶片中 JAZ 被降解，蛋白酶抑制剂基因表达。</li>
+<li><strong>效果</strong>：抑制剂干扰毛虫肠道消化蛋白质，使其生长减慢。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：番茄突变体 A 不能合成茉莉酸，突变体 B 能合成但不能感知茉莉素。将不同植株嫁接，损伤下部砧木的叶片，再检测上部接穗是否表达蛋白酶抑制剂基因。请预测结果。</p>
+<p>| 砧木（受伤） | 接穗（检测） | 预测 | |---|---|---| | 野生型 | 野生型 | 表达 | | A | 野生型 | 基本不表达 | | B | 野生型 | 表达 | | 野生型 | A | 表达 | | 野生型 | B | 基本不表达 |</p>
+<p><strong>推理方法</strong>：分别追问“信号在哪里产生”和“信号在哪里被接收”。受伤部位必须能<strong>合成</strong>茉莉酸，远端部位必须能<strong>感知</strong>茉莉素。因此，A 作接穗仍可响应来自砧木的信号；B 作砧木虽不能感知，却仍能发出信号（实际响应强度可能低于野生型）。</p>
+<p><strong>迁移练习</strong>：若某农药阻断了 JAZ 蛋白的降解，植株受虫咬后茉莉酸水平即使升高，防御基因会表达吗？（提示：JAZ 持续存在，下游基因仍受抑制。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G Protein Linked Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="g-protein-linked-receptor">G Protein Linked Receptor</h2>
+<p><strong>定义</strong>：G蛋白偶联受体（G protein-linked receptor）是一类位于细胞膜上的表面受体。它的肽链<strong>七次跨膜</strong>。胞外部分结合信号分子（配体），胞内部分则激活膜上的<strong>G蛋白</strong>。G蛋白由 α、β、γ 三个亚基组成，静息时 α 亚基结合着 GDP。</p>
+<p>信号传递按以下步骤进行：</p>
+<li>配体结合受体，受体构象改变。</li>
+<li>受体促使 α 亚基释放 GDP，并结合 GTP。</li>
+<li>α-GTP 与 βγ 分离，去调节某种<strong>离子通道或酶</strong>。</li>
+<li>α 亚基水解 GTP（GTP → GDP + P$_i$），重新与 βγ 结合，信号关闭。</li>
+<pre class="mermaid">flowchart LR
+    A["配体"] --> B["七次跨膜受体"]
+    B --> C["G蛋白：GDP换成GTP"]
+    C --> D["α亚基与βγ分离"]
+    D --> E["酶（如腺苷酸环化酶）"]
+    D --> F["离子通道"]
+    E --> G["第二信使 cAMP"]
+    G --> H["细胞反应"]
+    F --> H</pre>
+<p><em>图示：信号从配体经受体和G蛋白传到酶或离子通道，最终引起细胞反应。</em></p>
+<h3 id="例题-肾上腺素与肝细胞">例题：肾上腺素与肝细胞</h3>
+<p><strong>问题</strong>：肾上腺素不进入肝细胞，为什么能促使糖原分解？</p>
+<p><strong>分析</strong>：肾上腺素结合 β 肾上腺素受体，激活 G$_s$ 蛋白。α$_s$-GTP 激活腺苷酸环化酶，使 ATP 转化为 cAMP。cAMP 激活蛋白激酶A（PKA），再经磷酸化级联激活糖原磷酸化酶。</p>
+<p><strong>结论</strong>：激素只需在胞外传递“指令”，胞内由第二信使接力。每一级酶都能作用于多个底物，因此少量激素即可产生显著的<strong>信号放大</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：霍乱毒素使 α$_s$ 亚基丧失水解 GTP 的能力。请预测肠上皮细胞的变化。</p>
+<p><strong>解题思路</strong>：先找出被破坏的环节，再沿通路向下游推理。</p>
+<li>被破坏的是“关闭开关”，所以 α$_s$ 持续处于 GTP 结合状态。</li>
+<li>腺苷酸环化酶持续活跃，cAMP 大量积累。</li>
+<li>PKA 持续激活氯离子通道（CFTR），Cl$^-$ 大量排入肠腔。</li>
+<li>Na$^+$ 和水随之进入肠腔，导致严重腹泻和脱水。</li>
+<p><strong>自测</strong>：若某药物阻止 G 蛋白释放 GDP，加入肾上腺素后 cAMP 会怎样变化？</p>
+<p><strong>答案</strong>：α 亚基无法结合 GTP，G 蛋白不能被激活，因此即使配体已与受体结合，cAMP 也不会因该信号而明显升高。</p>
+<p><strong>解题要点</strong>：分析此类问题时，依次检查“结合、交换、作用、关闭”四个环节，判断故障使信号<strong>减弱</strong>还是<strong>持续</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

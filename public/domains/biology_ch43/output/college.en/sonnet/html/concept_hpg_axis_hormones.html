@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="hpg-axis-hormones">Hpg Axis Hormones</h2>
-<p>The hypothalamic-pituitary-gonadal (HPG) axis is a three-tier signaling chain that governs reproductive function in both males and females. The hypothalamus releases gonadotropin-releasing hormone (GnRH) in discrete pulses into a local blood supply connecting it to the anterior pituitary. GnRH stimulates pituitary cells to secrete two gonadotropins — luteinizing hormone (LH) and follicle-stimulating hormone (FSH) — into the general circulation. These travel to the gonads (testes or ovaries), where they trigger the production of sex steroids (testosterone, estrogen, progesterone) and support gamete development. The sex steroids then feed back on the hypothalamus and pituitary, usually suppressing further GnRH, LH, and FSH release — a negative feedback loop that keeps hormone levels within a working range.</p>
-<p>Consider a concrete case: in a man with low testosterone, a clinician needs to determine whether the defect lies in the testes or upstream in the brain. If GnRH and LH pulses are normal but testosterone stays low, the problem is "primary" — the testes themselves are failing to respond. If LH and FSH are also low, the defect is "secondary," originating in the hypothalamus or pituitary. This distinction matters because negative feedback predicts the pattern: healthy testes failing to make testosterone should trigger the brain to increase LH/FSH output (since less steroid means less suppression), so low LH/FSH alongside low testosterone points to an upstream problem, not a gonadal one.</p>
-<p>This logic generalizes into a diagnostic problem-solving tool applicable to any endocrine axis with feedback: measure the downstream hormone and at least one upstream signal simultaneously, then classify the defect by whether the upstream signal is elevated (compensatory, meaning the defect is downstream) or reduced (meaning the defect is upstream, since the driving signal itself is deficient). Applying this to the HPG axis: elevated LH/FSH with low testosterone or estrogen indicates gonadal failure (as in menopause, where ovarian estrogen output collapses and LH/FSH rise sharply); low LH/FSH with low sex steroids indicates a hypothalamic-pituitary problem (as in some cases of stress-induced amenorrhea, where GnRH pulsing is suppressed). Practicing this feedback-loop reasoning — rather than memorizing hormone names in isolation — is what allows the same framework to be reused across the thyroid, adrenal, and growth-hormone axes.</p>
+<p><strong>Definition.</strong> The hypothalamic–pituitary–gonadal (HPG) axis is a three-tier hormone cascade that controls reproduction in both sexes.</p>
+<li>The <strong>hypothalamus</strong> releases gonadotropin-releasing hormone (GnRH) in pulses into the portal blood supplying the anterior pituitary.</li>
+<li>The <strong>anterior pituitary</strong> responds by secreting luteinizing hormone (LH) and follicle-stimulating hormone (FSH).</li>
+<li>The <strong>gonads</strong> respond by making gametes, sex steroids, and inhibin.</li>
+<p>In males, LH stimulates Leydig cells to make testosterone, while FSH acts on Sertoli cells, which support spermatogenesis and secrete inhibin. In females, LH drives theca cells to make androgens, which FSH-stimulated granulosa cells convert to estradiol. After ovulation, the corpus luteum secretes progesterone and estradiol.</p>
+<p>Feedback is mainly <strong>negative</strong>: sex steroids suppress GnRH, LH, and FSH, and inhibin selectively suppresses FSH. The key exception is that high estradiol sustained for roughly 36 hours or more becomes <strong>positive</strong> feedback, triggering the LH surge that causes ovulation. Pulsing also matters, because continuous GnRH exposure desensitizes the pituitary.</p>
+<pre class="mermaid">flowchart TD
+    H[Hypothalamus] -->|GnRH pulses| P[Anterior pituitary]
+    P -->|LH and FSH| G[Gonads]
+    G --> S[Sex steroids]
+    G --> I[Inhibin]
+    S -.->|mainly negative feedback| H
+    S -.->|negative; positive before ovulation| P
+    I -.->|lowers FSH| P</pre>
+<p><em>The HPG cascade (solid arrows) and its feedback loops (dashed arrows).</em></p>
+<p><strong>Worked example.</strong> A woman's ovaries stop responding, as at menopause. What happens to GnRH, LH, and FSH?</p>
+<li>Ovarian estradiol and inhibin fall.</li>
+<li>Negative feedback on the hypothalamus and pituitary weakens.</li>
+<li>GnRH, LH, and FSH all <strong>rise</strong>. FSH typically rises more, partly because inhibin's restraint is lost and FSH is cleared more slowly than LH.</li>
+<p>The general rule is to find the broken tier. Hormones <em>above</em> it rise from lost feedback, and hormones <em>below</em> it fall from lost stimulation.</p>
+<p><strong>Problem-solving application.</strong> A man with low testosterone has these results:</p>
+<p>| Patient result | Interpretation | |---|---| | Testosterone low | Output is deficient | | LH and FSH low | Pituitary is not responding appropriately |</p>
+<p>With intact feedback, low testosterone should raise LH and FSH. Because they are low, the defect lies in the hypothalamus or pituitary (<strong>secondary hypogonadism</strong>). High LH and FSH would instead indicate testicular failure (<strong>primary hypogonadism</strong>).</p>
+<p>Now predict the effect of injecting testosterone as a performance enhancer. Blood testosterone rises, so GnRH, LH, and FSH fall. Leydig cells lose LH stimulation, and testosterone concentration <em>inside</em> the testes drops sharply. Together with reduced FSH, this impairs sperm production, and the testes may shrink. High testosterone in the blood can therefore coexist with infertility.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

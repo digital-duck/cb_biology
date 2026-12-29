@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cytokinesis">Cytokinesis</h2>
-<p>Mitosis divides the genetic material of a cell into two identical nuclei, but the cell itself is still one shared cytoplasm with two nuclei sitting inside it. Cytokinesis is the process that physically splits that cytoplasm, producing two independent daughter cells. It begins during late anaphase or telophase, overlapping with the final stages of nuclear division, and finishes shortly after mitosis ends.</p>
-<p>The mechanism differs by cell type because of a structural constraint: plant cells have a rigid cell wall, while animal cells do not. In animal cells, a ring of actin and myosin filaments assembles just beneath the plasma membrane, positioned at the cell's equator by signals from the leftover mitotic spindle. This contractile ring tightens like a drawstring, pulling the membrane inward to form a cleavage furrow. As the ring continues to constrict, the furrow deepens until the membrane pinches all the way through, separating the two cells. In plant cells, contraction is impossible because the wall would resist the same inward pull. Instead, vesicles from the Golgi apparatus carrying cell-wall material migrate to the equator and fuse to build a cell plate, a new partition that grows outward until it merges with the existing wall, creating two separate compartments each with its own membrane and wall.</p>
-<p>Consider a diagnostic problem: a biologist observes a dividing cell under a microscope and sees a pinching membrane with no visible new wall material forming. This membrane behavior identifies the cell as an animal cell using the contractile ring mechanism, since a plant cell would instead show a flat plate expanding from the center outward, not a furrow closing in from the outside.</p>
-<p>This distinction also has practical stakes in medicine and agriculture. Cancer drugs such as cytochalasins target actin filaments specifically to block the contractile ring, preventing runaway animal cells from completing division without also disrupting nuclear mitosis. Understanding that cytokinesis is mechanically separate from mitosis explains why a drug can arrest one process while leaving the other intact, a distinction with direct consequences for how such treatments are designed and why they affect rapidly dividing cells most strongly.</p>
+<p><strong>Cytokinesis</strong> is the division of a cell's cytoplasm into two daughter cells. It usually begins during anaphase or telophase and finishes after mitosis. Mitosis separates the duplicated chromosomes into two nuclei, while cytokinesis separates the cells themselves.</p>
+<p>The mechanism depends largely on whether the cell has a rigid wall.</p>
+<li><strong>Animal cells</strong> pinch inward. A contractile ring of actin filaments and the motor protein myosin II forms beneath the plasma membrane at the cell's equator. Myosin slides the actin filaments past one another, tightening the ring and creating a <strong>cleavage furrow</strong>. A final cut, called abscission, separates the two cells.</li>
+<li><strong>Plant cells</strong> build outward. Vesicles from the Golgi apparatus travel along a microtubule scaffold, the <strong>phragmoplast</strong>, to the middle of the cell. They fuse into a <strong>cell plate</strong>, which expands until it joins the existing plasma membrane, leaving a new cell wall between the daughters.</li>
+<h3 id="worked-example">Worked example</h3>
+<p>A human cell with 46 chromosomes is treated with cytochalasin, a drug that blocks actin polymerization. The cell then goes through one round of mitosis. What is the result?</p>
+<li><strong>Identify the target.</strong> Cytochalasin disrupts actin, so the contractile ring cannot work properly.</li>
+<li><strong>Check mitosis.</strong> The mitotic spindle is made of microtubules, not actin filaments, so chromosome separation can still proceed.</li>
+<li><strong>Count the products.</strong> Sister chromatids separate, and two nuclei form, each with 46 chromosomes. The cytoplasm does not divide.</li>
+<p>The result is <strong>one binucleate cell</strong> containing 92 chromosomes in total.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>To predict the outcome of a division problem, track nuclear divisions and cytoplasmic divisions separately.</p>
+<p>Early <em>Drosophila</em> embryos undergo 13 rounds of nuclear division without cytokinesis. Starting with one nucleus, and assuming every nucleus divides each round, the number of nuclei after $n$ rounds is $N = 2^n$:</p>
+$$N = 2^{13} = 8192$$
+<p>All these nuclei initially share one cytoplasm, forming a <strong>syncytium</strong>. Membranes later grow inward around the nuclei at the embryo's surface, packaging them into individual cells.</p>
+<p><strong>Try it:</strong> A researcher finds a dividing cell in which chromosomes have separated normally, but vesicles remain scattered instead of gathering at the middle. Which type of cell is this likely to be, and what has probably failed? <em>Reasoning:</em> Vesicle-based division points to a plant cell. The likely problem is in the phragmoplast or in vesicle transport along it. Without a completed cell plate, the cell would probably end up with two nuclei in one cytoplasm.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

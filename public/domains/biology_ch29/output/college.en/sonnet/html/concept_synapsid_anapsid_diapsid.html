@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,38 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="synapsid-anapsid-diapsid">Synapsid Anapsid Diapsid</h2>
-<p>Amniotes—the vertebrates whose eggs are protected by an internal membrane system, freeing them from an aquatic larval stage—diversified early into three lineages distinguished by the pattern of openings, or fenestrae, in the temporal region of the skull behind the eye socket. These openings are not decorative; they mark attachment points and clearance spaces for jaw musculature, so their number and position directly reflect how an animal bites and chews. A <strong>synapsid</strong> skull has a single temporal fenestra low on each side of the skull. An <strong>anapsid</strong> skull has none at all, presenting a solid bony wall behind the orbit. A <strong>diapsid</strong> skull has two fenestrae on each side, one upper and one lower, separated by a bony arch.</p>
-<p>These categories are not just descriptive labels; they are the founding branches of the amniote family tree. Synapsids gave rise to mammals, and the single opening in their skulls is why your own jaw muscles bulge and flex the way they do—modern mammals inherited and elaborated this synapsid architecture, including the further division of the jaw joint that let the jawbone's ancestral elements migrate into the middle ear as tiny hearing ossicles. Diapsids gave rise to the reptile lineage broadly, including lizards, snakes, crocodilians, and—critically—birds, whose skulls retain modified diapsid fenestration. Anapsids were long thought to include turtles, since turtle skulls appear solid-walled, but genetic and detailed fossil evidence now show turtles are nested within the diapsid lineage, having secondarily lost their fenestrae; true anapsids are essentially confined to early Paleozoic reptiles that left no living descendants.</p>
-<p>Applying this to fossil identification is a genuine problem-solving skill: given an unlabeled amniote skull, counting temporal openings and locating them relative to the postorbital and squamosal bones lets you place the specimen on the amniote tree before ever comparing teeth or limbs. This is also a caution against relying on a single trait—turtles look anapsid but are phylogenetically diapsid, so classification claims must be checked against molecular and multiple morphological lines of evidence rather than one visible skull feature alone.</p>
+<p><strong>Temporal fenestrae</strong> are openings in the skull behind the eye socket (orbit) that give jaw muscles room and firm edges for attachment. Amniotes are traditionally grouped by how many of these openings occur on <em>each side</em> of the skull:</p>
+<li><strong>Anapsid</strong> (no openings): the ancestral condition, seen in early amniotes and many extinct "parareptiles."</li>
+<li><strong>Synapsid</strong> (one opening, low on the side): the lineage that includes mammals and their extinct relatives, such as <em>Dimetrodon</em>.</li>
+<li><strong>Diapsid</strong> (two openings, upper and lower): lizards, snakes, crocodilians, dinosaurs, and birds.</li>
+<p>Skull type is a clue to ancestry, but openings can be modified or lost. Turtles have anapsid-looking skulls, yet DNA evidence places them within diapsids, so their solid skull roof is a secondary condition.</p>
+<pre class="mermaid">flowchart TD
+    A["Ancestral amniote (anapsid skull)"] --> S["Synapsids: 1 opening"]
+    A --> R["Sauropsids"]
+    S --> M["Mammals"]
+    R --> P["Parareptiles (many anapsid)"]
+    R --> D["Diapsids: 2 openings"]
+    D --> L["Lizards and snakes"]
+    D --> T["Turtles (openings lost)"]
+    D --> C["Crocodilians and birds"]</pre>
+<p><em>Simplified amniote relationships, showing that the first split is between synapsids and sauropsids, not three equal branches.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A fossil skull has an orbit and, behind it, a single opening bordered below by the cheekbone. Classify it.</p>
+<li>Exclude the orbit and nostril, which are not temporal fenestrae.</li>
+<li>Count temporal openings on one side: one.</li>
+<li>Check its position: low on the side of the skull.</li>
+<p>The animal is a <strong>synapsid</strong>. Even if it looks "reptilian" and sprawled like a lizard, it is more closely related to you than to any lizard.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A bird skull shows no two distinct temporal openings; the region behind the orbit is largely one merged space. A student concludes that birds are synapsids. What is wrong?</p>
+<p><strong>Solution:</strong> The student relied on a single trait in its modified form. Birds descend from theropod dinosaurs, which had two temporal openings. During bird evolution, the bony bars separating the openings and orbit were lost, merging these spaces. Birds are therefore <strong>modified diapsids</strong>.</p>
+<p>Use this strategy for any puzzling skull:</p>
+<li>Count the openings.</li>
+<li>Compare with fossil ancestors.</li>
+<li>Check independent evidence, such as other skeletal traits or DNA.</li>
+<p>When these conflict with the simple count, shared ancestry determines the classification. "Diapsid" names a lineage, including members whose openings have since changed.</p>
+<p><strong>Try it:</strong> A turtle and an early parareptile both lack fenestrae. Does this shared feature show they are close relatives? Explain using the diagram.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

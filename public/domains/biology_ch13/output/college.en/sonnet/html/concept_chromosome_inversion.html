@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromosome Inversion | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromosome-inversion">Chromosome Inversion</h2>
+<p>A <strong>chromosome inversion</strong> is a structural rearrangement in which a chromosome breaks in two places and the segment between the breaks is rotated 180° and reinserted. A paracentric inversion excludes the centromere, so both breaks are in the same arm. A pericentric inversion includes the centromere, with one break in each arm, and can change the relative arm lengths.</p>
+<p>An inversion usually gains or loses little or no DNA, so carriers are often healthy. Problems can arise if a breakpoint disrupts a gene or its regulation, or during meiosis in heterozygotes, who carry one normal and one inverted homolog.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A chromosome has the gene order below, where • is the centromere:</p>
+$$A\;B\;C \bullet D\;E\;F\;G$$
+<p><strong>Classify each rearrangement.</strong></p>
+<li>$A\;B\;C \bullet D\;F\;E\;G$: Segment $E\,F$ is reversed. It does not include the centromere, so this is paracentric.</li>
+<li>$A\;D \bullet C\;B\;E\;F\;G$: Segment $B\,C \bullet D$ is reversed. It includes the centromere, so this is pericentric.</li>
+<p>Notice that the second inversion changes the short arm from three genes to two.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A heterozygote has homologs $\bullet\,A\,B\,C\,D\,E$ and $\bullet\,A\,D\,C\,B\,E$. During meiosis, one crossover occurs between $B$ and $C$. What are the four products?</p>
+<p><strong>Strategy:</strong> To pair gene for gene, one homolog must form a loop against the other. Trace each recombinant chromatid through the crossover point. The two chromatids not involved remain unchanged.</p>
+<p><strong>Solution:</strong></p>
+<p>| Chromatid | Outcome | |---|---| | $\bullet\,A\,B\,C\,D\,E$ | Normal, viable | | $\bullet\,A\,D\,C\,B\,E$ | Inverted, viable | | $\bullet\,A\,B\,C\,D\,A\,\bullet$ | Two centromeres; duplicates $A$, lacks $E$ | | $E\,B\,C\,D\,E$ | No centromere; duplicates $E$, lacks $A$ |</p>
+<p>The chromatid with two centromeres is pulled toward both poles and may break, while the fragment without one is usually lost. Neither recombinant typically yields viable offspring, so inversions appear to suppress recombination. Crossovers still occur, but their products are rarely recovered.</p>
+<p><strong>Extend it:</strong> If 30% of meioses have one such crossover (and the rest have none), and each affects two of four chromatids, the expected fraction of unbalanced products is</p>
+$$0.30 \times \tfrac{1}{2} = 0.15$$
+<p>or 15%. Actual fertility loss can be lower. In females of some species, such as <em>Drosophila</em>, abnormal chromatids are preferentially excluded from the egg.</p>
+<p><strong>Check yourself:</strong> In a pericentric heterozygote, a crossover inside the loop also produces unbalanced chromatids. Why does none have two centromeres? Each homolog's centromere lies <em>within</em> the inverted region, so each recombinant receives exactly one centromere, although it still carries duplications and deletions.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

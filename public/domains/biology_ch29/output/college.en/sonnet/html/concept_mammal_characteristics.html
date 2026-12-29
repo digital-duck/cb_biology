@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mammal-characteristics">Mammal Characteristics</h2>
-<p>Mammals form a class of vertebrates unified by five defining traits: hair (or fur), mammary glands that produce milk, a lower jaw composed of a single bone (the dentary), heterodont diphyodont teeth, and a four-chambered heart. Each trait solves a specific biological problem, and together they explain why mammals can regulate body temperature, feed offspring without relying on external food sources, and sustain high metabolic rates.</p>
-<p>Hair insulates the body, trapping a layer of air that slows heat loss — essential for endothermic ("warm-blooded") animals that generate their own body heat and must conserve it. Mammary glands, found in all female mammals, secrete milk that provides newborns with a complete, immediately available nutrient source; this frees mammalian offspring from needing mature feeding structures or foraging skills at birth. The single-boned lower jaw (versus the multi-boned jaws of reptiles) results from an evolutionary repurposing: bones that once formed the jaw hinge in reptile ancestors were incorporated into the mammalian middle ear (as the malleus and incus), giving mammals both a stronger bite and more acute hearing. Heterodont diphyodont teeth means mammals have differentiated tooth types (incisors, canines, premolars, molars) suited to different tasks — cutting, tearing, grinding — and only two sets across a lifetime (deciduous "baby" teeth, then permanent teeth), unlike reptiles that continuously replace uniform teeth. Finally, a four-chambered heart completely separates oxygenated and deoxygenated blood, enabling efficient double circulation that supports the high, sustained metabolic rate endothermy requires.</p>
-<p><strong>Worked example:</strong> Suppose you find a fossil skull with a single dentary bone and heterodont teeth, but no evidence of soft tissue like hair or mammary glands (which rarely fossilize). Can you classify it as a mammal? Yes — the jaw and tooth structure alone are diagnostic, because they are skeletal traits preserved in the fossil record, unlike soft-tissue features. This is exactly how paleontologists identify early mammals (and mammal-like reptiles, or synapsids) from 200-million-year-old fossils.</p>
-<p><strong>Application:</strong> Use this trait set as a diagnostic checklist. Given an unfamiliar animal, ask: Does it nurse young with milk? Does it have a single jawbone and differentiated teeth? Does its heart have four chambers? If yes to each, classify it as a mammal — a reasoning process paleontologists, veterinarians, and biology students apply directly when identifying specimens.</p>
+<p><strong>Mammals</strong> (class Mammalia) are vertebrates identified by a particular set of traits:</p>
+<li><strong>Hair</strong>, made of keratin, used for insulation, sensing, and camouflage.</li>
+<li><strong>Mammary glands</strong>, which produce milk to nourish the young.</li>
+<li><strong>A single lower jawbone</strong> on each side, the <strong>dentary</strong>. Bones that formed the jaw joint in mammalian ancestors became two of the three middle ear bones.</li>
+<li><strong>Heterodont teeth</strong>, meaning different types (incisors, canines, premolars, molars) specialized for different jobs.</li>
+<li><strong>Diphyodont</strong> tooth replacement, meaning two sets in a lifetime: "baby" teeth and adult teeth. Molars typically erupt only once.</li>
+<li><strong>A four-chambered heart</strong>, which separates oxygen-rich from oxygen-poor blood and supports a high metabolic rate.</li>
+<p>Not every trait is unique to mammals, and some have been modified or lost in particular lineages. Birds, for example, also have four-chambered hearts, which evolved independently.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> An animal lays eggs, has a leathery bill, is covered in fur, and feeds its hatchlings milk. Is it a bird, a reptile, or a mammal?</p>
+<p><strong>Solution:</strong></p>
+<li>Identify the diagnostic traits. Hair (fur) and milk production are found together only in mammals.</li>
+<li>Evaluate the conflicting traits. Egg laying is the ancestral condition for amniotes, so it does not rule out mammals. The bill resembles a duck's only superficially.</li>
+<li>Conclude: it is a mammal, specifically a <strong>monotreme</strong> such as the platypus. Monotremes lack nipples, so the young lap milk from patches of skin.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A paleontologist finds a fossil skull and lower jaw. No soft tissue is preserved. Which features could test whether it came from a mammal?</p>
+<p><strong>Approach:</strong> Hair, mammary glands, and the heart rarely or never fossilize clearly, so focus on bones and teeth.</p>
+<li><strong>Jaw:</strong> Is each half of the lower jaw a single dentary that meets the skull at the squamosal bone? This is strong evidence for a mammal.</li>
+<li><strong>Ear:</strong> Have the small bones behind the jaw joint separated from the jaw to serve hearing?</li>
+<li><strong>Teeth:</strong> Are there distinct tooth types? This supports the diagnosis, but some non-mammalian ancestors were also heterodont.</li>
+<li><strong>Replacement:</strong> Do juvenile and adult specimens indicate only two sets of teeth?</li>
+<p><strong>Try it:</strong> A fossil has varied teeth but several bones in each half of its lower jaw. The best interpretation is a non-mammalian <strong>synapsid</strong>, a relative on or near the line leading to mammals. One mammal-like trait is not enough; classification depends on the combination of evidence.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

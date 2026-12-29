@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,16 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="spore">Spore</h2>
-<p>A spore is a haploid reproductive cell that fungi (and some plants, algae, and bacteria) produce to disperse and propagate. In fungi, spores are typically formed through mitosis of an already-haploid parent, so a single spore, once released, can germinate and grow directly into a new multicellular haploid individual — no fertilization required. This is different from the sexual stage of a fungal life cycle, where two haploid cells fuse to form a diploid cell that later divides by meiosis to produce spores again. Both pathways end in spores, but the mitotic route simply copies the parent's genome, while the meiotic route shuffles genes and creates variation.</p>
-<p><strong>Worked example.</strong> Consider a mold like <em>Rhizopus</em> growing on bread. The visible black dots are clusters where thousands of spores are packed together and ready for release. Each spore carries a haploid genome identical to the parent that produced it, since mitosis preserves genetic content (barring mutation). When a spore lands on a new piece of bread with enough moisture, it germinates: the single cell divides repeatedly, growing into a network of fine threads that spreads across the surface — a fully multicellular, haploid fungal individual. No partner organism or fusion event was needed at any step.</p>
-<p><strong>Problem-solving application.</strong> Suppose a mycologist counts that one cluster releases 50,000 spores, and under controlled lab conditions 2% of spores successfully germinate into new colonies. How many new individuals arise from one cluster?</p>
-<p>Set up the calculation as a straightforward proportion:</p>
-$$
-\text{new colonies} = 50{,}000 \times 0.02 = 1{,}000
-$$
-<p>This kind of reasoning matters in real contexts: agricultural scientists use germination-rate estimates like this to predict how fast a fungal pathogen (e.g., a crop rust) will spread across a field, while brewers and food scientists use the same logic in reverse — calculating how few surviving spores of a contaminant mold can still seed spoilage in a batch. In both cases, the key conceptual move is the same: because each spore is independently capable of producing an entire new haploid organism via mitosis, spore <em>count</em> directly scales with the <em>number</em> of potential new individuals, making spore output a practical proxy for a fungus's reproductive and dispersal capacity.</p>
+<p>A <strong>spore</strong> is a haploid ($n$) reproductive cell that can divide by <strong>mitosis</strong> to form a new haploid individual, without first fusing with another cell. This separates it from a <strong>gamete</strong>, which in animals must fuse with another gamete to continue the life cycle. In multicellular fungi, a germinating spore grows into a network of filaments called a <strong>mycelium</strong>.</p>
+<p>Fungi can make spores in two ways:</p>
+<li><strong>Asexual spores</strong> are produced by mitosis, so they are genetically identical to the parent, barring mutation.</li>
+<li><strong>Sexual spores</strong> are produced by meiosis after two haploid nuclei fuse to form a diploid ($2n$) nucleus. Crossing over and independent assortment give them new allele combinations.</li>
+<p>Spores are typically small, easily dispersed, and often resistant to drying. Plants also produce haploid spores, but plant spores come from meiosis.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>The bread mold <em>Neurospora crassa</em> has $n = 7$ chromosomes. A strain with orange spores is crossed with a mutant strain with white spores, and color is controlled by one gene. Each resulting sac (ascus) holds eight spores. What colors and chromosome numbers do you expect?</p>
+<li><strong>Fusion:</strong> Two haploid nuclei combine, giving $2n = 14$. This nucleus is heterozygous for spore color.</li>
+<li><strong>Meiosis:</strong> Four haploid nuclei form, each with $n = 7$. The two alleles segregate, so two nuclei carry the orange allele and two carry the white allele.</li>
+<li><strong>Mitosis:</strong> Each nucleus divides once, giving eight spores.</li>
+<p>The result is <strong>4 orange and 4 white spores</strong>, each with 7 chromosomes. A single ascus therefore displays Mendelian segregation directly.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher finds a mold colony that resists an antifungal drug. She collects thousands of its asexual spores and grows them on drug-containing medium. Nearly all grow. She then crosses the colony with a sensitive strain, and about half of the sexual spores grow on the drug. What can she conclude?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Asexual spores come from mitosis, so they copy the parent's genotype. Their growth shows that resistance is stably inherited.</li>
+<li>In the cross, meiosis separates the alleles from the two parents. A $1:1$ ratio of resistant to sensitive spores is the pattern expected for <strong>a single nuclear gene</strong>.</li>
+<li>Because spores are haploid, no second allele can mask the first. Each spore's phenotype directly reflects the allele it carries, even if that allele would be recessive in a diploid.</li>
+<p><strong>Check your understanding:</strong> If resistance instead required particular alleles at two unlinked genes, what fraction of sexual spores would resist? Each required allele is inherited with probability $\frac{1}{2}$, so the answer is $\frac{1}{2} \times \frac{1}{2} = \frac{1}{4}$.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

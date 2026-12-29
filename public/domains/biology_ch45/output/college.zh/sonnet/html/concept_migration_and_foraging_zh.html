@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Migration And Foraging | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="migration-and-foraging">Migration And Foraging</h2>
+<p><strong>迁徙</strong>（migration）是动物在繁殖地与越冬地等区域之间进行的周期性长距离移动，常由日照长度等信号触发。<strong>觅食</strong>（foraging）是搜寻、获取和处理食物的行为。<strong>最优觅食理论</strong>（optimal foraging theory）假设，自然选择倾向于使单位时间净能量收益较高的觅食策略。两者紧密相连：迁徙靠脂肪供能，而脂肪要靠途中觅食积累。</p>
+<p>食物常呈斑块状分布。动物在一个斑块中停留越久，剩下的食物越少，收益增长越慢。<strong>边际值定理</strong>指出：当此刻的瞬时收益率降到整个环境的平均收益率时，就应离开。</p>
+<h3 id="例题">例题</h3>
+<p>一只鸟在斑块中觅食 $t$ 分钟可获能量 $G(t)=\dfrac{100t}{t+2}$（单位：J），飞到下一斑块需 $T=8$ 分钟。停留多久最合适？（忽略能量消耗）</p>
+<p>应比较的是平均收益率 $R=\dfrac{G(t)}{T+t}$：</p>
+<p>| 停留时间 $t$（分钟） | 获得能量（J） | $R$（J/分钟） | |---|---|---| | 2 | 50.0 | 5.00 | | 4 | 66.7 | <strong>5.56</strong> | | 8 | 80.0 | 5.00 |</p>
+<p>最优停留时间为 4 分钟（对此类函数，$t^<em>=\sqrt{2T}$）。走得太早，浪费了路上的投入；走得太晚，则是在贫化的斑块里耗时间。若斑块间距变大，使 $T=18$，则 $t^</em>=6$ 分钟：<strong>路途越远，越应久留</strong>。</p>
+<pre class="mermaid">flowchart LR
+    A["繁殖地"] --> B["秋季迁徙"]
+    B --> C["中途停歇地：觅食积累脂肪"]
+    C --> D{"能量储备足够吗"}
+    D -- "否" --> C
+    D -- "是" --> E["继续飞行"]
+    E --> F["越冬地"]
+    F -- "春季返回" --> A</pre>
+<p><em>图：迁徙周期中，停歇地的觅食决定鸟类何时能继续启程。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p>一只候鸟要不间断飞越 1000 km 海面，飞行速度 50 km/h，耗能 8 kJ/h。脂肪供能约 39 kJ/g。它现有脂肪 1.0 g，在停歇地每天净增 0.5 g。至少要停留几天？</p>
+<li>飞行时间：$1000/50=20$ h</li>
+<li>所需能量：$20\times 8=160$ kJ</li>
+<li>所需脂肪：$160/39\approx 4.1$ g</li>
+<li>停留时间：$(4.1-1.0)/0.5=6.2$ 天，即按整天计至少 <strong>7 天</strong></li>
+<p><strong>思考：</strong> 若逆风使地速降为 40 km/h 而耗能率不变，需多少脂肪？（飞行 25 h，需 200 kJ，约 5.1 g。）可见停歇地食物减少或天气恶化，都可能使迁徙失败，因此保护停歇地与保护繁殖地同样重要。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

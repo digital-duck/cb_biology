@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anaerobic Cellular Respiration | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="anaerobic-cellular-respiration">Anaerobic Cellular Respiration</h2>
+<p><strong>无氧呼吸</strong>是某些原核生物进行的一种呼吸方式：电子仍沿电子传递链传递，但<strong>最终电子受体是氧气以外的无机分子</strong>。电子传递过程中建立质子梯度，再由 ATP 合酶合成 ATP。它不同于发酵：发酵不依赖电子传递链，只靠底物水平磷酸化产生 ATP。</p>
+<p>| 类型 | 电子受体 → 产物 | $E^{\circ\prime}$（V） | |---|---|---| | 有氧呼吸（对照） | $\mathrm{O_2 \to H_2O}$ | $+0.82$ | | 反硝化 | $\mathrm{NO_3^- \to NO_2^-}$ | $+0.42$ | | 硫酸盐还原 | $\mathrm{SO_4^{2-} \to HS^-}$ | $-0.22$ | | 产甲烷 | $\mathrm{CO_2 \to CH_4}$ | $-0.24$ |</p>
+<p>受体的标准还原电位 $E^{\circ\prime}$ 越高，电子从 NADH 传给它时释放的能量越多。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 以 NADH（$E^{\circ\prime}=-0.32\ \mathrm{V}$）为电子供体，比较以 $\mathrm{O_2}$ 和 $\mathrm{NO_3^-}$ 为受体时释放的自由能。</p>
+<p><strong>解：</strong> 使用 $\Delta G^{\circ\prime}=-nF\Delta E^{\circ\prime}$，其中 $n=2$，$F=96.5\ \mathrm{kJ\,V^{-1}\,mol^{-1}}$，$\Delta E^{\circ\prime}=E^{\circ\prime}_{\text{受体}}-E^{\circ\prime}_{\text{供体}}$。</p>
+<li>氧气：$\Delta E^{\circ\prime}=1.14\ \mathrm{V}$，$\Delta G^{\circ\prime}\approx -220\ \mathrm{kJ/mol}$</li>
+<li>硝酸盐：$\Delta E^{\circ\prime}=0.74\ \mathrm{V}$，$\Delta G^{\circ\prime}\approx -143\ \mathrm{kJ/mol}$</li>
+<p><strong>结论：</strong> 硝酸盐呼吸释放的能量约为有氧呼吸的 65%。因此，兼性厌氧菌在有氧时通常优先利用氧气，缺氧后才转向硝酸盐。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一块农田施用硝酸盐肥料后遭雨水长期浸泡，土壤中的氮含量明显下降。如何解释？应采取什么措施？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>判断环境：</strong> 积水使氧气扩散受阻，微生物消耗完残余氧气后，土壤变为缺氧环境。</li>
+<li><strong>确定受体：</strong> 硝酸盐充足，且在表中其电位仅次于氧气，反硝化细菌便以它为电子受体。</li>
+<li><strong>追踪产物：</strong> 完全反硝化的总反应为</li>
+$$\mathrm{5C_6H_{12}O_6+24NO_3^-+24H^+\to 30CO_2+12N_2+42H_2O}$$
+<p>生成的 $\mathrm{N_2}$ 逸入大气，植物无法直接利用。硝酸盐随水淋失也可能是原因之一，需加以区分。</p>
+<li><strong>提出对策：</strong> 改善排水以恢复通气，并避免在大雨前施肥。</li>
+<p><strong>自测：</strong> 若缺氧沉积物中同时存在 $\mathrm{NO_3^-}$ 和 $\mathrm{SO_4^{2-}}$，哪一种会先被大量消耗？请计算硫酸盐的 $\Delta G^{\circ\prime}$ 加以说明。（提示：结果约为 $-19\ \mathrm{kJ/mol}$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

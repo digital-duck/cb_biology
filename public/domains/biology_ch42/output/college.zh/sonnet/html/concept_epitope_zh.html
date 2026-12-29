@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Epitope | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="epitope-表位">Epitope（表位）</h2>
+<p><strong>表位</strong>（又称抗原决定簇）是抗原上被抗体、B细胞受体或T细胞受体特异性识别的一小部分。一个蛋白质抗原通常带有多个不同的表位，因此能激活多种淋巴细胞克隆。免疫系统识别的并不是"整个病原体"，而是这些局部的分子特征。</p>
+<p>B细胞和T细胞"看"表位的方式不同：</p>
+<p>| 特征 | B细胞／抗体表位 | T细胞表位 | |---|---|---| | 识别对象 | 天然抗原表面 | 由MHC分子呈递的肽段（经典情形） | | 结构类型 | <strong>线性</strong>（连续氨基酸）或<strong>构象性</strong>（折叠后才靠在一起） | 线性肽段 | | 典型长度 | 接触面约含15–20个残基 | MHC I类：约8–10个；MHC II类：约13–25个 |</p>
+<h3 id="例题-判断表位类型">例题：判断表位类型</h3>
+<p><strong>问题：</strong> 抗体X和Y都能结合某病毒的天然蛋白。将蛋白加热并用SDS和还原剂处理后，X仍能结合，Y不能。两者的表位各属于哪一类？</p>
+<p><strong>分析：</strong> 变性和还原会破坏蛋白质的高级结构和二硫键，但不会切断肽键，所以氨基酸序列保持不变。</p>
+<li>X仍能结合，说明它识别的是<strong>线性表位</strong>。</li>
+<li>Y失去结合能力，说明它很可能识别<strong>构象性表位</strong>。</li>
+<p><strong>应用提示：</strong> 检测变性样品的蛋白质印迹（Western blot）适合用抗体X；若用抗体Y，即使目标蛋白存在，也可能出现假阴性。</p>
+<h3 id="解题应用-定位t细胞表位">解题应用：定位T细胞表位</h3>
+<p><strong>问题：</strong> 一个蛋白含99个氨基酸。研究者合成一组长15、相邻肽段重叠11个残基的肽，用来寻找CD4⁺ T细胞表位。需要多少条肽？若只有覆盖第41–55位和第45–59位的两条肽引起反应，表位最可能在哪里？</p>
+<p><strong>第一步：计算肽段数。</strong> 相邻肽段的起点相差 $15-11=4$ 个残基，因此</p>
+$$N=\frac{99-15}{4}+1=22$$
+<p><strong>第二步：寻找重叠区。</strong> 两条阳性肽共有第45–55位，共11个残基。</p>
+<p><strong>第三步：得出结论。</strong> 关键表位很可能位于第45–55位之内。MHC II类分子的结合核心约为9个氨基酸，可进一步合成截短肽或逐个替换残基，确定哪些位点不可缺少。</p>
+<p><strong>延伸思考：</strong> 如果两种病原体含有相同或结构相似的表位，针对其中一种产生的抗体可能也结合另一种，这称为<strong>交叉反应</strong>。它可能带来交叉保护，也可能干扰血清学诊断。因此，设计疫苗时常选择保守且能诱导保护性反应的表位；设计诊断试剂时，则应优先选择目标病原体特有的表位。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

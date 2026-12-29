@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Competitive Exclusion Principle | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="competitive-exclusion-principle-竞争排斥原理">Competitive Exclusion Principle（竞争排斥原理）</h2>
+<p><strong>定义</strong>：竞争排斥原理（又称高斯原理）指出，当两个物种占据完全相同的生态位、争夺同一种有限资源时，它们无法无限期地稳定共存。只要其中一方在利用资源上略占优势，另一方的种群最终就会在该环境中消失。</p>
+<p>这里的<strong>生态位</strong>不只是栖息地，还包括食物类型、取食时间、活动空间和耐受条件等。原理成立的前提是：资源有限、环境稳定且均一，并且没有持续的外来个体补充。“排斥”指局部消失，不一定是全球灭绝；胜出的原因也不一定是直接打斗，往往只是一方能在更低的资源水平下继续增长。</p>
+<p><strong>实例分析</strong>：高斯（G. F. Gause）用两种草履虫做实验，以细菌为食物。</p>
+<li>单独培养时，双小核草履虫（<em>Paramecium aurelia</em>）和大草履虫（<em>P. caudatum</em>）都呈逻辑斯谛增长，并稳定在各自的环境容纳量附近。</li>
+<li>混合培养时，两者起初都增长；随着食物变得紧张，大草履虫数量持续下降，最终消失，双小核草履虫胜出。</li>
+<li>若把大草履虫与绿草履虫（<em>P. bursaria</em>）混养，两者却能共存：绿草履虫体内有共生藻类，可以在缺氧的试管底部取食酵母，大草履虫则主要在上层取食细菌。</li>
+<pre class="mermaid">flowchart TD
+    A["两个物种争夺有限资源"] --> B{"生态位是否完全相同？"}
+    B -->|是| C["竞争力较强者胜出"]
+    C --> D["另一物种局部消失"]
+    B -->|否| E["可能发生资源分配"]
+    E --> F["种间竞争减弱，可能稳定共存"]</pre>
+<p><em>图：根据生态位重叠情况判断竞争结果。</em></p>
+<p><strong>解题应用</strong>：</p>
+<p>> 某湖中两种浮游植物 X 和 Y 都只受磷限制。单独培养达到稳定时，X 使水中磷浓度降至 $0.2\ \mu\text{mol/L}$，Y 降至 $0.8\ \mu\text{mol/L}$。两者混合后结果如何？</p>
+<p><strong>思路</strong>：</p>
+<li><strong>确认条件</strong>：两者受同一种资源限制，并假设环境稳定均一、两者死亡损失相当稳定。</li>
+<li><strong>比较最低需求</strong>：稳定时的剩余磷浓度，就是该物种维持种群所需的最低水平（常记为 $R^*$）。</li>
+<li><strong>推断</strong>：X 能把磷压到 $0.2\ \mu\text{mol/L}$，低于 Y 维持种群所需的 $0.8\ \mu\text{mol/L}$。此时 Y 的死亡速率超过增长速率，因此 <strong>X 排斥 Y</strong>。初始数量会影响过程快慢，但在上述假设下不改变结局。</li>
+<p><strong>延伸思考</strong>：如果野外观察到 X 和 Y 长期共存，不应直接断定原理错误，而应检查哪个前提不成立。例如：是否还存在第二种限制资源（如氮或硅）？水温是否随季节波动，使优势方轮换？是否有捕食者优先取食 X？每个假设都可以通过控制变量实验来检验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

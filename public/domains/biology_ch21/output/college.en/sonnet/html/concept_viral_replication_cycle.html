@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="viral-replication-cycle">Viral Replication Cycle</h2>
-<p>A virus is not alive in the way a bacterium is—it carries no ribosomes, no metabolism, no means of copying itself. Instead, it functions as a set of instructions packaged in a protein shell, and it depends entirely on hijacking a host cell's machinery to reproduce. The viral replication cycle is the six-step sequence by which this hijacking happens: attachment, entry, uncoating, replication, assembly, and egress.</p>
-<p><strong>Attachment</strong> begins when surface proteins on the virus bind to specific receptor molecules on the host cell membrane—a lock-and-key interaction that explains why viruses are often species- and tissue-specific (influenza binds receptors on respiratory epithelial cells; HIV targets CD4 receptors on immune cells). <strong>Entry</strong> follows, as the virus crosses the cell membrane either by membrane fusion or by being engulfed by the cell. Once inside, <strong>uncoating</strong> strips away the protein capsid, releasing the viral genome (DNA or RNA) into the cell interior. <strong>Replication</strong> is the core hijacking step: the virus redirects host enzymes, ribosomes, and nucleotides to copy its genome and translate its proteins. <strong>Assembly</strong> then packages newly made genomes and capsid proteins into complete virions. Finally, <strong>egress</strong> releases these virions—either by bursting the cell (which kills the host cell) or by budding through the membrane (which can leave the cell alive but damaged).</p>
-<p><strong>Worked example:</strong> Consider influenza. Hemagglutinin proteins on the viral surface attach to sialic acid receptors on a respiratory cell (attachment). The virus enters the cell, and an acidic trigger inside releases the viral RNA into the cell interior (entry, uncoating). The virus commandeers the host's polymerase and ribosomes to replicate its genome and synthesize viral proteins (replication). New viral components self-assemble near the cell membrane (assembly), and mature virions bud outward, acquiring an envelope from the host membrane as they exit (egress).</p>
-<p><strong>Problem-solving application:</strong> This cycle is the map for antiviral drug design—each step is a potential target. Oseltamivir (Tamiflu) blocks neuraminidase, an enzyme needed for egress, trapping new virions on the cell surface. If a novel virus emerges, ask: which step is most druggable and least likely to harm host-cell function? Blocking attachment or entry often minimizes side effects, since it acts before the virus enters host cells at all—this reasoning underlies drugs like maraviroc, which blocks HIV's entry receptor.</p>
+<p><strong>Definition.</strong> The viral replication cycle is the sequence by which a virus, which cannot reproduce on its own, uses a host cell to make new virus particles, called virions. The steps are <strong>attachment</strong> (viral surface proteins bind specific host receptors), <strong>entry</strong> (the virus or its genome gets into the cell), <strong>uncoating</strong> (the genome is released from its protein shell, the capsid), <strong>replication</strong> (the genome is copied and viral proteins are made), <strong>assembly</strong> (genomes are packaged into new capsids), and <strong>egress</strong> (new virions leave by bursting the cell or budding from it).</p>
+<p>Because attachment requires a matching receptor, receptors largely determine which cells a virus can infect. The type of genome affects which copying tools are needed. Many DNA viruses can use the host's enzymes, while others, including RNA viruses, must supply or encode their own.</p>
+<pre class="mermaid">flowchart LR
+    A[Attachment] --> B[Entry]
+    B --> C[Uncoating]
+    C --> D[Replication and protein synthesis]
+    D --> E[Assembly]
+    E --> F[Egress]
+    F -.new virions infect other cells.-> G[Next host cell]</pre>
+<p><em>The six stages of viral replication, followed by spread to a new cell.</em></p>
+<p><strong>Worked example.</strong> A culture receives $1 \times 10^{4}$ infectious virions, and each one infects a separate cell. Each infected cell releases 100 infectious virions after one 8-hour cycle. If uninfected cells remain plentiful and every new virion infects one, how many virions exist after 24 hours?</p>
+<p>Twenty-four hours allows $24/8 = 3$ cycles, so</p>
+$$N = 1 \times 10^{4} \times 100^{3} = 1 \times 10^{10}.$$
+<p>Real yields are lower because many virions never infect a cell and susceptible cells run out.</p>
+<p><strong>Problem-solving application.</strong> To predict how a drug works, match its target to a stage. Suppose a researcher adds compound X to infected cultures at different times. It blocks infection when added with the virus, but has no effect when added 2 hours later, after the virus is known to have entered cells. Replication, assembly, and egress still lie ahead at that point, so X probably does not target them. It most likely blocks an early stage. To narrow this down, follow the virus through the steps in order. If X prevents virions from binding to cells, it targets attachment. If virions bind normally but fail to get in, it targets entry. If they get in but their genomes stay enclosed, it targets uncoating.</p>
+<p><strong>Try it:</strong> A drug leaves viral genomes and proteins at normal levels inside cells, yet few particles appear outside. Which stages are suspect? <em>(Assembly or egress. Looking for complete particles inside the cells would tell them apart: if present, egress is blocked.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

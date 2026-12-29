@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acute Vs Chronic Infection | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="acute-vs-chronic-infection">Acute Vs Chronic Infection</h2>
+<p>Viral infections can be classified by <strong>persistence</strong>: how long the virus stays in the body. An <strong>acute</strong> infection is cleared by the immune system, usually within a few weeks, as with influenza or a common cold. A <strong>chronic</strong> infection is not cleared, so the virus continues replicating for months or years, as with HIV or many cases of hepatitis B and C. Either kind can occur without symptoms. Symptoms describe how the person feels, whereas acute and chronic describe how long the virus lasts.</p>
+<pre class="mermaid">flowchart TD
+    A[Virus infects host] --> B[Viral replication rises]
+    B --> C{Immune system clears virus?}
+    C -->|Yes| D[Acute: resolved]
+    C -->|No| E[Chronic: virus persists]
+    E --> F[May be silent for years]
+    E --> G[May cause progressive damage]</pre>
+<p><em>Whether the immune response clears the virus determines whether an infection is acute or becomes chronic.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A patient's blood is tested for hepatitis B. One test detects a protein on the virus's surface, and another detects the protective antibody against that protein. By convention, if the viral protein persists for more than six months, the infection is chronic.</p>
+<p>| Time | Viral surface protein | Antibody against it | |---|---|---| | Month 0 | Positive | Negative | | Month 8 | Positive | Negative |</p>
+<p>The viral protein is still present after eight months, and no protective antibody has appeared, so the infection is chronic. This is true even if the patient feels completely well. Had month 8 shown a negative protein test and a positive antibody test, the infection would have been acute and resolved.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>To classify an unfamiliar case, ask three questions in order:</p>
+<li><strong>Is the virus still present?</strong> Look for viral proteins or genetic material. Antibodies alone may only show past exposure or vaccination.</li>
+<li><strong>For how long?</strong> Compare repeated tests over time.</li>
+<li><strong>Are there symptoms?</strong> Record this separately.</li>
+<p><strong>Try it:</strong> A person with no symptoms is positive for antibodies against hepatitis C. Are they chronically infected?</p>
+<p><strong>Solution:</strong> You cannot tell yet. The antibodies show exposure, but the virus may have been cleared. Test for the virus's genetic material. A negative result (confirmed if recent exposure is possible) indicates no current infection. A positive result shows current infection, and if it persists beyond six months, the infection is chronic. This matters because antiviral drugs can cure most chronic hepatitis C before serious liver damage occurs.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

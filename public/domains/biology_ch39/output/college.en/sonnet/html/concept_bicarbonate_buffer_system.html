@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bicarbonate Buffer System | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bicarbonate-buffer-system">Bicarbonate Buffer System</h2>
+<p><strong>Definition.</strong> The bicarbonate buffer system is the reversible reaction that links dissolved carbon dioxide to bicarbonate and hydrogen ions:</p>
+$$\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}$$
+<p>The enzyme carbonic anhydrase, abundant in red blood cells, greatly speeds the first step. In systemic tissues, CO₂ diffuses into these cells and is converted to $\mathrm{HCO_3^-}$ and $\mathrm{H^+}$. Hemoglobin binds much of the $\mathrm{H^+}$, while $\mathrm{HCO_3^-}$ moves into the plasma in exchange for $\mathrm{Cl^-}$ (the chloride shift). About 70% of CO₂ travels this way. In the lungs, the process reverses and CO₂ is exhaled.</p>
+<p>As a buffer, $\mathrm{HCO_3^-}$ absorbs added acid, while $\mathrm{H_2CO_3}$, replenished from CO₂, releases $\mathrm{H^+}$ to counter added base. Blood pH follows the Henderson–Hasselbalch equation:</p>
+$$\mathrm{pH} = 6.1 + \log\frac{[\mathrm{HCO_3^-}]}{0.03 \times P_{\mathrm{CO_2}}}$$
+<p>with bicarbonate in mmol/L and $P_{\mathrm{CO_2}}$ in mmHg. The lungs regulate $P_{\mathrm{CO_2}}$ within minutes; the kidneys regulate $\mathrm{HCO_3^-}$ over hours to days.</p>
+<pre class="mermaid">flowchart LR
+    A["CO2 from tissues"] -->|"carbonic anhydrase"| B["H2CO3 in red cell"]
+    B --> C["H+"]
+    B --> D["HCO3-"]
+    C --> E["Bound by hemoglobin"]
+    D --> F["Plasma, exchanged for Cl-"]</pre>
+<p><em>CO₂ loading in systemic capillaries; these steps reverse in the lungs.</em></p>
+<p><strong>Worked example.</strong> A healthy person has $[\mathrm{HCO_3^-}] = 24$ mmol/L and $P_{\mathrm{CO_2}} = 40$ mmHg. Find the blood pH.</p>
+<li>Dissolved CO₂: $0.03 \times 40 = 1.2$ mmol/L.</li>
+<li>Ratio: $24 / 1.2 = 20$.</li>
+<li>$\mathrm{pH} = 6.1 + \log 20 = 6.1 + 1.30 = 7.40$.</li>
+<p>Although 6.1 is well below blood pH, the buffer works well because the body is an <em>open</em> system that can adjust both components.</p>
+<p><strong>Problem-solving application.</strong> A patient has pH 7.25, $P_{\mathrm{CO_2}} = 26$ mmHg, and $[\mathrm{HCO_3^-}] = 11$ mmol/L. What is happening?</p>
+<li><strong>Classify the pH.</strong> It is below the normal range of 7.35–7.45, indicating acidosis.</li>
+<li><strong>Find the cause.</strong> Low bicarbonate lowers pH, so this is <em>metabolic</em> acidosis. Possible causes include diabetic ketoacidosis or severe diarrhea.</li>
+<li><strong>Check compensation.</strong> Low $P_{\mathrm{CO_2}}$ would raise pH, so it is not the cause. It shows that the patient is hyperventilating to compensate.</li>
+<li><strong>Verify.</strong> $11 / (0.03 \times 26) = 14.1$, and $6.1 + \log 14.1 = 7.25$.</li>
+<p>The compensation is only partial because pH remains abnormal. Try the reverse case: predict what prolonged hypoventilation does to $P_{\mathrm{CO_2}}$, pH, and the kidneys' handling of bicarbonate. (Answer: $P_{\mathrm{CO_2}}$ rises, pH falls, and the kidneys retain more $\mathrm{HCO_3^-}$.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

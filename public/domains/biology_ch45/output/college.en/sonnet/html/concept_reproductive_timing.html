@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reproductive Timing | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="reproductive-timing">Reproductive Timing</h2>
+<p><strong>Reproductive timing</strong> is the age or size at which an organism begins to breed. It involves a life-history tradeoff. Breeding <strong>early</strong> lowers the risk of dying before reproducing and lets offspring start reproducing sooner, so descendants multiply faster. Delaying leaves more time and energy for growth, and in many fish, reptiles, and plants, larger bodies produce far more offspring. Natural selection favors whichever timing leaves descendants at the higher rate.</p>
+<p>Two quantities help compare strategies. <strong>Net reproductive rate</strong> is $R_0 = \sum l_x m_x$, where $l_x$ is the probability of surviving to age $x$ and $m_x$ is the number of daughters produced at that age. If females breed only once, at age $T$, the population's yearly growth factor is $\lambda = R_0^{1/T}$.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A fish population has two genotypes. Each female breeds once, and half of all newborns survive to age 1.</p>
+<li><strong>Early breeders</strong> reproduce at age 1, producing 4 daughters.</li>
+<li><strong>Late breeders</strong> reproduce at age 2, producing 20 daughters. Their survival from age 1 to age 2 is $s = 0.8$.</li>
+<p>For early breeders, $R_0 = 0.5 \times 4 = 2$, so $\lambda = 2$.</p>
+<p>For late breeders, $R_0 = 0.5 \times 0.8 \times 20 = 8$, so $\lambda = \sqrt{8} \approx 2.83$.</p>
+<p>Delayed breeding wins: the gain in fecundity outweighs both the added mortality and the longer wait.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Commercial fishing begins removing larger, older fish, reducing $s$ to 0.3. Which genotype is now favored, and at what value of $s$ do the two tie?</p>
+<p><strong>Solution:</strong> For late breeders, $R_0 = 0.5 \times 0.3 \times 20 = 3$, so $\lambda = \sqrt{3} \approx 1.73$. This is below the early breeders' $\lambda = 2$, so early breeding is now favored.</p>
+<p>Notice the trap: late breeders still have the higher $R_0$ (3 versus 2). However, $R_0$ measures growth <em>per generation</em>, and their generations take twice as long. Compare strategies over the same time unit.</p>
+<p>To find the tie point, set the growth factors equal:</p>
+$$\sqrt{0.5 \times s \times 20} = 2 \quad\Rightarrow\quad 10s = 4 \quad\Rightarrow\quad s = 0.4$$
+<p>Late breeding is favored when $s > 0.4$, and early breeding when $s < 0.4$.</p>
+<p><strong>Interpretation:</strong> High adult mortality tends to select for earlier maturity, often at smaller size. If this difference is heritable, heavy size-selective fishing can cause a population to evolve in that direction. Fishing restrictions may not quickly reverse the change, so managers should monitor age and size at maturity as well as total catch.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

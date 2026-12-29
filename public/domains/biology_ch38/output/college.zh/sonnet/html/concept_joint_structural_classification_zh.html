@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joint Structural Classification | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="joint-structural-classification-关节的结构分类">Joint Structural Classification（关节的结构分类）</h2>
+<h3 id="定义">定义</h3>
+<p>关节（joint 或 articulation）是骨与骨（或骨与软骨、骨与牙）相连接的部位。<strong>结构分类</strong>只看两个解剖学特征：</p>
+<li>骨之间由<strong>什么组织连接</strong>；</li>
+<li>是否存在<strong>关节腔</strong>（充有液体的腔隙）。</li>
+<p>| 类型 | 连接物质 | 关节腔 | 亚型与实例 | |---|---|---|---| | 纤维关节 | 致密结缔组织 | 无 | 骨缝（颅缝）、韧带联合（胫腓远端）、嵌合（牙与牙槽） | | 软骨关节 | 透明软骨或纤维软骨 | 无 | 软骨结合（骺板）、纤维软骨联合（耻骨联合、椎间盘） | | 滑膜关节 | 由关节囊和韧带连接，骨端覆有关节软骨 | <strong>有</strong> | 膝、肩、肘、髋 |</p>
+<p>注意区分结构分类与<strong>功能分类</strong>。后者按活动度分为不动关节、微动关节和可动关节。两者相关，但并非一一对应。</p>
+<pre class="mermaid">flowchart TD
+    A["观察一个关节"] --> B{"有关节腔吗？"}
+    B -->|有| C["滑膜关节"]
+    B -->|无| D{"靠什么连接？"}
+    D -->|致密结缔组织| E["纤维关节"]
+    D -->|软骨| F["软骨关节"]</pre>
+<p><em>图：关节结构分类的两步判断流程。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>题目：</strong> 相邻两个椎体之间由椎间盘相连，属于哪一类关节？</p>
+<p><strong>解题步骤：</strong></p>
+<li><strong>查关节腔：</strong> 椎体与椎间盘之间没有滑液腔，因此排除滑膜关节。</li>
+<li><strong>查连接物质：</strong> 椎间盘的外层纤维环主要由纤维软骨构成，内部为胶状的髓核；椎体表面还覆有透明软骨终板。</li>
+<li><strong>结论：</strong> 这是<strong>软骨关节</strong>中的<strong>纤维软骨联合</strong>。功能上属于微动关节，单个关节活动很小，但整条脊柱累加后可以大幅弯曲。</li>
+<p><strong>易错点：</strong> 不要因为“脊柱能动”就判定为滑膜关节。相邻椎骨的上下关节突之间确实另有滑膜关节，但那是另一处连接。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 一名14岁运动员膝部受伤。X线片显示股骨远端有一条透亮带，队友认为是“骨折线”。应如何分析？</p>
+<li><strong>识别结构：</strong> 青少年长骨两端的骺板是透明软骨。软骨在X线下比骨透亮，因此正常骺板可呈现为一条“缝”。</li>
+<li><strong>分类：</strong> 骺板连接骨骺与干骺端，属于<strong>软骨结合</strong>，功能上为不动关节。</li>
+<li><strong>预测变化：</strong> 生长结束后，骺板骨化为骺线，称为骨性结合。</li>
+<li><strong>临床判断：</strong> 透亮带本身不能证明骨折，但骺板是生长期骨骼的薄弱处，确实可能受损。应结合压痛部位、带的宽度是否异常、有无错位以及对侧影像综合判断。</li>
+<p><strong>自测：</strong> 下列关节各属哪类？(a) 颅骨冠状缝；(b) 肩关节；(c) 第一肋与胸骨柄的连接。</p>
+<p><strong>答案：</strong> (a) 纤维关节；(b) 滑膜关节；(c) 软骨关节（软骨结合）。第2至第7胸肋关节通常为滑膜关节，所以不能一概而论。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

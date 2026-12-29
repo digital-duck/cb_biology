@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="prokaryotic-cell-structure">Prokaryotic Cell Structure</h2>
-<p>Prokaryotic cells — bacteria and archaea — are the simplest and oldest known form of cellular life, lacking a nucleus and membrane-bound organelles. Everything a prokaryote needs to survive, grow, and reproduce is packed into a single compartment enclosed by a plasma membrane, a phospholipid bilayer that controls what enters and exits the cell. Inside is the cytoplasm, a gel-like fluid containing enzymes, nutrients, and ribosomes — the molecular machines that translate mRNA into protein. Because prokaryotes have no nucleus, their genetic material is not sealed off; instead, a single circular chromosome of double-stranded DNA sits in a region called the nucleoid, loosely organized but not membrane-bound.</p>
-<p>Several structures are optional, appearing only in some species, but each confers a specific survival advantage. A rigid cell wall (made of peptidoglycan in bacteria) maintains shape and resists osmotic pressure. A capsule — a sticky outer layer of polysaccharide — can shield the cell from a host immune system or help it adhere to surfaces, which is why capsulated strains of bacteria like <em>Streptococcus pneumoniae</em> are often more virulent than uncapsulated ones. Flagella are whip-like appendages that rotate to propel the cell toward nutrients or away from toxins. Pili are shorter, hair-like projections used for attachment and, in some cases, for transferring genetic material between cells (conjugation). Finally, many prokaryotes carry plasmids — small, circular DNA molecules separate from the chromosome — which often carry genes for antibiotic resistance or other adaptive traits and can be exchanged between cells independently of normal reproduction.</p>
-<p>This modularity has direct problem-solving relevance in medicine and biotechnology. Suppose a hospital lab isolates a bacterium and needs to predict whether antibiotic-resistance genes might spread to other patients' infections. The key structural clue is the plasmid: because plasmids replicate independently and transfer via pili during conjugation, resistance genes carried on a plasmid can spread between different bacterial species far faster than mutations in the chromosomal DNA. A microbiologist observing pili and confirming plasmid DNA (rather than chromosomal integration) would correctly predict rapid, cross-species spread of resistance — informing isolation protocols and antibiotic choice. Recognizing which structure carries which function turns cell anatomy into a diagnostic and predictive tool, not just a labeling exercise.</p>
+<p>A <strong>prokaryotic cell</strong> is a cell that lacks a membrane-bound nucleus and, generally, membrane-bound organelles. Bacteria and archaea are prokaryotes. All have a <strong>plasma membrane</strong>, which controls what enters and leaves; <strong>cytoplasm</strong>, where most metabolism occurs; a <strong>nucleoid</strong>, the region holding the (usually single, circular) DNA chromosome; and <strong>ribosomes</strong> (70S), which build proteins.</p>
+<p>Other structures vary among species. A <strong>cell wall</strong> (made of peptidoglycan in bacteria) resists osmotic bursting. A <strong>capsule</strong>, a sticky outer layer, helps cells adhere, avoid drying out, and evade immune cells. <strong>Flagella</strong> rotate to propel the cell. <strong>Pili</strong> are thin protein filaments used for attachment or, in the case of sex pili, DNA transfer. <strong>Plasmids</strong> are small, extra DNA circles that often carry useful genes, such as those for antibiotic resistance.</p>
+<pre class="mermaid">flowchart TD
+    A[Prokaryotic cell] --> B[Core structures]
+    A --> C[Variable structures]
+    B --> D[Plasma membrane and cytoplasm]
+    B --> E[Nucleoid and ribosomes]
+    C --> F[Cell wall and capsule]
+    C --> G[Flagella and pili]
+    C --> H[Plasmids]</pre>
+<p><em>Core prokaryotic structures compared with those found only in some species.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A bacterium is placed in distilled water with penicillin, which blocks peptidoglycan cross-linking. What happens if the cell is actively growing?</p>
+<p><strong>Solution:</strong></p>
+<li>Distilled water is hypotonic, so water enters the cell by osmosis.</li>
+<li>A growing cell must cut and rebuild its wall. With cross-linking blocked, the new wall is weak.</li>
+<li>The plasma membrane alone cannot withstand the internal pressure, so the cell swells and bursts (lyses).</li>
+<p>A nongrowing cell would be much less affected, because penicillin disrupts wall <em>construction</em> rather than dissolving existing wall.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>To predict the effect of a mutation or drug, ask three questions: Which structure is targeted? What is its function? Under what conditions is that function essential?</p>
+<p>Suppose a pathogenic strain loses its capsule. It can still make proteins and divide in rich laboratory medium, since the capsule is not required for these processes. Inside a host, however, immune cells can engulf it more easily, so it will likely cause less disease.</p>
+<p><strong>Try it:</strong> A bacterium suddenly becomes resistant to an antibiotic after contact with a resistant neighbor. Which structures most likely explain this?</p>
+<p><strong>Answer:</strong> A sex pilus brought the cells together, and a plasmid carrying a resistance gene was copied and transferred (conjugation). To test this, check whether the recipient has gained the donor's plasmid.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

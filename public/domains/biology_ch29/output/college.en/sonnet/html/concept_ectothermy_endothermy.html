@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ectothermy Endothermy | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ectothermy-endothermy">Ectothermy Endothermy</h2>
+<p><strong>Ectothermy</strong> and <strong>endothermy</strong> describe where most of the heat that sets an animal's body temperature comes from. <strong>Ectotherms</strong>, such as lizards, frogs and most fishes, rely mainly on environmental heat. <strong>Endotherms</strong>, mainly birds and mammals, rely mainly on heat released by their own metabolism.</p>
+<p>The terms concern heat <em>source</em>, not temperature stability. A basking lizard can be quite warm, and a hibernating ground squirrel can become very cold. "Cold-blooded" and "warm-blooded" are therefore misleading.</p>
+<p>The strategies involve a trade-off. Endotherms can stay active in cold conditions but pay a high energy cost. Ectotherms need far less food, but their activity depends more on the temperature of their surroundings.</p>
+<pre class="mermaid">flowchart TD
+    A[Air temperature falls] --> B[Ectotherm]
+    A --> C[Endotherm]
+    B --> D[Body cools unless it finds heat]
+    D --> E[Metabolism and activity slow]
+    C --> F[Conserves heat and produces more]
+    F --> G[Stays warm at higher energy cost]</pre>
+<p><em>Typical responses of ectotherms and endotherms to cooling.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A mouse and a lizard, each 30 g, are moved from $30^\circ\text{C}$ to $15^\circ\text{C}$ without access to sun or shelter. What happens to each animal's oxygen consumption, a measure of metabolic rate?</p>
+<li><strong>Mouse:</strong> The gap between its body (about $37^\circ\text{C}$) and the air grows from $7^\circ\text{C}$ to $22^\circ\text{C}$, so it loses heat faster. To compensate, it shivers and uses nonshivering thermogenesis in brown fat. Oxygen consumption <strong>rises</strong>.</li>
+<li><strong>Lizard:</strong> Its body cools toward $15^\circ\text{C}$, slowing its enzyme-catalyzed reactions. Oxygen consumption <strong>falls</strong>.</li>
+<p>Using a typical $Q_{10}$ of 2 (the rate doubles for each $10^\circ\text{C}$ rise), the lizard's new rate relative to its old one is</p>
+$$2^{(15-30)/10} = 2^{-1.5} \approx 0.35$$
+<p>Its metabolic rate drops by about 65%.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>You record oxygen consumption (mL O₂ per hour) for two unidentified animals of equal mass at rest:</p>
+<p>| Air temperature | Animal X | Animal Y | |---|---|---| | $10^\circ\text{C}$ | 90 | 3 | | $20^\circ\text{C}$ | 62 | 6 | | $30^\circ\text{C}$ | 34 | 12 |</p>
+<p><strong>Classify them.</strong> X uses more oxygen as the air gets colder, so it is defending its body temperature: an endotherm. Y's rate doubles with each $10^\circ\text{C}$ rise ($Q_{10} = 2$): an ectotherm.</p>
+<p><strong>Apply the result.</strong> If food energy is proportional to oxygen use, at $20^\circ\text{C}$ X needs about $62/6 \approx 10$ times as much food as Y. At $10^\circ\text{C}$ the ratio is $90/3 = 30$. Which would better survive a cold week without food? Y is favored by its much lower energy demand, provided the temperature does not fall low enough to injure it.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

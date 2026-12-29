@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromosomal Duplications And Deletions | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="染色体重复与缺失">染色体重复与缺失</h2>
+<p><strong>定义</strong></p>
+<p><strong>缺失</strong>（deletion）是指染色体丢失了一段DNA；<strong>重复</strong>（duplication）是指某一段DNA多出了一份拷贝。两者都改变了<strong>基因剂量</strong>：常染色体基因通常有2份拷贝，杂合缺失后剩1份，杂合重复后变为3份。</p>
+<p>常见成因是染色体断裂后修复出错，或减数分裂时同源染色体在相似的重复序列处错位配对，发生<strong>不等交换</strong>。后者会同时产生一条带重复的染色单体和一条带缺失的染色单体。一般来说，片段越大、所含剂量敏感基因越多，后果越严重；缺失往往比同样大小的重复危害更大。</p>
+<p><strong>猫叫综合征</strong>（Cri-du-chat）由5号染色体短臂（5p）部分缺失引起，表现包括婴儿期猫叫样哭声、小头畸形和智力发育障碍。</p>
+<p><strong>例题</strong></p>
+<p>某染色体的基因顺序为 A B C D • E F（“•”表示着丝粒）。两条同源染色体错位配对，一条在B与C之间断裂，另一条在C与D之间断裂，随后交换连接。产物是什么？</p>
+<p><strong>解：</strong></p>
+<li>第一条的左段 A B 接上第二条的右段 D • E F，得到 <strong>A B D • E F</strong>，即C缺失。</li>
+<li>第二条的左段 A B C 接上第一条的右段 C D • E F，得到 <strong>A B C C D • E F</strong>，即C重复。</li>
+<p>现实中的例子：17号染色体上含 <em>PMP22</em> 基因的区段若重复，会导致腓骨肌萎缩症1A型；若缺失，则导致另一种周围神经病（遗传性压迫易感性神经病）。</p>
+<p><strong>解题应用</strong></p>
+<p>比较基因组杂交芯片用 $\log_2(\text{患者拷贝数}/\text{对照拷贝数})$ 表示结果：</p>
+<li>正常：$\log_2(2/2)=0$</li>
+<li>杂合缺失：$\log_2(1/2)=-1$</li>
+<li>杂合重复：$\log_2(3/2)\approx 0.58$</li>
+<p><strong>问题：</strong> 一名患儿5p末端的比值约为 $-1$，另一条染色体（如9号）末端的比值约为 $+0.58$。应如何解释？对这个家庭有何意义？</p>
+<p><strong>分析：</strong></p>
+<li>5p末端只有1份拷贝，说明存在缺失，符合猫叫综合征。</li>
+<li>9号染色体末端有3份拷贝，说明同时存在重复。</li>
+<li>一处末端缺失伴随另一处末端重复，提示父母之一可能是<strong>平衡易位携带者</strong>：其染色体片段换了位置，但总量基本不变，所以通常表型正常。患儿则遗传到了不平衡的组合。</li>
+<li>下一步应对父母做核型分析或荧光原位杂交（FISH）。芯片只能测拷贝数，无法发现平衡易位。若证实一方为携带者，再次生育的风险会明显高于新发突变的情形，应进行遗传咨询。</li>
+<p><strong>解题要点：</strong> 先由比值判断拷贝数，再看异常片段的组合，最后推断其来源。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

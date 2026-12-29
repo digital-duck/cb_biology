@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bioenergetics | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bioenergetics">Bioenergetics</h2>
+<p><strong>生物能量学</strong>（bioenergetics）研究生物体如何获取、转化和消耗能量。动物从食物中摄入的能量 $C$ 有几个去向：</p>
+$$C = R + P + F + U$$
+<p>其中 $R$ 为呼吸代谢（维持生命、活动、体温调节和消化食物），$P$ 为生产（生长与繁殖），$F$ 为粪便损失，$U$ 为尿液等排泄物损失。</p>
+<p>单位时间消耗的能量称为<strong>代谢率</strong>，可通过耗氧量或产热量测定。比较代谢率时须统一条件：恒温动物常测<strong>基础代谢率</strong>（BMR），即静息、空腹、处于热中性温度时的值；变温动物则测特定温度下的<strong>标准代谢率</strong>（SMR）。</p>
+<p>影响代谢率的三个主要因素是：</p>
+<li><strong>体型</strong>：哺乳动物的基础代谢率近似遵循克莱伯定律 $B = 70M^{3/4}$（$B$ 单位为 kcal/天，$M$ 单位为 kg）。这是经验规律，不同类群的指数略有差异。</li>
+<li><strong>活动水平</strong>：运动越剧烈，耗能越多。</li>
+<li><strong>环境</strong>：恒温动物在寒冷中须增加产热；变温动物的代谢率通常随体温升高而上升。</li>
+<h3 id="例题">例题</h3>
+<p>比较体重 1 kg 与 16 kg 的两种哺乳动物。</p>
+<p>| 体重 | 总基础代谢率 $B$ | 单位体重代谢率 $B/M$ | |---|---|---| | 1 kg | $70 \times 1^{3/4} = 70$ kcal/天 | 70 kcal/(kg·天) | | 16 kg | $70 \times 16^{3/4} = 560$ kcal/天 | 35 kcal/(kg·天) |</p>
+<p>体重增至 16 倍，总耗能只增至 8 倍，单位体重耗能反而减半。因此小型动物相对于自身体重必须吃得更多。较大的表面积与体积比使小型动物散热更快，这有助于理解该趋势，但不能完全解释 3/4 这一指数。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：一只 16 kg 的狗，日常活动使总耗能达到基础代谢率的 1.6 倍；冬季户外生活又使总耗能在此基础上增加 20%。若每克狗粮提供 3.5 kcal 可代谢能，冬季每天需喂多少才能维持体重？（两个倍数均为本题假设值。）</p>
+<p><strong>解答</strong>：</p>
+<li>基础代谢：$B = 560$ kcal/天</li>
+<li>计入活动：$560 \times 1.6 = 896$ kcal/天</li>
+<li>计入寒冷：$896 \times 1.2 \approx 1075$ kcal/天</li>
+<li>换算食量：$1075 \div 3.5 \approx 307$ g/天</li>
+<p>注意，“可代谢能”已扣除粪便和尿液损失，不应重复扣除 $F$ 和 $U$。成年狗维持体重时，可认为净生产量 $P \approx 0$。</p>
+<p><strong>举一反三</strong>：若喂食量不变而气温回升，耗能下降，多余能量会转化为储存组织（$P>0$），体重随之增加。解这类题时，应先确定基础耗能，再依次考虑活动与环境，最后比较收支。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

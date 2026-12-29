@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nucleotide Excision Repair | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nucleotide-excision-repair">Nucleotide Excision Repair</h2>
+<p><strong>核苷酸切除修复</strong>（nucleotide excision repair, NER）是细胞清除“扭曲DNA双螺旋的大体积损伤”的机制。典型损伤包括紫外线诱导的嘧啶二聚体和某些化学加合物。它不是只切掉一个受损碱基，而是切除<strong>包含损伤的一小段单链</strong>，再以完好的互补链为模板重新合成。</p>
+<p>基本步骤为：<strong>识别 → 解旋 → 损伤两侧切割 → 移除片段 → DNA聚合酶填补 → DNA连接酶封口</strong>。</p>
+<p>| 步骤 | 大肠杆菌 | 人类 | |---|---|---| | 识别与解旋 | UvrA、UvrB | XPC或CSB等识别，TFIIH解旋 | | 两侧切割 | UvrC | XPF–ERCC1（5′侧）、XPG（3′侧） | | 切除长度 | 约12–13个核苷酸 | 约24–32个核苷酸 | | 填补与连接 | DNA聚合酶I、连接酶 | DNA聚合酶δ/ε、连接酶 |</p>
+<p>人类NER有两个入口：<strong>全基因组修复</strong>扫描整个基因组；<strong>转录偶联修复</strong>则在RNA聚合酶被损伤阻挡时启动，优先修复正在转录的模板链。</p>
+<h3 id="例题">例题</h3>
+<p>一个人类细胞经紫外线照射后产生 $2\times10^4$ 个嘧啶二聚体。若全部由NER修复，每处切除约30个核苷酸，至少需掺入多少个脱氧核苷酸？</p>
+<p><strong>解：</strong> 切除多少，就需补回多少：</p>
+$$2\times10^4\times30=6\times10^5$$
+<p>因此需掺入约 $6\times10^5$ 个脱氧核苷酸。注意二聚体虽只涉及2个碱基，修复的“代价”却是约30个核苷酸。</p>
+<h3 id="解题应用-定位通路缺陷">解题应用：定位通路缺陷</h3>
+<p><strong>问题：</strong> 三株突变细胞经相同剂量紫外线照射后，在避光条件下培养（排除光修复）：</p>
+<li>甲：二聚体仍在，DNA链未出现切口；</li>
+<li>乙：二聚体已移除，但留下许多单链缺口；</li>
+<li>丙：缺口已填满，但仍有未封闭的切口。</li>
+<p>各自最可能在哪一步出错？</p>
+<p><strong>思路：</strong> 找出“最后一个成功完成的步骤”，缺陷就在它的下一步。</p>
+<li><strong>甲：</strong> 尚未切割，缺陷在损伤识别、解旋或切割阶段。仅凭此结果无法确定具体蛋白。</li>
+<li><strong>乙：</strong> 切除成功而填补失败，缺陷在DNA合成。</li>
+<li><strong>丙：</strong> 合成成功而连接失败，缺陷在DNA连接酶。</li>
+<p><strong>迁移思考：</strong> 着色性干皮病患者常因NER相关基因突变而对紫外线极度敏感，皮肤癌风险大幅升高。原因是未修复的损伤会干扰复制，跨损伤合成等过程可能引入突变，突变逐渐积累便可能导致癌变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

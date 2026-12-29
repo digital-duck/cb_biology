@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ocean Zones | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ocean-zones">Ocean Zones</h2>
+<p><strong>海洋分区</strong>是指按照离岸距离、水深和光照穿透程度，把海洋划分为不同区域。每个分区的光、温度和压力条件不同，因而生活着不同的生物群落。</p>
+<p><strong>三套常用的划分标准</strong></p>
+<li><strong>按离岸与海底位置</strong>：<strong>潮间带</strong>位于高潮线与低潮线之间；<strong>浅海区</strong>从低潮线延伸到大陆架边缘（水深约 200 m）；<strong>大洋区</strong>在大陆架以外。水体统称<strong>水层区</strong>，海底统称<strong>底栖区</strong>。</li>
+<li><strong>按光照</strong>：<strong>透光层</strong>（约 0–200 m）的光足以支持光合作用；<strong>弱光层</strong>（约 200–1000 m）有微光，但不足以维持净光合作用；<strong>无光层</strong>（1000 m 以下）没有阳光。</li>
+<li><strong>按深度</strong>（大洋水层）：上层（0–200 m）、中层（200–1000 m）、深层（1000–4000 m）、深渊层（4000–6000 m）和超深渊层（6000 m 以下）。</li>
+<p>这些界限是近似值。例如，浑浊的近岸水域中，透光层可能只有几十米甚至更浅。</p>
+<pre class="mermaid">flowchart TD
+    A["海面"] --> B["透光层 0–200 米:可进行光合作用"]
+    B --> C["弱光层 200–1000 米:仅有微光"]
+    C --> D["无光层 1000 米以下:无阳光"]</pre>
+<p><em>图:大洋水体按光照自上而下分为三层。</em></p>
+<p><strong>例题</strong></p>
+<p>某生物采自距岸很远、水深 600 m 处的水体中，当地海底深 3000 m。它属于哪些分区？</p>
+<p><strong>解</strong>：逐一套用三套标准。远离大陆架，属于大洋区；生活在水中而非海底，属于水层区；600 m 介于 200 m 与 1000 m 之间，属于弱光层，按深度则是中层。</p>
+<p><strong>解题应用</strong></p>
+<p>水压可估算为 $P \approx 1\ \text{atm} + \dfrac{d}{10\ \text{m}}\ \text{atm}$，其中 $d$ 为水深。</p>
+<p><strong>问题</strong>：研究者在 600 m 处发现一种大眼、腹部能发光的鱼。请估算它承受的压力，并解释这两个特征的适应意义。</p>
+<p><strong>分析</strong>：</p>
+<li>压力：$P \approx 1 + 600/10 = 61\ \text{atm}$。</li>
+<li>大眼：有助于在弱光环境中收集更多光子。</li>
+<li>腹部发光：从下方向上看，鱼体会在较亮的水面背景上形成暗影。腹部发出与背景相近的光可以消除轮廓，称为<strong>反照明伪装</strong>。</li>
+<p><strong>解题思路</strong>：先根据位置和深度确定分区，再推断该区的环境限制（光、压力、温度、食物），最后把生物特征与这些限制对应起来。</p>
+<p><strong>自测</strong>：无光层中的生态系统如何获得能量？提示：考虑从上层沉降的有机碎屑（“海洋雪”），以及热液喷口处的化能合成细菌。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

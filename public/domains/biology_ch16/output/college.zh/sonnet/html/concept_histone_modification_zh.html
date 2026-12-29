@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Histone Modification | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="histone-modification-组蛋白修饰">Histone Modification（组蛋白修饰）</h2>
+<p><strong>组蛋白修饰</strong>是指细胞在组蛋白上添加或移除化学基团，从而改变基因可及性的过程。DNA缠绕在组蛋白八聚体上形成核小体，组蛋白伸出的N端“尾巴”是主要的修饰部位。修饰不改变DNA序列，因此属于表观遗传调控。</p>
+<p>常见类型如下：</p>
+<p>| 修饰 | 添加酶／移除酶 | 主要效应 | |---|---|---| | 乙酰化（赖氨酸） | HAT／HDAC | 中和正电荷，削弱与带负电DNA的结合，通常激活转录 | | 甲基化（赖氨酸、精氨酸） | 甲基转移酶／去甲基化酶 | 不改变电荷，效应取决于位点和甲基数目 | | 磷酸化（丝氨酸、苏氨酸等） | 激酶／磷酸酶 | 引入负电荷，参与有丝分裂、DNA损伤应答等 |</p>
+<p>修饰还能充当“停靠标记”，招募特定蛋白。例如，含溴结构域的蛋白可识别乙酰化赖氨酸。命名上，H3K4me3表示组蛋白H3第4位赖氨酸带三个甲基，通常见于活跃启动子；H3K9me3和H3K27me3则通常与基因沉默相关。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 用HDAC抑制剂处理细胞后，某基因启动子区的乙酰化水平和转录量最可能如何变化？</p>
+<p><strong>分析：</strong></p>
+<li>HDAC的功能是移除乙酰基。</li>
+<li>抑制HDAC后，HAT仍在添加乙酰基，乙酰化水平因而倾向于升高。</li>
+<li>染色质变得较松散，转录因子和RNA聚合酶更容易结合。</li>
+<p><strong>结论：</strong> 该基因的转录量很可能增加。但如果细胞缺少所需的转录因子，或该区域还受其他机制抑制，转录量也可能基本不变。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某抑癌基因在肿瘤细胞中沉默，DNA序列正常。检测发现其启动子区H3K27me3很高，H3K27ac很低。应如何设计实验，检验H3K27me3是否参与了沉默？</p>
+<p><strong>思路：</strong></p>
+<li><strong>提出假设：</strong> H3K27me3维持该基因的沉默。</li>
+<li><strong>选择干预：</strong> 抑制EZH2，它是催化H3K27甲基化的酶。</li>
+<li><strong>设置对照：</strong> 比较抑制剂组与仅加溶剂的对照组。</li>
+<li><strong>测量两个层次：</strong> 用ChIP-qPCR检测H3K27me3和H3K27ac，用RT-qPCR检测该基因的mRNA。</li>
+<li><strong>解释结果：</strong> 若H3K27me3下降、mRNA回升，则支持假设。若甲基化下降而基因仍沉默，应进一步检查DNA甲基化或转录因子是否缺失。</li>
+<p><strong>解题要点：</strong> 依次追问“哪个位点、何种修饰、由什么酶控制、会带来什么结果”。同一个赖氨酸不能同时被乙酰化和甲基化，而“甲基化”本身并不等于“沉默”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

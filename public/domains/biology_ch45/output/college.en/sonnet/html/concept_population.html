@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="population">Population</h2>
-<p>A <strong>population</strong> is the complete set of individuals, items, or events that share a defining characteristic and about which a researcher wants to draw conclusions. It could be every registered voter in a country, every light bulb produced by a factory this year, or every star in a galaxy. Because populations are often too large, too costly, or too dangerous to examine in full, researchers typically study a <strong>sample</strong> — a subset drawn from the population — and use it to estimate properties of the whole. This gap between "what we can measure" and "what we want to know" is the central problem that statistics exists to solve.</p>
-<p>A population is described by <strong>parameters</strong>: fixed, usually unknown numerical summaries such as the population mean $\mu$, the population proportion $p$, or the population standard deviation $\sigma$. A sample, by contrast, yields <strong>statistics</strong> — the sample mean $\bar{x}$, sample proportion $\hat{p}$, sample standard deviation $s$ — which serve as estimates of the corresponding parameters. Keeping this distinction straight is essential: a statistic is a number you calculate; a parameter is a number you almost never know exactly.</p>
-<p>Consider a school district wanting to know the average time its 12,000 students spend on homework nightly. The 12,000 students are the population; $\mu$ is the true (unknown) average homework time across all of them. Surveying all 12,000 is impractical, so the district surveys 300 randomly selected students and computes $\bar{x} = 47$ minutes. This $\bar{x}$ is an estimate of $\mu$, not $\mu$ itself.</p>
-<p>The practical challenge is defining the population correctly before sampling. Suppose a company wants to know customer satisfaction "in general" but only surveys people who called customer service. That population — callers — is not the same as "all customers," since satisfied customers rarely call. Any conclusion drawn will describe the narrower population accurately but will mislead if generalized to the broader one. Before designing a study, always ask: does my sampling method reach every member of the population I actually care about, or only a biased subset of it? Correctly identifying the target population is the first and most consequential step in any statistical investigation — errors here cannot be fixed by clever analysis later.</p>
+<p><strong>Definition.</strong> A <strong>population</strong> is the complete set of all individuals, objects, or measurements whose properties are being studied. A numerical summary of a population is a <strong>parameter</strong>. A <strong>sample</strong> is a subset of the population, and a summary computed from it is a <strong>statistic</strong>.</p>
+<p>For a finite population of $N$ values $x_1, x_2, \dots, x_N$, the population mean and variance are</p>
+$$\mu = \frac{1}{N}\sum_{i=1}^{N} x_i, \qquad \sigma^2 = \frac{1}{N}\sum_{i=1}^{N}(x_i-\mu)^2.$$
+<p>A population may also be infinite or conceptual, such as all possible tosses of a coin. It is then described by a probability distribution, and $\mu = E[X]$, $\sigma^2 = E[(X-\mu)^2]$, when these expectations exist.</p>
+<p><strong>Worked example.</strong> A seminar has $N=5$ students, and you care only about these students. Their quiz scores are $6, 7, 8, 9, 10$, so the five scores form the population.</p>
+$$\mu = \frac{40}{5} = 8, \qquad \sigma^2 = \frac{4+1+0+1+4}{5} = 2.$$
+<p>These are parameters, known exactly, with no sampling uncertainty. If the goal were instead to learn about <em>all students in the school</em>, the same five scores would be only a sample, and probably not a representative one. The research question determines the population.</p>
+<pre class="mermaid">flowchart LR
+    A["Population (size N)<br/>parameters: μ, σ²"] -->|sampling| B["Sample (size n)<br/>statistics: x̄, s²"]
+    B -->|inference| A</pre>
+<p><em>Sampling draws from the population; inference uses sample statistics to estimate population parameters.</em></p>
+<p><strong>Problem-solving application.</strong> A factory produces $12{,}000$ batteries in one day. A manager wants the mean lifetime of that day's batteries, so an engineer tests $100$ of them until they fail and finds $\bar{x} = 41.3$ hours.</p>
+<li><strong>Identify the population:</strong> all $12{,}000$ batteries from that day ($N = 12{,}000$), not batteries from other days.</li>
+<li><strong>Identify the parameter:</strong> $\mu$, their mean lifetime.</li>
+<li><strong>Identify the sample and statistic:</strong> the $n=100$ tested batteries, with $\bar{x}=41.3$.</li>
+<li><strong>Decide whether to take a census:</strong> testing destroys each battery, so measuring all of them would leave nothing to sell. Sampling is necessary.</li>
+<li><strong>Check the sampling frame:</strong> if all $100$ came from the first hour of production, they represent that hour, not the day. Selecting serial numbers at random from all $12{,}000$ gives every battery the same chance of selection.</li>
+<p>With random selection, we can estimate $\mu \approx 41.3$ hours and quantify the uncertainty. A larger sample generally reduces random error, but it cannot repair a biased selection method.</p>
+<p><strong>Practice.</strong> A pollster surveys $800$ registered voters in a city about a transit tax. State the population if the goal concerns registered voters. Then explain why the results may not describe all adult residents. (Unregistered adults had no chance of being selected.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

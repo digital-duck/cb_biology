@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X Linked Inheritance | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="x-连锁遗传">X 连锁遗传</h2>
+<p><strong>定义</strong>：位于 X 染色体上的基因所表现的遗传方式，称为 X 连锁遗传。在 XY 型性别决定中，雌性（XX）有两个等位基因；雄性（XY）通常只有一个，因为 Y 染色体上没有对应的基因，这种状态称为<strong>半合子</strong>。因此，雄性只要从母亲那里得到一个隐性等位基因，就会表现出隐性性状。父亲的 X 染色体只传给女儿，儿子的 X 染色体则来自母亲。</p>
+<p><strong>例题：果蝇的正反交</strong></p>
+<p>果蝇红眼（$X^W$）对白眼（$X^w$）为显性。比较下面两个杂交组合。</p>
+<p>| 杂交 | 亲本（雌 × 雄） | F₁ 雌性 | F₁ 雄性 | |---|---|---|---| | 正交 | $X^wX^w$（白眼）× $X^WY$（红眼） | $X^WX^w$，全为红眼 | $X^wY$，全为白眼 | | 反交 | $X^WX^W$（红眼）× $X^wY$（白眼） | $X^WX^w$，全为红眼 | $X^WY$，全为红眼 |</p>
+<p>常染色体基因的正反交结果通常相同，而这里的结果不同，说明该基因很可能位于 X 染色体上。正交中“母亲的性状传给儿子，父亲的性状传给女儿”的现象，称为<strong>交叉遗传</strong>。</p>
+<p><strong>解题应用：计算患病概率</strong></p>
+<p>红绿色盲是 X 连锁隐性性状。一位色觉正常的女性，其父亲是色盲；她与一位色觉正常的男性结婚。他们的孩子患色盲的概率是多少？</p>
+<p><strong>第一步：确定基因型。</strong> 该女性必然从父亲处得到 $X^b$，而她本人色觉正常，所以基因型为 $X^BX^b$（携带者）。丈夫的基因型为 $X^BY$。</p>
+<p><strong>第二步：列出后代。</strong> 以下四种结果的概率各为 $\tfrac14$：</p>
+$$X^BX^B,\quad X^BX^b,\quad X^BY,\quad X^bY$$
+<p><strong>第三步：看清问法。</strong></p>
+<li>任一孩子患色盲的概率：$\tfrac14$</li>
+<li>已知是儿子，他患色盲的概率：$\tfrac12$</li>
+<li>已知是女儿，她患色盲的概率：$0$</li>
+<li>生一个“色盲儿子”的概率：$\tfrac14$</li>
+<p><strong>判断技巧</strong>：分析系谱图时，如果男性患者明显多于女性，且患病儿子的父母表型正常，应考虑 X 连锁隐性遗传，但仅凭这两点还不能排除常染色体遗传。若出现患病女儿而其父亲正常，在不考虑新突变等例外时，可以排除 X 连锁隐性遗传，因为患病女儿的两条 X 染色体上都带有致病基因，其中一条必定来自父亲。</p>
+<p><strong>自测</strong>：色盲女性与色觉正常男性结婚，子女表型如何？（答案：儿子全部色盲；女儿全部色觉正常，但都是携带者。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

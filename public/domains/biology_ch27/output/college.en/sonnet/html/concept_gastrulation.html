@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="gastrulation">Gastrulation</h2>
-<p>Gastrulation is the process by which a hollow ball of cells, the blastula, reorganizes into a multilayered structure called the gastrula. During this rearrangement, cells migrate, fold, and invaginate to produce the three primary germ layers — ectoderm, mesoderm, and endoderm — and to form a new internal cavity, the archenteron, which will become the digestive tract. Before gastrulation, the blastula is essentially a single sheet of cells wrapped around a fluid-filled cavity (the blastocoel). After gastrulation, the embryo has distinct layers with different developmental fates, setting up the body plan for every organ system that follows.</p>
-<p><strong>Worked example.</strong> Consider the sea urchin embryo, a classic model for studying gastrulation. At one pole of the blastula, a group of cells begins to buckle inward — a movement called invagination. As these cells push into the blastocoel, they create a tube-like indentation: the archenteron. The opening to the outside that remains is the blastopore. The cells lining the archenteron become endoderm, destined to form the gut lining; cells that break away from this migrating layer become mesoderm, giving rise to muscle, skeleton, and connective tissue; and the cells left on the outer surface become ectoderm, which will form the skin and nervous system. The archenteron elongates until it contacts the opposite wall of the embryo, where a mouth (or anus, depending on the species) eventually forms.</p>
-<p><strong>Problem-solving application.</strong> Suppose a researcher treats a developing sea urchin embryo with a drug that blocks the cytoskeletal motors responsible for cell shape change, and invagination fails to occur. Predict the consequence: without invagination, the presumptive endodermal cells remain on the embryo's surface rather than moving inward. As a result, no archenteron forms, and the embryo cannot establish an internal gut cavity. Because the mesoderm normally derives from cells that migrate inward from the archenteron wall, mesoderm specification would also be disrupted, leaving the embryo with an ectoderm-like outer layer but no properly organized internal tissues. This kind of reasoning — tracing how a defect in a single cellular movement propagates through subsequent developmental steps — is the core analytical skill in embryology: germ layer identity depends not just on gene expression but on cells being in the correct physical location to receive and send the right signals.</p>
+<p><strong>Gastrulation</strong> is the stage of animal development in which the blastula, typically a hollow ball of cells, is reorganized into a layered <strong>gastrula</strong>. Cells move to new positions, forming a primitive gut called the <strong>archenteron</strong>, which opens to the outside through the <strong>blastopore</strong>. In most animals, this produces three <strong>germ layers</strong>:</p>
+<p>| Germ layer | Position | Examples of derivatives | |---|---|---| | Ectoderm | Outer | Epidermis, nervous system | | Mesoderm | Middle | Muscle, skeleton, blood | | Endoderm | Inner | Gut lining, liver, pancreas |</p>
+<p>Gastrulation matters because it places cells next to new neighbors, allowing them to exchange signals that guide organ formation.</p>
+<h3 id="worked-example-the-sea-urchin">Worked example: the sea urchin</h3>
+<li><strong>Ingression:</strong> Cells at the vegetal pole detach and migrate individually into the fluid-filled cavity (blastocoel). These primary mesenchyme cells will build the larval skeleton.</li>
+<li><strong>Invagination:</strong> The remaining vegetal plate buckles inward, like a finger pushing into a soft balloon, starting the archenteron.</li>
+<li><strong>Elongation:</strong> Cells rearrange so the archenteron becomes longer and narrower (<strong>convergent extension</strong>). Secondary mesenchyme cells at its tip extend thin projections that pull it toward the opposite wall.</li>
+<li><strong>Mouth formation:</strong> The archenteron fuses with that wall, creating the mouth. The blastopore becomes the anus, a hallmark of <strong>deuterostomes</strong>.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A researcher uses a laser to destroy all secondary mesenchyme cells just after invagination begins. The archenteron still lengthens to about two-thirds of its normal length but never reaches the opposite wall. What can you conclude?</p>
+<p><strong>Approach:</strong> Ask what persisted and what was lost when the cells were removed.</p>
+<li><strong>What persisted:</strong> Substantial elongation occurred without the pulling cells. Another mechanism, chiefly cell rearrangement within the archenteron wall, must drive much of it.</li>
+<li><strong>What was lost:</strong> The final third of elongation failed. Secondary mesenchyme cells are therefore <em>necessary</em> for completing the process.</li>
+<li><strong>What remains unproven:</strong> The experiment does not show that pulling is <em>sufficient</em> to elongate the archenteron on its own. Testing that would require blocking cell rearrangement while leaving the secondary mesenchyme intact.</li>
+<p><strong>Your turn:</strong> A treatment causes the vegetal plate to push <em>outward</em> instead of inward (exogastrulation). Predict where the gut tissue will end up, and explain whether a change in position necessarily means those cells have lost their endodermal identity. What molecular markers could you use to check?</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

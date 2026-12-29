@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heterotrophic Nutrition | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heterotrophic-nutrition">Heterotrophic Nutrition</h2>
+<p><strong>异养营养</strong>是指生物不能以 $\mathrm{CO_2}$ 为主要碳源合成自身有机物，必须从现成的有机物中获取碳。动物、真菌和许多细菌的能量也来自这些有机物，属于化能异养。</p>
+<p>真菌的特点是<strong>先消化、后吸收</strong>：菌丝向胞外分泌<strong>胞外酶</strong>，将大分子水解为小分子，再经膜转运蛋白吸收。</p>
+<p>| 底物 | 主要胞外酶 | 可吸收的产物 | |---|---|---| | 淀粉 | 淀粉酶、葡糖淀粉酶 | 葡萄糖等 | | 纤维素 | 纤维素酶、β-葡萄糖苷酶 | 葡萄糖 | | 蛋白质 | 蛋白酶 | 氨基酸、短肽 | | 脂肪 | 脂肪酶 | 脂肪酸、甘油等 |</p>
+<p>按有机物来源，真菌可分为腐生型（分解死有机物）、寄生型（从活宿主获取养分并造成损害）和互利共生型（如菌根真菌用矿质养分和水换取植物的糖类）。</p>
+<h3 id="例题">例题</h3>
+<p>某真菌完全水解并吸收了 $16.2\ \mathrm{g}$ 纤维素。若生物量产率为每克葡萄糖形成 $0.50\ \mathrm{g}$ 干菌体，最多可得多少干菌体？</p>
+<p><strong>分析：</strong> 纤维素可写作 $(\mathrm{C_6H_{10}O_5})_n$，水解反应（忽略链端）为</p>
+$$(\mathrm{C_6H_{10}O_5})_n + n\,\mathrm{H_2O} \rightarrow n\,\mathrm{C_6H_{12}O_6}$$
+<p>每个葡萄糖单元的摩尔质量为 $162\ \mathrm{g/mol}$，葡萄糖为 $180\ \mathrm{g/mol}$，因此</p>
+$$m_{\text{葡萄糖}} = 16.2 \times \frac{180}{162} = 18.0\ \mathrm{g}$$
+$$m_{\text{菌体}} = 18.0 \times 0.50 = 9.0\ \mathrm{g}$$
+<p>葡萄糖并未全部变成菌体：一部分经呼吸或发酵提供能量，其中的碳以 $\mathrm{CO_2}$ 等形式离开细胞。</p>
+<h3 id="解题应用-定位代谢缺陷">解题应用：定位代谢缺陷</h3>
+<p><strong>问题：</strong> 某突变株能在葡萄糖和纤维二糖培养基上生长，却不能在以纤维素为唯一碳源的培养基上生长。缺陷最可能在哪里？</p>
+<p><strong>推理：</strong></p>
+<li>能利用葡萄糖，说明糖的吸收和中心代谢基本正常。</li>
+<li>能利用纤维二糖，说明它能将这种二糖水解或转运入胞后加以利用。</li>
+<li>因此，缺陷最可能在“纤维素 → 短链糖”这一步，例如胞外纤维素酶的合成、分泌或活性异常。</li>
+<p><strong>验证：</strong> 将野生型培养物的无细胞滤液（含胞外酶）加入突变株的纤维素培养基。若突变株恢复生长，就支持上述判断。同时设置煮沸滤液作对照：煮沸会使大多数酶失活，但保留多数小分子糖。若只有未煮沸的滤液能明显促进生长，说明起作用的很可能是酶，而不是滤液中残留的养分。</p>
+<p><strong>解题要诀：</strong> 沿“分泌酶 → 胞外水解 → 跨膜吸收 → 胞内代谢”逐步排查，用不同底物判断通路在哪一步中断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

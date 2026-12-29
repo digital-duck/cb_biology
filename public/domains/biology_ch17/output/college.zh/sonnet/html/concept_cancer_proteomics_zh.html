@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cancer Proteomics | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="癌症蛋白质组学">癌症蛋白质组学</h2>
+<p><strong>癌症蛋白质组学</strong>（cancer proteomics）系统研究肿瘤细胞、组织或体液中蛋白质的种类、丰度、修饰和相互作用。基因组说明细胞"可能"做什么，蛋白质则更直接地反映它"正在"做什么。研究者常用液相色谱–串联质谱（LC-MS/MS）比较患者与对照样本，寻找<strong>生物标志物</strong>，即能提示疾病状态或治疗反应的可测量指标。多个蛋白质组合成的<strong>蛋白质特征谱</strong>，往往比单一指标携带更多信息。</p>
+<p>其临床用途主要有三类：</p>
+<li><strong>筛查与检测</strong>：如 CA-125 可辅助评估卵巢癌，但良性疾病也可能使它升高。</li>
+<li><strong>风险分层</strong>：如 OVA1 联合多种血清蛋白，用于术前评估卵巢肿块的恶性风险。</li>
+<li><strong>个体化治疗</strong>：如乳腺癌 HER2 蛋白过表达，提示患者可能从曲妥珠单抗等靶向治疗中获益。</li>
+<h3 id="例题-好的检测为何仍有大量假阳性">例题：好的检测为何仍有大量假阳性？</h3>
+<p>某血液蛋白特征谱的灵敏度为 90%，特异度为 95%。在患病率为 0.04% 的人群中筛查 100,000 人，检测阳性者真正患癌的概率（阳性预测值，PPV）是多少？</p>
+<p><strong>解：</strong></p>
+<p>患癌人数为 $100000 \times 0.0004 = 40$，未患癌人数为 $99960$。</p>
+<p>真阳性：$TP = 40 \times 0.90 = 36$</p>
+<p>假阳性：$FP = 99960 \times (1-0.95) = 4998$</p>
+$$PPV=\frac{TP}{TP+FP}=\frac{36}{36+4998}\approx 0.72\%$$
+<p>也就是说，每 1000 名阳性者中只有约 7 人真正患癌。原因是健康人远多于患者，即使假阳性率只有 5%，假阳性的绝对人数仍然很大。</p>
+<h3 id="解题应用-设计两步筛查">解题应用：设计两步筛查</h3>
+<p><strong>问题：</strong>对上述阳性者再做一项确认检测，灵敏度 90%，特异度 98%。假设在是否患病给定的条件下，两项检测结果相互独立，只有两项均阳性才判为阳性。结果有何改变？</p>
+<p><strong>解：</strong></p>
+$$TP = 36 \times 0.90 = 32.4,\qquad FP = 4998 \times 0.02 \approx 100$$
+$$PPV=\frac{32.4}{32.4+100}\approx 24.5\%$$
+<p>PPV 大幅提高，但总灵敏度降为 $0.90 \times 0.90 = 81\%$，漏诊的期望人数从 4 人增至 7.6 人。</p>
+<p><strong>解题启示：</strong>评价标志物时，应依次追问：用于哪个人群？患病率多高？假阳性和漏诊各有什么后果？两项检测是否真的提供独立信息？此外，候选标志物必须在独立的患者队列中验证，并证明使用它能改善临床结局，才适合推广。仅在发现阶段"区分得很好"是不够的。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reciprocal Cross | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="reciprocal-cross">Reciprocal Cross</h2>
+<p><strong>定义：</strong> 正反交（reciprocal cross）是一对互补的杂交实验，两次杂交交换父本与母本的性状。若第一次用“性状甲♀ × 性状乙♂”，第二次就用“性状乙♀ × 性状甲♂”。它用来检验遗传结果是否与性状来自哪一方亲本有关。若两次结果一致（子代雌雄表现也相同），通常支持常染色体遗传；若结果不同，则应考虑伴性遗传、细胞质遗传、母体效应或基因组印记。</p>
+<p><strong>例题：</strong> 果蝇红眼（$X^{W}$）对白眼（$X^{w}$）为显性，亲本均为纯合子或半合子。比较正反交的 $F_1$。</p>
+<li><strong>正交：</strong> 红眼♀ × 白眼♂，即 $X^{W}X^{W} \times X^{w}Y$。子代为 $X^{W}X^{w}$ 和 $X^{W}Y$，雌雄全为红眼。</li>
+<li><strong>反交：</strong> 白眼♀ × 红眼♂，即 $X^{w}X^{w} \times X^{W}Y$。子代为 $X^{W}X^{w}$ 和 $X^{w}Y$，雌蝇全为红眼，雄蝇全为白眼。</li>
+<p>两次结果不同，原因是雄蝇唯一的 X 染色体来自母本。作为对照，纯种高茎与矮茎豌豆无论谁作母本，$F_1$ 都是高茎，符合常染色体显性遗传。</p>
+<p><strong>解题应用：</strong> 某植物有绿叶和白斑叶两种类型。绿叶♀ × 白斑叶♂，后代全为绿叶；白斑叶♀ × 绿叶♂，后代全为白斑叶。应如何判断遗传方式？</p>
+<li><strong>比较正反交：</strong> 结果不同，不符合简单的常染色体遗传。</li>
+<li><strong>寻找规律：</strong> 后代表型总与母本一致，且与后代性别无关。</li>
+<li><strong>提出假设：</strong> 最可能是细胞质遗传，例如控制性状的基因位于叶绿体中，并主要经卵细胞传递。</li>
+<li><strong>进一步验证：</strong> 让反交所得的白斑叶后代作母本，与绿叶父本再杂交。若后代仍随母本表现白斑，则支持细胞质遗传。实际植物中，花斑母本也可能产生绿色、白色和花斑三类后代，因为卵细胞分到的叶绿体比例不同。</li>
+<p><strong>易错提醒：</strong> 正反交结果不同并不自动等于伴性遗传，还要看差异出现在哪一性别、哪一代。另外，应使用纯种亲本并统计足够多的后代，以免把亲本基因型不同或抽样误差当作亲本性别的影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

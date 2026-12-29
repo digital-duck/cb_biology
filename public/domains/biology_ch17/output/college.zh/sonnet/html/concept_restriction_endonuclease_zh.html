@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restriction Endonuclease | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="限制性内切酶">限制性内切酶</h2>
+<p><strong>定义。</strong> 限制性内切酶(restriction endonuclease,也称限制酶)是一类能识别双链 DNA 上特定短序列(<strong>识别位点</strong>)并在位点内或其附近切断磷酸二酯键的酶。细菌用它切割入侵的噬菌体 DNA,而自身基因组的相应位点被甲基化修饰,因此不被切割。多数 II 型酶识别 4–8 bp 的<strong>回文序列</strong>:两条链按 5′→3′ 方向读,序列相同。</p>
+<p>切割方式有两种:</p>
+<li><strong>黏性末端</strong>:在两条链上错开切割,留下单链突出端,如 <em>Eco</em>RI。突出端可与互补序列碱基配对,再由 DNA 连接酶封合。</li>
+<li><strong>平末端</strong>:在同一位置切断两条链,如 <em>Eco</em>RV。</li>
+<p><strong>例题。</strong> <em>Eco</em>RI 识别 5′-G^AATTC-3′,在每条链 G 与 A 之间切开:</p>
+<pre><code>5′-...G   AATTC...-3′
+3′-...CTTAA   G...-5′</code></pre>
+<p>切后产生 5′ 端突出的 5′-AATT 单链。任何 <em>Eco</em>RI 切出的片段,不论来自人还是大肠杆菌,都带有相同的互补突出端,因此可以连接成重组 DNA。</p>
+<p><strong>问题求解应用 1:估算切点数。</strong> 若 DNA 中四种碱基随机且等概率出现,某个 $n$ bp 识别位点在任一位置出现的概率为 $(1/4)^n$,平均间隔约为 $4^n$ bp。</p>
+<p>| 酶 | 识别长度 $n$ | 平均间隔 | |---|---|---| | <em>Hae</em>III(GGCC) | 4 | $4^4=256$ bp | | <em>Eco</em>RI(GAATTC) | 6 | $4^6=4096$ bp | | <em>Not</em>I(GCGGCCGC) | 8 | $4^8=65536$ bp |</p>
+<p>对 λ 噬菌体 DNA(约 48,500 bp),<em>Eco</em>RI 预期切点数约 $48500/4096\approx 12$ 个。实际只有 5 个位点,说明真实序列并非随机。</p>
+<p><strong>问题求解应用 2:解读电泳结果。</strong> 一条 6000 bp 的环状质粒,只有一个 <em>Eco</em>RI 位点。切后得到几条带?环状 DNA 一个切点只产生一条 6000 bp 的线性分子。若有两个位点,分别在 1000 bp 和 3500 bp 处(坐标自某参照点起算),则得到两个片段:</p>
+<li>3500 − 1000 = 2500 bp</li>
+<li>6000 − 2500 = 3500 bp</li>
+<p>两片段之和须等于质粒总长,据此可检验结果:$2500+3500=6000$。</p>
+<p><strong>问题求解应用 3:选择克隆策略。</strong> 要把基因插入载体,通常用同一种酶(或产生相容末端的两种酶)切载体和插入片段。若用两种不同的酶,定向克隆还可避免插入片段反向连接,也能防止载体自身重新环化。</p>
+<p><strong>要点。</strong> 判断一种酶是否适用,要看三点:识别位点的长度(决定切割频率)、产生的末端类型(决定连接方式)、目标序列内部是否含有该位点。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

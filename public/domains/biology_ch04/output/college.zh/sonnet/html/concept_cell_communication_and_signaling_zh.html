@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cell Communication And Signaling | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="细胞通讯与信号传导">细胞通讯与信号传导</h2>
+<h3 id="定义">定义</h3>
+<p><strong>细胞通讯</strong>是细胞发出、接收并响应信号，从而协调活动的过程。它通常分为三步：<strong>接收</strong>（信号分子与受体结合）、<strong>转导</strong>（信号在细胞内逐级传递并常被放大）和<strong>响应</strong>（如改变基因表达、酶活性或细胞形状）。</p>
+<p>除可扩散的化学信号外，细胞还依靠两类结构协调行动：</p>
+<li><strong>细胞外基质（ECM）</strong>：由胶原蛋白、纤连蛋白等构成的网络。细胞可通过整联蛋白等受体感知其成分和力学状态。</li>
+<li><strong>细胞连接</strong>：<strong>间隙连接</strong>让离子和小分子直接进入相邻细胞；<strong>桥粒</strong>主要提供机械锚定；<strong>紧密连接</strong>封闭细胞间隙。动物细胞的间隙连接在功能上类似植物的胞间连丝。</li>
+<h3 id="实例分析-血管破损后如何凝血">实例分析：血管破损后如何凝血？</h3>
+<li><strong>接收</strong>：内皮受损后，下方 ECM 中的胶原暴露。血小板借助血管性血友病因子和膜受体黏附其上。</li>
+<li><strong>转导</strong>：受体激活胞内信号通路，使血小板内 $\text{Ca}^{2+}$ 浓度升高。</li>
+<li><strong>响应</strong>：血小板变形，并释放 ADP、血栓素 $A_2$ 等信号分子，招募更多血小板。</li>
+<p>这是一个<strong>正反馈</strong>：激活的血小板越多，释放的招募信号越多。同时，凝血级联反应生成凝血酶，将纤维蛋白原转化为纤维蛋白，加固血栓。周围完好的内皮会释放抑制因子，防止血栓无限扩大。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某药物阻断了心肌细胞间的间隙连接，但不影响单个细胞的收缩装置。心脏功能会怎样变化？</p>
+<p><strong>解题思路</strong>：</p>
+<li><strong>确定结构的功能</strong>：心肌闰盘中的间隙连接允许离子流动，使电兴奋在细胞间迅速传播。</li>
+<li><strong>找出被切断的环节</strong>：单个细胞仍能收缩，但兴奋难以传给邻近细胞。</li>
+<li><strong>推断整体后果</strong>：心肌收缩不同步，泵血效率下降，可能出现心律失常。</li>
+<p><strong>结论</strong>：细胞各自“能工作”，不等于组织能“协同工作”。</p>
+<p><strong>易错点</strong>：骨骼肌的同步收缩并不主要依靠肌细胞间的间隙连接，而是由运动神经元通过神经肌肉接头释放乙酰胆碱来控制。</p>
+<p><strong>练习</strong>：若药物破坏的是心肌桥粒，而间隙连接保持完好，最先受影响的是什么？</p>
+<p><strong>提示与答案</strong>：区分“传信号”和“承受拉力”。最先受影响的是细胞间的机械连接：电信号起初仍可传播，但反复收缩可能使细胞彼此分离，进而间接破坏信号传导。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

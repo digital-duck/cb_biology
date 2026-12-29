@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Envelope | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viral-envelope">Viral Envelope</h2>
+<h3 id="定义">定义</h3>
+<p><strong>病毒包膜</strong>（viral envelope）是某些病毒包在衣壳（capsid）外面的一层膜。它的<strong>磷脂双层来自宿主细胞</strong>（细胞膜或内质网、高尔基体等内膜），上面嵌有的<strong>蛋白质则主要由病毒基因组编码</strong>，常为糖蛋白刺突。刺突负责识别宿主受体并介导病毒进入细胞。没有包膜的病毒称为裸露病毒（non-enveloped virus）。</p>
+<p>理解包膜要抓住一点：脂质膜容易被肥皂、去污剂和乙醇破坏，膜一旦瓦解，刺突随之脱落，病毒通常就失去感染力。</p>
+<h3 id="实例分析-流感病毒如何获得包膜">实例分析：流感病毒如何获得包膜</h3>
+<li>病毒进入呼吸道上皮细胞，复制基因组并合成蛋白质。</li>
+<li>病毒的血凝素（HA）和神经氨酸酶（NA）经内质网、高尔基体运到细胞膜上。</li>
+<li>衣壳蛋白包裹的基因组聚集到这些膜区域的内侧。</li>
+<li>细胞膜向外凸起并包住它，随后断离，这一过程称为<strong>出芽</strong>（budding）。</li>
+<li>NA 切除细胞表面的唾液酸，使 HA 不再把新病毒“粘”在原细胞上。</li>
+<p>由此可知，流感病毒包膜的脂质取自宿主，HA 和 NA 的遗传信息却来自病毒。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某实验室分离到病毒甲和病毒乙。分别用乙醚（一种脂溶剂）处理后再接种培养细胞，甲不再引起感染，乙的感染力基本不变。 (1) 哪种病毒有包膜？ (2) 若乙引起胃肠炎暴发，只用酒精免洗洗手液是否足够？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找作用靶点：</strong> 乙醚溶解脂质，对蛋白质衣壳的影响通常小得多。</li>
+<li><strong>比较结果：</strong> 甲失活，说明其感染依赖脂质结构，应有包膜；乙不受影响，应为裸露病毒。</li>
+<li><strong>迁移到防控：</strong> 裸露病毒通常更耐酒精和干燥，诺如病毒就是典型例子。因此只用酒精洗手液并不够，应该用肥皂和流水充分搓洗，借机械作用把病毒冲走；污染表面则用含氯消毒剂处理。</li>
+<p><strong>易错提醒：</strong> “包膜来自宿主”不等于免疫系统无法识别它。包膜上的病毒糖蛋白是重要抗原，也是许多疫苗的靶点。这些蛋白一旦发生突变，原有抗体的识别效果就可能下降。</p>
+<p><strong>自测：</strong> 如果一种药物阻止病毒糖蛋白运到细胞膜，从细胞膜出芽的病毒会受什么影响？（提示：即使仍能形成颗粒，缺少刺突的病毒能否结合新的宿主细胞？）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

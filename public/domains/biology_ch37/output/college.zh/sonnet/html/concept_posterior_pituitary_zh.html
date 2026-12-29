@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posterior Pituitary | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="垂体后叶">垂体后叶</h2>
+<p><strong>定义</strong>：垂体后叶（神经垂体）是下丘脑向下延伸的神经组织，负责<strong>储存和释放</strong>抗利尿激素（ADH，又称血管升压素）与催产素，但<strong>不合成</strong>它们。这两种激素由下丘脑视上核和室旁核的神经元合成（ADH以视上核为主，催产素以室旁核为主），沿轴突运至后叶，储存在轴突末梢。当神经元产生动作电位时，Ca²⁺内流触发胞吐，激素进入血液。</p>
+<p>| 激素 | 主要刺激 | 靶器官与作用 | 反馈类型 | |---|---|---|---| | ADH | 血浆渗透压升高、血容量明显下降 | 肾集合管增加水通道蛋白AQP2，促进水重吸收 | 负反馈 | | 催产素 | 宫颈扩张、婴儿吮吸 | 子宫收缩、乳腺射乳 | 分娩时为正反馈 |</p>
+<p><strong>例题</strong>：一名学生长跑后大量出汗且未喝水，尿量和尿液浓度将如何变化？</p>
+<p><strong>分析</strong>：按“刺激→感受器→激素→靶器官→结果”推理。失水使血浆渗透压升高，下丘脑渗透压感受器兴奋，后叶释放更多ADH，集合管重吸收更多水。因此<strong>尿量减少、尿液浓缩</strong>。水分得以保留，但已丢失的水仍需靠饮水补充。</p>
+<p><strong>解题应用</strong>：某患者头部外伤后出现多尿、口渴。每天需排出溶质 $600\ \text{mOsm}$，尿渗透压仅为 $100\ \text{mOsm/kg}$（此处近似按每升计）。</p>
+<p><strong>第一步：估算尿量。</strong></p>
+$$V=\frac{600\ \text{mOsm/天}}{100\ \text{mOsm/L}}=6\ \text{L/天}$$
+<p>若尿液能浓缩到 $600\ \text{mOsm/L}$，则每天只需 $1\ \text{L}$。</p>
+<p><strong>第二步：定位病变。</strong> 可能是ADH分泌不足（中枢性尿崩症），也可能是肾脏对ADH无反应（肾性尿崩症）。</p>
+<p><strong>第三步：设计检验。</strong> 给予人工合成的ADH类似物去氨加压素。若尿渗透压明显升高（通常超过50%），支持中枢性；若几乎不变，支持肾性。</p>
+<p><strong>结论</strong>：该患者用药后尿渗透压升至 $400\ \text{mOsm/kg}$，说明肾脏能够响应，问题在于ADH供应不足，可能是外伤损伤了垂体柄，阻断了激素的运输通路。</p>
+<p><strong>易错提醒</strong>：遇到“后叶激素在哪里合成”的问题，答案是<strong>下丘脑</strong>。还要注意，仅后叶受损时，下丘脑神经元仍可能从更高处的末梢释放ADH；损伤位置越靠近下丘脑，越容易造成持久的尿崩症。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

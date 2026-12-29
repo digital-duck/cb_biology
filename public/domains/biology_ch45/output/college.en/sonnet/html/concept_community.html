@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="community">Community</h2>
+<p>A <strong>community</strong> is made up of all the populations of different species that occupy and interact within the same habitat at the same time. A population contains only one species, while a community contains many. An ecosystem goes a step further by adding the nonliving environment, such as water, sunlight, and soil.</p>
+<p>Community members affect one another through <strong>interspecific interactions</strong>, including competition, predation, herbivory, mutualism, commensalism, and parasitism. Ecologists also describe a community's structure using <strong>species diversity</strong>, which has two components:</p>
+<li><strong>Species richness:</strong> the number of species present</li>
+<li><strong>Relative abundance:</strong> the proportion of all individuals that belongs to each species</li>
+<p>One common measure combining both is Simpson's diversity index,</p>
+$$D = 1 - \sum p_i^2$$
+<p>where $p_i$ is the proportion of individuals in species $i$. $D$ is the probability that two randomly chosen individuals (sampled with replacement) belong to different species.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Two forest plots each contain 100 trees from four species. Which is more diverse?</p>
+<p>| Plot | Species 1 | Species 2 | Species 3 | Species 4 | |---|---|---|---|---| | A | 25 | 25 | 25 | 25 | | B | 85 | 5 | 5 | 5 |</p>
+<p>For Plot A:</p>
+$$D_A = 1 - 4(0.25)^2 = 0.75$$
+<p>For Plot B:</p>
+$$D_B = 1 - \left[(0.85)^2 + 3(0.05)^2\right] = 0.27$$
+<p>Both plots have a richness of 4, but Plot A is far more diverse because its individuals are evenly distributed. Counting species alone would miss this difference.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> On a rocky shore, sea stars eat mussels, and mussels compete with other organisms for attachment space. Researchers remove the sea stars. Predict what happens to the community.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Map the direct interaction.</strong> Removing the predator reduces mussel mortality, so the mussel population should grow.</li>
+<li><strong>Trace the indirect effects.</strong> Space is limited, so expanding mussels crowd out barnacles, algae, and other attached species. Animals that depend on those species may also decline.</li>
+<li><strong>Predict the change in diversity.</strong> Richness should fall, and mussels should make up a much larger share of individuals, lowering $D$.</li>
+<p>Robert Paine's field experiments with the sea star <em>Pisaster ochraceus</em> showed this pattern: in the removal area, the number of species in the studied food web fell from 15 to 8. <em>Pisaster</em> is therefore called a <strong>keystone species</strong>, one whose effect on its community is disproportionately large relative to its abundance.</p>
+<p><strong>Transferable strategy:</strong> When a community is disturbed, identify who interacts directly with the affected species, then follow those effects outward. The species that never touch each other may still be strongly connected.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

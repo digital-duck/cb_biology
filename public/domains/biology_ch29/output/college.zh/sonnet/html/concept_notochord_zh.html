@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notochord | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="notochord">Notochord</h2>
+<p><strong>脊索</strong>（notochord）是一条柔韧的棒状支持结构，来源于中胚层，位于神经管腹侧、消化管背侧。所有脊索动物在胚胎期都具有脊索。它的核心是充满液泡的细胞，外包坚韧的纤维鞘。液泡吸水产生膨压，而鞘限制其膨胀，因此脊索像一个充水的长气球：可以左右弯曲，却不易沿长轴缩短。</p>
+<p>脊索有两大功能：</p>
+<li><strong>力学支持</strong>：两侧肌肉交替收缩时，脊索使身体左右摆动，而不是缩成一团。</li>
+<li><strong>发育信号</strong>：它分泌 Sonic hedgehog（Shh）等信号蛋白，决定周围组织的分化方向。</li>
+<p>脊索的去留因类群而异。文昌鱼终生保留脊索；海鞘仅幼体尾部具有脊索，变态后消失；多数脊椎动物的脊索在发育中大部分被脊柱取代，人类椎间盘中央的髓核就保留着它的痕迹。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> 把一段供体脊索移植到鸡胚神经管的侧面，神经管会发生什么变化？</p>
+<p><strong>分析：</strong></p>
+<li>正常情况下，脊索位于神经管下方，释放的 Shh 形成腹侧高、背侧低的浓度梯度。</li>
+<li>高浓度 Shh 诱导形成底板，底板随后也分泌 Shh；在离信号源稍远、浓度较低处，则形成运动神经元。</li>
+<li>移植的脊索提供了第二个 Shh 来源。</li>
+<p><strong>结论：</strong> 靠近移植物处会出现额外的底板，其附近还会出现额外的运动神经元。这说明脊索不只是“支架”，也是组织中心。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 若手术切除一段早期胚胎的脊索，再在原位放入一颗持续释放 Shh 的微珠，预期结果是什么？这能检验什么假设？</p>
+<p><strong>解题思路：</strong> 先分清脊索的两种作用。微珠可以替代化学信号，却不能替代力学支持。因此，该区域的底板和运动神经元应能在很大程度上恢复，但缺失的支撑结构不会重建。如果结果如此，就支持“Shh 足以介导脊索对神经管腹侧的诱导作用”。</p>
+<p>严谨的实验还应设置两组对照：只切除脊索（预期腹侧结构缺失），以及切除后放入不含 Shh 的微珠（排除微珠本身的影响）。</p>
+<p><strong>自测：</strong> 某动物幼体尾部有脊索，成体固着生活且没有脊索，它还属于脊索动物吗？（属于。分类依据是生活史中是否出现脊索动物的特征，不要求成体保留；海鞘就是典型例子。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

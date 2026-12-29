@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptation | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="adaptation-适应">Adaptation（适应）</h2>
+<p><strong>定义</strong>：适应是指生物与环境之间的"契合"，它是自然选择驱动进化的结果。这个词有两层含义：一是指<strong>性状</strong>，即能提高个体在特定环境中存活和繁殖成功率（适合度）的可遗传特征；二是指<strong>过程</strong>，即种群中有利的遗传变异逐代积累。</p>
+<p>判断一个性状是否属于适应，要看三点：</p>
+<li>它可以遗传；</li>
+<li>它能提高适合度；</li>
+<li>它是因为这一功能而被自然选择保留下来的。</li>
+<p>需要区分的是，个体在一生中发生的可逆调整（如人到高原后红细胞增多）叫<strong>驯化</strong>（acclimatization）。这种变化本身不会遗传，但做出调整的能力可以是进化出来的适应。</p>
+<p><strong>实例分析</strong>：英国的桦尺蛾有浅色和深色两种类型，体色由基因决定。工业污染使树干变黑、地衣消失后，浅色个体更容易被鸟类发现并捕食，深色个体存活和繁殖得更多，深色等位基因的频率随之上升。19世纪末，曼彻斯特的深色型比例已超过90%。空气治理后，深色型又逐渐减少。</p>
+<p>这个例子说明：变异在选择之前就已存在；改变的是种群，而不是某一只蛾；"有利"与否取决于环境。</p>
+<pre class="mermaid">flowchart LR
+    A["种群中存在可遗传变异"] --> B["环境施加选择压力"]
+    B --> C["个体存活与繁殖出现差异"]
+    C --> D["有利等位基因频率上升"]
+    D --> E["种群表现出适应"]</pre>
+<p><em>自然选择产生适应的因果链条。</em></p>
+<p><strong>解题应用</strong></p>
+<p><em>题目</em>：某医院发现，一种细菌在长期使用某抗生素后大多具有耐药性。有学生解释说："细菌为了活下去，主动产生了耐药性。"请指出错误，并设计实验加以检验。</p>
+<p><em>解题思路</em>：</p>
+<li><strong>找错误</strong>：该说法把适应当成有目的的个体反应。正确的解释是，少数细菌在接触药物前就因随机突变（或基因水平转移）获得了耐药性；药物杀死敏感菌，耐药菌大量繁殖。</li>
+<li><strong>提出预测</strong>：如果耐药突变在用药前随机产生，那么多个独立培养物中的耐药菌数应当差异很大（突变发生得早的培养物，耐药后代多）；如果耐药由药物诱导，各培养物的耐药菌数应当大致相近。</li>
+<li><strong>实验设计</strong>：从少量敏感菌出发，建立多个平行培养物，分别涂布到含药平板上，比较菌落数的波动。这就是卢里亚–德尔布吕克波动实验的逻辑，其结果支持突变先于选择。</li>
+<p><strong>答题要诀</strong>：解释任何适应时，依次写出"可遗传变异 → 选择压力 → 繁殖差异 → 频率变化"，避免使用"为了""需要所以产生"等目的论表述。还要记住，适应并非完美：它受现有变异、历史包袱和性状间权衡的限制。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

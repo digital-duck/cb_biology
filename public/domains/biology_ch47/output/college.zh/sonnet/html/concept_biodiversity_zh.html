@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodiversity | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biodiversity-生物多样性">Biodiversity（生物多样性）</h2>
+<p><strong>定义</strong>：生物多样性是指生物圈中生命的丰富程度与变异性，通常在三个层次上估计：<strong>遗传多样性</strong>（种内等位基因的差异）、<strong>物种多样性</strong>（群落中的物种）和<strong>生态系统多样性</strong>（生境与生态过程的类型）。物种多样性包含两个要素：<strong>物种丰富度</strong> $S$（物种数目）和<strong>均匀度</strong>（各物种相对多度的接近程度）。常用的综合指标是 Shannon 指数：</p>
+$$H' = -\sum_{i=1}^{S} p_i \ln p_i$$
+<p>其中 $p_i$ 是第 $i$ 个物种的个体数占总个体数的比例。均匀度可表示为 $J = H'/\ln S$，取值越接近 1，分布越均匀。</p>
+<p><strong>例题</strong>：两块样地各调查到 100 棵树，均有 4 个树种。</p>
+<p>| 样地 | 各树种个体数 | |---|---| | 甲 | 25, 25, 25, 25 | | 乙 | 85, 5, 5, 5 |</p>
+<p>甲地：$H' = -4(0.25\ln 0.25) \approx 1.39$，$J = 1.00$。</p>
+<p>乙地：$H' = -[0.85\ln 0.85 + 3(0.05\ln 0.05)] \approx 0.59$，$J \approx 0.43$。</p>
+<p>两地丰富度相同，但甲地的多样性明显更高。因此，只数物种数会遗漏重要信息。</p>
+<pre class="mermaid">graph TD
+    A["生物多样性"] --> B["遗传多样性"]
+    A --> C["物种多样性"]
+    A --> D["生态系统多样性"]
+    C --> E["丰富度：有多少种"]
+    C --> F["均匀度：多度是否均衡"]</pre>
+<p><em>图示：生物多样性的三个层次，以及物种多样性的两个组成要素。</em></p>
+<p><strong>解决问题的应用</strong>：某保护区只能优先保护两片森林之一。森林 X 有 12 个树种，$H' = 1.10$；森林 Y 有 8 个树种，$H' = 1.95$。应如何判断？</p>
+<li><strong>计算均匀度</strong>：$J_X = 1.10/\ln 12 \approx 0.44$，$J_Y = 1.95/\ln 8 \approx 0.94$。</li>
+<li><strong>解释数据</strong>：X 物种更多，但个体集中于少数优势种，稀有种可能面临局部灭绝；Y 的结构更均衡。</li>
+<li><strong>补充信息</strong>：指数不区分物种身份。还应考察 X 是否含有特有种或濒危种，两地的遗传多样性如何，以及 Y 的物种是否在其他保护区已有分布。</li>
+<li><strong>作出决策</strong>：若仅以当前物种多样性为标准，选 Y；若 X 拥有别处没有的濒危物种，则保护 X 可能更合理。</li>
+<p><strong>练习</strong>：群落丙有 3 个物种，个体数为 50、30、20。求 $H'$ 和 $J$。（答案：$H' \approx 1.03$，$J \approx 0.94$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

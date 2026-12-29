@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Citric Acid Cycle | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="citric-acid-cycle">Citric Acid Cycle</h2>
+<p><strong>柠檬酸循环</strong>（又称三羧酸循环、Krebs 循环）是线粒体基质中由八步反应组成的闭合代谢途径（其中琥珀酸脱氢酶嵌在线粒体内膜上）。乙酰 CoA 的二碳乙酰基与四碳的草酰乙酸缩合成六碳的柠檬酸，经氧化和脱羧后重新生成草酰乙酸：</p>
+<p>柠檬酸 → 异柠檬酸 → α-酮戊二酸 → 琥珀酰 CoA → 琥珀酸 → 延胡索酸 → 苹果酸 → 草酰乙酸</p>
+<p>每循环一次的净反应为：</p>
+$$\text{乙酰CoA} + 3\,\text{NAD}^+ + \text{FAD} + \text{GDP} + \text{P}_i + 2\,\text{H}_2\text{O} \rightarrow 2\,\text{CO}_2 + 3\,\text{NADH} + 3\,\text{H}^+ + \text{FADH}_2 + \text{GTP} + \text{CoA-SH}$$
+<p>某些组织中生成的是 ATP 而非 GTP。循环直接产生的 ATP/GTP 很少，大部分能量以高能电子的形式储存在 NADH 和 FADH₂ 中，再交给电子传递链。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 1 分子葡萄糖经循环可得到多少产物？按 1 NADH ≈ 2.5 ATP、1 FADH₂ ≈ 1.5 ATP 估算，相当于多少 ATP？</p>
+<p><strong>解答：</strong> 1 分子葡萄糖经糖酵解和丙酮酸氧化产生 2 分子乙酰 CoA，因此循环要运转<strong>两次</strong>，共得 4 CO₂、6 NADH、2 FADH₂、2 ATP（或 GTP）。</p>
+$$6(2.5) + 2(1.5) + 2 = 20\ \text{ATP}$$
+<p>注意：这个数值不包括糖酵解和丙酮酸氧化阶段的产物。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 丙二酸是琥珀酸脱氢酶的竞争性抑制剂。向正在呼吸的线粒体悬液中加入丙二酸（丙酮酸供应充足），哪种中间产物会积累？再加入延胡索酸，会发生什么？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>定位阻断点：</strong> 琥珀酸脱氢酶催化“琥珀酸 → 延胡索酸”，所以琥珀酸会积累。</li>
+<li><strong>追踪下游：</strong> 延胡索酸及其后的草酰乙酸得不到补充。缺少草酰乙酸，乙酰 CoA 就无法进入循环，耗氧量随之下降。</li>
+<li><strong>分析补救措施：</strong> 延胡索酸位于阻断点下游，可转变为苹果酸，再生成草酰乙酸，使乙酰 CoA 重新进入循环。反应会一直进行到琥珀酸处，因此耗氧部分恢复，琥珀酸继续积累。</li>
+<li><strong>得出结论：</strong> 加入延胡索酸并没有解除抑制，只是绕过阻断点提供了草酰乙酸的来源。每一轮都需要消耗新的延胡索酸。</li>
+<p><strong>通用策略：</strong> 遇到抑制剂或酶缺陷问题时，先找出阻断点，再判断上游什么会积累、下游什么会耗尽。</p>
+<p><strong>自测：</strong> 循环本身不消耗 O₂，为什么缺氧时它仍会停止？（提示：考虑 NAD⁺ 和 FAD 由谁再生。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

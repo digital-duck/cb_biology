@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Channel Protein | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="通道蛋白">通道蛋白</h2>
+<p><strong>通道蛋白</strong>（channel protein）是一类跨膜蛋白，它在膜中围成一条亲水性孔道，使特定的离子或水分子绕过脂双层的疏水核心。它有三个关键特征：</p>
+<li><strong>被动运输</strong>：属于易化扩散，不消耗 ATP。水顺水势梯度移动，离子顺<strong>电化学梯度</strong>（浓度差与膜电位的合力）移动。</li>
+<li><strong>选择性</strong>：由孔径和孔道内壁的氨基酸决定。例如 K⁺ 通道能让较大的 K⁺ 通过，却基本阻挡较小的 Na⁺，因为其狭窄处的羰基氧恰好能替代 K⁺ 周围的水分子，对 Na⁺ 则配合不佳。</li>
+<li><strong>门控</strong>：许多通道只在特定信号下开放，如膜电位变化（电压门控）、信号分子结合（配体门控）或膜受到牵拉（机械门控）。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong>某个开放的 K⁺ 通道产生 $4.0\ \text{pA}$ 的电流，每秒约有多少个 K⁺ 通过？（元电荷 $e = 1.6\times10^{-19}\ \text{C}$）</p>
+<p><strong>解：</strong>电流是单位时间内通过的电荷量，$1\ \text{pA} = 10^{-12}\ \text{C/s}$，因此</p>
+$$
+N=\frac{I}{e}=\frac{4.0\times10^{-12}\ \text{C/s}}{1.6\times10^{-19}\ \text{C}}=2.5\times10^{7}\ \text{s}^{-1}
+$$
+<p>即每秒约 2500 万个离子。载体蛋白每运输一次都要改变构象，速率通常只有每秒 $10^2$ 到 $10^4$ 个。通道开放后，离子可连续流过，所以快得多。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>将红细胞放入低渗溶液，细胞迅速吸水膨胀。加入氯化汞（HgCl₂）后，吸水明显变慢，但没有完全停止。如何解释？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>判断方向</strong>：细胞外水势较高，水净流入细胞，无需 ATP。</li>
+<li><strong>解释快速吸水</strong>：红细胞膜上有大量<strong>水通道蛋白</strong>（aquaporin），为水提供了快速通路。</li>
+<li><strong>解释抑制作用</strong>：Hg²⁺ 能与水通道蛋白的半胱氨酸巯基结合，阻碍水通过。</li>
+<li><strong>解释残余吸水</strong>：少量水仍可直接扩散穿过脂双层。</li>
+<p><strong>结论：</strong>通道蛋白改变的是跨膜运输的<strong>速率</strong>，而净移动方向仍由梯度决定。</p>
+<p><strong>举一反三：</strong>判断一种运输是否经由通道时，可依次询问：是否顺梯度？是否需要膜蛋白？速率是否极高？前两项为“是”说明属于易化扩散，第三项则有助于区分通道与载体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

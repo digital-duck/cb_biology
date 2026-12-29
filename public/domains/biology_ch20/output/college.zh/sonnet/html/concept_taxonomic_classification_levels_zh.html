@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxonomic Classification Levels | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="taxonomic-classification-levels">Taxonomic Classification Levels</h2>
+<p><strong>分类阶元（taxonomic ranks）</strong>是生物学中按亲缘关系给生物分组的层级体系。从范围最大到最具体，依次为：</p>
+<p><strong>域（Domain）→ 界（Kingdom）→ 门（Phylum）→ 纲（Class）→ 目（Order）→ 科（Family）→ 属（Genus）→ 种（Species）</strong></p>
+<p>层级越低，组内包含的生物种类越少，彼此的共同特征越多，亲缘关系通常也越近。每一个具体的分组（如“哺乳纲”“猫科”）称为一个<strong>分类单元（taxon）</strong>。种是最基本的单元；对有性生殖生物，常用“生物学种概念”来界定：能在自然条件下交配并产生可育后代的一群生物。物种的学名采用<strong>双名法</strong>，由属名和种加词组成，斜体书写，属名首字母大写，如 <em>Homo sapiens</em>。</p>
+<pre class="mermaid">flowchart TD
+    A["域：真核域"] --> B["界：动物界"]
+    B --> C["门：脊索动物门"]
+    C --> D["纲：哺乳纲"]
+    D --> E["目：食肉目"]
+    E --> F["科：猫科"]
+    F --> G["属：豹属"]
+    G --> H["种：狮"]</pre>
+<p><em>以狮为例的分类层级：自上而下，范围逐级缩小。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong>下表给出三种动物的分类信息，哪两种亲缘关系最近？</p>
+<p>| 动物 | 目 | 科 | 属 | |---|---|---|---| | 狮 <em>Panthera leo</em> | 食肉目 | 猫科 | 豹属 | | 虎 <em>Panthera tigris</em> | 食肉目 | 猫科 | 豹属 | | 家猫 <em>Felis catus</em> | 食肉目 | 猫科 | 猫属 |</p>
+<p><strong>分析：</strong>找出每一对生物共享的<strong>最低（最具体）阶元</strong>。狮与虎同属豹属；狮与家猫、虎与家猫只能追溯到同一个科。因此狮与虎亲缘关系最近。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到分类题时，可按以下步骤推理：</p>
+<li><strong>判断向上包含关系：</strong>两种生物若同属，则必然同科、同目，直至同域。</li>
+<li><strong>不可向下推断：</strong>两种生物同目，并不能说明它们同科。</li>
+<li><strong>不要只看名字或外形：</strong>学名中种加词相同，不代表亲缘关系近，关键要看属名及更高阶元。外形相似也可能源于趋同进化，例如鲨鱼（软骨鱼纲）和海豚（哺乳纲）都呈流线型。</li>
+<p><strong>练习：</strong>生物甲与乙同纲不同目，甲与丙同科。乙和丙共享的最低阶元是什么？</p>
+<p><strong>解答：</strong>甲、丙同科，所以它们也同目、同纲。乙与甲同纲不同目，因此乙与丙也是同纲不同目。答案是<strong>纲</strong>。</p>
+<p>需要注意，分类体系反映的是科学家对演化历史的当前理解。随着DNA序列等新证据出现，某些生物的归类可能会被修订。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

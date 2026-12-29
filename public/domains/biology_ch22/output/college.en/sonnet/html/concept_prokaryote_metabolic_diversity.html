@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="prokaryote-metabolic-diversity">Prokaryote Metabolic Diversity</h2>
-<p>Every living cell needs two things: a source of energy and a source of carbon to build biomass. You already know two of the four possible combinations from eukaryotes: photoautotrophs (like plants, using light for energy and CO₂ for carbon) and heterotrophs (using organic molecules for both). Prokaryotes reveal that these two requirements — energy source and carbon source — are actually independent choices, not a fixed pair. That decoupling is the one new idea in this section, and it explains why bacteria and archaea occupy environments — deep-sea vents, acidic hot springs, anoxic mud, the human gut — that no eukaryote could survive in.</p>
-<p>The energy axis is either light (photo-) or chemical bonds (chemo-). The carbon axis is either CO₂ fixed from the atmosphere (auto-) or organic compounds scavenged from the environment (hetero-). Once you allow these two axes to combine freely, you get a category eukaryotes never evolved: the chemoautotroph. A sulfur-oxidizing bacterium at a hydrothermal vent strips electrons from an inorganic molecule like H₂S to generate ATP, then uses that energy to fix CO₂ into biomass — no light required at all. This is why entire vent ecosystems can thrive in total darkness, a strategy unavailable to any plant or animal, and it is the key contrast to keep in mind: a chemoautotroph gets its energy the way an animal does (from chemical bonds) but builds its body the way a plant does (from CO₂).</p>
-<p>Consider a worked example: a microbiologist samples water from a sulfide-rich cave and finds a bacterium growing in complete darkness with no organic carbon added to the medium. What is its most likely metabolic category? Since there is no light, energy must come from chemicals; since there is no organic carbon supplied, carbon must come from CO₂. The organism is a chemoautotroph, and the sulfide is the strongest candidate as its electron donor.</p>
-<p>This framework has direct problem-solving value: given an environment's available energy and carbon sources, you can predict which metabolic strategy will dominate, and conversely, given an organism's growth requirements in culture, you can infer the chemistry of its natural habitat — a technique used in bioprospecting for industrial enzymes and in identifying unculturable microbes from environmental DNA alone.</p>
+<p><strong>Prokaryote metabolic diversity</strong> is the range of ways bacteria and archaea obtain energy, electrons, and carbon. Organisms are classified by answering these questions:</p>
+<li><strong>Energy source:</strong> light (<em>photo-</em>) or chemical reactions (<em>chemo-</em>)</li>
+<li><strong>Electron source:</strong> inorganic substances (<em>litho-</em>) or organic molecules (<em>organo-</em>)</li>
+<li><strong>Carbon source:</strong> $\text{CO}_2$ (<em>autotroph</em>) or organic compounds (<em>heterotroph</em>)</li>
+<p>Combining energy and carbon terms gives four basic strategies: photoautotrophs (cyanobacteria), photoheterotrophs (purple non-sulfur bacteria), chemoautotrophs (nitrifying bacteria), and chemoheterotrophs (<em>E. coli</em>).</p>
+<p>Prokaryotes also differ in their final electron acceptor. Aerobes use $\text{O}_2$. Anaerobic respirers use alternatives such as nitrate, sulfate, or $\text{CO}_2$. Fermenters use no electron transport chain for this purpose and instead pass electrons to an organic molecule made from their food.</p>
+<pre class="mermaid">flowchart TD
+    A{Energy source?} -->|Light| B{Carbon source?}
+    A -->|Chemicals| C{Carbon source?}
+    B -->|CO2| D[Photoautotroph]
+    B -->|Organic| E[Photoheterotroph]
+    C -->|CO2| F[Chemoautotroph]
+    C -->|Organic| G[Chemoheterotroph]</pre>
+<p><em>Classifying an organism by its energy and carbon sources.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><em>Nitrosomonas</em> lives in soil, grows in the dark, fixes $\text{CO}_2$, and oxidizes ammonia:</p>
+$$2\,\text{NH}_3 + 3\,\text{O}_2 \rightarrow 2\,\text{NO}_2^- + 2\,\text{H}^+ + 2\,\text{H}_2\text{O}$$
+<p><strong>Classify it.</strong> Its energy comes from a chemical reaction (<em>chemo-</em>), its electrons from inorganic ammonia (<em>litho-</em>), and its carbon from $\text{CO}_2$ (<em>autotroph</em>). It is a <strong>chemolithoautotroph</strong>, and because $\text{O}_2$ accepts the electrons, this process is aerobic.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A wastewater plant must convert dissolved ammonia into $\text{N}_2$ gas. How should engineers arrange the microbial stages?</p>
+<p><strong>Step 1: Nitrification.</strong> Ammonia must first be oxidized to nitrite and then to nitrate. The chemoautotrophs responsible need $\text{O}_2$ and $\text{CO}_2$, so this tank is aerated.</p>
+<p><strong>Step 2: Denitrification.</strong> Other bacteria, many of them chemoheterotrophs, use nitrate as an electron acceptor and reduce it to $\text{N}_2$. Because $\text{O}_2$ is usually preferred, this tank must be <strong>anoxic</strong>.</p>
+<p><strong>Step 3: Check the carbon supply.</strong> Denitrifying heterotrophs need organic electron donors. If nitrification occurs after most organic matter has been consumed, nitrate will accumulate. Engineers can add a carbon source such as methanol, or place the anoxic tank first and recycle nitrate-rich water back to it, where incoming sewage supplies the carbon.</p>
+<p><strong>Transferable strategy:</strong> For any microbial system, identify the energy source, electron donor, electron acceptor, and carbon source. A missing requirement often explains why a process stalls.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surface Area To Volume Ratio | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="surface-area-to-volume-ratio">Surface Area To Volume Ratio</h2>
+<p><strong>表面积与体积之比</strong>（SA:V）是指物体的表面积除以其体积，表示每单位体积分到多少"交换面积"。细胞通过细胞膜吸收氧气和营养物质、排出废物，因此供给能力大致取决于表面积，而消耗需求大致取决于体积。</p>
+<p>对边长为 $L$ 的立方体细胞：</p>
+$$\frac{SA}{V}=\frac{6L^2}{L^3}=\frac{6}{L}$$
+<p>球形细胞则为 $\dfrac{3}{r}$。可见尺寸越大，比值越小：长度放大 $k$ 倍，表面积变为 $k^2$ 倍，体积却变为 $k^3$ 倍。同时，扩散所需时间大约与距离的平方成正比，细胞越大，物质到达中心就越慢。</p>
+<h3 id="例题">例题</h3>
+<p>比较边长为 $1\ \mu m$ 和 $10\ \mu m$ 的立方体细胞。</p>
+<p>| 边长 | 表面积 | 体积 | SA:V | |---|---|---|---| | $1\ \mu m$ | $6\ \mu m^2$ | $1\ \mu m^3$ | $6\ \mu m^{-1}$ | | $10\ \mu m$ | $600\ \mu m^2$ | $1000\ \mu m^3$ | $0.6\ \mu m^{-1}$ |</p>
+<p>边长增大到 10 倍后，表面积增大到 100 倍，体积却增大到 1000 倍，因此每单位体积可用的膜面积只剩原来的十分之一。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一个边长 $20\ \mu m$ 的立方体细胞，若分割成边长 $10\ \mu m$ 的小细胞，总交换面积如何变化？</p>
+<p><strong>分析：</strong></p>
+<li>原细胞体积为 $20^3=8000\ \mu m^3$，表面积为 $6\times20^2=2400\ \mu m^2$。</li>
+<li>总体积不变，可分成 $8000/1000=8$ 个小细胞。</li>
+<li>总表面积为 $8\times600=4800\ \mu m^2$。</li>
+<li>SA:V 从 $0.3$ 升至 $0.6\ \mu m^{-1}$。</li>
+<p><strong>结论：</strong> 总表面积加倍，物质从膜到中心的最远距离也减半。这说明细胞分裂有助于维持高效的物质交换。</p>
+<p><strong>迁移思考：</strong> 有些细胞必须承担大量吸收任务，它们如何应对这一限制？关键是在体积增加很少的情况下扩大膜面积，例如小肠上皮细胞的微绒毛；或者改变形状，例如细长的根毛和扁平的红细胞，后者还缩短了扩散距离。解答此类问题时，应依次检查两点：膜面积相对于体积是否增大？扩散距离是否缩短？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

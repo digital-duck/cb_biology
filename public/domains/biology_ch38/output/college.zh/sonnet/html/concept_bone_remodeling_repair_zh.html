@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bone Remodeling Repair | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bone-remodeling-repair">Bone Remodeling Repair</h2>
+<p><strong>骨重塑</strong>（bone remodeling）是指成熟骨组织持续被吸收、又由新骨替换的过程；<strong>骨折修复</strong>则是骨在受损后重建连续性的过程。重塑主要涉及三类细胞：</p>
+<li><strong>破骨细胞</strong>：分泌酸和蛋白酶，溶解矿物质并降解胶原。</li>
+<li><strong>成骨细胞</strong>：分泌类骨质（以胶原为主的未矿化基质），并促进其矿化。</li>
+<li><strong>骨细胞</strong>：埋在骨基质中，感知力学负荷与微损伤，发出调控信号。</li>
+<p>重塑按“激活→吸收→逆转→形成”进行。成骨细胞系细胞和骨细胞释放的 RANKL 促进破骨细胞生成，OPG 则结合 RANKL、抑制这一过程，因此 <strong>RANKL/OPG 比值</strong>是判断骨吸收强弱的重要线索。</p>
+<p>骨折修复通常分为四个相互重叠的阶段：</p>
+<li><strong>血肿与炎症期</strong>（最初数天）：血液凝固，免疫细胞清除坏死组织。</li>
+<li><strong>软骨痂期</strong>（数天至数周）：纤维组织和软骨桥接断端。</li>
+<li><strong>硬骨痂期</strong>（数周至数月）：软骨经软骨内成骨被编织骨取代。</li>
+<li><strong>重塑期</strong>（数月至数年）：编织骨逐渐变为板层骨，外形依受力方向调整。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 采用简化模型：每年有 10% 的骨量被重塑，每处新骨只补回被吸收量的 95%。10 年后骨量约减少多少？若重塑比例升至 20% 呢？</p>
+<p><strong>解：</strong> 每年净损失率为 $0.10\times(1-0.95)=0.005$，10 年累计损失为</p>
+$$1-(1-0.005)^{10}\approx 4.9\%$$
+<p>重塑比例为 20% 时，年净损失率为 $0.01$：</p>
+$$1-(1-0.01)^{10}\approx 9.6\%$$
+<p><strong>结论：</strong> 当每个重塑周期都“入不敷出”时，周转越快，骨量丢失越快。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：</strong> 一位绝经后女性骨密度持续下降。应如何解释？</p>
+<p><strong>分析思路：</strong> 雌激素减少使 RANKL 作用增强、OPG 减少，破骨细胞数量增加且存活更久，骨吸收超过骨形成。双膦酸盐能抑制破骨细胞，因而可减缓骨丢失。</p>
+<p><strong>情境二：</strong> 胫骨骨折 2 周后，X 线片上骨折线仍清晰，几乎看不到新骨。这是否说明愈合失败？</p>
+<p><strong>分析思路：</strong> 不能据此下结论。此时多处于软骨痂期，未矿化的软骨和纤维组织在 X 线下不易显影。应结合疼痛、稳定性和后续影像判断。若数月后仍无进展，则需排查固定不稳、血供不足、感染、吸烟或营养不良等因素。</p>
+<p><strong>解题要诀：</strong> 先确定所处阶段或失衡环节（吸收过多还是形成不足），再追查相应的细胞、信号与外部条件。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

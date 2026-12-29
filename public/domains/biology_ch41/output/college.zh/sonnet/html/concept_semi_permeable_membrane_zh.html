@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semi Permeable Membrane | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="semi-permeable-membrane">Semi Permeable Membrane</h2>
+<p><strong>半透膜</strong>（semipermeable membrane）是一种有选择性的屏障：水和某些物质可以通过，另一些则不能或极难通过。能否通过取决于粒子大小、电荷、脂溶性，以及膜上有无相应的通道或转运蛋白。细胞膜、透析膜和反渗透膜都是例子。</p>
+<p>当膜两侧<strong>不能透过的溶质</strong>浓度不同时，水会从该溶质浓度低的一侧向浓度高的一侧发生净移动，这就是<strong>渗透</strong>。阻止这种净移动所需施加的压强称为渗透压，稀溶液中近似为：</p>
+$$\Pi = iMRT$$
+<p>其中 $i$ 是范特霍夫因子（每个溶质单位解离出的粒子数），$M$ 是摩尔浓度，$R = 0.08206\ \mathrm{L\cdot atm\cdot mol^{-1}\cdot K^{-1}}$，$T$ 是热力学温度。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> 求 37 °C 时 0.150 mol/L NaCl 溶液的渗透压（相对于纯水，假设膜只允许水通过且 NaCl 完全解离）。</p>
+<p><strong>解：</strong> NaCl 解离为 Na⁺ 和 Cl⁻，故 $i = 2$；$T = 310\ \mathrm{K}$。</p>
+$$\Pi = 2 \times 0.150 \times 0.08206 \times 310 \approx 7.63\ \mathrm{atm}$$
+<p>可见，看似很稀的盐水也能产生超过 7 个大气压的渗透压。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 红细胞内液的渗透浓度约为 0.300 osmol/L。将红细胞分别放入下列溶液，会发生什么？ (a) 0.150 mol/L NaCl；(b) 0.100 mol/L 葡萄糖；(c) 0.300 mol/L 尿素。</p>
+<p><strong>思路：</strong> 先计算渗透浓度 $iM$，再判断溶质能否透过膜。只有不能透过的溶质才能持续“拉住”水。</p>
+<li><strong>(a)</strong> $iM = 0.300$ osmol/L。Na⁺ 和 Cl⁻ 实际上不会造成净进入，因此溶液<strong>等渗</strong>，细胞体积基本不变。</li>
+<li><strong>(b)</strong> $iM = 0.100$ osmol/L，低于细胞内液。在本题的短时间尺度内，若忽略葡萄糖的跨膜转运，则水进入细胞，细胞膨胀，甚至<strong>溶血</strong>。</li>
+<li><strong>(c)</strong> $iM = 0.300$ osmol/L，看似与细胞内液相等，但尿素能较快透过红细胞膜。尿素进入细胞后，胞内总溶质浓度升高，水随之进入，最终导致<strong>溶血</strong>。</li>
+<p><strong>关键结论：</strong> “等渗透浓度”不等于“等张”。渗透浓度只统计溶质粒子总数，而张力（tonicity）描述细胞体积如何变化，取决于不能透过膜的溶质。解题时应先问：“这种溶质能过膜吗？”</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

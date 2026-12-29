@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endoskeleton | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endoskeleton">Endoskeleton</h2>
+<p><strong>内骨骼</strong>（endoskeleton）是位于生物体软组织内部的坚硬支撑结构，主要功能是支撑身体、保护器官，并为肌肉提供附着点以产生运动。脊椎动物的内骨骼由硬骨和软骨构成，其中硬骨以胶原蛋白提供韧性，以羟基磷灰石 $\mathrm{Ca_{10}(PO_4)_6(OH)_2}$ 提供硬度。海星、海胆等棘皮动物的内骨骼则由碳酸钙小骨片组成。需要注意，内骨骼不一定高度矿化，例如鲨鱼的骨骼主要是软骨。</p>
+<p>与节肢动物的外骨骼不同，内骨骼可随身体一起生长，无需蜕皮；但它对体表的保护通常较弱。</p>
+<h3 id="例题-手臂是省力杠杆吗">例题：手臂是省力杠杆吗？</h3>
+<p>前臂水平，手托 $5\ \mathrm{kg}$ 物体。物体距肘关节 $35\ \mathrm{cm}$，肱二头肌附着点距肘关节 $4\ \mathrm{cm}$。假设肌肉拉力竖直向上，忽略前臂自重，求肌肉拉力。</p>
+<p><strong>解：</strong> 以肘关节为支点，力矩平衡：</p>
+$$F \times 0.04 = (5 \times 9.8) \times 0.35$$
+<p>解得 $F \approx 429\ \mathrm{N}$，约为物重（$49\ \mathrm{N}$）的 $8.75$ 倍。</p>
+<p>可见手臂是<strong>费力杠杆</strong>。它的好处是：肌肉只需缩短很小的距离，手就能移动较大的距离，从而获得更大的运动幅度和速度。</p>
+<h3 id="应用-大型动物的骨骼为何格外粗壮">应用：大型动物的骨骼为何格外粗壮？</h3>
+<p><strong>问题：</strong> 若某动物各方向尺寸都放大为原来的 $2$ 倍，密度不变，腿骨承受的压应力如何变化？</p>
+<p><strong>分析步骤：</strong></p>
+<li>体重与体积成正比，变为 $2^3 = 8$ 倍。</li>
+<li>骨的横截面积变为 $2^2 = 4$ 倍。</li>
+<li>压应力等于力除以面积，故变为 $8/4 = 2$ 倍。</li>
+<p>若要保持应力不变，横截面积必须增至 $8$ 倍，即骨直径增至 $\sqrt{8} \approx 2.83$ 倍，而不只是 $2$ 倍。这解释了为什么大象的腿骨相对于体型明显比小鼠的粗。</p>
+<p><strong>解题提示：</strong> 分析骨骼问题时，先判断所求的是运动还是承重。运动问题找支点、力和力臂；承重问题比较载荷与横截面积。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

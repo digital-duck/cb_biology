@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolic Pathway Integration | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="metabolic-pathway-integration">Metabolic Pathway Integration</h2>
+<p><strong>代谢途径整合</strong>是指糖、脂质和氨基酸的分解代谢（catabolism）与合成代谢（anabolism）通过共享中间产物连成一张网络。主要的交汇点有三类：</p>
+<li><strong>丙酮酸</strong>：糖酵解的产物，也可由丙氨酸等氨基酸生成。</li>
+<li><strong>乙酰辅酶A</strong>：糖、脂肪酸和部分氨基酸分解的共同产物，也是脂肪酸合成的原料。</li>
+<li><strong>柠檬酸循环中间产物</strong>：既参与氧化供能，也为合成氨基酸、葡萄糖等提供碳骨架。</li>
+<p>分解与合成通常不是简单的原路逆转。两个方向往往在关键步骤使用不同的酶，并受到相反的调控，以避免无效循环。</p>
+<h3 id="例题-一分子软脂酸能产生多少atp">例题：一分子软脂酸能产生多少ATP？</h3>
+<p>软脂酸（16碳）先活化为软脂酰辅酶A（消耗2个ATP当量），再经7轮β-氧化，生成8个乙酰辅酶A、7个NADH和7个FADH$_2$。</p>
+<p>按每个乙酰辅酶A经柠檬酸循环和氧化磷酸化产生约10个ATP、每个NADH约2.5个、每个FADH$_2$约1.5个计算：</p>
+$$8(10)+7(2.5)+7(1.5)-2=106\ \text{ATP}$$
+<p>可见脂肪酸分解虽有独立的入口途径，最终仍汇入柠檬酸循环和电子传递链。</p>
+<h3 id="解题应用-脂肪能变成葡萄糖吗">解题应用：脂肪能变成葡萄糖吗？</h3>
+<p><strong>问题</strong>：长期禁食时，肝糖原耗尽。人体能否利用偶数碳脂肪酸净合成葡萄糖？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>找出分解产物</strong>：偶数碳脂肪酸只产生乙酰辅酶A。</li>
+<li><strong>检查能否逆行</strong>：丙酮酸脱氢酶催化的反应不可逆，乙酰辅酶A不能变回丙酮酸。</li>
+<li><strong>追踪碳的收支</strong>：乙酰辅酶A带2个碳进入柠檬酸循环，而循环到达草酰乙酸之前释放2个CO$_2$，因此草酰乙酸没有净增加。</li>
+<p><strong>结论</strong>：不能净合成。此时血糖主要靠糖异生维持，原料包括生糖氨基酸、乳酸和甘油（来自甘油三酯）。脂肪酸氧化则为糖异生提供能量。</p>
+<p><strong>延伸思考</strong>：奇数碳脂肪酸为何是部分例外？其末端的丙酰辅酶A可转变为琥珀酰辅酶A，使循环中间产物净增加，因而能用于合成葡萄糖。</p>
+<p><strong>解题要诀</strong>：判断“物质A能否变成物质B”时，依次找出交汇中间产物、检查不可逆步骤、核算碳原子的净得失。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

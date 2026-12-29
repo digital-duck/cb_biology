@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Negative Regulators | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="負調控因子">負調控因子</h2>
+<p><strong>負調控因子</strong>（negative regulators）是讓細胞週期<strong>暫停</strong>的蛋白質。它們像煞車，確保條件合格後細胞才能前進。本節只需掌握這一個新概念：<strong>煞住週期</strong>。以下以 <strong>G1 檢查點</strong>的一條煞車路徑為例，其中 p53、p21 與 Rb 不是三套獨立機制，而是同一個煞車的三個環節：</p>
+<li><strong>感測與下令（p53）</strong>：偵測到 DNA 損傷時，p53 穩定累積，暫停週期並啟動修復；損傷無法修復時，則誘導細胞凋亡。</li>
+<li><strong>傳達（p21）</strong>：p53 誘導 p21 表現。p21 結合週期蛋白–CDK 複合體，抑制其活性。</li>
+<li><strong>最終煞車（Rb）</strong>：低磷酸化的 Rb 結合轉錄因子 E2F，使 S 期所需基因無法表現。週期蛋白–CDK 若將 Rb 磷酸化，E2F 即被釋放。</li>
+<pre class="mermaid">flowchart TD
+    A["DNA 損傷"] --> B["p53 累積"]
+    B --> C["p21 基因表現"]
+    C -->|抑制| D["週期蛋白–CDK"]
+    D -->|磷酸化| E["Rb 失活"]
+    E --> F["E2F 釋放"]
+    F --> G["進入 S 期"]
+    B -->|損傷無法修復| H["細胞凋亡"]</pre>
+<p><em>圖：p53 透過 p21 抑制 CDK，使 Rb 持續抓住 E2F，讓細胞停在 G1 期。</em></p>
+<h3 id="範例解析">範例解析</h3>
+<p><strong>問題：</strong>正常細胞在 G1 期受紫外線照射，DNA 受損。它會發生什麼事？</p>
+<p><strong>推理：</strong></p>
+<li>DNA 損傷使 p53 穩定並累積。</li>
+<li>p53 作為轉錄因子，提高 p21 的表現量。</li>
+<li>p21 抑制 G1 期的 CDK 複合體。</li>
+<li>Rb 維持低磷酸化，繼續結合 E2F。</li>
+<li>細胞停在 G1 期進行修復。修復成功後，p53 與 p21 含量下降，週期恢復；若失敗，細胞走向凋亡。</li>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong>三株細胞分別帶有下列缺陷，接受相同劑量的輻射。哪些仍能在 G1 期停滯？</p>
+<p>| 細胞株 | 缺陷 | 分析 | G1 停滯 | |---|---|---|---| | 甲 | p53 失去功能 | 無法有效誘導 p21 | 明顯受損 | | 乙 | p21 基因剔除 | p53 有作用，但缺少抑制 CDK 的主要執行者 | 明顯受損 | | 丙 | Rb 失去功能 | p53、p21 正常，但沒有 Rb 可扣住 E2F | 明顯受損 |</p>
+<p>三者結果相似，原因卻不同。解題關鍵是找出缺陷在路徑中的<strong>位置</strong>：甲壞在「感測與下令」，乙壞在「傳達」，丙壞在「最終煞車」。因此，若在甲細胞中人為表現 p21，因其 Rb 仍正常，可望恢復停滯；在丙細胞中增加 p21，效果則很有限。</p>
+<p><strong>延伸思考：</strong>甲細胞的 p53 缺陷還會影響凋亡，使帶損傷的細胞更容易存活並累積突變。這說明煞車失效為何會提高癌症風險。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

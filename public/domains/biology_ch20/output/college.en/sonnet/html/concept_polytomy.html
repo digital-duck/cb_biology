@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polytomy | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="polytomy">Polytomy</h2>
+<p>A <strong>polytomy</strong> is a node (branch point) on a phylogenetic tree from which three or more lineages descend. A fully resolved rooted tree splits in two at every node, so a polytomy marks a place where the branching order is not specified.</p>
+<p>A <strong>soft polytomy</strong> reflects uncertainty: the lineages split two at a time, but the available data cannot show the order. A <strong>hard polytomy</strong> is a claim that three or more lineages really did diverge essentially simultaneously, as might happen during a rapid radiation. A polytomy on a diagram does not by itself tell you which kind you have.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>You are studying species W, X, and Y, using an outgroup to identify derived (newly evolved) character states. Each shared derived state supports grouping two species together.</p>
+<p>| Grouping | Supporting characters, first study | Supporting characters, larger study | |---|---|---| | W + X | 2 | 27 | | X + Y | 2 | 6 | | W + Y | 2 | 5 |</p>
+<p>In the first study, no grouping is favored, so the appropriate tree is a polytomy, written in parenthetical (Newick) notation as (W,X,Y). It has three possible resolutions: ((W,X),Y), ((X,Y),W), and ((W,Y),X).</p>
+<p>The larger study clearly favors W + X, supporting ((W,X),Y). The original polytomy was therefore soft. The conflicting characters may reflect convergent evolution, reversals, or ancestral variation that sorted unevenly among the species.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Two equally supported analyses of species A, B, C, and D produce these trees:</p>
+<li>Tree 1: (((A,B),C),D)</li>
+<li>Tree 2: (((A,C),B),D)</li>
+<p>What <strong>strict consensus tree</strong>, which keeps only groups found in every input tree, should you report?</p>
+<p><strong>Solution:</strong></p>
+<li>List the groups in Tree 1: {A,B} and {A,B,C}.</li>
+<li>List the groups in Tree 2: {A,C} and {A,B,C}.</li>
+<li>Keep only what appears in both: {A,B,C}.</li>
+<p>The consensus is ((A,B,C),D). You can conclude that A, B, and C are more closely related to one another than any of them is to D. You cannot conclude which two are closest.</p>
+<p><strong>Next step:</strong> To resolve the node, gather more informative data, such as additional genes that changed at a suitable rate. If extensive independent data still fail to resolve it, a hard polytomy becomes more plausible, although very short intervals between splits remain difficult to rule out.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

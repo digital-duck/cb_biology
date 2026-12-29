@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post Transcriptional Regulation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="post-transcriptional-regulation">Post Transcriptional Regulation</h2>
+<p><strong>转录后调控</strong>（post-transcriptional regulation）是指RNA转录出来之后、翻译开始之前，细胞对基因表达的调节。转录决定“写出多少RNA”，转录后调控则决定这些RNA“被加工成什么样”和“能存在多久”。真核生物中的主要方式有：</p>
+<li><strong>可变剪接</strong>：同一前体mRNA以不同方式保留或跳过外显子，产生不同的蛋白质。</li>
+<li><strong>RNA稳定性控制</strong>：5′帽、poly(A)尾、3′非翻译区（3′ UTR）中的序列以及结合它们的蛋白质，共同影响mRNA的降解速度。</li>
+<li><strong>微RNA（miRNA）</strong>：与目标mRNA部分互补配对，促使其降解或抑制其翻译（后者属于翻译水平的调控）。</li>
+<h3 id="例题-一个基因-两种产物">例题：一个基因，两种产物</h3>
+<p>人类的降钙素基因（<em>CALCA</em>）在甲状腺C细胞中保留外显子1–4，最终产生降钙素（参与钙代谢）；在某些神经元中则跳过外显子4，连接外显子1–3、5、6，最终产生降钙素基因相关肽（CGRP，一种血管舒张物质）。</p>
+<p>两类细胞的DNA相同，差别在于剪接因子和加尾位点的选择。因此，“基因相同”并不意味着“蛋白质相同”。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 某基因有4个可独立保留或跳过的外显子，最多能产生几种mRNA？</p>
+<p>每个外显子有2种选择，所以最多有 $2^4=16$ 种。实际种类通常受剪接规则限制。</p>
+<p><strong>问题2：</strong> 某激素使一种mRNA的半衰期从2小时延长到6小时，转录速率不变。稳态mRNA量如何变化？</p>
+<p>设合成速率为 $k_s$，降解速率常数为 $k_d=\ln 2/t_{1/2}$。稳态时合成量等于降解量：</p>
+$$[\text{mRNA}]_{ss}=\frac{k_s}{k_d}=\frac{k_s\,t_{1/2}}{\ln 2}$$
+<p>稳态量与半衰期成正比，因此最终升至原来的<strong>3倍</strong>。可见，不增加转录也能提高基因表达。</p>
+<p><strong>问题3：</strong> 如何检验这一变化确实来自稳定性，而非转录？</p>
+<p>分别在有、无激素的条件下加入转录抑制剂（如放线菌素D），再定时测量剩余mRNA。6小时后，半衰期为2小时的样品经历3个半衰期，剩余 $(1/2)^3=12.5\%$；半衰期为6小时的样品则剩余 $50\%$。若实验得到这样的差异，就说明激素减慢了该mRNA的降解。</p>
+<p><strong>解题思路：</strong> 先判断改变的是RNA的<strong>序列组成</strong>（考虑剪接）、<strong>数量</strong>（区分合成与降解），还是<strong>翻译效率</strong>（如miRNA的抑制作用），再选择相应的证据加以验证。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

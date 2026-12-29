@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excitation Contraction Coupling | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="excitation-contraction-coupling">Excitation Contraction Coupling</h2>
+<p><strong>兴奋-收缩耦联</strong>是指肌细胞膜（肌膜）上的电信号转化为胞内 $\mathrm{Ca^{2+}}$ 信号，进而启动收缩的过程。以骨骼肌为例：</p>
+<li>运动神经元的动作电位到达轴突末梢，引起乙酰胆碱（ACh）释放。</li>
+<li>ACh 结合终板上的烟碱型受体，产生终板电位，进而触发肌膜动作电位。</li>
+<li>动作电位沿横小管（T 管）传入细胞深部。</li>
+<li>T 管膜上的二氢吡啶受体（DHPR）感受电压变化而改变构象，通过机械偶联打开肌质网上的兰尼碱受体（RyR1）。</li>
+<li>$\mathrm{Ca^{2+}}$ 涌入胞质并结合肌钙蛋白 C，使原肌球蛋白移位，暴露肌动蛋白上的结合位点，横桥循环开始。</li>
+<p>舒张同样需要能量：SERCA 泵消耗 ATP，将 $\mathrm{Ca^{2+}}$ 泵回肌质网。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> 将一条骨骼肌纤维和一个心肌细胞分别置于无 $\mathrm{Ca^{2+}}$ 的溶液中，并直接电刺激细胞膜。二者还能收缩吗？</p>
+<p><strong>分析：</strong></p>
+<li><strong>骨骼肌</strong>：短时间内仍能收缩。DHPR 与 RyR1 靠构象变化直接传递信号，所需 $\mathrm{Ca^{2+}}$ 来自肌质网，不依赖胞外 $\mathrm{Ca^{2+}}$ 内流。</li>
+<li><strong>心肌</strong>：收缩基本消失。心肌依靠“钙诱导钙释放”：胞外 $\mathrm{Ca^{2+}}$ 先经 DHPR（L 型钙通道）流入，再激活 RyR2 释放更多 $\mathrm{Ca^{2+}}$。</li>
+<p>注意，题目强调“直接刺激肌膜”，是因为神经末梢释放 ACh 也需要胞外 $\mathrm{Ca^{2+}}$。若改为刺激神经，骨骼肌也不会收缩。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到“某药物或突变有何影响”类题目，可先定位它作用于上述链条的哪一环，再向下游推理。</p>
+<p>| 情境 | 受影响环节 | 推理结果 | |---|---|---| | 箭毒阻断 ACh 受体 | 终板电位 | 无肌膜动作电位，弛缓性麻痹 | | 有机磷抑制乙酰胆碱酯酶 | ACh 清除 | 先出现肌颤和痉挛，持续去极化后可转为麻痹 | | RyR1 突变（恶性高热） | $\mathrm{Ca^{2+}}$ 释放 | 特定麻醉药诱发持续释放，导致肌强直、产热剧增 | | 丹曲林 | RyR1 | 抑制 $\mathrm{Ca^{2+}}$ 释放，用于治疗恶性高热 |</p>
+<p><strong>练习：</strong> 人死后为什么会出现尸僵？</p>
+<p><strong>思路：</strong> ATP 耗尽后，SERCA 无法回收 $\mathrm{Ca^{2+}}$，胞质 $\mathrm{Ca^{2+}}$ 升高使结合位点暴露，横桥得以形成。而肌球蛋白头部必须结合新的 ATP 才能脱离肌动蛋白，因此肌肉保持僵硬，直到蛋白质逐渐降解。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

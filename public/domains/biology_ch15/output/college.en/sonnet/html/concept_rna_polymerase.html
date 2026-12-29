@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="rna-polymerase">Rna Polymerase</h2>
-<p>RNA polymerase is the enzyme complex responsible for transcription: reading a DNA template strand and synthesizing a complementary RNA strand in the 5' to 3' direction. Unlike DNA polymerase, RNA polymerase does not require a primer to begin synthesis — it can initiate a new strand from scratch once it recognizes the correct starting sequence. In bacteria, a single core enzyme (composed of multiple subunits) associates with a sigma factor to form the holoenzyme, which locates promoter sequences and begins transcription. Eukaryotic cells divide this labor across three distinct polymerases: RNA polymerase I makes most ribosomal RNA, RNA polymerase II makes messenger RNA (and many regulatory RNAs), and RNA polymerase III makes transfer RNA and other small RNAs.</p>
-<p><strong>Worked example.</strong> Suppose a DNA template strand reads 3'-TACGGCTA-5'. RNA polymerase moves along this template in the 3' to 5' direction, which means it synthesizes the new RNA strand in the 5' to 3' direction, pairing each DNA base with its RNA complement (A with U, T with A, G with C, C with G). Reading the template from left to right (3' to 5'), the resulting mRNA is 5'-AUGCCGAU-3'. Notice that this mRNA sequence matches the DNA coding strand (the strand not used as template), except that thymine is replaced by uracil. This substitution trick is a fast way to check your work: write the coding strand, then swap every T for a U.</p>
-<p><strong>Problem-solving application.</strong> In eukaryotic cells, telling the three polymerases apart is a common test of conceptual mastery, and pharmaceutical researchers exploit their differences directly. The toxin α-amanitin, found in death cap mushrooms, strongly inhibits RNA polymerase II but barely affects polymerase I and only weakly affects polymerase III. If a researcher treats cells with α-amanitin and observes that ribosomal RNA and tRNA levels stay roughly normal while mRNA synthesis collapses, this is strong evidence that polymerase II activity — not I or III — has been shut down. This kind of selective inhibition is also how researchers experimentally isolate the contribution of a specific polymerase: by blocking two of the three, they can attribute any remaining transcriptional activity to the one that is unaffected, turning a biochemical quirk into a diagnostic tool for dissecting gene expression pathways.</p>
+<p><strong>RNA polymerase</strong> is the enzyme that transcribes DNA into RNA. It reads the template strand 3′→5′ and builds the transcript 5′→3′ by adding ribonucleoside triphosphates (ATP, UTP, GTP, CTP) to the free 3′-OH, releasing pyrophosphate. Unlike DNA polymerase, it needs no primer.</p>
+<p>In bacteria, a single <strong>core enzyme</strong> ($\alpha_2\beta\beta'\omega$) does the synthesis. A <strong>sigma (σ) factor</strong> joins it to form the <strong>holoenzyme</strong>, which recognizes promoters. Eukaryotes divide the work among three nuclear enzymes: <strong>Pol I</strong> makes most rRNA, <strong>Pol II</strong> makes mRNA and many regulatory RNAs, and <strong>Pol III</strong> makes tRNA and 5S rRNA. Eukaryotic polymerases rely on general transcription factors to find promoters.</p>
+<pre class="mermaid">flowchart LR
+    A[Core enzyme + sigma] --> B[Binds promoter]
+    B --> C[DNA unwinds]
+    C --> D[Elongation 5' to 3']
+    D --> E[Terminator reached]
+    E --> F[RNA released]</pre>
+<p><em>The stages of bacterial transcription carried out by RNA polymerase.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A segment of the template strand reads 3′-TACGGATTC-5′. What RNA is produced?</p>
+<li>Pair antiparallel, so the RNA starts at its 5′ end opposite the template's 3′ end.</li>
+<li>Apply the pairing rules: A→U, T→A, G→C, C→G (template base → RNA base).</li>
+<li>The result is <strong>5′-AUGCCUAAG-3′</strong>.</li>
+<p>As a check, the RNA should match the coding (nontemplate) strand, 5′-ATGCCTAAG-3′, with U in place of T.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A bacterial gene has a 1,500-nucleotide transcribed region, and RNA polymerase elongates at about 50 nucleotides per second. A drug that blocks initiation, but not elongation, is added. How long until the last transcript already in progress is finished?</p>
+<p><strong>Solution:</strong> The worst case is a polymerase that has just begun elongating when the drug arrives. It must still travel the full length:</p>
+$$t = \frac{1500\ \text{nt}}{50\ \text{nt/s}} = 30\ \text{s}$$
+<p>So new full-length RNA can keep appearing for about 30 seconds. The antibiotic <strong>rifampin</strong> works in a related way: it binds the bacterial β subunit and blocks extension of the RNA beyond a few nucleotides, while polymerases already elongating continue. Mutations in the gene for β (<em>rpoB</em>) can prevent binding and confer resistance.</p>
+<p><strong>Try it:</strong> A toxin, α-amanitin, strongly inhibits Pol II at low concentrations. Which would fall first in treated cells: synthesis of new mRNA or of new tRNA? (mRNA, because tRNA is made by Pol III.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

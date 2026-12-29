@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plant Nutrient | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plant-nutrient-植物营养素">Plant Nutrient（植物营养素）</h2>
+<p><strong>定义</strong></p>
+<p>植物营养素（plant nutrient）是植物细胞维持生命、完成各项生化功能所必需的物质，可以是无机物（如 $\mathrm{NO_3^-}$、$\mathrm{K^+}$），也可以是有机物（如细胞自身合成的糖类、氨基酸）。在植物生理学中，“必需矿质元素”通常需满足三条标准：缺少它，植物无法完成生活史；其功能不能被其他元素完全替代；它直接参与植物代谢。</p>
+<p>按需求量可分为两类：</p>
+<li><strong>大量元素</strong>：C、H、O、N、P、K、Ca、Mg、S。C、H、O 主要来自 $\mathrm{CO_2}$ 和水，其余主要由根从土壤中吸收。</li>
+<li><strong>微量元素</strong>：Fe、Mn、Zn、Cu、B、Mo、Cl、Ni 等。需求量很小，但同样不可缺少。</li>
+<p><strong>例题</strong></p>
+<p>某温室番茄的老叶从叶脉之间开始发黄，叶脉仍为绿色，新叶正常。最可能缺哪种元素？</p>
+<li><strong>看部位</strong>：症状先出现在老叶，说明该元素可在植物体内移动，缺乏时会从老叶转运到新叶。N、P、K、Mg 属于此类。</li>
+<li><strong>看形态</strong>：缺 N 通常表现为整片老叶均匀发黄；缺 K 常见叶缘焦枯；缺 P 常使叶色暗绿或发紫。脉间失绿则是缺 Mg 的典型表现。</li>
+<li><strong>联系功能</strong>：Mg 是叶绿素分子的中心原子，缺 Mg 会使叶绿素合成受阻。</li>
+<p>结论：最可能缺<strong>镁</strong>。</p>
+<p><strong>解题应用</strong></p>
+<p>问题：要给 $100\ \mathrm{L}$ 营养液补充 $\mathrm{Mg^{2+}}$，使其浓度提高 $48\ \mathrm{mg/L}$，需要多少七水硫酸镁（$\mathrm{MgSO_4\cdot 7H_2O}$，摩尔质量约 $246.5\ \mathrm{g/mol}$；Mg 为 $24.3\ \mathrm{g/mol}$）？</p>
+<p>所需 Mg 的质量：</p>
+$$m_{\mathrm{Mg}} = 48\ \mathrm{mg/L}\times 100\ \mathrm{L} = 4.8\ \mathrm{g}$$
+<p>换算为盐的质量：</p>
+$$m_{\text{盐}} = 4.8\ \mathrm{g}\times\frac{246.5}{24.3}\approx 48.7\ \mathrm{g}$$
+<p><strong>验证思路</strong>：施用后应主要观察新长出的叶片以及未发黄的叶片是否保持正常。已严重失绿的老叶未必能恢复。若症状继续扩展，应检查溶液的 pH，以及 $\mathrm{K^+}$、$\mathrm{Ca^{2+}}$ 是否过量，因为它们会与 $\mathrm{Mg^{2+}}$ 竞争吸收。</p>
+<p>诊断缺素时，可依次追问：<strong>症状在老叶还是新叶？呈什么形态？环境是否妨碍吸收？</strong> 外观诊断只能提出假设，最好再用叶片组织分析或土壤检测加以确认。</p>
+<pre class="mermaid">flowchart TD
+    A["发现叶片异常"] --> B{"先出现在哪里"}
+    B -->|老叶| C["可移动元素：氮、磷、钾、镁"]
+    B -->|新叶| D["较难移动元素：如钙、铁、硼"]
+    C --> E{"是否脉间失绿"}
+    E -->|是| F["优先怀疑缺镁"]
+    E -->|否| G["考虑缺氮、磷或钾"]
+    F --> H["组织分析或土壤检测确认"]
+    G --> H
+    D --> H</pre>
+<p><em>图：根据症状出现部位和形态初步诊断植物缺素的流程。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

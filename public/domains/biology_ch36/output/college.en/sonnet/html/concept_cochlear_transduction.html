@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cochlear-transduction">Cochlear Transduction</h2>
-<p>Cochlear transduction is the process by which mechanical vibrations in the inner ear are converted into electrical signals the brain can interpret as sound. Sound waves entering the ear canal vibrate the eardrum, and the three middle-ear bones (malleus, incus, stapes) transmit and amplify this motion into the fluid-filled cochlea. The stapes pushes on the oval window, generating pressure waves that travel through the cochlear fluid. These waves cause the basilar membrane — a thin, tapered structure running the length of the coiled cochlea — to flex up and down. Because the membrane's stiffness and width vary along its length, different frequencies produce peak displacement at different locations: high frequencies near the stiff base, low frequencies near the flexible apex. This spatial mapping is called tonotopic organization. Sitting atop the basilar membrane is the organ of Corti, containing hair cells whose stereocilia (tiny hair-like projections) are embedded in or brush against the overlying tectorial membrane. When the basilar membrane flexes, it shears against the tectorial membrane, bending the stereocilia. This bending opens mechanically gated ion channels, allowing potassium and calcium ions to flow into the hair cell, depolarizing it and triggering neurotransmitter release onto auditory nerve fibers — generating an electrical signal.</p>
-<p><strong>Worked example.</strong> Suppose an audiologist tests a patient with a 4000 Hz tone and finds no neural response, but responses at 250 Hz and 1000 Hz are normal. Using tonotopic mapping, where would you expect the site of damage? Since higher frequencies are encoded near the cochlear base, damage localized to the basal region — commonly caused by noise exposure, since that region absorbs the most energy from loud, high-intensity sound — would selectively impair high-frequency hearing while sparing apex-associated low frequencies. This pattern (a "noise notch" audiogram) is a hallmark of noise-induced hearing loss.</p>
-<p><strong>Application.</strong> This place-based encoding is precisely what makes cochlear implants possible: engineers position an electrode array along the cochlea and stimulate specific contacts to mimic activation at particular tonotopic locations, artificially recreating pitch perception in patients with damaged hair cells. Understanding cochlear transduction thus lets clinicians both diagnose the location of hearing damage from an audiogram and design neuroprosthetic devices that bypass it entirely.</p>
+<p><strong>Cochlear transduction</strong> is the conversion of mechanical vibration into neural signals by the hair cells of the organ of Corti. The sequence is:</p>
+<li>The stapes pushes on the oval window, creating pressure waves in cochlear fluid.</li>
+<li>These waves make the <strong>basilar membrane</strong> move up and down.</li>
+<li>The hair cells riding on it shear against the overlying <strong>tectorial membrane</strong> (directly or through fluid drag), bending their <strong>stereocilia</strong>.</li>
+<li>Bending toward the tallest stereocilia tightens fine <strong>tip links</strong>, opening mechanically gated channels. Bending the other way closes them.</li>
+<li>K⁺ (and some Ca²⁺) enters from the surrounding <strong>endolymph</strong>, depolarizing the cell.</li>
+<li>Voltage-gated Ca²⁺ channels open, and the cell releases glutamate onto auditory nerve fibers, which fire action potentials.</li>
+<p><strong>Inner hair cells</strong> send most of the information to the brain. <strong>Outer hair cells</strong> mainly change length to amplify basilar membrane motion.</p>
+<p>The membrane is also a frequency analyzer. Its <strong>base</strong> (near the oval window) is narrow and stiff and responds best to high frequencies. Its <strong>apex</strong> is wider and more flexible and responds best to low frequencies. This spatial map is called <strong>tonotopy</strong>.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Why does K⁺ flow <em>into</em> a hair cell, when K⁺ usually leaves neurons?</strong></p>
+<p>Endolymph is rich in K⁺ and sits at about $+80\ \text{mV}$. An inner hair cell rests near $-45\ \text{mV}$. The electrical difference across the apical membrane is</p>
+$$\Delta V = -45\ \text{mV} - (+80\ \text{mV}) = -125\ \text{mV}$$
+<p>The inside is far more negative than the outside. K⁺ concentrations are similarly high on both sides, so there is little opposing concentration gradient. The large voltage therefore drives K⁺ inward as soon as channels open.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> After years of exposure to loud machinery, a worker has trouble hearing a 4,000 Hz alarm but hears a 250 Hz hum normally. Where is the likely damage, and would making the eardrum vibrate more efficiently fix it?</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Locate by frequency.</strong> 4,000 Hz is relatively high, so it is detected toward the basal end of the cochlea. 250 Hz is detected near the apex.</li>
+<li><strong>Identify the vulnerable step.</strong> Intense sound can break tip links and destroy stereocilia or whole hair cells. Outer hair cells are especially susceptible.</li>
+<li><strong>Evaluate the fix.</strong> The eardrum and middle ear only <em>deliver</em> vibration. If hair cells are lost, transduction itself fails. Mammalian cochlear hair cells do not regenerate.</li>
+<p><strong>Conclusion:</strong> This is likely <strong>sensorineural</strong> hearing loss in the basal region. A hearing aid can boost sound for surviving hair cells. Where hair cells are extensively lost, a <strong>cochlear implant</strong> can bypass them and stimulate the auditory nerve electrically, using electrode position to mimic tonotopy.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natural Killer Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="natural-killer-cell">Natural Killer Cell</h2>
+<p><strong>自然杀伤细胞</strong>（natural killer cell，简称 NK 细胞）是先天免疫系统中的一类淋巴细胞，能杀伤病毒感染细胞和肿瘤细胞，且无需事先接触抗原致敏。它不像 T 细胞那样依赖基因重排产生的特异性抗原受体，而是权衡靶细胞表面的两类信号：</p>
+<li><strong>抑制性信号</strong>：主要来自 MHC I 类分子。几乎所有健康的有核细胞都表达它，相当于“自己人”的身份证。</li>
+<li><strong>激活性信号</strong>：来自感染、DNA 损伤等应激状态下上调的配体（如 MICA，可被 NK 细胞的 NKG2D 受体识别）。</li>
+<p>当激活信号压过抑制信号时，NK 细胞释放<strong>穿孔素</strong>和<strong>颗粒酶</strong>，诱导靶细胞凋亡；它还分泌 γ 干扰素（IFN-γ），增强巨噬细胞的杀伤能力。MHC I 减少使“刹车”减弱，称为“<strong>丢失自我</strong>”识别。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：某病毒下调宿主细胞的 MHC I，以逃避细胞毒性 T 细胞（CD8⁺）。这些细胞会安然无恙吗？</p>
+<p><strong>分析</strong>：</p>
+<li>CD8⁺ T 细胞必须识别“MHC I＋病毒肽”，MHC I 减少后，它难以发现感染细胞。</li>
+<li>NK 细胞受到的抑制信号随之减弱。</li>
+<li>若感染细胞同时表达应激配体，天平便倒向激活，细胞被杀伤。</li>
+<p><strong>结论</strong>：病毒躲过了一种防线，却更容易触发另一种。两类细胞功能互补。</p>
+<h3 id="解题应用-分析杀伤实验">解题应用：分析杀伤实验</h3>
+<p>铬释放实验用放射性 ⁵¹Cr 标记靶细胞，细胞裂解越多，上清液中的放射性越强：</p>
+$$
+\text{特异性杀伤率}=\frac{\text{实验释放}-\text{自发释放}}{\text{最大释放}-\text{自发释放}}\times 100\%
+$$
+<p>设自发释放为 200 cpm，最大释放为 1200 cpm。NK 细胞与正常表达 MHC I 的肿瘤细胞共培养，释放 300 cpm；与 MHC I 缺失的同种肿瘤细胞共培养，释放 800 cpm。</p>
+<li>正常组：$(300-200)/(1200-200)=10\%$</li>
+<li>缺失组：$(800-200)/(1200-200)=60\%$</li>
+<p>数据支持 MHC I 抑制 NK 杀伤。要进一步验证因果关系，可给缺失细胞重新导入 MHC I 基因，预期杀伤率明显回落。</p>
+<p><strong>易错点</strong>：“没有 MHC I 就一定被杀”是错误的。成熟红细胞几乎不表达 MHC I，通常却不受攻击，因为它缺少足够的激活信号。判断时务必同时考虑“刹车”和“油门”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

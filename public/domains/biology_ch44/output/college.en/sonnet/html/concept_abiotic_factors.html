@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="abiotic-factors">Abiotic Factors</h2>
-<p>Every ecosystem is shaped by two categories of components: biotic factors (living organisms) and abiotic factors — the nonliving physical and chemical elements of the environment. Abiotic factors include air composition, water availability, soil structure and nutrients, temperature, light, pH, and salinity. These factors set the physical stage on which biological processes play out; they determine which organisms can survive in a given place, how populations grow, and how energy and matter cycle through an ecosystem.</p>
-<p>Consider a desert ecosystem. Temperature swings from over 40°C in the day to near freezing at night, rainfall may total less than 250 mm per year, and soils drain quickly with little organic matter. These abiotic conditions filter which species can persist: cacti store water in thick tissue and use CAM photosynthesis to minimize water loss, while kangaroo rats derive metabolic water from digesting dry seeds rather than drinking. The abiotic factors did not "cause" these adaptations in a single generation, but they created the selective pressures that shaped them over evolutionary time.</p>
-<p>Abiotic factors also let ecologists make quantitative predictions. Suppose a lake's dissolved oxygen concentration is measured at 4 mg/L at the surface and decreases with depth due to reduced light penetration limiting photosynthetic oxygen production. A biologist studying fish distribution can use this single abiotic gradient to predict a threshold: most fish species need at least 3–5 mg/L to survive, so if oxygen drops below 3 mg/L at 8 meters depth, that layer becomes uninhabitable for oxygen-sensitive species regardless of food availability or predator absence there. This illustrates the concept of a limiting factor — the single abiotic variable in shortest supply relative to an organism's needs, which restricts population growth even when all other conditions are favorable.</p>
-<p>When analyzing any ecosystem problem, a useful first step is to inventory the abiotic factors (temperature range, water source and quality, soil type, light intensity, nutrient availability) before considering species interactions. This ordering mirrors how ecologists actually build models: abiotic conditions define the "carrying capacity" ceiling, and biotic interactions like competition and predation determine how close populations get to that ceiling.</p>
+<p><strong>Abiotic factors</strong> are the nonliving physical and chemical parts of an environment that affect where organisms can survive, grow, and reproduce. Examples include water, temperature, light, air (especially $\text{O}_2$ and $\text{CO}_2$), and soil properties such as pH, texture, and mineral nutrients. <strong>Biotic factors</strong>, by contrast, are living influences such as predators, competitors, and pathogens.</p>
+<p>Each species has a <strong>range of tolerance</strong> for each abiotic factor. Near its optimum it thrives; toward the extremes it experiences stress; beyond them it cannot persist. The factor in shortest supply relative to an organism's needs, or furthest outside its tolerance, is the <strong>limiting factor</strong>. Adding more of something else will not remove that limit.</p>
+<p>Abiotic factors also interact. Warm water holds less dissolved oxygen than cold water, yet warmth raises the metabolic rate, and therefore the oxygen demand, of fish.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A student grows identical algae cultures and measures $\text{O}_2$ released as an indicator of photosynthesis.</p>
+<p>| Culture | Light | Added nitrate | $\text{O}_2$ (mg/L per hour) | |---|---|---|---| | A | low | no | 2.0 | | B | high | no | 2.1 | | C | low | yes | 3.8 | | D | high | yes | 7.5 |</p>
+<p><strong>Which factor limits culture A?</strong></p>
+<li>Increasing light alone (A to B) changes the rate very little: $2.1 - 2.0 = 0.1$.</li>
+<li>Adding nitrate alone (A to C) raises it substantially: $3.8 - 2.0 = 1.8$.</li>
+<li>Therefore, nitrogen is the main limiting factor in A.</li>
+<li>Once nitrate is supplied, light matters (C to D): $7.5 - 3.8 = 3.7$. Light has become limiting in C.</li>
+<p>The lesson is to change one factor at a time and compare against a control. The limiting factor can shift as conditions change.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Fish die in a pond during a hot August week, shortly after fertilizer runoff causes a thick algal bloom. The deaths are discovered at dawn. What is the most likely explanation?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Runoff adds nitrogen and phosphorus (abiotic), fueling algal growth (biotic).</li>
+<li>Warm water holds less $\text{O}_2$, while fish need more of it.</li>
+<li>Overnight, photosynthesis stops, but algae, fish, and decomposers keep respiring.</li>
+<li>Dissolved $\text{O}_2$ therefore reaches its daily minimum around dawn.</li>
+<p>The likely cause is <strong>oxygen depletion</strong>. To test this, measure dissolved oxygen at dawn and mid-afternoon over several days. A sharp dawn low would support the explanation. Reducing fertilizer runoff addresses the root cause, while aerating the pond offers short-term relief.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

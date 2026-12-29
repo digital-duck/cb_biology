@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organogenesis | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="organogenesis">Organogenesis</h2>
+<p><strong>Organogenesis</strong> is the stage of embryonic development in which the three germ layers formed during gastrulation (ectoderm, mesoderm, and endoderm) differentiate and fold into organs and organ systems. In humans it spans roughly weeks 3 through 8. Three processes drive it: <strong>induction</strong> (one tissue signals a neighbor to change its fate), <strong>differentiation</strong> (cells activate specific genes and specialize), and <strong>morphogenesis</strong> (cells migrate, fold, proliferate, or die to create shape).</p>
+<p>| Germ layer | Major derivatives | |---|---| | Ectoderm | Epidermis, brain, spinal cord, neural crest derivatives (e.g., peripheral neurons, pigment cells) | | Mesoderm | Muscle, most bone, heart, blood, kidneys, gonads | | Endoderm | Epithelial lining of the gut and lungs, liver, pancreas |</p>
+<p>Most organs combine layers. The small intestine, for example, has an endodermal lining wrapped in mesodermal muscle and connective tissue, with nerves from ectodermal neural crest.</p>
+<h3 id="worked-example-building-the-neural-tube">Worked Example: Building the Neural Tube</h3>
+<li>The <strong>notochord</strong>, a mesodermal rod, secretes signals to the ectoderm above it.</li>
+<li>That ectoderm thickens into the <strong>neural plate</strong>.</li>
+<li>The plate's edges rise as neural folds, leaving a groove between them.</li>
+<li>The folds meet and fuse, forming the <strong>neural tube</strong>, the future brain and spinal cord.</li>
+<li><strong>Neural crest cells</strong> leave the region of the fusing folds and migrate throughout the body.</li>
+<pre class="mermaid">flowchart LR
+    A[Notochord signals] --> B[Neural plate]
+    B --> C[Neural folds]
+    C --> D[Neural tube]
+    C --> E[Neural crest cells]
+    D --> F[Brain and spinal cord]
+    E --> G[Peripheral neurons and pigment cells]</pre>
+<p><em>Induction by the notochord starts a sequence that produces the central nervous system and neural crest derivatives.</em></p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher removes the notochord from an early amphibian embryo. In a second embryo, they transplant an extra notochord beneath ectoderm on the belly. Predict both outcomes and state what each experiment tests.</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Removal</strong> tests whether the notochord is <em>necessary</em>. Without its signals, the overlying ectoderm should fail to form a normal neural plate. In real embryos, the result depends on timing: if removal happens after signaling has begun, neural tissue may still develop.</li>
+<li><strong>Transplantation</strong> tests whether the notochord is <em>sufficient</em>. If belly ectoderm can still respond (it is <strong>competent</strong>), it should form a second region of neural tissue instead of epidermis.</li>
+<p>The general strategy for developmental problems is to identify the signaling tissue and the responding tissue, then ask whether the signal arrived while the responder was competent.</p>
+<p><strong>Try it:</strong> A newborn has spina bifida, in which part of the spinal column is incompletely closed. In its severe form, which step above most likely failed? (Step 4: the neural folds did not fully fuse. Adequate folate intake before and during early pregnancy lowers this risk.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

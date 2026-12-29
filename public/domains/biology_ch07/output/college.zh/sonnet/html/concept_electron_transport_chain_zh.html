@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electron Transport Chain | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electron-transport-chain">Electron Transport Chain</h2>
+<p><strong>电子传递链</strong>（呼吸链）是嵌在线粒体内膜上的一系列蛋白复合体和可移动载体。它们把 NADH 和 FADH₂ 的电子逐级传给 O₂，并利用释放的能量把质子（H⁺）从基质泵到膜间隙。由此形成的质子梯度驱动 ATP 合酶合成 ATP，这一过程称为氧化磷酸化。</p>
+<p>| 组分 | 电子流向 | 每对电子泵出的 H⁺ | |---|---|---| | 复合体 I | NADH → 辅酶 Q | 4 | | 复合体 II | FADH₂ → 辅酶 Q | 0 | | 复合体 III | 辅酶 Q → 细胞色素 c | 4 | | 复合体 IV | 细胞色素 c → O₂ | 2 |</p>
+<p>因此，每个 NADH 对应泵出 10 个 H⁺；FADH₂ 绕过复合体 I，只对应 6 个。末端反应为：</p>
+$$\tfrac{1}{2}O_2 + 2H^+ + 2e^- \rightarrow H_2O$$
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 1 分子葡萄糖经糖酵解、丙酮酸氧化和柠檬酸循环，共产生 10 个 NADH 和 2 个 FADH₂。假设细胞质 NADH 经苹果酸–天冬氨酸穿梭进入线粒体，且每合成并输出 1 个 ATP 需要 4 个 H⁺，氧化磷酸化可产生多少 ATP？消耗多少 O₂？</p>
+<p><strong>解：</strong></p>
+<li>泵出质子：$10 \times 10 + 2 \times 6 = 112$ 个 H⁺。</li>
+<li>ATP 产量：$112 / 4 = 28$ 个。</li>
+<li>耗氧量：共有 12 对电子，每个 O₂ 接收 2 对，故消耗 6 个 O₂。</li>
+<p>若细胞质中的 2 个 NADH 改走甘油-3-磷酸穿梭，电子从辅酶 Q 处进入，则少泵 8 个 H⁺，产量降为 26 个 ATP。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析抑制剂问题时，先找到<strong>阻断点</strong>：其上游载体停留在还原态，下游载体趋于氧化态。</p>
+<p><strong>情境：</strong> 向正在以苹果酸（用于产生 NADH）为底物呼吸的线粒体中加入鱼藤酮（复合体 I 抑制剂），耗氧几乎停止。再加入琥珀酸，会发生什么？</p>
+<p><strong>推理：</strong> 琥珀酸经复合体 II 把电子直接交给辅酶 Q，绕过了被阻断的复合体 I，所以耗氧恢复。但每对电子只泵出 6 个 H⁺，P/O 比（每个氧原子对应合成的 ATP 数）约为 1.5，而非 2.5。</p>
+<p><strong>进一步思考：</strong></p>
+<li>若改加氰化物（阻断复合体 IV），琥珀酸无法恢复耗氧，因为两条入口途径都要经过同一出口。</li>
+<li>若加入解偶联剂 2,4-二硝基苯酚（DNP），质子可绕过 ATP 合酶返回基质。此时电子传递和耗氧<strong>加快</strong>，ATP 产量却下降，能量更多以热的形式散失。</li>
+<p>解题关键是分清三件事：电子从哪里进入、在哪里受阻、质子梯度是否仍然完整。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

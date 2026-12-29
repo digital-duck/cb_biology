@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heterotroph | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="heterotroph">Heterotroph</h2>
+<h3 id="定义">定义</h3>
+<p><strong>异养生物</strong>（heterotroph）是指不能仅靠无机碳（如 $\mathrm{CO_2}$）合成自身所需的有机物，必须从外界获取有机碳的生物。动物、真菌和大多数细菌都属于异养生物。它们通过摄食、吸收或寄生获得有机物，一部分用作构建身体的原料，另一部分经细胞呼吸等途径分解供能。以葡萄糖的有氧呼吸为例：</p>
+$$\mathrm{C_6H_{12}O_6 + 6O_2 \rightarrow 6CO_2 + 6H_2O} + \text{能量（ATP 和热）}$$
+<p>注意，“不能进行光合作用”并不是准确的判断标准。硝化细菌不进行光合作用，却能利用氧化无机物释放的能量固定 $\mathrm{CO_2}$，属于<strong>化能自养生物</strong>。紫色非硫细菌在某些条件下利用光能，但碳来自有机物，此时属于<strong>光能异养生物</strong>。因此，判断时应分别追问：<strong>碳从哪里来？能量从哪里来？</strong></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 判断下列生物的营养类型：(a) 蘑菇；(b) 硝化细菌；(c) 利用光能并吸收有机酸生长的紫色非硫细菌。</p>
+<p><strong>分析：</strong></p>
+<p>| 生物 | 碳源 | 能源 | 结论 | |---|---|---|---| | 蘑菇 | 有机物 | 有机物 | 化能异养 | | 硝化细菌 | $\mathrm{CO_2}$ | 无机物氧化 | 化能自养 | | 紫色非硫细菌 | 有机酸 | 光 | 光能异养 |</p>
+<p>蘑菇虽然固定生长、外形像植物，但它向体外分泌消化酶，再吸收分解产物，所以是异养生物。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>异养生物直接或间接依赖自养生物，能量沿食物链传递时逐级减少。</p>
+<p><strong>问题：</strong> 某草原的生产者每年固定能量 $20{,}000\ \mathrm{kJ/m^2}$。食物链为“草 → 蝗虫 → 青蛙 → 蛇”，假设相邻营养级的传递效率均为 $10\%$，蛇每年最多获得多少能量？</p>
+<p><strong>解法：</strong> 从草到蛇共经过 3 次传递：</p>
+$$E_{\text{蛇}} = 20{,}000 \times (0.10)^3 = 20\ \mathrm{kJ/m^2}$$
+<p>蝗虫、青蛙和蛇都是异养生物，但所处营养级不同。蛇只能获得生产者固定能量的 $0.1\%$，因为每一级的能量大多用于呼吸消耗并以热的形式散失，或留在未被摄食、未被消化的部分中。这也解释了为什么顶级捕食者的数量通常较少。实际生态系统的传递效率并非恒为 $10\%$，解题时应以题目给出的数据为准。</p>
+<p><strong>自测：</strong> 如果人分别以谷物为食，或以吃谷物的鸡为食，哪种方式能让同一块农田供养更多人？请用营养级和传递效率说明理由。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

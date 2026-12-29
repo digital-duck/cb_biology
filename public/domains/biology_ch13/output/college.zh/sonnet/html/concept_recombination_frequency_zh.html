@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recombination Frequency | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="recombination-frequency">Recombination Frequency</h2>
+<p><strong>重组频率</strong>（recombination frequency, RF）是杂交后代中重组型（非亲本型）个体所占的比例：</p>
+$$RF=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>减数分裂前期 I 中，同源染色体的非姐妹染色单体可以发生交换（crossover）。两个基因座相距越远，其间发生交换的机会越大，RF 通常也越高。因此 RF 可用来估计图距：1% RF ≈ 1 厘摩（cM）。</p>
+<p>需要注意，RF 反映两个基因座之间的交换情况，但并不严格等于平均交换次数。偶数次交换可能使等位基因恢复亲本组合而无法被检出。所以 RF 最高约为 50%，长距离时会低估实际图距。RF 接近 50% 说明两基因独立分配：它们可能位于不同染色体上，也可能在同一染色体上但相距很远。</p>
+<h3 id="例题">例题</h3>
+<p>果蝇中，灰身（$b^+$）对黑身（$b$）为显性，长翅（$vg^+$）对残翅（$vg$）为显性。将 $b^+vg^+/b\,vg$ 雌蝇与 $b\,vg/b\,vg$ 雄蝇测交，得到：</p>
+<p>| 后代表型 | 数量 | 类型 | |---|---|---| | 灰身长翅 | 965 | 亲本型 | | 黑身残翅 | 944 | 亲本型 | | 灰身残翅 | 206 | 重组型 | | 黑身长翅 | 185 | 重组型 |</p>
+$$RF=\frac{206+185}{2300}\times100\%=17\%$$
+<p>两基因连锁，图距约为 17 cM。</p>
+<pre class="mermaid">flowchart TD
+    A["双杂合雌蝇 b+ vg+ / b vg"] --> B{"减数分裂时两基因间是否交换"}
+    B -->|"无有效交换"| C["亲本型配子：b+ vg+ 与 b vg"]
+    B -->|"单次交换"| D["一半亲本型、一半重组型染色单体"]
+    C --> E["测交后代：亲本型占多数"]
+    D --> F["测交后代：出现重组型"]</pre>
+<p><em>图示：交换如何产生重组型后代。单次交换只涉及四条染色单体中的两条。</em></p>
+<h3 id="解题应用-确定基因顺序">解题应用：确定基因顺序</h3>
+<p><strong>问题</strong>：基因 A、B、C 连锁，测得 RF(A–B) = 8%，RF(B–C) = 13%，RF(A–C) = 19%。基因顺序是什么？</p>
+<p><strong>思路</strong>：</p>
+<li>找出 RF 最大的一对：A–C（19%），它们应位于两端。</li>
+<li>因此 B 在中间，顺序为 A–B–C。</li>
+<li>检验：$8+13=21$ cM，略大于直接测得的 19%。</li>
+<p>这一差异可由双交换解释：A 与 C 之间发生双交换时，两端的等位基因仍呈亲本组合，因而漏计。所以作图时应累加较短区间的距离，A–C 的图距取 21 cM 更准确。</p>
+<p><strong>自测</strong>：若 $AB/ab$ 个体的两基因相距 12 cM，它产生 $Ab$ 配子的比例是多少？重组型配子共占 12%，由 $Ab$ 和 $aB$ 均分，故答案为 6%。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ascomycota | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ascomycota">Ascomycota</h2>
+<p><strong>定义</strong></p>
+<p>子囊菌门（Ascomycota）是真菌界中最大的门，包括酿酒酵母、青霉、曲霉、羊肚菌和松露等。其共同特征是：有性生殖时，在囊状的<strong>子囊</strong>（ascus）内形成单倍体的<strong>子囊孢子</strong>。典型过程为：</p>
+<li><strong>质配</strong>：两个可亲和菌丝的细胞质融合，细胞核暂不融合，形成双核菌丝（$n+n$）。</li>
+<li><strong>核配</strong>：子囊母细胞中两核融合（$2n$）。</li>
+<li><strong>减数分裂</strong>：产生 4 个单倍体核。</li>
+<li><strong>有丝分裂</strong>：多数丝状种类再分裂一次，形成 8 个子囊孢子；酿酒酵母通常只有 4 个。</li>
+<p>无性生殖则多靠<strong>分生孢子</strong>或出芽。许多子囊菌的子囊着生在称为子囊果的结构中。</p>
+<p><strong>例题</strong></p>
+<p>粗糙脉孢菌（<em>Neurospora crassa</em>）的黑色孢子基因型 $A$ 与浅色孢子基因型 $a$ 杂交。其子囊狭长，孢子按分裂顺序排成一列。若某子囊从一端到另一端为“2黑、2浅、2黑、2浅”，说明什么？</p>
+<p><strong>解答：</strong></p>
+<li>若着丝粒与该基因之间没有交换，$A$ 与 $a$ 在减数第一次分裂时就分开，应得到 4∶4 排列。</li>
+<li>2∶2∶2∶2 排列说明两者到减数第二次分裂时才分开，即该基因与着丝粒之间发生了交换。</li>
+<li>最后的有丝分裂使每个减数分裂产物复制一份，所以相同孢子成对相邻。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 上述杂交共分析 200 个子囊，其中 160 个为 4∶4 排列，40 个为第二次分裂分离排列（2∶2∶2∶2 或 2∶4∶2）。求该基因与着丝粒的图距。</p>
+<p><strong>思路：</strong> 每个发生单交换的子囊中，只有一半染色单体是重组的，因此：</p>
+$$
+d=\frac{1}{2}\times\frac{\text{第二次分裂分离子囊数}}{\text{子囊总数}}\times 100
+$$
+<p><strong>计算：</strong></p>
+$$
+d=\frac{1}{2}\times\frac{40}{200}\times 100=10\ \text{cM}
+$$
+<p>即该基因距着丝粒约 10 厘摩。注意：若漏乘 $\frac{1}{2}$，会把“重组子囊的比例”误当成“重组染色单体的比例”。</p>
+<p><strong>迁移思考：</strong> 某真菌被鉴定为子囊菌，但实验室中只见分生孢子，能否据此否定鉴定结果？不能。许多子囊菌的有性阶段罕见或尚未发现，可借助 DNA 序列（如 ITS 区）判断其归属。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

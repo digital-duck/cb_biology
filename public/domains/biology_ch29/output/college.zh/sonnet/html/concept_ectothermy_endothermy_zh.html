@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ectothermy Endothermy | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ectothermy-endothermy">Ectothermy Endothermy</h2>
+<p><strong>定義。</strong>依主要熱源，動物的體溫調節可分為兩種策略。<strong>外溫性</strong>（ectothermy）動物的體熱主要來自環境，例如日照和溫暖的岩石；<strong>內溫性</strong>（endothermy）動物主要依靠自身代謝產熱，例如鳥類與哺乳類。這兩個詞描述的是「熱從哪裡來」，不等於「體溫是否恆定」。後者是另一組概念：恆溫（homeothermy）與變溫（poikilothermy）。例如，深海魚是外溫動物，但因水溫穩定，體溫幾乎不變。</p>
+<p>兩者的取捨在於能量。內溫動物能在寒冷中維持活動力，但代謝率高、食量大；外溫動物省能量，活動卻受環境溫度限制。</p>
+<p><strong>範例。</strong>一隻 25 g 的小鼠與一隻 25 g 的蜥蜴，環境溫度由 30°C 降至 15°C，代謝率如何改變？</p>
+<li><strong>小鼠：</strong>散熱隨體表與環境的溫差增大而加快。為維持約 37°C 的體溫，牠必須增加產熱（如顫抖），代謝率因此<strong>上升</strong>。</li>
+<li><strong>蜥蜴：</strong>體溫隨環境下降，酵素反應變慢，代謝率因此<strong>下降</strong>。</li>
+<p>生理學常用 $Q_{10}$（溫度每升高 10°C，速率變為原來的倍數）估算。設蜥蜴的 $Q_{10}=2$，且體溫等於環境溫度：</p>
+$$\frac{R_{15}}{R_{30}} = 2^{(15-30)/10} = 2^{-1.5} \approx 0.35$$
+<p>牠在 15°C 時的代謝率只剩 30°C 時的約 35%。</p>
+<p><strong>解題應用。</strong>某研究者測得甲、乙兩種動物的耗氧率（相對單位）：</p>
+<p>| 環境溫度 | 10°C | 20°C | 30°C | |---|---|---|---| | 甲 | 90 | 60 | 30 | | 乙 | 5 | 10 | 20 |</p>
+<p><em>問：何者為內溫動物？若兩者食物都短缺，何者較能存活？</em></p>
+<p>解題步驟：</p>
+<li><strong>看趨勢。</strong>甲在低溫時耗氧增加，表示正在加強產熱，故為內溫動物。乙的耗氧隨溫度上升而增加，為外溫動物。</li>
+<li><strong>驗證數據。</strong>乙每升高 10°C，耗氧率加倍，即 $Q_{10}=2$，符合代謝反應受體溫支配的特徵。</li>
+<li><strong>推論能量需求。</strong>在上述溫度範圍內，甲的耗氧率都高於乙，儲存能量消耗較快。若兩者能量儲備相同，乙較能撐過食物短缺。</li>
+<p><strong>常見陷阱：</strong>不要用「冷血／溫血」判斷。在烈日下曬太陽的蜥蜴，體溫可能與人類相近，但熱源仍是環境，所以牠仍屬外溫動物。此外，有些生物兼具兩種特徵，例如鮪魚能保留肌肉產生的熱，蜜蜂起飛前會振動飛行肌暖身。分析時應先問：「這份熱主要從何而來？在哪個部位、什麼時候？」</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

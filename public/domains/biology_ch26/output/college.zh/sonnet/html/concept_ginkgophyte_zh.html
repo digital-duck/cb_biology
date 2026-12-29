@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ginkgophyte | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ginkgophyte">Ginkgophyte</h2>
+<p><strong>定义</strong></p>
+<p>银杏类植物（银杏门，Ginkgophyta）是裸子植物的一个类群，现存仅银杏（<em>Ginkgo biloba</em>）一种。其主要特征如下：</p>
+<li><strong>叶</strong>：扇形，叶脉呈二叉状分枝，秋季变黄脱落。</li>
+<li><strong>性别</strong>：雌雄异株，雄树产生花粉，雌树着生胚珠。</li>
+<li><strong>种子</strong>：胚珠裸露，不形成果实。成熟种子外层肉质，形似杏子，但并非果实。</li>
+<li><strong>受精</strong>：花粉随风传播，精子具多根鞭毛，能游动。</li>
+<p>银杏类在中生代曾种类繁多、分布广泛，因此现存的银杏常被称为“活化石”。</p>
+<p><strong>例题</strong></p>
+<p>银杏体细胞的染色体数为 $2n=24$。一粒发育成熟的种子中，胚、供胚利用的营养组织、种皮各有多少条染色体？</p>
+<p><strong>解题思路</strong>：关键是追溯每种组织的来源。</p>
+<li><strong>胚</strong>由受精卵发育而来，精子（$n$）与卵细胞（$n$）结合，所以胚为 $2n=24$。</li>
+<li><strong>营养组织</strong>是雌配子体，由大孢子经有丝分裂形成，所以为 $n=12$。</li>
+<li><strong>种皮</strong>由母体的珠被发育而来，所以为 $2n=24$，基因型与母树相同。</li>
+<p>可见，一粒种子包含两代孢子体（母体种皮和新一代胚）以及一代配子体。注意，被子植物的胚乳通常为 $3n$，由双受精产生；银杏没有双受精，营养组织在受精前就已开始发育。</p>
+<p><strong>解决问题的应用</strong></p>
+<p><strong>情境</strong>：某市计划用银杏作行道树，但成熟雌树的种子落地后，肉质种皮腐烂，会散发丁酸等物质的臭味。应如何选苗？</p>
+<p><strong>分析</strong>：</p>
+<li><strong>明确目标</strong>：臭味来自种子，只有雌树结种子，因此应尽量只种雄树。</li>
+<li><strong>识别限制</strong>：实生苗（由种子长成的苗）通常需二十年左右才开始繁殖，幼苗很难凭外形辨别性别。</li>
+<li><strong>选择方法</strong>：从已确认的雄树上剪取枝条，进行扦插或嫁接。这属于无性繁殖，后代一般保持母本的性别。也可利用性别相关的 DNA 标记对幼苗进行早期筛查。</li>
+<li><strong>评估风险</strong>：极少数雄树可能长出结种子的枝条，仍需定期巡查。此外，全部使用同一无性系会降低遗传多样性，一旦发生病虫害，可能普遍受害，因此应选用多个雄性无性系。</li>
+<p><strong>自测</strong>：若改为建设以收获白果（银杏种子）为目的的果园，应如何配置雌雄株？（提示：以雌株为主，同时在上风向保留少量雄株供粉。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

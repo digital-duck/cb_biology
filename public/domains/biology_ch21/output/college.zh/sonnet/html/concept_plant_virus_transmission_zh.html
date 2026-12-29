@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plant Virus Transmission | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plant-virus-transmission">Plant Virus Transmission</h2>
+<p><strong>植物病毒传播</strong>（plant virus transmission）是指病毒从受感染植株进入健康植株的过程。植物细胞有坚韧的细胞壁，病毒通常需要借助伤口或媒介才能进入。传播途径分为两大类：</p>
+<li><strong>水平传播</strong>：在植株个体之间扩散。</li>
+<p>  - <strong>机械传播</strong>：农具、手或叶片摩擦造成微小伤口，并带入含病毒的汁液，例如烟草花叶病毒（TMV）。嫁接也能传毒。   - <strong>媒介传播</strong>：由蚜虫、粉虱、叶蝉、线虫或某些真菌等携带。其中，<strong>非持久性传播</strong>的病毒只附着在昆虫口针上，数秒到数分钟即可获得并传出，但很快失效；<strong>持久性传播</strong>的病毒需进入昆虫体内循环，获毒和传毒耗时较长，昆虫可长期带毒。</p>
+<li><strong>垂直传播</strong>：由亲代传给子代，主要通过受感染的种子（胚可经胚珠或花粉染毒）。马铃薯块茎、插条等无性繁殖材料也会直接把病毒带给下一代。</li>
+<h3 id="例题-判断传播途径">例题：判断传播途径</h3>
+<p><strong>情境</strong>：温室番茄出现花叶症状。病株沿同一行连续分布，多在整枝打杈后新增；温室内未发现昆虫。最可能的途径是什么？</p>
+<p><strong>分析</strong>：</p>
+<li>病株沿行连续分布，说明病毒可能在相邻植株间依次传递。</li>
+<li>发病与整枝时间吻合，提示手或剪刀带毒。</li>
+<li>未见昆虫，媒介传播的可能性较低。</li>
+<p><strong>结论</strong>：最可能是机械传播（例如番茄花叶病毒）。应拔除病株、消毒工具与双手，并先操作健康行、后操作病区。还应检测种子，因为最初的病毒来源可能是带毒种子。</p>
+<h3 id="解题应用-选择防治策略">解题应用：选择防治策略</h3>
+<p><strong>问题</strong>：某农场播种 $10\,000$ 粒种子，种传率为 $2\%$，田间还有蚜虫以非持久方式传播该病毒。假设种子全部出苗，应如何防治？</p>
+<p><strong>第一步，估算初始毒源</strong>：</p>
+$$10\,000 \times 2\% = 200 \text{ 株}$$
+<p>这些病株分散在田间，蚜虫可从它们身上获毒，再传给邻近植株。</p>
+<p><strong>第二步，针对传播环节制定措施</strong>：</p>
+<li>切断垂直传播：使用经检测的无毒种子。</li>
+<li>减少毒源：尽早拔除病苗和可能带毒的杂草。</li>
+<li>阻碍水平传播：使用防虫网、反光地膜，或喷施干扰蚜虫传毒的矿物油。</li>
+<p><strong>第三步，检验直觉</strong>：只喷杀虫剂是否足够？通常不够。非持久性传播发生极快，蚜虫在被杀死前往往已经完成传毒。</p>
+<p><strong>解题要点</strong>：先根据病株分布、发病时间和媒介情况确定途径，再选择能切断该环节的措施。植物病毒病一般没有可在田间使用的治疗药剂，因此预防传播是防治的核心。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

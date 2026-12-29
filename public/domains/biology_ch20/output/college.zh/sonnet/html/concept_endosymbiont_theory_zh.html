@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endosymbiont Theory | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endosymbiont-theory">Endosymbiont Theory</h2>
+<p><strong>内共生学说</strong>(endosymbiont theory)认为:真核细胞中的线粒体和叶绿体起源于自由生活的原核生物。它们被早期宿主细胞吞入后没有被消化,而是长期共生,最终演变为细胞器。线粒体的祖先是好氧的 α-变形菌,叶绿体的祖先是能进行光合作用的蓝细菌。由于几乎所有真核生物都有线粒体或其遗迹,而只有部分类群有叶绿体,一般认为线粒体的内共生发生在先。</p>
+<p>主要证据如下:</p>
+<li>两者都有自己的 DNA,通常为环状,与细菌相似;</li>
+<li>核糖体为 70S 型,而真核细胞质中的核糖体为 80S 型;</li>
+<li>通过类似二分裂的方式增殖,细胞不能从头合成它们;</li>
+<li>具有双层膜,内膜的成分和转运蛋白与细菌膜相似;</li>
+<li>基因序列的系统发育分析分别将它们归入 α-变形菌和蓝细菌。</li>
+<pre class="mermaid">flowchart LR
+    A["原始宿主细胞"] -->|吞入好氧细菌| B["含线粒体的真核细胞"]
+    B --> C["动物、真菌等"]
+    B -->|再吞入蓝细菌| D["含线粒体和叶绿体的细胞"]
+    D --> E["植物和藻类"]</pre>
+<p><em>图示:连续内共生的过程,线粒体出现在先,叶绿体出现在后。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题:</strong> 氯霉素能抑制细菌的 70S 核糖体,但对 80S 核糖体基本无效。用它处理人体细胞,线粒体和细胞质中的蛋白质合成分别会怎样?</p>
+<p><strong>分析:</strong> 根据内共生学说,线粒体保留了细菌型的 70S 核糖体(哺乳动物线粒体核糖体约为 55S,但仍属细菌型)。因此线粒体内的蛋白质合成会受到抑制,细胞质中的合成基本不受影响。这也有助于解释该药物的某些毒副作用,例如骨髓抑制。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境:</strong> 研究者在某种单细胞生物中发现一个未知细胞器,怀疑它源于内共生。应如何检验?</p>
+<p><strong>思路:</strong></p>
+<li><strong>查基因组:</strong> 它是否含有独立的 DNA?</li>
+<li><strong>建系统发育树:</strong> 将其 rRNA 基因与各类细菌和宿主核基因比较。若它聚在某一细菌类群内部,就是最有力的证据。</li>
+<li><strong>看结构与增殖:</strong> 是否有多层膜?是否只能由已有的细胞器分裂产生?</li>
+<p><strong>注意陷阱:</strong> 现代线粒体无法脱离细胞独立生存,这并不否定该学说。在长期演化中,许多共生体基因已丢失或转移到宿主细胞核,所以细胞器依赖核基因编码的蛋白质。同理,某个细胞器没有 DNA,也不能单凭这一点排除内共生起源:例如氢化酶体通常没有基因组,但其他证据表明它与线粒体同源。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

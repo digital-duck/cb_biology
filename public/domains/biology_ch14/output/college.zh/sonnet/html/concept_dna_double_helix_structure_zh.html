@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Double Helix Structure | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-double-helix-structure">Dna Double Helix Structure</h2>
+<p><strong>DNA 双螺旋</strong>是沃森（Watson）和克里克（Crick）于 1953 年提出的结构模型：两条核苷酸链<strong>反向平行</strong>（一条为 $5'\to3'$，另一条为 $3'\to5'$），共同盘绕成<strong>右手螺旋</strong>。糖-磷酸骨架位于外侧，碱基朝向内侧，按<strong>互补配对</strong>原则结合：A 与 T 形成 2 个氢键，G 与 C 形成 3 个氢键。除氢键外，相邻碱基对之间的<strong>碱基堆积力</strong>对稳定螺旋同样非常重要。常见的 B 型 DNA 中，相邻碱基对间距约 $0.34\ \text{nm}$，每圈约 $10.5$ 个碱基对（许多教材近似为 $10$）。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题 1：</strong> 写出 $5'\text{-ATGCCGTT-}3'$ 的互补链。</p>
+<p>逐位配对得 $3'\text{-TACGGCAA-}5'$。按惯例从 $5'$ 端书写，应为 $5'\text{-AACGGCAT-}3'$。</p>
+<p><strong>问题 2：</strong> 某双链 DNA 长 3000 bp，其中 G 有 900 个。求氢键总数、长度和螺旋圈数。</p>
+<li>由互补配对知 $C=G=900$，即有 900 个 G–C 对。</li>
+<li>A–T 对数为 $3000-900=2100$。</li>
+<li>氢键总数：$2100\times2+900\times3=6900$。</li>
+<li>长度：$3000\times0.34\ \text{nm}=1020\ \text{nm}$。</li>
+<li>圈数：$3000/10.5\approx286$。</li>
+<p>注意区分“碱基对”与“碱基”：3000 bp 的 DNA 共含 6000 个碱基。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境 1：判断核酸类型。</strong> 某病毒的 DNA 含 A 30%、T 20%、G 28%、C 22%。双链 DNA 应满足查加夫（Chargaff）规则：$A=T$，$G=C$。该样品不满足，因此它很可能是<strong>单链 DNA</strong>。反过来要小心：即使 $A=T$ 且 $G=C$，也不能单凭这一点证明它一定是双链。</p>
+<p><strong>情境 2：比较热稳定性。</strong> 两段长度相同的双链 DNA，甲的 GC 含量为 40%，乙为 65%。哪一段的解链温度 $T_m$ 更高？在相同盐浓度等条件下，乙更高。G–C 对多一个氢键，而且富含 GC 的序列通常具有更强的碱基堆积作用，分开两条链需要更多能量。设计 PCR 引物时，正是要考虑这一因素。</p>
+<p><strong>自测：</strong> 某双链 DNA 中 A 占 18%，G 占多少？先由 $A=T=18\%$ 得出 $G+C=64\%$，所以 $G=32\%$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

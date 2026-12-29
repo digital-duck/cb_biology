@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latitudinal Diversity Gradient | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="latitudinal-diversity-gradient">Latitudinal Diversity Gradient</h2>
+<p><strong>纬度多样性梯度</strong>（latitudinal diversity gradient, LDG）指物种多样性随纬度降低而增加、在热带地区达到高峰的格局。它在树木、昆虫、鸟类和哺乳动物等许多类群中都很明显，但并非普遍规律：例如企鹅的多样性集中在南半球中高纬度，一些海洋类群的高峰也不恰好位于赤道。</p>
+<p>主要解释假说并不互相排斥：</p>
+<li><strong>能量假说</strong>：热带光照和水分充足，生产力高，能维持更多种群。</li>
+<li><strong>时间假说</strong>：热带环境存在历史长，物种有更多时间积累。</li>
+<li><strong>多样化速率假说</strong>：热带的物种形成更快，或灭绝更慢。</li>
+<li><strong>面积假说</strong>：热带面积广阔，有利于维持大种群和产生地理隔离。</li>
+<h3 id="例题-描述梯度">例题：描述梯度</h3>
+<p>假设某研究用相同面积和相同调查强度统计树木，在纬度 $0^\circ$、$30^\circ$、$60^\circ$ 处分别记录到 240、120、60 种。请估计 $45^\circ$ 处的物种数。</p>
+<p><strong>解：</strong> 纬度每升高 $30^\circ$，物种数减半，因此可用指数模型表示（$L$ 为纬度的度数）：</p>
+$$S(L)=240\times 2^{-L/30}$$
+<p>代入 $L=45$，得 $S=240\times 2^{-1.5}\approx 85$ 种。</p>
+<p>注意两点：取样面积和强度必须一致，否则差异可能来自调查方法；该模型只描述格局，不能说明成因。</p>
+<h3 id="解题应用-检验假说">解题应用：检验假说</h3>
+<p>某昆虫类群中，热带分支有 200 种，起源于 5000 万年前；温带分支有 50 种，起源于 2000 万年前。热带分支物种更多，是否说明它多样化更快？</p>
+<p>假设每个分支从 1 个谱系开始，并按恒定净速率指数增长，则净多样化速率可粗略估计为 $r=\ln N/t$（$t$ 以百万年为单位）：</p>
+<li>热带：$r=\ln 200/50\approx 0.106$</li>
+<li>温带：$r=\ln 50/20\approx 0.196$</li>
+<p><strong>结论：</strong> 温带分支的净速率反而更高。热带分支种数多，更可能是因为积累时间长，这组数据支持时间假说，而不支持“热带速率更快”。</p>
+<p>不过，单对分支不足以解释整个梯度。更可靠的研究应比较多对独立分支，结合化石记录分别考察物种形成与灭绝，并控制面积和气候。解题时的关键是：先写出每个假说的<strong>不同预测</strong>，再寻找能区分它们的数据，而不是仅凭“热带物种多”就推断原因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

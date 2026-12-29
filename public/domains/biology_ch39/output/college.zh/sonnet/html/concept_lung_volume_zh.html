@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lung Volume | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lung-volume">Lung Volume</h2>
+<p><strong>肺容积</strong>（lung volume）是指与某一项呼吸动作相对应的气体量，例如一次平静吸气，或在平静呼气后继续用力呼出的气体。它通常以毫升（mL）或升（L）为单位。四种基本肺容积互不重叠：</p>
+<p>| 名称 | 含义 | 成年男性典型值 | |---|---|---| | 潮气量（TV） | 平静呼吸时每次吸入或呼出的气量 | 500 mL | | 补吸气量（IRV） | 平静吸气后还能继续吸入的最大气量 | 3100 mL | | 补呼气量（ERV） | 平静呼气后还能继续呼出的最大气量 | 1200 mL | | 余气量（RV） | 最大呼气后仍留在肺内的气量 | 1200 mL |</p>
+<p>两种或两种以上的肺容积相加，称为<strong>肺容量</strong>（lung capacity）。实际数值会随身高、年龄、性别和健康状况而变化。肺活量计可以测量 TV、IRV 和 ERV，但无法直接测量 RV，因为这部分气体呼不出来。</p>
+<h3 id="例题">例题</h3>
+<p>根据表中数值，求肺活量（VC）、肺总量（TLC）和功能余气量（FRC）。</p>
+<p><strong>解：</strong> 解题关键是弄清每个指标包含哪几部分。</p>
+<li>肺活量是一次最大吸气后能呼出的最大气量：</li>
+$$VC = TV + IRV + ERV = 500 + 3100 + 1200 = 4800\ \text{mL}$$
+<li>肺总量是最大吸气后肺内的全部气体：</li>
+$$TLC = VC + RV = 4800 + 1200 = 6000\ \text{mL}$$
+<li>功能余气量是平静呼气末留在肺内的气体：</li>
+$$FRC = ERV + RV = 1200 + 1200 = 2400\ \text{mL}$$
+<h3 id="解题应用-深慢呼吸与浅快呼吸">解题应用：深慢呼吸与浅快呼吸</h3>
+<p>甲每次呼吸 500 mL，每分钟 12 次；乙每次呼吸 250 mL，每分钟 24 次。两人的气体交换效果相同吗？</p>
+<p><strong>第一步：</strong> 计算每分通气量（潮气量 × 呼吸频率 $f$）。甲为 $500 \times 12 = 6000$ mL/min，乙为 $250 \times 24 = 6000$ mL/min，两者相等。</p>
+<p><strong>第二步：</strong> 考虑<strong>解剖无效腔</strong>（$V_D$）。气管和支气管等传导气道不参与气体交换，成人的 $V_D$ 约为 150 mL。因此应比较肺泡通气量：</p>
+$$\dot V_A = (TV - V_D) \times f$$
+<li>甲：$(500 - 150) \times 12 = 4200$ mL/min</li>
+<li>乙：$(250 - 150) \times 24 = 2400$ mL/min</li>
+<p><strong>结论：</strong> 虽然总通气量相同，甲的肺泡通气量却是乙的 1.75 倍。浅快呼吸时，每一口气中有更大比例耗费在无效腔里。遇到类似题目时，不要只看每分通气量，还要扣除每次呼吸中的无效腔气量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

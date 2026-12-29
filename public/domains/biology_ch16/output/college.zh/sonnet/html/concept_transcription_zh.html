@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcription | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transcription-转录">Transcription（转录）</h2>
+<p><strong>转录</strong>是以DNA的一条链为模板合成RNA的过程，由<strong>RNA聚合酶</strong>催化。它是基因表达的第一步，分为三个阶段：</p>
+<li><strong>起始</strong>：RNA聚合酶结合到基因上游的<strong>启动子</strong>（真核生物还需要转录因子协助），局部解开DNA双链。</li>
+<li><strong>延伸</strong>：聚合酶沿<strong>模板链</strong>按 $3'\to5'$ 方向移动，使RNA按 $5'\to3'$ 方向延长。配对规则为 A–U、T–A、G–C、C–G。</li>
+<li><strong>终止</strong>：遇到终止信号后，RNA被释放，DNA恢复双螺旋。</li>
+<p>另一条DNA链称为<strong>编码链</strong>，其序列与产物RNA相同，只是用T代替了U。与DNA复制不同，转录不需要引物，且只拷贝基因组的特定区段。在真核细胞中，转录发生在细胞核内，初级转录物通常还要经过加5′帽、加多聚A尾和剪接，才成为成熟mRNA。</p>
+<h3 id="例题">例题</h3>
+<p><strong>已知模板链为 $3'$-TACGGCTTTAGCACT-$5'$，写出转录出的RNA。</strong></p>
+<p>模板链已按 $3'\to5'$ 给出，因此从左到右逐个配对，即得 $5'\to3'$ 的RNA：</p>
+$$5'\text{-AUGCCGAAAUCGUGA-}3'$$
+<p>检验：编码链应为 $5'$-ATGCCGAAATCGTGA-$3'$，将T换成U后与答案一致。</p>
+<h3 id="解题应用-哪条链是模板">解题应用：哪条链是模板？</h3>
+<p><strong>某DNA片段如下，它转录出的RNA为 $5'$-AUGGCAUUC-$3'$。请判断模板链。</strong></p>
+<li>链1：$5'$-GAATGCCAT-$3'$</li>
+<li>链2：$3'$-CTTACGGTA-$5'$</li>
+<p><strong>第一步</strong>：写出编码链应有的序列。把RNA中的U换成T，得 $5'$-ATGGCATTC-$3'$。</p>
+<p><strong>第二步</strong>：将两条链都按 $5'\to3'$ 方向读。链1为GAATGCCAT；链2需要倒过来读，为ATGGCATTC。</p>
+<p><strong>第三步</strong>：链2与目标序列一致，所以链2是编码链，<strong>链1是模板链</strong>。</p>
+<p><strong>易错点</strong>：不能只看字母的书写顺序，必须先核对 $5'$ 和 $3'$ 端。另外，“模板链”是针对具体基因而言的，同一条染色体上的不同基因可以使用不同的链作模板。</p>
+<h3 id="自测">自测</h3>
+<p>若RNA聚合酶的延伸速度为每秒50个核苷酸，转录一个长3000个核苷酸的区段，延伸阶段约需多久？</p>
+<p><strong>解</strong>：$t = 3000 \div 50 = 60\ \text{s}$，即约1分钟。注意，这一估算不包括起始和终止所用的时间。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

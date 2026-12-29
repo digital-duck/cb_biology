@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lethality Alleles | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lethality-alleles">Lethality Alleles</h2>
+<p><strong>致死等位基因</strong>（lethal allele）是指能导致携带者在达到生殖年龄之前或之后死亡的等位基因。按照致死所需的拷贝数，主要分为两类：</p>
+<li><strong>隐性致死</strong>：只有纯合子死亡。杂合子可以存活，有时表型完全正常，有时表现出可见性状。</li>
+<li><strong>显性致死</strong>：一个拷贝即可致死，因此纯合子和杂合子都会死亡。这类等位基因通常很难传给后代，除非发病较晚（如亨廷顿病，患者往往在生育之后才出现症状），或由新突变产生。</li>
+<h3 id="例题-黄色小鼠">例题：黄色小鼠</h3>
+<p>小鼠的 $A^y$ 等位基因使毛色呈黄色（对野生型 $A$ 为显性），但 $A^yA^y$ 纯合胚胎会死亡（致死效应为隐性）。两只黄色小鼠杂交，后代的表型比例是多少？</p>
+<p><strong>解</strong>：亲本均为 $A^yA$。受精时的基因型比例为：</p>
+$$1\,A^yA^y : 2\,A^yA : 1\,AA$$
+<p>$A^yA^y$ 个体无法出生，因此存活后代中黄色与野生型之比为 $2:1$，而不是孟德尔式的 $3:1$。注意：计算存活个体的概率时，分母必须去掉死亡的那一份。例如，一只存活后代为黄色的概率是 $2/3$，而不是 $1/2$。</p>
+<h3 id="解题应用-用数据判断是否存在致死">解题应用：用数据判断是否存在致死</h3>
+<p>两只卷翅果蝇杂交，得到 122 只卷翅和 58 只正常翅后代。这一结果更符合 $3:1$ 还是 $2:1$？</p>
+<p><strong>第一步</strong>：总数为 180。按 $3:1$，期望值为 135 和 45；按 $2:1$，期望值为 120 和 60。</p>
+<p><strong>第二步</strong>：用卡方检验 $\chi^2=\sum (O-E)^2/E$ 比较两个假设。</p>
+$$\chi^2_{3:1}=\frac{(122-135)^2}{135}+\frac{(58-45)^2}{45}\approx 5.01$$
+$$\chi^2_{2:1}=\frac{(122-120)^2}{120}+\frac{(58-60)^2}{60}=0.10$$
+<p><strong>第三步</strong>：自由度为 1 时，$p=0.05$ 的临界值是 3.84。因此应拒绝 $3:1$，而 $2:1$ 与数据吻合良好。</p>
+<p><strong>结论</strong>：卷翅为显性性状，卷翅亲本都是杂合子，卷翅纯合子很可能死亡。要进一步验证，可将卷翅果蝇与正常翅果蝇测交：若所有卷翅个体都是杂合子，每次测交的后代都应出现约 $1:1$ 的分离。还可以统计卵的孵化和发育情况，检查是否约有四分之一的个体在成虫前死亡。</p>
+<p><strong>解题提示</strong>：当杂合子互交得到 $2:1$ 时，应首先考虑隐性致死。如果杂合子外表正常，则存活后代表型全部正常，但其中携带者的概率为 $2/3$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

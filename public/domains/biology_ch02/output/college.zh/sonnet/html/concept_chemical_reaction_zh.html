@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Reaction | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-reaction">Chemical Reaction</h2>
+<p><strong>化学反应</strong>是反应物转变为生成物的过程，其间原子彼此成键，或已有的化学键断裂。原子重新组合，形成新的物质，但元素种类和各种原子的数目保持不变，因此总质量守恒。</p>
+<p>判断一个变化是不是化学反应，关键看<strong>有没有生成新物质</strong>。冰融化时，水分子仍是 $\mathrm{H_2O}$，属于物理变化；铁生锈生成了铁的氧化物等新物质，属于化学反应。颜色改变、产生气体或沉淀、放热发光都是线索，但不能单独作为证据，例如水沸腾也会冒气泡。</p>
+<h3 id="例题-氢气燃烧">例题：氢气燃烧</h3>
+$$\mathrm{2H_2(g) + O_2(g) \rightarrow 2H_2O(g)}$$
+<p>反应中，$\mathrm{H-H}$ 键和 $\mathrm{O=O}$ 键断裂，$\mathrm{O-H}$ 键形成。方程式两边都有 4 个 H 原子和 2 个 O 原子。</p>
+<p>断键吸收能量，成键释放能量。用平均键能（单位 kJ/mol）估算：</p>
+<li>断键吸收：$2(436) + 498 = 1370\ \mathrm{kJ}$</li>
+<li>成键释放：$4(463) = 1852\ \mathrm{kJ}$</li>
+<li>焓变：$\Delta H \approx 1370 - 1852 = -482\ \mathrm{kJ}$</li>
+<p>$\Delta H$ 为负值，说明该反应放热。</p>
+<h3 id="解题应用-丙烷燃烧">解题应用：丙烷燃烧</h3>
+<p><strong>问题：</strong> 22 g 丙烷（$\mathrm{C_3H_8}$）完全燃烧，需要多少克氧气？生成多少克二氧化碳？</p>
+<p><strong>第一步，配平方程式。</strong> 依次配平 C、H、O：</p>
+$$\mathrm{C_3H_8 + 5O_2 \rightarrow 3CO_2 + 4H_2O}$$
+<p><strong>第二步，把质量换算为物质的量。</strong> 丙烷的摩尔质量为 44 g/mol：</p>
+$$n(\mathrm{C_3H_8}) = \frac{22}{44} = 0.50\ \mathrm{mol}$$
+<p><strong>第三步，利用化学计量数之比。</strong></p>
+$$n(\mathrm{O_2}) = 0.50 \times 5 = 2.5\ \mathrm{mol}$$
+$$n(\mathrm{CO_2}) = 0.50 \times 3 = 1.5\ \mathrm{mol}$$
+<p><strong>第四步，换算回质量。</strong></p>
+$$m(\mathrm{O_2}) = 2.5 \times 32 = 80\ \mathrm{g}$$
+$$m(\mathrm{CO_2}) = 1.5 \times 44 = 66\ \mathrm{g}$$
+<p><strong>检验：</strong> 生成的水为 $0.50 \times 4 \times 18 = 36\ \mathrm{g}$。反应前总质量 $22 + 80 = 102\ \mathrm{g}$，反应后 $66 + 36 = 102\ \mathrm{g}$，符合质量守恒。</p>
+<p><strong>易错提醒：</strong> 配平时只能改变化学式前的系数，不能改动下标。把 $\mathrm{H_2O}$ 改成 $\mathrm{H_2O_2}$，就把水换成了另一种物质（过氧化氢）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

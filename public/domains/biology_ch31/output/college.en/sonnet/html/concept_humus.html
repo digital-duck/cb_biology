@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Humus | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="humus">Humus</h2>
+<p><strong>Humus</strong> is the dark, relatively stable organic matter that remains in soil after plant, animal, and microbial remains have been extensively decomposed. The term is sometimes used loosely for all soil organic matter, including living organisms and fresh litter, but soil scientists usually separate these from humus. Humus consists largely of microbial products and altered residues, many of them bound to clay minerals or sheltered inside soil aggregates, which slows further decay.</p>
+<p>Humus matters for three main reasons. It helps glue mineral particles into crumbs, improving aeration and drainage. It holds water. Its negatively charged surfaces also retain nutrient cations such as $\text{Ca}^{2+}$, $\text{K}^+$, and $\text{NH}_4^+$.</p>
+<pre class="mermaid">flowchart LR
+    A[Plant and animal residues] --> B[Decomposer microbes]
+    B --> C[CO2 released]
+    B --> D[Mineral nutrients]
+    B --> E[Humus]
+    E -->|slow decay| B</pre>
+<p><em>Decomposers respire much of the incoming carbon, release nutrients, and leave some material that persists as humus.</em></p>
+<h3 id="worked-example-nitrogen-supply">Worked example: nitrogen supply</h3>
+<p>A farmer's topsoil is 0.20 m deep, has a bulk density of $1300\ \text{kg/m}^3$, and contains 3% humus by mass. Suppose the humus is 5% nitrogen and 2% of it decomposes each year. How much nitrogen is released per hectare ($10{,}000\ \text{m}^2$)?</p>
+<li>Soil mass: $10{,}000 \times 0.20 \times 1300 = 2.6 \times 10^6\ \text{kg}$</li>
+<li>Humus mass: $0.03 \times 2.6 \times 10^6 = 78{,}000\ \text{kg}$</li>
+<li>Nitrogen stored: $0.05 \times 78{,}000 = 3900\ \text{kg}$</li>
+<li>Nitrogen released: $0.02 \times 3900 = 78\ \text{kg per year}$</li>
+<p>A crop needing $150\ \text{kg}$ of nitrogen would still require about $72\ \text{kg}$ from other sources, even if it captured all the released nitrogen.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> The farmer wants to raise humus from 3% to 4% by adding an extra $5000\ \text{kg}$ of dry residue per hectare each year. If 15% of it becomes humus, how long will this take?</p>
+<p><strong>Strategy:</strong> Find the humus deficit, then divide by the annual gain.</p>
+<p>The extra 1% equals $0.01 \times 2.6 \times 10^6 = 26{,}000\ \text{kg}$. The annual gain is $0.15 \times 5000 = 750\ \text{kg}$, so</p>
+$$t = \frac{26{,}000}{750} \approx 35\ \text{years}$$
+<p>This assumes existing inputs keep the original 3% steady and ignores decay of the new humus, so the real time would likely be longer. The practical lesson is that humus is built slowly. Management should therefore combine regular organic inputs (cover crops, compost, crop residues) with practices that limit losses, such as reducing tillage and controlling erosion.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="secondary-consumer">Secondary Consumer</h2>
-<p>A secondary consumer is an organism that obtains energy by eating primary consumers — the herbivores that themselves feed directly on producers. In most food chains, a secondary consumer is a carnivore, though many are omnivores that also eat plants. Because it feeds one trophic level above the herbivores, the secondary consumer occupies the third trophic level in an ecosystem, following producers (level 1) and primary consumers (level 2).</p>
-<p>Consider a grassland food chain: grass (producer) → grasshopper (primary consumer) → frog (secondary consumer) → snake (tertiary consumer). The frog qualifies as a secondary consumer because its diet consists of grasshoppers, which are herbivores. Note that trophic level is defined by diet, not by species identity — the same species can act as a secondary consumer in one food chain and a tertiary consumer in another, depending on what it eats in that particular chain. A fox that eats rabbits (herbivores) is a secondary consumer, but if that same fox eats a shrew that had just eaten an insect that ate a plant, the fox is now functioning as a tertiary consumer in that chain.</p>
-<p>The practical value of identifying secondary consumers lies in tracing energy flow and predicting population dynamics. Because only about 10% of energy transfers between trophic levels (the rest is lost as heat, movement, and metabolic waste), secondary consumer populations are typically much smaller than primary consumer populations, which are in turn smaller than producer populations — the classic ecological pyramid.</p>
-<p>This has direct problem-solving applications. Suppose a wetland has 100,000 kcal of energy stored in producers. Applying the 10% rule, primary consumers can support roughly 10,000 kcal, and secondary consumers only about 1,000 kcal. If you know a secondary consumer population requires 200 kcal per individual per year to survive, you can estimate the wetland supports at most 5 such individuals — a rough carrying capacity. This kind of calculation is used in wildlife management to judge whether a habitat can sustain a proposed predator reintroduction, or in identifying why removing primary consumers (e.g., overhunting deer) causes secondary consumer populations (wolves, coyotes) to collapse. Recognizing an organism's trophic role is thus the first step in modeling how disruptions — disease, habitat loss, invasive species — ripple through an ecosystem's energy structure.</p>
+<p>A <strong>secondary consumer</strong> is an organism that obtains energy by eating primary consumers, the herbivores that feed on producers. It occupies the third step in a food chain: producer → primary consumer → secondary consumer. Secondary consumers are usually carnivores, such as a frog eating grasshoppers, but omnivores also act as secondary consumers when they eat herbivores. The label describes a feeding role in a particular food chain, not a fixed property of a species. A bear is a primary consumer when eating berries and a secondary consumer when eating a plant-eating deer.</p>
+<p>Energy limits this role. Recall the 10% rule: on average, only about 10% of the energy at one feeding step becomes biomass available to the next, although actual efficiencies vary widely. The rest is mostly lost as heat from cellular respiration, left uneaten, or passed out as waste.</p>
+<pre class="mermaid">flowchart LR
+    A["Grass (producer)"] --> B["Grasshopper (primary consumer)"]
+    B --> C["Frog (secondary consumer)"]
+    C --> D["Snake (eats the frog)"]</pre>
+<p><em>Arrows show the direction of energy flow, from the organism eaten to the organism eating it.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Grass in a meadow stores $20{,}000 \text{ kJ/m}^2$ of energy per year. Using the 10% rule, how much is available to become secondary consumer biomass, such as frogs?</p>
+<li>Primary consumers (grasshoppers): $20{,}000 \times 0.10 = 2{,}000 \text{ kJ/m}^2$ per year.</li>
+<li>Secondary consumers (frogs): $2{,}000 \times 0.10 = 200 \text{ kJ/m}^2$ per year.</li>
+<p>Only $1\%$ of the energy stored by the grass ends up in secondary consumers. This is why an ecosystem typically supports much less carnivore biomass than plant biomass.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A pesticide kills most of the grasshoppers in this meadow. Predict the short-term effects on frogs and grass.</p>
+<p><strong>Approach:</strong> Trace the links in both directions from the affected population.</p>
+<li><strong>Upward (predators):</strong> Frogs lose a food source, so their growth, reproduction, or numbers are likely to fall unless they can switch to other prey.</li>
+<li><strong>Downward (food):</strong> Grass experiences less grazing, so its biomass is likely to increase.</li>
+<p>Now reverse the scenario: if frogs were removed instead, grasshopper numbers could rise and grass could decline. This shows that secondary consumers can indirectly influence organisms they never eat.</p>
+<p><strong>Check yourself:</strong> A hawk eats a snake that ate a mouse that ate seeds. Which animal is the secondary consumer? The snake, because it eats the primary consumer (the mouse). The hawk is one step higher because it eats the secondary consumer.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

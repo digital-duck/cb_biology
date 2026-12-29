@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trichromatic Coding | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="三色編碼-trichromatic-coding">三色編碼（Trichromatic Coding）</h2>
+<p><strong>定義</strong></p>
+<p>三色編碼是指大腦依據三種視錐細胞<strong>反應強度的相對比例</strong>來分辨顏色。S、M、L 視錐細胞的敏感峰值約為 420、530、560 nm（短、中、長波長），三者的吸收光譜寬廣且彼此重疊。</p>
+<p>單一視錐細胞只能回報「吸收了多少光子」，無法得知波長（單變量原理）：弱的最適波長光與強的非最適波長光，可能引起相同反應。因此，必須比較不同類型的視錐細胞，才能區分顏色與亮度。</p>
+<p><strong>範例演算</strong></p>
+<p>下表為簡化的假設敏感度（最大值為 1）：</p>
+<p>| 光的波長 | S | M | L | |---|---|---|---| | 540 nm（綠） | 0 | 0.95 | 0.90 | | 580 nm（黃） | 0 | 0.60 | 0.90 | | 640 nm（紅） | 0 | 0.10 | 0.30 |</p>
+<p>反應量約為「敏感度 × 光強度」。以強度 100 的 580 nm 黃光照射，反應 $(S,M,L)=(0,60,90)$，即 $M:L = 2:3$。若強度加倍，反應變為 $(0,120,180)$，比例不變，所以我們看到的是更亮的光，色相大致相同。</p>
+<pre class="mermaid">flowchart LR
+    A["入射光"] --> S["S 視錐細胞"]
+    A --> M["M 視錐細胞"]
+    A --> L["L 視錐細胞"]
+    S --> C["比較三者的反應比例"]
+    M --> C
+    L --> C
+    C --> P["顏色知覺"]</pre>
+<p><em>光同時刺激三種視錐細胞，神經系統比較其反應比例而產生顏色知覺。</em></p>
+<p><strong>解題應用</strong></p>
+<p><strong>問題：</strong> 如何只用 540 nm 綠光與 640 nm 紅光，讓觀察者看到與上述 580 nm 黃光相同的顏色？</p>
+<p><strong>步驟一：</strong> 設定目標。兩種光產生的總反應須等於 $M=60$、$L=90$。</p>
+<p><strong>步驟二：</strong> 設綠光強度為 $g$、紅光強度為 $r$，列出聯立方程式：</p>
+$$0.95g + 0.10r = 60$$
+$$0.90g + 0.30r = 90$$
+<p><strong>步驟三：</strong> 求解得 $g \approx 46$、$r \approx 162$。</p>
+<p><strong>結論：</strong> 兩種光混合後，三種視錐細胞的反應與純黃光相同，大腦無法區分。這種「物理光譜不同、知覺顏色相同」的配對稱為<strong>同色異譜</strong>（metamerism），也是螢幕僅用紅、綠、藍三原色就能呈現多種顏色的基礎。</p>
+<p><strong>延伸思考：</strong> 若某人缺少 M 視錐細胞（綠色盲），在本例的波長範圍內只剩 L 有反應。只要調整光強度，紅、黃、綠光都能產生相同的 L 反應，因此此人難以僅憑色相分辨它們。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

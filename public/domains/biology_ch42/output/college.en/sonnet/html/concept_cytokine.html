@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cytokine">Cytokine</h2>
-<p>A cytokine is a small signaling protein secreted by cells—most notably immune cells like macrophages and T lymphocytes, but also fibroblasts and endothelial cells—that binds specific receptors on target cells to regulate their differentiation, proliferation, gene expression, and movement. Cytokines act as the immune system's communication network: they don't attack pathogens directly, but they coordinate which cells respond, how aggressively, and where.</p>
-<p>Cytokines are grouped by function. Interleukins (e.g., IL-2, IL-6) mediate communication between white blood cells. Interferons (e.g., IFN-γ) trigger antiviral states in cells and activate immune defenses. Tumor necrosis factor (TNF-α) drives inflammation and can induce cell death in infected or cancerous cells. Chemokines are a specialized subclass that create concentration gradients guiding immune cells toward infection sites—a process called chemotaxis.</p>
-<p><strong>Worked example.</strong> Consider a skin wound that becomes infected. Macrophages at the site detect bacterial components and release IL-1 and TNF-α. These cytokines act on nearby blood vessel endothelial cells, causing them to express adhesion molecules that let circulating neutrophils stick and squeeze into the tissue. Simultaneously, IL-8 (a chemokine) diffuses outward, forming a gradient that neutrophils follow toward the infection—higher chemokine concentration nearer the wound draws them in. Once there, IL-6 signals the liver to produce acute-phase proteins, and prostaglandin-cytokine crosstalk raises body temperature, producing fever. Each step is a distinct cytokine performing a distinct job, but together they produce the coordinated response we call inflammation.</p>
-<p><strong>Problem-solving application.</strong> Cytokine biology explains real clinical phenomena. In sepsis, uncontrolled release of TNF-α and IL-6—a "cytokine storm"—causes dangerously low blood pressure and organ damage, illustrating that a signal beneficial in small amounts becomes harmful in excess. This concept also underlies modern therapeutics: monoclonal antibodies like anti-TNF drugs (used for rheumatoid arthritis) work by blocking a specific cytokine's receptor binding, dampening inflammation without shutting down the entire immune system. If you're asked why blocking IL-6 receptors might reduce fever and joint swelling in an autoimmune patient, the answer traces back to IL-6's role in the inflammatory cascade above: interrupt the messenger, and the downstream cellular response—vessel permeability, immune cell recruitment, fever—weakens accordingly.</p>
+<p>A <strong>cytokine</strong> is a small secreted protein or glycoprotein that carries signals between cells, especially in the immune system. It binds a specific receptor on a target cell and triggers intracellular signaling that can change gene expression, proliferation, differentiation, or movement. Cytokines act at very low concentrations, often in the picomolar range.</p>
+<p>A cytokine may act on the cell that released it (<strong>autocrine</strong>), on nearby cells (<strong>paracrine</strong>), or on distant tissues through the blood (<strong>endocrine</strong>). Major groups include interleukins, interferons, tumor necrosis factors, and <strong>chemokines</strong>, which direct cell trafficking. Cytokines are often <strong>pleiotropic</strong> (one cytokine has several effects) and <strong>redundant</strong> (different cytokines have overlapping effects). The response depends on which receptors and signaling proteins the target cell has.</p>
+<h3 id="worked-example-il-2-and-t-cell-expansion">Worked example: IL-2 and T cell expansion</h3>
+<li>A helper T cell recognizes its antigen and receives a second, costimulatory signal.</li>
+<li>The cell secretes interleukin-2 (IL-2) and begins making CD25, a receptor subunit that greatly increases affinity for IL-2.</li>
+<li>IL-2 binds receptors on the same cell and on neighboring activated T cells.</li>
+<li>The receptors activate the JAK–STAT pathway, mainly through the transcription factor STAT5.</li>
+<li>Genes promoting survival and cell division are expressed, so the antigen-specific T cell population expands.</li>
+<p>Because CD25 appears after activation, IL-2 preferentially expands the cells responding to the current threat.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> IL-2 is present at 10 pM. Activated T cells have high-affinity receptors ($K_d \approx 10$ pM). Certain resting cells have intermediate-affinity receptors lacking CD25 ($K_d \approx 1000$ pM). Compare receptor occupancy.</p>
+<p><strong>Approach:</strong> For simple equilibrium binding with a constant free cytokine concentration $[L]$, the fraction of receptors occupied is</p>
+$$f = \frac{[L]}{[L] + K_d}$$
+<p>For activated cells:</p>
+$$f = \frac{10}{10 + 10} = 0.50$$
+<p>For resting cells:</p>
+$$f = \frac{10}{10 + 1000} \approx 0.01$$
+<p><strong>Interpretation:</strong> Activated cells have about 50% of their receptors occupied, compared with about 1% for resting cells. A lower $K_d$ means tighter binding, so the same signal can strongly affect one cell and barely affect another.</p>
+<p><strong>Apply it:</strong> The drug basiliximab blocks CD25 and is used to help prevent kidney transplant rejection. Predict its effect by following the chain: blocking CD25 prevents high-affinity IL-2 binding, which weakens STAT5 signaling, limits activated T cell proliferation, and therefore reduces the immune attack on the graft.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

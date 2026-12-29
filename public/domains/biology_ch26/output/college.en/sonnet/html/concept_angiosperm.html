@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="angiosperm">Angiosperm</h2>
-<p>Angiosperms (phylum Anthophyta) are seed plants that reproduce using flowers and enclose their seeds within a fruit. This last trait is the defining one: the word <em>angiosperm</em> comes from Greek roots meaning "enclosed seed," in contrast to gymnosperms ("naked seed"), whose seeds sit exposed on structures like pine cone scales. That enclosure is not a minor detail — it is the innovation behind why angiosperms dominate terrestrial ecosystems, comprising over 90% of all plant species, from grasses and orchids to oak trees and cacti.</p>
-<p>The flower itself is a reproductive structure, not merely a decoration. Male parts (stamens) produce pollen, while female parts (the pistil, containing the ovary) house ovules. After fertilization, the ovary wall develops into fruit — the tissue that protects the seed and often assists in its dispersal.</p>
-<p><strong>Worked example.</strong> Consider an apple. The flower's ovary, after pollination and fertilization, matures into the fleshy apple fruit, while the seeds (the "core") develop from the fertilized ovules inside. Compare this to a pine tree: its seeds develop directly on the scales of a cone, with no surrounding fruit tissue. This side-by-side comparison is a reliable diagnostic — if you see a fruit, you are looking at an angiosperm.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are given an unfamiliar plant and must classify it as angiosperm or gymnosperm using only structural evidence, since DNA sequencing is unavailable. Your reasoning process should be: (1) Look for flowers or their remnants — gymnosperms never produce flowers. (2) Check whether the seed is enclosed in a ripened ovary (fruit) or exposed on a cone scale or similar structure. (3) Examine the leaf venation, since most angiosperms show net-like veins (dicots) or parallel veins (monocots), whereas gymnosperms typically have needle-like or scale-like leaves. This layered approach — reproductive structure first, then seed housing, then vegetative traits — mirrors how botanists build a classification key, moving from the most diagnostic trait to supporting evidence when the primary trait is ambiguous or the specimen is incomplete (e.g., a fallen leaf with no flower present).</p>
+<p>An <strong>angiosperm</strong> (phylum Anthophyta) is a seed plant that produces <strong>flowers</strong> and <strong>fruit</strong>. Its ovules are enclosed within an ovary, which typically matures into a fruit around the seeds. This sets angiosperms apart from gymnosperms such as pines, whose seeds are not enclosed in an ovary. With roughly 300,000 known species, angiosperms are the most diverse group of land plants.</p>
+<p>Two features help explain their success. Flowers often recruit animals to carry pollen, and fruits protect seeds and aid their dispersal. Angiosperms also undergo <strong>double fertilization</strong>. A pollen tube delivers two sperm to the ovule: one fertilizes the egg to form a diploid ($2n$) zygote, and the other fuses with the central cell, which usually contains two nuclei, to form triploid ($3n$) <strong>endosperm</strong>, a tissue that nourishes the embryo.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A garden pea has $2n = 14$. How many chromosomes are in a cell of each of these: sperm, embryo, endosperm, seed coat, and pod wall?</p>
+<p><strong>Solution:</strong> Trace each structure to its origin.</p>
+<p>| Structure | Origin | Chromosomes | |---|---|---| | Sperm | Male gametophyte | $n = 7$ | | Embryo | Sperm + egg | $2n = 14$ | | Endosperm | Sperm + two-nucleus central cell | $3n = 21$ | | Seed coat | Ovule's outer layers (maternal) | $2n = 14$ | | Pod wall (fruit) | Ovary wall (maternal) | $2n = 14$ |</p>
+<p>Notice that a single pea pod contains tissues from two generations: the parent plant and its offspring.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> In corn, allele $Y$ gives yellow endosperm and is dominant to $y$, which gives white. A $yy$ plant is pollinated by a $YY$ plant. What are the genotypes of the embryo, endosperm, and fruit wall (pericarp) in the resulting kernels?</p>
+<p><strong>Strategy:</strong> Determine what each parent contributes to each tissue.</p>
+<li><strong>Embryo:</strong> one maternal $y$ plus one paternal $Y$ gives $Yy$.</li>
+<li><strong>Endosperm:</strong> <em>two</em> identical maternal nuclei ($y$ and $y$) plus one paternal $Y$ gives $Yyy$.</li>
+<li><strong>Pericarp:</strong> this is maternal tissue, so it remains $yy$.</li>
+<p>The kernels have yellow endosperm even though they grew on a plant from white kernels. This immediate effect of pollen on seed tissue is called <strong>xenia</strong>. It matters to growers: white sweet corn planted near yellow corn can produce ears with some yellow kernels.</p>
+<p><strong>Check your understanding:</strong> Reverse the cross ($YY$ female, $yy$ male). The embryo is still $Yy$, but the endosperm is now $YYy$. Reciprocal crosses can therefore produce identical embryo genotypes but different endosperm genotypes.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

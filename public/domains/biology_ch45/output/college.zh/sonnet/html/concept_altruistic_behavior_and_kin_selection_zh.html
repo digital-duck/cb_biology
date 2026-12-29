@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Altruistic Behavior And Kin Selection | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="altruistic-behavior-and-kin-selection">Altruistic Behavior And Kin Selection</h2>
+<p><strong>利他行为</strong>（altruistic behavior）是指降低行为者自身适合度（存活与繁殖成功率）、同时提高受益者适合度的行为，例如地松鼠发出警报叫声时，可能把捕食者引向自己。自然选择为何没有淘汰它？</p>
+<p><strong>亲缘选择</strong>（kin selection）给出的解释是：亲属很可能携带来自共同祖先的相同等位基因，帮助亲属也能让这些基因传下去。个体自身繁殖与帮助亲属的效果合起来，称为<strong>广义适合度</strong>（inclusive fitness）。<strong>汉密尔顿法则</strong>指出，当下式成立时，利他基因倾向于扩散：</p>
+$$rB > C$$
+<p>其中 $r$ 是亲缘系数（全同胞 $0.5$，半同胞 $0.25$，表兄妹 $0.125$），$B$ 是受益者多获得的后代数，$C$ 是行为者损失的后代数。</p>
+<p><strong>互惠利他</strong>（reciprocal altruism）则可发生在非亲属之间：现在付出，将来得到回报。它通常要求个体反复相遇、能识别对方、受益大于代价，并能拒绝帮助"只索取不回报"者。</p>
+<h3 id="例题">例题</h3>
+<p>一只地松鼠报警，预期损失 $C=0.5$ 个后代；附近 4 个亲属各多获得 $B=0.6$ 个后代。受益者有多个时，应将各项 $rB$ 相加。</p>
+<li>若它们是全同胞姐妹：$4\times0.5\times0.6=1.2>0.5$，选择有利于报警。</li>
+<li>若它们是表姐妹：$4\times0.125\times0.6=0.3<0.5$，仅凭亲缘选择，报警不会扩散。</li>
+<p>行为和代价相同，亲缘关系不同，结论就不同。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一只年轻的鸟放弃繁殖，留巢帮父母育雏。它若独立繁殖，可养活 1.5 只幼鸟；留下帮忙，可使巢中多存活 1.8 只幼鸟。留下是否有利？</p>
+<p><strong>思路：</strong> 这里比较的是两组幼鸟，所以两边都要按它与<strong>幼鸟</strong>的亲缘系数加权。</p>
+<li>若幼鸟是全同胞：帮忙的收益为 $0.5\times1.8=0.90$，自己繁殖为 $0.5\times1.5=0.75$，留下帮忙更有利。</li>
+<li>若母亲已更换配偶，幼鸟只是半同胞：收益降为 $0.25\times1.8=0.45<0.75$，独立繁殖更有利。</li>
+<p><strong>辨别机制：</strong> 吸血蝠会把吸到的血反哺给挨饿的同伴。判断原因时，应分别检验两个预测：分享是否随亲缘系数升高而增多（亲缘选择）？是否更偏向曾经帮助过自己的个体，即使两者没有亲缘关系（互惠利他）？研究表明两种因素都可能起作用，因此这两种解释并不互相排斥。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

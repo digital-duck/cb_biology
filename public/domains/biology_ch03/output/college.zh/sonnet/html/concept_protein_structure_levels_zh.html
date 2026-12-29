@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protein Structure Levels | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="蛋白质结构层次">蛋白质结构层次</h2>
+<h3 id="定义">定义</h3>
+<p>蛋白质由氨基酸连接成的多肽链构成，其结构分为四个层次：</p>
+<p>| 层次 | 含义 | 主要维持力 | |---|---|---| | 一级结构 | 氨基酸的排列顺序 | 肽键（二硫键的位置通常也在此层次描述） | | 二级结构 | 主链的局部规则折叠，如 α 螺旋、β 折叠 | 主链 C=O 与 N–H 之间的氢键 | | 三级结构 | 整条多肽链的三维构象 | 侧链间的疏水作用、氢键、离子键、二硫键 | | 四级结构 | 多条多肽链（亚基）的组装 | 以非共价作用为主，有时含二硫键 |</p>
+<p>一级结构决定了链可能怎样折叠，而蛋白质的功能通常依赖正确的空间结构。并非所有蛋白质都有四级结构，例如肌红蛋白只有一条链。</p>
+<h3 id="实例分析-镰状细胞病">实例分析：镰状细胞病</h3>
+<p>血红蛋白由两条 α 链和两条 β 链组成（$\alpha_2\beta_2$）。镰状细胞病中，β 链第 6 位的谷氨酸被缬氨酸取代。</p>
+<li><strong>一级结构</strong>：只改变了一个氨基酸。</li>
+<li><strong>性质变化</strong>：带负电的亲水侧链变成了疏水侧链，且位于分子表面。</li>
+<li><strong>结构后果</strong>：脱氧状态下，该疏水位点会嵌入另一个血红蛋白分子的疏水凹槽，使分子聚合成长纤维。</li>
+<li><strong>功能后果</strong>：红细胞变形为镰刀状，容易堵塞毛细血管。</li>
+<p>可见，一级结构的微小变化能影响更高层次的组装。</p>
+<h3 id="解题应用-推断亚基组成">解题应用：推断亚基组成</h3>
+<p><strong>问题</strong>：某蛋白质天然状态下的分子量为 150 kDa。用 SDS 处理后电泳，只见 75 kDa 条带；同时加入 SDS 和还原剂 β-巯基乙醇后，出现 50 kDa 和 25 kDa 两条带。它的结构是怎样的？</p>
+<p><strong>思路</strong>：SDS 破坏非共价作用，β-巯基乙醇还原二硫键，两者通常都不切断肽键。</p>
+<li>$150 \to 75$ kDa：说明有两个 75 kDa 单位，靠非共价作用结合。</li>
+<li>$75 \to 50 + 25$ kDa：说明每个单位含两条链，由二硫键连接。</li>
+<li>验算：$2 \times (50 + 25) = 150$ kDa。</li>
+<p><strong>结论</strong>：该蛋白质含四条多肽链，组成可记为 $\mathrm{H_2L_2}$（H 为 50 kDa 链，L 为 25 kDa 链），具有四级结构。</p>
+<p><strong>练习</strong>：若加热使某种酶失活，但其氨基酸序列未变，哪些层次可能被破坏？（提示：二、三、四级结构依赖大量较弱的相互作用；这一过程称为变性。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

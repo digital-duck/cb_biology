@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test Cross | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="test-cross">Test Cross</h2>
+<p><strong>测交</strong>（test cross）是让一个表现显性性状、但基因型未知的个体，与隐性纯合个体杂交，从而推断未知亲本的基因型。显性个体可能是 $AA$，也可能是 $Aa$，仅凭外观无法区分。隐性纯合亲本（$aa$）只能提供 $a$ 配子，不会掩盖对方的等位基因，因此<strong>后代的表现型直接反映了未知亲本产生的配子类型</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆中，高茎（$T$）对矮茎（$t$）为显性。一株高茎豌豆与矮茎豌豆（$tt$）测交，后代为 52 株高茎、48 株矮茎。求高茎亲本的基因型。</p>
+<p><strong>分析：</strong></p>
+<li>矮茎后代的基因型为 $tt$，两个亲本各提供了一个 $t$。</li>
+<li>因此高茎亲本必定携带 $t$，基因型为 $Tt$。</li>
+<li>验证：$Tt \times tt$ 的预期后代为 $\tfrac{1}{2}Tt : \tfrac{1}{2}tt$，与观察到的 52 : 48 接近 1 : 1。</li>
+<p>若亲本为 $TT$，则 $TT \times tt$ 的后代应全部为高茎（$Tt$），不考虑突变等例外。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：证据有多可靠？</strong> 某黑毛豚鼠（黑色 $B$ 对白色 $b$ 为显性）测交，得到 5 只后代，全为黑毛。能否断定它是 $BB$？</p>
+<p>不能完全断定。假如它是 $Bb$，每只后代为黑毛的概率是 $\tfrac{1}{2}$，5 只全为黑毛的概率为：</p>
+$$\left(\tfrac{1}{2}\right)^5=\tfrac{1}{32}\approx 3.1\%$$
+<p>所以它很可能是 $BB$，但后代越多，结论才越可靠。相反，只要出现<strong>一只</strong>白毛后代，就足以判定它是 $Bb$。</p>
+<p><strong>问题二：两对基因。</strong> 一个双显性个体与 $aabb$ 测交，后代出现 $AaBb$ 和 $Aabb$ 两种基因型，比例约为 1 : 1。求未知亲本的基因型。</p>
+<p>逐对分析：后代全部为 $Aa$，提示该亲本为 $AA$（样本量足够大时）；后代中 $Bb : bb = 1:1$，说明该亲本为 $Bb$。因此其基因型为 $AABb$。</p>
+<p><strong>解题要诀：</strong> 先写出隐性亲本的配子，再由后代的表现型倒推未知亲本的配子；处理多对基因时，逐对分析后再组合。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

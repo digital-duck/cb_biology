@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Choanocyte | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="choanocyte">Choanocyte</h2>
+<p><strong>领细胞</strong>（choanocyte）是海绵动物特有的鞭毛细胞，排列在内部的水沟腔或鞭毛室壁上。每个细胞顶端有一根<strong>鞭毛</strong>，周围环绕着由许多微绒毛组成的<strong>领</strong>。它有两项核心功能：</p>
+<li><strong>造水流</strong>：鞭毛摆动，驱动水从体表小孔（入水孔）流入，经鞭毛室，再从出水口排出。</li>
+<li><strong>捕食</strong>：水穿过领的微绒毛缝隙时，细菌等微小颗粒被截留，再由细胞吞噬。食物可在领细胞内消化，或转交给中胶层中的变形细胞。</li>
+<p>水流同时带来氧气，带走二氧化碳和含氮废物。领细胞在形态上酷似单细胞的领鞭毛虫，结合分子证据，领鞭毛虫被认为是动物现存最近的单细胞近亲。</p>
+<h3 id="例题-一块海绵能过滤多少水">例题：一块海绵能过滤多少水？</h3>
+<p>设某海绵出水口面积为 $1\ \text{cm}^2$，出水速度为 $5\ \text{cm/s}$，水中细菌浓度为 $1\times10^6$ 个/mL，截留率为 80%。求每秒捕获的细菌数。</p>
+<p><strong>第一步</strong>，求流量：</p>
+$$Q = vA = 5\ \text{cm/s}\times 1\ \text{cm}^2 = 5\ \text{mL/s}$$
+<p><strong>第二步</strong>，求捕获量：</p>
+$$5\times(1\times10^6)\times0.8 = 4\times10^6\ \text{个/s}$$
+<p>这相当于每小时过滤 18 L 水。</p>
+<h3 id="解题应用-为什么鞭毛室里的水流很慢">解题应用：为什么鞭毛室里的水流很慢？</h3>
+<p><strong>问题</strong>：若上述海绵鞭毛室内的水速仅为 $0.005\ \text{cm/s}$，所有鞭毛室的总横截面积应为多少？这对捕食有何意义？</p>
+<p><strong>分析</strong>：水不可压缩，进出流量守恒，因此各级通道的总流量相同：</p>
+$$A = \frac{Q}{v} = \frac{5}{0.005} = 1000\ \text{cm}^2$$
+<p>总横截面积是出水口的 1000 倍。水在鞭毛室内缓慢流过，领有充足时间截留颗粒；到狭窄的出水口则高速喷出，避免海绵重新吸入刚过滤过的废水。</p>
+<p><strong>迁移思考</strong>：复沟型海绵拥有大量微小鞭毛室，单沟型海绵只有一个中央腔衬着领细胞。哪一种更容易长得大？</p>
+<p><strong>提示与答案</strong>：体积增大时，需要供养的细胞大致按长度的三次方增加，而简单中央腔的内表面积大致只按平方增加。复沟型通过折叠出大量鞭毛室，使单位体积内容纳更多领细胞，因而能支持更大的身体。解这类题的关键是把<strong>结构</strong>（表面积）与<strong>功能</strong>（泵水和捕食能力）联系起来。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bird Evolution | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bird-evolution">Bird Evolution</h2>
+<p><strong>Definition.</strong> Bird evolution is the origin and diversification of birds from earlier reptiles. Fossil and anatomical evidence shows that birds descend from <strong>maniraptoran theropods</strong>, a group of bipedal dinosaurs that includes <em>Velociraptor</em> and its relatives. In cladistic terms, which group organisms by common ancestry, birds <em>are</em> living dinosaurs.</p>
+<p>The key evidence is <strong>shared derived traits</strong> (synapomorphies): features inherited from a recent common ancestor. These include hollow bones, a wishbone (furcula), a wrist bone that lets the hand fold sideways (the semilunate carpal), and feathers. <strong><em>Archaeopteryx</strong></em>, from roughly 150-million-year-old Late Jurassic limestone in Germany, is a classic <strong>transitional fossil</strong>. It has flight feathers and wings, but also teeth, clawed fingers, and a long bony tail.</p>
+<pre class="mermaid">graph TD
+    A[Theropod ancestor] --> B[Tyrannosaurs]
+    A --> C[Maniraptorans]
+    C --> D[Oviraptorosaurs]
+    C --> E[Paravians]
+    E --> F[Dromaeosaurs and troodontids]
+    E --> G[Avialans]
+    G --> H[Archaeopteryx]
+    G --> I[Line leading to modern birds]</pre>
+<p><em>Simplified cladogram showing birds nested within theropod dinosaurs.</em></p>
+<p><strong>Worked example.</strong> <em>Is</em> Archaeopteryx <em>the direct ancestor of modern birds?</em></p>
+<li>A transitional fossil shows a combination of ancestral and derived traits. <em>Archaeopteryx</em> has both.</li>
+<li>Demonstrating direct ancestry is a much stronger claim, which anatomy from scattered fossils generally cannot establish.</li>
+<li><strong>Conclusion:</strong> treat <em>Archaeopteryx</em> as an early side branch close to the ancestry of modern birds. Its value is in showing the order in which traits appeared.</li>
+<p><strong>Problem-solving application.</strong> Suppose you find a fossil and score it for four traits:</p>
+<p>| Animal | Feathers | Semilunate carpal | Flight-capable wing | Short, fused tail tip (pygostyle) | |---|---|---|---|---| | Early theropod | No | No | No | No | | <em>Velociraptor</em> | Yes | Yes | No | No | | New fossil | Yes | Yes | Yes | No | | Pigeon | Yes | Yes | Yes | Yes |</p>
+<p><em>Where does the new fossil belong?</em></p>
+<li>It shares feathers and the semilunate carpal with <em>Velociraptor</em> and pigeons, placing it among maniraptorans.</li>
+<li>A flight-capable wing groups it more closely with pigeons than with <em>Velociraptor</em>.</li>
+<li>Lacking a pygostyle, it branched off before that trait evolved.</li>
+<p>The most economical (<strong>parsimonious</strong>) tree is (early theropod, (<em>Velociraptor</em>, (new fossil, pigeon))).</p>
+<p>Notice the implication: feathers appeared in animals that could not fly, so they did not originally evolve <em>for</em> flight. Insulation and display are leading explanations. A structure later co-opted for a new function is called an <strong>exaptation</strong>. When solving similar problems, ask when a trait first appeared separately from what it does today.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

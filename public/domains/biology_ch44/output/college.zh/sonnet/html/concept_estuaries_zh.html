@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estuaries | Biology Ch44</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="estuaries-河口湾">Estuaries（河口湾）</h2>
+<p><strong>河口湾</strong>是河流等淡水与海水交汇、混合的半封闭沿岸水域，水体多为<strong>半咸水</strong>。盐度从上游接近 $0‰$ 逐渐升至海口处约 $35‰$，并随潮汐、季节和降雨而波动。</p>
+<p>生活在这里的生物必须耐受盐度变化。例如，招潮蟹能主动调节体内的盐和水，红树等植物能排盐或阻止盐分进入。河流与潮汐带来并留住大量营养物质，使河口湾具有很高的初级生产力。盐沼和海草床又提供了躲避捕食者的场所，因此许多鱼、虾、蟹在这里度过幼体或幼年阶段。</p>
+<h3 id="例题-这里的水有多少来自河流">例题：这里的水有多少来自河流？</h3>
+<p><strong>题目：</strong> 某采样点盐度为 $14‰$。设河水盐度为 $0‰$，海水为 $35‰$，且盐度只由两者混合决定。求淡水所占比例。</p>
+<p><strong>解：</strong> 设淡水比例为 $f$，则海水比例为 $1-f$：</p>
+$$14 = f(0) + (1-f)(35)$$
+$$f = \frac{35-14}{35} = 0.60$$
+<p>所以该处水样约 $60\%$ 来自河水，$40\%$ 来自海水。实际研究中还需考虑蒸发和降雨，它们也会改变盐度。</p>
+<h3 id="解决问题-上游建坝会怎样影响牡蛎">解决问题：上游建坝会怎样影响牡蛎？</h3>
+<p><strong>情境：</strong> 某牡蛎礁处的盐度原为 $12‰$。上游建坝蓄水后，该处盐度升至 $21‰$。假设当地牡蛎可在 $5‰$–$30‰$ 生存，而其捕食者牡蛎钻螺在盐度高于约 $15‰$ 时才能大量活动。牡蛎会受影响吗？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找出变化原因：</strong> 淡水流量减少，海水向上游入侵。用上面的模型计算，淡水比例从约 $66\%$ 降至 $40\%$。</li>
+<li><strong>检查直接影响：</strong> $21‰$ 仍在牡蛎的耐受范围内。</li>
+<li><strong>检查间接影响：</strong> 盐度已超过 $15‰$，钻螺可能进入礁区，使牡蛎死亡率上升。</li>
+<li><strong>提出检验与对策：</strong> 比较建坝前后的钻螺密度和牡蛎存活率，并设置未受水坝影响的对照点。若证据支持上述推断，可在关键季节增加水坝下泄流量。</li>
+<p><strong>要点：</strong> 判断环境变化的影响时，不能只问“这种生物能否存活”，还要考察它的捕食者、竞争者和病原体如何响应。</p>
+<p><strong>练习：</strong> 暴雨后，另一采样点的盐度降至 $7‰$。请计算淡水比例，并推测这对牡蛎和钻螺各有什么影响。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch44: Ecology and the Biosphere (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

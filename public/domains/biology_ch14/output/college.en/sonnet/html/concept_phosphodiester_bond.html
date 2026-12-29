@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="phosphodiester-bond">Phosphodiester Bond</h2>
-<p><strong>Definition.</strong> A phosphodiester bond is the covalent linkage that connects the sugar-phosphate backbone of DNA (and RNA) into a continuous chain. Each nucleotide has a deoxyribose sugar with a free 5' phosphate group on one side and a free 3' hydroxyl (–OH) group on the other. A phosphodiester bond forms when the phosphate group of one nucleotide reacts with the 3'-OH of the next nucleotide's sugar, releasing a water molecule (a condensation reaction). Because a single phosphate group ends up esterified to two different sugars — one on each side — the linkage is called "di-ester," and the phosphate itself sits at the center of the bond. This chemistry gives DNA strands <strong>directionality</strong>: one end terminates in a free 5' phosphate, the other in a free 3'-OH. By convention, sequences are always written and read 5' → 3'.</p>
-<p><strong>Worked example.</strong> Consider building a short strand from three nucleotides — A, T, and G. The 5' phosphate of T's sugar bonds to the 3'-OH of A's sugar, forming the first phosphodiester bond and yielding the dinucleotide 5'-A-T-3'. Then the 5' phosphate of G's sugar bonds to the 3'-OH of T's sugar, extending the chain to 5'-A-T-G-3'. Each new nucleotide is always added at the 3' end — this is why DNA polymerase can only synthesize DNA in the 5' → 3' direction, never the reverse. If you were handed a strand labeled 3'-G-T-A-5', you'd know immediately it's chemically identical to 5'-A-T-G-3' just written backward — same bonds, same molecule, opposite reading direction.</p>
-<p><strong>Problem-solving application.</strong> Suppose a replication fork is moving along a template strand, and you're told one daughter strand is synthesized continuously while the other is synthesized in short fragments (Okazaki fragments) that are later joined. Understanding phosphodiester bond directionality explains why: DNA polymerase can only add nucleotides to a free 3'-OH, so on the strand running 3'→5' (relative to the polymerase's direction of travel), synthesis proceeds smoothly, while on the strand running 5'→3', the enzyme must repeatedly restart, synthesizing short stretches away from the fork and then stitching them together with DNA ligase — an enzyme that itself catalyzes the formation of a phosphodiester bond between fragments. Recognizing where a free 5' phosphate and a free 3'-OH are positioned lets you predict which enzyme (polymerase vs. ligase) acts at a given gap, and in which direction synthesis must proceed.</p>
+<p>A <strong>phosphodiester bond</strong> is the covalent linkage that joins adjacent nucleotides in DNA and RNA. A single phosphate group forms two ester bonds, one to the 3' carbon of one sugar and one to the 5' carbon of the next, giving the connection $3'\text{C–O–P–O–C}5'$. Repeated along a strand, this creates the sugar-phosphate backbone.</p>
+<p>DNA polymerase builds the linkage using a deoxyribonucleoside triphosphate (dNTP). The 3'-OH of the growing strand attacks the innermost ($\alpha$) phosphate of the incoming dNTP, releasing pyrophosphate ($\text{PP}_i$):</p>
+$$\text{DNA}_n + \text{dNTP} \rightarrow \text{DNA}_{n+1} + \text{PP}_i$$
+<p>Subsequent hydrolysis of $\text{PP}_i$ into two phosphates helps drive the reaction forward. Because new nucleotides are added only to a free 3'-OH, strands grow in the $5' \to 3'$ direction. Each backbone phosphate carries a negative charge at physiological pH, which explains why DNA migrates toward the positive electrode during gel electrophoresis.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>How many phosphodiester bonds are in a linear, double-stranded DNA molecule of 500 base pairs?</strong></p>
+<p>Each strand has 500 nucleotides. Joining $n$ nucleotides in a line takes $n - 1$ bonds, so each strand has 499. The total is $2 \times 499 = 998$.</p>
+<p>The two strands are held to <em>each other</em> by hydrogen bonds between bases, which are not counted. If the molecule were circular, each strand would close on itself and contain 500 bonds, for a total of 1,000.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>A circular plasmid of 3,000 base pairs is cut with the restriction enzyme EcoRI, which has two recognition sites on it. How many phosphodiester bonds remain?</strong></p>
+<li><strong>Count the starting bonds.</strong> A circle has one bond per nucleotide: $2 \times 3{,}000 = 6{,}000$.</li>
+<li><strong>Count the cuts.</strong> At each site, EcoRI hydrolyzes one bond in <em>each</em> strand: $2 \times 2 = 4$ bonds.</li>
+<li><strong>Subtract.</strong> $6{,}000 - 4 = 5{,}996$ bonds remain, distributed between two linear fragments.</li>
+<p>Now suppose you want to rejoin the fragments. EcoRI leaves a 5' phosphate and a 3'-OH at each break, exactly the groups DNA ligase needs. Restoring both circular strands requires sealing all four breaks. With T4 DNA ligase, which uses one ATP per bond, that costs 4 ATP.</p>
+<p>When solving similar problems, check whether the DNA is linear or circular, and whether the question concerns one strand or both.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

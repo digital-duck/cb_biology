@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitrification | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nitrification">Nitrification</h2>
+<p><strong>硝化作用</strong>（nitrification）是指好氧细菌和古菌将铵态氮（$\mathrm{NH_4^+}$）依次氧化为亚硝酸盐（$\mathrm{NO_2^-}$）和硝酸盐（$\mathrm{NO_3^-}$）的过程。这些微生物多为化能自养型：它们从氧化反应中获取能量，用来固定 $\mathrm{CO_2}$。过程分两步：</p>
+<li><strong>氨氧化</strong>（如亚硝化单胞菌 <em>Nitrosomonas</em>）：</li>
+$$\mathrm{NH_4^+ + \tfrac{3}{2}O_2 \rightarrow NO_2^- + 2H^+ + H_2O}$$
+<li><strong>亚硝酸盐氧化</strong>（如硝化杆菌 <em>Nitrobacter</em>）：</li>
+$$\mathrm{NO_2^- + \tfrac{1}{2}O_2 \rightarrow NO_3^-}$$
+<p>总反应为：</p>
+$$\mathrm{NH_4^+ + 2O_2 \rightarrow NO_3^- + 2H^+ + H_2O}$$
+<p>由此可得两个重要推论：硝化作用<strong>耗氧</strong>，并且<strong>产酸</strong>。另外，某些硝螺菌（<em>Nitrospira</em>）能独自完成两步，称为完全氨氧化菌（comammox）。</p>
+<pre class="mermaid">flowchart LR
+    A["铵根 NH₄⁺"] -->|"氨氧化菌与古菌，耗 O₂，释放 H⁺"| B["亚硝酸根 NO₂⁻"]
+    B -->|"亚硝酸盐氧化菌，耗 O₂"| C["硝酸根 NO₃⁻"]
+    C --> D["植物吸收"]
+    C --> E["淋溶流失"]
+    C --> F["缺氧条件下反硝化"]</pre>
+<p><em>图示：硝化作用的两个步骤以及硝酸盐的主要去向。</em></p>
+<h3 id="例题">例题</h3>
+<p>某污水处理池需去除 $14\ \mathrm{mg/L}$ 的铵态氮（以 N 计）。若全部转化为硝酸盐，理论上需要多少氧气？（忽略细胞合成消耗的氮。）</p>
+<p><strong>解：</strong> 氮的物质的量浓度为</p>
+$$\frac{14\ \mathrm{mg/L}}{14\ \mathrm{g/mol}} = 1.0\ \mathrm{mmol/L}$$
+<p>按总反应式，$n(\mathrm{O_2}) : n(\mathrm{N}) = 2 : 1$，故需 $2.0\ \mathrm{mmol/L}$ 的 $\mathrm{O_2}$，即</p>
+$$2.0 \times 32 = 64\ \mathrm{mg/L}$$
+<p>也就是说，每氧化 $1\ \mathrm{g}$ 铵态氮约需 $4.57\ \mathrm{g}$ 氧气。因此，污水厂的曝气能耗很大一部分用于硝化。</p>
+<h3 id="解决问题-应用练习">解决问题：应用练习</h3>
+<p><strong>情境：</strong> 一位农民在春季向土壤施用铵态氮肥。几周后土壤 pH 下降，雨后附近河水中硝酸盐升高。请解释原因并提出对策。</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>pH 下降：</strong> 每氧化 1 mol $\mathrm{NH_4^+}$ 释放 2 mol $\mathrm{H^+}$。</li>
+<li><strong>硝酸盐流失：</strong> 土壤胶体通常带负电，能吸附 $\mathrm{NH_4^+}$，却难以保留 $\mathrm{NO_3^-}$，后者容易随水淋失。</li>
+<li><strong>对策：</strong> 分次施肥，使供氮与作物需求同步；使用硝化抑制剂（如双氰胺）延缓第一步；必要时施石灰中和酸度。</li>
+<p><strong>自测：</strong> 若曝气池溶解氧不足，亚硝酸盐为何可能积累？提示：在常温和低溶解氧条件下，亚硝酸盐氧化菌对氧的竞争力往往弱于氨氧化菌，因此第二步更容易受限。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

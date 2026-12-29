@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antigen | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antigen">Antigen</h2>
+<p><strong>抗原</strong>（antigen）是能与免疫系统的细胞或分子特异性结合、并可能引发免疫应答的物质，典型例子是"非己"的大分子，如病原体的蛋白质和多糖。抗体、B细胞受体（BCR）或T细胞受体（TCR）识别的并不是整个抗原，而是其上的特定小区域，称为<strong>表位</strong>（抗原决定簇）。一个抗原通常带有多种表位，可激活多个淋巴细胞克隆。</p>
+<p>需要区分两种性质：</p>
+<li><strong>免疫原性</strong>：能否诱发免疫应答。</li>
+<li><strong>抗原性（反应原性）</strong>：能否与应答产物（抗体或受体）结合。</li>
+<p><strong>半抗原</strong>（如青霉素的降解产物）分子很小，单独存在时只有抗原性；与载体蛋白结合后才具有免疫原性。一般来说，异源性越强、分子越大、结构越复杂，免疫原性越强。自身分子通常被免疫耐受机制"放过"，耐受失效则可导致自身免疫病。</p>
+<p>B细胞受体可直接结合天然状态的抗原；多数T细胞只识别经细胞加工、由MHC分子呈递的肽段。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一名A型血患者能否接受B型红细胞？</p>
+<p><strong>分析：</strong></p>
+<li>A型红细胞表面带A抗原，患者血浆中天然存在抗B抗体。</li>
+<li>B型红细胞带B抗原。</li>
+<li>抗B抗体与B抗原结合，激活补体，导致输入的红细胞破裂（急性溶血反应）。</li>
+<p><strong>结论：</strong> 不能。判断输血相容性时，关键是看受者的抗体是否识别供者细胞上的抗原。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者给小鼠注射三种物质：(甲) 某小分子药物；(乙) 鸡卵清蛋白；(丙) 该药物与卵清蛋白的偶联物。哪些能诱导出抗药物抗体？</p>
+<p><strong>解题步骤：</strong></p>
+<li><strong>判断大小：</strong> 药物是小分子，属于潜在的半抗原。</li>
+<li><strong>寻找载体：</strong> 只有丙为药物提供了蛋白质载体。</li>
+<li><strong>追踪细胞协作：</strong> 识别药物的B细胞摄取整个偶联物，将载体肽段经MHC II类分子呈递给辅助性T细胞，从而获得活化信号。</li>
+<li><strong>得出结论：</strong> 只有丙能有效诱导抗药物抗体；乙只诱导抗卵清蛋白抗体；甲通常不引起应答。</li>
+<p><strong>延伸思考：</strong> 若小鼠已用丙免疫，再单独注射药物，药物能否与抗体结合？能，因为半抗原保留抗原性；但它缺少载体，一般不能激发有效的再次应答。这一原理正是<strong>结合疫苗</strong>的基础：将细菌荚膜多糖连接到蛋白载体上，使婴幼儿也能借助T细胞的帮助产生持久的保护性抗体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

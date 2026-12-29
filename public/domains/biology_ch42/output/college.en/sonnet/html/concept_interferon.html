@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interferon | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="interferon">Interferon</h2>
+<p><strong>Interferons (IFNs)</strong> are signaling proteins (cytokines) that cells release in response to threats, especially viral infection. They do not destroy virus particles directly. Instead, they instruct cells to activate their own antiviral defenses.</p>
+<p>| Type | Main examples | Main sources | Key role | |---|---|---|---| | I | IFN-α, IFN-β | Most infected cells; plasmacytoid dendritic cells | Early antiviral defense | | II | IFN-γ | NK cells and T cells | Macrophage activation | | III | IFN-λ | Mainly epithelial cells | Defense at barrier surfaces |</p>
+<p>The type I pathway works as a relay:</p>
+<li>Receptors inside a cell detect viral nucleic acid, triggering IFN production.</li>
+<li>Secreted IFN binds the receptor IFNAR on the same cell and its neighbors.</li>
+<li>JAK kinases activate STAT proteins, which enter the nucleus and switch on hundreds of <strong>interferon-stimulated genes (ISGs)</strong>.</li>
+<p>Some ISG products act as armed sensors. If viral double-stranded RNA appears, <strong>protein kinase R (PKR)</strong> halts protein synthesis, and the <strong>OAS–RNase L</strong> system degrades RNA. IFNs also increase MHC class I display and enhance natural killer (NK) cell activity, helping the immune system find and kill infected cells.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>You infect culture A with a virus. A day later, you collect its fluid, remove all virus particles, and add the fluid to healthy culture B. You then challenge culture B and an untreated control with equal doses of virus. The control forms 200 plaques (zones of cell death), while B forms 30.</p>
+<p>The percent reduction is</p>
+$$\frac{200-30}{200}\times 100\% = 85\%$$
+<p>A soluble factor from A therefore protected B. To test whether it is type I IFN, pretreat cells with an antibody that blocks IFNAR before adding the fluid. If plaques return to about 200, protection depended on type I IFN signaling.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A virus produces a protein that prevents STAT activation. Predict what happens when it infects (a) an untreated cell and (b) a cell exposed to IFN beforehand.</p>
+<p><strong>Approach:</strong> Locate the block in the relay, then ask what happened before the block took effect.</p>
+<p><strong>Solution:</strong> (a) The infected cell may still secrete IFN, but it responds poorly to that signal, so ISG induction is weak and the virus replicates more readily. Uninfected neighbors can still respond because they do not contain the viral protein. (b) The pretreated cell already has ISG proteins in place. Blocking STAT afterward does not remove them, so the cell resists infection much better.</p>
+<p><strong>Takeaway:</strong> Timing matters. The outcome of an infection depends partly on whether interferon defenses are established before the virus can disable them.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

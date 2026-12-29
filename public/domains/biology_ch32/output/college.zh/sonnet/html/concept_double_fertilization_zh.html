@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Double Fertilization | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="double-fertilization-双受精">Double Fertilization（双受精）</h2>
+<p><strong>定义</strong></p>
+<p>双受精是被子植物（开花植物）特有的生殖过程：花粉管将两个精细胞送入胚囊，其中一个与卵细胞融合，形成二倍体合子（$2n$），发育为胚；另一个与中央细胞的两个极核融合，形成三倍体初生胚乳核（$3n$），发育为胚乳，为胚提供营养。</p>
+<p>过程如下：花粉落在柱头上并萌发，花粉管沿花柱生长，经珠孔进入胚珠，在一个助细胞处释放两个精细胞，随后分别完成两次融合。受精后，胚珠发育为种子，子房发育为果实。</p>
+<p>它的适应意义在于：胚乳通常只在受精发生后才大量发育，植物因此不会为未受精的胚珠浪费养料。</p>
+<pre class="mermaid">flowchart TD
+    A["花粉在柱头萌发"] --> B["花粉管进入胚珠"]
+    B --> C["释放两个精细胞"]
+    C --> D["精细胞一 + 卵细胞"]
+    C --> E["精细胞二 + 两个极核"]
+    D --> F["合子 2n，发育为胚"]
+    E --> G["初生胚乳核 3n，发育为胚乳"]</pre>
+<p><em>图示：两个精细胞分别参与两次融合，产生胚和胚乳。</em></p>
+<p><strong>例题</strong></p>
+<p>玉米的体细胞有 $2n = 20$ 条染色体。求精细胞、卵细胞、合子、胚乳细胞和珠被细胞的染色体数。</p>
+<p><strong>解：</strong></p>
+<li>精细胞和卵细胞是单倍体：$n = 10$。</li>
+<li>合子：$n + n = 20$。</li>
+<li>胚乳：两个极核加一个精细胞，$10 + 10 + 10 = 30$。</li>
+<li>珠被属于母体组织，未经受精：$2n = 20$。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong> 某植物中，紫色胚乳等位基因 $R$ 对无色等位基因 $r$ 为显性（假设不存在基因印记和剂量效应）。以 $rr$ 为母本、$RR$ 为父本杂交，胚、胚乳和种皮的基因型分别是什么？</p>
+<p><strong>思路：</strong> 先确定每种组织的来源，再组合等位基因。</p>
+<li>母本的卵细胞和两个极核来自同一个大孢子的有丝分裂，因此基因型相同，均为 $r$。</li>
+<li>父本的两个精细胞由同一个生殖细胞分裂而来，均为 $R$。</li>
+<li>胚：$r + R = Rr$。</li>
+<li>胚乳：$r + r + R = Rrr$，表现为紫色。</li>
+<li>种皮由珠被发育而来，基因型与母本相同，为 $rr$。</li>
+<p><strong>易错提醒：</strong> 种皮与胚虽在同一粒种子中，却分属不同世代。判断任何种子性状时，应先问：“这个组织是胚、胚乳，还是母体组织？”</p>
+<p><strong>自测：</strong> 若反交（母本 $RR$，父本 $rr$），胚乳基因型是什么？（答案：$RRr$。胚仍为 $Rr$，但胚乳中的等位基因剂量不同。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

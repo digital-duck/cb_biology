@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcription Initiation | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transcription-initiation">Transcription Initiation</h2>
+<h3 id="定义">定义</h3>
+<p><strong>转录起始</strong>（transcription initiation）是 RNA 聚合酶在<strong>启动子</strong>上组装、解开 DNA 双链并开始合成 mRNA 的阶段。转录起始点记为 $+1$，其上游位置用负数表示。RNA 聚合酶不需要引物。</p>
+<li><strong>原核生物</strong>：σ 因子与核心酶组成全酶。以大肠杆菌的 $\sigma^{70}$ 为例，它识别 $-35$ 区（共有序列 TTGACA）和 $-10$ 区（TATAAT）。全酶先形成<strong>闭合复合物</strong>，DNA 解旋后转为<strong>开放复合物</strong>。</li>
+<li><strong>真核生物</strong>：以 RNA 聚合酶 II 为例，通用转录因子协助它定位。TFIID 中的 TBP 可结合 TATA 框（约 $-30$ 处，但并非所有启动子都有），随后其他因子与聚合酶组装。TFIIH 负责解开 DNA，并磷酸化聚合酶的 C 端结构域（CTD）。</li>
+<p>聚合酶常会反复合成并释放很短的 RNA（流产起始）。一旦成功脱离启动子（启动子清除），便进入延伸阶段。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问</strong>：大肠杆菌 <em>lac</em> 启动子的 $-35$ 区为 TTTACA，$-10$ 区为 TATGTT。它是强启动子还是弱启动子？</p>
+<p><strong>解</strong>：逐位与共有序列比较。</p>
+<p>| 区域 | 共有序列 | <em>lac</em> | 错配数 | |---|---|---|---| | $-35$ | TTGACA | TTTACA | 1 | | $-10$ | TATAAT | TATGTT | 2 |</p>
+<p>共有 3 处错配。一般来说，偏离共有序列越多，聚合酶结合或解链的效率越低，因此可预测它是较弱的启动子。实际上，<em>lac</em> 操纵子要高水平转录，除了解除阻遏蛋白的抑制，还需要 CAP–cAMP 帮助招募聚合酶。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>解题时先问：改变影响了哪一步（结合、解链还是启动子清除）？再推断 mRNA 产量。</p>
+<p><strong>情境 1</strong>：突变将 <em>lac</em> 的 $-10$ 区由 TATGTT 改为 TATAAT，会怎样？</p>
+<p><strong>分析</strong>：该序列与共有序列完全一致，有利于开放复合物形成，转录应增强，对 CAP–cAMP 的依赖降低。这正是著名的 <em>lacUV5</em> 突变的效果。</p>
+<p><strong>情境 2</strong>：某药物抑制 TFIIH 的激酶活性，但不影响其解旋功能。会怎样？</p>
+<p><strong>分析</strong>：DNA 仍可解开，但 CTD 磷酸化不足，会妨碍聚合酶有效脱离启动子，以及随后的 mRNA 加帽。因此预期成熟 mRNA 减少，具体幅度因基因而异。</p>
+<p><strong>自测</strong>：若细菌缺失 σ 因子，核心酶还能合成 RNA 吗？（提示：它保留催化能力，但无法高效、特异地从启动子起始。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

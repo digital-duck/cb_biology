@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollen Grain | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="pollen-grain">Pollen Grain</h2>
+<p><strong>定义</strong></p>
+<p>花粉粒（pollen grain）是种子植物（裸子植物和被子植物）中体积微小、耐干燥的<strong>雄配子体</strong>（male gametophyte）。它由花药或小孢子叶球中的小孢子发育而成，外面包着坚固的花粉壁：外壁（exine）富含极耐降解的孢粉素（sporopollenin），内壁（intine）主要由纤维素和果胶构成。</p>
+<p>需要注意，花粉粒<strong>不是精子</strong>，而是能产生精子的多细胞（通常为 2–3 个细胞）单倍体植物体。传粉后，它萌发出花粉管，把精子送到雌配子体。苏铁和银杏的精子有鞭毛，仍需在胚珠内的液体中游动一小段；松柏类和被子植物的精子则由花粉管直接送达。因此，种子植物的受精不再依赖外界水环境。</p>
+<p><strong>例题</strong></p>
+<p>某二倍体被子植物 $2n = 24$。一个花药中有 100 个小孢子母细胞，全部正常发育。问：最多形成多少花粉粒和精子？精子含几条染色体？</p>
+<li>每个小孢子母细胞经减数分裂产生 4 个小孢子：$100 \times 4 = 400$。</li>
+<li>每个小孢子发育成 1 个花粉粒，共 400 个。</li>
+<li>每个小孢子经有丝分裂形成营养细胞和生殖细胞，生殖细胞再分裂一次，产生 2 个精子：$400 \times 2 = 800$。</li>
+<li>减数分裂使染色体数减半，其后均为有丝分裂，故每个精子含 $n = 12$ 条染色体。</li>
+<p>营养细胞负责长出花粉管；两个精子中，一个与卵细胞结合形成合子（$2n = 24$），另一个与中央细胞的两个极核结合形成胚乳（典型情况下为 $3n = 36$）。这就是被子植物特有的<strong>双受精</strong>。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境：</strong> 某果园的苹果树开花繁茂，花粉活力正常，但结果很少。园中只种了一个品种，花期又连续阴冷多雨。请分析原因并提出对策。</p>
+<p><strong>分析思路：</strong> 沿“产生 → 传播 → 识别与萌发 → 受精”逐环排查。</p>
+<li><strong>传播：</strong> 苹果主要靠昆虫传粉，低温阴雨会减少蜜蜂活动。</li>
+<li><strong>识别：</strong> 多数苹果品种自交不亲和，同一品种的花粉管常在花柱中停止生长。</li>
+<li><strong>萌发与生长：</strong> 低温会减慢花粉管伸长，可能使其到达胚珠前，胚珠已经衰老。</li>
+<p><strong>对策：</strong> 配植花期重叠、基因型亲和的授粉品种，花期引入传粉蜂，必要时进行人工授粉。</p>
+<p><strong>迁移练习：</strong> 若改为靠风传粉的玉米，你预计其花粉数量和花部结构有何特点？（提示：花粉量大、轻而表面较光滑；柱头细长外露，便于截获花粉。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

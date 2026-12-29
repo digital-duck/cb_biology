@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toll Like Receptor | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="toll-like-receptor">Toll Like Receptor</h2>
+<p><strong>Toll 样受体</strong>（Toll-like receptor, TLR）是先天免疫系统中的一类模式识别受体（PRR）。它识别病原体相关分子模式（PAMP），即许多微生物共有、而宿主通常没有或不会出现在特定部位的分子结构。TLR 由胚系基因编码，不需要像抗体那样经过基因重排，因此反应迅速。</p>
+<p>判断某个 TLR 的功能，要抓住两点：<strong>在哪里</strong>和<strong>认什么</strong>。</p>
+<p>| 位置 | 受体 | 主要配体 | |---|---|---| | 细胞膜 | TLR4 | 革兰氏阴性菌的脂多糖（LPS） | | 细胞膜 | TLR5 | 细菌鞭毛蛋白 | | 细胞膜 | TLR2（与 TLR1 或 TLR6 配对） | 细菌脂蛋白 | | 内体膜 | TLR3 | 双链 RNA | | 内体膜 | TLR7、TLR8 | 单链 RNA | | 内体膜 | TLR9 | 未甲基化的 CpG DNA |</p>
+<p>宿主自身也有核酸，所以区分“自己”和“非己”不只靠分子结构，还靠位置：识别核酸的 TLR 位于内体中，正常情况下自身核酸很少大量进入那里。</p>
+<p>配体结合后，TLR 形成二聚体，通过接头蛋白传递信号。除 TLR3 外，各 TLR 都使用 <strong>MyD88</strong>，主要激活转录因子 NF-κB，诱导促炎细胞因子（TLR7、TLR9 还可经 MyD88 诱导干扰素）。TLR3 使用 <strong>TRIF</strong>，诱导 I 型干扰素。TLR4 则两条通路都能用。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> 巨噬细胞遇到一种有鞭毛的革兰氏阴性菌，哪些细胞表面 TLR 可能被激活？</p>
+<p><strong>解：</strong> 先列出细菌的 PAMP，再逐一配对。外膜 LPS 对应 TLR4；鞭毛蛋白对应 TLR5；细菌脂蛋白对应 TLR2。多个受体同时发出信号，使免疫细胞能更可靠地判断入侵者的类型。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问：</strong> 某小鼠品系缺失 MyD88。分别用 LPS 和人工双链 RNA（poly I:C）刺激其巨噬细胞，结果会怎样？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>确定受体：</strong> LPS 作用于 TLR4，poly I:C 作用于 TLR3。</li>
+<li><strong>确定接头蛋白：</strong> TLR4 使用 MyD88 和 TRIF，TLR3 只使用 TRIF。</li>
+<li><strong>推断结果：</strong> LPS 诱导的促炎细胞因子（如 TNF）明显减少，但经 TRIF 产生的 I 型干扰素仍可出现。对 poly I:C 的 TLR3 反应则基本保留。</li>
+<p><strong>迁移练习：</strong> 如果缺失的是 TRIF，上述两种刺激的结果会如何变化？提示：仍按“配体 → 受体 → 接头蛋白 → 输出”的顺序推理。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

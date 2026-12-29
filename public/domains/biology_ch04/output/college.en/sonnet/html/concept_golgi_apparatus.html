@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="golgi-apparatus">Golgi Apparatus</h2>
-<p>The Golgi apparatus is a stack of flattened, membrane-bound sacs called cisternae, typically five to eight per stack, positioned near the endoplasmic reticulum (ER). Its job is logistics: it receives proteins and lipids fresh from the ER, modifies them, sorts them by destination, and ships them out in vesicles. Think of it as a combination processing plant, quality-control station, and distribution warehouse for the cell's molecular cargo.</p>
-<p>Material enters the Golgi at its <em>cis</em> face (the side facing the ER) and exits at its <em>trans</em> face (the side facing the plasma membrane or other destinations), moving through the stack via vesicles or, in some models, via the maturation of the cisternae themselves. As a protein travels through, enzymes resident in each cisterna perform sequential modifications — most commonly glycosylation, the attachment and trimming of sugar chains. These sugar tags aren't decorative; they act like shipping labels that downstream sorting machinery reads.</p>
-<p><strong>Worked example.</strong> Suppose a newly synthesized protein must end up as a component of the plasma membrane, while a second protein made in the same ER lumen must be secreted from the cell, and a third must be routed to a lysosome. All three enter the <em>cis</em> Golgi together. As they pass through, Golgi enzymes attach distinct carbohydrate signatures. At the <em>trans</em> Golgi network, sorting receptors recognize these signatures and load each protein into a different type of vesicle: one budding toward the plasma membrane, one destined for secretion via exocytosis, and one tagged with mannose-6-phosphate that gets diverted specifically to a lysosome. The Golgi has effectively read the "address" on each molecule and dispatched it correctly.</p>
-<p><strong>Problem-solving application.</strong> Suppose a cell shows a defect in mannose-6-phosphate tagging. Predict the downstream consequence. Without this tag, the sorting receptors in the <em>trans</em> Golgi network cannot recognize enzymes meant for the lysosome, so those enzymes are secreted outside the cell instead of being delivered to lysosomes. Two effects follow: lysosomes become deficient in digestive enzymes, and undigested material accumulates inside cells — the underlying mechanism in I-cell disease, a real lysosomal storage disorder. This example shows how understanding the Golgi's sorting function lets you trace a single molecular defect (a missing tag) to a specific, predictable cellular and clinical outcome.</p>
+<p><strong>Definition.</strong> The Golgi apparatus is a series of flattened membranous sacs, called <em>cisternae</em>, that receives proteins and lipids from the endoplasmic reticulum (ER), modifies and sorts them, and ships them to their destinations. It is polarized. Vesicles from the ER arrive at the <strong>cis face</strong>, cargo passes through the <strong>medial</strong> region, and it exits from the <strong>trans face</strong> and trans-Golgi network. Along the way, enzymes trim and extend sugar chains on glycoproteins and attach chemical "tags" that determine where molecules go. In the leading model, <em>cisternal maturation</em>, the cisternae themselves progress from cis to trans while vesicles carry Golgi enzymes backward.</p>
+<pre class="mermaid">flowchart LR
+    A[Rough ER] --> B[cis Golgi]
+    B --> C[medial Golgi]
+    C --> D[trans Golgi network]
+    D --> E[Lysosome pathway]
+    D --> F[Secretory vesicle]
+    D --> G[Plasma membrane]</pre>
+<p><em>Cargo moves from the ER through the Golgi and is sorted at the trans-Golgi network.</em></p>
+<p><strong>Worked example.</strong> Follow a digestive enzyme destined for a lysosome.</p>
+<li>It is made on the rough ER, enters the ER lumen, and receives a sugar chain.</li>
+<li>A vesicle delivers it to the cis Golgi.</li>
+<li>There, enzymes add a phosphate to specific mannose sugars, creating the tag <strong>mannose-6-phosphate (M6P)</strong>.</li>
+<li>In the trans-Golgi network, M6P receptors bind the tag and gather the enzyme into vesicles headed for the endosome, which matures into or fuses with a lysosome.</li>
+<li>The acidic environment releases the enzyme from its receptor, and the receptor is recycled.</li>
+<p>The key idea is that the protein's destination depends on a molecular label that a receptor can recognize.</p>
+<p><strong>Problem-solving application.</strong> <em>A patient's cultured cells have lysosomes swollen with undigested material. The lysosomal enzymes are found outside the cells, in the culture medium, and they lack M6P. What is wrong?</em></p>
+<p>Reason from the evidence:</p>
+<li>The enzymes were secreted, so they were synthesized and passed through the ER and Golgi. Protein synthesis and general transport work.</li>
+<li>They lack M6P, so the tagging step failed.</li>
+<li>Without the tag, receptors cannot capture them, and they follow the default secretory route out of the cell.</li>
+<li>Lysosomes therefore lack digestive enzymes, and substrates accumulate.</li>
+<p>The most likely defect is in the phosphotransferase that begins M6P tagging in the Golgi. This occurs in <strong>I-cell disease</strong>.</p>
+<p><strong>Try it:</strong> Suppose tagging is normal but M6P receptors are missing. Predict where the enzymes would go and whether they would carry M6P. In a cell relying solely on these receptors, the enzymes would be secreted <em>with</em> the tag (although it may later be processed). Checking for the tag therefore distinguishes a labeling defect from a recognition defect.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

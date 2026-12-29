@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saturated Unsaturated Fatty Acids | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="饱和与不饱和脂肪酸">饱和与不饱和脂肪酸</h2>
+<p><strong>脂肪酸</strong>是一端带有羧基（$-\text{COOH}$）的长烃链。烃链中不含碳碳双键的称为<strong>饱和脂肪酸</strong>，含一个或多个碳碳双键的称为<strong>不饱和脂肪酸</strong>（一个为单不饱和，两个及以上为多不饱和）。羧基中的 $\text{C=O}$ 不计入分类。</p>
+<p>结构决定性质。饱和链较为伸展，分子能紧密排列，分子间作用力较强，熔点较高。天然不饱和脂肪酸的双键多为<strong>顺式</strong>，使链产生弯折，排列变松，熔点降低。<strong>反式</strong>双键对链形的影响很小，性质更接近饱和脂肪酸。</p>
+<p>常用简写“碳原子数:双键数”表示脂肪酸。例如 $18{:}0$ 是硬脂酸，$18{:}1$ 可表示油酸。</p>
+<h3 id="例题-由分子式判断双键数">例题：由分子式判断双键数</h3>
+<p><strong>问题：</strong> 亚油酸的分子式为 $\text{C}_{18}\text{H}_{32}\text{O}_2$，它含几个碳碳双键？</p>
+<p><strong>解：</strong> 链状饱和脂肪酸的通式为 $\text{C}_n\text{H}_{2n}\text{O}_2$。当 $n=18$ 时，应为 $\text{C}_{18}\text{H}_{36}\text{O}_2$。每增加一个碳碳双键，就减少 2 个氢原子，因此</p>
+$$\text{双键数}=\frac{36-32}{2}=2$$
+<p>亚油酸是多不饱和脂肪酸，记作 $18{:}2$。此算法的前提是分子中没有环和三键。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 将硬脂酸、油酸、亚油酸按熔点从高到低排列。</p>
+<p><strong>思路：</strong> 三者都含 18 个碳，链长相同，因此比较顺式双键数。双键依次为 0、1、2 个，弯折程度总体增大，故熔点顺序为：硬脂酸（约 69 °C）> 油酸（约 13 °C）> 亚油酸（约 −5 °C）。若链长不同，还须考虑链长：其他条件相同时，链越长，熔点越高。</p>
+<p><strong>问题 2：</strong> 将 10.0 g 亚油酸（$M=280.45\ \text{g/mol}$）完全氢化，需要标准状况（0 °C，1 atm）下的氢气多少升？</p>
+<p><strong>思路：</strong> 每个碳碳双键加成 1 分子 $\text{H}_2$，羧基在此条件下不被还原：</p>
+$$\text{C}_{18}\text{H}_{32}\text{O}_2+2\text{H}_2\rightarrow\text{C}_{18}\text{H}_{36}\text{O}_2$$
+$$V(\text{H}_2)=\frac{10.0}{280.45}\times 2\times 22.4\ \text{L}\approx 1.60\ \text{L}$$
+<p>产物是硬脂酸。工业上利用氢化使植物油变得更硬、更耐氧化；但<strong>部分</strong>氢化可能使一些顺式双键异构为反式，生成对心血管健康不利的反式脂肪酸。</p>
+<p><strong>自测：</strong> 某脂肪酸为 $\text{C}_{16}\text{H}_{30}\text{O}_2$，且为链状、无三键。它属于哪一类？（答案：含 1 个碳碳双键，是单不饱和脂肪酸。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

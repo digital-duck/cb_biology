@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptor Regulation | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="receptor-regulation">Receptor Regulation</h2>
+<p><strong>定义</strong></p>
+<p>受体调节（receptor regulation）是指靶细胞长时间暴露于某种激素水平后，改变自身该激素受体的数量，从而调整对激素的敏感性。</p>
+<li><strong>下调（down-regulation）</strong>：激素长期偏高时，受体减少。常见机制是激素–受体复合物经胞吞进入细胞后被溶酶体降解，或受体基因表达减弱。细胞敏感性随之降低，可避免过度反应。</li>
+<li><strong>上调（up-regulation）</strong>：激素长期缺乏或受体长期被阻断时，受体增多，细胞变得更敏感。</li>
+<p>注意区分：受体数量不变、只是信号传递效率下降（如受体被磷酸化），通常称为<strong>脱敏</strong>。</p>
+<p><strong>例题</strong></p>
+<p>某细胞原有 20,000 个受体，长期高激素环境后降至 5,000 个。假设解离常数 $K_d = 1\ \text{nM}$ 不变，且只需 2,000 个受体被占据即可产生最大反应。下调前后，达到最大反应各需多高的激素浓度？</p>
+<p>被占据的受体数为：</p>
+$$[HR] = R_T \cdot \frac{[H]}{K_d + [H]}$$
+<p>其中 $R_T$ 为受体总数，$[H]$ 为游离激素浓度。</p>
+<li>下调前：占据比例需为 $2000/20000 = 0.10$，解得 $[H] \approx 0.11\ \text{nM}$。</li>
+<li>下调后：占据比例需为 $2000/5000 = 0.40$，解得 $[H] \approx 0.67\ \text{nM}$。</li>
+<p><strong>结论</strong>：所需浓度升至原来的 6 倍，即细胞敏感性下降。但由于仍有“备用受体”，最大反应依然可以达到。若受体降到 2,000 个以下，即使激素再多，也无法达到原来的最大反应。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>情境</strong>：一位患者长期服用 β 受体阻断剂控制心率，某天突然自行停药，随后出现心跳过快。为什么？</p>
+<p>分析这类问题可按三步推理：</p>
+<li><strong>长期信号是增强还是减弱？</strong> 药物阻断了肾上腺素和去甲肾上腺素的作用，信号减弱。</li>
+<li><strong>细胞如何代偿？</strong> 心肌细胞上调 β 受体。</li>
+<li><strong>条件突然改变会怎样？</strong> 阻断作用消失，而增多的受体尚未恢复原状，正常水平的儿茶酚胺即可引起过强反应（反跳现象）。因此这类药物应在医生指导下逐渐减量。</li>
+<p><strong>自测</strong>：肥胖者常有长期高胰岛素血症。请用同样的三步预测其靶细胞胰岛素受体的变化。（提示：受体下调会加重胰岛素抵抗，但抵抗还涉及受体后信号通路缺陷；减重和运动有助于改善。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

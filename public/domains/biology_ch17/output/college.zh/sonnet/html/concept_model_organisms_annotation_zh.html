@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Model Organisms Annotation | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="model-organisms-annotation">Model Organisms Annotation</h2>
+<p><strong>定义</strong>：模式生物（model organism）是因易于培养、世代短、便于遗传操作且与其他物种存在进化保守性而被深入研究的代表物种，如大肠杆菌、酿酒酵母、秀丽隐杆线虫、果蝇、拟南芥和小鼠。<strong>基因组注释</strong>是在测序、组装得到的 DNA 序列上标明生物学信息的过程：<strong>结构注释</strong>确定基因、外显子、内含子和调控区的位置；<strong>功能注释</strong>说明基因产物的作用，常用基因本体（Gene Ontology, GO）分为分子功能、生物过程和细胞组分三类。注释的证据来源包括实验（如基因敲除、RNA 测序）和计算推断（如序列同源性），两者可信度不同。</p>
+<p><strong>实例演算</strong>：研究者在某种真菌中发现一段未知基因，翻译后得到 300 个氨基酸的蛋白质。用 BLASTp 与酿酒酵母蛋白质组比对，最佳匹配是一个已有实验注释的蛋白激酶：比对覆盖 270 个残基，其中 135 个相同，E 值为 $1\times10^{-60}$。</p>
+<li>覆盖度：$270/300 = 90\%$</li>
+<li>一致性：$135/270 = 50\%$</li>
+<li>E 值表示在该数据库中仅凭偶然预期出现的、得分不低于此的匹配数目。$10^{-60}$ 远小于 1，说明两者极可能同源。</li>
+<p><strong>结论</strong>：可将其注释为“推定蛋白激酶”，并标记证据类型为“序列相似性推断”。由于尚无实验验证，不应直接照搬酵母蛋白的具体底物或通路。</p>
+<pre class="mermaid">flowchart LR
+    A["基因组测序"] --> B["序列组装"]
+    B --> C["结构注释：定位基因"]
+    C --> D["同源比对"]
+    C --> E["表达与敲除实验"]
+    D --> F["功能注释与证据标记"]
+    E --> F
+    F --> G["公共数据库"]</pre>
+<p><em>图：从测序到可共享注释的基本流程。</em></p>
+<p><strong>解题应用</strong>：假设另一个蛋白与某激酶的 E 值为 $10^{-20}$，但只在 300 个残基中匹配了 80 个，应如何注释？</p>
+<li><strong>分析范围</strong>：覆盖度仅约 $27\%$，相似性可能只来自一个共有结构域。</li>
+<li><strong>检查关键特征</strong>：用结构域数据库（如 InterPro）确认匹配区域，并查看催化必需残基是否保留。</li>
+<li><strong>谨慎命名</strong>：若匹配的只是结合结构域，应注释为“含某结构域的蛋白”，而非“激酶”。</li>
+<li><strong>设计验证</strong>：敲除该基因观察表型，再纯化蛋白测定磷酸化活性。表型提示它参与的生物过程，体外测定则直接检验分子功能。</li>
+<p>解这类题时，应依次问：匹配是否显著？覆盖了哪些区域？关键残基是否存在？证据来自实验还是推断？这样可避免错误注释在数据库之间不断传播。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

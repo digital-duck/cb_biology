@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multiple Alleles | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="multiple-alleles">Multiple Alleles</h2>
+<p><strong>Multiple alleles</strong> exist when a gene has three or more allele variants within a population. Each diploid individual still carries only two copies, one per homologous chromosome, but those two are drawn from a larger pool. With $n$ alleles, the number of possible genotypes is</p>
+$$\frac{n(n+1)}{2}$$
+<p>of which $n$ are homozygous. Alleles can often be ranked in a <strong>dominance hierarchy</strong>, where one allele masks another, which in turn masks a third. Some pairs may instead be codominant, with both expressed.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Coat color in rabbits is a classic case. Four alleles of one gene form the hierarchy</p>
+$$C > c^{ch} > c^{h} > c$$
+<p>representing full color, chinchilla, Himalayan, and albino. (This treats dominance as complete, a simplification for some heterozygotes.)</p>
+<p><strong>Cross:</strong> $c^{ch}c \times c^{h}c$</p>
+<p>| | $c^{h}$ | $c$ | |---|---|---| | $c^{ch}$ | $c^{ch}c^{h}$ | $c^{ch}c$ | | $c$ | $c^{h}c$ | $cc$ |</p>
+<p>Reading each genotype by its highest-ranking allele gives an expected ratio of 2 chinchilla : 1 Himalayan : 1 albino. Four alleles also allow $4(5)/2 = 10$ genotypes, but only four phenotypes under complete dominance.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Human ABO blood type involves three alleles: $I^A$ and $I^B$ are codominant, and both are dominant to $i$.</p>
+<p><strong>Problem:</strong> A mother has type A blood and her child has type O. A man with type B blood is said to be the father. Can he be excluded? If not, what is the probability that this couple's next child has type AB?</p>
+<p><strong>Strategy:</strong></p>
+<li><strong>Start with the recessive phenotype.</strong> The child must be $ii$, so each biological parent contributed an $i$.</li>
+<li><strong>Deduce parental genotypes.</strong> The mother is $I^Ai$. A type B father could be $I^BI^B$ or $I^Bi$; only $I^Bi$ can produce this child.</li>
+<li><strong>Interpret.</strong> The man cannot be excluded. This does not prove paternity, since many people carry $I^Bi$.</li>
+<li><strong>Calculate.</strong> Assuming he is the father, $I^Ai \times I^Bi$ gives four equally likely genotypes: $I^AI^B$, $I^Ai$, $I^Bi$, and $ii$. The probability of type AB is $\tfrac{1}{4}$.</li>
+<p><strong>Your turn:</strong> In the rabbit system, a full-color rabbit crossed with a Himalayan rabbit produces an albino offspring. What are the parents' genotypes, and what fraction of offspring should be full color? (Answer: $Cc \times c^{h}c$; one half.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

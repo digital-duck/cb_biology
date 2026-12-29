@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Codon | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="codon">Codon</h2>
+<p><strong>密码子（codon）</strong> 是 mRNA 上连续的三个核苷酸，它指定一个特定的氨基酸加入肽链，或发出翻译终止信号。RNA 有 A、U、G、C 四种碱基，因此共有 $4^3 = 64$ 种密码子：</p>
+<li><strong>61 种有义密码子</strong>编码 20 种常见氨基酸。多数氨基酸对应不止一种密码子，这称为<strong>简并性</strong>。</li>
+<li><strong>3 种终止密码子</strong>（UAA、UAG、UGA）通常不编码氨基酸，而是使翻译结束。</li>
+<li><strong>AUG</strong> 是主要的起始密码子，同时编码甲硫氨酸（Met）。</li>
+<p>核糖体沿 $5' \to 3'$ 方向读取 mRNA，密码子之间不重叠，也没有间隔。起始密码子确定了<strong>阅读框</strong>，即此后碱基如何三个一组地划分。</p>
+<h3 id="例题">例题</h3>
+<p>写出下列 mRNA 编码的多肽：</p>
+$$5'\text{-GGAUGUUUGGCAAAUGACC-}3'$$
+<p><strong>第一步：找起始密码子。</strong> 从 $5'$ 端向后寻找，第一个 AUG 从第 3 个碱基开始。本题假定翻译由此起始。</p>
+<p><strong>第二步：三个一组划分。</strong></p>
+$$\text{GG | AUG | UUU | GGC | AAA | UGA | CC}$$
+<p><strong>第三步：查密码子表。</strong> AUG 为 Met，UUU 为苯丙氨酸（Phe），GGC 为甘氨酸（Gly），AAA 为赖氨酸（Lys），UGA 为终止。</p>
+<p><strong>答案：</strong> Met–Phe–Gly–Lys。起始密码子之前和终止密码子之后的碱基不被翻译成该多肽。</p>
+<h3 id="解题应用-预测突变后果">解题应用：预测突变后果</h3>
+<p>分析突变时，先确定原阅读框，再比较突变前后的密码子。以上题序列为例：</p>
+<p>| 突变 | 密码子变化 | 结果 | 类型 | |---|---|---|---| | GGC 第三位 C→U | GGC → GGU | 仍为 Gly，多肽序列不变 | 同义突变 | | GGC 第一位 G→U | GGC → UGC | Gly 变为半胱氨酸（Cys） | 错义突变 | | AAA 第一位 A→U | AAA → UAA | 提前终止，得到 Met–Phe–Gly | 无义突变 |</p>
+<p><strong>自测：</strong> 若删去 UUU 中的一个 U，会发生什么？</p>
+<p><strong>解析：</strong> 起始密码子之后的序列应重新划分为：</p>
+$$\text{AUG | UUG | GCA | AAU | GAC | C}$$
+<p>产物开头变为 Met–Leu（亮氨酸）–Ala（丙氨酸）–Asn（天冬酰胺）–Asp（天冬氨酸）。原来的终止密码子也不再位于阅读框内。这就是<strong>移码突变</strong>：插入或缺失的碱基数不是 3 的倍数时，下游密码子通常会大范围改变，对蛋白质功能的影响往往很大。</p>
+<p><strong>解题要诀：</strong> 先找起始点，再分组，最后查表；不要从序列的第一个碱基盲目开始划分。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

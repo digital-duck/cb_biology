@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geologic Time Periods | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="geologic-time-periods">Geologic Time Periods</h2>
+<p><strong>地质时期</strong>（geologic period，地层学中称"纪"）是国际年代地层表划分地球历史的单位，层级为"宙 → 代 → 纪"。界线主要依据岩层中可全球对比的化石、化学或气候标志来确定，具体年龄则多由放射性同位素测定。Ma 表示"百万年前"。研究动物起源时，最常用到三个相邻的纪（由老到新）：</p>
+<p>| 纪 | 大致年龄（Ma） | 所属的代 | 与动物起源相关的证据 | |---|---|---|---| | 成冰纪 Cryogenian | 720–635 | 新元古代 | 全球性冰期；可能的海绵生物标志物（有争议） | | 埃迪卡拉纪 Ediacaran | 635–538.8 | 新元古代 | 埃迪卡拉生物群，如可能为两侧对称动物的 <em>Kimberella</em> | | 寒武纪 Cambrian | 538.8–486.9 | 古生代 | "寒武纪大爆发"，多数动物门类的化石相继出现 |</p>
+<h3 id="例题-给化石层定年">例题：给化石层定年</h3>
+<p>某化石层夹在两层火山灰之间。测得火山灰锆石中的 $^{206}\text{Pb}/^{238}\text{U}$ 原子比：下层为 0.0921，上层为 0.0884。化石属于哪个纪？</p>
+<p>衰变年龄公式为</p>
+$$t=\frac{1}{\lambda}\ln\left(1+\frac{D}{P}\right)$$
+<p>其中 $D/P$ 是子体与母体的原子数之比，$^{238}\text{U}$ 的衰变常数 $\lambda = 1.55125\times10^{-4}\ \text{Ma}^{-1}$。</p>
+<li>下层：$t=\ln(1.0921)/\lambda\approx 568$ Ma</li>
+<li>上层：$t=\ln(1.0884)/\lambda\approx 546$ Ma</li>
+<p>根据叠覆原理（未受扰动的地层下老上新），化石年龄介于 546 与 568 Ma 之间，属于<strong>埃迪卡拉纪</strong>。</p>
+<h3 id="解题应用-判断证据能支持什么结论">解题应用：判断证据能支持什么结论</h3>
+<p><strong>问题 1：</strong> 另一化石层下方有一层 541 Ma 的火山灰，上方没有可定年的岩层。能否断定它属于埃迪卡拉纪？</p>
+<p><strong>分析：</strong> 不能。该结果只说明化石<strong>不早于</strong>地层序列中这一时刻，即年龄小于约 541 Ma。它可能属于埃迪卡拉纪末期，也可能属于寒武纪或更晚，还需要上覆层年龄或标志化石来约束。</p>
+<p><strong>问题 2：</strong> 假设某分子钟研究推断动物起源于 680 Ma，而你采用的最早可靠动物化石为 570 Ma。两者是否矛盾？</p>
+<p><strong>分析：</strong> 不一定。680 Ma 位于成冰纪，570 Ma 位于埃迪卡拉纪，相差 110 Ma。分子钟估计的是谱系<strong>分化</strong>时间，化石记录的是生物<strong>被保存并发现</strong>的时间。早期动物体型小、缺少硬体，可能难以留下化石；分子钟的校准方法也可能带来偏差。因此回答"动物何时起源"时，应说明依据的是哪类证据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

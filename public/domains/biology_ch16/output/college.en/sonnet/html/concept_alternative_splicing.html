@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alternative Splicing | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alternative-splicing">Alternative Splicing</h2>
+<p><strong>Alternative splicing</strong> is the process by which one gene's primary transcript (pre-mRNA) is cut and rejoined in different ways, producing different mature mRNAs and often different proteins. The spliceosome removes introns and joins exons, but some exons (or parts of exons or introns) can be included or excluded. Regulatory proteins bound to the pre-mRNA influence which splice sites are used, so different cell types can make different versions, called <strong>isoforms</strong>.</p>
+<p>Common patterns include <strong>exon skipping</strong> (an exon is left out), <strong>mutually exclusive exons</strong> (exactly one of two is kept), <strong>alternative 5′ or 3′ splice sites</strong> (an exon's boundary shifts), and <strong>intron retention</strong> (an intron stays in).</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A gene has five exons with these coding lengths:</p>
+<p>| Exon | 1 | 2 | 3 | 4 | 5 | |---|---|---|---|---|---| | Nucleotides | 120 | 90 | 100 | 60 | 150 |</p>
+<p>Exons 1 and 5 are always included, while exons 2, 3, and 4 can each be independently skipped. Assume every nucleotide listed is coding and the stop codon is at the end of exon 5.</p>
+<p><strong>How many mRNAs are possible?</strong> Each optional exon has two choices, so there are $2^3 = 8$ isoforms.</p>
+<p><strong>What happens if only exon 2 is skipped?</strong> The mRNA is $120 + 100 + 60 + 150 = 430$ nucleotides. The full-length version is 520 nucleotides. Exon 2 contains 90 nucleotides, a multiple of 3, so the downstream reading frame is preserved. The protein typically just lacks about 30 amino acids.</p>
+<p><strong>What if only exon 3 is skipped?</strong> Its length, 100, leaves a remainder of 1 when divided by 3. This causes a <strong>frameshift</strong>: codons downstream are read incorrectly, often creating a premature stop codon. The result may be a truncated protein, or the mRNA may be destroyed by nonsense-mediated decay.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Muscle cells make a 140-amino-acid version of a protein from a certain gene, while liver cells make a 120-amino-acid version. The two are identical except for one internal segment. What is the most likely explanation?</p>
+<li><strong>Compare lengths:</strong> The difference is 20 amino acids, or $20 \times 3 = 60$ nucleotides.</li>
+<li><strong>Check the frame:</strong> The sequences after the segment match, so the reading frame was maintained.</li>
+<li><strong>Match to the gene:</strong> A 60-nucleotide exon, like exon 4 above, is a strong candidate.</li>
+<li><strong>Propose a mechanism:</strong> Liver cells skip this exon, while muscle cells include it. The DNA is the same in both; only RNA processing differs.</li>
+<p>To test this, you could use reverse transcription PCR (RT-PCR) with primers in the exons flanking the candidate. Muscle samples should yield a product 60 base pairs longer than liver samples.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

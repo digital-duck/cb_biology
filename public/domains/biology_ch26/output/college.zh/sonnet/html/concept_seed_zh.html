@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seed | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="seed">Seed</h2>
+<p><strong>种子</strong>（seed）是由受精后的胚珠发育而成的结构，一般包括三部分：</p>
+<li><strong>胚</strong>：下一代植株的幼体，含胚根、胚轴和子叶；</li>
+<li><strong>营养储存组织</strong>：为萌发初期供能。被子植物形成胚乳（$3n$），有些种类（如菜豆）的胚乳在发育中被吸收，养分转存于子叶；裸子植物则由雌配子体（$n$）储存养分；</li>
+<li><strong>种皮</strong>：由珠被发育而来，属于<strong>母体组织</strong>，起保护作用。</li>
+<p>种子使植物能在空间上<strong>扩散</strong>（借助风、水或动物），也能通过<strong>休眠</strong>在时间上等待适宜的萌发条件。</p>
+<h3 id="例题-种子各部分的基因型">例题：种子各部分的基因型</h3>
+<p>蓖麻为二倍体（$2n=20$）。基因型为 $aa$ 的母本接受 $AA$ 父本的花粉。求所结种子的种皮、胚、胚乳的基因型和染色体数。</p>
+<p><strong>解题思路</strong>：先追溯每部分的来源。</p>
+<p>| 部分 | 来源 | 基因型 | 染色体数 | |---|---|---|---| | 种皮 | 母本珠被 | $aa$ | 20 | | 胚 | 卵细胞（$a$）+ 精子（$A$） | $Aa$ | 20 | | 胚乳 | 两个极核（$a$、$a$）+ 精子（$A$） | $Aaa$ | 30 |</p>
+<p><strong>要点</strong>：同一粒种子包含遗传组成不同的组织。若某性状由种皮决定，父本的影响要到下一代母株所结的种子上才能表现出来。</p>
+<h3 id="应用-种子为什么不发芽">应用：种子为什么不发芽？</h3>
+<p>某野生豆科植物的种子播种后很少萌发。从同一批种子中随机取样，每组100粒，结果如下：</p>
+<li>活力染色（四唑法）：90粒有活力；</li>
+<li>直接浸水培养：8粒萌发；</li>
+<li>划破种皮后培养：85粒萌发。</li>
+<p><strong>第一步：排除“种子已死”。</strong> 活力率约为 $90\%$，说明大多数种子是活的。</p>
+<p><strong>第二步：以有活力的种子为基数比较。</strong> 假设各组活力率相同：</p>
+$$\text{对照组}=\frac{8}{90}\approx 9\%,\qquad \text{划破组}=\frac{85}{90}\approx 94\%$$
+<p><strong>第三步：推断机制。</strong> 划破种皮使萌发率大幅上升，说明主要障碍在种皮，很可能是种皮不透水造成的<strong>物理休眠</strong>。</p>
+<p><strong>第四步：验证。</strong> 分别称量完整种子和划破种子浸水前后的质量。若只有划破的种子明显增重，即可支持“种皮阻止吸水”的解释。</p>
+<p><strong>迁移思考</strong>：如果划破种皮后仍不萌发，但胚有活力，就应考虑胚未成熟或生理休眠，并尝试延长培养时间、低温层积或赤霉素处理。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

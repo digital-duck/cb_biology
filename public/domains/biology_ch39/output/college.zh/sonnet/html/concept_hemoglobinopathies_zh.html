@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemoglobinopathies | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hemoglobinopathies">Hemoglobinopathies</h2>
+<p><strong>血红蛋白病</strong>（hemoglobinopathies）是一类因珠蛋白基因突变引起的遗传病。成人主要血红蛋白 HbA 由两条 α 链和两条 β 链组成（$\alpha_2\beta_2$），每条链结合一个血红素，可携带一分子 $\mathrm{O_2}$。这类疾病分为两大类：</p>
+<li><strong>结构异常</strong>：珠蛋白数量大致正常，但结构改变。例如镰状细胞病：β 链第 6 位谷氨酸被缬氨酸取代（HbS）。脱氧的 HbS 因疏水作用聚合成长纤维，使红细胞变成镰刀状，易破裂并堵塞毛细血管。</li>
+<li><strong>合成减少</strong>：即<strong>地中海贫血</strong>。α 或 β 链产量不足，多余的另一种链沉淀并损伤红细胞，导致贫血。</li>
+<p>两者都会削弱血液的携氧能力。多数类型为常染色体隐性遗传。</p>
+<pre class="mermaid">flowchart TD
+    A["珠蛋白基因突变"] --> B["结构异常（如 HbS）"]
+    A --> C["合成减少（地中海贫血）"]
+    B --> D["脱氧时聚合，红细胞镰变"]
+    C --> E["α 与 β 链比例失衡"]
+    D --> F["溶血与血管堵塞"]
+    E --> G["溶血与无效造血"]
+    F --> H["组织供氧不足"]
+    G --> H</pre>
+<p><em>图：两类血红蛋白病从基因突变到组织缺氧的路径。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：夫妇双方都是镰状细胞性状携带者（基因型 $\mathrm{AS}$）。每个孩子患病的概率是多少？两个孩子都不患病的概率是多少？</p>
+<p><strong>解</strong>：$\mathrm{AS \times AS}$ 的后代比例为</p>
+$$\tfrac14\,\mathrm{AA} : \tfrac12\,\mathrm{AS} : \tfrac14\,\mathrm{SS}$$
+<p>每个孩子患病（SS）的概率为 $\tfrac14$。各次生育相互独立，故两个孩子都不患病的概率为 $\left(\tfrac34\right)^2 = \tfrac{9}{16}$。注意，已有一个患病孩子并<strong>不会</strong>降低下一胎的风险。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：某患者血红蛋白为 $90\ \mathrm{g/L}$，健康对照为 $150\ \mathrm{g/L}$。已知每克血红蛋白最多结合约 $1.34\ \mathrm{mL\ O_2}$，假设两人血氧饱和度均为 98%，忽略血浆中溶解的氧，比较两人的动脉血氧含量。</p>
+<p><strong>思路</strong>：氧含量 $= 1.34 \times [\mathrm{Hb}] \times S_{\mathrm{O_2}}$</p>
+<li>患者：$1.34 \times 90 \times 0.98 \approx 118\ \mathrm{mL/L}$</li>
+<li>对照：$1.34 \times 150 \times 0.98 \approx 197\ \mathrm{mL/L}$</li>
+<p>患者的携氧量只有对照的 60%。这说明<strong>饱和度正常不等于供氧正常</strong>：指夹式血氧仪显示 98%，并不能排除严重贫血。</p>
+<p><strong>延伸思考</strong>：羟基脲可提高胎儿血红蛋白 HbF（$\alpha_2\gamma_2$）的水平。为什么这能缓解镰状细胞病？提示：HbF 不含 β 链，且会稀释 HbS、抑制其聚合，从而减少红细胞镰变。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

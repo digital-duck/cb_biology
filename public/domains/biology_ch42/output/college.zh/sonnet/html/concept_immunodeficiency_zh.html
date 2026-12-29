@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Immunodeficiency | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="immunodeficiency">Immunodeficiency</h2>
+<p><strong>免疫缺陷</strong>（immunodeficiency）是指免疫系统的应答缺失、不足或延迟，使机体难以清除病原体，常表现为感染反复、严重、迁延，或由通常不致病的微生物引起（机会性感染）。它分为两类：</p>
+<li><strong>原发性（遗传性）</strong>：由基因缺陷引起，多在儿童期发病。</li>
+<li><strong>继发性（获得性）</strong>：由后天因素引起，如营养不良、免疫抑制药物、化疗或 HIV 感染。</li>
+<p>解题的关键是<strong>由感染类型反推受损环节</strong>：</p>
+<p>| 受损环节 | 典型感染 | |---|---| | B 细胞（抗体） | 反复的荚膜细菌感染 | | T 细胞 | 病毒、真菌及机会性感染 | | 吞噬细胞 | 细菌与真菌引起的脓肿 | | 补体 C5–C9 | 反复的奈瑟菌感染 |</p>
+<pre class="mermaid">flowchart TD
+    A["反复或异常感染"] --> B{"有无后天诱因？"}
+    B -->|有| C["考虑继发性免疫缺陷"]
+    B -->|无| D["考虑原发性免疫缺陷"]
+    C --> E["检查 HIV、用药史、营养状况"]
+    D --> F["检测抗体、淋巴细胞、吞噬细胞、补体"]</pre>
+<p><em>图：免疫缺陷的初步判断思路。实际诊断中，两类原因需结合病史与检验综合排查。</em></p>
+<h3 id="例题">例题</h3>
+<p>一名 8 个月大的男婴反复患肺炎链球菌肺炎。检查发现血清各类抗体极低，B 细胞几乎缺失，T 细胞数量正常。最可能的问题是什么？为什么出生头几个月没有发病？</p>
+<p><strong>分析：</strong></p>
+<li>荚膜细菌感染和抗体极低，提示体液免疫缺陷。</li>
+<li>B 细胞缺失而 T 细胞正常，说明障碍出在 B 细胞发育。</li>
+<li>男婴的这一组表现符合 <strong>X 连锁无丙种球蛋白血症</strong>，其病因是 <em>BTK</em> 基因突变。</li>
+<li>婴儿早期受母体经胎盘传来的 IgG 保护，这些抗体在数月内逐渐降解，感染随之出现。</li>
+<p>治疗上可定期输注免疫球蛋白，以补充缺少的抗体。</p>
+<h3 id="应用练习">应用练习</h3>
+<p><strong>问题 1：</strong> 上述患儿的母亲是携带者，父亲正常。下一个孩子是患病男孩的概率是多少？</p>
+<p><strong>解答：</strong> 生男孩的概率为 $1/2$，男孩从母亲处获得突变 X 染色体的概率为 $1/2$，故</p>
+$$P=\frac{1}{2}\times\frac{1}{2}=\frac{1}{4}$$
+<p><strong>问题 2：</strong> 一名成年 HIV 感染者的 $\text{CD4}^+$ T 细胞计数为 150 个/μL，为什么抗体应答也会减弱？</p>
+<p><strong>解答：</strong> 该计数低于 200 个/μL，已达到艾滋病的诊断标准。$\text{CD4}^+$ 辅助性 T 细胞既协助激活细胞毒性 T 细胞，也协助 B 细胞产生高亲和力抗体。因此，HIV 虽然主要不感染 B 细胞，却会同时削弱细胞免疫和体液免疫。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

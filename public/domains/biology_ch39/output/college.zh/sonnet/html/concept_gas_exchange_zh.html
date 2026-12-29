@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gas Exchange | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gas-exchange-气体交换">Gas Exchange（气体交换）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>气体交换</strong>是指氧气（$O_2$）和二氧化碳（$CO_2$）在生物体与环境之间（外呼吸），或血液与组织之间（内呼吸）的转移过程。其驱动力是<strong>分压差</strong>：气体总是从分压高处向分压低处扩散，不直接消耗 ATP。</p>
+<p>扩散速率可用菲克定律概括：</p>
+$$\text{速率} \propto \frac{A \times \Delta P}{d}$$
+<p>其中 $A$ 为交换面积，$\Delta P$ 为分压差，$d$ 为扩散距离。因此，高效的呼吸器官（肺泡、鳃、昆虫气管末梢）通常面积大、壁薄、表面湿润，并通过通气或血流维持分压差。</p>
+<pre class="mermaid">flowchart LR
+    A["肺泡气<br>氧分压高"] -->|氧气| B["肺毛细血管血液"]
+    B -->|二氧化碳| A
+    B -->|血液循环运输| C["体循环毛细血管血液"]
+    C -->|氧气| D["组织细胞<br>氧分压低"]
+    D -->|二氧化碳| C
+    C -->|血液循环运回| B</pre>
+<p><em>图示：氧气与二氧化碳在肺部和组织处沿各自的分压梯度反向扩散。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 静息时，肺泡气 $P_{O_2} \approx 100$ mmHg，$P_{CO_2} \approx 40$ mmHg；流入肺毛细血管的血液 $P_{O_2} \approx 40$ mmHg，$P_{CO_2} \approx 46$ mmHg。判断两种气体的扩散方向，并比较分压差。</p>
+<p><strong>解答：</strong></p>
+<li>$O_2$：$\Delta P = 100 - 40 = 60$ mmHg，由肺泡进入血液。</li>
+<li>$CO_2$：$\Delta P = 46 - 40 = 6$ mmHg，由血液进入肺泡。</li>
+<p>$CO_2$ 的分压差只有 $O_2$ 的十分之一，为什么仍能充分排出？因为 $CO_2$ 在呼吸膜液体中的溶解度高得多，其扩散能力约为 $O_2$ 的 20 倍。可见不能只看分压差，还要考虑气体本身的性质。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 某患者因肺气肿使有效交换面积降至正常的 50%；同时合并轻度肺水肿，使扩散距离增至 1.5 倍。若分压差不变，$O_2$ 扩散速率变为原来的多少？</p>
+<p><strong>分析：</strong></p>
+$$\frac{\text{新速率}}{\text{原速率}} = \frac{0.5}{1.5} = \frac{1}{3}$$
+<p>速率降至原来的约三分之一。吸氧可提高肺泡 $P_{O_2}$，从而增大 $\Delta P$。例如肺泡 $P_{O_2}$ 升至 160 mmHg 时，$\Delta P$ 由 60 变为 120 mmHg，速率回升至原来的 $\frac{2}{3}$。这是简化估算：实际血氧分压沿毛细血管不断变化，通气与血流是否匹配也会影响结果。</p>
+<p><strong>解题步骤：</strong> 先确定各处分压以判断方向，再检查面积、距离和分压差中哪一项改变，最后考虑气体溶解度及血液运输能力（如血红蛋白含量）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

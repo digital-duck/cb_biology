@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polymer | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="polymer">Polymer</h2>
+<p>A <strong>polymer</strong> is a large molecule built from many smaller units, called <strong>monomers</strong>, joined by covalent bonds. The part of a monomer that remains in the chain is a <strong>repeat unit</strong>, and the number of units linked together, $n$, is the <strong>degree of polymerization</strong>.</p>
+<p>Polymers form mainly in two ways. In <strong>addition polymerization</strong>, monomers with double bonds link without losing any atoms, as when ethene forms polyethylene:</p>
+$$n\,\mathrm{CH_2{=}CH_2} \rightarrow \mathrm{{-}(CH_2{-}CH_2)_{\mathit{n}}{-}}$$
+<p>In <strong>condensation polymerization</strong>, each new bond releases a small molecule, usually water. Proteins, starch, and nylon form this way. In living cells, the reverse reaction, <strong>hydrolysis</strong>, uses water to break these bonds during digestion.</p>
+<p>A polymer's properties depend on which monomers it contains, their order, the chain length, and how the chains branch or cross-link. Starch and cellulose are both made of glucose, but the glucose units are linked in different orientations. Humans can digest starch but not cellulose.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A linear starch segment (amylose) is made from 500 glucose molecules ($\mathrm{C_6H_{12}O_6}$, 180 g/mol). Find its molar mass.</p>
+<p><strong>Solution:</strong> Joining 500 monomers in an unbranched chain creates $500 - 1 = 499$ bonds, so 499 water molecules (18 g/mol) are released.</p>
+$$M = 500(180) - 499(18) = 81{,}018 \text{ g/mol}$$
+<p>Simply multiplying $500 \times 180$ gives 90,000 g/mol, which overestimates the mass because it ignores the lost water.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A sample of polyethylene has an average molar mass of 42,000 g/mol. What is its average degree of polymerization? Would the same method work for a protein?</p>
+<p><strong>Strategy:</strong> First identify the type of polymerization, since this determines the mass of a repeat unit.</p>
+<p><strong>Solution:</strong> Polyethylene is an addition polymer, so each repeat unit has the same mass as ethene, 28 g/mol. Ignoring the small end groups,</p>
+$$n = \frac{42{,}000}{28} = 1500$$
+<p>For a protein, you must use the average mass of an amino acid <em>residue</em> (the amino acid minus water), about 110 g/mol. A 42,000 g/mol protein therefore contains roughly $42{,}000 / 110 \approx 380$ amino acids.</p>
+<p><strong>Check your understanding:</strong> How many water molecules are needed to completely hydrolyze the 500-unit amylose segment? Since each water molecule breaks one bond, the answer is 499.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

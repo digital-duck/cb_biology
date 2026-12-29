@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hardy Weinberg Principle | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hardy-weinberg-principle">Hardy Weinberg Principle</h2>
+<p><strong>哈迪–温伯格定律</strong>（Hardy–Weinberg principle）指出：如果一个种群不受进化力量干扰，它的等位基因频率和基因型频率将代代保持稳定。它需要五个条件：无突变、无自然选择、无基因迁移、种群极大（无遗传漂变）、随机交配。</p>
+<p>设某基因有两个等位基因 $A$ 和 $a$，频率分别为 $p$ 和 $q$，且 $p+q=1$。随机交配相当于从基因库中独立抽取两个配子，因此子代基因型频率为：</p>
+$$p^2\,(AA) + 2pq\,(Aa) + q^2\,(aa) = 1$$
+<p>子代中 $A$ 的频率为 $p^2+\tfrac{1}{2}(2pq)=p(p+q)=p$，与亲代相同。现实种群很少完全满足上述条件，所以该定律的主要价值是提供一个<strong>比较基准</strong>。</p>
+<h3 id="例题-估算携带者比例">例题：估算携带者比例</h3>
+<p>某常染色体隐性遗传病的发病率为 $1/10000$。假设种群处于平衡状态，携带者占多少？</p>
+<li>患者基因型为 $aa$，故 $q^2 = 0.0001$，得 $q = 0.01$。</li>
+<li>$p = 1 - q = 0.99$。</li>
+<li>携带者频率 $2pq = 2(0.99)(0.01) \approx 0.0198$。</li>
+<p>即约每 50 人中就有 1 名携带者，远多于患者。可见罕见的隐性等位基因大多“藏”在杂合子中。</p>
+<h3 id="解题应用-种群是否处于平衡">解题应用：种群是否处于平衡？</h3>
+<p>调查 100 株植物，得到 $AA$ 50 株、$Aa$ 20 株、$aa$ 30 株。</p>
+<p><strong>第一步</strong>：直接数等位基因。$p = (2\times50+20)/200 = 0.6$，$q = 0.4$。注意：检验平衡时，不能先假设平衡、再用 $\sqrt{q^2}$ 求 $q$。</p>
+<p><strong>第二步</strong>：计算期望株数：$AA=36$，$Aa=48$，$aa=16$。</p>
+<p><strong>第三步</strong>：做卡方检验。</p>
+$$\chi^2=\sum\frac{(O-E)^2}{E}=\frac{14^2}{36}+\frac{(-28)^2}{48}+\frac{14^2}{16}\approx 34.0$$
+<p>自由度为 1（3 类基因型，减 1，再减去由数据估计的 1 个参数），$\alpha=0.05$ 时临界值为 $3.84$。由于 $34.0 > 3.84$，拒绝平衡假设。</p>
+<p><strong>第四步</strong>：解释偏差。杂合子明显少于期望值，可能原因包括自交或近亲交配、样本实际混合了多个亚种群，或选择不利于杂合子。卡方检验只能说明“偏离了基准”，不能指出原因；要区分这些解释，还需进一步研究交配方式、种群结构和各基因型的存活率。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

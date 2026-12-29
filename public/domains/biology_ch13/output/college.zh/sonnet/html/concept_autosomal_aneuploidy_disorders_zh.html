@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autosomal Aneuploidy Disorders | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="autosomal-aneuploidy-disorders">Autosomal Aneuploidy Disorders</h2>
+<p><strong>定义。</strong> <strong>非整倍体</strong>（aneuploidy）指染色体数目不是单倍体的整数倍；发生在1–22号常染色体上并引起疾病时，称为常染色体非整倍体病。常见形式是三体（$2n+1=47$）和单体（$2n-1=45$）。主要成因是减数分裂中的<strong>不分离</strong>：同源染色体（减数第一次分裂）或姐妹染色单体（减数第二次分裂）未能分开。</p>
+<p>其危害源于<strong>基因剂量失衡</strong>：三体使该染色体上许多基因的表达量趋向正常的 $1.5$ 倍，单体则趋向 $0.5$ 倍，从而打乱蛋白质之间的配比。常染色体单体几乎都在胚胎期致死；能较常存活至出生的三体主要是21号（唐氏综合征）、18号（爱德华兹综合征）和13号（帕陶综合征），这三条染色体的基因数目相对较少。后两者多在一岁内死亡。</p>
+<p><strong>例题：错误发生在哪一步？</strong> 对21号染色体着丝粒附近的一个短串联重复标记进行检测（数字表示等位基因）：母亲为 $12/14$，父亲为 $16/18$，患儿为 $12/14/16$。假设该标记与着丝粒之间没有发生交换。</p>
+<li>等位基因16来自父亲，所以12和14都来自母亲。</li>
+<li>母亲传递了两条<strong>不同的同源染色体</strong>，说明同源染色体未分离。</li>
+<li>结论：不分离发生在母亲的<strong>减数第一次分裂</strong>。</li>
+<p>若患儿为 $12/12/16$，则母亲传递了两条相同的姐妹染色单体拷贝，错误应在减数第二次分裂。</p>
+<p><strong>解题应用：评估再发风险。</strong> 一名唐氏综合征患儿有46条染色体，核型为 $46,XY,\text{der}(14;21),+21$。为什么总数正常却患病？</p>
+<li><strong>分析：</strong> 多出的21号长臂连接在14号染色体上（罗伯逊易位），因此21号长臂仍有三份。</li>
+<li><strong>下一步：</strong> 检查父母核型。若母亲为 $45,XX,\text{der}(14;21)$，她是表型正常的平衡易位携带者。</li>
+<li><strong>推算：</strong> 在可能存活的后代中，有正常、平衡携带者、易位型唐氏综合征三类。仅按配子组合计算，各占 $1/3$；但由于配子形成比例不均等及胚胎丢失，母源携带者实际生育患儿的风险约为10%–15%，父源携带者更低。</li>
+<li><strong>对比：</strong> 若父母核型均正常，该易位多为新发，再发风险很低。</li>
+<p><strong>解题要点：</strong> 先数21号长臂的份数，再判断来源。母亲年龄增大会显著提高不分离型三体的风险，但易位携带者的风险主要取决于易位类型和携带者性别。例如，携带 $\text{der}(21;21)$ 者的活产后代几乎都会患唐氏综合征。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

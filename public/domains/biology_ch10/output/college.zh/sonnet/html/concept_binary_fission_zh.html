@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Binary Fission | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="二分裂">二分裂</h2>
+<p><strong>二分裂</strong>（binary fission）是原核细胞的主要分裂方式：一个母细胞复制并分离染色体，再将细胞质一分为二，产生两个遗传上基本相同的子细胞。典型过程如下：</p>
+<li><strong>复制起始</strong>：环状染色体从复制起点（<em>oriC</em>）开始双向复制。</li>
+<li><strong>染色体分离</strong>：复制与分离同时进行，两个新起点逐渐移向细胞两端，细胞同时伸长。</li>
+<li><strong>Z 环形成</strong>：微管蛋白的同源物 FtsZ 在细胞中部聚合成环，并招募其他分裂蛋白。</li>
+<li><strong>胞质分裂</strong>：分裂蛋白复合体向内合成新的细胞壁（隔膜），最终分出两个子细胞。</li>
+<p>原核细胞没有细胞核，因此不发生核分裂，也不形成有丝分裂纺锤体。需要注意，“单一环状染色体”是常见模型，但有些细菌具有多条或线状染色体。</p>
+<h3 id="例题">例题</h3>
+<p>在理想条件下，某大肠杆菌培养物每 20 分钟分裂一次。若初始有 100 个细胞，3 小时后有多少个？</p>
+<p><strong>解</strong>：分裂代数为</p>
+$$n=\frac{180\ \text{min}}{20\ \text{min}}=9$$
+<p>每一代细胞数加倍，所以</p>
+$$N=N_0\times 2^n=100\times 2^9=51\,200$$
+<p>该公式假设所有细胞都存活并持续分裂，只适用于指数生长期。当营养耗尽或代谢废物积累时，实际数量会低于预测值。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：由数据反推世代时间。</strong> 某培养物在 2 小时内从 $2\times10^3$ 个细胞增至 $1.28\times10^5$ 个，求世代时间。</p>
+<p>先求增长倍数：$N/N_0=64=2^6$，说明经历了 6 代。因此世代时间为 $120/6=20$ 分钟。</p>
+<p><strong>问题二：预测实验结果。</strong> 某药物能特异性抑制 FtsZ 聚合，但不影响 DNA 复制和细胞生长。处理后会看到什么？</p>
+<p><strong>推理</strong>：逐一检查各个步骤。复制和分离仍可进行，细胞也继续伸长；但没有 Z 环，就无法组装分裂装置和形成隔膜。因此，细胞会变成含有多个拟核的<strong>长丝状细胞</strong>。短时间内总生物量仍可增加，细胞数目却几乎不变。</p>
+<p>这说明“生长”与“分裂”是两个可以区分的过程。在实验中，仅用浊度（光密度）估计细胞数，此时可能产生误导，应结合显微镜观察或细胞计数。由于细菌依赖 FtsZ 分裂，而人体细胞的胞质分裂主要依靠肌动蛋白收缩环，FtsZ 也成为研发新型抗菌药物的候选靶点。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

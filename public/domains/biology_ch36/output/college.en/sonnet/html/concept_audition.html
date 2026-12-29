@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audition | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="audition">Audition</h2>
+<p><strong>Audition</strong> is the sense of hearing: the process by which the ear converts pressure waves into neural signals that the brain interprets as sound. Two physical properties map mainly onto two perceptions. <strong>Frequency</strong> (in hertz, Hz) largely determines <em>pitch</em>, and <strong>amplitude</strong> largely determines <em>loudness</em>. Young, healthy humans hear roughly 20 to 20,000 Hz.</p>
+<p>Sound travels through three regions of the ear:</p>
+<li><strong>Outer ear:</strong> The pinna funnels waves down the ear canal to the tympanic membrane (eardrum), which vibrates.</li>
+<li><strong>Middle ear:</strong> Three ossicles (malleus, incus, stapes) pass the vibration to the oval window, amplifying pressure so that energy moves efficiently from air into cochlear fluid.</li>
+<li><strong>Inner ear:</strong> Fluid waves in the cochlea move the basilar membrane. This bends the stereocilia of <strong>hair cells</strong>, opening ion channels. The resulting change in membrane potential alters neurotransmitter release onto auditory nerve fibers. This step is <em>transduction</em>.</li>
+<p>The basilar membrane is <strong>tonotopic</strong>: its stiff, narrow base responds best to high frequencies, and its floppy, wide apex to low ones. Location therefore encodes pitch (<em>place coding</em>). At low frequencies, neurons also fire in step with the wave (<em>temporal coding</em>). Louder sounds produce larger vibrations, so hair cells respond more strongly and more nerve fibers fire, at higher rates.</p>
+<pre class="mermaid">flowchart LR
+A[Sound wave] --> B[Eardrum] --> C[Ossicles] --> D[Oval window] --> E[Basilar membrane] --> F[Hair cells] --> G[Auditory nerve] --> H[Auditory cortex]</pre>
+<p><em>The pathway from a pressure wave to perception (intermediate brainstem and thalamic relays omitted).</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>Loudness is measured using sound intensity level in decibels, $\beta = 10\log_{10}(I/I_0)$, where $I_0 = 10^{-12}\ \text{W/m}^2$. How much more intense is a 90 dB mower than a 60 dB conversation?</p>
+<p>The difference is 30 dB, so $I_2/I_1 = 10^{30/10} = 1000$. The mower delivers 1,000 times the intensity, yet sounds only about eight times as loud, since perceived loudness roughly doubles per 10 dB.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> After years near loud machinery, a patient struggles to hear high-pitched consonants such as "s" and "f." A tuning fork test shows that the outer and middle ear conduct sound normally. Where is the likely damage?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Normal conduction makes <em>conductive</em> hearing loss unlikely, pointing to <em>sensorineural</em> loss in the inner ear or nerve.</li>
+<li>Noise exposure typically injures hair cells.</li>
+<li>High-frequency loss implicates the <strong>basal</strong> end of the cochlea.</li>
+<p><strong>Conclusion:</strong> The likely damage is to hair cells near the cochlear base. Because human cochlear hair cells do not regenerate, prevention matters. A hearing aid can amplify sound for surviving cells, while a cochlear implant, used in severe cases, bypasses hair cells and stimulates the auditory nerve directly.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

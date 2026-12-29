@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bone Growth | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bone-growth">Bone Growth</h2>
+<p><strong>骨生长</strong>包括长骨的两种增长方式：</p>
+<li><strong>纵向生长</strong>发生在骨骺板（生长板），这是骨骺与骨干之间的一层透明软骨。软骨细胞在靠骨骺一侧分裂并排成柱状，随后肥大；靠骨干一侧的软骨基质钙化，细胞死亡，再由成骨细胞以骨组织替换。新软骨的生成与旧软骨的替换速度大致相当，所以生长板厚度基本不变，而骨干不断变长。</li>
+<li><strong>附加生长</strong>（增粗）发生在骨表面。骨膜中的成骨细胞在外表面添加新骨，同时破骨细胞在内表面吸收骨质，使髓腔扩大。</li>
+<p>生长激素（主要通过 IGF-1）和甲状腺激素促进生长。青春期性激素先引起生长突增，随后促使生长板闭合；无论男女，闭合都主要依赖雌激素。</p>
+<h3 id="例题">例题</h3>
+<p>某儿童长骨的骨干外径为 $20\ \text{mm}$，髓腔直径为 $10\ \text{mm}$。假设外表面每年沉积 $0.5\ \text{mm}$，内表面每年吸收 $0.3\ \text{mm}$。4 年后骨壁有多厚？</p>
+<p><strong>解：</strong> 直径的变化涉及两侧骨壁，因此要乘以 2。</p>
+$$D_{外}=20+2(0.5)(4)=24\ \text{mm}$$
+$$D_{内}=10+2(0.3)(4)=12.4\ \text{mm}$$
+$$\text{骨壁厚度}=\frac{24-12.4}{2}=5.8\ \text{mm}$$
+<p>骨壁由 $5\ \text{mm}$ 增至 $5.8\ \text{mm}$，髓腔同时变宽。这样，骨的强度提高，重量又不会增加过多。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境一：</strong> 一名 10 岁儿童和一名 30 岁成人在骨干与骨端交界处附近发生骨折。为什么医生更担心儿童日后两腿不等长？</p>
+<p><strong>分析：</strong> 儿童的生长板尚未闭合。若骨折损伤了增殖中的软骨细胞或其血供，该处可能过早骨化，使患肢生长落后于健侧，因此需要随访复查。成人的生长板已经闭合成骺线，不存在这一风险。</p>
+<p><strong>情境二：</strong> 一名 25 岁男性仍在长高，X 线显示生长板未闭合，但睾酮水平正常。可能的原因是什么？</p>
+<p><strong>分析：</strong> 应考虑雌激素信号缺失，例如雌激素受体缺陷，或芳香化酶缺乏（睾酮无法转化为雌激素）。检测血中雌二醇有助于区分：芳香化酶缺乏时雌二醇很低，受体缺陷时通常偏高。</p>
+<p><strong>解题要点：</strong> 先判断问题涉及长度还是粗细。长度看生长板是否开放，粗细看骨膜沉积与内表面吸收的差值。成年后长度不再增加，但骨仍可随力学负荷发生重塑。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

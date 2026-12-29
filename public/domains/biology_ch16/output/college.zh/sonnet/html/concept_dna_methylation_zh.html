@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Methylation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-methylation">Dna Methylation</h2>
+<p><strong>DNA甲基化</strong>是一种表观遗传修饰：DNA甲基转移酶（DNMT）把甲基（$-\mathrm{CH_3}$）加到胞嘧啶第5位碳上，生成5-甲基胞嘧啶（5mC），而碱基序列保持不变。在哺乳动物中，它主要发生在CpG位点（5′→3′方向上C后紧接G）。CpG密集的区域称为<strong>CpG岛</strong>，常位于基因启动子处，多数情况下处于未甲基化状态。启动子CpG岛一旦高度甲基化，基因通常会沉默，原因有二：甲基妨碍某些转录因子结合；甲基结合蛋白招募组蛋白去乙酰化酶，使染色质变得紧密。</p>
+<p>甲基化模式可随细胞分裂传递：DNA复制后，新链尚未甲基化，DNMT1依据母链的标记为新链补上甲基。DNMT3A和DNMT3B则负责建立新的甲基化。</p>
+<h3 id="例题-解读亚硫酸氢盐测序">例题：解读亚硫酸氢盐测序</h3>
+<p>亚硫酸氢盐处理会使未甲基化的C转变为U（PCR后读作T），而5mC仍读作C。某片段处理前后的序列为：</p>
+<li>原序列：5′-ATCGGACGTCCGA-3′</li>
+<li>测序结果：5′-ATCGGATGTTCGA-3′</li>
+<p><strong>问：CpG位点的甲基化比例是多少？</strong></p>
+<p><strong>解：</strong> 原序列有3个CpG，其C位于第3、7、11位。处理后第3、11位仍为C（已甲基化），第7位变为T（未甲基化）。因此</p>
+$$\text{甲基化比例}=\frac{2}{3}\approx 66.7\%$$
+<p>第10位的C不属于CpG，它变为T，说明该位点未甲基化。</p>
+<h3 id="解题应用-肿瘤中的基因为何沉默">解题应用：肿瘤中的基因为何沉默？</h3>
+<p><strong>情境：</strong> 某结直肠肿瘤缺失错配修复蛋白MLH1，但测序未发现该基因突变。如何检验“启动子甲基化导致沉默”这一假设？</p>
+<li><strong>比较甲基化水平：</strong> 对肿瘤和正常组织的<em>MLH1</em>启动子做亚硫酸氢盐测序。若某CpG位点在肿瘤的20条读段中有18条为C，则甲基化水平为 $18/20=90\%$；正常组织应明显较低。</li>
+<li><strong>检查表达：</strong> 确认高甲基化样本中<em>MLH1</em>的mRNA减少。前两步只能证明相关性。</li>
+<li><strong>干预验证：</strong> 用DNMT抑制剂5-氮杂-2′-脱氧胞苷处理同类肿瘤细胞。若细胞分裂后甲基化下降且<em>MLH1</em>重新表达，就支持因果关系。</li>
+<p><strong>易错提醒：</strong> 该药主要在DNA复制时阻止甲基化的维持，因此不分裂的细胞反应有限。此外，常规亚硫酸氢盐测序无法区分5mC与5-羟甲基胞嘧啶（5hmC）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

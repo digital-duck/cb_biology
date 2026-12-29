@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="permanent-tissue">Permanent Tissue</h2>
-<p>Permanent tissue is plant tissue whose cells have stopped dividing and have differentiated — taken on a specific shape, wall structure, and function suited to a particular role. This is the counterpart to meristematic tissue, whose cells remain undifferentiated and continue to divide throughout the plant's life. Once a meristematic cell divides for the last time and matures, it (and its descendants) becomes permanent tissue, classified into three systems: dermal tissue (the protective outer covering, such as epidermis), vascular tissue (conducting tissue, xylem and phloem, for water and nutrient transport), and ground tissue (parenchyma, collagenchyma, and sclerenchyma, which fill most of the plant body and handle photosynthesis, storage, and structural support).</p>
-<p><strong>Worked example.</strong> Consider a cross-section of a young stem. Near the very tip, at the shoot apical meristem, cells are small, tightly packed, and dividing rapidly — this is meristematic tissue. A few millimeters below the tip, the cells have stopped dividing and instead show clear specialization: an outer single layer of flattened, tightly fitted cells with a waxy cuticle (dermal tissue, protecting against water loss and pathogens); a central cluster of elongated cells with thickened walls forming continuous tubes (vascular tissue, moving water upward through xylem and sugars through phloem); and the bulk of the remaining tissue made of loosely packed, thin-walled cells (ground tissue, storing starch and carrying out photosynthesis in green stems). This transition — from small, uniform, dividing cells to large, specialized, non-dividing cells — is the visible signature of the meristematic-to-permanent transition.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are given an unlabeled microscope slide of a plant cross-section and asked to identify whether a region is meristematic or permanent, and if permanent, which of the three tissue types it represents. Your diagnostic approach: first, check cell division activity — dense, small, uniform cells with prominent nuclei indicate meristematic tissue, while larger, variably shaped cells indicate permanent tissue. Second, for permanent tissue, examine position and wall structure — an outer boundary layer suggests dermal tissue, elongated cells with lignified walls arranged in strands suggest vascular tissue, and loosely arranged cells filling the interior suggest ground tissue. This same reasoning applies to diagnosing plant growth disorders: a tumor or gall with disorganized, rapidly dividing cells in tissue that should be permanent indicates a failure of the normal differentiation checkpoint that converts meristematic cells into stable, specialized permanent tissue.</p>
+<p><strong>Permanent tissue</strong> is plant tissue made of cells that have stopped actively dividing and have specialized for particular jobs. These cells arise from <strong>meristematic tissue</strong>, the actively dividing tissue found in places such as root and shoot tips. After a meristem cell divides, some daughter cells stay meristematic, while others enlarge and <strong>differentiate</strong>, developing the shape, wall structure, and contents suited to a function. "Permanent" does not always mean irreversible: some living cells can resume division, for example when healing a wound.</p>
+<p>Permanent tissues are grouped into three systems:</p>
+<p>| Tissue system | Main components | Main functions | |---|---|---| | Dermal | Epidermis, periderm | Protection, control of water loss and gas exchange | | Vascular | Xylem, phloem | Transport and support | | Ground | Parenchyma, collenchyma, sclerenchyma | Photosynthesis, storage, support |</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A cross-section of a young stem shows (a) a single outer layer of tightly packed cells coated in a waxy cuticle, (b) hollow, thick-walled, dead cells with lignin, and (c) thin-walled living cells filled with starch grains. Identify each tissue system.</p>
+<p><strong>Solution:</strong></p>
+<li><strong>(a)</strong> An outer covering with a cuticle is <strong>epidermis</strong> (dermal tissue). The cuticle limits water loss.</li>
+<li><strong>(b)</strong> Hollow, lignified, dead cells that form wide conducting tubes are <strong>xylem vessel elements</strong> (vascular tissue). Lignin keeps them from collapsing as water is pulled upward under tension.</li>
+<li><strong>(c)</strong> Thin-walled living cells storing starch are <strong>parenchyma</strong> (ground tissue).</li>
+<p>The strategy is to check position, wall thickness, whether the cell is alive, and contents, then link those features to a function.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> A gardener removes a complete ring of bark from a tree trunk, a practice called <em>girdling</em>. The leaves stay green for weeks, but the tree eventually dies. Why?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Bark includes everything outside the vascular cambium, so the ring removes both periderm and <strong>phloem</strong>.</li>
+<li><strong>Xylem</strong> lies inside the cambium and remains largely intact, so water and minerals still reach the leaves.</li>
+<li>Without continuous phloem, sugars made in the leaves cannot travel down to the roots.</li>
+<li>The roots gradually use up their stored carbohydrates, stop functioning, and can no longer supply water.</li>
+<p><strong>Prediction check:</strong> Swelling often appears just <em>above</em> the ring, where sugars traveling downward accumulate.</p>
+<p><strong>Try it:</strong> A celery stalk has flexible ridges containing living cells with unevenly thickened walls, while a pear's gritty bits are dead cells with very thick, lignified walls. Which ground tissue is each? <em>(Answer: collenchyma, which supports while still allowing bending and growth; sclerenchyma, specifically stone cells.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

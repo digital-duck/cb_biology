@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cohesion | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="内聚力">内聚力</h2>
+<p><strong>内聚力</strong>（cohesion）是同种分子之间的相互吸引力。水的内聚力主要来自<strong>氢键</strong>：一个水分子中带部分正电的氢原子，会吸引相邻分子中带部分负电的氧原子。每个水分子最多可形成四个氢键。液态水中的氢键不断断裂又重新形成，但任一时刻都有大量分子彼此牵连。</p>
+<p>内部的水分子受到四周邻居的吸引，各方向大致抵消。表面的水分子上方缺少水分子邻居，因此受到指向液体内部的净吸引力，使水面倾向于收缩到尽可能小的面积。这种性质表现为<strong>表面张力</strong> $\gamma$，即液面上单位长度受到的收缩力。20 °C 时纯水的 $\gamma \approx 0.073\ \text{N/m}$，在常见液体中相当高。</p>
+<p>注意区分：<strong>内聚力</strong>作用于同种分子之间，<strong>附着力</strong>（adhesion）作用于不同种分子之间，例如水与玻璃。</p>
+<h3 id="例题">例题</h3>
+<p>一根长 $L = 4.0\ \text{cm}$、质量 $m = 0.35\ \text{g}$ 的金属针轻放在水面上，针不被水润湿。它能浮住吗？</p>
+<p><strong>分析：</strong> 针压出一个凹槽，两侧的水面都向上拉它，所以接触线总长约为 $2L$（忽略两端和浮力）。当表面张力方向竖直向上时，支持力达到上限：</p>
+$$F_{\max} = 2\gamma L = 2(0.073)(0.040) \approx 5.8 \times 10^{-3}\ \text{N}$$
+<p>针受到的重力为：</p>
+$$G = mg = (0.35 \times 10^{-3})(9.8) \approx 3.4 \times 10^{-3}\ \text{N}$$
+<p>因为 $G < F_{\max}$，针可以浮在水面上。钢的密度远大于水，可见针并不是主要靠浮力支撑的。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 向水中滴入洗涤剂，使 $\gamma$ 降至 $0.030\ \text{N/m}$，针会怎样？</p>
+<p><strong>思路：</strong></p>
+<li><strong>找出变化的量：</strong> 洗涤剂分子聚集在水面，削弱了表层水分子间的氢键作用，因此 $\gamma$ 减小。</li>
+<li><strong>重新计算上限：</strong> $F_{\max} = 2(0.030)(0.040) = 2.4 \times 10^{-3}\ \text{N}$。</li>
+<li><strong>比较并下结论：</strong> 此时 $G > F_{\max}$，针会下沉。</li>
+<p><strong>自测：</strong> 在纯水中，这根针的质量最大约为多少时仍能浮住？（提示：令 $mg = 2\gamma L$。答案约为 $0.60\ \text{g}$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

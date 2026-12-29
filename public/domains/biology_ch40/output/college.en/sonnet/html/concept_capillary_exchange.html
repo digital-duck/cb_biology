@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capillary Exchange | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="capillary-exchange">Capillary Exchange</h2>
+<p><strong>Capillary exchange</strong> is the movement of gases, nutrients, wastes, and water between blood and the interstitial fluid surrounding cells. Capillaries suit this task because their walls are only one endothelial cell thick and blood moves through them slowly.</p>
+<p>Most solutes move by <strong>diffusion</strong> down their concentration gradients: O₂ and glucose leave the blood, while CO₂ and wastes enter it. Lipid-soluble molecules cross cell membranes directly, small water-soluble ones pass through pores and clefts, and some large proteins are carried across in vesicles (transcytosis).</p>
+<p>Water moves mainly by <strong>bulk flow</strong>, governed by the <em>Starling forces</em>. Hydrostatic pressure ($P$) pushes fluid out of a compartment, while colloid osmotic pressure ($\pi$), created largely by proteins such as albumin, pulls water toward it. For capillary (c) and interstitial fluid (i):</p>
+$$\text{NFP} = (P_c - P_i) - (\pi_c - \pi_i)$$
+<p>A positive net filtration pressure (NFP) means fluid leaves the capillary; a negative value means it is reabsorbed.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Use typical textbook values: $\pi_c = 25$ mmHg, with $P_i$ and $\pi_i$ approximately zero. Blood pressure $P_c$ falls from 35 mmHg at the arterial end to 18 mmHg at the venous end.</p>
+<li><strong>Arterial end:</strong> $\text{NFP} = 35 - 25 = +10$ mmHg (filtration)</li>
+<li><strong>Venous end:</strong> $\text{NFP} = 18 - 25 = -7$ mmHg (reabsorption)</li>
+<p>Filtration outweighs reabsorption, leaving excess fluid in the tissues. <strong>Lymphatic capillaries</strong> collect it, along with leaked proteins, and return it to the veins near the neck, roughly 3 liters per day.</p>
+<p>This model is simplified. Current evidence indicates that in many tissues, capillaries filter slightly along most of their length, making lymphatic return even more important.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Severe liver disease reduces albumin production, lowering $\pi_c$ to 15 mmHg. Predict the effect.</p>
+<p><strong>Step 1: Identify the altered force.</strong> Less plasma protein means a weaker inward pull.</p>
+<p><strong>Step 2: Recalculate.</strong></p>
+<li>Arterial end: $35 - 15 = +20$ mmHg</li>
+<li>Venous end: $18 - 15 = +3$ mmHg</li>
+<p><strong>Step 3: Interpret.</strong> Filtration doubles at the arterial end, and the venous end now filters instead of reabsorbing. When filtration exceeds the lymphatic system's capacity to drain it, fluid accumulates as <strong>edema</strong>.</p>
+<p><strong>Try it yourself:</strong> In right-sided heart failure, blood backs up in the systemic veins. If venous-end $P_c$ rises to 28 mmHg while $\pi_c$ stays at 25 mmHg, what happens? Since $\text{NFP} = 28 - 25 = +3$ mmHg, reabsorption is replaced by filtration, explaining the swollen ankles often seen in these patients.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

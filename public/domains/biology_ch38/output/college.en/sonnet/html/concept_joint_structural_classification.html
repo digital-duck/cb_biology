@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,14 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="joint-structural-classification">Joint Structural Classification</h2>
-<p>A joint (articulation) is any point where two bones meet, and anatomists classify joints structurally by two features: what material connects the bones, and whether a fluid-filled cavity separates them. This structural scheme predicts function — how much movement a joint allows — so classifying a joint correctly lets you infer its mechanical role in the body.</p>
-<p><strong>Fibrous joints</strong> connect bones directly with dense connective tissue, with no joint cavity. Examples include the sutures of the skull, where interlocking bone edges are bound by fibrous tissue, and the syndesmosis between the tibia and fibula, held by an interosseous ligament. Because there is no cavity and little flexible tissue, fibrous joints are largely immovable (synarthroses) or only slightly movable (amphiarthroses).</p>
-<p><strong>Cartilaginous joints</strong> connect bones with cartilage, also without a joint cavity. The pubic symphysis and the intervertebral discs are fibrocartilage joints permitting limited movement; the epiphyseal plates of growing long bones are hyaline cartilage joints that are temporarily immovable. Cartilaginous joints trade mobility for compressive strength and shock absorption.</p>
-<p><strong>Synovial joints</strong> are the only category with a fluid-filled joint cavity, enclosed by a fibrous capsule and lined with synovial membrane that secretes lubricating synovial fluid; the bone ends are capped with articular (hyaline) cartilage. This design allows synovial joints to be freely movable (diarthroses) — think of the knee, shoulder, elbow, and hip.</p>
-<p><strong>Worked example</strong>: Suppose you are given an unlabeled joint and told it permits no movement, has no visible cavity on imaging, and the connecting tissue is dense fibrous tissue running between two flat bones. Walking through the classification: no cavity rules out synovial; fibrous connective tissue (not cartilage) rules out cartilaginous; therefore it is fibrous — specifically a suture, consistent with a skull joint.</p>
-<p><strong>Problem-solving application</strong>: Given an X-ray showing visible joint space (indicating a cavity) between the femur and tibia, plus clinical notes describing full range of motion, you can classify this as a synovial joint before even knowing its specific subtype (hinge, in this case). This top-down reasoning — cavity present → synovial → movement expected — is the diagnostic logic clinicians use when evaluating joint injuries: a joint that should have a cavity but shows reduced mobility signals pathology, such as fluid loss, adhesions, or capsule damage, guiding further investigation.</p>
+<p><strong>Joint structural classification</strong> sorts joints (articulations) by their anatomy, using two questions: <em>Is there a joint cavity?</em> If not, <em>what tissue connects the bones?</em></p>
+<p>| Class | Cavity? | Connecting material | Subtypes and examples | |---|---|---|---| | <strong>Fibrous</strong> | No | Dense connective tissue | Suture (skull), syndesmosis (distal tibiofibular joint), gomphosis (tooth in its socket) | | <strong>Cartilaginous</strong> | No | Hyaline cartilage or fibrocartilage | Synchondrosis (epiphyseal plate), symphysis (pubic symphysis) | | <strong>Synovial</strong> | Yes | Articular capsule, usually reinforced by ligaments | Knee, shoulder, elbow, hip |</p>
+<p>A synovial joint has a fluid-filled cavity enclosed by a capsule. The capsule's inner synovial membrane secretes lubricating synovial fluid, and hyaline <strong>articular cartilage</strong> covers the bone ends.</p>
+<p>Structure helps predict function. Fibrous and cartilaginous joints generally allow little or no movement, while synovial joints are freely movable. The structural name, however, describes anatomy, not the amount of movement.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Classify the joint between two adjacent vertebral bodies.</strong></p>
+<li><strong>Cavity?</strong> No fluid-filled space separates the vertebral bodies.</li>
+<li><strong>Connecting material?</strong> An intervertebral disc, made largely of fibrocartilage, joins them.</li>
+<li><strong>Classify:</strong> It is a cartilaginous joint, specifically a symphysis.</li>
+<li><strong>Check function:</strong> The disc compresses and bends slightly, permitting limited movement while absorbing shock. Small movements at many discs add up to a flexible spine.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Case:</strong> An athlete twists an ankle. Imaging shows an abnormally wide gap between the distal tibia and fibula, and no fracture. Which type of joint is injured?</p>
+<p><strong>Reasoning:</strong> The distal tibiofibular joint holds its two bones together with ligaments and has essentially no joint cavity of its own. It is therefore a fibrous joint, a syndesmosis. Widening suggests that the connecting ligaments are torn (a "high ankle sprain"). Because these ligaments stabilize the socket that grips the talus, weight-bearing can force the bones apart, so recovery often takes longer than for a common lateral ankle sprain.</p>
+<p><strong>Common trap:</strong> Seeing cartilage does <em>not</em> automatically make a joint cartilaginous. The knee contains both hyaline cartilage and fibrocartilage (the menisci), yet it is synovial because it has a joint cavity. Always check for the cavity first.</p>
+<p><strong>Try it:</strong> Classify the epiphyseal plate of a child's femur and predict its fate. It is a synchondrosis, joined by hyaline cartilage. When growth ends, bone replaces the cartilage, forming a bony union called a synostosis.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

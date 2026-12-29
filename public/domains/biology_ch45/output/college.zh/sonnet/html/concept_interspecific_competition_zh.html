@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interspecific Competition | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="interspecific-competition">Interspecific Competition</h2>
+<p><strong>种间竞争</strong>（interspecific competition）是指不同物种利用同一有限资源（食物、光照、空间等）时，彼此降低对方的生长、存活或繁殖，对双方都不利（$-/-$），但受害程度常不对称。它分为两类：<strong>利用性竞争</strong>（一方消耗资源，使另一方可得量减少）和<strong>干扰性竞争</strong>（直接阻止对方获取资源，如争斗或分泌化学抑制物）。</p>
+<p>高斯（Gause）的草履虫实验表明：双小核草履虫与大草履虫混合培养时，后者最终消失。这就是<strong>竞争排斥原理</strong>：生态位完全相同的两个物种无法长期稳定共存。若物种在取食位置、时间或食物类型上出现分化（<strong>资源分配</strong>），则可能共存。</p>
+<h3 id="例题">例题</h3>
+<p>Lotka–Volterra 模型用<strong>竞争系数</strong>量化种间影响：$\alpha_{12}$ 表示一个物种 2 个体对物种 1 的抑制相当于多少个物种 1 个体。</p>
+$$\frac{dN_1}{dt}=r_1N_1\left(\frac{K_1-N_1-\alpha_{12}N_2}{K_1}\right)$$
+<p>物种 2 的方程与之对称。稳定共存的条件是：</p>
+$$\alpha_{12}<\frac{K_1}{K_2},\qquad \alpha_{21}<\frac{K_2}{K_1}$$
+<p>设环境容纳量 $K_1=500$，$K_2=400$，$\alpha_{12}=0.5$，$\alpha_{21}=0.6$。两者能否共存？</p>
+<p><strong>解：</strong> $0.5<1.25$ 且 $0.6<0.8$，故可稳定共存。令两个增长率为零：</p>
+$$N_1+0.5N_2=500,\qquad N_2+0.6N_1=400$$
+<p>解得 $N_1\approx429$，$N_2\approx143$。两者都低于各自的 $K$ 值，这正是竞争的代价。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 水体污染后，物种 1 对物种 2 的抑制增强，$\alpha_{21}$ 升至 $1.0$，其他参数不变。结果如何？</p>
+<p><strong>分析步骤：</strong></p>
+<li>检验条件：$\alpha_{21}=1.0>0.8$，物种 2 的共存条件不再满足。</li>
+<li>检验另一方：$\alpha_{12}=0.5<1.25$ 仍成立，物种 1 在物种 2 占优时仍能增长。</li>
+<li>得出结论：物种 2 被排斥，$N_1$ 趋向 $K_1=500$。</li>
+<p><strong>练习：</strong> 若想保住物种 2，在其他值不变时，可将 $\alpha_{21}$ 降到 $0.8$ 以下，例如增加物种 2 独占的食物或栖息地，促进资源分配。请思考：如果两个条件都不满足，结局为何取决于初始数量？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

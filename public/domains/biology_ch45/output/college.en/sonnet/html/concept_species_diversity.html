@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Species Diversity | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="species-diversity">Species Diversity</h2>
+<p><strong>Species diversity</strong> describes a community's biological complexity by combining two things: <strong>species richness</strong> ($S$), the number of species present, and <strong>relative abundance</strong>, the proportion of all individuals that belongs to each species. <strong>Evenness</strong> refers to how similar those proportions are. Diversity rises when there are more species and when individuals are spread more evenly among them.</p>
+<p>Two common measures use $p_i$, the proportion of individuals in species $i$:</p>
+<li><strong>Shannon index:</strong> $H' = -\sum p_i \ln p_i$. Higher values mean greater diversity.</li>
+<li><strong>Simpson's index of diversity:</strong> $1 - D = 1 - \sum p_i^2$. This approximates the probability that two randomly chosen individuals belong to <em>different</em> species.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p>Two forest plots each contain 100 trees from four species.</p>
+<p>| Plot | Oak | Maple | Beech | Birch | |---|---|---|---|---| | A | 25 | 25 | 25 | 25 | | B | 85 | 5 | 5 | 5 |</p>
+<p>Both have $S = 4$, but their diversity differs.</p>
+<p><strong>Plot A:</strong> Each $p_i = 0.25$.</p>
+$$1 - D = 1 - 4(0.25)^2 = 0.75$$
+$$H' = -4(0.25 \ln 0.25) \approx 1.39$$
+<p><strong>Plot B:</strong> The proportions are 0.85, 0.05, 0.05, and 0.05.</p>
+$$1 - D = 1 - [(0.85)^2 + 3(0.05)^2] = 0.27$$
+$$H' = -[0.85\ln 0.85 + 3(0.05 \ln 0.05)] \approx 0.59$$
+<p>Plot A is more diverse. In Plot B, two randomly chosen trees will often both be oaks.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A conservation team can protect only one of two meadows, each sampled with 100 plants. Meadow X has 3 species with counts of 34, 33, and 33. Meadow Y has 6 species with counts of 75, 5, 5, 5, 5, and 5. Which is more diverse?</p>
+<p><strong>Step 1: Compare richness.</strong> Y has twice as many species as X (6 versus 3).</p>
+<p><strong>Step 2: Account for abundance.</strong></p>
+$$X: \; 1 - D = 1 - [(0.34)^2 + 2(0.33)^2] \approx 0.67$$
+$$Y: \; 1 - D = 1 - [(0.75)^2 + 5(0.05)^2] = 0.43$$
+<p><strong>Step 3: Interpret.</strong> X has the higher Simpson diversity despite having fewer species, because one species dominates Y.</p>
+<p><strong>Step 4: Make the decision.</strong> A higher index does not automatically make X the better choice. If the goal is to preserve the greatest number of species, or if Y's uncommon plants are endangered, Y may deserve protection. Always check which species are present, and compare samples collected with similar methods and effort, since larger samples tend to reveal more rare species.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

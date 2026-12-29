@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ion Channel | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ion-channel">Ion Channel</h2>
+<p><strong>離子通道</strong>(ion channel)是嵌在細胞膜中的蛋白質,中央形成親水性孔道,讓特定離子(如 $Na^+$、$K^+$、$Ca^{2+}$、$Cl^-$)通過脂雙層。離子通道屬於<strong>被動運輸</strong>:離子順著電化學梯度(濃度差與電位差的合力)移動,通道本身不消耗 ATP。它有兩個重要特性:</p>
+<li><strong>選擇性</strong>:孔道的大小與內壁胺基酸的電荷,決定哪些離子能通過。</li>
+<li><strong>閘控</strong>:通道可開可關。<strong>電壓閘控通道</strong>回應膜電位變化,<strong>配體閘控通道</strong>回應神經傳導物質等分子的結合。</li>
+<p>在神經元中,靜止膜電位約為 $-70\ \text{mV}$,主要來自膜在靜止時對 $K^+$ 的通透性較高。動作電位則依賴電壓閘控通道依序開關。</p>
+<h3 id="範例-動作電位的過程">範例:動作電位的過程</h3>
+<li>刺激使膜電位由 $-70\ \text{mV}$ 上升至閾值(約 $-55\ \text{mV}$)。</li>
+<li>電壓閘控 $Na^+$ 通道迅速開啟,$Na^+$ 流入,膜<strong>去極化</strong>至約 $+30\ \text{mV}$。</li>
+<li>$Na^+$ 通道失活;較慢開啟的電壓閘控 $K^+$ 通道讓 $K^+$ 流出,膜<strong>再極化</strong>。</li>
+<li>$K^+$ 通道關閉較慢,造成短暫<strong>過極化</strong>,之後回到靜止電位。</li>
+<pre class="mermaid">flowchart LR
+    A["靜止電位 -70 mV"] --> B["達到閾值 -55 mV"]
+    B --> C["鈉通道開啟:去極化"]
+    C --> D["鈉通道失活、鉀通道開啟:再極化"]
+    D --> E["過極化"]
+    E --> F["恢復靜止電位"]</pre>
+<p><em>圖示:動作電位中電壓閘控通道的作用順序。</em></p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>問題:</strong> 河豚毒素(TTX)會阻斷電壓閘控 $Na^+$ 通道。若以 TTX 處理軸突,再給予原本足以引發動作電位的刺激,會發生什麼事?靜止電位是否明顯改變?</p>
+<p><strong>解題思路:</strong></p>
+<li><strong>找出受影響的元件:</strong> 只有電壓閘控 $Na^+$ 通道被阻斷。</li>
+<li><strong>判斷它負責哪個階段:</strong> 它負責動作電位快速上升的去極化。</li>
+<li><strong>推論結果:</strong> 刺激仍可造成局部的小幅去極化,但無法啟動「去極化 → 更多 $Na^+$ 通道開啟」的正回饋,因此不會產生動作電位,訊號也無法沿軸突傳遞。</li>
+<li><strong>檢查靜止電位:</strong> 靜止電位主要由 $K^+$ 滲漏通道決定,並由 $Na^+/K^+$ 幫浦維持離子梯度,所以大致不變。</li>
+<p><strong>延伸思考:</strong> 若改為阻斷電壓閘控 $K^+$ 通道,動作電位仍可產生,但再極化會變慢、持續時間延長。此時膜仍可藉 $Na^+$ 通道失活及滲漏通道逐漸恢復。解這類題目的關鍵是依序追問:哪種通道受影響?哪種離子朝哪個方向移動?膜電位因此如何改變?</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

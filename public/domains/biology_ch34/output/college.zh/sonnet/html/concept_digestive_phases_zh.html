@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digestive Phases | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="digestive-phases">Digestive Phases</h2>
+<p><strong>定义</strong></p>
+<p>消化期（digestive phases）是指进餐时胃液分泌和胃运动受神经与激素调控的三个阶段。它们按刺激来源的部位命名，在时间上相互重叠。</p>
+<p>| 阶段 | 触发刺激 | 主要机制 | 对胃的作用 | |---|---|---|---| | 头期 | 食物的色、香、味，咀嚼，甚至想到食物 | 迷走神经 | 兴奋，约占餐后胃酸分泌的 30% | | 胃期 | 胃壁扩张、肽和氨基酸、pH 升高 | 局部反射、迷走–迷走反射、胃泌素、组胺 | 兴奋，约占 60% | | 肠期 | 食糜进入十二指肠 | 肠–胃反射、促胰液素、胆囊收缩素（CCK） | 短暂兴奋后以抑制为主，约占 10% |</p>
+<p>以上比例是教材中的近似值。壁细胞主要受三种信号刺激：乙酰胆碱、胃泌素和组胺。D 细胞分泌的生长抑素则起“刹车”作用。</p>
+<p><strong>例题</strong></p>
+<p><em>问题：</em> 空腹时胃内 $\text{pH}\approx 2$。吃下一份牛排后，胃内 pH 暂时升至约 $5$。胃酸分泌会如何变化？</p>
+<p><em>分析：</em></p>
+<li>$\text{pH}=-\log_{10}[\text{H}^+]$，pH 从 2 升到 5，表示 $[\text{H}^+]$ 降为原来的 $1/1000$。原因是食物蛋白缓冲了胃酸。</li>
+<li>低 pH 对 G 细胞的抑制随之解除，D 细胞释放的生长抑素也减少。</li>
+<li>同时，肽类刺激 G 细胞，胃壁扩张激活神经反射。</li>
+<p><em>结论：</em> 胃酸分泌明显增强。随着缓冲能力耗尽、pH 回落，生长抑素释放增多，分泌又受到抑制。这是一个负反馈回路。</p>
+<p><strong>解题应用</strong></p>
+<p>分析此类问题时，可依次回答三问：刺激在哪里？信号走神经还是血液？结果是加速还是减慢？</p>
+<p><em>情境一：</em> 某患者的支配胃的迷走神经被切断。</p>
+<li>头期几乎消失，因为它完全依赖迷走神经。</li>
+<li>胃期减弱但不消失：局部反射和胃泌素仍能起作用。</li>
+<li>肠期的激素调节依然保留。</li>
+<p><em>情境二：</em> 高脂餐后，为什么饱腹感持续较久？ 脂肪进入十二指肠，促使其释放 CCK 等激素，从而延缓胃排空。这样，小肠有更充分的时间借助胆汁和胰脂肪酶消化脂肪。</p>
+<p><strong>自测：</strong> 只看到食物、尚未进食时，胃液为何已开始分泌？若此时使用阿托品（M 受体阻断剂），反应会怎样？</p>
+<p><strong>提示：</strong> 这属于头期。阿托品会削弱迷走神经对壁细胞等靶细胞的胆碱能刺激；但迷走神经对 G 细胞的作用主要由胃泌素释放肽（GRP）介导，因此不会被阿托品完全阻断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

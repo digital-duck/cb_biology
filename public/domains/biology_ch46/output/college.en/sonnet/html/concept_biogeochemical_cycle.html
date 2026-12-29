@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,21 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="biogeochemical-cycle">Biogeochemical Cycle</h2>
-<p>A biogeochemical cycle is the pathway by which a chemical element or compound moves through an ecosystem, passing between living organisms (the biotic pool) and nonliving reservoirs — atmosphere, rocks, soil, and water (the abiotic pool). The name itself describes the loop: bio- (organisms), geo- (Earth's crust and waters), and -chemical (the compound's chemical transformations along the way). Because matter on Earth is essentially fixed in quantity, elements like carbon, nitrogen, phosphorus, and water cannot be created or destroyed — they must be recycled indefinitely to sustain life. Each cycle involves reservoirs (places where the element accumulates, often for long periods) and fluxes (the processes that move it between reservoirs).</p>
-<p><strong>Worked example: the nitrogen cycle.</strong> Nitrogen gas ($\text{N}_2$) makes up 78% of the atmosphere, but most organisms cannot use it directly because the triple bond between the two nitrogen atoms is extremely stable. Specialized bacteria perform nitrogen fixation, converting $\text{N}_2$ into ammonia ($\text{NH}_3$), which plants can absorb. Other bacteria carry out nitrification, converting ammonia into nitrites ($\text{NO}_2^-$) and then nitrates ($\text{NO}_3^-$), the form most plants prefer. Plants assimilate nitrate into amino acids and proteins; animals obtain nitrogen by eating plants or other animals. When organisms die or excrete waste, decomposers break organic nitrogen back into ammonia (ammonification). Finally, denitrifying bacteria convert nitrates back into $\text{N}_2$ gas, returning it to the atmosphere and closing the loop. Notice that each step depends on a different group of microorganisms — remove any one group, and the cycle stalls.</p>
-<p><strong>Problem-solving application.</strong> Suppose a farmer notices that a field's soil nitrate levels are declining year after year despite normal rainfall. Applying cycle logic: possible causes include crop removal (harvested plants carry nitrogen off-site without returning it via decomposition), leaching (nitrate is water-soluble and washes below the root zone), or excess denitrification in waterlogged, low-oxygen soil. A student trained to think in terms of reservoirs and fluxes can diagnose which flux is disrupted — and propose a fix such as crop rotation with nitrogen-fixing legumes, improved drainage, or fertilizer timed to plant uptake — rather than guessing. This reservoir-and-flux framework transfers directly to the carbon, phosphorus, and water cycles, making it a general tool for analyzing environmental change.</p>
+<p>A <strong>biogeochemical cycle</strong> is the pathway by which a chemical element moves between living organisms (<em>bio</em>) and the nonliving rocks, soil, water and air (<em>geo</em>), changing chemical form along the way. Energy flows through an ecosystem and is eventually lost as heat, but atoms of carbon, nitrogen, phosphorus and other nutrients are reused.</p>
+<p>Each cycle can be modeled as <strong>pools</strong> (reservoirs that store an element) connected by <strong>fluxes</strong> (rates of transfer between pools). Carbon, nitrogen and sulfur have important atmospheric phases, so they can travel globally. Phosphorus has no significant gas phase. It moves mainly from weathering rock into soil, organisms, water and sediments, so it tends to cycle locally and is replenished slowly.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A forest soil holds 100 kg of plant-available nitrogen per hectare, and plants take up 80 kg per hectare each year. If the pool is at <strong>steady state</strong> (inputs equal outputs), how long does a nitrogen atom stay in it on average?</p>
+$$\text{residence time} = \frac{\text{pool size}}{\text{flux}} = \frac{100\ \text{kg/ha}}{80\ \text{kg/ha/yr}} = 1.25\ \text{yr}$$
+<p>This short residence time means the pool is replaced quickly. Plants depend on decomposers to keep returning nitrogen from dead material. If decomposition slows, as it does in cold or waterlogged soils, plant growth can become nitrogen-limited even when the total nitrogen in the soil is large.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> An undisturbed watershed receives 7 kg N/ha/yr from precipitation and nitrogen fixation and loses 3 kg N/ha/yr in streams and as gas. After clear-cutting, inputs stay the same but losses rise to 60 kg N/ha/yr. Find the net change in each case and explain the difference.</p>
+<p><strong>Solution:</strong> Net change equals inputs minus outputs.</p>
+<li>Before: $7 - 3 = +4$ kg N/ha/yr, so the ecosystem is slowly accumulating nitrogen.</li>
+<li>After: $7 - 60 = -53$ kg N/ha/yr, so it is rapidly losing nitrogen.</li>
+<p>With the trees gone, root uptake drops sharply. Decomposition continues, often faster in the warmer, wetter soil, and bacteria convert the released ammonium to nitrate ($\text{NO}_3^-$). Nitrate is negatively charged, binds poorly to soil particles and washes into streams. Experiments at Hubbard Brook Forest in New Hampshire demonstrated this effect.</p>
+<p><strong>Apply the strategy:</strong> To analyze any nutrient problem, identify the pools, quantify the fluxes, compare inputs with outputs, and ask which biological or physical process has changed. Here, replanting quickly and leaving vegetated strips along streams would help retain nitrogen.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

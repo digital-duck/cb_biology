@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arthropod Exoskeleton | Biology Ch28</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="arthropod-exoskeleton-節肢動物外骨骼">Arthropod Exoskeleton（節肢動物外骨骼）</h2>
+<h3 id="定義">定義</h3>
+<p>節肢動物（昆蟲、甲殼類、蛛形類等）的<strong>外骨骼</strong>，是由表皮細胞向外分泌形成的分層覆蓋物，兼具保護、支撐與防止失水的功能。它由外而內主要分為：</p>
+<li><strong>上表皮</strong>：極薄，不含幾丁質；昆蟲的上表皮含蠟質，是防水的關鍵。</li>
+<li><strong>外表皮</strong>：幾丁質與蛋白質交聯硬化（骨化），堅硬。</li>
+<li><strong>內表皮</strong>：同樣含幾丁質，但交聯少，較柔韌。</li>
+<p>幾丁質是 N-乙醯葡萄糖胺以 β-1,4 鍵連成的多醣。甲殼類常另沉積碳酸鈣以增加硬度。關節處的外表皮很薄或不連續，形成柔軟的關節膜；肌肉附著在外骨骼內側，牽動各節如槓桿般運動。</p>
+<p>外骨骼硬化後難以擴張，因此動物必須<strong>蛻皮</strong>才能長大：表皮先與舊殼分離，分泌新表皮並消化部分舊內表皮以回收原料；舊殼裂開脫落後，動物吸入空氣或水撐大柔軟的新殼，再使其硬化。此過程主要由蛻皮激素啟動。</p>
+<pre class="mermaid">flowchart LR
+    A["表皮與舊殼分離"] --> B["分泌新表皮並回收舊內表皮"]
+    B --> C["蛻去舊殼"]
+    C --> D["吸水或空氣使身體膨大"]
+    D --> E["新殼硬化"]
+    E --> F["組織生長填滿空間"]
+    F --> A</pre>
+<p><em>節肢動物的蛻皮週期：外形尺寸在新殼硬化前增大，組織則在之後逐漸填滿。</em></p>
+<h3 id="例題">例題</h3>
+<p><strong>問題：</strong> 某螃蟹蛻皮前殼寬 $50\ \text{mm}$，蛻皮後殼寬增加 $20\%$。若體形比例不變，體積約變為幾倍？</p>
+<p><strong>解：</strong> 新殼寬為 $50 \times 1.2 = 60\ \text{mm}$。體積與長度的三次方成正比：</p>
+$$\frac{V_2}{V_1} = (1.2)^3 \approx 1.73$$
+<p>體積增加約 $73\%$。但剛蛻皮時，增加的體積多半來自吸入的水，不代表有機組織立即增加了 $73\%$。</p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong> 某殺蟲劑會抑制幾丁質合成。為何它對幼蟲的效果通常遠勝於成蟲？</p>
+<p><strong>分析步驟：</strong></p>
+<li><strong>找出作用目標：</strong> 藥劑阻礙新表皮中幾丁質的形成，而非分解既有外骨骼。</li>
+<li><strong>連結生命週期：</strong> 幼蟲必須反覆蛻皮；多數昆蟲成蟲不再蛻皮。</li>
+<li><strong>推論結果：</strong> 幼蟲的新表皮脆弱，可能蛻皮失敗、破裂或脫水而死；成蟲的外骨骼已經形成，通常不會迅速死亡。</li>
+<p><strong>延伸判斷：</strong> 這類藥劑對人類的直接風險較低，因人體不合成幾丁質；但水蚤、蝦、蟹等非目標節肢動物仍可能受害。因此施用時應避免藥劑流入水域。解這類題目的關鍵是追問：「哪個階段正在製造新外骨骼？還有哪些生物依賴同一過程？」</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="osmosis">Osmosis</h2>
-<p>Osmosis is the net movement of water molecules across a semipermeable membrane, from a region of lower solute concentration to a region of higher solute concentration, until equilibrium is reached or a counteracting pressure stops the flow. A semipermeable membrane allows small molecules like water to pass freely but blocks larger solutes such as sugars, salts, or proteins. Because the solute cannot cross, water moves instead, diluting the more concentrated side. This process requires no metabolic energy — it is driven entirely by the random thermal motion of water molecules and the resulting difference in water concentration between the two sides.</p>
-<p><strong>Worked example.</strong> Picture a U-shaped tube divided by a semipermeable membrane. One side holds pure water; the other holds water with dissolved salt. Salt ions cannot cross the membrane, but water molecules can. On the salty side, solute particles occupy space and effectively lower the concentration of free water molecules compared to the pure-water side. Water therefore diffuses from the pure-water side into the salty side, raising the fluid level there. This continues until the hydrostatic pressure created by the rising column — called osmotic pressure — pushes water back at the same rate it enters, producing a stable equilibrium.</p>
-<p><strong>Problem-solving application.</strong> Osmosis explains familiar biological and everyday phenomena, and reasoning through it is mostly about tracking which side has more free water. Consider a red blood cell placed in three different fluids: pure water (hypotonic), a solution matching the cell's internal salt concentration (isotonic), and concentrated saltwater (hypertonic). In the hypotonic solution, water flows into the cell, which can swell and burst. In the isotonic solution, water moves equally in both directions, so the cell's volume stays stable — this is why intravenous saline solutions are carefully matched to blood's solute concentration. In the hypertonic solution, water flows out, causing the cell to shrink. The same logic applies to preserving food with salt or sugar: the high external solute concentration draws water out of bacterial and fungal cells, dehydrating and killing them. Whenever you see a concentration gradient across a membrane permeable only to water, predicting the direction of osmosis is simply a matter of identifying which side is more dilute — water always moves toward the more concentrated solution.</p>
+<p><strong>Osmosis</strong> is the net movement of water across a semipermeable membrane, one that passes water but blocks certain solutes, from higher water concentration (lower solute concentration) to lower water concentration (higher solute concentration). Molecules cross in both directions; osmosis is the <em>net</em> flow.</p>
+<p>The pressure that must be applied to the solution side to stop this flow from pure water is the <strong>osmotic pressure</strong>, $\Pi$. It follows from equating the chemical potential of water on both sides. For dilute solutions, this gives the <strong>van 't Hoff equation</strong>:</p>
+$$\Pi = iMRT$$
+<p>Here $i$ is the van 't Hoff factor (particles per formula unit), $M$ is the solute molarity, $R = 0.08314\ \text{L·bar/(mol·K)}$, and $T$ is the temperature in kelvin. Notice that $\Pi$ depends on the <em>number</em> of dissolved particles, not their identity. Between two solutions, water flows toward the one with the larger $iM$, assuming neither solute crosses and no external pressure is applied.</p>
+<pre class="mermaid">flowchart LR
+    A["Low solute (high water concentration)"] -->|"net water flow"| M["Semipermeable membrane"]
+    M --> B["High solute (low water concentration)"]</pre>
+<p><em>Net water movement through a membrane toward the side with more dissolved particles.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>Find the osmotic pressure of $0.15\ M$ NaCl at $37^\circ\text{C}$, assuming complete dissociation.</p>
+<p>NaCl yields $\text{Na}^+$ and $\text{Cl}^-$, so $i = 2$, and $T = 310\ \text{K}$.</p>
+$$\Pi = (2)(0.15)(0.08314)(310) \approx 7.7\ \text{bar}$$
+<p>This is more than seven times atmospheric pressure, from a fairly dilute salt solution.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A red blood cell has an internal concentration of about $0.30$ osmol/L (the product $iM$). What happens in $0.30\ M$ glucose versus $0.30\ M$ NaCl? Assume neither solute crosses the membrane.</p>
+<p><strong>Strategy:</strong> Compare $iM$ outside with $iM$ inside.</p>
+<li><strong>Glucose</strong> does not dissociate: $iM = (1)(0.30) = 0.30$. This matches the cell, so the solution is <strong>isotonic</strong> and there is no net water flow.</li>
+<li><strong>NaCl</strong> dissociates: $iM = (2)(0.30) = 0.60$. The solution is <strong>hypertonic</strong>, so water leaves and the cell shrinks.</li>
+<p>To estimate the final volume, treat the outside solution as very large and the cell's solute as trapped. Then $c_1V_1 = c_2V_2$:</p>
+$$V_2 = V_1\left(\frac{0.30}{0.60}\right) = 0.50\,V_1$$
+<p>The cell water roughly halves. A real cell's total volume shrinks less, because proteins and other solids occupy space that cannot be lost.</p>
+<p><strong>Check your reasoning:</strong> Equal molarity does not imply equal osmotic effect. Always count particles first.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

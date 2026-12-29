@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annual Rings | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="年轮">年轮</h2>
+<p><strong>定义</strong></p>
+<p>年轮是木本植物茎横切面上可见的同心环纹，由维管形成层的季节性活动形成。春季水分充足、温度适宜，形成层分裂旺盛，产生的木质部细胞<strong>大而壁薄</strong>，颜色较浅，称为<strong>早材</strong>（春材）。夏末至秋季生长放缓，细胞<strong>小而壁厚</strong>，颜色较深，称为<strong>晚材</strong>（秋材）。冬季形成层休眠，次年春季的早材紧贴上一年的晚材，形成清晰界线。因此，在温带地区，一圈早材加一圈晚材通常代表一年。</p>
+<pre class="mermaid">flowchart LR
+    A["春季：形成层活跃"] --> B["早材：细胞大、壁薄、色浅"]
+    B --> C["夏末秋季：生长放缓"]
+    C --> D["晚材：细胞小、壁厚、色深"]
+    D --> E["冬季：形成层休眠"]
+    E -->|次年春季| A</pre>
+<p><em>图：维管形成层的季节周期与年轮的形成。</em></p>
+<p><strong>示例分析</strong></p>
+<p>某树桩横切面从髓到树皮方向共有 40 条深色晚材带，最外一条紧邻树皮，树于冬季被砍伐。问：树龄多大？哪些年份生长条件较好？</p>
+<li><strong>计数</strong>：每条晚材带标志一个生长季结束，故该高度处的树龄约为 40 年。</li>
+<li><strong>修正</strong>：幼树长到取样高度需要时间。若在离地一定高度处取样，实际树龄应大于 40 年。</li>
+<li><strong>比较宽度</strong>：宽轮通常表示当年水分、温度或光照条件有利；窄轮可能源于干旱、低温、虫害或邻树遮荫。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：一棵树于 2020 年冬季被砍伐。从最外轮向内数，第 1 至第 5 轮的宽度依次为 3.1、2.9、0.8、1.0、2.7 mm。哪些年份可能遭遇胁迫？平均年半径增量是多少？</p>
+<p><strong>思路</strong>：</p>
+<li>冬季砍伐说明最外轮是完整的 2020 年年轮，向内依次为 2019、2018、2017、2016 年。</li>
+<li>2018 年（0.8 mm）和 2017 年（1.0 mm）明显偏窄，提示可能受到胁迫。</li>
+<li>平均增量为：</li>
+$$\bar{w}=\frac{3.1+2.9+0.8+1.0+2.7}{5}=2.1\ \text{mm/年}$$
+<li><strong>下结论要谨慎</strong>：仅凭一棵树不能断定发生了干旱。应对照气象记录，并检查同一地区的多棵树。若它们在同两年都出现窄轮，区域性气候原因就更可信。</li>
+<p>这种跨样本比对年轮宽度模式的方法称为<strong>交叉定年</strong>，是树轮年代学的基础。还需注意，许多热带树木因季节差异不明显，年轮模糊或不按年形成；有些树在一年内可能出现“假年轮”或缺失年轮。因此，数轮之前应先判断树种与生长环境。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

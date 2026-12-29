@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Posterior Pituitary | Biology Ch37</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="posterior-pituitary">Posterior Pituitary</h2>
+<p>The <strong>posterior pituitary</strong> (neurohypophysis) is an extension of the hypothalamus that stores two peptide hormones and releases them into the blood: <strong>antidiuretic hormone</strong> (ADH, also called vasopressin) and <strong>oxytocin</strong>. It does not synthesize them. Neurons with cell bodies in the hypothalamus (mainly the supraoptic and paraventricular nuclei) make the hormones, package them into vesicles, and transport them down their axons to terminals in the posterior pituitary. When these neurons fire action potentials, the terminals release the hormones by exocytosis.</p>
+<p>The two hormones have different main jobs:</p>
+<li><strong>ADH</strong> conserves water. It causes kidney collecting ducts to insert aquaporin-2 channels, so more water is reabsorbed and urine becomes more concentrated. Its main trigger is increased blood osmolarity; large drops in blood volume or pressure also stimulate it.</li>
+<li><strong>Oxytocin</strong> stimulates uterine contraction during labor and milk ejection during nursing.</li>
+<pre class="mermaid">flowchart LR
+  A[Hypothalamic neurons make ADH and oxytocin] --> B[Axonal transport]
+  B --> C[Storage in posterior pituitary terminals]
+  C --> D[Release into blood]
+  D --> E[ADH: kidneys retain water]
+  D --> F[Oxytocin: uterus and breasts contract]</pre>
+<p><em>Hormones are made in the hypothalamus but released from the posterior pituitary.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>A hiker goes several hours without water on a hot day. What happens to ADH and urine?</strong></p>
+<li>Sweat loses more water than salt, so blood osmolarity rises.</li>
+<li>Hypothalamic osmoreceptors detect the change, triggering thirst and increasing firing of ADH neurons.</li>
+<li>The posterior pituitary releases more ADH.</li>
+<li>Collecting ducts become more permeable to water, which moves by osmosis into the salty tissue of the kidney medulla.</li>
+<li>Urine volume falls and urine concentration rises.</li>
+<p>This is <strong>negative feedback</strong>: retaining water (and drinking) lowers osmolarity, which reduces further ADH release. ADH cannot replace lost water; it only limits additional loss.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>A patient produces 8 L of very dilute urine per day after a head injury. Is the problem in ADH release or in the kidney's response?</strong></p>
+<p><em>Strategy:</em> Give desmopressin, a synthetic ADH analog, and see whether the urine changes.</p>
+<li>If urine becomes concentrated, the kidneys can respond, so ADH was missing. This is <strong>central diabetes insipidus</strong> (now also called arginine vasopressin deficiency).</li>
+<li>If urine stays dilute, the kidneys are not responding. This is <strong>nephrogenic diabetes insipidus</strong> (arginine vasopressin resistance).</li>
+<p>The head injury suggests a central cause, and a strong response to desmopressin would support it. Damage to the pituitary stalk can interrupt axonal delivery even if the gland itself is intact.</p>
+<p><strong>Try it:</strong> Oxytocin causes uterine contractions, which push the baby against the cervix, which triggers more oxytocin release. Is this negative or positive feedback, and what ends the cycle? <em>(Positive feedback, because the response amplifies the stimulus; delivery ends it by removing the pressure on the cervix.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

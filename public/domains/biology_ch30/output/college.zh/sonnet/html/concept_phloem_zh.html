@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phloem | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phloem">Phloem</h2>
+<p><strong>定义</strong>：韧皮部（phloem）是植物体内运输有机物的维管组织，主要把光合产物（多以蔗糖形式）从<strong>源</strong>（输出糖的部位，如成熟叶）运到<strong>库</strong>（消耗或储存糖的部位，如根尖、果实、幼叶）。被子植物的韧皮部由四类细胞组成：</p>
+<li><strong>筛管分子</strong>：首尾相连成筛管，端壁为多孔的筛板。成熟时仍存活，但没有细胞核和液泡，以减小流动阻力。</li>
+<li><strong>伴胞</strong>：通过胞间连丝与筛管分子相连，为其提供蛋白质和能量，并常参与糖的装载。</li>
+<li><strong>韧皮薄壁细胞</strong>：负责储存和短距离运输。</li>
+<li><strong>韧皮纤维</strong>：提供机械支持，成熟后通常是死细胞。</li>
+<p>运输机制可用<strong>压力流动假说</strong>解释：源端把蔗糖装入筛管，使水势降低，水从邻近的木质部渗入，膨压升高；库端卸出蔗糖，水随之流出，膨压降低。两端的压力差推动汁液整体流动。</p>
+<p><strong>例题</strong>：给某植株的一片成熟叶提供 $^{14}\text{CO}_2$。在叶下方茎上相距 $30\ \text{cm}$ 的 A、B 两点检测放射性，B 点比 A 点晚 $20$ 分钟出现信号。求运输速率，并判断这是否只靠扩散。</p>
+<p><strong>解</strong>：</p>
+$$v=\frac{30\ \text{cm}}{20\ \text{min}}=1.5\ \text{cm/min}=0.9\ \text{m/h}$$
+<p>蔗糖在水中扩散 $30\ \text{cm}$ 需要数年，远慢于 $20$ 分钟，因此必定存在整体流动。这一速率也在韧皮部运输的常见范围（约 $0.3$–$1.5\ \text{m/h}$）之内。</p>
+<p><strong>解题应用</strong>：将一棵果树某枝条基部的树皮环割一圈（去除韧皮部，保留木质部）。该枝条上有叶和果实，会发生什么？</p>
+<p>分析时按三步思考：</p>
+<li><strong>找源和库</strong>：枝上的叶是源；果实和树根都是库。</li>
+<li><strong>看通路</strong>：环割切断了该枝与树根之间的韧皮部，但木质部完好，水和无机盐仍能上运。</li>
+<li><strong>推结果</strong>：叶制造的糖无法下运，在切口<strong>上方</strong>积累，使该处膨大；枝上果实分到的糖增多，往往长得更大。</li>
+<p>因此，果农有时对枝条做适度环割以增产。但若在<strong>主干</strong>上做完整且无法愈合的环割，根系会因长期得不到糖而衰亡，最终整株死亡。</p>
+<p><strong>易错提醒</strong>：韧皮部的运输方向由源和库的位置决定，并非总是“向下”。例如早春时，储藏根是源，新芽是库，糖便向上运输。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

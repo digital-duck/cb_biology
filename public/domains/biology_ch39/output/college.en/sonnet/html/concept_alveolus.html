@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alveolus | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alveolus">Alveolus</h2>
+<p>An <strong>alveolus</strong> (plural <em>alveoli</em>) is a tiny, thin-walled air sac at the end of the respiratory tree, where gas exchange between air and blood occurs. Human lungs contain roughly 300–500 million of them, providing about $70\ \text{m}^2$ of surface. Each is wrapped in pulmonary capillaries. <strong>Type I cells</strong> form most of the thin wall, <strong>type II cells</strong> secrete <strong>surfactant</strong> (a lipid–protein mixture that lowers surface tension), and macrophages remove debris.</p>
+<p>Gases cross the barrier, about $0.5\ \mu\text{m}$ thick, by passive diffusion down partial pressure gradients. Oxygen moves from alveolar air ($P_{O_2} \approx 100$ mmHg) into arriving blood ($\approx 40$ mmHg). Carbon dioxide moves the opposite way (from about 46 to 40 mmHg). Fick's law summarizes what controls the diffusion rate:</p>
+$$\text{Rate} \propto \frac{A \times \Delta P}{T}$$
+<p>where $A$ is surface area, $\Delta P$ is the partial pressure difference, and $T$ is barrier thickness.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> Emphysema destroys alveolar walls. A patient's surface area falls from $70$ to $35\ \text{m}^2$, and barrier thickness and gradient are initially unchanged. What happens to oxygen diffusion? What gradient would restore it?</p>
+<p><strong>Solution:</strong> Rate is proportional to $A$, so halving the area <strong>halves the rate</strong>. To restore it, $\Delta P$ must double, from $100 - 40 = 60$ mmHg to $120$ mmHg. With blood still arriving at 40 mmHg, alveolar $P_{O_2}$ would need to be $160$ mmHg. This explains why supplemental oxygen, which raises alveolar $P_{O_2}$, can help.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Why do very premature infants, who often lack surfactant, struggle to breathe?</p>
+<p><strong>Approach:</strong> Trace the missing substance to its effect, then to the variables in Fick's law.</p>
+<li>The moist lining of each alveolus has surface tension, which pulls the wall inward.</li>
+<li>Without enough surfactant, this pull is much stronger, especially in small alveoli, and many collapse.</li>
+<li>Collapsed alveoli take little part in gas exchange, so the effective area $A$ falls.</li>
+<li>Poorly ventilated alveoli also have a lower $P_{O_2}$, reducing $\Delta P$ for the blood passing them.</li>
+<p><strong>Interpretation:</strong> Oxygen uptake drops, while the infant must work much harder to reopen alveoli with each breath. Treatment therefore includes delivering surfactant into the airways and providing positive airway pressure to hold alveoli open.</p>
+<p><strong>Strategy to reuse:</strong> For any gas exchange problem, ask which variable has changed: area, pressure gradient, or thickness. For example, fluid in pulmonary edema and scar tissue in fibrosis both lengthen the diffusion path (larger $T$), slowing oxygen uptake.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antibody Classes | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antibody-classes">Antibody Classes</h2>
+<p><strong>抗体类别</strong>（同种型，isotype）是按免疫球蛋白<strong>重链恒定区</strong>划分的五种类型：IgM、IgG、IgA、IgD、IgE，对应的重链分别为 μ、γ、α、δ、ε。抗体的基本单位由两条重链和两条轻链组成，呈 Y 形。可变区决定“识别什么抗原”，重链恒定区决定“结合后做什么”。B 细胞发生<strong>类别转换</strong>时，抗原特异性保持不变，效应功能随之改变。</p>
+<p>| 类别 | 主要结构 | 关键功能 | |---|---|---| | IgM | 分泌型多为五聚体 | 初次应答最先分泌；强力激活补体 | | IgG | 单体 | 血清中含量最高；中和、调理作用；可通过胎盘 | | IgA | 血清中多为单体，分泌液中多为二聚体 | 保护黏膜；存在于唾液、泪液和母乳中 | | IgD | 单体 | 主要作为初始 B 细胞表面受体 | | IgE | 单体 | 结合肥大细胞和嗜碱性粒细胞；参与过敏和抗寄生虫免疫 |</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 新生儿血液中检出抗弓形虫 IgG 和 IgM。哪一项更能说明婴儿自身发生了感染？</p>
+<p><strong>分析：</strong></p>
+<li>IgG 可通过胎盘，因此婴儿体内的 IgG 可能完全来自母亲。</li>
+<li>IgM 通常不能通过胎盘，因此它很可能由胎儿或新生儿自己产生。</li>
+<p><strong>结论：</strong> IgM 阳性提示先天性感染，但可能出现假阳性，需进一步检测确认。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到抗体题，可依次追问：<strong>在哪里？何时出现？需要完成什么任务？</strong></p>
+<p><strong>练习 1：</strong> 患者甲的某病毒特异性 IgM 高、IgG 低；患者乙的 IgM 阴性、IgG 高。如何解释？</p>
+<p><strong>解答：</strong> 甲很可能处于近期初次感染的早期。乙更可能有既往感染或接种史。单次结果不能完全确定时间，可在 2～4 周后复查，观察 IgG 是否明显上升。</p>
+<p><strong>练习 2：</strong> 婴儿出生时，某种母源 IgG 的相对水平为 100。设半衰期为 21 天，且婴儿尚未自行产生该抗体，第 63 天还剩多少？</p>
+<p><strong>解答：</strong> 63 天等于 3 个半衰期：</p>
+$$100\times\left(\frac{1}{2}\right)^{63/21}=12.5$$
+<p>即只剩初始水平的 12.5%。这说明胎盘传递提供的是<strong>暂时的被动免疫</strong>。</p>
+<p><strong>练习 3：</strong> 要设计一种主要阻止病原体附着于肠黏膜的口服疫苗，应重点检测哪类抗体？</p>
+<p><strong>解答：</strong> 应重点检测分泌型 IgA。它能被转运到黏膜表面，在病原体侵入组织之前将其中和；仅测血清 IgG 不足以反映黏膜保护情况。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

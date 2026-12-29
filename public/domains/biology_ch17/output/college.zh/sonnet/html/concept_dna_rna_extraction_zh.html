@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Rna Extraction | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-rna-extraction">Dna Rna Extraction</h2>
+<p><strong>核酸提取</strong>是把 DNA 或 RNA 从细胞的其他成分中分离出来的技术，通常分为三步：</p>
+<li><strong>裂解</strong>：用去垢剂（如 SDS）溶解细胞膜和核膜。植物、真菌和细菌还需研磨或用酶破坏细胞壁。</li>
+<li><strong>清除杂质</strong>：蛋白酶 K 降解蛋白质。提取 DNA 时加 RNA 酶去除 RNA，提取 RNA 时则用 DNA 酶去除 DNA。</li>
+<li><strong>纯化回收</strong>：让核酸结合到硅胶膜柱上，洗去杂质后洗脱；或用乙醇（异丙醇）在盐存在下使核酸沉淀。</li>
+<p>RNA 比 DNA 更易降解，而 RNA 酶非常稳定且无处不在。因此提取 RNA 时常用异硫氰酸胍使蛋白质（包括 RNA 酶）迅速变性，并使用无 RNA 酶的耗材，在低温下操作。</p>
+<h3 id="例题">例题</h3>
+<p>从 $1\times10^7$ 个二倍体人类细胞中提取 DNA，最终得到 $100\ \mu\text{L}$ 溶液。稀释 10 倍后测得 $A_{260}=0.90$，$A_{280}=0.49$。求产率和纯度。</p>
+<p>已知光程为 1 cm 时，$A_{260}=1$ 约相当于双链 DNA $50\ \mu\text{g/mL}$（RNA 约为 $40\ \mu\text{g/mL}$）。</p>
+<li><strong>浓度</strong>：$0.90\times50\times10=450\ \mu\text{g/mL}$</li>
+<li><strong>总量</strong>：$450\ \mu\text{g/mL}\times0.100\ \text{mL}=45\ \mu\text{g}$</li>
+<li><strong>产率</strong>：每个细胞约含 6.6 pg DNA，理论总量为 $66\ \mu\text{g}$，故产率为 $45/66\approx68\%$。</li>
+<li><strong>纯度</strong>：$A_{260}/A_{280}=0.90/0.49\approx1.84$，接近纯 DNA 的典型值 1.8（纯 RNA 约为 2.0）。</li>
+<h3 id="解题应用-诊断失败的提取">解题应用：诊断失败的提取</h3>
+<p>分析问题时，应把异常现象对应到具体步骤：</p>
+<p>| 现象 | 可能原因 | 改进措施 | |---|---|---| | 产率很低 | 裂解不充分 | 加强研磨，延长消化时间 | | $A_{260}/A_{280}$ 明显低于 1.8 | 蛋白质或苯酚残留 | 重新纯化，检查蛋白酶消化 | | $A_{260}/A_{230}$ 明显低于 2.0 | 胍盐等残留 | 增加洗涤次数 | | DNA 样品比值接近 2.0 | 可能混有 RNA | RNA 酶处理后再纯化 | | RNA 电泳呈弥散条带 | RNA 已降解 | 严格防控 RNA 酶污染 |</p>
+<p>注意，吸光度无法区分 DNA、RNA 和游离核苷酸。所以酶解后必须去除降解产物，否则浓度仍会被高估。判断核酸是否完整，还需借助凝胶电泳。</p>
+<p><strong>练习</strong>：某 RNA 样品稀释 20 倍后 $A_{260}=0.25$，原液浓度是多少？若反转录需要 $1\ \mu\text{g}$ RNA，应取多少体积？（答案：$200\ \mu\text{g/mL}$；$5\ \mu\text{L}$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somites And Notochord | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="somites-and-notochord">Somites And Notochord</h2>
+<p>The <strong>notochord</strong> is a flexible rod of mesoderm running along the midline of chordate embryos. It helps define the head-to-tail body axis, stiffens the embryo, and secretes signals such as <strong>Sonic hedgehog (Shh)</strong> that pattern neighboring tissues. <strong>Somites</strong> are paired blocks of <em>paraxial</em> mesoderm that form on either side of the notochord and neural tube, one pair at a time, from head to tail.</p>
+<p>Each somite subdivides according to the signals it receives:</p>
+<li><strong>Sclerotome</strong> (ventral, near the notochord) forms vertebrae and ribs.</li>
+<li><strong>Dermomyotome</strong> (dorsal) forms skeletal muscle of the trunk and limbs, plus dermis of the back.</li>
+<p>The notochord does <em>not</em> become the bony vertebrae. It largely disappears within them but persists as the <strong>nucleus pulposus</strong>, the gel-like center of each intervertebral disc.</p>
+<pre class="mermaid">flowchart TD
+    N[Notochord] -->|Shh signal| SC[Sclerotome]
+    N -->|persists as| NP[Nucleus pulposus]
+    P[Paraxial mesoderm] --> S[Somite]
+    S --> SC
+    S --> DM[Dermomyotome]
+    SC --> V[Vertebrae and ribs]
+    DM --> M[Skeletal muscle]
+    DM --> D[Dermis of back]</pre>
+<p><em>The notochord signals to the somite and also contributes directly to the intervertebral discs.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A chick embryo adds one somite pair about every 90 minutes. If it has 10 pairs now, how many will it have in 6 hours?</p>
+<li>Convert the time: $6 \text{ h} = 360 \text{ min}$.</li>
+<li>Count the new pairs: $360 / 90 = 4$.</li>
+<li>Add them: $10 + 4 = 14$ pairs.</li>
+<p>Because somites appear so regularly, counting them is a more reliable way to stage an embryo than clock time, since temperature changes the speed of development.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher grafts a second notochord beside the <em>dorsal</em> part of a newly formed somite. Predict the outcome.</p>
+<p><strong>Reasoning:</strong> A young somite's cells are not yet committed, so their fate depends on position relative to signal sources. Shh promotes sclerotome identity. The graft exposes dorsal cells, which would normally form dermomyotome, to high levels of Shh.</p>
+<p><strong>Prediction:</strong> Those cells should switch toward sclerotome, producing extra cartilage at the expense of muscle and dermis.</p>
+<p><strong>Try this:</strong> Each vertebra forms from the posterior half of one sclerotome fused with the anterior half of the next. This is called <strong>resegmentation</strong>. Muscles do not split this way. Why is that useful?</p>
+<p><strong>Answer:</strong> The offset lets a muscle from one somite span the joint between two vertebrae, so contraction can bend the backbone.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xylem | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="xylem">Xylem</h2>
+<p><strong>木质部（xylem）</strong>是维管植物的输导组织，把根吸收的水和无机盐运往全株。它主要包括：</p>
+<li><strong>导管分子</strong>：端壁穿孔，首尾相连成管，输水效率高，主要见于被子植物。</li>
+<li><strong>管胞</strong>：细长，经纹孔传水，效率较低，但气泡较难扩散。</li>
+<li><strong>木薄壁细胞</strong>：活细胞，负责储藏和横向运输。</li>
+<li><strong>木纤维</strong>：许多植物中还有，主要起支持作用。</li>
+<p>导管分子和管胞成熟后是死细胞，中空的细胞腔便于水流通过，木质化的细胞壁可防止负压下塌陷。</p>
+<p>水的上升主要靠<strong>内聚力–张力机制</strong>：叶片蒸腾使叶肉细胞壁的水面产生张力；水分子间的内聚力使水柱保持连续；水与细胞壁间的附着力有助于抵抗回落。整个过程由太阳能驱动蒸发，植物不为提水本身直接消耗ATP。水总是从水势（$\Psi$）高处流向低处。</p>
+<pre class="mermaid">flowchart LR
+    A["土壤水<br/>水势最高"] --> B["根毛吸水"]
+    B --> C["根部木质部"]
+    C --> D["茎部木质部"]
+    D --> E["叶肉细胞壁"]
+    E --> F["大气<br/>水势最低"]</pre>
+<p><em>水沿水势梯度从土壤经木质部进入大气。</em></p>
+<h3 id="例题">例题</h3>
+<p>某时刻测得：土壤 $\Psi=-0.3$ MPa，根 $-0.6$ MPa，叶 $-1.5$ MPa，大气 $-70$ MPa。水向哪里流动？哪一步水势降幅最大？</p>
+<p><strong>解：</strong>水势依次降低（$-0.3>-0.6>-1.5>-70$），所以水的流向是土壤→根→叶→大气。叶到大气的降幅为 $-1.5-(-70)=68.5$ MPa，远大于其他各步。这里正是气孔发挥调节作用的位置。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>两种植物的导管半径分别为 $40\ \mu m$ 和 $10\ \mu m$。在长度、压强梯度和液体黏度相同时，单根导管的流量相差多少？干旱或冰冻环境下应如何权衡？</p>
+<p><strong>分析：</strong>根据泊肃叶定律，理想圆管的流量 $Q\propto r^4$，因此</p>
+$$\frac{Q_{40}}{Q_{10}}=\left(\frac{40}{10}\right)^4=256$$
+<p>粗导管的输水能力远高于细导管，但在冻融时更容易形成气泡、造成<strong>栓塞</strong>，使水柱中断。干旱引起的栓塞则主要取决于纹孔膜的结构，不能只凭管径判断。因此，水分充足时粗导管有利于快速生长；易冻环境中细管道更安全。</p>
+<p><strong>解题要点：</strong>判断流向时比较水势；比较输水能力时注意半径的四次方；评价适应性时同时考虑效率与安全。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

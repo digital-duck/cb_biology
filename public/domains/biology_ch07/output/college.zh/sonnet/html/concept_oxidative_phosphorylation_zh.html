@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oxidative Phosphorylation | Biology Ch07</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="oxidative-phosphorylation">Oxidative Phosphorylation</h2>
+<p><strong>氧化磷酸化</strong>是指电子传递链与化学渗透相偶联、合成 ATP 的过程。在真核细胞中，它发生在线粒体内膜上，分为两步：</p>
+<li><strong>电子传递</strong>：NADH 和 FADH₂ 将电子交给电子传递链，电子最终传给 O₂ 生成水。释放的能量驱动复合体 I、III、IV 把 H⁺ 从基质泵入膜间隙。</li>
+<li><strong>化学渗透</strong>：H⁺ 顺电化学梯度经 ATP 合酶流回基质，驱动 ADP 与 Pᵢ 结合生成 ATP。</li>
+<p>两步之间的“纽带”是质子梯度。葡萄糖有氧分解产生的 ATP 中，约 90% 来自这一过程。</p>
+<h3 id="例题-一分子葡萄糖能产生多少-atp">例题：一分子葡萄糖能产生多少 ATP？</h3>
+<p>糖酵解、丙酮酸氧化和柠檬酸循环共产生 10 个 NADH、2 个 FADH₂，另有 4 个 ATP（含等价的 GTP）来自底物水平磷酸化。按每个 NADH 约生成 2.5 个 ATP、每个 FADH₂ 约生成 1.5 个 ATP 计算：</p>
+$$10 \times 2.5 + 2 \times 1.5 = 28\ \text{ATP}$$
+<p>总产量约为 $28 + 4 = 32$ 个，氧化磷酸化占 $28/32 \approx 88\%$。</p>
+<p>FADH₂ 产量较低，是因为它的电子从复合体 II 进入传递链，绕过了复合体 I，泵出的 H⁺ 较少。同理，若糖酵解产生的 2 个胞质 NADH 经甘油-3-磷酸穿梭把电子交给 FAD，总产量会降至约 30 个。</p>
+<h3 id="解题应用-判断抑制剂的作用位点">解题应用：判断抑制剂的作用位点</h3>
+<p><strong>问题</strong>：向正在呼吸的线粒体悬液（底物和 ADP 充足）中分别加入下列物质，O₂ 消耗和 ATP 合成如何变化？</p>
+<p><strong>分析方法</strong>：先找出被阻断的环节，再推断质子梯度的变化，最后判断对电子传递的影响。</p>
+<p>| 物质 | 作用 | 质子梯度 | O₂ 消耗 | ATP 合成 | |---|---|---|---|---| | 氰化物 | 阻断复合体 IV | 减弱 | 下降 | 下降 | | 寡霉素 | 堵塞 ATP 合酶的质子通道 | 增大 | 下降 | 下降 | | 2,4-二硝基苯酚（DNP） | 使 H⁺ 绕过 ATP 合酶漏回基质 | 减弱 | 上升 | 下降 |</p>
+<p>关键在寡霉素：它并不直接作用于电子传递链，但 H⁺ 无法回流，梯度升高，继续泵质子变得越来越困难，电子传递随之减慢。</p>
+<p><strong>进一步推理</strong>：加入寡霉素后再加 DNP，会怎样？DNP 为 H⁺ 提供了另一条回流通路，梯度下降，O₂ 消耗回升；但 ATP 合酶仍被堵塞，氧化磷酸化的 ATP 合成不会恢复。此时燃料氧化释放的能量主要以热的形式散失。</p>
+<p><strong>自测</strong>：棕色脂肪细胞的线粒体内膜富含解偶联蛋白 UCP1。请用同样的思路解释它为什么有助于新生儿保暖。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

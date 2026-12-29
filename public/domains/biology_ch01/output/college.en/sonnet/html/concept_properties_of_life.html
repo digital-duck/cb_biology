@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="properties-of-life">Properties Of Life</h2>
-<p>Biologists recognize that no single trait uniquely identifies life; instead, living organisms share a cluster of eight interlocking characteristics. An entity is considered alive if it exhibits: (1) cellular organization — composed of one or more cells; (2) metabolism — the chemical processes that convert energy and matter to sustain the organism; (3) homeostasis — maintaining stable internal conditions despite external change; (4) growth and development — an increase in size or complexity following a genetically directed pattern; (5) reproduction — producing offspring, whether asexually or sexually; (6) response to stimuli — detecting and reacting to environmental change; (7) heredity — transmitting genetic information via DNA or RNA; and (8) evolutionary adaptation — populations changing over generations in response to selective pressures.</p>
-<p>A virus illustrates why all eight properties matter together, not individually. A virus has genetic material (heredity) and can evolve, but it has no cells, no metabolism of its own, and cannot reproduce without hijacking a host cell's machinery. Because it fails several criteria, biologists classify viruses as non-living particles rather than organisms — even though they blur the boundary. Compare this to a bacterium: it maintains its own metabolism, regulates its internal chemistry (homeostasis), grows, divides (reproduction), responds to nutrients or toxins, and adapts across generations via mutation and selection. It satisfies all eight, so it is unambiguously alive.</p>
-<p>This checklist approach is a genuine problem-solving tool, not just a definition to memorize. Suppose you're handed a description of an unfamiliar entity — say, a synthetic self-replicating nanostructure that copies itself using an external energy source but has no internal metabolic regulation and cannot evolve independently. Working through the list systematically: does it have cells? Does it regulate its own internal state? Can its lineage undergo heritable variation and selection? Answering these questions one by one, rather than relying on intuition, is exactly how biologists resolve edge cases like viruses, prions, and even hypothetical astrobiology samples returned from other planets.</p>
-<p>This same diagnostic habit — testing a candidate against a fixed set of necessary criteria rather than a single defining feature — reappears throughout biology and other sciences whenever a category has fuzzy boundaries, such as classifying a species or determining whether a chemical reaction is truly autocatalytic.</p>
+<p>Biologists define a living organism by a set of shared characteristics. No single trait is enough: a crystal is highly ordered and a flame consumes fuel and grows, yet neither is alive. An organism shows all eight of these properties at some level or at some point in its life cycle or species history.</p>
+<p>| Property | Meaning | |---|---| | Order | Organized structure built from one or more cells | | Sensitivity | Response to stimuli such as light, touch, or chemicals | | Reproduction | Production of new organisms using inherited DNA | | Growth and development | Increase in size and change in form, directed by genes | | Regulation | Coordination of internal functions, such as nutrient transport | | Homeostasis | Maintenance of fairly stable internal conditions | | Energy processing | Capture and use of energy through metabolism | | Adaptation | Populations becoming better suited to their environment through natural selection over generations |</p>
+<p>Regulation is the broad coordination of body processes. Homeostasis is the specific result of keeping variables such as temperature or pH within a workable range. Adaptation applies to populations, not to an individual adjusting during its lifetime.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Is a dry bean seed alive?</strong> It seems inactive, but examine the evidence. It is made of cells (order) and carries DNA from its parents. Its metabolism is extremely slow but not necessarily absent. When it receives water and suitable warmth, it responds by germinating, breaks down stored starch for energy, and develops into a plant that can reproduce. A viable seed is therefore <strong>alive but dormant</strong>. A roasted bean still has much of its structure, but it has permanently lost the ability to carry out these processes, so it is no longer alive.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose a probe finds microscopic blobs in water from an icy moon. They move, grow larger, and split in two. Are they alive?</p>
+<p>Do not decide yet, because oil droplets can do all three through purely physical processes. Instead, turn the missing properties into tests:</p>
+<li><strong>Energy processing:</strong> Do the blobs consume a nutrient and release waste faster than a heat-sterilized control?</li>
+<li><strong>Homeostasis:</strong> Does internal pH stay stable when external pH changes slightly?</li>
+<li><strong>Order and reproduction:</strong> Is there an organized boundary and heritable information passed to "offspring"?</li>
+<li><strong>Adaptation:</strong> Over many generations under stress, do inherited variants that survive better become more common?</li>
+<p>A strong answer separates observations from conclusions. Movement is an observation, but it shows sensitivity only if it changes consistently in response to a stimulus.</p>
+<p><strong>Try it:</strong> A virus has genetic information and evolves. Which properties does it lack outside a host cell? It has no cells and carries out no metabolism of its own, and it cannot reproduce independently. This is why most introductory courses classify viruses as nonliving, although their status is still debated.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

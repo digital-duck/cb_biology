@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vasoconstriction Vasodilation | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="vasoconstriction-vasodilation">Vasoconstriction Vasodilation</h2>
+<p><strong>血管收缩</strong>（vasoconstriction）是指血管壁平滑肌收缩，使管腔变窄；<strong>血管舒张</strong>（vasodilation）是指平滑肌松弛，使管腔变宽。二者主要发生在小动脉，用来调节血压和各器官的血流分配。</p>
+<p>关键在于半径的影响极大。层流条件下，血管阻力近似满足泊肃叶定律：</p>
+$$R=\frac{8\eta L}{\pi r^4},\qquad Q=\frac{\Delta P}{R}$$
+<p>其中 $\eta$ 为血液黏度，$L$ 为血管长度，$r$ 为半径，$Q$ 为流量，$\Delta P$ 为血管两端压差。因此在其他条件不变时，$Q\propto r^4$。</p>
+<p>调节信号主要有三类：</p>
+<li><strong>神经</strong>：交感神经释放去甲肾上腺素，作用于 $\alpha_1$ 受体，引起收缩。</li>
+<li><strong>激素</strong>：血管紧张素 II 和抗利尿激素促进收缩；肾上腺素作用于 $\beta_2$ 受体时引起舒张。</li>
+<li><strong>局部因素</strong>：组织缺氧，$\mathrm{CO_2}$、$\mathrm{H^+}$、腺苷增多，以及内皮释放的一氧化氮（NO），都促进舒张。</li>
+<h3 id="例题">例题</h3>
+<p>某小动脉半径减小 20%，压差不变，流量如何变化？</p>
+<p><strong>解</strong>：新半径为 $0.8r$，故</p>
+$$\frac{Q_2}{Q_1}=(0.8)^4\approx 0.41$$
+<p>流量降至原来的约 41%，即减少约 59%。可见半径的小幅变化就能显著改变血流。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：一名学生在运动。请判断骨骼肌与消化道的血管变化，并解释血压为何不会因肌肉血管大量舒张而骤降。</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>看局部需求</strong>：活动肌肉耗氧增加，$\mathrm{CO_2}$、$\mathrm{H^+}$ 和腺苷积累，使肌肉小动脉舒张。</li>
+<li><strong>看全身调节</strong>：交感神经兴奋，使消化道和肾脏血管收缩。活动肌肉中的局部舒张信号能抵消大部分交感收缩作用。</li>
+<li><strong>看血压关系</strong>：平均动脉压近似为 $\text{MAP}\approx CO\times TPR$（心输出量 × 总外周阻力）。肌肉血管舒张使 $TPR$ 下降，但心输出量大幅上升，内脏血管收缩又限制了 $TPR$ 的降幅，所以血压得以维持，通常还略有升高。</li>
+<p><strong>结论</strong>：血液被重新分配，优先供应活动肌肉。</p>
+<p><strong>解题提示</strong>：遇到类似问题，先区分“局部”还是“全身”。单个器官的小动脉舒张，主要增加该器官的血流；全身广泛舒张则会明显降低血压，过敏性休克就是典型例子。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

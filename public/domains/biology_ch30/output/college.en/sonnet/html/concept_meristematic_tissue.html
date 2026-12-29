@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="meristematic-tissue">Meristematic Tissue</h2>
-<p>Plants, unlike most animals, cannot relocate to escape a bad environment, so they grow continuously toward light, water, and nutrients throughout their lives. This lifelong growth is possible because plants retain pockets of unspecialized, actively dividing cells called <strong>meristematic tissue</strong>. Meristems are located at specific sites — the tips of roots and shoots (apical meristems), the girth-increasing cylinders in woody stems (lateral meristems, such as the vascular cambium and cork cambium), and the bases of grass leaves and stem nodes (intercalary meristems). Meristematic cells are small, thin-walled, densely cytoplasmic, and lack large vacuoles; critically, they are undifferentiated — capable of dividing by mitosis to produce daughter cells that either remain meristematic or differentiate into permanent tissues like xylem, phloem, or epidermis.</p>
-<p><strong>Worked example.</strong> Consider a corn seedling. Its root and shoot apical meristems drive primary growth — lengthening the plant. If you mark two points 1 cm apart just behind a root tip and check again after 24 hours, the marked segment nearest the tip has stretched far more than the segment farther away. This is because cell division at the apical meristem produces new cells continuously, and the region just behind the meristem (the zone of elongation) is where those cells expand. The meristem itself doesn't get longer — it stays a self-renewing source, like a factory that always retains workers while shipping finished products downstream.</p>
-<p><strong>Problem-solving application.</strong> Suppose a horticulturist wants to clone a rare orchid using tissue culture. Which tissue should be sampled to maximize the chance of generating a fully regenerated plant, and why? The correct choice is meristematic tissue from a shoot tip, because these cells are undifferentiated and retain the developmental flexibility (totipotency-adjacent capacity) to divide rapidly and give rise to all cell types needed to reconstruct roots, stems, and leaves. Sampling mature leaf tissue instead would largely fail, since those cells are terminally differentiated and divide slowly or not at all. This principle — that regeneration and continued growth require a reservoir of dividing, unspecialized cells — also explains why pruning a hedge just above a node (near intercalary or axillary meristems) stimulates new branching, while cutting through the middle of mature, differentiated stem tissue does not.</p>
+<p><strong>Meristematic tissue</strong> is plant tissue made of undifferentiated or incompletely differentiated cells that divide repeatedly and supply the new cells for growth. It is located in regions called <strong>meristems</strong>. Its cells are typically small, with thin primary walls, dense cytoplasm, relatively large nuclei, and small vacuoles. When a meristematic cell divides, some daughter cells remain in the meristem and keep it supplied, while others are displaced, enlarge, and differentiate.</p>
+<p>Meristems are classified by location:</p>
+<p>| Meristem | Location | Result of its activity | |---|---|---| | Apical | Tips of roots and shoots | Increase in length (primary growth) | | Lateral (vascular cambium, cork cambium) | Cylinders within stems and roots | Increase in girth (secondary growth) | | Intercalary | Near nodes or leaf bases, notably in grasses | Regrowth and elongation away from the tip |</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A student examines a stained onion root tip and counts 200 cells in the meristem, of which 30 are in mitosis. The <strong>mitotic index</strong> is the fraction of cells undergoing mitosis:</p>
+$$\text{Mitotic index} = \frac{30}{200} \times 100\% = 15\%$$
+<p>If one full cell cycle in this tissue takes about 20 hours, the time spent in mitosis can be estimated as</p>
+$$0.15 \times 20 \text{ h} = 3 \text{ h}$$
+<p>This estimate assumes that all the counted cells are actively cycling and are at random points in the cycle. A sample taken farther from the tip, where cells are elongating and differentiating, would have a much lower mitotic index.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A nail is driven into a tree trunk 1.5 m above the ground. The tree grows taller by 0.5 m per year. How high is the nail after 10 years?</p>
+<p><strong>Approach:</strong> Ask <em>which meristem</em> is responsible for each kind of growth.</p>
+<li>Height increases through apical meristems, which add cells only at the tips.</li>
+<li>The trunk at 1.5 m has finished elongating, so new growth above does not push it upward.</li>
+<li>The vascular cambium and cork cambium remain active there, so the trunk widens.</li>
+<p><strong>Answer:</strong> The nail is still about 1.5 m high, even though the tree is about 5 m taller. The expanding trunk may also have partly buried it.</p>
+<p><strong>Try it:</strong> A lawn regrows after mowing, but a shrub shoot with its tip cut off stops lengthening at that tip and instead branches. Explain both observations. (Hint: consider where each plant's meristems are relative to the cut, including the dormant buds lower on the shrub.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Rna Extraction | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-rna-extraction">Dna Rna Extraction</h2>
+<p><strong>Nucleic acid extraction</strong> is the process of isolating DNA or RNA from cells and separating it from membranes, proteins, and other macromolecules. Most protocols follow four stages:</p>
+<li><strong>Lysis:</strong> Detergents such as SDS dissolve lipid membranes. Plant, fungal, and bacterial cells may also need grinding or enzymes to break their walls.</li>
+<li><strong>Digestion:</strong> Proteinase K degrades proteins, including histones and nucleases. RNase removes RNA from a DNA prep, while DNase removes DNA from an RNA prep.</li>
+<li><strong>Separation:</strong> Contaminants are removed by salting out, organic solvents (phenol–chloroform), or a silica column that binds nucleic acid in high-salt conditions.</li>
+<li><strong>Recovery:</strong> Cold ethanol or isopropanol, with salt, precipitates nucleic acid. Positive ions such as $\mathrm{Na^+}$ neutralize the negative phosphate backbone, letting the strands aggregate. Silica columns are instead washed, then eluted with water or low-salt buffer.</li>
+<p>RNA needs extra care. Its 2′ hydroxyl group makes it prone to hydrolysis, and RNases are stable and widespread. RNA workers therefore use gloves, RNase-free supplies, cold conditions, and denaturants such as guanidinium salts.</p>
+<pre class="mermaid">flowchart LR
+    A[Cells] --> B[Lysis]
+    B --> C[Enzyme digestion]
+    C --> D[Separation]
+    D --> E[Recovery]
+    E --> F[Purity check]</pre>
+<p><em>General workflow for isolating nucleic acids from cells.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A student dissolves extracted DNA in $50\ \mu\text{L}$ of buffer. A 1:10 dilution has an absorbance at 260 nm ($A_{260}$) of 0.30 in a 1 cm cuvette. For double-stranded DNA, $A_{260} = 1.0$ corresponds to about $50\ \text{ng}/\mu\text{L}$.</p>
+$$\text{Concentration} = 0.30 \times 50 \times 10 = 150\ \text{ng}/\mu\text{L}$$
+$$\text{Yield} = 150\ \text{ng}/\mu\text{L} \times 50\ \mu\text{L} = 7500\ \text{ng} = 7.5\ \mu\text{g}$$
+<p>If $A_{280}$ of the same dilution is 0.20, then $A_{260}/A_{280} = 1.5$. Pure DNA gives about 1.8 (pure RNA about 2.0), so this sample is likely contaminated with protein or phenol.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> An RNA sample from liver tissue appears as a low-molecular-weight smear on a gel instead of showing distinct 28S and 18S ribosomal RNA bands. What went wrong, and how would you fix it?</p>
+<p><strong>Reasoning:</strong> A smear of short fragments indicates degradation. Liver is rich in RNases, which become active once cells are damaged. Likely causes are a delay before processing, thawing of frozen tissue without denaturant, or contaminated supplies.</p>
+<p><strong>Solution:</strong> Flash-freeze the tissue immediately after collection, grind it while frozen, and lyse it directly in guanidinium buffer. Use RNase-free tubes and tips. Adding DNase would remove contaminating DNA but would not prevent RNA degradation.</p>
+<p><strong>Try it:</strong> A DNA sample has a normal $A_{260}/A_{280}$ ratio but a very low $A_{260}/A_{230}$ ratio. Suspect carryover of guanidinium salt or another compound absorbing near 230 nm. An additional ethanol wash is a sensible remedy.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

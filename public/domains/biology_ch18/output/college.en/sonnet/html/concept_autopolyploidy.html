@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autopolyploidy | Biology Ch18</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="autopolyploidy">Autopolyploidy</h2>
+<p><strong>Autopolyploidy</strong> is a form of polyploidy in which an organism carries more than two complete chromosome sets, all derived from a single species. If $n$ is the number of chromosomes in one set, a diploid is $2n$, an autotriploid $3n$, and an autotetraploid $4n$. It is common in plants and rare in most animals.</p>
+<p>Autopolyploids usually arise through errors in cell division. <strong>Nondisjunction</strong> of the whole genome during meiosis can produce a diploid ($2n$) gamete. If it fuses with a normal ($n$) gamete, the offspring is $3n$; if two $2n$ gametes fuse, it is $4n$. Chromosome doubling during mitosis can also create tetraploid tissue, a process breeders induce with <em>colchicine</em>, which disrupts spindle fibers.</p>
+<p>The consequences depend largely on meiosis. Triploids are usually nearly sterile because each chromosome has three homologs that cannot be divided evenly, so most gametes receive unbalanced sets. Tetraploids are often fertile because homologs can separate two and two, although groups of four sometimes mis-segregate and reduce fertility.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A diploid plant has $2n = 14$. How many chromosomes are in a somatic cell of its autotetraploid, and what results from crossing that tetraploid with the diploid?</p>
+<li>One set is $n = 14/2 = 7$, so the tetraploid has $4n = 28$.</li>
+<li>The tetraploid typically makes $2n = 14$ gametes, while the diploid makes $n = 7$ gametes.</li>
+<li>The offspring has $14 + 7 = 21$ chromosomes, making it an autotriploid $(3n)$.</li>
+<p>Because the triploid is largely sterile, the tetraploid and diploid populations are partly reproductively isolated. Autopolyploidy can therefore produce <strong>sympatric speciation</strong>, the origin of a new species without geographic separation.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>A grower wants seedless watermelons. The diploid has $2n = 22$. Design a breeding scheme.</p>
+<p><strong>Strategy:</strong> Seedlessness requires unbalanced meiosis, so aim for a triploid.</p>
+<li>Treat diploid seedlings with colchicine to obtain tetraploids $(4n = 44)$.</li>
+<li>Pollinate tetraploid flowers with diploid pollen. Gametes of $22$ and $11$ chromosomes yield seeds with $3n = 33$.</li>
+<li>Plant these seeds. The triploid plants cannot make viable seeds reliably, so their fruit is essentially seedless.</li>
+<p>Two practical points follow. The grower must repeat the cross to get new seed each season, and because pollination still triggers fruit development, diploid plants must be grown nearby as pollen sources.</p>
+<p><strong>Check yourself:</strong> If the diploid were used as the female parent instead, the embryo would still be $3n$. However, this reciprocal cross usually fails to give good seed, showing that chromosome arithmetic predicts ploidy but not necessarily viability.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch18: Evolution and the Origin of Species (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,13 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="dihybrid-cross">Dihybrid Cross</h2>
-<p>A dihybrid cross tracks the inheritance of two different traits simultaneously, using parents that are true-breeding (homozygous) for both characteristics. Gregor Mendel's classic example crossed pea plants that were homozygous for round, yellow seeds ($RRYY$) with plants homozygous for wrinkled, green seeds ($rryy$). Because $R$ (round) and $Y$ (yellow) are dominant, all $F_1$ offspring are heterozygous ($RrYy$) and display both dominant traits.</p>
-<p>The key question is what happens in the $F_2$ generation, produced by self-pollinating the $F_1$ plants. Each $RrYy$ parent produces four types of gametes — $RY$, $Ry$, rY, and $ry$ — in equal proportions, because the alleles for seed shape assort independently of the alleles for seed color during meiosis. This is the <strong>law of independent assortment</strong>: genes located on different chromosomes (or far apart on the same chromosome) segregate independently of one another.</p>
-<p>A Punnett square crossing these four gamete types produces 16 equally likely combinations. Sorting the resulting genotypes by phenotype gives the famous <strong>9:3:3:1 ratio</strong>: 9 round-yellow, 3 round-green, 3 wrinkled-yellow, and 1 wrinkled-green. This ratio is really the product of two independent monohybrid 3:1 ratios: $(3:1) \times (3:1)$ expands algebraically to $9:3:3:1$, confirming that the two traits are inherited as separate, independent events.</p>
-<p>This multiplicative relationship is a powerful problem-solving shortcut. Rather than building a full 16-box Punnett square for every dihybrid problem, you can treat each gene separately and multiply probabilities. Suppose you want the probability that an offspring is round and green. From the shape cross, $P(\text{round}) = 3/4$; from the color cross, $P(\text{green}) = 1/4$. Independence lets you multiply: $P(\text{round, green}) = 3/4 \times 1/4 = 3/16$ — matching the Punnett square result directly.</p>
-<p>This shortcut scales to crosses involving three or more genes, where drawing a full grid becomes impractical (a trihybrid cross would require a 64-box square). Geneticists instead calculate the probability of each individual trait and multiply them together, relying on independent assortment to justify treating each gene as a separate probabilistic event.</p>
+<p>A <strong>dihybrid cross</strong> follows the inheritance of two traits at once. It typically begins with two true-breeding (homozygous) parents that differ in both traits. Their offspring, the $F_1$ generation, are heterozygous for both genes and are then crossed with each other to produce the $F_2$ generation.</p>
+<p>Mendel's <strong>law of independent assortment</strong> states that alleles of different genes separate into gametes independently of one another. This holds for genes on different chromosomes, and approximately for genes very far apart on the same chromosome.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In peas, yellow seeds ($Y$) are dominant to green ($y$), and round seeds ($R$) are dominant to wrinkled ($r$). Cross $YYRR \times yyrr$.</p>
+<p>All $F_1$ plants are $YyRr$ (yellow, round). Each can make four gamete types in equal proportions: $YR$, $Yr$, $yR$, and $yr$. Crossing $F_1 \times F_1$ gives 16 equally likely combinations:</p>
+<p>| | $YR$ | $Yr$ | $yR$ | $yr$ | |---|---|---|---|---| | <strong>$YR$</strong> | $YYRR$ | $YYRr$ | $YyRR$ | $YyRr$ | | <strong>$Yr$</strong> | $YYRr$ | $YYrr$ | $YyRr$ | $Yyrr$ | | <strong>$yR$</strong> | $YyRR$ | $YyRr$ | $yyRR$ | $yyRr$ | | <strong>$yr$</strong> | $YyRr$ | $Yyrr$ | $yyRr$ | $yyrr$ |</p>
+<p>Counting phenotypes gives <strong>9</strong> yellow round : <strong>3</strong> yellow wrinkled : <strong>3</strong> green round : <strong>1</strong> green wrinkled.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Large Punnett squares are slow. Because the genes assort independently, you can analyze each gene separately and then <strong>multiply the probabilities</strong>.</p>
+<p><strong>Problem:</strong> In a cross of $YyRr \times Yyrr$, what fraction of offspring will be yellow and wrinkled? If there are 240 offspring, how many do you expect?</p>
+<li><strong>Color:</strong> $Yy \times Yy$ gives $P(\text{yellow}) = \tfrac{3}{4}$.</li>
+<li><strong>Shape:</strong> $Rr \times rr$ gives $P(\text{wrinkled}) = \tfrac{1}{2}$.</li>
+<li><strong>Combine:</strong> $P(\text{yellow and wrinkled}) = \tfrac{3}{4} \times \tfrac{1}{2} = \tfrac{3}{8}$.</li>
+<li><strong>Scale:</strong> $\tfrac{3}{8} \times 240 = 90$ offspring.</li>
+<p>Notice that this cross does <em>not</em> produce a 9:3:3:1 ratio. That ratio is expected only when both parents are heterozygous for both genes, each gene shows complete dominance, the genes assort independently and do not interact, and all genotypes survive equally well.</p>
+<p>When real data depart strongly from 9:3:3:1 in an $F_1 \times F_1$ cross, check these assumptions. For example, an excess of the two parental phenotypes suggests <strong>genetic linkage</strong>: the two genes lie close together on one chromosome, so their original allele combinations tend to be inherited together.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

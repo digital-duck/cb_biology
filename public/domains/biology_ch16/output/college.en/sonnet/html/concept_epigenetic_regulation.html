@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="epigenetic-regulation">Epigenetic Regulation</h2>
-<p>Two cells in your body — a neuron and a skin cell — carry identical DNA, yet they look and behave nothing alike. The difference isn't in the genetic code itself but in which genes are turned on or off. <strong>Epigenetic regulation</strong> refers to heritable changes in gene expression that occur without altering the underlying DNA sequence. These changes work by controlling the physical accessibility of genes: DNA is wrapped around proteins called histones to form chromatin, and the tightness of this wrapping determines whether the transcription machinery can reach a gene at all. The primary mechanism is <strong>DNA methylation</strong> — the addition of methyl groups directly to DNA (typically at cytosine bases) — which generally shuts genes down by blocking transcription factors and by compacting the surrounding chromatin so it becomes physically inaccessible.</p>
-<p><strong>Worked example.</strong> Consider a liver cell and a pancreatic beta cell, both containing the gene for insulin. In the liver cell, the insulin gene's promoter region is heavily methylated — the surrounding chromatin is tightly packed, and the gene is permanently silenced. In the beta cell, that same region is unmethylated, the chromatin stays loosely arranged, and insulin can be transcribed. Neither cell changed its DNA sequence; they simply set different methylation "switches" that determine chromatin accessibility. This is why cloning experiments (like Dolly the sheep) required reprogramming the methylation marks of an adult somatic cell nucleus before it could act like an embryonic one.</p>
-<p><strong>Problem-solving application.</strong> Suppose a researcher treats cancer cells with a drug that inhibits DNA methyltransferase (the enzyme that adds methyl groups). Predict the effect on a tumor-suppressor gene that had been epigenetically silenced by hypermethylation. Since the drug prevents new methylation and existing marks are diluted as cells divide, the promoter region becomes progressively unmethylated, the chromatin there opens up, and the tumor-suppressor gene is reactivated — potentially restoring the cell's ability to regulate its own growth. This reasoning underlies real epigenetic cancer therapies (e.g., azacitidine), and it illustrates the broader problem-solving skill: given a mechanism (methylation → silencing), predict the phenotypic outcome of disrupting it, and vice versa — given an observed expression change, infer whether methylation must have increased or decreased.</p>
+<p><strong>Epigenetic regulation</strong> is the control of gene expression through heritable changes that leave the DNA base sequence unaltered. Heritable here means passed on through cell division and, in some cases, between generations.</p>
+<p>This section focuses on one mechanism, <strong>DNA methylation</strong>: the addition of methyl groups to cytosines, mainly at CpG sites (a cytosine followed by a guanine) in mammals. Heavy methylation of a gene's promoter, the region where transcription begins, usually silences the gene. Enzymes can add these marks, and the marks can also be removed, so silencing is reversible.</p>
+<pre class="mermaid">flowchart LR
+    A[Unmethylated promoter] -->|methylation| B[Heavily methylated promoter]
+    B -->|demethylation| A
+    A --> C[Gene can be transcribed]
+    B --> D[Gene is usually silenced]</pre>
+<p><em>DNA methylation can switch reversibly without changing the base sequence.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A liver cell and a neuron from the same person have essentially the same genome. Why does only the liver cell make large amounts of albumin?</p>
+<li><strong>Rule out sequence:</strong> Both cells carry the albumin gene (<em>ALB</em>).</li>
+<li><strong>Compare methylation:</strong> The DNA regions that regulate <em>ALB</em> are typically less methylated in liver cells than in neurons.</li>
+<li><strong>Connect to expression:</strong> Liver-specific transcription factors (proteins that help switch genes on) can bind and activate <em>ALB</em> in liver cells. Neurons lack this combination of factors.</li>
+<li><strong>Explain inheritance:</strong> When a liver cell divides, enzymes copy methylation patterns onto new DNA strands, helping daughter cells remain liver cells.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A tumor cell line does not express a tumor suppressor gene, yet sequencing shows that the gene and its promoter are normal. After treatment with 5-azacytidine, a DNA methylation inhibitor, expression returns. What do you conclude?</p>
+<p>Start with the observation: silencing occurs without a mutation in the gene or promoter. Reactivation after blocking methylation suggests that <strong>promoter hypermethylation</strong> (excess methylation) was keeping the gene off.</p>
+<p>Then test the alternatives. The drug acts throughout the genome, so it might have worked indirectly, for example by switching on a gene for a needed transcription factor. It can also damage DNA. To strengthen your conclusion, measure methylation at this promoter before and after treatment (using bisulfite sequencing, which distinguishes methylated from unmethylated cytosines). A drop in methylation that accompanies renewed expression supports the hypothesis. Targeted demethylation of only this promoter would provide a more direct causal test.</p>
+<p><strong>Your turn:</strong> Suppose the drug restored expression, but the promoter was unmethylated even before treatment. How would you revise your hypothesis, and what would you test next?</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

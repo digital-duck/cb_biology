@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="autotroph">Autotroph</h2>
-<p>An autotroph is an organism that manufactures its own organic food molecules from simple inorganic sources rather than consuming other organisms. Autotrophs fall into two categories based on their energy source. Photoautotrophs — plants, algae, and cyanobacteria — capture light energy and use it to convert carbon dioxide and water into glucose through photosynthesis. Chemoautotrophs, found mainly among bacteria and archaea, instead extract energy by oxidizing inorganic compounds such as hydrogen sulfide, ammonia, or ferrous iron, and use that energy to fix carbon dioxide into organic molecules. Both strategies solve the same underlying problem: building complex, energy-rich organic matter from energy-poor inorganic starting materials. Because they generate the biomass on which nearly every other organism ultimately depends, autotrophs occupy the base of virtually all food webs.</p>
-<p><strong>Worked example.</strong> Consider a hydrothermal vent community on the deep ocean floor, thousands of meters below the sunlit zone. No light reaches this depth, so photosynthesis is impossible. Yet thriving colonies of shrimp, crabs, and tube worms cluster around vent openings. The base of this food web is chemoautotrophic bacteria that oxidize hydrogen sulfide (H₂S) escaping from the vent, using the released energy to fix CO₂ into sugars. Tube worms host these bacteria internally and receive fixed carbon in exchange for delivering H₂S and O₂ to them — a mutualism built entirely on chemoautotrophy. This example clarifies why "autotroph" is defined by energy source flexibility (light or chemicals) rather than by photosynthesis specifically.</p>
-<p><strong>Problem-solving application.</strong> Suppose you are asked to classify an unfamiliar organism as autotrophic or heterotrophic, and you are told only that it lives in complete darkness and grows in the presence of ammonia-rich groundwater. The absence of light rules out photoautotrophy but not autotrophy altogether — you should test whether the organism can grow using only CO₂ and inorganic nitrogen compounds as its sole carbon and energy sources, with no organic nutrients supplied. If it does, it is a chemoautotroph (likely a nitrifying bacterium oxidizing ammonia). This same test — checking whether an organism can be sustained on inorganic carbon and inorganic energy sources alone — is the diagnostic tool ecologists and microbiologists use to correctly place organisms into food-web roles, especially in environments like caves, soils, and deep subsurface aquifers where sunlight is unavailable.</p>
+<p>An <strong>autotroph</strong> is an organism that builds its own organic molecules from an inorganic carbon source, usually carbon dioxide ($\mathrm{CO_2}$). This process is called <strong>carbon fixation</strong>. Autotrophs are the <strong>producers</strong> of ecosystems: the carbon compounds they make feed organisms that cannot fix carbon themselves.</p>
+<p>"Making its own food" does not mean creating energy or matter. An autotroph converts energy from one form to another and assembles food from atoms already in its surroundings. The energy source differs among autotrophs. Plants, algae, and cyanobacteria capture light. Certain bacteria and archaea instead oxidize inorganic substances such as $\mathrm{NH_3}$, $\mathrm{H_2S}$, or $\mathrm{Fe^{2+}}$. In both cases, what makes the organism an autotroph is where its carbon comes from.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Oxygen-producing photosynthesis is summarized as</p>
+$$\mathrm{6\,CO_2 + 6\,H_2O \xrightarrow{light} C_6H_{12}O_6 + 6\,O_2}$$
+<p><strong>Problem:</strong> How much $\mathrm{CO_2}$ must a plant fix to make 90 g of glucose (molar mass 180 g/mol)?</p>
+<li>Moles of glucose: $90 \text{ g} \div 180 \text{ g/mol} = 0.50 \text{ mol}$</li>
+<li>Apply the 6:1 ratio: $0.50 \times 6 = 3.0 \text{ mol } \mathrm{CO_2}$</li>
+<li>Convert to mass: $3.0 \text{ mol} \times 44 \text{ g/mol} = 132 \text{ g } \mathrm{CO_2}$</li>
+<p>The mass of $\mathrm{CO_2}$ exceeds that of the glucose because some of its oxygen atoms end up in water or $\mathrm{O_2}$ rather than in sugar. (The equation above shows only the <em>net</em> water consumed.)</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>To decide whether an unfamiliar organism is an autotroph, ask: <em>Where does its carbon come from?</em> Then treat its energy source as supporting detail that does not settle the answer.</p>
+<pre class="mermaid">flowchart TD
+    A{Carbon source?}
+    A -->|CO2| B[Autotroph]
+    A -->|Organic molecules| C[Not an autotroph]</pre>
+<p><em>Decision path for identifying autotrophs by carbon source.</em></p>
+<p><strong>Case 1:</strong> <em>Nitrosomonas</em>, a soil bacterium, oxidizes ammonia to nitrite and uses $\mathrm{CO_2}$ for carbon. It is an autotroph, even though it does not use light.</p>
+<p><strong>Case 2:</strong> A bacterium uses light for energy but takes its carbon from acetate. Light use alone does not make it an autotroph. Because its carbon is organic, it is not one.</p>
+<p><strong>Try it:</strong> A microbe living at a deep-sea hydrothermal vent grows in total darkness, oxidizes $\mathrm{H_2S}$, and incorporates dissolved $\mathrm{CO_2}$. Is it an autotroph? Predict what would happen to animals that depend on it if the $\mathrm{H_2S}$ supply stopped. <em>(Answer: Yes, because its carbon comes from $\mathrm{CO_2}$. Without $\mathrm{H_2S}$ to supply energy, its carbon fixation would decline, reducing the food available to those animals.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

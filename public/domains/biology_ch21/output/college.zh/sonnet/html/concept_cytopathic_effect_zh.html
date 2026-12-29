@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cytopathic Effect | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="细胞病变效应">细胞病变效应</h2>
+<p><strong>定义。</strong> 细胞病变效应(cytopathic effect,CPE)是指病毒在宿主细胞内复制所引起的可见形态学改变和生化功能改变,这些改变可使细胞功能异常,甚至导致细胞死亡。其机制包括:病毒蛋白抑制宿主 DNA、RNA 与蛋白质的合成(宿主关闭);病毒基因产物破坏细胞骨架或膜结构;溶酶体释放水解酶;以及诱导细胞凋亡。</p>
+<p>常见的形态学表现有:</p>
+<li><strong>细胞变圆、脱落</strong>:细胞骨架解体,细胞从培养瓶壁上脱离(如腺病毒、肠道病毒)。</li>
+<li><strong>合胞体形成</strong>:感染细胞表面的病毒融合蛋白使相邻细胞膜融合,形成多核巨细胞(如呼吸道合胞病毒、麻疹病毒、单纯疱疹病毒)。</li>
+<li><strong>包涵体</strong>:细胞核或细胞质内出现病毒颗粒或病毒蛋白的聚集物(如巨细胞病毒的“猫头鹰眼”核内包涵体、狂犬病毒的内氏小体)。</li>
+<li><strong>细胞裂解</strong>:成熟病毒子代释放时,细胞膜破裂,细胞死亡。</li>
+<p>并非所有病毒都产生明显的 CPE。持续感染或潜伏感染的病毒可在不杀死细胞的情况下复制,有些病毒还可能引起细胞转化。</p>
+<pre class="mermaid">flowchart LR
+A[病毒感染并复制] --> B[宿主大分子合成被抑制]
+A --> C[病毒蛋白破坏膜与细胞骨架]
+A --> D[诱导细胞凋亡]
+B --> E[细胞功能异常]
+C --> F[变圆、合胞体、包涵体]
+D --> G[细胞死亡]
+E --> G
+F --> G</pre>
+<p><em>图:病毒复制引起细胞病变效应的主要途径及其结果。</em></p>
+<p><strong>例题。</strong> 实验室将疑似病毒标本接种到单层 Vero 细胞上培养。48 小时后,在倒置显微镜下观察到:约 60% 的细胞变圆并折光增强,部分区域细胞融合成含多个细胞核的大细胞,而未接种的对照孔细胞完整、呈铺路石状排列。</p>
+<p><em>分析:</em>(1)对照孔正常,说明病变由接种物引起,而非培养条件所致;(2)细胞变圆、脱落提示细胞骨架被破坏;(3)多核巨细胞是合胞体的特征,提示病毒带有促细胞融合的蛋白,可考虑副黏病毒(如麻疹病毒、呼吸道合胞病毒)或疱疹病毒。因此这一结果支持病毒感染,并缩小了可疑病毒的范围。</p>
+<p><strong>问题解决应用。</strong> CPE 可用来定量估算病毒滴度。常用方法是终点稀释法:将样本做 10 倍系列稀释,每个稀释度接种若干孔细胞,记录出现 CPE 的孔数。若 $10^{-5}$ 稀释度时 8 个孔中有 4 个出现 CPE,则该稀释度对应半数组织培养感染量(TCID$_{50}$),病毒滴度为:</p>
+$$
+\text{滴度} \approx 10^{5}\ \text{TCID}_{50}/\text{接种体积}
+$$
+<p>若每孔接种 0.1 mL,则滴度约为 $10^{6}\ \text{TCID}_{50}/\text{mL}$。</p>
+<p>使用时需注意:没有 CPE 不等于没有病毒,应结合免疫荧光或 PCR 等方法确认;同时要排除细菌污染、培养基毒性等造成的“假性 CPE”,这就是设置未感染对照的原因。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

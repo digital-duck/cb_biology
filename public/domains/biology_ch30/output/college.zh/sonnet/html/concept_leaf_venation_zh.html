@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaf Venation | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="leaf-venation">Leaf Venation</h2>
+<p><strong>叶脉序</strong>（leaf venation）是叶片中叶脉的排列方式。叶脉由维管束构成：<strong>木质部</strong>运输水和无机盐，<strong>韧皮部</strong>运输糖等有机物，周围的机械组织和维管束鞘起支持作用。常见类型有三种：</p>
+<p>| 类型 | 特征 | 代表植物 | |---|---|---| | 平行脉 | 主要叶脉大致平行，由细小横脉相连 | 多数单子叶植物：玉米、水稻 | | 网状脉 | 叶脉反复分支并连接成网 | 多数双子叶植物：桑、月季 | | 二叉脉 | 叶脉一分为二，反复分叉，很少连接 | 银杏 |</p>
+<p>脉序影响水分运输的可靠性。网状脉有许多闭合回路，某处受损时水可以绕行；二叉脉缺少这种备用通路。叶脉越密，水从叶脉到气孔的距离通常越短，越能支持较高的蒸腾和光合速率。</p>
+<pre class="mermaid">graph TD
+    A["观察叶脉"] --> B{"叶脉是否连接成网？"}
+    B -->|是| C["网状脉"]
+    B -->|否| D{"主要叶脉的走向"}
+    D -->|大致平行| E["平行脉"]
+    D -->|反复一分为二| F["二叉脉"]</pre>
+<p><em>图：判断三种基本脉序的流程（平行脉中的细小横脉不计作网状）。</em></p>
+<h3 id="例题">例题</h3>
+<p>野外采到一片叶：扇形，叶柄顶端发出的叶脉不断一分为二，直达叶缘，没有明显主脉。它属于哪种脉序？</p>
+<p><strong>分析：</strong> 先看连接方式，叶脉之间基本不成网；再看分支方式，每次都分成两支。因此是<strong>二叉脉</strong>，结合扇形叶可推测为银杏。注意，不能只因叶脉看似“几乎并排”就判为平行脉。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 分别在甲、乙两片叶的中部切断一条较粗的叶脉。甲为网状脉，乙为二叉脉。哪片叶的切口远端更可能萎蔫？</p>
+<p><strong>思路：</strong></p>
+<li>明确功能：叶脉中的木质部负责供水。</li>
+<li>寻找替代路径：甲的水可经邻近细脉绕过切口；乙的下游分支主要依赖被切断的上游叶脉。</li>
+<li>得出预测：<strong>乙</strong>的切口远端更容易缺水萎蔫。</li>
+<p><strong>实验检验：</strong> 选取大小和叶龄相近的叶，保持光照、温度、湿度和切口位置相当，将叶柄插入稀红墨水，比较切口远端的染色时间与面积。每组应设多个重复，并设未切割的对照。</p>
+<p><strong>易错提醒：</strong> “单子叶为平行脉、双子叶为网状脉”只是常见规律。例如，菝葜是单子叶植物，却有明显的网状脉。鉴定植物类群时，还应结合花的基数、子叶数目等特征。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

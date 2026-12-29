@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="filial-generations">Filial Generations</h2>
-<p>Genetics is a historical science: every cross unfolds across time, and geneticists label each generation to keep track of who was crossed with whom and what traits emerged. The <strong>parental generation</strong>, denoted $P_0$ (or simply $P$), consists of true-breeding individuals — organisms that, when self-fertilized or crossed with genetically identical individuals, produce offspring identical to themselves for the trait in question. True-breeding means homozygous: a true-breeding tall pea plant carries two copies of the tall allele ($TT$), not one tall and one short.</p>
-<p>When two different true-breeding $P_0$ individuals are crossed — say, a homozygous tall plant ($TT$) and a homozygous short plant ($tt$) — their offspring form the <strong>first filial generation</strong>, $F_1$. Every $F_1$ individual is heterozygous ($Tt$), inheriting one allele from each parent. Gregor Mendel's key observation was that $F_1$ plants were uniformly tall, not a blend of tall and short. This told him that the tall allele was dominant and the short allele recessive, even though both were present in every $F_1$ plant.</p>
-<p>The real diagnostic power comes from the next step: allowing $F_1$ individuals to self-fertilize (or cross with each other) to produce the <strong>second filial generation</strong>, $F_2$. Because each $F_1$ parent is $Tt$, the $F_2$ generation segregates back into multiple genotypes — $TT$, $Tt$, and $tt$ — in a predictable ratio. For a single trait with simple dominance, the classic result is a $3:1$ phenotypic ratio (three tall to one short), corresponding to a $1:2:1$ genotypic ratio.</p>
-<p><strong>Problem-solving application.</strong> Suppose you cross two true-breeding pea plants — one producing round seeds ($RR$) and one producing wrinkled seeds ($rr$) — and self-pollinate the resulting $F_1$. If you count 3,200 $F_2$ seeds, how many should be wrinkled? Since $F_1$ is $Rr$, the $F_2$ generation is expected to follow the $3:1$ ratio, so wrinkled seeds ($rr$) should make up $\frac{1}{4}$ of the total: $3200 \times \frac{1}{4} = 800$. Tracking generations this way — $P_0 \to F_1 \to F_2$ — is the essential bookkeeping tool for testing whether observed data match a hypothesized inheritance pattern, and it remains the starting point for analyzing any cross, from a single gene to complex multigene traits.</p>
+<p><strong>Filial generations</strong> are the successive sets of offspring in a controlled genetic cross, named so that traits can be tracked from ancestors to descendants (<em>filial</em> comes from the Latin for "son" or "daughter").</p>
+<li><strong>P0 (parental generation):</strong> the starting parents, usually <strong>true-breeding</strong>, meaning that when self-crossed they produce only offspring with the same form of the trait. For a single gene, they are typically homozygous.</li>
+<li><strong>F1 (first filial generation):</strong> the offspring of a cross between two P0 individuals.</li>
+<li><strong>F2 (second filial generation):</strong> the offspring produced when F1 plants self-pollinate or are crossed with one another.</li>
+<p>The labels describe position in a breeding scheme, not genotype or appearance. Carrying the experiment through F2 matters because a trait that seems to vanish in F1 can reappear, showing that the underlying hereditary factor was not lost or blended away.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In pea plants, the allele for purple flowers ($P$) is dominant to the allele for white flowers ($p$).</p>
+<p><strong>P0:</strong> $PP \times pp$ (true-breeding purple × true-breeding white)</p>
+<p><strong>F1:</strong> Each offspring receives $P$ from one parent and $p$ from the other, so all are $Pp$ and purple.</p>
+<p><strong>F2:</strong> Self-crossing F1 ($Pp \times Pp$) gives:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p>The expected genotypic ratio is $1\,PP : 2\,Pp : 1\,pp$, and the phenotypic ratio is 3 purple : 1 white. Mendel observed 705 purple and 224 white F2 plants, a ratio of about $3.15:1$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> You pick a random <em>purple</em> F2 plant and let it self-pollinate. What is the probability that its offspring (F3) include white-flowered plants?</p>
+<p><strong>Step 1: Identify what must be true.</strong> White offspring ($pp$) can appear only if the chosen plant carries $p$, so it must be $Pp$.</p>
+<p><strong>Step 2: Restrict the sample space.</strong> You already know the plant is purple, which rules out $pp$. The remaining outcomes are $1\,PP : 2\,Pp$.</p>
+<p><strong>Step 3: Calculate.</strong></p>
+$$P(Pp \mid \text{purple}) = \frac{2}{3}$$
+<p>So there is a $\tfrac{2}{3}$ chance that the plant can produce white offspring, assuming enough seeds are grown to detect them. A common mistake is to answer $\tfrac{1}{2}$, the fraction of <em>all</em> F2 plants that are $Pp$.</p>
+<p><strong>Check your reasoning:</strong> If the selfed plant is $Pp$, each F3 seed has a $\tfrac{1}{4}$ chance of being white. With 10 seeds, the chance of seeing no white plants is $\left(\tfrac{3}{4}\right)^{10} \approx 0.06$. Therefore, 10 purple offspring strongly suggest, but do not prove, that the parent was $PP$.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

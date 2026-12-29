@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Self Pollination | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="self-pollination">Self Pollination</h2>
+<p><strong>自花传粉</strong>（self-pollination）是指花粉从花药传到<strong>同一朵花</strong>或<strong>同一植株另一朵花</strong>的柱头上。前者称为同花传粉（autogamy），后者称为同株异花传粉（geitonogamy）。两者的花粉和卵细胞都来自同一个基因型，因此遗传效果相同；但后者通常仍需风或昆虫等媒介。</p>
+<p>自花传粉的优点是在缺少传粉者或同伴时仍能结实，代价是杂合度下降，有害隐性性状更容易表现出来。还要注意，传粉不等于受精：有些植物具有<strong>自交不亲和性</strong>，自身花粉即使落到柱头上，也无法完成受精。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆高茎（$A$）对矮茎（$a$）为显性。一株杂合子（$Aa$）连续自花传粉 3 代，假设各基因型的存活率和繁殖力相同。求第 3 代中杂合子和矮茎植株的比例。</p>
+<p><strong>第一步：</strong> 分析一代自交。</p>
+$$Aa \times Aa \rightarrow \tfrac14 AA : \tfrac12 Aa : \tfrac14 aa$$
+<p><strong>第二步：</strong> 找规律。纯合子自交的后代仍是纯合子，只有杂合子能产生杂合子，且比例为一半。所以 $t$ 代后杂合子比例为：</p>
+$$H_t = \left(\tfrac12\right)^t$$
+<p><strong>第三步：</strong> 代入 $t=3$，得 $H_3 = \tfrac18$。其余 $\tfrac78$ 为纯合子，且 $AA$ 与 $aa$ 各占一半，因此矮茎（$aa$）比例为 $\tfrac{7}{16}$。</p>
+<p>可见，自交并不是“复制”亲本：杂合亲本的后代会发生性状分离。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某植物开两性花。开花前将花套袋，隔绝外来花粉，结果没有结实。能否断定它自交不亲和？</p>
+<p><strong>分析：</strong> 不能。套袋同时排除了传粉媒介，没有结实可能只是因为花粉无法自行到达柱头。应增设以下处理：</p>
+<p>| 处理（均套袋防止外来花粉） | 检验内容 | |---|---| | 不做其他操作 | 能否自主自花传粉 | | 人工授以本花花粉 | 自身花粉能否使其结实 | | 去雄后人工授以另一植株的花粉 | 雌蕊和实验操作是否正常 |</p>
+<p>若第一组不结实而第二组结实，说明它<strong>自交亲和</strong>，但需要媒介帮助传粉。若只有第三组结实，则支持<strong>自交不亲和</strong>的判断。实际实验中，每组都应设置多朵花重复，并在花药开裂和柱头可授粉的时期操作。</p>
+<p><strong>解题要诀：</strong> 依次追问三件事：花粉来自哪个植株？它能否到达柱头？到达后能否完成受精？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

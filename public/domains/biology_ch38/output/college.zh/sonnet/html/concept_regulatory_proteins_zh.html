@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regulatory Proteins | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="regulatory-proteins">Regulatory Proteins</h2>
+<p><strong>调节蛋白</strong>（regulatory proteins）是细肌丝上控制肌球蛋白（myosin）能否与肌动蛋白（actin）结合的蛋白质。在骨骼肌和心肌中主要有两种：</p>
+<li><strong>原肌球蛋白</strong>（tropomyosin）：长杆状分子，沿肌动蛋白丝排列。静息时，它挡住肌球蛋白结合位点。</li>
+<li><strong>肌钙蛋白</strong>（troponin）：由三个亚基组成的复合体。TnC 结合 $\mathrm{Ca^{2+}}$，TnI 抑制肌动蛋白与肌球蛋白的相互作用，TnT 把复合体连接到原肌球蛋白上。</li>
+<p>两者构成一个受钙控制的“开关”：钙浓度低时关闭，钙浓度升高时打开。</p>
+<h3 id="例题-从钙信号到收缩">例题：从钙信号到收缩</h3>
+<p><strong>问题：</strong> 运动神经元发出信号后，调节蛋白如何使肌纤维开始收缩？</p>
+<p><strong>分析：</strong></p>
+<li>动作电位沿肌膜和横小管传导，引起肌质网释放 $\mathrm{Ca^{2+}}$。</li>
+<li>胞质 $[\mathrm{Ca^{2+}}]$ 从约 $10^{-7}\,\mathrm{M}$ 升至约 $10^{-5}\,\mathrm{M}$，增大约100倍。</li>
+<li>$\mathrm{Ca^{2+}}$ 与 TnC 结合，使肌钙蛋白构象改变，TnI 对肌动蛋白的抑制减弱。</li>
+<li>原肌球蛋白移位，暴露结合位点。</li>
+<li>肌球蛋白头部与肌动蛋白结合形成横桥，在 ATP 供能的循环中拉动细肌丝。</li>
+<p>停止刺激后，钙泵（SERCA）消耗 ATP 将 $\mathrm{Ca^{2+}}$ 泵回肌质网，原肌球蛋白重新挡住位点，肌肉舒张。</p>
+<h3 id="解题应用-预测实验结果">解题应用：预测实验结果</h3>
+<p>解这类题时，依次检查三个条件：<strong>有没有钙？结合位点是否暴露？有没有 ATP？</strong></p>
+<p>假设实验所用的是去除了细胞膜和肌质网功能的肌纤维，可直接控制溶液成分：</p>
+<p>| 实验条件 | 预测结果 | 推理 | |---|---|---| | 有 ATP，无 $\mathrm{Ca^{2+}}$ | 舒张 | 位点被遮挡 | | 有 ATP，有 $\mathrm{Ca^{2+}}$ | 收缩 | 位点暴露，横桥可循环 | | 去除肌钙蛋白和原肌球蛋白，有 ATP，无 $\mathrm{Ca^{2+}}$ | 收缩 | “开关”缺失，位点始终暴露 | | 先在有钙时形成横桥，再耗尽 ATP | 僵直 | 肌球蛋白无法从肌动蛋白上脱离 |</p>
+<p><strong>练习：</strong> 某突变使 TnC 对 $\mathrm{Ca^{2+}}$ 的亲和力下降。在相同的钙浓度下，肌力会如何变化？</p>
+<p><strong>解答：</strong> 结合了钙的 TnC 减少，暴露的结合位点减少，形成的横桥也减少，因此肌力下降。若钙浓度尚未使系统饱和，提高 $[\mathrm{Ca^{2+}}]$ 可部分或完全补偿这一缺陷。</p>
+<p><strong>易错提醒：</strong> $\mathrm{Ca^{2+}}$ 结合的是肌钙蛋白，而不是直接结合原肌球蛋白。另外，平滑肌没有肌钙蛋白，主要通过钙调蛋白和肌球蛋白轻链激酶调节收缩，不能套用上述机制。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

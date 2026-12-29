@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phytochrome System | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phytochrome-system">Phytochrome System</h2>
+<p><strong>Phytochrome</strong> is a plant photoreceptor, a protein with a light-absorbing pigment, that switches between two interconvertible forms:</p>
+$$
+P_r \underset{\text{far-red light }(\sim 730\text{ nm)}}{\overset{\text{red light }(\sim 660\text{ nm)}}{\rightleftharpoons}} P_{fr}
+$$
+<p>Each form is named for the light it absorbs <em>best</em>. Phytochrome is made as $P_r$. Red light converts it to $P_{fr}$, the biologically active form, which moves into the nucleus and changes gene expression. Far-red light converts it back. In darkness, $P_{fr}$ slowly reverts to $P_r$ or is degraded.</p>
+<p>Sunlight is rich in red light, so it leaves a relatively high proportion of $P_{fr}$. Leaves absorb red but transmit much far-red, so a shaded plant has less $P_{fr}$. This signal can trigger stem elongation (shade avoidance) or keep a seed dormant.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Batches of moist lettuce seeds receive brief flashes of red (R) or far-red (FR) light and are then kept in darkness. Which batches germinate well?</p>
+<p>| Batch | Flash sequence | Final form favored | Germination | |---|---|---|---| | 1 | R | $P_{fr}$ | High | | 2 | R, FR | $P_r$ | Low | | 3 | R, FR, R | $P_{fr}$ | High | | 4 | R, FR, R, FR | $P_r$ | Low |</p>
+<p><strong>Key rule:</strong> for brief, successive flashes, the <em>last</em> one determines the outcome. The effects do not add up, because each flash largely resets the phytochrome.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A short-day plant flowers only when its uninterrupted night is at least 12 hours. A grower gives it 10 hours of light and 14 hours of darkness. Predict flowering for (a) no interruption, (b) a red flash in the middle of the night, and (c) a red flash followed immediately by a far-red flash.</p>
+<p><strong>Strategy:</strong> Focus on night length, then apply the last-flash rule.</p>
+<li><strong>(a)</strong> The 14-hour night exceeds 12 hours, so the plant <strong>flowers</strong>.</li>
+<li><strong>(b)</strong> Red light produces $P_{fr}$, splitting the night into two 7-hour periods. The plant <strong>does not flower</strong>.</li>
+<li><strong>(c)</strong> Far-red converts $P_{fr}$ back to $P_r$, canceling the interruption. The plant <strong>flowers</strong>.</li>
+<p>"Short-day" plants are therefore really <em>long-night</em> plants. A long-day plant, which requires a night <em>shorter</em> than some critical length, would respond in the opposite way: a red night break can promote its flowering.</p>
+<p>Avoid concluding that plants measure night length solely by the gradual disappearance of $P_{fr}$. Timing also depends on the plant's internal circadian clock; phytochrome supplies light information that interacts with it.</p>
+<p><strong>Try it:</strong> A greenhouse manager wants to delay flowering in this short-day plant during winter. What should they do? Use brief red-rich lighting near the middle of each night, with no far-red flash afterward.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

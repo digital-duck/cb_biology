@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antigen Presenting Cell | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="antigen-presenting-cell">Antigen Presenting Cell</h2>
+<p><strong>抗原呈递细胞</strong>（antigen presenting cell, APC）是能摄取抗原，将其加工成肽段，再与 MHC 分子结合后展示在细胞表面、供 T 细胞识别的免疫细胞。它是先天免疫与适应性免疫之间的桥梁。</p>
+<p>“专职”APC 主要有三类：<strong>树突状细胞</strong>（激活初始 T 细胞的能力最强）、<strong>巨噬细胞</strong>和 <strong>B 细胞</strong>（通过抗原受体摄取特定抗原）。它们激活初始 T 细胞通常需要：</p>
+<li><strong>信号一</strong>：T 细胞受体识别“肽段–MHC”复合物。</li>
+<li><strong>信号二</strong>：APC 的 B7（CD80/CD86）与 T 细胞的 CD28 结合，即共刺激。</li>
+<p>两类 MHC 的分工如下：</p>
+<p>| 分子 | 抗原的典型来源 | 识别者 | |---|---|---| | MHC I（几乎所有有核细胞） | 胞质内蛋白，如病毒蛋白 | CD8⁺ T 细胞 | | MHC II（主要见于专职 APC） | 从胞外摄入的蛋白 | CD4⁺ T 细胞 |</p>
+<p>树突状细胞还能把胞外来源的抗原装载到 MHC I 上，称为<strong>交叉呈递</strong>。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>情境</strong>：皮肤划伤后细菌侵入。适应性免疫如何启动？</p>
+<li><strong>摄取</strong>：树突状细胞吞噬细菌。</li>
+<li><strong>加工</strong>：吞噬体与溶酶体融合，细菌蛋白被降解为肽段。</li>
+<li><strong>装载</strong>：肽段结合到 MHC II 上，并运至细胞表面。</li>
+<li><strong>迁移</strong>：树突状细胞进入引流淋巴结，同时上调 B7。</li>
+<li><strong>激活</strong>：特异性匹配的 CD4⁺ T 细胞获得两个信号后增殖，进而辅助 B 细胞和巨噬细胞。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某药物能阻止溶酶体酸化。用它处理树突状细胞后，对 CD4⁺ 和 CD8⁺ T 细胞的激活分别有何影响？</p>
+<p><strong>分析思路</strong>：先判断抗原走哪条途径，再找出被阻断的步骤。</p>
+<li>MHC II 途径依赖酸性环境中的蛋白酶降解抗原，也需要酸性条件完成肽段装载。因此，<strong>CD4⁺ T 细胞的激活会明显减弱</strong>。</li>
+<li>经典 MHC I 途径由胞质中的蛋白酶体降解蛋白，肽段经 TAP 转运入内质网。因此，对胞内抗原的呈递<strong>基本不受直接影响</strong>。</li>
+<li>注意例外：交叉呈递可能受影响，具体取决于所走的途径；CD8⁺ T 细胞的完全应答也常需要 CD4⁺ T 细胞的帮助。</li>
+<p><strong>举一反三</strong>：为什么只注射纯化蛋白的疫苗往往效果较弱？因为缺少“危险信号”时，APC 的共刺激分子表达不足。T 细胞只得到信号一，容易进入<strong>无能</strong>（anergy）状态。加入佐剂可激活 APC、增强信号二，从而提高免疫应答。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disaccharide | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="disaccharide">Disaccharide</h2>
+<p><strong>二糖</strong>（disaccharide）是由两个单糖经<strong>脱水缩合</strong>（dehydration synthesis）、以<strong>糖苷键</strong>（glycosidic bond）连接而成的糖。成键时，一个单糖异头碳上的 –OH 与另一个单糖的某个 –OH 反应，脱去一分子水，两个糖残基通过氧原子相连。两个己糖缩合的总反应为：</p>
+$$\mathrm{C_6H_{12}O_6 + C_6H_{12}O_6 \longrightarrow C_{12}H_{22}O_{11} + H_2O}$$
+<p>逆反应称为<strong>水解</strong>：加入一分子水，在酸或酶的催化下断开糖苷键。</p>
+<p>| 二糖 | 单体组成 | 糖苷键 | 是否为还原糖 | |---|---|---|---| | 麦芽糖 | 葡萄糖 + 葡萄糖 | α(1→4) | 是 | | 乳糖 | 半乳糖 + 葡萄糖 | β(1→4) | 是 | | 蔗糖 | 葡萄糖 + 果糖 | α1↔β2 | 否 |</p>
+<p>判断还原性的关键是：是否还有一个异头碳未参与成键、能够开环形成醛基或酮基。蔗糖的两个异头碳都用于成键，因此不是还原糖。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 将 34.2 g 蔗糖（摩尔质量约 342 g/mol）完全水解，需要多少克水？生成多少克单糖？</p>
+<p><strong>解：</strong></p>
+<li>蔗糖的物质的量：$n = \dfrac{34.2}{342} = 0.100\ \mathrm{mol}$</li>
+<li>蔗糖与水按 $1:1$ 反应，需水 $0.100 \times 18.0 = 1.80\ \mathrm{g}$</li>
+<li>根据质量守恒，单糖总质量为 $34.2 + 1.80 = 36.0\ \mathrm{g}$，即葡萄糖和果糖各 18.0 g。</li>
+<h3 id="解题应用-鉴定未知二糖">解题应用：鉴定未知二糖</h3>
+<p><strong>情境：</strong> 某二糖样品与班氏试剂（Benedict's reagent）共热呈阴性。用酸水解并中和后再测，结果呈阳性。它最可能是哪种二糖？</p>
+<p><strong>分析思路：</strong></p>
+<li>水解前呈阴性，说明没有游离的还原端，可排除麦芽糖和乳糖。</li>
+<li>水解后呈阳性，说明糖苷键断裂，释放出了具有还原性的单糖。</li>
+<li>在上表的三种二糖中，只有<strong>蔗糖</strong>符合。</li>
+<p>注意，检测前必须先中和酸，因为班氏试剂需要在碱性条件下起作用。</p>
+<p><strong>自测：</strong> 乳糖不耐受者缺乏足够的乳糖酶。请解释为什么未消化的乳糖会引起腹胀和腹泻。（提示：乳糖难以被小肠直接吸收；考虑渗透作用和结肠细菌的发酵。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

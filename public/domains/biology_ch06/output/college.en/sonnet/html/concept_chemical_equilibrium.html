@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Equilibrium | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-equilibrium">Chemical Equilibrium</h2>
+<p><strong>Definition.</strong> A reversible reaction reaches <strong>chemical equilibrium</strong> when the forward and reverse reactions proceed at equal rates in a closed system. Concentrations then stop changing, but the state is <em>dynamic</em>: molecules keep reacting in both directions.</p>
+<p>For $aA + bB \rightleftharpoons cC + dD$ at a fixed temperature, the <strong>equilibrium constant</strong> is</p>
+$$K_c = \frac{[C]^c[D]^d}{[A]^a[B]^b}$$
+<p>using equilibrium molar concentrations. Pure solids and pure liquids are omitted. A large $K_c$ favors products; a small $K_c$ favors reactants. Only a temperature change alters $K_c$ for a given reaction.</p>
+<p>The <strong>reaction quotient</strong> $Q$ has the same form but uses concentrations at any moment. If $Q < K_c$, the net reaction runs forward; if $Q > K_c$, it runs in reverse; if $Q = K_c$, the system is at equilibrium.</p>
+<p><strong>Worked example.</strong> For $\text{H}_2(g) + \text{I}_2(g) \rightleftharpoons 2\text{HI}(g)$, $K_c = 49.0$ at a certain temperature. A flask initially contains $1.00\ \text{M}$ H$_2$ and $1.00\ \text{M}$ I$_2$. Find the equilibrium concentrations.</p>
+<p>Let $x$ be the amount of H$_2$ that reacts, in mol/L.</p>
+<p>| | H$_2$ | I$_2$ | HI | |---|---|---|---| | Initial | 1.00 | 1.00 | 0 | | Change | $-x$ | $-x$ | $+2x$ | | Equilibrium | $1.00-x$ | $1.00-x$ | $2x$ |</p>
+$$49.0 = \frac{(2x)^2}{(1.00-x)^2} \;\Rightarrow\; 7.00 = \frac{2x}{1.00-x} \;\Rightarrow\; x = 0.778$$
+<p>So $[\text{H}_2] = [\text{I}_2] = 0.22\ \text{M}$ and $[\text{HI}] = 1.56\ \text{M}$. Only the positive square root gives physically possible concentrations.</p>
+<p><strong>Problem-solving application.</strong> Suppose extra H$_2$ is added to this equilibrium mixture, raising $[\text{H}_2]$ to $1.00\ \text{M}$. Which way will the reaction shift?</p>
+$$Q = \frac{(1.56)^2}{(1.00)(0.22)} \approx 11$$
+<p>Since $Q < 49.0$, the net reaction runs forward, consuming some of the added H$_2$ and forming more HI. This agrees with <strong>Le Châtelier's principle</strong>: a disturbed equilibrium shifts in the direction that partially offsets the disturbance.</p>
+<p>A general strategy for equilibrium problems:</p>
+<li>Write the balanced equation and the $K$ expression.</li>
+<li>Calculate $Q$ if the direction of change is unclear.</li>
+<li>Build an initial–change–equilibrium table.</li>
+<li>Solve for $x$ and reject impossible roots.</li>
+<li>Check by substituting your answers back into $K$.</li>
+<p>A catalyst speeds both directions equally, so it helps a system reach equilibrium sooner without changing the equilibrium composition.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

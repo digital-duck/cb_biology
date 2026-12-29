@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angiosperm | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="angiosperm">Angiosperm</h2>
+<p><strong>被子植物</strong>（angiosperm），即有花植物门（Anthophyta），是同时产生<strong>花</strong>和<strong>果实</strong>的种子植物。现存约30万种，约占陆生植物物种的90%，是陆地上多样性最高、占优势的类群。</p>
+<p>判断和分析被子植物，要抓住三个关键特征：</p>
+<li><strong>花</strong>：繁殖器官。雄蕊产生花粉；雌蕊的子房内藏有胚珠。花的颜色、气味和花蜜常能吸引传粉者，但也有许多种类（如禾草）靠风传粉。</li>
+<li><strong>果实</strong>：主要由子房发育而来，胚珠则发育成种子。果实保护种子并帮助传播。</li>
+<li><strong>双受精</strong>：花粉管送入两个精子，一个与卵细胞结合形成<strong>胚</strong>（$2n$）；另一个与含两个极核的中央细胞结合，在典型情况下形成<strong>胚乳</strong>（$3n$），为胚提供营养。</li>
+<p>与之相对，松、杉等裸子植物虽有种子，但胚珠裸露，不形成花和真正的果实。</p>
+<h3 id="例题">例题</h3>
+<p>玉米体细胞染色体数为 $2n=20$。一粒玉米中，胚、胚乳和果皮的细胞各有多少条染色体？</p>
+<p><strong>解题思路</strong>：先追溯每个结构的来源。</p>
+<li>胚 = 精子 $(n)$ + 卵细胞 $(n)$ = $2n = 20$ 条。</li>
+<li>胚乳 = 精子 $(n)$ + 两个极核 $(n+n)$ = $3n = 30$ 条。</li>
+<li>果皮由母本的子房壁发育而来，为 $2n = 20$ 条。</li>
+<p>注意：一粒玉米实际上是一个果实（颖果），其果皮与种皮紧密愈合。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某植物中，基因 $R$ 对 $r$ 为显性。以 $rr$ 植株为母本，接受 $RR$ 植株的花粉。所结种子的胚、胚乳和种皮的基因型分别是什么？</p>
+<p><strong>分析</strong>：母本的卵细胞和两个极核都带 $r$，父本的两个精子都带 $R$。</p>
+<li>胚：$R + r \rightarrow Rr$</li>
+<li>胚乳：$R + r + r \rightarrow Rrr$</li>
+<li>种皮：来自母本的珠被，不经过受精，因此仍为 $rr$</li>
+<p><strong>方法总结</strong>：遇到被子植物的遗传题，先问“这个结构是受精产物，还是母体组织？”胚和胚乳含父本基因；种皮和果皮只含母本基因。因此，父本花粉带来的性状若表现在种皮或果皮上，通常要到下一代植株结实时才能观察到。</p>
+<p><strong>自测</strong>：若将上题的父本和母本互换，胚乳基因型是什么？（答案：$RRr$。胚仍为 $Rr$，可见正反交时胚乳的基因剂量可以不同。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

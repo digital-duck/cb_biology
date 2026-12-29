@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thermodynamics | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="thermodynamics">Thermodynamics</h2>
+<p><strong>Thermodynamics</strong> is the study of energy and how it is transferred between physical matter and its surroundings. The part of the universe you choose to study is the <strong>system</strong>, and everything else is the <strong>surroundings</strong>. Energy crosses the boundary between them as <strong>heat</strong> ($q$), driven by a temperature difference, or as <strong>work</strong> ($w$), such as a gas pushing a piston.</p>
+<p>Three laws do most of the problem-solving:</p>
+<li><strong>First law:</strong> Energy is conserved. The change in a system's internal energy is $\Delta U = q + w$, where positive values mean energy <em>enters</em> the system.</li>
+<li><strong>Second law:</strong> The total entropy of the universe increases in any spontaneous process. Entropy ($S$) measures how many microscopic arrangements are available to a system.</li>
+<li><strong>Third law:</strong> A perfect crystal at absolute zero has zero entropy.</li>
+<p>Thermodynamics tells you whether a change <em>can</em> happen spontaneously, but not how <em>fast</em>. Speed is the subject of kinetics.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A gas absorbs 500 J of heat while expanding from 2.00 L to 5.00 L against a constant pressure of 1.00 atm. What is $\Delta U$?</p>
+<p>The gas does work on its surroundings, so $w$ is negative:</p>
+$$w = -P\Delta V = -(1.00\ \text{atm})(3.00\ \text{L}) = -3.00\ \text{L·atm}$$
+<p>Since $1\ \text{L·atm} = 101.3\ \text{J}$, $w = -304\ \text{J}$. Therefore,</p>
+$$\Delta U = 500\ \text{J} + (-304\ \text{J}) = +196\ \text{J}$$
+<p>The gas gained 500 J as heat but spent 304 J pushing outward, keeping 196 J.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Will ice melt at a given temperature? At constant temperature and pressure, use the change in <strong>Gibbs free energy</strong>:</p>
+$$\Delta G = \Delta H - T\Delta S$$
+<p>A process is spontaneous if $\Delta G < 0$. For melting ice, $\Delta H = +6010\ \text{J/mol}$ and $\Delta S = +22.0\ \text{J/(mol·K)}$.</p>
+<p>| Temperature | $\Delta G$ (J/mol) | Result | |---|---|---| | 263 K (−10 °C) | $+224$ | Ice stays frozen | | 283 K (10 °C) | $-216$ | Ice melts |</p>
+<p>The crossover occurs where $\Delta G = 0$:</p>
+$$T = \frac{\Delta H}{\Delta S} = \frac{6010}{22.0} = 273\ \text{K}$$
+<p>This is the familiar melting point, 0 °C.</p>
+<p><strong>Strategy for any problem:</strong> define the system, assign signs to energy flows, convert to consistent units (especially J versus kJ, and kelvin for temperature), and then apply the relevant law.</p>
+<p><strong>Try it:</strong> A system releases 250 J of heat while 400 J of work is done on it. Find $\Delta U$. (Answer: $+150$ J.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Law Of Segregation | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="law-of-segregation">Law Of Segregation</h2>
+<p><strong>分离定律</strong>（law of segregation，孟德尔第一定律）指出：二倍体生物的每个性状由一对等位基因控制，形成配子时这两个等位基因彼此分开，每个配子只得到其中一个，且两种配子的机会相等。因此，杂合子 $Aa$ 产生 $A$ 配子和 $a$ 配子的概率各为 $\tfrac12$。受精时雌雄配子结合，等位基因重新配对。</p>
+<p>它的细胞学基础是减数分裂：携带等位基因的同源染色体在减数第一次分裂后期分离。若基因与着丝粒之间发生过交换，等位基因会到减数第二次分裂时才彻底分开，但每个配子仍只得到一个。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆的紫花（$P$）对白花（$p$）为显性。两株杂合紫花豌豆 $Pp \times Pp$ 杂交，求后代的基因型和表现型比例。</p>
+<p><strong>第一步：写出配子。</strong> 根据分离定律，每个亲本产生 $\tfrac12 P$ 和 $\tfrac12 p$。</p>
+<p><strong>第二步：组合配子。</strong></p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ | $Pp$ | | $p$ | $Pp$ | $pp$ |</p>
+<p><strong>第三步：统计结果。</strong> 基因型比例为 $PP:Pp:pp=1:2:1$；表现型比例为紫花∶白花 $=3:1$。</p>
+<p>注意：这些比例是概率。只收获 4 粒种子时，不一定恰好是 3 紫 1 白；样本越大，观察值通常越接近理论值。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 人类的白化病为常染色体隐性遗传（致病基因记为 $a$）。一对表现正常的夫妇已生育一个白化病孩子。 (1) 下一个孩子患病的概率是多少？ (2) 一个表现正常的孩子是携带者的概率是多少？</p>
+<p><strong>分析：</strong></p>
+<li><strong>由后代反推亲本。</strong> 患儿基因型为 $aa$，两个 $a$ 分别来自父母；父母表现正常，故都是 $Aa$。</li>
+<li><strong>回答 (1)。</strong> $P(aa)=\tfrac12\times\tfrac12=\tfrac14$。每次生育都是独立事件，已有一个患儿并不会降低下一胎的风险。</li>
+<li><strong>回答 (2)。</strong> 已知孩子表现正常，应排除 $aa$，只剩 $AA:Aa=1:2$，所以携带者概率为 $\tfrac23$，而不是 $\tfrac12$。</li>
+<p><strong>解题要点：</strong> 先从隐性纯合个体入手推断基因型，再写出配子及其概率，最后根据题目给出的条件确定应计算的范围。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

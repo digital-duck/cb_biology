@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="meninges-csf">Meninges Csf</h2>
-<p>The central nervous system—brain and spinal cord—is soft, fragile tissue that cannot protect itself against mechanical shock the way bone does. Two structures provide that protection: the meninges, three connective-tissue membranes wrapping the CNS, and the cerebrospinal fluid (CSF) that fills the spaces around and within it. From outside in, the meninges are the dura mater (a tough, fibrous outer layer attached to the skull), the arachnoid mater (a web-like middle layer), and the pia mater (a thin membrane adhering directly to brain and spinal cord surface). Between the arachnoid and pia lies the subarachnoid space, filled with CSF. CSF is also produced by the choroid plexus inside the brain's ventricles, circulates through these cavities, bathes the subarachnoid space, and is reabsorbed into the venous bloodstream—roughly 500 mL is produced per day, though only about 150 mL is present at any moment, meaning the entire volume turns over three to four times daily.</p>
-<p><strong>Worked example.</strong> Consider why a blow to the head rarely causes the brain to strike the skull directly, and why loss of CSF (as in a spinal tap complication) causes severe headache when standing. CSF gives the brain buoyancy: submerged in fluid, the brain's effective weight drops from about 1400 g to roughly 50 g, so it "floats" and can shift slightly without crashing into bone during ordinary movement. This buoyant cushioning is why sudden deceleration (not just contact) can still injure the brain—it moves within the fluid and can rotate or compress against the skull's interior ridges. When CSF volume drops after a spinal tap, the brain loses buoyant support, sags slightly when upright, and stretches pain-sensitive structures at its base, producing a postural headache that improves when lying flat.</p>
-<p><strong>Problem-solving application.</strong> Clinically, CSF is also a diagnostic window into the CNS: a lumbar puncture samples fluid from the subarachnoid space to detect infection (elevated white cells signal meningitis), bleeding (blood in CSF suggests subarachnoid hemorrhage), or blocked circulation (excess CSF buildup causes hydrocephalus, raising intracranial pressure). Understanding the layered anatomy—which membrane is breached, and whether fluid is CSF, blood, or pus—lets clinicians localize an injury or infection precisely from a single sample.</p>
+<p><strong>Definition.</strong> The <strong>meninges</strong> are three connective-tissue membranes surrounding the brain and spinal cord. From superficial to deep, they are:</p>
+<li><strong>Dura mater:</strong> a tough outer layer that, within the skull, contains the venous sinuses.</li>
+<li><strong>Arachnoid mater:</strong> a thin middle layer with web-like extensions.</li>
+<li><strong>Pia mater:</strong> a delicate inner layer that adheres to the surface of the brain and spinal cord.</li>
+<p><strong>Cerebrospinal fluid (CSF)</strong> is a clear fluid filling the brain's ventricles and the <strong>subarachnoid space</strong>, between the arachnoid and pia. It cushions against impact, helps regulate the chemical environment, and carries away wastes. It also provides buoyancy, reducing the brain's effective weight from about 1400 g to about 50 g.</p>
+<p>CSF is made mainly by the <strong>choroid plexuses</strong> in the ventricles and returns to venous blood largely through <strong>arachnoid granulations</strong>, with some draining into lymphatic vessels.</p>
+<pre class="mermaid">flowchart LR
+    A[Lateral ventricles] -->|Interventricular foramina| B[Third ventricle]
+    B -->|Cerebral aqueduct| C[Fourth ventricle]
+    C -->|Median and lateral apertures| D[Subarachnoid space]
+    D --> E[Arachnoid granulations]
+    E --> F[Dural venous sinuses]</pre>
+<p><em>The main route of CSF from the ventricles to the venous blood.</em></p>
+<p><strong>Worked example.</strong> An adult produces about 500 mL of CSF per day but holds only about 150 mL. How often is the CSF replaced?</p>
+$$\text{Turnover} = \frac{500\ \text{mL/day}}{150\ \text{mL}} \approx 3.3\ \text{times per day}$$
+<p>Each replacement therefore takes about $24/3.3 \approx 7$ hours. Because production is continuous, drainage must keep pace, or fluid accumulates and pressure rises.</p>
+<p><strong>Problem-solving application.</strong> A scan of an infant shows enlarged lateral and third ventricles, but a normal-sized fourth ventricle. Where is the blockage?</p>
+<li><strong>Trace the flow:</strong> lateral ventricles, third ventricle, fourth ventricle, subarachnoid space.</li>
+<li><strong>Apply the rule:</strong> fluid backs up <em>upstream</em> of an obstruction, while structures downstream do not enlarge.</li>
+<li><strong>Locate the boundary:</strong> the last enlarged chamber is the third ventricle, and the first normal one is the fourth.</li>
+<p>The blockage is in the <strong>cerebral aqueduct</strong>, producing <em>noncommunicating hydrocephalus</em>. Treatment may involve a shunt that diverts excess CSF to the abdominal cavity.</p>
+<p><strong>Try it yourself.</strong> Why is a lumbar puncture, which samples CSF, usually performed between vertebrae L3 and L4 or L4 and L5? Which layers must the needle cross?</p>
+<p><em>Check:</em> The adult spinal cord usually ends near L1–L2, so a lower insertion avoids it. The needle passes through the dura and arachnoid to reach the subarachnoid space, but does not pierce the pia covering the cord.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

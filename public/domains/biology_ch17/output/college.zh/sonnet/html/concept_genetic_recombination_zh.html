@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Recombination | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-recombination-遗传重组">Genetic Recombination（遗传重组）</h2>
+<p><strong>定义：</strong> 遗传重组是指DNA片段重新组合，产生亲本染色体上原本没有的等位基因组合。本节讨论其中最重要的一种：减数第一次分裂前期，同源染色体的非姐妹染色单体之间发生<strong>交叉互换</strong>（crossing over）。</p>
+<p>两个基因相距越远，它们之间发生交换的机会通常越大。因此可用<strong>重组频率</strong>估计遗传距离：</p>
+$$RF=\frac{\text{重组型后代数}}{\text{后代总数}}\times 100\%$$
+<p>1% 的重组频率约等于 1 个图距单位（cM）。这一近似只在距离较短时较准确。由于多次交换的影响，观测到的 $RF$ 最大约为 50%，此时两基因表现得如同独立分配。</p>
+<pre class="mermaid">flowchart TD
+    A["亲本染色体：AB 与 ab"] --> B["DNA复制与同源染色体联会"]
+    B --> C["非姐妹染色单体交叉互换"]
+    C --> D["亲本型配子：AB、ab"]
+    C --> E["重组型配子：Ab、aB"]</pre>
+<p><em>图示：两个基因之间发生一次交换后，既产生亲本型配子，也产生重组型配子。</em></p>
+<p><strong>例题：</strong> 将基因型 $AB/ab$ 的个体与 $ab/ab$ 测交，得到后代：$AaBb$ 420只，$aabb$ 430只，$Aabb$ 70只，$aaBb$ 80只。求两基因的图距。</p>
+<li><strong>判断亲本型</strong>：数量最多的 $AaBb$ 和 $aabb$ 为亲本型。</li>
+<li><strong>判断重组型</strong>：$Aabb$ 和 $aaBb$ 为重组型。</li>
+<li><strong>计算</strong>：</li>
+$$RF=\frac{70+80}{1000}\times100\%=15\%$$
+<p>因此两基因相距约 15 cM。</p>
+<p><strong>解题应用：三点定位的推理。</strong> 已知 $RF_{AB}=8\%$，$RF_{BC}=12\%$，$RF_{AC}=19\%$，应如何排列这三个基因？</p>
+<li>距离最远的一对基因位于两端，所以 A、C 在两端，B 居中，顺序为 A–B–C。</li>
+<li>相邻区段相加得 $8+12=20$ cM，略大于直接测得的 19%。原因之一是<strong>双交换</strong>：A、C 之间发生两次交换时，两端的等位基因组合可能恢复为亲本型，从而被漏计。因此估计 A–C 图距时，分段相加通常更可靠。</li>
+<p><strong>练习：</strong> 若 $Ab/aB$ 个体的两基因相距 10 cM，它产生 $AB$ 配子的比例是多少？</p>
+<p><strong>解析：</strong> 注意此个体的亲本型是 $Ab$ 和 $aB$，所以 $AB$ 是重组型。两种重组型合计占 10%，故 $AB$ 占 5%。解题时务必先确认等位基因的<strong>连锁相</strong>，再判断哪些是重组型。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

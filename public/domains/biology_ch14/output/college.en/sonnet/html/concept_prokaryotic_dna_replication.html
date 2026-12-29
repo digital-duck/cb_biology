@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prokaryotic Dna Replication | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="prokaryotic-dna-replication">Prokaryotic DNA Replication</h2>
+<p>Prokaryotic DNA replication, as seen in <em>E. coli</em>, is the coordinated copying of a circular chromosome so that each daughter chromosome keeps one parental strand. The key to following it is the <strong>replication fork</strong>, the moving junction where the double helix is separated and copied. Two forks start at a single origin (<em>oriC</em>) and travel in opposite directions until they meet in the terminus region.</p>
+<p>The process has three stages:</p>
+<li><strong>Building the forks (initiation).</strong> DnaA-ATP binds <em>oriC</em> and opens an AT-rich stretch. DnaC helps load the DnaB helicase, one at each fork.</li>
+<li><strong>Moving the forks (elongation).</strong> DnaB unwinds the DNA, single-strand binding proteins stabilize it, and DNA gyrase relieves the supercoiling that builds up ahead. Primase (DnaG) lays down RNA primers, which DNA polymerase III extends $5' \to 3'$. At each fork, one new strand (the leading strand) grows continuously, while the other (the lagging strand) is made in short pieces called Okazaki fragments, about 1,000–2,000 nucleotides long. DNA polymerase I replaces the RNA primers with DNA, and DNA ligase seals the nicks.</li>
+<li><strong>Stopping the forks (termination).</strong> Tus proteins bound at <em>ter</em> sites trap the forks. Topoisomerase IV then separates the two interlinked circles.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p>The <em>E. coli</em> chromosome is about $4.6 \times 10^6$ bp, and each fork moves at about 1,000 bp/s. How long does replication take?</p>
+<p>Because two forks work simultaneously, each copies half the chromosome:</p>
+$$t = \frac{4.6 \times 10^6 \text{ bp}}{2 \times 1000 \text{ bp/s}} = 2300 \text{ s} \approx 38 \text{ min}$$
+<p>With 1,500-nucleotide Okazaki fragments, and one lagging strand at each fork, the cell makes about $4.6 \times 10^6 / 1500 \approx 3{,}100$ fragments per round.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Puzzle:</strong> Rich-medium cultures of <em>E. coli</em> can divide every 20 minutes. How is this possible if copying the chromosome takes about 40 minutes?</p>
+<p><strong>Solution:</strong> New forks start at <em>oriC</em> before the previous pair has finished, so daughter cells inherit chromosomes that are already partly copied. Each round still takes about 40 minutes, but completed chromosomes emerge every 20 minutes.</p>
+<p><strong>Diagnosing mutants:</strong> Suppose a mutant protein works at normal temperature but fails when the culture is warmed. Predict the result from the protein's role at the fork:</p>
+<li><strong>Defective DnaA:</strong> Existing forks finish, but no new ones form, so DNA synthesis tapers off.</li>
+<li><strong>Defective DnaB:</strong> Forks stall, so DNA synthesis stops quickly.</li>
+<li><strong>Defective ligase:</strong> Short DNA fragments accumulate because nicks remain unsealed.</li>
+<p>When solving such problems, ask whether the protein is needed to build, move, or stop a fork.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

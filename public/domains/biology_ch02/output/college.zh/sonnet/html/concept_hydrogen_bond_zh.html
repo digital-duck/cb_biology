@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydrogen Bond | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hydrogen-bond-氢键">Hydrogen Bond（氢键）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>氢键</strong>是一个带部分正电荷（$\delta^+$）的氢原子与另一个带部分负电荷（$\delta^-$）的原子之间的吸引作用。常见的氢键需要两个条件：</p>
+<li><strong>供体</strong>：氢原子与电负性大、半径小的原子（主要是 $\mathrm{F}$、$\mathrm{O}$、$\mathrm{N}$）共价相连。</li>
+<li><strong>受体</strong>：另一个带孤对电子的 $\mathrm{F}$、$\mathrm{O}$ 或 $\mathrm{N}$ 原子。</li>
+<p>通常记作 $\mathrm{X{-}H\cdots Y}$，其中实线是共价键，虚线是氢键。氢键可以出现在分子之间，也可以出现在同一分子内部。它的强度一般约为 $10\text{–}40\ \mathrm{kJ/mol}$，远弱于 $\mathrm{O{-}H}$ 共价键（约 $460\ \mathrm{kJ/mol}$），但通常强于相近大小分子间的其他分子间作用力。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：乙醇（$\mathrm{CH_3CH_2OH}$）和二甲醚（$\mathrm{CH_3OCH_3}$）的分子式都是 $\mathrm{C_2H_6O}$，为什么沸点分别约为 $78\,^\circ\mathrm{C}$ 和 $-24\,^\circ\mathrm{C}$？</p>
+<p><strong>分析</strong>：</p>
+<li><strong>找供体</strong>：乙醇有 $\mathrm{O{-}H}$ 键；二甲醚的氢全部连在碳上，没有合格的供体。</li>
+<li><strong>找受体</strong>：两者的氧原子都有孤对电子。</li>
+<li><strong>下结论</strong>：乙醇分子之间能形成氢键，二甲醚分子之间不能。汽化乙醇需要额外能量来克服氢键，因此沸点高得多。</li>
+<p>注意：沸腾时断开的是分子<strong>之间</strong>的作用，而不是分子内的共价键。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>练习</strong>：$\mathrm{H_2O}$、$\mathrm{HF}$、$\mathrm{NH_3}$ 都能形成氢键，为什么水的沸点最高（$100\,^\circ\mathrm{C}$，而 $\mathrm{HF}$ 约 $20\,^\circ\mathrm{C}$，$\mathrm{NH_3}$ 约 $-33\,^\circ\mathrm{C}$）？</p>
+<p><strong>思路</strong>：不仅要看单个氢键的强弱，还要数每个分子平均能形成几个氢键。在纯物质中，供体氢与受体孤对电子需要配对，数量较少的一方决定上限。</p>
+<p>| 分子 | 可供出的 H | 孤对电子 | 平均每分子氢键数上限 | |---|---|---|---| | $\mathrm{H_2O}$ | 2 | 2 | 2 | | $\mathrm{HF}$ | 1 | 3 | 1 | | $\mathrm{NH_3}$ | 3 | 1 | 1 |</p>
+<p>每个氢键由两个分子共享，所以一个水分子最多可同时<strong>参与</strong> 4 个氢键，平均到每个分子是 2 个。水能形成较完整的三维氢键网络，因此沸点最高。$\mathrm{HF}$ 的单个氢键比水的更强，却受限于数量；$\mathrm{NH_3}$ 的氢键较弱，数量也少。</p>
+<p><strong>自测</strong>：$\mathrm{CH_3F}$ 分子之间能否形成氢键？它与水之间呢？（答案：前者不能，因为没有连在 $\mathrm{F}$、$\mathrm{O}$、$\mathrm{N}$ 上的氢；后者可以，由水提供氢，$\mathrm{CH_3F}$ 中的氟作受体，但这种氢键较弱。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

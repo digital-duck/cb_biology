@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gene-基因">Gene（基因）</h2>
+<p><strong>定义</strong>：基因是DNA分子上的一段特定序列，携带合成某种特定蛋白质的信息，并在染色体上占据固定位置，该位置称为<strong>基因座</strong>（locus）。（广义上，有些基因的最终产物是功能性RNA，如tRNA和rRNA；本节聚焦编码蛋白质的基因。）</p>
+<p>基因通过两步表达：<strong>转录</strong>以DNA的模板链合成mRNA；<strong>翻译</strong>时，核糖体按每三个核苷酸（一个<strong>密码子</strong>）对应一个氨基酸的规则合成多肽。同一基因座上的不同序列版本称为<strong>等位基因</strong>。二倍体生物的常染色体基因通常有两个拷贝，分别来自父方和母方。</p>
+<p><strong>例题</strong>：某细菌基因的编码链（非模板链）如下：</p>
+$$5'\text{-ATG GCT GAA TGG TAA-}3'$$
+<p>求mRNA序列与多肽序列。</p>
+<li>mRNA与编码链序列相同，只需将T换成U：$5'\text{-AUG GCU GAA UGG UAA-}3'$。</li>
+<li>从起始密码子AUG开始，逐个密码子查遗传密码表：AUG为甲硫氨酸，GCU为丙氨酸，GAA为谷氨酸，UGG为色氨酸，UAA为终止密码子。</li>
+<li>产物为：甲硫氨酸–丙氨酸–谷氨酸–色氨酸，共4个氨基酸。</li>
+<p>注意：编码区有15个核苷酸，即5个密码子，但终止密码子不编码氨基酸。</p>
+<p><strong>解题应用：预测突变后果</strong></p>
+<p>解题思路是：写出突变后的mRNA，重新划分密码子，再比较蛋白质。</p>
+<li><strong>情形A</strong>：第4个密码子TGG变为TGA。mRNA中出现UGA（终止密码子），翻译提前结束，只得到3个氨基酸。这是<strong>无义突变</strong>。</li>
+<li><strong>情形B</strong>：GAA变为GAG。两者都编码谷氨酸，蛋白质序列不变。这是<strong>同义突变</strong>。</li>
+<li><strong>情形C</strong>：在ATG之后插入一个A。mRNA变为AUG AGC UGA…，第三个密码子即为终止密码子，产物仅剩甲硫氨酸–丝氨酸。这是<strong>移码突变</strong>。</li>
+<p><strong>练习</strong>：一种真核蛋白质含300个氨基酸，其成熟mRNA的编码区至少有多长？</p>
+<p><strong>解</strong>：$(300+1)\times 3 = 903$ 个核苷酸，其中加1代表终止密码子。该基因在染色体上的实际长度往往远大于此，因为真核基因通常还含有启动子等调控序列、非翻译区，以及转录后被剪切掉的<strong>内含子</strong>。因此，不能仅凭蛋白质长度推断基因的总长度。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

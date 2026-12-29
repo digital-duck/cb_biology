@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="sensory-receptor">Sensory Receptor</h2>
-<p>A sensory receptor is a neuron or a specialized cell working with a neuron that has been structurally modified to detect one particular kind of stimulus and convert it into an electrical signal the nervous system can interpret. This conversion process is called transduction: a physical or chemical event outside the cell — light, pressure, a vibrating air molecule, a dissolved sugar molecule — triggers a change in ion flow across the receptor's membrane, producing a receptor potential. If that potential is large enough, it triggers a full action potential that travels toward the spinal cord and brain. Receptors are named for the energy form they detect — photoreceptors for light, mechanoreceptors for pressure or stretch, chemoreceptors for chemical concentration, thermoreceptors for temperature, and nociceptors for tissue-damaging stimuli — but the underlying job of every receptor is the same: turn one specific kind of stimulus into a receptor potential and nothing else.</p>
-<p>Consider the mechanoreceptors in human skin called Pacinian corpuscles. Each corpuscle wraps a nerve ending in concentric layers of connective tissue, like an onion. When pressure deforms these layers, ion channels in the nerve ending open, ions flow in, and a receptor potential forms. Because the layered structure springs back quickly under sustained, unchanging pressure, the receptor potential fades even while the pressure is still present. This makes the corpuscle excellent at detecting vibration and changes in pressure, but poor at signaling constant force — which is why you stop feeling your wristwatch once you put it on and stay still.</p>
-<p>This structure-function relationship is the key problem-solving tool: given a receptor's physical structure, you can predict what stimulus properties it will detect well or poorly, and given a sensory deficit, you can reason backward to the receptor most likely involved. For example, if a person can feel steady, constant pressure but cannot detect vibration, the deficit points specifically toward damage to rapidly-fading receptors like Pacinian corpuscles, since a receptor that responds to constant pressure is clearly still functioning. Clinically, this logic underlies sensory testing: applying calibrated stimuli — light touch, vibration, temperature — to isolate which receptor type has failed, and therefore which nerve pathway is damaged, often before any imaging is needed.</p>
+<p>A <strong>sensory receptor</strong> is a specialized neuron, or a cell associated with a neuron, that detects a specific type of stimulus. Its central job is to convert stimulus energy into a change in membrane potential.</p>
+<p>Different receptors detect different stimuli:</p>
+<p>| Stimulus | Example of receptor | |---|---| | Pressure, stretch, vibration | Hair cells of the inner ear | | Specific chemicals | Taste and olfactory receptor cells | | Light | Rods and cones | | Temperature | Warm and cold receptors in skin | | Potentially damaging stimuli | Pain-sensing nerve endings |</p>
+<p>The size of this voltage change varies with the stimulus: a stronger stimulus generally produces a larger change. If the receptor is itself a neuron and the depolarization reaches threshold, it fires action potentials. If it is a separate cell, it changes how much neurotransmitter it releases onto a neuron. Because action potentials in a given neuron are all about the same size, stimulus strength is conveyed mainly by how often they occur and by how many receptors are activated.</p>
+<h3 id="worked-example-touching-your-arm">Worked Example: Touching Your Arm</h3>
+<p>A Pacinian corpuscle is a pressure-detecting receptor in the skin, consisting of a nerve ending wrapped in layers of connective tissue.</p>
+<li>Pressure deforms the layers and stretches the nerve ending's membrane.</li>
+<li>Stretch-sensitive ion channels open, and $\text{Na}^+$ flows in.</li>
+<li>The membrane depolarizes.</li>
+<li>If threshold is reached, action potentials travel to the central nervous system.</li>
+<p>If the pressure is held steady, the layers redistribute the force and the nerve ending stops being deformed, so firing quickly stops, even though your arm is still being touched.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A neuron from a skin receptor fires 10 impulses per second during a light press and 50 per second during a firm press. A student concludes that the firm press produces action potentials five times larger. Evaluate this claim.</p>
+<p><strong>Solution:</strong></p>
+<li>Identify what changed: the <em>number</em> of impulses per second rose by a factor of $50/10 = 5$.</li>
+<li>Apply the all-or-none principle: once threshold is reached, action potential size does not depend on stimulus strength.</li>
+<li>Trace the cause: a firmer press opens more channels, creating a larger depolarization in the receptor, which triggers action potentials more frequently.</li>
+<p>The claim is incorrect. The initial depolarization grows in size, while the action potentials increase in frequency.</p>
+<p><strong>Try it:</strong> You stop noticing your wristwatch minutes after putting it on, but feel it again when you shift it. Explain this using what happens in a Pacinian corpuscle. (Hint: ask what changes, and what stays constant.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mutation | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mutation">Mutation</h2>
+<p><strong>突变</strong>（mutation）是指核苷酸序列发生的永久性改变，源于未被纠正的复制错误或 DNA 损伤。关键在于“永久”：错配或受损的碱基若被修复系统及时改正，就不会形成突变；一旦经过复制被固定下来，子代细胞便会继承它。</p>
+<p>编码区的突变主要有以下类型：</p>
+<li><strong>同义突变</strong>：密码子改变，但氨基酸不变。</li>
+<li><strong>错义突变</strong>：一种氨基酸换成另一种。</li>
+<li><strong>无义突变</strong>：氨基酸密码子变为终止密码子。</li>
+<li><strong>移码突变</strong>：插入或缺失的碱基数不是 3 的倍数，使下游阅读框错位。</li>
+<h3 id="例题">例题</h3>
+<p>某基因编码链为 5′-ATG TAC GGA CTG TAA-3′，对应肽链 Met–Tyr–Gly–Leu（TAA 为终止密码子）。判断下列突变的类型。</p>
+<p>| 改变 | 结果 | 类型 | |---|---|---| | GGA → GGC | 仍为 Gly | 同义突变 | | CTG → CCG | Leu → Pro | 错义突变 | | TAC → TAA | 只翻译出 Met | 无义突变 | | 删去 GGA 的第一个 G | ATG TAC GAC TGT AA，即 Met–Tyr–Asp–Cys… | 移码突变 |</p>
+<p>解题步骤：先按三个一组划分密码子，再逐一翻译并与原序列比较。注意，突变的影响不只取决于改变了几个碱基，还取决于改变的位置和方式。</p>
+<h3 id="应用-追踪损伤如何变成突变">应用：追踪损伤如何变成突变</h3>
+<p><strong>问题：</strong> 一个 DNA 分子中，某个 $\text{C·G}$ 碱基对的 C 自发脱氨变成 U。假设始终不修复，复制两轮后，4 个子代分子在该位点分别是什么？</p>
+<p><strong>分析：</strong> 复制时两条链分开，各自作为模板，U 会像 T 一样与 A 配对。</p>
+<li>起始分子为 $\text{U·G}$。</li>
+<li>第一轮后得到 $\text{U·A}$ 和 $\text{C·G}$。</li>
+<li>第二轮后，$\text{U·A}$ 产生 $\text{U·A}$ 和 $\text{T·A}$；$\text{C·G}$ 产生两个 $\text{C·G}$。</li>
+<p><strong>结论：</strong> 2 个分子保持原样；1 个为 $\text{T·A}$，突变已完全固定；1 个仍含 U，其配对信息已经改变，但这个异常碱基仍可被识别。因此，$\text{C·G} \to \text{T·A}$ 的稳定突变占 $1/4$。</p>
+<p><strong>举一反三：</strong> 如果尿嘧啶 DNA 糖基化酶在第一次复制前切除 U，并由后续修复酶以 G 为模板补回 C，那么 4 个子代分子将全部是 $\text{C·G}$。可见，判断损伤能否成为突变，要看修复与复制哪一个先发生。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

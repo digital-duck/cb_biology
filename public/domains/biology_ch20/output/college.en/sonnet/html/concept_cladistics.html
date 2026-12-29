@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cladistics | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cladistics">Cladistics</h2>
+<p><strong>Cladistics</strong> is a method of classifying organisms into <strong>clades</strong>, each consisting of a common ancestor and <em>all</em> of its descendants. It compares <strong>homologous</strong> traits (those inherited from a common ancestor) to build a <strong>cladogram</strong>, a branching hypothesis about phylogeny.</p>
+<p>Not every homology is useful for grouping. A <strong>shared derived trait</strong> (synapomorphy) is a new feature that arose in an ancestor and was passed to its descendants, so it marks a clade. A <strong>shared ancestral trait</strong> originated earlier and cannot separate the members of the group being studied. An <strong>outgroup</strong>, a related lineage outside that group, helps determine which form of a trait is ancestral.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Classify four vertebrates, using the lamprey as the outgroup (1 = present, 0 = absent).</p>
+<p>| Organism | Jaws | Four limbs | Amniotic egg | Hair | |---|---|---|---|---| | Lamprey | 0 | 0 | 0 | 0 | | Trout | 1 | 0 | 0 | 0 | | Frog | 1 | 1 | 0 | 0 | | Lizard | 1 | 1 | 1 | 0 | | Cat | 1 | 1 | 1 | 1 |</p>
+<li>Jaws unite trout, frog, lizard, and cat.</li>
+<li>Four limbs define a smaller clade: frog, lizard, and cat.</li>
+<li>The amniotic egg groups lizard with cat.</li>
+<li>Hair occurs only in the cat, so it distinguishes the cat but does not group it with anything here.</li>
+<p>The nested result is (lamprey, (trout, (frog, (lizard, cat)))). Thus, a lizard is more closely related to a cat than to a frog, despite looking somewhat more like a frog.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>Traits sometimes conflict because of independent evolution or loss. The principle of <strong>parsimony</strong> favors the tree requiring the fewest evolutionary changes.</p>
+<p>Suppose species A, B, and C are compared with an outgroup that lacks traits 1, 2, and 3. B and C share traits 1 and 2, while A and B share trait 3. Which two species are most closely related?</p>
+<p>Count the minimum changes for each possible pairing. A trait fitting the pair needs one change; a conflicting trait needs two.</p>
+<p>| Closest pair | Trait 1 | Trait 2 | Trait 3 | Total | |---|---|---|---|---| | B and C | 1 | 1 | 2 | <strong>4</strong> | | A and B | 2 | 2 | 1 | 5 | | A and C | 2 | 2 | 2 | 6 |</p>
+<p>The B–C tree is most parsimonious. Trait 3 must then have evolved twice, or evolved once and been lost in C. New data, especially DNA sequences, could revise this hypothesis.</p>
+<p>When solving such problems, check that each named group is a complete clade. "Reptiles" that exclude birds are not, because birds descend from the same ancestor and are closer to crocodiles than lizards are.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

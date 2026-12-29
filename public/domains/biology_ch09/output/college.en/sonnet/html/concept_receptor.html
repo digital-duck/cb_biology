@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="receptor">Receptor</h2>
-<p>A receptor is a protein located on the surface of a cell or inside it that binds to a specific signaling molecule, called a ligand, and triggers a change in the cell's behavior. Receptors work like molecular locks: only ligands with a matching shape, or a shape close enough, fit into the receptor's binding site. When a ligand binds, the receptor changes shape (a conformational change), and this shape change is what actually starts a chain of events inside the cell — turning on genes, releasing stored calcium, altering metabolism, or triggering cell division. The ligand itself never enters the cell to do the work; the receptor is the intermediary that converts an external chemical signal into an internal cellular response.</p>
-<p><strong>Worked example.</strong> Consider insulin, a hormone released by the pancreas after a meal raises blood glucose. Insulin does not need to enter muscle or fat cells to lower blood sugar. Instead, it binds to the insulin receptor, a protein embedded in the cell membrane. Binding causes the receptor's intracellular portion to activate enzymes that trigger a cascade, ultimately causing glucose transporter proteins (GLUT4) to move to the cell surface and pull glucose out of the bloodstream. If the receptor is defective or unresponsive — as in type 2 diabetes — insulin can be present in normal or even elevated amounts, yet the cell fails to respond, and blood glucose remains high. This illustrates a key principle: a signal's effect depends not just on the ligand being present, but on a functional receptor being available to receive it.</p>
-<p><strong>Problem-solving application.</strong> Receptor biology explains why many drugs are designed as either agonists (molecules that bind a receptor and activate it, mimicking the natural ligand) or antagonists (molecules that bind a receptor but block it, preventing the natural ligand from acting). For example, beta-blockers are antagonists that occupy adrenaline receptors on heart cells, preventing adrenaline from speeding up heart rate — useful in treating hypertension. When diagnosing why a signaling pathway fails, a biologist should ask: Is the ligand missing? Is the receptor absent, mutated, or already occupied? Distinguishing these possibilities is central to identifying the cause of many endocrine disorders and to designing targeted pharmaceuticals.</p>
+<p><strong>Definition.</strong> A receptor is a protein, located in the membrane or inside a target cell, that binds a specific signaling molecule and converts that binding into a cellular response. Binding is typically reversible and usually changes the receptor's shape, and that change passes the signal on. A cell responds to a signal only if it has a receptor for it.</p>
+<p>Where the receptor sits depends largely on whether the signaling molecule can cross the membrane. Hydrophilic molecules, such as insulin and epinephrine, generally cannot, so they bind receptors on the cell surface. Small hydrophobic molecules, such as cortisol, can diffuse through the membrane and bind receptors inside the cell, which often regulate gene transcription.</p>
+<pre class="mermaid">flowchart LR
+    A[Signaling molecule] --> B[Receptor binds molecule]
+    B --> C[Receptor changes shape]
+    C --> D[Signal relayed inside cell]
+    D --> E[Cellular response]</pre>
+<p><em>The general sequence from binding to cellular response.</em></p>
+<p><strong>Worked example.</strong> A researcher attaches insulin to beads too large to enter cells, then adds the beads to insulin-responsive cells. The attached insulin can still reach and fit its receptor. Can the cells respond?</p>
+<li>Insulin is hydrophilic, so its receptor is on the cell surface.</li>
+<li>The beads stay outside, but the insulin on them can touch that receptor.</li>
+<li>Binding can change the receptor's shape and relay the signal inward.</li>
+<p>So the cells can respond even though insulin never enters them. The same method would not be expected to work for cortisol bound tightly to the beads, because cortisol must get inside the cell to reach its receptor.</p>
+<p><strong>Problem-solving application.</strong> Epinephrine causes liver cells to break down glycogen but causes smooth muscle in the airways to relax. How can one signaling molecule produce different effects?</p>
+<li><strong>Check the signal.</strong> Both tissues receive the same molecule, so it cannot explain the difference.</li>
+<li><strong>Check the receptor.</strong> Cells may carry different types of receptor for the same molecule.</li>
+<li><strong>Check what lies downstream.</strong> Even the same receptor type can connect to different target proteins. Liver and airway cells both have $\beta_2$ receptors, but their downstream targets differ.</li>
+<p>The response therefore depends on the target cell's receptors <em>and</em> internal machinery, not on the signaling molecule alone.</p>
+<p>Now apply this reasoning to drugs. Some drugs bind a receptor and activate it, while others bind without activating it and block the body's own signal. A patient with asthma needs open airways, so a drug that activates $\beta_2$ receptors, such as albuterol, is useful. A $\beta$-blocker that also blocks $\beta_2$ receptors could worsen the patient's breathing.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

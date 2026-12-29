@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="sensory-coding">Sensory Coding</h2>
-<p>Sensory coding is the process by which the nervous system translates physical properties of a stimulus—its type, location, duration, and intensity—into patterns of neural activity that the brain can interpret. Because neurons communicate primarily through the frequency and timing of action potentials, the challenge for the nervous system is to encode four distinct dimensions of information using essentially one currency: spikes over time, distributed across a population of neurons.</p>
-<p><strong>Type</strong> (modality) is encoded by <em>labeled lines</em>: a receptor for light, sound, pressure, or chemicals connects to a specific pathway, so the brain interprets any signal arriving via the optic nerve as "light" regardless of what actually triggered it (this is why a blow to the eye produces a flash of light). <strong>Location</strong> is encoded by which specific receptors and afferent axons are active, combined with the spatial map preserved as that pathway ascends to the cortex (retinotopic and somatotopic maps are examples). <strong>Duration</strong> is encoded by the time course of firing—some receptors fire only at stimulus onset and offset (rapidly adapting), while others fire continuously for as long as the stimulus persists (slowly adapting). <strong>Intensity</strong> is encoded by firing rate: a receptor's action potentials are all identical in size, so a stronger stimulus is signaled not by a "bigger" spike but by a higher frequency of spikes, and often by recruiting additional neurons with higher activation thresholds.</p>
-<p>Consider touch on the fingertip. A light, brief tap activates only a few rapidly adapting mechanoreceptors near the contact point, producing a short burst of low-frequency spikes in afferents mapped to that location on the somatosensory cortex. Pressing harder and holding recruits slowly adapting receptors as well, raises firing rates, and recruits neighboring receptors, so cortical neurons representing "touch" fire faster, longer, and across a broader area—together specifying intensity and duration without changing spike shape.</p>
-<p>This framework lets you diagnose sensory disorders systematically. If a patient can localize touch but cannot judge how hard they were touched, the deficit likely lies in whatever mechanism converts stimulus force into firing rate, not in the spatial (labeled-line) pathway. Conversely, numbness with preserved pressure sensitivity in one hand points to damage along a specific afferent tract rather than a general coding failure—illustrating how separable coding dimensions map onto distinct, testable neural pathways.</p>
+<p><strong>Sensory coding</strong> is the way receptors and their afferent axons represent a stimulus as patterns of action potentials. Because action potentials in a given axon are all roughly the same size, information must be carried by <em>which</em> neurons fire, <em>how often</em>, and <em>when</em>.</p>
+<p>| Attribute | Main coding mechanism | |---|---| | <strong>Type (modality)</strong> | <em>Labeled line</em>: each receptor responds best to one kind of energy, and the brain interprets activity in its pathway as that sensation. | | <strong>Location</strong> | The <strong>receptive field</strong> of the active neuron. Small, densely packed fields give finer resolution, and <em>lateral inhibition</em> sharpens boundaries. | | <strong>Intensity</strong> | <strong>Frequency coding</strong> (a stronger stimulus produces a higher firing rate) and <strong>population coding</strong> (more receptors are recruited). | | <strong>Duration</strong> | <strong>Slowly adapting</strong> receptors keep firing while the stimulus lasts; <strong>rapidly adapting</strong> receptors fire mainly when it starts, changes, or stops. |</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A slowly adapting touch afferent fires at 10 spikes/s under a 4 mN force and 30 spikes/s under 8 mN. Assuming a linear response over this range, predict its rate at 12 mN and estimate its threshold.</p>
+<p>The slope is</p>
+$$k=\frac{30-10}{8-4}=5\ \text{spikes s}^{-1}\,\text{mN}^{-1}$$
+<p>so the firing rate $r$ at force $F$ is</p>
+$$r = 10 + 5(F-4) = 5(F-2)$$
+<p>At 12 mN, $r = 50$ spikes/s. Setting $r=0$ gives an estimated threshold of 2 mN.</p>
+<p>Real receptors cannot increase their rate indefinitely. They saturate, and the refractory period caps firing frequency. Recruiting additional afferents, especially those with higher thresholds, extends the range of intensities that can be distinguished.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> You put on a wristwatch and soon stop noticing it, but you feel it again when it slides. Later, you press your closed eyelid and see spots of light. Explain both observations.</p>
+<p><strong>Approach:</strong> First identify which attribute each observation involves.</p>
+<li>The watch concerns <em>duration and change</em>. Rapidly adapting skin receptors respond when the watch is first applied, then fall nearly silent despite continued contact. Sliding changes the mechanical stimulus, so they fire again. Processing in the central nervous system also helps you ignore constant input.</li>
+<li>The spots concern <em>modality</em>. Pressure mechanically activates cells in the retina. Their signals travel along the visual pathway, so the brain reads them as light, even though no light caused them.</li>
+<p><strong>General strategy:</strong> Ask separately which pathway is active (type), where its receptive fields are (location), how many neurons fire and how fast (intensity), and how activity changes over time (duration).</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diversifying Selection | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="diversifying-selection-分裂选择">Diversifying Selection（分裂选择）</h2>
+<p><strong>定义</strong>：分裂选择（diversifying selection，又称 disruptive selection）是自然选择的一种模式：<strong>两种或多种极端表型</strong>的适合度高于<strong>中间表型</strong>。结果是性状分布逐渐偏离单峰，趋向双峰，群体的遗传变异得以维持甚至增加。它与定向选择（偏向某一极端）和稳定选择（偏向中间值）不同。</p>
+<p>需要注意：分裂选择本身不一定产生新物种。只有当两类极端个体之间还出现生殖隔离（如偏好同类交配）时，才可能走向物种分化。</p>
+<p><strong>实例</strong>：非洲的黑腹裂籽雀（<em>Pyrenestes ostrinus</em>）以莎草种子为食。大喙个体擅长咬开硬种子，小喙个体处理软种子效率高，中等喙个体两者都不占优势，幼鸟存活率较低。因此喙的大小呈明显的双峰分布。</p>
+<pre class="mermaid">flowchart TD
+    A["初始群体：喙大小连续变异"] --> B["食物资源：软种子与硬种子"]
+    B --> C["小喙个体：适合度高"]
+    B --> D["中等喙个体：适合度低"]
+    B --> E["大喙个体：适合度高"]
+    C --> F["喙大小趋向双峰分布"]
+    E --> F
+    D --> G["在群体中比例下降"]</pre>
+<p><em>图：两类食物资源使两端表型受益、中间表型受抑，从而形成双峰分布。</em></p>
+<p><strong>解题应用</strong></p>
+<p><strong>题目</strong>：某昆虫体色由一对不完全显性等位基因控制：$AA$ 为深色，$Aa$ 为中间色，$aa$ 为浅色。环境由深色树干和浅色地衣斑块组成。初始 $p=q=0.5$，且符合哈迪–温伯格比例。三种基因型的相对存活率分别为 $1.0$、$0.4$、$1.0$。求选择后的基因型频率和等位基因频率，并判断变异如何变化。</p>
+<p><strong>第一步</strong>：初始基因型频率为 $AA:Aa:aa = 0.25:0.50:0.25$。</p>
+<p><strong>第二步</strong>：乘以存活率，得 $0.25,\ 0.20,\ 0.25$，平均适合度 $\bar{w}=0.70$。</p>
+<p><strong>第三步</strong>：除以 $\bar{w}$ 归一化，得 $AA\approx0.357$，$Aa\approx0.286$，$aa\approx0.357$。</p>
+<p><strong>第四步</strong>：$p' = 0.357 + \tfrac{1}{2}(0.286) = 0.5$。</p>
+<p><strong>结论</strong>：等位基因频率未变，但杂合子减少、两种纯合子增多，表型方差增大。这说明<strong>判断选择类型要看表型分布，不能只看等位基因频率</strong>。</p>
+<p><strong>进一步思考</strong>：若这些存活个体随机交配，下一代会恢复为 $0.25:0.50:0.25$。要让双峰持续并加深，通常需要每代持续选择，或出现选型交配。另外，本例中 $p=0.5$ 是一个不稳定平衡点：杂合子适合度最低时，一旦 $p$ 偏离 $0.5$，选择会使较常见的等位基因趋于固定。因此，长期维持两种类型往往还需要其他机制，例如频率依赖选择（某类型越稀少，竞争越小，适合度越高）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

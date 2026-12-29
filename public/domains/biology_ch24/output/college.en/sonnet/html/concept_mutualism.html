@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,13 +43,30 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mutualism">Mutualism</h2>
-<p>Mutualism is a symbiotic relationship in which two different species interact in a way that benefits both. Unlike commensalism (one benefits, the other is unaffected) or parasitism (one benefits at the other's expense), mutualism produces a net gain for every participant. The relationship can be obligate — meaning one or both species cannot survive without it — or facultative, where the partnership is helpful but not essential.</p>
-<p><strong>Worked example.</strong> Consider the relationship between flowering plants and pollinators such as bees. The plant produces nectar, a sugar-rich food source, and in exchange the bee inadvertently transfers pollen from flower to flower as it feeds. The plant benefits through reproduction (fertilization and seed production), while the bee benefits through nutrition. Neither outcome depends on altruism; each organism is simply pursuing its own survival, and the byproduct of that pursuit happens to help the other. This is a defining feature of mutualism: cooperation emerges from self-interest, not intention.</p>
-<p>A second example illustrates an obligate case: gut microbiota in humans. Bacteria in the digestive tract break down complex carbohydrates the human body cannot digest alone, and in return they receive a stable, nutrient-rich habitat. Removing these bacteria (through excessive antibiotic use, for instance) can impair digestion and immune function, showing how tightly the partnership is integrated into the host's biology.</p>
-<p><strong>Problem-solving application.</strong> Suppose an ecologist observes that a species of fish cleans parasites off a larger "client" fish, and the client fish rarely attacks the cleaner despite the size difference. To classify this as mutualism rather than commensalism, the ecologist must verify a benefit flowing in both directions: does the cleaner actually gain energy or nutrition from the parasites it removes, and does the client's health or survival measurably improve from reduced parasite load? If experiments show the client fish has higher survival rates when cleaner fish are present, and the cleaner fish grow or reproduce more successfully with access to clients, the relationship is confirmed as mutualistic rather than merely tolerated.</p>
-<p>This kind of reasoning — identifying measurable costs and benefits for each party — is the practical skill mutualism teaches: distinguishing genuine two-way benefit from relationships that only appear cooperative on the surface, a distinction ecologists rely on when predicting how removing one species might destabilize another.</p>
+<p><strong>Mutualism</strong> is a symbiotic relationship in which both participating species benefit. "Benefit" has a specific ecological meaning: each partner has higher fitness (survival, growth, or reproduction) with the association than without it. This is often written as a $(+,+)$ interaction, in contrast to commensalism $(+,0)$ and parasitism $(+,-)$.</p>
+<p>The benefits usually involve an exchange of <strong>resources</strong> (food, minerals) or <strong>services</strong> (protection, pollination, transport) that one partner cannot easily obtain alone. Mutualisms can be <strong>obligate</strong>, where a partner cannot survive or reproduce without the other, or <strong>facultative</strong>, where it can, but does better with the association. Benefits also carry costs, so the relationship is mutualistic only when each side gains more than it pays.</p>
+<pre class="mermaid">flowchart LR
+    P["Plant host"] -->|"sugars from photosynthesis"| F["Mycorrhizal fungus"]
+    F -->|"phosphorus and water"| P</pre>
+<p><em>Resource exchange between a plant and a mycorrhizal fungus.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A researcher grows the same plant species with and without mycorrhizal fungi and measures mean dry mass after eight weeks.</p>
+<p>| Soil phosphorus | With fungus | Without fungus | |---|---|---| | Low | 6.0 g | 2.5 g | | High | 7.0 g | 8.0 g |</p>
+<p>In low-phosphorus soil, the plant's change in growth is</p>
+$$\frac{6.0 - 2.5}{2.5} \times 100\% = +140\%$$
+<p>In high-phosphorus soil, it is</p>
+$$\frac{7.0 - 8.0}{8.0} \times 100\% = -12.5\%$$
+<p>The fungus receives plant sugars in both treatments. With scarce phosphorus, the plant gains far more than it spends, so the interaction is mutualistic. With abundant phosphorus, the plant can absorb enough on its own, and the sugar cost outweighs the benefit. The interaction has shifted toward parasitism. The label therefore depends on environmental conditions, not just on which species are involved.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Ants live in the hollow thorns of an acacia, feed on its nectar, and attack herbivores. How would you test whether this relationship is mutualistic?</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Manipulate the partnership.</strong> Remove ants from randomly chosen trees and leave others intact as controls.</li>
+<li><strong>Measure plant fitness.</strong> Compare leaf damage, growth, survival, and seed production.</li>
+<li><strong>Measure ant fitness.</strong> Compare colonies with access to acacias against colonies denied access, tracking survival and reproduction.</li>
+<li><strong>Interpret.</strong> Mutualism is supported only if <em>both</em> species do worse when separated.</li>
+<p>A common error is to stop after step 2. Showing that ants protect the tree establishes only one "+". The other could turn out to be $0$ or even $-$.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physical Map | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="physical-map">Physical Map</h2>
+<p><strong>定义。</strong> 物理图谱（physical map）表示基因或遗传标记之间的<strong>实际 DNA 距离</strong>，单位通常是核苷酸对（bp、kb、Mb）。它不同于遗传连锁图谱：后者以重组频率（厘摩，cM）衡量距离，而重组率在染色体上并不均匀，因此两种图谱的标记顺序一致，间距比例却可能差别很大。</p>
+<p>构建物理图谱主要有三种方法，分辨率由低到高：</p>
+<li><strong>细胞遗传学图谱</strong>：利用染色体显带或荧光原位杂交（FISH），把基因定位到某条染色体的某个区带，分辨率通常为数 Mb。</li>
+<li><strong>辐射杂种图谱</strong>：用辐射打断染色体，再将片段保留在杂种细胞系中。两个标记相距越近，被射线断开的概率越低，越常同时保留或同时丢失。</li>
+<li><strong>序列图谱</strong>：直接测序并拼接，分辨率可达单个碱基。</li>
+<p><strong>例题。</strong> 一段 DNA 上有重叠克隆 A、B、C。A 长 150 kb，B 长 120 kb，C 长 100 kb；A 与 B 重叠 40 kb，B 与 C 重叠 30 kb，A 与 C 不重叠。标记 M1 位于 A 左端起 20 kb 处，M2 位于 C 左端起 60 kb 处。求两标记的物理距离。</p>
+<p><strong>解：</strong> 以 A 左端为 0。</p>
+<li>B 的起点为 $150 - 40 = 110$ kb，终点为 $110 + 120 = 230$ kb。</li>
+<li>C 的起点为 $230 - 30 = 200$ kb。</li>
+<li>M2 的位置为 $200 + 60 = 260$ kb。</li>
+<p>因此距离为 $260 - 20 = 240$ kb。这种由重叠克隆排成的连续序列称为<strong>重叠群（contig）</strong>。</p>
+<p><strong>解题应用。</strong> 研究者发现某致病基因与标记 X、Y 的遗传距离分别为 1 cM 和 4 cM，且基因位于两者之间。序列图谱显示 X 与 Y 相距 6 Mb。应从哪里开始寻找？</p>
+<p>按遗传距离比例估计，基因距 X 约为</p>
+$$6 \times \frac{1}{1+4} = 1.2 \text{ Mb}$$
+<p>可优先检查距 X 约 1.2 Mb 附近的注释基因。但这只是初步假设：若该区间存在重组热点或冷点，cM 与 bp 的换算就会明显偏离。更稳妥的做法是在 X 与 Y 之间增加新标记，逐步缩小候选区间，再对候选基因测序，比较患者与健康个体的变异。</p>
+<p><strong>思考题：</strong> 若两个标记在遗传图谱上相距很远，物理距离却很短，最可能的解释是什么？（提示：该区段可能是重组热点。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

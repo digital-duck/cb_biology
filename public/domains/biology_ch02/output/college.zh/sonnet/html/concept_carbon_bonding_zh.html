@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carbon Bonding | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carbon-bonding">Carbon Bonding</h2>
+<p><strong>定义</strong>：碳原子（原子序数 6）的电子排布为 2, 4，最外层有 4 个价电子。要达到稳定的 8 电子结构，它通常通过<strong>共用电子对</strong>形成 <strong>4 个共价键</strong>。这些键可以是单键、双键或三键（双键算 2 个，三键算 3 个）。碳还能与其他碳原子相连，形成直链、支链和环，因此成为糖类、脂质、蛋白质和核酸等生物大分子的骨架。</p>
+<p>键的类型决定分子的形状：</p>
+<p>| 碳原子的成键方式 | 空间构型 | 近似键角 | 能否绕键自由旋转 | |---|---|---|---| | 4 个单键 | 四面体 | $109.5^\circ$ | 单键可旋转 | | 1 个双键 + 2 个单键 | 平面三角形 | $120^\circ$ | 双键不可旋转 | | 1 个三键 + 1 个单键，或 2 个双键 | 直线形 | $180^\circ$ | 三键呈直线 |</p>
+<p><strong>例题</strong>：写出丙烯 $\mathrm{C_3H_6}$ 的结构，并检查每个碳是否满足 4 个键。</p>
+<li>先搭碳骨架，其中含一个双键：$\mathrm{C{=}C{-}C}$。</li>
+<li>用氢补足每个碳的键数：</li>
+<p>   - 左端碳：双键占 2 个，需 2 个 H。    - 中间碳：双键加单键占 3 个，需 1 个 H。    - 右端碳：单键占 1 个，需 3 个 H。</p>
+<li>结构为 $\mathrm{CH_2{=}CH{-}CH_3}$，氢原子总数 $2+1+3=6$，与分子式一致。</li>
+<p>由构型可知，双键两端的碳及与它们直接相连的原子位于同一平面，而 $\mathrm{-CH_3}$ 中的碳呈四面体构型。</p>
+<p><strong>应用：解题策略</strong></p>
+<p>问题：分子式为 $\mathrm{C_4H_{10}}$ 的化合物有几种结构？</p>
+<p>思路是先列出所有碳骨架，再补氢，最后排除重复。</p>
+<li>直链：$\mathrm{CH_3CH_2CH_2CH_3}$（正丁烷）</li>
+<li>支链：$\mathrm{CH(CH_3)_3}$（异丁烷）</li>
+<p>因此共有 <strong>2 种</strong>。它们分子式相同而原子连接方式不同，称为<strong>结构异构体</strong>。支链分子彼此接触面积较小，分子间作用力较弱，所以异丁烷的沸点（约 $-12^\circ\mathrm{C}$）低于正丁烷（约 $-0.5^\circ\mathrm{C}$）。</p>
+<p><strong>迁移练习</strong>：脂肪酸的长碳链若全为单键（饱和），链较伸展，容易紧密堆积，所以动物脂肪在室温下常为固体。若含顺式双键（不饱和），链会出现弯折，堆积变松，熔点降低，这正是许多植物油呈液态的原因。请试着判断：两种链长相同的脂肪酸，一种含 0 个、另一种含 2 个顺式双键，哪种熔点更低？（答案：含 2 个双键者。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ancient Atmosphere Oxygenation | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ancient-atmosphere-oxygenation">Ancient Atmosphere Oxygenation</h2>
+<p><strong>Ancient atmosphere oxygenation</strong> is the transition of Earth's atmosphere from essentially oxygen-free (anoxic) to oxygen-rich. The key source was <strong>oxygenic photosynthesis</strong> by cyanobacteria, which splits water and releases $\text{O}_2$:</p>
+$$\text{CO}_2 + \text{H}_2\text{O} \xrightarrow{\text{light}} \text{CH}_2\text{O} + \text{O}_2$$
+<p>Earlier <strong>anoxygenic</strong> phototrophs used electron donors such as $\text{H}_2\text{S}$ or $\text{Fe}^{2+}$ and released no oxygen.</p>
+<p>Oxygen did not accumulate as soon as it was produced. Dissolved iron, volcanic gases, and methane consumed it. Net accumulation also required burial of some organic carbon, because decomposing that carbon would use the $\text{O}_2$ back up. During the <strong>Great Oxidation Event</strong>, about 2.4 to 2.3 billion years ago, supply outpaced these sinks. A later rise, roughly 800 to 540 million years ago, brought levels closer to those that support large, active animals. Oxygen made high-yield aerobic respiration possible and formed the protective ozone layer.</p>
+<pre class="mermaid">flowchart LR
+    A[Cyanobacterial photosynthesis] --> B[O2 released]
+    B --> C[Consumed by Fe2+ and reduced gases]
+    B --> D[Accumulates when supply exceeds sinks]
+    D --> E[Ozone layer]
+    D --> F[Aerobic respiration expands]</pre>
+<p><em>Oxygen builds up in the atmosphere only after supply outpaces the processes that consume it.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Banded iron formations record oxidation of dissolved iron. How much $\text{O}_2$ is needed to form $1.0 \times 10^{15}$ kg of $\text{Fe}_2\text{O}_3$ from $\text{Fe}^{2+}$?</p>
+<p>The redox ratio is $4\,\text{Fe}^{2+} : 1\,\text{O}_2$, so each mole of $\text{Fe}_2\text{O}_3$ (159.7 g) requires 0.5 mol of $\text{O}_2$ (16.0 g):</p>
+$$m_{\text{O}_2} = 1.0 \times 10^{15}\ \text{kg} \times \frac{16.0}{159.7} \approx 1.0 \times 10^{14}\ \text{kg}$$
+<p>This assumes $\text{O}_2$ did all the oxidizing. Some iron may instead have been oxidized by anoxygenic phototrophs, so iron deposits alone do not prove that free oxygen was present.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Suppose an ancient ocean-atmosphere system gains $1.0 \times 10^{13}$ mol of $\text{O}_2$ per year, while sinks can consume $0.9 \times 10^{13}$ mol per year. How long would it take to accumulate $3.7 \times 10^{17}$ mol, about 1% of today's atmospheric oxygen?</p>
+<li>Find the net rate: $(1.0 - 0.9) \times 10^{13} = 1.0 \times 10^{12}$ mol/yr.</li>
+<li>Divide the target by the rate: $t = \dfrac{3.7 \times 10^{17}}{1.0 \times 10^{12}} = 3.7 \times 10^{5}$ years.</li>
+<p>This is geologically rapid. If sinks could instead consume $1.1 \times 10^{13}$ mol per year, oxygen would not accumulate, despite active photosynthesis. When analyzing oxygenation, always compare <strong>sources with sinks</strong>. The simple model assumes constant rates; in reality, many sinks change as oxygen levels and geology change.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

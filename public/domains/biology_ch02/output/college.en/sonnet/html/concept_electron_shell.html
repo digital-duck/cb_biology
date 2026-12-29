@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="electron-shell">Electron Shell</h2>
-<p>The electron shell model describes electrons as occupying discrete energy levels, or shells, at characteristic distances from the nucleus, rather than orbiting at arbitrary radii. Each shell is labeled by a principal quantum number $n = 1, 2, 3, \ldots$, with $n=1$ closest to the nucleus and lowest in energy. Electrons can only exist in these fixed levels — never between them — a direct consequence of quantum mechanics, where bound electrons occupy quantized energy states. The maximum number of electrons a shell can hold is given by $2n^2$: shell 1 holds up to 2, shell 2 up to 8, shell 3 up to 18, and so on. Electrons fill lower shells before occupying higher ones, and an atom's outermost shell — the valence shell — determines nearly all of its chemical behavior, since it is the electrons there that are gained, lost, or shared in bonding.</p>
-<p>Consider sodium (atomic number 11). Its electrons fill shells according to $2n^2$, giving a configuration of 2, 8, 1. The first shell fills with 2, the second with 8 (its maximum), leaving 1 electron in the third shell. That lone valence electron makes sodium highly reactive: it readily loses this electron to achieve a stable, filled outer shell, which is exactly why sodium forms a $+1$ ion in compounds like NaCl.</p>
-<p>This model becomes a genuine problem-solving tool when predicting reactivity and bonding patterns. Suppose you are given chlorine (atomic number 17) and asked to predict how it will bond. Filling shells in order: 2, 8, 7. The outer shell has 7 electrons, one short of a filled 8-electron shell. Rather than losing 7 electrons, chlorine will preferentially gain 1 electron, forming a $-1$ ion — which is why it pairs naturally with sodium's donated electron in NaCl. More generally, elements with 1–3 valence electrons tend to lose them (forming metals and cations), those with 5–7 tend to gain electrons (forming nonmetals and anions), and those with a full valence shell (like neon, with configuration 2, 8) are chemically inert. Given only an atomic number, you can now determine shell filling, identify the valence electron count, and predict both the ionic charge an atom will adopt and its general reactivity — turning a simple counting rule into a working model of chemical behavior.</p>
+<p>An <strong>electron shell</strong> is a principal energy level that electrons in an atom can occupy, labeled by a whole number $n = 1, 2, 3, \dots$ (also called K, L, M, …). Higher $n$ generally means higher energy and a greater average distance from the nucleus. Shell $n$ can hold at most $2n^2$ electrons, so the first three hold 2, 8, and 18.</p>
+<p>The picture of electrons circling at fixed distances comes from the Bohr model. Quantum mechanics shows that electrons do not follow neat orbits, so a shell is better understood as an energy level than as a circular track. The shell model remains very useful for predicting chemical behavior, which depends mainly on the electrons in the outermost occupied shell.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>How are the electrons arranged in a neutral chlorine atom?</strong></p>
+<li>Chlorine's atomic number is 17, so a neutral atom has 17 electrons.</li>
+<li>Fill from the lowest energy upward. Shell 1 takes 2, leaving 15.</li>
+<li>Shell 2 takes 8, leaving 7.</li>
+<li>Shell 3 takes the remaining 7.</li>
+<p>The arrangement is <strong>2, 8, 7</strong>, with seven outer-shell electrons. Gaining one more gives the stable arrangement 2, 8, 8, so chlorine commonly forms $\text{Cl}^-$.</p>
+<p>This simple filling method works for elements 1 through 20. Although shell 3 can hold 18 electrons, potassium is 2, 8, 8, 1 because the fourth shell starts filling before the third is completely full.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>An unknown element X forms an $\text{X}^{2+}$ ion with the shell arrangement 2, 8. Identify X and predict the formula of its compound with chlorine.</strong></p>
+<p><em>Strategy:</em> Work backward from the ion to the neutral atom, then balance the charges in the compound.</p>
+<p><em>Analyze:</em> The ion has $2 + 8 = 10$ electrons. A 2+ charge means the atom lost two electrons, so the neutral atom had 12. Its atomic number is therefore 12, and its arrangement is 2, 8, 2.</p>
+<p><em>Conclude:</em> X is <strong>magnesium</strong>. Each magnesium atom loses two outer-shell electrons, while each chlorine atom gains only one. Two chlorine atoms are needed for every magnesium atom, giving $\text{MgCl}_2$.</p>
+<p><strong>Check your reasoning:</strong> Magnesium has three occupied shells, so it belongs in period 3. The total charge of the compound is $(+2) + 2(-1) = 0$, as it must be for a neutral compound.</p>
+<p><strong>Try it:</strong> An element forms a 3− ion with the arrangement 2, 8, 8. Identify the element, write the neutral atom's shell arrangement, and predict the formula of its compound with magnesium. (Answer: phosphorus; 2, 8, 5; $\text{Mg}_3\text{P}_2$.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

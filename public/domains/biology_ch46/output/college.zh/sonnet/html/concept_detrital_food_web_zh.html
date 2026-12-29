@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detrital Food Web | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="detrital-food-web">Detrital Food Web</h2>
+<p><strong>碎屑食物网</strong>（detrital food web，又称腐食食物网）是以<strong>死亡有机物</strong>（碎屑）为能量起点的取食关系网络。碎屑包括落叶、枯木、动植物遗体和粪便。其中的生物主要分为两类：</p>
+<li><strong>食碎屑动物</strong>（detritivores）：如蚯蚓、马陆、木虱。它们吞食碎屑，在体内消化，同时把碎屑弄碎，增大微生物可作用的表面积。</li>
+<li><strong>分解者</strong>（decomposers）：主要是细菌和真菌。它们向体外分泌酶，再吸收分解产物，并将有机物中的氮、磷等矿化为 $\mathrm{NH_4^+}$、$\mathrm{PO_4^{3-}}$ 等无机形式，供植物重新利用。</li>
+<p>这些生物又会被线虫、蜘蛛、鸟类等捕食，因此碎屑食物网与以活植物为起点的<strong>牧食食物网</strong>相互连通。需要牢记：<strong>物质可以循环，能量只能单向流动</strong>，并在呼吸作用中逐步以热的形式散失。</p>
+<h3 id="例题">例题</h3>
+<p>某森林的净初级生产量为 $10000\ \mathrm{kJ\cdot m^{-2}\cdot yr^{-1}}$，其中10%被植食动物取食，其余90%最终成为碎屑。假设两条食物链每一营养级的生态效率均为10%，并忽略粪便和遗体在两者间的转移。比较两条链中第一级消费者的生产量。</p>
+<p><strong>解：</strong></p>
+<p>牧食链：植食动物取食 $10000\times 10\%=1000$，其生产量为 $1000\times 10\%=100\ \mathrm{kJ\cdot m^{-2}\cdot yr^{-1}}$。</p>
+<p>碎屑链：进入碎屑的能量为 $10000\times 90\%=9000$，分解者与食碎屑动物的生产量为 $9000\times 10\%=900\ \mathrm{kJ\cdot m^{-2}\cdot yr^{-1}}$。</p>
+<p>在这些假设下，碎屑链的生产量是牧食链的9倍。可见，只观察“草→虫→鸟”会严重低估森林中的能量流动。（10%只是便于计算的近似值，实际效率因生物类群而异。）</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某果园长期大量施用广谱杀真菌剂。几年后，地表落叶越积越厚，果树出现缺氮症状。请解释原因，并设计一个检验方法。</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>找到受损环节：</strong> 杀真菌剂可能抑制了分解落叶的真菌。</li>
+<li><strong>追踪物质去向：</strong> 分解变慢，落叶输入速率超过分解速率，于是发生堆积。</li>
+<li><strong>推断后果：</strong> 氮被“锁”在有机物中，矿化减少，果树可吸收的无机氮随之不足。</li>
+<li><strong>设计检验：</strong> 将等质量的干落叶装入相同的网袋，分别放在施药区和未施药区，每区设多个重复。数月后比较干重损失率，并测定土壤无机氮含量。</li>
+<p>若施药区的落叶失重明显较少、无机氮较低，就支持上述假设。解答此类问题时，可沿着“<strong>哪类生物受影响 → 分解速率如何变化 → 养分和上层捕食者会怎样</strong>”这条线索推理。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

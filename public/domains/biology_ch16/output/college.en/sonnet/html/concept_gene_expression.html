@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="gene-expression">Gene Expression</h2>
-<p>Gene expression is the process by which the information encoded in a gene is converted into a functional product, usually a protein, through two sequential stages: transcription and translation. In transcription, an enzyme called RNA polymerase reads a gene's DNA sequence and synthesizes a complementary messenger RNA (mRNA) strand. In translation, ribosomes read that mRNA in three-letter codons and assemble a corresponding chain of amino acids into a protein. Critically, expression is not automatic — it is switched on or off by regulatory proteins that bind to DNA near a gene and either block or permit RNA polymerase from transcribing it.</p>
-<p><strong>Worked example.</strong> Consider the lac operon in <em>E. coli</em>, a classic case of regulated expression. The genes needed to digest lactose are normally off because a repressor protein binds the operon's promoter region, physically blocking RNA polymerase. When lactose is present, a lactose byproduct binds the repressor, changing its shape so it releases the DNA. RNA polymerase can now transcribe the genes, and the resulting enzymes are translated and used to break down lactose. When lactose runs out, the repressor rebinds, and expression shuts off. This illustrates the core logic of gene regulation: a chemical signal (lactose) alters a protein's binding behavior, which in turn controls whether transcription proceeds.</p>
-<p><strong>Problem-solving application.</strong> Suppose a biotech team wants a bacterium to produce insulin only when a specific inducer chemical is added to its growth medium — not constantly, since constant production wastes cellular resources and can harm the cell. Applying the operon logic above, they would place the insulin gene under a promoter controlled by a repressor sensitive to that inducer, mirroring the lac system: no inducer → repressor bound → gene off; inducer present → repressor released → gene transcribed and translated into insulin. This same reasoning underlies real industrial fermentation protocols and gene-therapy vector design, where engineers must decide precisely which regulatory protein controls a gene's "on" switch and under what conditions it releases the DNA, since an incorrectly designed switch could produce a protein at the wrong time, in the wrong amount, or in the wrong tissue.</p>
+<p><strong>Gene expression</strong> is the process by which the information in a gene is used to make a functional product. For protein-coding genes, it has two main stages. In <strong>transcription</strong>, the enzyme RNA polymerase copies one DNA strand into messenger RNA (mRNA). In <strong>translation</strong>, ribosomes read the mRNA three bases (one <strong>codon</strong>) at a time and assemble a chain of amino acids. Some genes stop at RNA, such as those encoding transfer RNA and ribosomal RNA.</p>
+<p>Cells do not express every gene all the time. They control when, and how strongly, each gene is transcribed, and they can also adjust later steps, such as how long an mRNA lasts. This is why your neurons and muscle cells can carry essentially the same DNA yet behave very differently.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A gene's template strand begins:</p>
+$$3'\text{-TAC GGA TTC CAT ACT-}5'$$
+<p><strong>Step 1: Transcribe.</strong> Pair each DNA base with its RNA partner (A→U, T→A, G→C, C→G). The mRNA is antiparallel to the template:</p>
+$$5'\text{-AUG CCU AAG GUA UGA-}3'$$
+<p><strong>Step 2: Translate.</strong> Using a codon table, read from the start codon AUG:</p>
+<p>Met – Pro – Lys – Val – (stop)</p>
+<p>The five codons yield a four-amino-acid chain because UGA signals termination and adds no amino acid.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A change in DNA can affect the product of gene expression. To predict how, trace the change through each stage in order.</p>
+<p><strong>Problem:</strong> In the gene above, the first base of the third template triplet changes from T to A, so TTC becomes ATC. What protein is made?</p>
+<p><strong>Strategy:</strong> Rewrite the affected mRNA codon, look it up, and then check whether reading continues past it.</p>
+<p><strong>Solution:</strong></p>
+<li><strong>Transcribe:</strong> Template ATC produces the mRNA codon UAG instead of AAG.</li>
+<li><strong>Translate:</strong> UAG is a stop codon, so translation ends there.</li>
+<li><strong>Conclude:</strong> The chain is only Met – Pro. The codons after UAG are still present in the mRNA, but they are not translated into this chain.</li>
+<p>A single base change can therefore shorten a protein considerably, which often disrupts its function. Not every change has this effect. If GGA became GGG, the mRNA codon would change from CCU to CCC. Both specify proline, so the amino acid sequence would stay the same.</p>
+<p><strong>Try it:</strong> Suppose the fourth template triplet changes from CAT to CTT. Determine the new mRNA codon, use a codon table to find its amino acid, and write the resulting chain. How does this outcome differ from the early stop above?</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

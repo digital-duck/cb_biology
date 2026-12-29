@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Extracellular Matrix | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="extracellular-matrix">Extracellular Matrix</h2>
+<p><strong>细胞外基质</strong>（extracellular matrix, ECM）是动物细胞分泌到细胞外、并在原位组装成的网络结构。它主要包括：</p>
+<li><strong>胶原蛋白</strong>：三股螺旋组成的纤维，提供抗拉强度。</li>
+<li><strong>蛋白聚糖</strong>：核心蛋白上连接大量带负电的糖胺聚糖链，能吸引阳离子和水，形成抗压的凝胶。</li>
+<li><strong>纤连蛋白</strong>等黏附蛋白：把基质与细胞膜上的<strong>整联蛋白</strong>（integrin）连接起来。</li>
+<p>整联蛋白跨越细胞膜，胞内一侧经衔接蛋白连接肌动蛋白骨架。因此，ECM 不只是"填充物"：它能锚定细胞，并把外界的化学和力学信号传入细胞，影响细胞迁移、分裂、分化与基因表达。基质还能储存并释放生长因子，参与细胞间通讯。</p>
+<pre class="mermaid">flowchart LR
+    A["胶原纤维"] --- C["纤连蛋白"]
+    B["蛋白聚糖"] --- A
+    C --- D["整联蛋白（跨膜）"]
+    D --- E["衔接蛋白"]
+    E --- F["肌动蛋白骨架"]
+    D --> G["胞内信号通路"]
+    G --> H["细胞核：基因表达改变"]</pre>
+<p><em>图：细胞外基质通过整联蛋白与细胞骨架及胞内信号通路相联系。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：关节软骨为什么既耐拉扯，又能缓冲压力？</p>
+<p><strong>分析</strong>：按"成分 → 性质 → 功能"推理。</p>
+<li>胶原纤维交织成网，能抵抗拉伸和剪切。</li>
+<li>蛋白聚糖的负电荷吸引阳离子，使基质内渗透压升高，水随之进入。</li>
+<li>受压时，部分水被缓慢挤出，分散载荷；卸压后，水重新流入，软骨恢复原状。</li>
+<p><strong>结论</strong>：胶原负责"拉得住"，含水的蛋白聚糖负责"压得住"，两者缺一不可。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：研究者把成纤维细胞接种在涂有纤连蛋白的培养皿上，细胞能贴壁并铺展。若在培养液中加入大量含 RGD 序列（精氨酸–甘氨酸–天冬氨酸）的可溶性短肽，会发生什么？</p>
+<p><strong>解题思路</strong>：</p>
+<li><strong>找识别位点</strong>：许多整联蛋白正是通过识别纤连蛋白上的 RGD 序列与之结合。</li>
+<li><strong>判断干扰方式</strong>：游离短肽会与纤连蛋白竞争整联蛋白的结合位点，即竞争性抑制。</li>
+<li><strong>预测结果</strong>：细胞贴壁和铺展减少，依赖黏附的生存与增殖信号也随之减弱。</li>
+<li><strong>设计对照</strong>：另设一组，加入等浓度的无关序列短肽（如 RGE）。若只有 RGD 组受影响，才能说明效应具有序列特异性，而非短肽浓度本身所致。</li>
+<p><strong>自测</strong>：维生素 C 是胶原蛋白中脯氨酸和赖氨酸羟化所必需的辅助因子。请据此解释坏血病患者为何出现牙龈出血和伤口难愈。（提示：羟化不足 → 三股螺旋不稳定 → 结缔组织强度下降。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

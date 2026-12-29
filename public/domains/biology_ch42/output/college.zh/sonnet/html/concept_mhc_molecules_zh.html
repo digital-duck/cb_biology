@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mhc Molecules | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mhc-molecules">Mhc Molecules</h2>
+<p><strong>定义</strong></p>
+<p>主要组织相容性复合体（MHC）分子是细胞表面的蛋白质，能把抗原肽段“展示”给T细胞检查。人类的MHC称为人类白细胞抗原（HLA）。它主要分为两类：</p>
+<p>| 比较项目 | I类 MHC | II类 MHC | |---|---|---| | 分布 | 几乎所有有核细胞 | 主要是专职抗原呈递细胞（树突状细胞、巨噬细胞、B细胞） | | 肽段来源 | 主要来自胞质内蛋白 | 主要来自吞入的胞外蛋白 | | 肽段长度 | 约8–10个氨基酸 | 约13–25个氨基酸 | | 识别者 | CD8⁺ T细胞 | CD4⁺ T细胞 | | 典型结果 | 杀伤异常细胞 | 辅助并协调免疫应答 |</p>
+<p>健康细胞的I类分子展示自身肽段，正常情况下不会引发攻击。</p>
+<p><strong>例题</strong></p>
+<p><em>流感病毒感染了一个呼吸道上皮细胞，免疫系统如何发现它？</em></p>
+<li><strong>判断抗原位置</strong>：病毒蛋白在胞质中合成。</li>
+<li><strong>加工</strong>：蛋白酶体将部分病毒蛋白切成肽段。</li>
+<li><strong>装载</strong>：肽段经TAP转运体进入内质网，与I类分子结合。</li>
+<li><strong>展示与识别</strong>：复合物运到细胞表面，特异性匹配的、已活化的CD8⁺ T细胞识别后杀死该细胞。</li>
+<p>解题关键是先问“抗原在细胞的什么位置”，再推断MHC类别和T细胞类型。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题1：</strong> 某病毒能阻止I类分子到达细胞表面，会有什么后果？</p>
+<p><strong>分析：</strong> CD8⁺ T细胞难以发现受感染细胞。但自然杀伤（NK）细胞能察觉I类分子的缺失（“丢失自我”），当细胞同时带有足够的激活信号时，便将其杀伤。</p>
+<p><strong>问题2：</strong> 一个人的HLA-A、B、C基因座全部杂合，最多表达几种经典I类分子？兄弟姐妹之间HLA完全相同的概率是多少？</p>
+<p><strong>分析：</strong> 这些等位基因共显性表达，所以最多有 $3 \times 2 = 6$ 种。同一染色体上的HLA基因通常作为单倍型整体遗传。假设父母共有四种不同的单倍型且不发生重组，子女从父母各得到一个与其同胞相同的单倍型，概率均为 $\tfrac{1}{2}$，因此：</p>
+$$P(\text{完全相同}) = \tfrac{1}{2} \times \tfrac{1}{2} = \tfrac{1}{4}$$
+<p>这就是器官或造血干细胞移植常先在同胞中配型的原因。</p>
+<p><strong>思考延伸：</strong> 注射灭活蛋白疫苗主要激活哪类T细胞？由于抗原从胞外被摄取，主要经II类途径激活CD4⁺ T细胞。不过，某些树突状细胞可通过“交叉呈递”将胞外抗原装到I类分子上，所以判断时应记住这一例外。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

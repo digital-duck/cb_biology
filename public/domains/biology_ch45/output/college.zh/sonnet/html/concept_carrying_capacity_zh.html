@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrying Capacity | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="carrying-capacity">Carrying Capacity</h2>
+<p><strong>环境容纳量</strong>（carrying capacity，记作 $K$）是指某一环境在现有的食物、水、空间等资源条件下，能够长期维持的最大种群数量。$K$ 不是物种固有的常数：干旱、污染或栖息地恢复都会使它改变。</p>
+<p>种群较小时资源充足，增长接近指数型；随着数量上升，竞争、疾病等<strong>密度制约因素</strong>逐渐增强，增长随之放缓。描述这一过程的常用模型是逻辑斯谛方程：</p>
+$$\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right)$$
+<p>其中 $N$ 为种群数量，$r$ 为内禀增长率。因子 $1-\frac{N}{K}$ 可理解为"尚未被利用的容量比例"。当 $N<K$ 时种群增长，$N=K$ 时增长为零，$N>K$ 时数量下降。</p>
+<h3 id="例题">例题</h3>
+<p>某草原兔群的 $K=1000$ 只，$r=0.5\ \text{年}^{-1}$。分别求 $N=200$、$500$、$1200$ 时的种群增长率。</p>
+<li>$N=200$：$0.5\times200\times(1-0.2)=80$ 只/年</li>
+<li>$N=500$：$0.5\times500\times(1-0.5)=125$ 只/年</li>
+<li>$N=1200$：$0.5\times1200\times(1-1.2)=-120$ 只/年</li>
+<p>可见增长<strong>速率</strong>在 $N=K/2$ 时最大，而不是在种群最多时最大。负值表示种群超过了环境的承载能力，正在减少。</p>
+<h3 id="解题应用-可持续捕捞">解题应用：可持续捕捞</h3>
+<p>某湖泊鱼群满足 $K=5000$ 条，$r=0.4\ \text{年}^{-1}$。若每年固定捕捞 $H$ 条，则</p>
+$$\frac{dN}{dt}=0.4N\left(1-\frac{N}{5000}\right)-H$$
+<p><strong>问题 1：最多能捕多少？</strong> 鱼群自然增长的最大值出现在 $N=2500$ 处，为 $rK/4=500$ 条/年。若 $H>500$，捕捞量总是超过增长量，鱼群终将崩溃。</p>
+<p><strong>问题 2：若 $H=420$，结果如何？</strong> 令 $\dfrac{dN}{dt}=0$，整理得</p>
+$$N^2-5000N+5{,}250{,}000=0$$
+<p>解得 $N=1500$ 或 $3500$。当 $1500<N<3500$ 时，$\frac{dN}{dt}>0$；当 $N>3500$ 时，$\frac{dN}{dt}<0$。因此数量高于 1500 的鱼群会趋向 3500；一旦低于 1500，就会持续减少直至消失。</p>
+<p><strong>结论：</strong> 管理者不能只看捕捞量是否低于 500，还必须监测现有鱼群数量。由于现实中 $K$ 和 $r$ 存在波动和估计误差，捕捞配额通常应低于理论最大值，留出安全余量。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

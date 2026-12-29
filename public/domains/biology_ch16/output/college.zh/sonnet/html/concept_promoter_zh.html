@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promoter | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="promoter">Promoter</h2>
+<p><strong>启动子（promoter）</strong>是位于基因上游的一段 DNA 序列。RNA 聚合酶及相关因子结合于此，并从附近开始转录。启动子本身决定三件事：从哪里开始（转录起始位点记为 +1）、朝哪个方向转录（即以哪条链为模板），以及转录起始有多频繁。</p>
+<p>细菌中，RNA 聚合酶靠 σ 因子识别启动子。以 σ⁷⁰ 为例，它识别两个保守元件（非模板链，5′→3′）：</p>
+<li><strong>−35 区</strong>：共有序列 TTGACA</li>
+<li><strong>−10 区</strong>（Pribnow 框）：共有序列 TATAAT</li>
+<p>两者最佳间隔约为 17 bp。一般来说，越接近共有序列，启动子越强。真核生物中，RNA 聚合酶 II 需要通用转录因子协助；部分启动子在约 −30 处含 TATA 框，由 TFIID 中的 TBP 亚基识别。</p>
+<pre class="mermaid">flowchart LR
+    A["−35 区<br>TTGACA"] --- B["间隔约 17 bp"] --- C["−10 区<br>TATAAT"] --- D["+1<br>转录起始位点"] --> E["基因编码区"]
+    F["RNA 聚合酶 + σ 因子"] -.识别并结合.-> A
+    F -.识别并结合.-> C</pre>
+<p><em>细菌 σ⁷⁰ 启动子的结构（示意图，未按比例）。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：比较两个启动子的强弱（其他条件相同，间隔均为 17 bp）。</p>
+<p>| 启动子 | −35 区 | −10 区 | |---|---|---| | P1 | TTGACA | TATAAT | | P2 | TTTACA | TATGTT |</p>
+<p><strong>解答</strong>：逐位与共有序列比较。P1 的 12 个位点全部匹配；P2 的 −35 区有 1 处错配，−10 区有 2 处错配，共匹配 9 个。因此可预测 P1 更强。P2 正是大肠杆菌 <em>lac</em> 启动子的序列，它需要激活蛋白 CAP（结合 cAMP）帮助，才能高效转录。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：研究者将某基因的 −10 区由 TATGTT 突变为 TATAAT，蛋白产量大幅上升。随后又将整个启动子反向插入原位，几乎检测不到该蛋白。请解释。</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>先判断突变影响哪一步。</strong> −10 区位于编码区之外，不改变氨基酸序列，所以应从转录水平解释。</li>
+<li><strong>第一次突变</strong>使 −10 区与共有序列完全一致，σ 因子结合及 DNA 解链效率提高，转录起始更频繁。</li>
+<li><strong>反向插入</strong>后，识别元件的方向随之翻转，RNA 聚合酶会朝背离该基因的方向转录，因此得不到正确的 mRNA。</li>
+<p><strong>自测</strong>：若把 −35 区与 −10 区的间隔从 17 bp 改为 23 bp，转录会如何变化？（提示：σ 因子需同时接触两个元件；DNA 每圈约 10.5 bp。预期转录显著减弱，因为两个元件的距离和相对朝向都改变了。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adaptive Radiation | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="适应辐射">适应辐射</h2>
+<p><strong>适应辐射</strong>（adaptive radiation）是指一个祖先物种在较短的地质时间内分化出许多新物种，且这些物种分别适应不同的生态位。它常由<strong>生态机会</strong>引发，例如：生物迁入竞争者很少的岛屿或湖泊；大灭绝空出了大量生态位；或某种<strong>关键创新</strong>（如昆虫的翅）使生物能利用新资源。其典型过程是：种群进入不同环境，自然选择使它们的性状发生分化，生殖隔离逐步形成。</p>
+<h3 id="实例分析-达尔文雀">实例分析：达尔文雀</h3>
+<p>加拉帕戈斯群岛的达尔文雀源自约二三百万年前从美洲大陆迁来的一个祖先种群，如今已分化出十几个物种。</p>
+<li><strong>地理隔离</strong>：种群扩散到不同岛屿，彼此间基因交流减少。</li>
+<li><strong>选择压力不同</strong>：各岛的食物种类不同。在以大而硬的种子为食的种群中，喙较厚的个体存活和繁殖更成功；取食昆虫的种群则倾向于形成较细尖的喙。</li>
+<li><strong>生殖隔离</strong>：喙形会影响鸣唱，而鸣唱又影响择偶。当分化的种群再次相遇时，它们较少相互交配。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某群岛的一个蜥蜴类群在200万年内形成了16个物种，其大陆姐妹类群在同一时期只形成了4个物种。这是否属于适应辐射？</p>
+<p><strong>第一步：比较分化速率。</strong> 从两个谱系最初分开时算起，净分化速率可估计为</p>
+$$r=\frac{\ln(N/2)}{t}$$
+<p>其中 $N$ 为现存物种数，$t$ 为类群年龄（单位：百万年）。</p>
+<li>群岛类群：$r=\ln 8/2\approx 1.04$（每百万年）</li>
+<li>大陆类群：$r=\ln 2/2\approx 0.35$（每百万年）</li>
+<p>群岛类群的速率约为大陆类群的3倍，符合“快速分化”。</p>
+<p><strong>第二步：检验适应性。</strong> 物种多并不足以证明适应辐射，还需要以下证据：</p>
+<li><strong>共同祖先</strong>：DNA系统发育树显示16个物种构成单系群。</li>
+<li><strong>性状与环境相关</strong>：例如栖息在粗树干上的物种腿较长，栖息在细枝上的物种腿较短。</li>
+<li><strong>性状有功能优势</strong>：实验表明，长腿在粗表面上奔跑更快，短腿在细枝上更稳。</li>
+<p><strong>结论</strong>：若三项证据都成立，再加上快速分化，即可有力支持适应辐射。反之，如果这些物种生态位几乎相同，仅体色或求偶信号不同，则更可能是<strong>非适应辐射</strong>。</p>
+<p><strong>解题要诀</strong>：判断时要同时回答两个问题：“分化得快吗？”以及“分化与利用不同生态位有关吗？”</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

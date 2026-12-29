@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uric Acid Pathway | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="uric-acid-pathway">Uric Acid Pathway</h2>
+<p><strong>Definition.</strong> The uric acid pathway is the series of reactions that packages toxic ammonia, released mainly by amino acid breakdown, into uric acid. Animals that rely on it are called <strong>uricotelic</strong> and include birds, most reptiles, and insects and many other terrestrial arthropods (arachnids mainly excrete a relative, guanine).</p>
+<p>Ammonia is not joined directly into uric acid. Its nitrogen is first carried by glutamine, glycine, and aspartate, which are used to build a purine ring on a ribose phosphate scaffold:</p>
+$$\text{amino acid N} \rightarrow \text{glutamine, glycine, aspartate} \rightarrow \text{IMP} \rightarrow \text{hypoxanthine} \rightarrow \text{xanthine} \rightarrow \text{uric acid}$$
+<p>IMP (inosine monophosphate) is the first complete purine nucleotide. The enzyme xanthine dehydrogenase catalyzes the last two oxidations. In birds, synthesis occurs mainly in the liver (also the kidney); in insects, mainly in the fat body.</p>
+<p>The payoff is water conservation. Uric acid and its salts are poorly soluble, so they precipitate, contribute little to osmotic pressure, and can be expelled as a paste. The price is energy.</p>
+<pre class="mermaid">flowchart LR
+    A[Amino acids] --> B[Glutamine, glycine, aspartate]
+    B --> D[IMP]
+    C[Ribose phosphate] --> D
+    D --> E[Hypoxanthine]
+    E --> F[Xanthine]
+    F --> G[Uric acid]
+    G --> H[Precipitated urate paste]</pre>
+<p><em>Nitrogen from amino acids is built into a purine, then oxidized to uric acid and excreted as a solid.</em></p>
+<p><strong>Worked example.</strong> A bird must dispose of 12 mmol of nitrogen. How much uric acid ($\text{C}_5\text{H}_4\text{N}_4\text{O}_3$) does it make, and how does this compare with urea, $\text{CO(NH}_2)_2$?</p>
+<p>Each uric acid molecule carries 4 N atoms, so $12/4 = 3$ mmol of uric acid. Urea carries 2 N, so the same load would require $12/2 = 6$ mmol of urea. Uric acid halves the number of waste molecules even before precipitation removes most of them from solution.</p>
+<p><strong>Problem-solving application.</strong> A desert lizard and a mammal each must excrete 56 mg of nitrogen. The mammal's urine can reach at most 2,000 mmol urea per liter. What is the minimum water the mammal needs for this urea, and why can the lizard use much less?</p>
+<li>Moles of N: $56 \text{ mg} \div 14 \text{ mg/mmol} = 4$ mmol.</li>
+<li>Moles of urea: $4/2 = 2$ mmol.</li>
+<li>Minimum water: $2 \text{ mmol} \div 2000 \text{ mmol/L} = 0.001$ L, or 1 mL.</li>
+<p>The lizard makes $4/4 = 1$ mmol of uric acid. Because most of it precipitates, adding more does not substantially raise the osmotic concentration of the urine, so water can be reabsorbed (in the cloaca, for example) until a moist solid remains.</p>
+<p><strong>Check your reasoning.</strong> Why is this also useful inside a shelled egg? An embryo cannot flush wastes away. Ammonia would build to toxic levels and dissolved urea would accumulate osmotically, but precipitated uric acid can be stored harmlessly until hatching.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

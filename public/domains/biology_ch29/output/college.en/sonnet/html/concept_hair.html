@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="hair">Hair</h2>
-<p>Hair is a filamentous structure produced by follicles embedded in the skin, composed primarily of keratin — the same fibrous protein family that forms nails, claws, and horns. Each hair grows from a follicle that cycles through phases of active growth (anagen), regression (catagen), and rest (telogen), after which the hair sheds and the cycle restarts. Structurally, a hair shaft has three layers: an outer cuticle of overlapping scale-like cells that protects the shaft, a cortex containing pigment (melanin) and providing strength and elasticity, and sometimes a medulla core. Functionally, hair serves three main roles in mammals: thermoregulation (trapping air near the skin for insulation), mechanosensation (each follicle is wired with nerve endings that detect touch and airflow), and signaling (color, texture, and pattern communicate species identity, sex, age, or social status — think of a lion's mane or a cat's raised hackles).</p>
-<p><strong>Worked example.</strong> Consider why arctic mammals like the arctic fox have dense, hollow-cored guard hairs, while desert mammals like the fennec fox have comparatively sparse coats but oversized ears. The arctic fox's hollow hair shafts trap air, an excellent insulator, minimizing conductive heat loss in subzero temperatures — the same principle behind why down jackets use trapped air rather than dense fill alone. The fennec fox faces the opposite problem: retaining hair density would trap metabolic heat it needs to shed, so natural selection favored minimal insulation and maximized surface area (large ears) for radiative heat loss instead. This contrast shows hair's insulating function is not fixed — it is tuned by selective pressure to the thermal environment.</p>
-<p><strong>Problem-solving application.</strong> Suppose a veterinary researcher is evaluating hair samples from a patient to distinguish nutritional deficiency from a genetic pigmentation disorder. A diagnostic approach: examine the cortex for melanin distribution (patchy or absent pigment across otherwise normal shafts suggests a genetic condition like albinism, since follicles are still structurally intact), and examine the cuticle and shaft diameter for brittleness or thinning (uniform thinning across all hairs, especially with regrowth after correcting diet, points to a nutritional cause, since protein or biotin deficiency starves keratin synthesis broadly rather than affecting pigment production). Applying this concept means recognizing that a single feature (color) versus a structural feature (shaft integrity) implicates entirely different underlying biology.</p>
+<p><strong>Hair</strong> is a filament of dead, keratin-filled cells that grows from a <strong>follicle</strong>, a pocket of epidermis extending into the dermis. It is a defining trait of mammals. The visible <strong>shaft</strong> is dead, but the <strong>bulb</strong> at the base contains rapidly dividing matrix cells, nourished by the blood vessels of the <strong>dermal papilla</strong>. As new cells are pushed upward, they fill with keratin (cross-linked by disulfide bonds) and die. In cross-section, a hair has an outer scaly <strong>cuticle</strong>, a <strong>cortex</strong> that holds most of the keratin and pigment (melanin), and sometimes a central <strong>medulla</strong>.</p>
+<p>Hair serves three main functions:</p>
+<li><strong>Insulation:</strong> It traps a layer of still air that slows heat loss.</li>
+<li><strong>Sensation:</strong> Nerve endings wrapped around follicles detect movement of the shaft, as with a cat's whiskers.</li>
+<li><strong>Signaling:</strong> Color patterns and raised fur can camouflage, warn, or attract.</li>
+<p>Follicles cycle through growth (<strong>anagen</strong>), regression (<strong>catagen</strong>), and rest (<strong>telogen</strong>), after which the hair is eventually shed.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> Scalp hair grows about $0.35\ \text{mm}$ per day. A forensic lab has a $6.3\ \text{cm}$ strand, cut at the scalp, that tests positive for a drug only in the segment $2.1$ to $3.15\ \text{cm}$ from the cut end nearest the scalp. When was the drug likely taken?</p>
+<p><strong>Solution:</strong> Hair grows from the base, so the segment closest to the scalp is the newest. Convert distance to time using $t = d/r$:</p>
+$$t_1=\frac{21\ \text{mm}}{0.35\ \text{mm/day}}=60\ \text{days},\qquad t_2=\frac{31.5\ \text{mm}}{0.35\ \text{mm/day}}=90\ \text{days}$$
+<p>Exposure occurred roughly 60 to 90 days before the sample was cut. This is an estimate: growth rates vary among people, and newly formed hair takes about one to two weeks to emerge above the skin, which pushes the true dates somewhat earlier.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> A mouse and a dog are moved into a cold room. Both contract their <strong>arrector pili</strong> muscles, which pull hairs upright. Why does this help, and why does it do little for a human?</p>
+<p><strong>Reasoning:</strong> Heat conduction through a layer follows</p>
+$$\frac{Q}{t}=\frac{kA\,\Delta T}{L}$$
+<p>Raising the hairs increases the thickness $L$ of trapped air, which has a low thermal conductivity $k$, so the rate of heat loss falls. Human body hair is mostly too fine and sparse to hold much air, so the same reflex produces "goosebumps" with little insulating benefit.</p>
+<p><strong>Try it:</strong> A chemotherapy drug kills rapidly dividing cells. Predict its effect on hair, and explain whether regrowth is possible. <em>(Hint: compare the matrix cells with the follicle's stem cells, which divide infrequently.)</em></p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

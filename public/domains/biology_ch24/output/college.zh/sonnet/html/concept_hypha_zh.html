@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hypha | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hypha">Hypha</h2>
+<p><strong>菌丝</strong>（hypha，复数 hyphae）是一条管状的真菌细丝，是多细胞真菌的基本结构单位。大量菌丝分枝、交织成的网络称为<strong>菌丝体</strong>（mycelium）。菌丝外有以几丁质为重要成分的细胞壁，主要靠<strong>顶端生长</strong>延伸：运输囊泡把膜和细胞壁合成材料送到尖端。真菌向外分泌消化酶，再吸收分解出的小分子。</p>
+<p>菌丝分为两类：</p>
+<li><strong>有隔菌丝</strong>（septate）：由横壁（隔膜，septum）分成多个区室。隔膜通常有孔，细胞质甚至细胞核可以穿过。常见于子囊菌和担子菌。</li>
+<li><strong>无隔多核菌丝</strong>（coenocytic）：通常缺少规则的隔膜，许多细胞核共享连续的细胞质。常见于毛霉类，如根霉（<em>Rhizopus</em>）。</li>
+<h3 id="例题-细丝形态有什么优势">例题：细丝形态有什么优势？</h3>
+<p><strong>题目：</strong> 一段菌丝直径 $4\ \mu\text{m}$、长 $1000\ \mu\text{m}$。比较它与同体积球形细胞的表面积体积比（忽略菌丝两端面积）。</p>
+<p><strong>解：</strong> 菌丝可近似为圆柱体，$r=2\ \mu\text{m}$：</p>
+$$\frac{A}{V}=\frac{2\pi rL}{\pi r^2L}=\frac{2}{r}=1\ \mu\text{m}^{-1}$$
+<p>其体积为 $V=\pi r^2L\approx 1.26\times10^4\ \mu\text{m}^3$。同体积球体满足 $V=\frac{4}{3}\pi R^3$，解得 $R\approx14.4\ \mu\text{m}$，因此</p>
+$$\frac{A}{V}=\frac{3}{R}\approx0.21\ \mu\text{m}^{-1}$$
+<p><strong>结论：</strong> 菌丝的表面积体积比约为球体的 $4.8$ 倍。同样多的细胞物质做成细丝，能提供更大的吸收面积，并伸入更广的基质。</p>
+<h3 id="解题应用-判断损伤的影响">解题应用：判断损伤的影响</h3>
+<p><strong>情境：</strong> 用极细的针刺破两种霉菌的菌丝。甲有带孔隔膜，受损后孔能迅速被堵住；乙在受损处附近没有隔膜。哪一种可能流失更多细胞质？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>找屏障：</strong> 甲可以封闭受损区室两侧的孔，乙缺少现成的分隔结构。</li>
+<li><strong>推断后果：</strong> 甲的流失多局限于受损区室；乙的细胞质可能从较长的一段流出。</li>
+<li><strong>权衡利弊：</strong> 连续的细胞质有利于物质长距离流动，隔膜则有助于限制损伤。</li>
+<p><strong>答案：</strong> 乙可能流失更多。但无隔菌丝并非完全无法自我保护，它也可通过细胞质凝集或在伤口附近形成隔壁来封堵。许多丝状子囊菌则利用<strong>沃鲁宁体</strong>（Woronin body）快速堵塞隔膜孔。</p>
+<p><strong>易错提醒：</strong> 有隔菌丝的一个区室不一定只含一个细胞核，判断类型应看是否有规则的隔膜，而不是只数细胞核。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

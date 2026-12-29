@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macronutrients Micronutrients | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="macronutrients-micronutrients">Macronutrients Micronutrients</h2>
+<p><strong>定义</strong></p>
+<p>原核生物生长时必须从环境中获取化学元素。按需求量可分为两类：</p>
+<li><strong>大量营养素（macronutrients）</strong>：需求量大，主要用于构建细胞结构和代谢物。包括 C、H、O、N、P、S，以及 K、Mg、Ca、Fe 等。其中碳约占细胞干重的 50%，氮约占 12–14%。Fe 的需求量介于两类之间，有些教材将它归为微量元素。</li>
+<li><strong>微量营养素（micronutrients，痕量元素）</strong>：需求量极少，多作为酶的辅因子，例如 Zn、Mn、Co、Mo、Ni、Cu、Se。</li>
+<p>“微量”不等于“可有可无”。例如，固氮酶通常需要 Mo 和 Fe，脲酶需要 Ni，维生素 B₁₂ 含有 Co。具体需求因物种和代谢方式而异。</p>
+<p><strong>例题</strong></p>
+<p>要培养出 1.0 g（干重）细菌，培养基中至少需要多少葡萄糖和 NH₄Cl？假设碳占干重 50%，氮占 14%，葡萄糖是唯一碳源，NH₄Cl 是唯一氮源，且细胞对葡萄糖碳的同化率为 50%（其余主要以 CO₂ 等形式离开细胞），氮全部被同化。</p>
+<li>细胞含碳 0.50 g。需供给的碳为 $0.50 / 0.50 = 1.0\ \text{g}$。</li>
+<li>葡萄糖（$\mathrm{C_6H_{12}O_6}$，180 g/mol）含碳 $72/180 = 40\%$，故需 $1.0/0.40 = 2.5\ \text{g}$。</li>
+<li>细胞含氮 0.14 g。NH₄Cl（53.5 g/mol）含氮 $14/53.5 \approx 26\%$，故需 $0.14 \times 53.5/14 \approx 0.54\ \text{g}$。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>情境</strong>：某固氮细菌在无氮培养基中几乎不生长；加入 NH₄Cl 后生长正常。培养基中已有充足的碳源、P、S 和 Fe，培养条件也适合固氮。最可能缺什么？</p>
+<p><strong>分析思路</strong>：</p>
+<li>加入铵盐后能生长，说明碳源和一般生长条件基本满足。</li>
+<li>问题只出现在必须依靠 N₂ 时，因此应怀疑固氮过程。</li>
+<li>固氮酶常见的金属辅因子含 Fe 和 Mo。Fe 已充足，故首先怀疑缺 <strong>Mo</strong>。</li>
+<p><strong>验证</strong>：设置两组无氮培养基，一组添加痕量钼酸钠，另一组不添加，其他条件相同。若只有添加组恢复生长，即支持缺 Mo 的判断。</p>
+<p><strong>实验提醒</strong>：玻璃器皿残留物和试剂杂质可能提供足够的痕量元素，掩盖缺乏现象。因此研究微量营养素时，应使用酸洗器皿和高纯试剂。反之，某些金属过量会产生毒性，添加并非越多越好。</p>
+<p><strong>练习</strong>：一种细菌只有在以尿素为唯一氮源时生长不良，以铵盐为氮源时正常。你会优先检测哪种元素？（提示：考虑脲酶；答案为 Ni。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

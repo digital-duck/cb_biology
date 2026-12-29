@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Island Biogeography | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="island-biogeography">Island Biogeography</h2>
+<p><strong>岛屿生物地理学</strong>（island biogeography）理论由 MacArthur 和 Wilson 在 20 世纪 60 年代提出，认为岛屿上的物种数取决于新物种的增加（迁入与物种形成）和原有物种的消失（灭绝）。在较短的生态时间尺度上，物种形成通常可忽略；当迁入率等于灭绝率时，物种数达到<strong>动态平衡</strong>：总数大致稳定，但物种组成仍在不断更替。</p>
+<li><strong>距离效应</strong>：离大陆物种源越远，生物越难到达，迁入率越低。</li>
+<li><strong>面积效应</strong>：岛屿越小，种群规模通常越小，灭绝率越高。</li>
+<p>因此，大而近的岛通常物种最多，小而远的岛最少。面积大、隔离程度高的古老岛屿上，物种形成则可能成为新物种的重要来源。</p>
+<h3 id="例题">例题</h3>
+<p>大陆物种库有 $P=100$ 种。某岛当前有 $S$ 种，每年的迁入率和灭绝率（单位：种/年）分别为</p>
+$$I=8\left(1-\frac{S}{100}\right),\qquad E=12\left(\frac{S}{100}\right)$$
+<p>求平衡物种数和此时的更替率。</p>
+<p><strong>解：</strong> 令 $I=E$：</p>
+$$8-0.08S=0.12S$$
+<p>解得 $S^*=40$ 种。代回任一式，得更替率为 $4.8$ 种/年，即平衡时每年约有 4.8 种迁入，同时约有 4.8 种消失。</p>
+<p><strong>延伸：</strong> 若另一座面积相同但更远的岛满足 $I=3(1-S/100)$，则 $S^*=20$ 种，更替率为 $2.4$ 种/年。距离增加使平衡物种数和更替率都下降。</p>
+<h3 id="解题应用-栖息地破碎化">解题应用：栖息地破碎化</h3>
+<p>保护区周围的森林被砍伐后，保护区就像一座“陆地岛屿”。估算面积影响时，常用<strong>物种–面积关系</strong>：</p>
+$$S=cA^z$$
+<p>其中 $A$ 为面积，$c$ 和 $z$ 是由实际数据确定的常数。</p>
+<p><strong>问题：</strong> 若 $z=0.3$，森林面积减少 90%，长期预计能保留多少物种？</p>
+<p><strong>解：</strong> 新面积为原来的 $0.1$ 倍，所以</p>
+$$\frac{S_{\text{新}}}{S_{\text{原}}}=(0.1)^{0.3}\approx 0.50$$
+<p>即大约只能保留一半物种。注意，这些损失未必立即发生，可能滞后多年，称为<strong>灭绝债务</strong>。</p>
+<p><strong>管理决策：</strong> 在其他条件相同时，应优先保留大面积栖息地，并用生态廊道连接各斑块，以促进个体迁入、降低局部灭绝风险。但廊道也可能传播疾病或入侵种；若不同斑块拥有不同的特有物种，多个小保护区也可能比一个大保护区保护更多种类。因此，实际规划还需结合物种调查数据。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

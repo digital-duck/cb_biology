@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boyles Law | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="boyles-law">Boyles Law</h2>
+<p><strong>Definition.</strong> Boyle's law states that for a fixed amount of gas held at constant temperature, pressure is inversely proportional to volume. Halve the volume and the pressure doubles:</p>
+$$PV = k \qquad \text{so} \qquad P_1V_1 = P_2V_2$$
+<p>Here $k$ is a constant set by the amount of gas and its temperature. The explanation is molecular: pressure comes from particles colliding with the container walls. In a smaller space, the particles have less distance to travel between walls, so they hit more often. Their average speed is unchanged because the temperature is unchanged.</p>
+<p>The law is an excellent approximation for most gases at ordinary conditions. It becomes less accurate at high pressures or low temperatures, where particle size and intermolecular attractions matter.</p>
+<pre class="mermaid">flowchart LR
+    A["Volume decreases"] --> B["Particles become more crowded"]
+    B --> C["Wall collisions become more frequent"]
+    C --> D["Pressure increases"]</pre>
+<p><em>At constant temperature and amount of gas, compression raises pressure by increasing the collision rate.</em></p>
+<p><strong>Worked example.</strong> A syringe with a sealed tip holds 60.0 mL of air at 1.00 atm. You slowly push the plunger to 20.0 mL. What is the new pressure?</p>
+<p>Slow compression lets the temperature stay constant, and the seal keeps the amount of gas fixed, so Boyle's law applies:</p>
+$$P_2 = \frac{P_1V_1}{V_2} = \frac{(1.00\ \text{atm})(60.0\ \text{mL})}{20.0\ \text{mL}} = 3.00\ \text{atm}$$
+<p>The volume fell to one third, so the pressure tripled.</p>
+<p><strong>Problem-solving application.</strong> A diver releases a 15 mL air bubble at a depth of 20 m in seawater. How large is it just below the surface, assuming constant temperature and no gas dissolving?</p>
+<li><strong>Find the pressures.</strong> Use absolute pressure. The atmosphere contributes about 1 atm, and every 10 m of seawater adds about 1 atm. Thus $P_1 = 3$ atm and $P_2 = 1$ atm.</li>
+<li><strong>Predict the direction.</strong> Pressure decreases, so the bubble must expand.</li>
+<li><strong>Solve.</strong></li>
+$$V_2 = \frac{P_1V_1}{P_2} = \frac{(3\ \text{atm})(15\ \text{mL})}{1\ \text{atm}} = 45\ \text{mL}$$
+<p>The same principle explains why scuba divers must never hold their breath while ascending: expanding air can injure the lungs.</p>
+<p><strong>Your turn:</strong> A gas occupies 4.0 L at 150 kPa. What volume will it occupy at 600 kPa and the same temperature? Predict whether the answer is larger or smaller before calculating. (Answer: 1.0 L.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

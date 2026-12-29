@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="ovule">Ovule</h2>
-<p>The ovule is the structure inside a flowering plant's ovary where the female gametophyte develops and where, after fertilization, the seed is formed. Each ovule consists of a mass of tissue called the nucellus, which contains the megasporangium — the site of megaspore production through meiosis. Surrounding the nucellus are one or two protective layers called integuments, which leave a small opening, the micropyle, through which the pollen tube eventually enters. The ovule attaches to the ovary wall by a stalk called the funiculus.</p>
-<p>Development begins when a diploid megasporocyte within the nucellus undergoes meiosis, producing four haploid megaspores. In most flowering plants, three of these degenerate, and the surviving one undergoes three rounds of mitosis without cell division, producing an eight-nucleate, seven-celled structure called the embryo sac — the female gametophyte. This embryo sac contains the egg cell, two synergid cells flanking it, three antipodal cells at the opposite end, and a central cell with two polar nuclei.</p>
-<p>Consider a lily ovary containing 40 ovules, each undergoing this process independently. If pollination and fertilization succeed in every ovule, the plant will produce a fruit with up to 40 seeds, since each ovule matures into one seed following double fertilization: one sperm nucleus fuses with the egg to form the diploid zygote, while a second sperm nucleus fuses with the two polar nuclei to form the triploid endosperm, the seed's nutritive tissue. If only 25 ovules are successfully fertilized — due to insufficient pollen tube growth or incompatible pollen — the resulting fruit will contain only 25 seeds, with the remaining 15 ovules aborting.</p>
-<p>This connects directly to agricultural problem-solving: a farmer noticing fewer seeds per fruit than expected should investigate factors affecting the ovule-to-seed conversion rate — pollinator visitation frequency, pollen viability, or resource limitation restricting how many fertilized ovules the parent plant can support to maturity. Because seed number often determines fruit size and market value (as in cucumbers or squash), understanding that each seed originates from an individual ovule allows growers to diagnose whether a poor harvest stems from pollination failure, fertilization failure, or later resource-driven seed abortion — each requiring a different intervention.</p>
+<p>An <strong>ovule</strong> is the structure in seed plants (gymnosperms and angiosperms) that contains the megasporangium and, later, the female gametophyte, surrounded by protective <strong>integuments</strong>. After fertilization, the ovule develops into a <strong>seed</strong>. In angiosperms, ovules sit inside an ovary, which matures into a fruit.</p>
+<p>A typical flowering-plant ovule has these parts:</p>
+<li><strong>Integuments</strong> (usually two, $2n$): outer layers that become the seed coat.</li>
+<li><strong>Micropyle:</strong> a small opening in the integuments where the pollen tube usually enters.</li>
+<li><strong>Nucellus</strong> ($2n$): the megasporangium tissue.</li>
+<li><strong>Embryo sac</strong> ($n$): the female gametophyte, commonly seven cells with eight nuclei.</li>
+<p>Inside the nucellus, one diploid megasporocyte undergoes meiosis to give four haploid megaspores. Usually three degenerate. The survivor divides by mitosis three times, producing $2^3 = 8$ nuclei. These are organized into one egg, two synergids, three antipodals, and a central cell with two polar nuclei.</p>
+<pre class="mermaid">flowchart LR
+    A["Megasporocyte (2n)"] -->|meiosis| B["4 megaspores (n)"]
+    B -->|3 degenerate| C["1 functional megaspore"]
+    C -->|3 mitoses| D["Embryo sac: 7 cells, 8 nuclei"]
+    D -->|double fertilization| E["Seed: embryo (2n) + endosperm (3n)"]</pre>
+<p><em>Development of the common angiosperm embryo sac within an ovule, leading to a seed.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A flowering plant has $2n = 24$. Give the chromosome number of an integument cell, the egg, the zygote, and an endosperm cell.</p>
+<p><strong>Solution:</strong></p>
+<li>The integument is maternal sporophyte tissue: $2n = 24$.</li>
+<li>The egg is part of the gametophyte: $n = 12$.</li>
+<li>The zygote is egg plus one sperm: $12 + 12 = 24$.</li>
+<li>The endosperm is two polar nuclei plus one sperm: $12 + 12 + 12 = 36$ $(3n)$.</li>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A plant with seed-coat genotype $AA$ is pollinated by an $aa$ plant. Allele $A$ (dark coat) is dominant to $a$ (pale coat). What coat color will these seeds have? What about the reciprocal cross, $aa$ female × $AA$ male?</p>
+<p><strong>Strategy:</strong> Identify which tissue produces the trait. The seed coat develops from the integuments, so it has only the <strong>mother's</strong> genotype.</p>
+<p><strong>Solution:</strong> In the first cross, the coats are $AA$ and therefore dark. In the reciprocal cross, the coats are $aa$ and therefore pale. The embryos are $Aa$ in both cases, yet the seeds look different. If those $Aa$ embryos grow into plants, the seeds <em>they</em> produce will have dark coats, because their integuments are $Aa$.</p>
+<p>The general rule: when analyzing any part of a seed, first ask whether it comes from the maternal sporophyte, the zygote, or the endosperm.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

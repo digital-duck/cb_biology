@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ammonification | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ammonification">Ammonification</h2>
+<p><strong>氨化作用</strong>（ammonification）是指细菌和真菌将含氮有机物（生物遗体、粪便中的蛋白质和核酸，以及尿素等代谢废物）分解，并把其中的氮以铵态氮形式释放到环境中的过程。它是氮循环中“有机氮→无机氮”的关键环节，也称<strong>氮的矿化</strong>。</p>
+<p>分解者先分泌胞外酶，把蛋白质水解成氨基酸；氨基酸被吸收后经<strong>脱氨基作用</strong>释放出氨（$\mathrm{NH_3}$）。在多数土壤和水体的pH条件下，氨结合质子形成铵根离子：</p>
+$$\mathrm{NH_3 + H^+ \rightleftharpoons NH_4^+}$$
+<p>分解者由此获得碳源和能量，超出自身生长需要的氮则被排出。生成的 $\mathrm{NH_4^+}$ 可被植物吸收，可经<strong>硝化作用</strong>转化为 $\mathrm{NO_2^-}$ 和 $\mathrm{NO_3^-}$，也可吸附在带负电的土壤颗粒上。</p>
+<pre class="mermaid">flowchart LR
+    A["生物遗体与含氮废物"] -->|细菌和真菌分解| B["氨基酸、尿素等"]
+    B -->|氨化作用| C["铵根离子"]
+    C -->|植物吸收| D["植物有机氮"]
+    C -->|硝化作用| E["硝酸根离子"]</pre>
+<p><em>图示：氨化作用把有机氮转化为铵根离子，后者再进入不同的去路。</em></p>
+<h3 id="例题">例题</h3>
+<p>尿素 $\mathrm{CO(NH_2)_2}$ 在脲酶催化下水解。若 $0.50\ \mathrm{mol}$ 尿素完全分解，最多可生成多少克 $\mathrm{NH_4^+}$？</p>
+<p>总反应可写为：</p>
+$$\mathrm{CO(NH_2)_2 + 2H_2O \rightarrow 2NH_4^+ + CO_3^{2-}}$$
+<p>每摩尔尿素含 2 摩尔氮，因此生成 $1.0\ \mathrm{mol}$ $\mathrm{NH_4^+}$。其摩尔质量约为 $18\ \mathrm{g/mol}$，故最多生成 $18\ \mathrm{g}$。</p>
+<h3 id="解决问题-秸秆还田后作物为何发黄">解决问题：秸秆还田后作物为何发黄？</h3>
+<p>农民把大量麦秸翻入土壤，几周后幼苗叶片发黄。秸秆明明含氮，为什么作物反而缺氮？</p>
+<p>分析的关键是<strong>碳氮比</strong>（C/N）。麦秸的C/N约为 $80:1$，远高于分解者维持净矿化所需的水平（经验阈值约 $20$–$30:1$）。微生物有充足的碳，却缺少氮，于是从土壤中吸收 $\mathrm{NH_4^+}$ 和 $\mathrm{NO_3^-}$ 来合成自身物质。这称为<strong>氮固持</strong>，它暂时超过了氨化释放，使作物可利用的氮减少。</p>
+<p>可行的对策包括：补施适量氮肥；掺入豆科绿肥等低C/N材料；或提早翻埋秸秆，留出分解时间。</p>
+<p><strong>迁移练习：</strong>低温、积水的土壤中，氨化速率和铵的去向会怎样变化？提示：低温会降低酶和微生物的活性；积水导致缺氧，分解变慢，但厌氧微生物仍能进行氨化，而需氧的硝化作用受抑制，因此 $\mathrm{NH_4^+}$ 容易积累。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

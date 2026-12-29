@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Environmental Variation | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="environmental-variation">Environmental Variation</h2>
+<p><strong>環境變異</strong>（environmental variation）是指由環境因素（而非遺傳差異）造成的個體間表型差異，例如營養、溫度、光照、疾病或後天訓練。這類性狀通常不會經由 DNA 傳給後代。然而，天擇作用於<strong>表型</strong>，所以環境變異仍會影響誰能存活、誰能繁殖。只是若差異純粹來自環境，即使天擇發生，族群也不會因此產生演化反應。</p>
+<p>同一基因型在不同環境下表現出不同表型的能力，稱為<strong>表型可塑性</strong>（phenotypic plasticity）。可塑性本身可能受基因控制，因此可以演化。</p>
+<p>在數量遺傳學中，常把表型變異分解為：</p>
+$$V_P = V_G + V_E$$
+<p>其中 $V_P$ 是表型變異，$V_G$ 是遺傳變異，$V_E$ 是環境變異。此式假設基因與環境沒有交互作用，也沒有相關性。<strong>廣義遺傳率</strong>為 $H^2 = V_G / V_P$，描述的是特定族群在特定環境中，表型變異有多少比例來自遺傳差異。</p>
+<h3 id="範例">範例</h3>
+<p>研究者將某植物的一個無性繁殖品系（所有個體基因相同）種在一般田地中，測得株高變異數為 $12\ \text{cm}^2$。另一個遺傳多樣的族群種在同一塊田，變異數為 $30\ \text{cm}^2$。</p>
+<li>無性系的 $V_G = 0$，故 $V_E = 12\ \text{cm}^2$。</li>
+<li>假設兩群經歷的環境變異相同，則 $V_G = 30 - 12 = 18\ \text{cm}^2$。</li>
+<li>$H^2 = 18/30 = 0.60$。</li>
+<p>也就是說，在此條件下，株高變異約有 60% 來自遺傳差異。這<strong>不代表</strong>某一株植物的身高有 60% 由基因決定。</p>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong> 一群蜥蜴中，體型大的個體存活率較高。研究發現體型差異幾乎全來自幼年食物多寡。下一代的平均體型會增大嗎？</p>
+<p><strong>分析步驟：</strong></p>
+<li><strong>有天擇嗎？</strong> 有，體型與存活率相關。</li>
+<li><strong>差異可遺傳嗎？</strong> 幾乎不可，$V_G \approx 0$。</li>
+<li><strong>結論：</strong> 親代存活者平均較大，但在相同食物條件下，下一代平均體型預期不會明顯改變。</li>
+<p><strong>如何驗證？</strong> 進行<strong>同質園實驗</strong>（common garden experiment）：收集大型與小型親代的後代，在相同食物條件下飼養。若兩組後代體型仍有差異，表示可能有遺傳成分；若差異消失，則支持環境變異的解釋。為減少母體效應的干擾，最好比較第二代。</p>
+<p>解這類題目時，請把「天擇是否發生」與「族群是否演化」分成兩個問題回答。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

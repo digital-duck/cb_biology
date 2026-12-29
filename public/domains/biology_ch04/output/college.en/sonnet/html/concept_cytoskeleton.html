@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cytoskeleton | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cytoskeleton">Cytoskeleton</h2>
+<p><strong>Definition.</strong> The cytoskeleton is a network of protein fibers extending through the cytoplasm. It maintains cell shape, holds organelles in place, and moves materials and whole cells. In eukaryotic cells, this one system is built from three kinds of fiber:</p>
+<p>| Fiber | Built from | Diameter | Main roles | |---|---|---|---| | Microfilaments | Actin | ~7 nm | Cell shape, crawling, muscle contraction, animal cell division | | Intermediate filaments | Various proteins (e.g., keratins, lamins) | ~8–12 nm | Resisting tension, anchoring the nucleus | | Microtubules | α- and β-tubulin pairs | ~25 nm | Vesicle tracks, chromosome separation, cilia and flagella |</p>
+<p>Microfilaments and microtubules can rapidly grow or shrink. Their two ends differ, so they also work as one-way tracks. Proteins that use ATP "walk" along them: myosin on actin, and kinesin and dynein on microtubules. Kinesin usually travels toward the cell's edge, and dynein toward its center.</p>
+<pre class="mermaid">flowchart TD
+    C[Cytoskeleton] --> MF[Microfilaments: actin]
+    C --> IF[Intermediate filaments]
+    C --> MT[Microtubules: tubulin]
+    MF --> M[Myosin]
+    MT --> K[Kinesin: usually toward cell edge]
+    MT --> D[Dynein: toward cell center]
+    IF --> S[Mechanical strength]</pre>
+<p><em>The three cytoskeletal fiber types and their associated walking proteins or functions.</em></p>
+<p><strong>Worked example.</strong> A neuron makes neurotransmitter-containing vesicles in its cell body and must deliver them down a 0.5 m axon. If kinesin moves a vesicle at an average of $2\ \mu\text{m/s}$, how long does the trip take?</p>
+$$t = \frac{d}{v} = \frac{5 \times 10^{5}\ \mu\text{m}}{2\ \mu\text{m/s}} = 2.5 \times 10^{5}\ \text{s} \approx 2.9\ \text{days}$$
+<p>Diffusion over this distance would take years, so long cells depend on transport along the cytoskeleton.</p>
+<p><strong>Problem-solving application.</strong> A researcher treats dividing animal cells with a drug. Chromosomes line up and separate normally, but each cell ends up with two nuclei. Which fiber was most likely disrupted?</p>
+<li><strong>List the division tasks.</strong> Microtubules separate chromosomes. A ring of actin and myosin then pinches the cytoplasm in two.</li>
+<li><strong>Compare with the evidence.</strong> Chromosomes separated, so the microtubules worked. The cytoplasm failed to divide.</li>
+<li><strong>Conclude.</strong> The drug most likely disrupted actin microfilaments (blocking myosin would give a similar result).</li>
+<li><strong>Test the hypothesis.</strong> Label actin in treated and untreated cells with a fluorescent stain. A missing or disorganized ring supports actin disruption; a normal-looking ring points toward myosin.</li>
+<p><strong>Try it:</strong> A drug prevents microtubules from disassembling. Predict its effect on cell division, and explain why such a drug could be useful against cancer. (Consider what microtubules must do as chromosomes move.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

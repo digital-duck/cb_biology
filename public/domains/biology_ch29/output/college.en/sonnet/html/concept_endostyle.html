@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="endostyle">Endostyle</h2>
-<p>The endostyle is a ciliated, mucus-secreting groove running along the floor of the pharynx in filter-feeding chordates such as amphioxus (lancelets) and larval or adult tunicates, and it also appears transiently in lamprey larvae (ammocoetes). Its job is straightforward but essential: cells lining the groove secrete a continuous sheet of sticky mucus, and adjacent ciliated cells beat in coordinated waves to spread that mucus across the pharynx wall and sweep it, along with trapped food particles, toward the esophagus. Water drawn in through the mouth passes over the mucus sheet, small suspended particles adhere to it, and the beating cilia function like a conveyor belt, moving the food-laden mucus posteriorly for swallowing. What makes the endostyle biologically significant beyond its feeding role is its evolutionary fate: some of its cells concentrate iodine and produce iodinated compounds, a chemical signature shared with the vertebrate thyroid gland. Because the thyroid also derives embryonically from the floor of the pharynx and performs iodine-based hormone synthesis, comparative anatomists and developmental biologists consider the endostyle and thyroid homologous structures — the same ancestral organ repurposed from a feeding device into an endocrine gland as vertebrates evolved.</p>
-<p>Consider a live amphioxus under a microscope: water flows in through pharyngeal slits, and along the ventral midline you can see the endostyle groove producing a visible mucus film that is drawn upward and backward by ciliary action, carrying algae and detritus toward the gut. If you disrupted ciliary beating in that groove (say, hypothetically, with a chemical that paralyzes cilia), the mucus sheet would stop moving, food particles would no longer be transported, and the animal would starve despite mucus still being secreted — illustrating that both secretion and ciliary transport are jointly necessary for the structure to function.</p>
-<p>This homology also solves a classic evolutionary puzzle: how could an endocrine gland with no duct arise from a feeding structure with an open groove? The answer lies in a developmental transformation rather than a sudden novelty. In vertebrate embryos, the thyroid still begins as a midline pharyngeal floor thickening, but instead of opening into the gut as a groove, that thickening pinches off, internalizes, and loses its external cilia and duct — its cells retain the ancestral capacity to concentrate iodine, but they now secrete hormones directly into the bloodstream rather than mucus into the gut. Comparing the endostyle and thyroid side by side is therefore a case study in how gradual anatomical modification — not a novel structure invented from scratch — can convert a feeding organ into a hormone-producing gland, a useful example when analyzing homology versus analogy in any two structures with a shared developmental origin but different adult functions.</p>
+<p><strong>Definition.</strong> The endostyle is a ciliated, mucus-secreting groove in the floor of the pharynx of urochordates (such as sea squirts), cephalochordates (lancelets, or amphioxus), and larval lampreys (ammocoetes). In filter feeding, it secretes a sticky mucus sheet that cilia move across the pharyngeal slits. Water passes through, but food particles are trapped and carried to the gut. Some endostyle cells also bind iodine to proteins. This function, together with shared patterns of developmental gene expression and the transformation of the lamprey endostyle into thyroid follicles at metamorphosis, supports its <strong>homology</strong> with the vertebrate thyroid gland. Homologous structures derive from a common ancestral structure, even if their present functions differ.</p>
+<p><strong>Worked example.</strong> A researcher exposes an amphioxus to seawater containing radioactive iodide ($^{125}\text{I}^-$) and later images its tissues. The signal concentrates in specific zones of the endostyle. What can be concluded?</p>
+<li>Concentration above background indicates that cells are actively accumulating or retaining iodine.</li>
+<li>Vertebrate thyroid cells also take up iodide and attach it to the protein thyroglobulin, a step in making thyroid hormones.</li>
+<li>The result is therefore consistent with homology. By itself, however, it does not establish it, because other tissues and unrelated organisms can also accumulate iodine.</li>
+<p>A stronger case combines this result with independent evidence, such as expression of thyroid-related genes (<em>TPO</em>, which encodes thyroid peroxidase, and the transcription factor gene <em>Nkx2-1</em>) and a matching position in the pharynx floor.</p>
+<pre class="mermaid">flowchart LR
+    A[Ancestral chordate endostyle] --> B[Amphioxus endostyle: mucus and iodine binding]
+    A --> C[Larval lamprey endostyle]
+    C -->|metamorphosis| D[Adult lamprey thyroid follicles]
+    A --> E[Jawed vertebrate thyroid]</pre>
+<p><em>Inferred evolutionary relationships between the endostyle and the thyroid; the arrows from the ancestor indicate descent, not development.</em></p>
+<p><strong>Problem-solving application.</strong> Suppose ammocoetes are treated with a drug that blocks thyroid peroxidase. Predict the effect on feeding and on iodine processing.</p>
+<p>Separate the organ's two roles. Thyroid peroxidase is needed to attach iodine to proteins, so iodinated protein and thyroid hormone production should fall. Mucus secretion and ciliary movement do not directly depend on this enzyme, so food trapping should continue, at least in the short term. Longer exposure could produce indirect effects because thyroid hormones influence growth and metamorphosis. To test the prediction, you would measure iodine incorporation and particle capture separately, comparing treated larvae with untreated controls.</p>
+<p>The general strategy applies to any homology problem: distinguish <strong>ancestry</strong> from <strong>current function</strong>, then look for several independent lines of evidence.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

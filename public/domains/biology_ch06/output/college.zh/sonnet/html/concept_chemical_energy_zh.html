@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Energy | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chemical-energy-化学能">Chemical Energy（化学能）</h2>
+<p><strong>定义</strong>：化学能是储存在物质化学键及粒子间相互作用中的势能，源于原子核与电子之间静电作用的排布方式。需要特别注意：<strong>断开化学键总是需要吸收能量</strong>，并不会释放能量。反应中释放的能量，来自生成新键时放出的能量多于断开旧键时吸收的能量。因此，化学能是否释放，取决于反应物与生成物的能量差。</p>
+<p>可用键能估算反应焓变：</p>
+$$\Delta H \approx \sum E(\text{断开的键}) - \sum E(\text{生成的键})$$
+<p>$\Delta H<0$ 为放热反应，$\Delta H>0$ 为吸热反应。</p>
+<p><strong>例题</strong>：估算甲烷燃烧的焓变（水为气态）：</p>
+$$\mathrm{CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O}$$
+<p>平均键能（kJ/mol）：C–H 413，O=O 498，C=O（在 $\mathrm{CO_2}$ 中）799，O–H 463。</p>
+<li>断键吸收：$4(413)+2(498)=2648$ kJ</li>
+<li>成键释放：$2(799)+4(463)=3450$ kJ</li>
+<li>焓变：$\Delta H \approx 2648-3450=-802$ kJ/mol</li>
+<p>结果为负，说明反应放热。能量来自生成物中更强、更稳定的键。</p>
+<p><strong>解题应用</strong>：野营炉燃烧甲烷，要把 1.0 kg 水从 20 °C 加热到 100 °C。假设只有 50% 的热量被水吸收，至少需要多少克甲烷？</p>
+<p><strong>思路</strong>：先求水需要的热量，再考虑效率，最后换算成物质的量和质量。</p>
+<li>水吸收的热量：$q=mc\Delta T=(1000\ \mathrm{g})(4.18\ \mathrm{J\,g^{-1}\,^\circ C^{-1}})(80\ ^\circ\mathrm{C})\approx 334\ \mathrm{kJ}$</li>
+<li>燃烧需提供的热量：$334/0.50=668\ \mathrm{kJ}$</li>
+<li>甲烷的物质的量：$668/802\approx 0.833\ \mathrm{mol}$</li>
+<li>甲烷质量：$0.833\times 16.0\approx 13\ \mathrm{g}$</li>
+<p><strong>检查与反思</strong>：若忽略效率，会算出约 6.7 g，明显低估实际用量。解这类问题时，应依次确认：能量流向哪里、有多少损失、每摩尔反应释放多少能量。另外，平均键能是多种分子的统计值，所得 $\Delta H$ 只是估算；需要精确结果时，应改用标准生成焓数据。</p>
+<p><strong>自测</strong>：若水的质量加倍，其他条件不变，甲烷用量如何变化？（答案：所需热量加倍，因此约需 27 g。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

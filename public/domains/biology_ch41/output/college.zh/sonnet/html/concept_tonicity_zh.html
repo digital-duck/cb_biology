@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tonicity | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="tonicity">Tonicity</h2>
+<p><strong>张力（tonicity）</strong> 描述细胞外溶液相对于细胞内部，会使细胞通过渗透作用吸水、失水还是保持体积不变。渗透是水跨选择透过性膜的净移动，方向是从渗透浓度较低（水势较高）的一侧流向渗透浓度较高的一侧。</p>
+<p>判断张力时，关键在于<strong>不能穿膜的溶质</strong>：</p>
+<li><strong>低渗溶液</strong>：胞外不可透过溶质浓度较低，水净流入，细胞膨胀。动物细胞可能破裂（红细胞称为溶血）；植物细胞因细胞壁限制而变得坚挺。</li>
+<li><strong>等渗溶液</strong>：两侧有效浓度相等，水仍双向移动，但没有净流动，体积不变。</li>
+<li><strong>高渗溶液</strong>：胞外浓度较高，水净流出，细胞皱缩；植物细胞发生质壁分离。</li>
+<p>注意，<strong>渗透浓度</strong>计入所有溶质颗粒，<strong>张力</strong>只取决于不可透过的溶质。稀溶液的渗透浓度可估算为 $\text{Osm} = i \times M$，其中 $i$ 是每个溶质单位解离出的颗粒数，$M$ 是摩尔浓度。</p>
+<h3 id="例题">例题</h3>
+<p>人红细胞内的渗透浓度约为 $300\ \text{mOsm/L}$。把它放入 $0.45\%$（质量/体积）的 NaCl 溶液中，会发生什么？（NaCl 摩尔质量为 $58.44\ \text{g/mol}$，视为完全解离，且不能净穿膜。）</p>
+<li>换算浓度：$0.45\%$ 即 $4.5\ \text{g/L}$，故 $M = 4.5/58.44 \approx 0.077\ \text{mol/L}$。</li>
+<li>计算渗透浓度：$2 \times 0.077 = 0.154\ \text{Osm/L} = 154\ \text{mOsm/L}$。</li>
+<li>比较：$154 < 300$，溶液为低渗，水净流入，红细胞膨胀。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：把红细胞放入 $300\ \text{mOsm/L}$ 的尿素溶液中。两侧渗透浓度相等，细胞体积会保持不变吗？</p>
+<p><strong>分析</strong>：不会。红细胞膜上有尿素转运蛋白，尿素能快速进入细胞。随着尿素顺浓度梯度流入，胞内总溶质浓度升高，水随之进入，细胞膨胀直至溶血。因此该溶液虽然<strong>等渗透浓度</strong>，却是<strong>低张</strong>的。</p>
+<p><strong>解题步骤</strong>：</p>
+<li>列出胞内外的所有溶质；</li>
+<li>划掉能自由穿膜的溶质；</li>
+<li>比较剩余不可透过溶质的渗透浓度；</li>
+<li>判断水的净流向与细胞体积变化。</li>
+<p><strong>自测</strong>：若溶液含 $300\ \text{mOsm/L}$ NaCl 和 $100\ \text{mOsm/L}$ 尿素，红细胞最终体积如何？尿素会在膜两侧达到平衡，有效张力由 NaCl 决定，所以最终体积基本不变（尿素进入前，细胞可能短暂皱缩）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

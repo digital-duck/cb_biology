@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="chordata">Chordata</h2>
-<p>Chordata is the phylum uniting animals that share five features at some point in their development: a notochord (a flexible rod providing structural support), a dorsal hollow nerve cord (the precursor to the spinal cord and brain), pharyngeal slits (openings in the throat region), a post-anal tail (muscular tissue extending beyond the anus), and an endostyle (a mucus-secreting groove used in filter feeding, which in vertebrates becomes the thyroid gland). Not every chordate displays all five traits as adults — humans, for instance, only show them as embryos — but every member of the phylum passes through a developmental stage where these structures are present. Chordata belongs to the larger clade Deuterostomia, animals in which the anus, not the mouth, develops first from the embryonic opening.</p>
-<p><strong>Worked example.</strong> Consider a human embryo at four weeks versus a lancelet (a small marine invertebrate chordate) as an adult. The lancelet retains a notochord for life, using it as a stiff rod that muscles pull against to swim. The human embryo also builds a notochord, but by birth it has been replaced by the vertebral column (spine), with only remnants persisting as the gelatinous discs between vertebrae. Both organisms, however, unambiguously satisfy the chordate definition — the lancelet by lifelong expression, the human by transient embryonic expression. This is precisely why the phylum is defined developmentally rather than by adult anatomy alone: it lets biologists correctly classify organisms as different as a fish, a bird, a whale, and a sea squirt under one evolutionary umbrella.</p>
-<p><strong>Problem-solving application.</strong> Suppose you're given an unfamiliar marine organism and asked to determine whether it belongs to Chordata. You cannot rely on obvious visual similarity to vertebrates like fish, since many chordates (tunicates, lancelets) look nothing like them. Instead, apply the definition as a checklist against the organism's embryonic or larval stage: Does it form a notochord at any point? Is there a dorsal (not ventral) nerve cord? Are pharyngeal slits present, even transiently? This diagnostic approach — checking developmental features rather than adult body plan — is the general method taxonomists use to resolve classification disputes, and it illustrates a broader principle in biological classification: shared developmental traits, not superficial resemblance, define evolutionary relationships.</p>
+<p><strong>Chordata</strong> is a phylum (a major group) of animals whose members have a shared set of five traits at some stage of life, though not necessarily as adults:</p>
+<p>| Trait | Description | Fate or function in humans | |---|---|---| | Notochord | Flexible supporting rod beneath the nerve cord | Persists partly as the soft center of the discs between vertebrae | | Dorsal hollow nerve cord | Tube of nervous tissue along the back | Becomes the brain and spinal cord | | Pharyngeal slits or pouches | Openings or pockets in the throat region | Pouches contribute to structures such as the middle ear cavity | | Post-anal tail | Extension of the body beyond the anus | Regresses in the embryo, leaving the tailbone | | Endostyle | Mucus-secreting, iodine-binding groove in the throat | Shares an evolutionary origin with the thyroid gland |</p>
+<p>Chordates include all animals with backbones, as well as some without them.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> An adult sea squirt is a sac-like filter feeder attached to a rock. It has pharyngeal slits and an endostyle but no notochord, tail, or dorsal hollow nerve cord. Is it a chordate?</p>
+<p><strong>Solution:</strong></p>
+<li>The definition requires the traits at <em>some</em> stage of life, so examine the whole life cycle.</li>
+<li>The free-swimming, tadpole-like larva has a notochord, dorsal hollow nerve cord, and post-anal tail.</li>
+<li>As the larva transforms into an adult, the tail, notochord, and much of the nervous system are broken down or remodeled.</li>
+<p><strong>Conclusion:</strong> The sea squirt is a chordate. Classifying it from adult anatomy alone would miss key evidence. DNA comparisons also show that sea squirts and their relatives are the closest living relatives of animals with backbones.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A newly discovered marine worm has pharyngeal slits. Its embryos and adults lack a notochord, post-anal tail, and endostyle. Should you classify it as a chordate?</p>
+<p><strong>Approach:</strong> Ask whether the trait it does have is unique to chordates. It is not: acorn worms, which are not chordates, also have pharyngeal slits. That single resemblance cannot establish membership, and the absence of other defining traits throughout life argues against placing the worm in Chordata. To test this conclusion, compare its DNA sequences with those of chordates and acorn worms.</p>
+<p><strong>Transferable strategy:</strong> When deciding whether an organism is a chordate, (1) check all life stages, (2) weigh the combination of traits rather than a single resemblance, and (3) test your anatomical conclusion against DNA evidence.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

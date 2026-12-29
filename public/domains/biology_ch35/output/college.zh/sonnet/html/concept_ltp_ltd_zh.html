@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ltp Ltd | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ltp-ltd">Ltp Ltd</h2>
+<p><strong>定义</strong></p>
+<p>长时程增强（LTP）与长时程抑制（LTD）分别指突触传递效能的持久增强与减弱，可持续数小时甚至更久。以海马 CA1 区的谷氨酸能突触为例，关键在于 NMDA 受体是一个“同时性检测器”：只有当突触前释放谷氨酸，<strong>并且</strong>突触后膜充分去极化、解除 Mg²⁺ 阻塞时，Ca²⁺ 才能大量内流。</p>
+<li><strong>LTP</strong>：Ca²⁺ 浓度快速、大幅升高，激活 CaMKII 等蛋白激酶，使 AMPA 受体磷酸化，并有更多 AMPA 受体插入突触后膜。</li>
+<li><strong>LTD</strong>：Ca²⁺ 浓度小幅而持续升高，主要激活蛋白磷酸酶（如钙调磷酸酶、PP1），促使 AMPA 受体去磷酸化并经内吞移出突触。</li>
+<p>需注意，并非所有突触都遵循这一机制。例如，海马苔藓纤维的 LTP 通常不依赖 NMDA 受体。</p>
+<p><strong>例题</strong></p>
+<p>在海马脑片中记录场兴奋性突触后电位（fEPSP），以其斜率大小衡量突触强度。基线为 $0.40\ \text{mV/ms}$。给予高频刺激（100 Hz，持续 1 s）后 60 分钟，斜率为 $0.60\ \text{mV/ms}$。问：发生了哪种可塑性？幅度多大？</p>
+<p><strong>解</strong>：</p>
+$$\frac{0.60}{0.40}\times 100\% = 150\%$$
+<p>突触强度比基线增加 50%，且 60 分钟后仍然维持，因此属于 LTP。若改用低频刺激（1 Hz，持续 15 分钟，共 900 个脉冲）后斜率降至 $0.30\ \text{mV/ms}$，则为基线的 75%，即发生了 25% 的 LTD。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：AP5 是 NMDA 受体拮抗剂。实验甲在高频刺激<strong>之前和期间</strong>加入 AP5；实验乙在 LTP 建立 30 分钟<strong>之后</strong>才加入。两组结果有何不同？</p>
+<p><strong>分析思路</strong>：先区分“诱导”与“表达”两个阶段。</p>
+<li>诱导阶段需要 Ca²⁺ 经 NMDA 受体内流，来启动下游信号。</li>
+<li>表达阶段主要依靠 AMPA 受体数量和功能的增加来增强反应。</li>
+<p><strong>结论</strong>：甲组的 LTP 被阻断；乙组的 LTP 基本保持不变。这说明 NMDA 受体是诱导 LTP 所必需的，但不是维持已增强反应的主要途径。</p>
+<p><strong>举一反三</strong>：如果向突触后神经元内注入 Ca²⁺ 螯合剂 BAPTA，再给予高频刺激，会怎样？由于 Ca²⁺ 信号被截断，即使谷氨酸正常释放、NMDA 受体能够开放，LTP 仍难以产生。遇到此类题目，可沿“谷氨酸释放 → 去极化 → Ca²⁺ 内流 → 酶激活 → AMPA 受体变化”这条链，逐环判断干预发生在哪一步。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

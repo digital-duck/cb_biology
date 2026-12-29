@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="branch-point">Branch Point</h2>
-<p>A branch point, also called a node, is the location on a phylogenetic tree where an ancestral lineage diverges into two or more descendant lineages. Biologically, it represents a speciation event: a population that was once evolving as a single unit splits, and each resulting branch evolves independently from that moment forward. Every internal branch point implies a hypothesis — that the lineages emerging from it share a most recent common ancestor not shared with lineages outside that split.</p>
-<p>Consider a simplified tree showing the relationship among dogs, wolves, and foxes. A branch point near the tip of the tree joins dogs and wolves, indicating they share a more recent common ancestor with each other than either does with foxes. A second, deeper branch point joins that dog-wolf ancestor with the fox lineage, indicating an earlier common ancestor shared by all three. Reading the tree is a matter of identifying which branch points are more recent (closer to the tips) and which are older (closer to the root), since recency of a shared branch point directly indicates closeness of evolutionary relationship — not physical resemblance or habitat similarity.</p>
-<p>This distinction matters for problem-solving because trees are often misread by comparing tip traits directly rather than tracing branch points. Suppose you're given four species — A, B, C, D — and told that A and B share a branch point more recent than the branch point joining (A,B) to C, which in turn is more recent than the branch point joining (A,B,C) to D. To determine which species is the closest relative of C, you don't look at which organism "looks most similar" to C; you trace the branch points. The closest relative of C is whichever species (or clade) shares the next branch point out — here, the (A,B) clade, not D, even if D happens to be more similar in appearance due to convergent evolution.</p>
-<p>A common misconception is to read trees left-to-right as a ranking of "primitiveness," with species on one side considered more ancestral. This is incorrect: branches can be rotated around any branch point without changing the tree's meaning, since a branch point only specifies divergence order, not a line of increasing complexity. When solving tree problems, always ask: which branch point is shared, and how recent is it? That question alone determines evolutionary relatedness.</p>
+<p>A <strong>branch point</strong> (also called a <strong>node</strong>) is the place on a phylogenetic tree where one ancestral lineage splits into two or more distinct descendant lineages. It represents the <strong>most recent common ancestor</strong> of all the groups that arise from it. A split into two lineages is called a <em>dichotomy</em>. A node with three or more descendant lineages is a <em>polytomy</em>, which usually signals that the data cannot yet resolve the order of splitting.</p>
+<p>Two lineages that share an immediate branch point are <strong>sister taxa</strong>, meaning they are each other's closest relatives on the tree. Branches can be rotated around a node like a mobile without changing any relationships, so left-to-right or top-to-bottom order of the tips carries no information. To judge relatedness, trace back to shared branch points: the more recent the shared node, the closer the relationship.</p>
+<pre class="mermaid">flowchart LR
+    R((Node 1)) --> L[Lizard]
+    R --> A((Node 2))
+    A --> M[Mouse]
+    A --> B((Node 3))
+    B --> C[Chimpanzee]
+    B --> H[Human]</pre>
+<p><em>A phylogenetic tree with three branch points. Each circle marks where an ancestral lineage split.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Question:</strong> In the tree above, is the mouse more closely related to the lizard or to the human?</p>
+<li>Find the node shared by mouse and human: Node 2.</li>
+<li>Find the node shared by mouse and lizard: Node 1.</li>
+<li>Compare their positions. Node 2 descends from Node 1, so it is more recent.</li>
+<p><strong>Answer:</strong> The mouse is more closely related to the human. Although the mouse is drawn next to the lizard, its position on the page is irrelevant.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A researcher compares DNA from four species, W, X, Y, and Z. The data show that W and X are sister taxa, Y is the closest relative of the (W, X) group, and Z branched off first. How many branch points does the tree have, and which one represents the common ancestor of W and Y?</p>
+<p><strong>Strategy:</strong> Build the tree from the closest pair outward.</p>
+<li>Join W and X at Node 3.</li>
+<li>Join Node 3 with Y at Node 2.</li>
+<li>Join Node 2 with Z at Node 1.</li>
+<p><strong>Solution:</strong> The tree has three branch points. The most recent common ancestor of W and Y is Node 2. That ancestor is also an ancestor of X, so X and W are <em>equally</em> related to Y.</p>
+<p><strong>Check yourself:</strong> A fully resolved rooted tree with $n$ species has $n - 1$ branch points. Here, $4 - 1 = 3$, which matches. If your tree for four species had only two nodes, it would contain a polytomy or be missing a split.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

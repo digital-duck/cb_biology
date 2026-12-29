@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="protostomy">Protostomy</h2>
-<p>Protostomy is a pattern of embryonic development in which the blastopore—the first opening that forms during gastrulation—develops into the mouth of the adult animal. The anus, if present, forms later at a separate site. This is one of two major developmental strategies found in bilaterally symmetric animals; the alternative, deuterostomy, reverses the fate of the blastopore so that it becomes the anus while the mouth forms secondarily. Protostomes include arthropods (insects, crustaceans, spiders), mollusks (snails, clams, octopuses), annelids (segmented worms), and nematodes—together representing the majority of animal species on Earth by sheer diversity and number.</p>
-<p>Beyond the fate of the blastopore, protostome development typically shows two other correlated features: spiral cleavage, in which the planes of cell division during early embryogenesis are oriented at oblique angles to the polar axis, and determinate (mosaic) cleavage, in which each embryonic cell's developmental fate is fixed very early, so that removing a cell at the 4-cell or 8-cell stage results in a missing structure rather than a smaller, complete organism. Contrast this with deuterostomes, which generally show radial and indeterminate cleavage, allowing early embryonic cells more flexibility (this is part of why identical twins, arising from a split early embryo, occur in deuterostomes like humans).</p>
-<p><strong>Worked example.</strong> Suppose a biologist is given an unlabeled embryo and asked to classify it as protostome or deuterostome without waiting for the mouth and anus to fully form. The diagnostic experiment: isolate one cell from a 4-cell embryo and culture it separately. If it develops into a smaller but complete miniature organism, the cleavage is indeterminate—consistent with deuterostome development. If instead it develops into a partial, deformed embryo missing specific structures, the cleavage is determinate (mosaic)—consistent with protostome development. This single experiment links a cellular-level property (fate determination at cleavage) to a whole-body developmental classification.</p>
-<p><strong>Application.</strong> Protostomy is a useful diagnostic tool in comparative embryology and phylogenetics: because the blastopore fate is set early and is evolutionarily conserved within each lineage, tracking blastopore fate (alongside cleavage pattern and coelom formation, another correlated trait) lets biologists infer evolutionary relationships among animal phyla even when adult body plans look very different, as with the radically distinct anatomies of an octopus and a housefly, both protostomes.</p>
+<p><strong>Protostomy</strong> (Greek for "mouth first") is a developmental pattern in which the <strong>blastopore</strong>, the first opening into the embryo's developing gut, becomes the mouth. The blastopore forms during <strong>gastrulation</strong>, when cells move inward to create the primitive gut, or <strong>archenteron</strong>. In a typical protostome, the anus forms later as a second opening. In <strong>deuterostomy</strong> ("mouth second"), the blastopore typically gives rise to the anus, and the mouth forms elsewhere.</p>
+<p>Textbooks often associate protostomy with two other traits:</p>
+<li><strong>Spiral, determinate cleavage:</strong> early cells divide at oblique angles, and their fates are restricted early.</li>
+<li><strong>Schizocoely:</strong> the body cavity (coelom), when present, forms by splitting within solid masses of mesoderm.</li>
+<p>These are useful generalizations, not universal rules. Arthropods, for example, generally lack spiral cleavage.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A researcher marks the rim of the blastopore in a marine worm embryo with a fluorescent dye. In the larva, the dye surrounds the mouth, while the anus is unlabeled. Which developmental pattern is this?</p>
+<p><strong>Solution:</strong></p>
+<li>Identify what was tracked: the dye marks cells at the blastopore.</li>
+<li>Find where those cells ended up: around the mouth.</li>
+<li>Apply the definition: a blastopore that becomes the mouth indicates <strong>protostomy</strong>.</li>
+<p>Notice that the evidence comes from <em>following the cells</em>. The position of an opening in a single snapshot would not show where it came from.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> In the priapulid worm <em>Priapulus caudatus</em>, the blastopore becomes the anus. DNA evidence nevertheless places priapulids within Ecdysozoa, a major group of protostomes. Should priapulids be reclassified as deuterostomes?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Separate the two meanings of the word. <em>Protostomy</em> describes a developmental process, whereas <em>Protostomia</em> names a clade, a group defined by shared ancestry.</li>
+<li>Weigh the evidence. Classification into clades reflects evolutionary relationships, which are inferred from many characters, especially molecular sequences.</li>
+<li>Conclude. Priapulids remain members of Protostomia even though their development is deuterostomous. The fate of the blastopore has changed during evolution, so it cannot by itself establish ancestry.</li>
+<p><strong>Check your understanding:</strong> An unknown embryo has a slit-like blastopore that closes in the middle, leaving one end as the mouth and the other as the anus. This pattern, called <strong>amphistomy</strong>, fits neither simple definition. What additional evidence would you collect to place the animal on the tree of life? (Start with DNA sequences from many genes, then compare them with those of known protostomes and deuterostomes.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

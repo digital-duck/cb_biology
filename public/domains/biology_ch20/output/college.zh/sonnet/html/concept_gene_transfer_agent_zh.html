@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gene Transfer Agent | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gene-transfer-agent">Gene Transfer Agent</h2>
+<p><strong>基因转移因子</strong>（gene transfer agent, GTA）是某些原核生物产生的类噬菌体颗粒。它的外形像噬菌体，装载的却主要是<strong>宿主细胞自身基因组的随机小片段</strong>。颗粒通常由少数供体细胞裂解释放，再把DNA注入受体细胞，DNA可经同源重组整合进受体基因组。</p>
+<p>GTA与普通噬菌体的关键区别在于它不能有效地自我传播。以荚膜红细菌（<em>Rhodobacter capsulatus</em>）为例，编码颗粒的主要基因簇约15 kb，而每个颗粒只能装约4 kb。GTA可介导跨物种的水平基因转移，但受受体识别和序列相似性限制，转移多发生在同种或近缘菌之间。</p>
+<pre class="mermaid">flowchart LR
+    A["供体细胞基因组"] --> B["随机片段装入GTA颗粒"]
+    B --> C["供体细胞裂解释放"]
+    C --> D["吸附受体并注入DNA"]
+    D --> E["同源重组"]
+    E --> F["受体获得新性状"]</pre>
+<p><em>图：GTA介导基因转移的主要步骤。</em></p>
+<h3 id="例题">例题</h3>
+<p>供体菌基因组为3700 kb，含一个1 kb的卡那霉素抗性基因。假设GTA均匀随机地包装4 kb片段，一个颗粒携带<strong>完整</strong>抗性基因的概率是多少？</p>
+<p>片段必须覆盖整个基因，因此其起点只有约 $4-1=3$ kb的可选范围：</p>
+$$P\approx\frac{4-1}{3700}\approx 8.1\times10^{-4}$$
+<p>即大约每1200个颗粒中有1个。若有 $10^9$ 个颗粒，约 $8\times10^5$ 个携带该基因。实际转移子数目通常更少，因为还需成功吸附、注入和重组。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>将供体菌培养液过滤除去细胞，滤液加入DNA酶后，仍能使敏感受体菌获得抗性。如何判断机制？</p>
+<p><strong>分析：</strong></p>
+<li>滤液中没有细胞，可排除依赖细胞接触的<strong>接合</strong>。</li>
+<li>DNA酶不影响结果，说明DNA受到保护，不支持裸DNA介导的<strong>转化</strong>。</li>
+<li>剩下的主要候选是噬菌体<strong>转导</strong>、GTA（膜泡也需考虑）。若不形成噬菌斑，颗粒内主要是约4 kb的各种宿主DNA片段，且抗性转移后受体不产生可连续传代的感染性因子，则支持GTA。</li>
+<p><strong>延伸思考：</strong>若两个基因相距20 kb，单个4 kb颗粒无法同时携带它们。因此，双性状受体只能来自两次独立的转移事件（或自发突变），其频率应远低于单性状转移。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biotech Products | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biotech-products">Biotech Products</h2>
+<p><strong>生物技术产品</strong>是指借助<strong>重组DNA技术</strong>，让经过基因改造的宿主细胞（如大肠杆菌、酿酒酵母或中国仓鼠卵巢CHO细胞）大量合成的药物，例如胰岛素、人生长激素和乙肝疫苗。部分抗生素也可通过基因工程菌株提高产量。其基本逻辑是：遗传密码几乎通用，把人类基因放进细菌，细菌也能按同样的密码子表合成相应蛋白质。</p>
+<p>基本流程如下：</p>
+<pre class="mermaid">flowchart LR
+    A[获取目标基因] --> C[连接成重组质粒]
+    B[切开质粒载体] --> C
+    C --> D[导入宿主细胞]
+    D --> E[筛选阳性克隆]
+    E --> F[发酵罐扩大培养]
+    F --> G[分离纯化产品]</pre>
+<p><em>重组蛋白药物的生产流程：从基因克隆到产品纯化。</em></p>
+<h3 id="例题-用大肠杆菌生产人胰岛素">例题：用大肠杆菌生产人胰岛素</h3>
+<p>人胰岛素由A链（21个氨基酸）和B链（30个氨基酸）组成，两链以二硫键相连。</p>
+<li><strong>准备基因</strong>：人类基因含内含子，而细菌一般不能剪接，因此应使用cDNA或人工合成的编码序列。</li>
+<li><strong>构建载体</strong>：用同一种限制酶切割目的基因和质粒，再用DNA连接酶连接。</li>
+<li><strong>转化与筛选</strong>：将质粒导入大肠杆菌，利用抗生素抗性基因淘汰未获得质粒的细胞，再通过测序等方法确认插入片段正确。</li>
+<li><strong>表达与组装</strong>：一种经典方法是分别生产A链和B链，纯化后在体外形成二硫键。</li>
+<p>仅编码区长度而言，A链需 $21\times3=63$ 个碱基对，B链需 $30\times3=90$ 个（未计起始、终止密码子）。</p>
+<h3 id="解题应用-如何选择宿主">解题应用：如何选择宿主？</h3>
+<p><strong>问题</strong>：某公司要生产一种必须经过糖基化才有活性的人源蛋白。大肠杆菌生长快、成本低，应该选它吗？</p>
+<p><strong>分析思路</strong>：</p>
+<li>先看产品需要哪些<strong>翻译后修饰</strong>。</li>
+<li>普通大肠杆菌缺乏人类式糖基化系统。</li>
+<li>酵母能糖基化，但糖链类型与人类不同。</li>
+<li>CHO细胞的糖基化更接近人类，尽管培养较慢、成本较高。</li>
+<p><strong>结论</strong>：优先选择CHO细胞。选宿主应首先保证产品有效、安全，再比较产量和成本。</p>
+<p><strong>自测</strong>：细菌已带有重组质粒（能在含抗生素的培养基上生长），却检测不到目标蛋白。可能原因是什么？请从启动子是否适用并已被诱导、基因插入方向、阅读框和蛋白质是否被降解四方面排查，并为每一项设计一个对照或检测实验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

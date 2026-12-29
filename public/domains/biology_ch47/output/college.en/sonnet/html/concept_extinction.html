@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="extinction">Extinction</h2>
-<p>Extinction is the permanent disappearance of a species, meaning every individual capable of reproduction has died and no population remains anywhere on Earth. It is the natural end point for the overwhelming majority of species that have ever existed — more than 99% of all species in Earth's history are estimated to be extinct. Background extinction refers to the slow, steady rate at which species disappear due to ordinary evolutionary pressures: competition, disease, gradual climate shifts, or simply failing to keep pace with a changing environment. Mass extinctions, by contrast, are episodes in which extinction rates spike dramatically over a geologically short interval, wiping out a large fraction of species worldwide.</p>
-<p>A well-documented worked example is the end-Cretaceous mass extinction, roughly 66 million years ago. Geologists identify this event through a thin layer of sediment worldwide enriched in iridium, an element rare on Earth's surface but common in asteroids. This evidence supports the hypothesis that a large asteroid impact triggered catastrophic climate disruption — blocking sunlight, collapsing photosynthesis, and cascading through food webs — eliminating non-avian dinosaurs along with roughly 75% of all species. The fossil record before and after this boundary shows an abrupt discontinuity: diverse dinosaur fossils disappear entirely, while small mammals and birds persist and later diversify into the niches left vacant.</p>
-<p>Applying this concept requires distinguishing causes and estimating risk. Suppose a biologist tracks a frog population declining from 10,000 to 2,000 individuals over ten years due to habitat loss and a fungal pathogen. To assess extinction risk, they would examine: the rate of decline, whether remaining habitat patches are large and connected enough to sustain breeding, genetic diversity within the shrinking population (low diversity limits adaptive capacity), and whether the causal pressures are ongoing or reversible. This is precisely the reasoning behind IUCN Red List classifications, which sort species into categories from "least concern" to "critically endangered" based on population trends and threats. The current elevated rate of species loss — driven by habitat destruction, climate change, invasive species, and overexploitation — is often called the "sixth mass extinction," distinguishing an anthropogenic, ongoing process from the five prior mass extinctions in the geologic record, each caused by natural events like volcanism or asteroid impacts.</p>
+<p><strong>Extinction</strong> is the permanent disappearance of a species, occurring when its last individual dies. It is a normal part of macroevolution: most species that have ever lived are now gone. Paleontologists distinguish <strong>background extinction</strong>, the steady, low-level loss of species over geologic time, from <strong>mass extinctions</strong>, relatively brief intervals in which a large share of species disappears (about 75% or more in the "Big Five"). Today, habitat destruction, overexploitation, invasive species, pollution, disease, and climate change are driving losses well above background levels.</p>
+<p>A species can also be <strong>functionally extinct</strong> (too few individuals to play its ecological role or sustain itself) or <strong>locally extinct</strong> (extirpated from one area but surviving elsewhere).</p>
+<p>Biologists compare rates using <strong>extinctions per million species-years (E/MSY)</strong>:</p>
+$$\text{E/MSY} = \frac{\text{number of extinctions}}{\text{number of species} \times \text{number of years}} \times 10^6$$
+<h3 id="worked-example">Worked example</h3>
+<p>About 80 of roughly 5,500 mammal species have gone extinct in the past 500 years. How does this compare with a background rate of about 2 E/MSY?</p>
+$$\text{E/MSY} = \frac{80}{5500 \times 500} \times 10^6 \approx 29$$
+<p>The ratio is $29 / 2 \approx 15$, so recent mammal extinctions have occurred about 15 times faster than the background rate. This is likely an underestimate, since some losses go undetected and many surviving species are in steep decline.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> An island has 40 native bird species. Rats arrive, and 6 species vanish within 200 years. Calculate the rate, then propose a conservation response.</p>
+<p><strong>Solution:</strong></p>
+$$\text{E/MSY} = \frac{6}{40 \times 200} \times 10^6 = 750$$
+<p>This is 375 times the background rate of 2 E/MSY used above (a mammal-based benchmark, so treat the comparison as approximate).</p>
+<p>To choose a response, identify the cause and why the prey are vulnerable. Island birds that evolved without mammalian predators often nest on the ground and lack defensive behaviors. A sound plan would:</p>
+<li>Confirm rat predation using nest cameras.</li>
+<li>Eradicate rats, while protecting non-target species from poison bait.</li>
+<li>Set up biosecurity checks on arriving boats to prevent reinvasion.</li>
+<li>Breed the most threatened survivors in captivity as insurance.</li>
+<p>Note the limits of the calculation: a small sample over a short period gives a rough estimate, and one island's rate should not be extrapolated to all birds worldwide.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nucleic Acid | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nucleic-acid-核酸">Nucleic Acid（核酸）</h2>
+<p><strong>核酸</strong>是由<strong>核苷酸</strong>聚合而成的生物大分子，负责储存、传递和表达遗传信息。每个核苷酸包含三部分：一个磷酸基团、一个五碳糖和一个含氮碱基。相邻核苷酸通过<strong>磷酸二酯键</strong>连接，形成具有方向性（$5' \to 3'$）的糖-磷酸骨架，碱基的排列顺序就是遗传信息。</p>
+<p>| 特征 | DNA（脱氧核糖核酸） | RNA（核糖核酸） | |---|---|---| | 五碳糖 | 脱氧核糖 | 核糖 | | 碱基 | A、G、C、T | A、G、C、U | | 常见结构 | 双链螺旋 | 单链，可自身折叠 | | 主要功能 | 长期储存遗传信息 | 参与蛋白质合成与基因调控 |</p>
+<p>在双链 DNA 中，两条链<strong>反向平行</strong>，并按<strong>碱基互补配对</strong>结合：A 与 T 形成 2 个氢键，G 与 C 形成 3 个氢键。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一段长 1000 个碱基对（bp）的双链 DNA 中，A 占全部碱基的 20%。求各碱基的数目和氢键总数。</p>
+<p><strong>解：</strong></p>
+<li>碱基总数为 $1000 \times 2 = 2000$。</li>
+<li>由互补配对可知 $A = T = 2000 \times 20\% = 400$。</li>
+<li>剩余碱基由 G 和 C 均分：$G = C = (2000 - 800)/2 = 600$。</li>
+<li>A–T 对有 400 个，G–C 对有 600 个，故氢键总数为 $400 \times 2 + 600 \times 3 = 2600$。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：鉴定未知核酸。</strong> 某病毒的核酸含 A 24%、T 32%、G 20%、C 24%。它是哪种类型？</p>
+<li><strong>看有无 T 或 U：</strong> 含 T，说明是 DNA。</li>
+<li><strong>检查配对比例：</strong> $A \neq T$ 且 $G \neq C$，不符合双链互补的要求。</li>
+<li><strong>结论：</strong> 它是单链 DNA。</li>
+<p>注意：反过来，即使 $A = T$、$G = C$，也只能说明数据与双链结构相符，不能单凭这一点证明它是双链。</p>
+<p><strong>情境二：从基因到蛋白质。</strong> 已知 DNA 模板链为 $3'\text{-TACGGCATT-}5'$，求产物。</p>
+<li><strong>转录：</strong> 按互补原则合成 mRNA，以 U 代替 T，得 $5'\text{-AUGCCGUAA-}3'$。</li>
+<li><strong>翻译：</strong> 每三个碱基为一个密码子。查密码子表，AUG 为甲硫氨酸（起始），CCG 为脯氨酸，UAA 为终止信号。</li>
+<li><strong>结果：</strong> 得到二肽“甲硫氨酸–脯氨酸”。</li>
+<p><strong>练习：</strong> 两段等长的双链 DNA，GC 含量分别为 40% 和 60%，哪一段的解链温度通常更高？为什么？（提示：比较氢键数目，同时考虑相邻碱基对之间的堆积作用。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

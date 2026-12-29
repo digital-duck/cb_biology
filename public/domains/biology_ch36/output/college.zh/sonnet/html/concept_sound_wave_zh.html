@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sound Wave | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sound-wave">Sound Wave</h2>
+<p><strong>声波</strong>是在介质（气体、液体或固体）中传播的机械压力波。声源振动时，会使邻近介质交替形成<strong>密部</strong>（压强较高）和<strong>疏部</strong>（压强较低），这种扰动逐层向外传递。介质粒子只在平衡位置附近往复运动，并不随波前进；波传递的是能量。在空气和水中，声波是<strong>纵波</strong>，即粒子振动方向与传播方向平行。声波必须依靠介质，因此不能在真空中传播。</p>
+<p>描述声波的主要物理量有：</p>
+<li><strong>频率</strong> $f$（单位 Hz）：每秒振动次数，主要决定<strong>音调</strong>。人耳的听觉范围约为 20 Hz 至 20 kHz。</li>
+<li><strong>振幅</strong>：压强偏离平衡值的最大幅度，主要决定<strong>响度</strong>。</li>
+<li><strong>波长</strong> $\lambda$ 与<strong>波速</strong> $v$，三者满足</li>
+$$v = f\lambda$$
+<p>波速主要由介质的性质和状态（如温度）决定；频率则由声源决定。</p>
+<h3 id="例题">例题</h3>
+<p>频率为 440 Hz 的音叉发出的声音从空气进入水中。已知空气中声速为 343 m/s，水中为 1480 m/s，求两种介质中的波长。</p>
+<p><strong>解：</strong> 声波进入另一介质时，频率保持不变。</p>
+$$\lambda_{\text{空气}} = \frac{343}{440} \approx 0.780\ \text{m}, \qquad \lambda_{\text{水}} = \frac{1480}{440} \approx 3.36\ \text{m}$$
+<p>水中声速更大，所以波长更长，但音叉的振动频率并没有改变。</p>
+<h3 id="解题应用-回声测距">解题应用：回声测距</h3>
+<p><strong>问题：</strong> 一艘船向海底垂直发射超声脉冲，0.40 s 后收到回声。海水中声速取 1500 m/s，海有多深？</p>
+<p><strong>分析：</strong> 0.40 s 是脉冲<strong>往返</strong>的总时间，单程距离应取一半：</p>
+$$d = \frac{vt}{2} = \frac{1500 \times 0.40}{2} = 300\ \text{m}$$
+<p><strong>解题步骤小结：</strong></p>
+<li>确认介质，选用相应的声速。</li>
+<li>判断路程是单程还是往返。</li>
+<li>涉及波长时使用 $v = f\lambda$；介质改变时，保持 $f$ 不变。</li>
+<p><strong>自测：</strong> 你看到闪电 3.0 s 后听到雷声，雷电离你大约多远？（取声速 343 m/s，忽略光的传播时间。答案：约 $1.0 \times 10^3$ m。这里是单程，不需要除以 2。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

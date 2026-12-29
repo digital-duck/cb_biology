@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,14 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="coelom-types">Coelom Types</h2>
-<p>Animal body plans differ in whether a fluid-filled cavity separates the gut from the outer body wall, and if so, how that cavity forms. This classification—acoelomate, pseudocoelomate, and eucoelomate—matters because the presence and lining of a body cavity determines how an organism moves, circulates fluids, grows, and packs its organs.</p>
-<p>An <strong>acoelomate</strong> animal (e.g., flatworms) has no internal cavity; mesoderm fills the space between the gut (endoderm) and body wall (ectoderm) as solid tissue. This limits organ complexity and body size, since there's no fluid cushion for independent organ movement, and it constrains circulation to diffusion.</p>
-<p>A <strong>pseudocoelomate</strong> animal (e.g., roundworms/nematodes) has a body cavity, but it is only partially lined by mesoderm—the cavity lies between the mesoderm and the endoderm rather than being fully enclosed by mesoderm. This fluid-filled space acts as a hydrostatic skeleton and allows a simple gut-tube-within-a-tube design, but organs float loosely without the structural support a full lining provides.</p>
-<p>A <strong>eucoelomate</strong> (true coelomate) animal (e.g., annelids, mollusks, vertebrates) has a coelom completely lined by mesoderm on both the side facing the gut (visceral peritoneum) and the side facing the body wall (parietal peritoneum). This full mesodermal lining allows mesenteries—sheets of tissue that suspend organs, carry blood vessels, and permit organs to grow, move, and specialize independently of the body wall.</p>
-<p><strong>Worked example:</strong> Suppose you dissect an unknown worm-like animal and find its internal cavity is lined by mesoderm only on the side facing the body wall, with the gut wall made directly of endoderm and no mesothelium covering it. Classify this animal. Because the mesoderm lining is incomplete—present only on one side—this is a pseudocoelomate, consistent with phylum Nematoda.</p>
-<p><strong>Problem-solving application:</strong> Coelom type predicts physiological capability. If you're asked why earthworms (eucoelomates) can have complex closed circulatory systems and segmented, independently moving body regions while roundworms cannot, the answer traces to mesentery support: full mesodermal lining lets earthworms compartmentalize the coelom into segments, each with its own vasculature and musculature, whereas pseudocoelomates lack the tissue scaffolding to organize an internal cavity that precisely.</p>
+<p>A <strong>coelom</strong> is a fluid-filled body cavity completely lined by tissue derived from mesoderm. Triploblastic animals (those with ectoderm, mesoderm, and endoderm) are traditionally sorted into three body plans according to what lies between the gut (endoderm) and the outer body covering (ectoderm).</p>
+<p>| Body plan | Space between gut and body wall | Mesoderm lining | Examples | |---|---|---|---| | <strong>Acoelomate</strong> | None; filled with tissue | No cavity to line | Flatworms | | <strong>Pseudocoelomate</strong> | Fluid-filled cavity | Body-wall side only | Roundworms, rotifers | | <strong>Coelomate</strong> (eucoelomate) | Fluid-filled cavity | Both body wall and gut | Annelids, echinoderms, chordates |</p>
+<p>A cavity can cushion organs, let the gut move independently of the body wall, and act as a <strong>hydrostatic skeleton</strong>. These categories describe body organization, not necessarily common ancestry: similar conditions have arisen, or been lost, more than once.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A cross-section of a worm shows an outer epidermis, a layer of muscle beneath it, a fluid-filled space, and then an intestine made of a single layer of endodermal cells. Which body plan is this?</p>
+<li><strong>Is there a cavity?</strong> Yes, so the worm is not acoelomate.</li>
+<li><strong>What lines the outer edge?</strong> Muscle, which is derived from mesoderm.</li>
+<li><strong>What lines the inner edge?</strong> The bare endoderm of the intestine, with no muscle or mesodermal membrane around it.</li>
+<p>Mesoderm lines only one side, so the worm is a <strong>pseudocoelomate</strong>, consistent with a roundworm (nematode).</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Two burrowing worms each have a fluid-filled cavity. Worm A has muscle in both its body wall and its gut wall. Worm B has muscle only in its body wall. Which can more easily move food through its gut while its body is still, and why?</p>
+<p><strong>Approach:</strong> Connect structure to function. Gut muscle comes from mesoderm, so ask which worm has mesoderm around its digestive tract.</p>
+<p><strong>Solution:</strong> Worm A is a coelomate. Its gut muscles can contract in waves (<strong>peristalsis</strong>), pushing food along independently of body movement. Worm B, a pseudocoelomate, lacks this muscle layer and must rely more on other mechanisms, such as a pumping pharynx and pressure changes produced by body-wall movements.</p>
+<p><strong>Watch for this trap:</strong> "Has a body cavity" does not mean "has a true coelom." Always check <em>both</em> boundaries. Also, arthropods and most molluscs are coelomates even though their coelom is greatly reduced; their main body cavity is a blood-filled <strong>hemocoel</strong>.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

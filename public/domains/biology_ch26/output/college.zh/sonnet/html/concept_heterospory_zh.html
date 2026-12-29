@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heterospory | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="异型孢子现象-heterospory">异型孢子现象（Heterospory）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>异型孢子现象</strong>是指同一种植物的孢子体产生两类命运不同的孢子：</p>
+<li><strong>小孢子</strong>（microspore）：产生于小孢子囊，发育为雄配子体；</li>
+<li><strong>大孢子</strong>（megaspore）：产生于大孢子囊，发育为雌配子体。</li>
+<p>两类孢子都由减数分裂形成，染色体数为 $n$。判断标准是<strong>发育命运</strong>，而不只是大小（大孢子通常较大）。所有种子植物都是异型孢子植物；卷柏、水韭等少数无种子维管植物也具有此特征，可见异型孢子并不等于“有种子”。与之相对，<strong>同型孢子</strong>植物（如多数蕨类）只产生一种孢子。</p>
+<p>在种子植物中，小孢子发育成花粉粒；大孢子则留在胚珠内发育，由亲代孢子体供给营养。这是种子演化的重要前提。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某被子植物 $2n=24$。一朵花的一个花药中有 100 个小孢子母细胞，子房中有 10 个胚珠，每个胚珠含 1 个大孢子母细胞。按典型的蓼型胚囊发育，可得到多少花粉粒和胚囊？</p>
+<p><strong>解答：</strong></p>
+<li>每个小孢子母细胞经减数分裂产生 4 个小孢子，故花粉粒为 $100\times4=400$ 个。</li>
+<li>每个大孢子母细胞也产生 4 个大孢子，但通常 3 个退化，仅 1 个存活，故胚囊为 $10\times1=10$ 个。</li>
+<li>存活大孢子经 3 次有丝分裂形成 8 个核，组成 7 个细胞。</li>
+<li>小孢子和大孢子均含 $n=12$ 条染色体。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong> 研究者发现一种化石或新植物，如何判断它是否为异型孢子植物、是否为种子植物？可依次提问：</p>
+<p>| 观察问题 | 推论 | |---|---| | 是否有两类孢子，分别发育为雄、雌配子体？ | 是，则为异型孢子 | | 大孢子是否保留在大孢子囊内？ | 保留是走向种子的关键一步 | | 大孢子囊是否被珠被包围形成胚珠，受精后发育为种子？ | 是，则为种子植物 |</p>
+<p><strong>练习：</strong> 某植物产生大、小两种孢子，两者都从孢子囊中散出，受精需要水。它属于哪一类？</p>
+<p><strong>分析：</strong> 它是异型孢子植物，但没有胚珠和种子，特征与卷柏属相符。常见错误是看到“两种孢子”就断定为种子植物。正确的逻辑是：种子植物一定异型孢子，反之不成立。</p>
+<p><strong>易错提醒：</strong> “雌、雄”描述的是孢子发育出的配子体。孢子本身不是配子，不能直接参与受精。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

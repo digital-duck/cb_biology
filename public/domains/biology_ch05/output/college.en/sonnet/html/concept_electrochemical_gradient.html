@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,13 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="electrochemical-gradient">Electrochemical Gradient</h2>
-<p>A cell membrane rarely deals with ions in a way that concentration alone can explain. An ion's movement across a membrane is governed by two forces acting simultaneously: the <strong>concentration gradient</strong>, which pushes ions from high to low concentration by diffusion, and the <strong>electrical gradient</strong>, which pushes ions toward regions of opposite charge. Together these form the electrochemical gradient — the net driving force on an ion, combining chemical and electrical influences into a single quantity.</p>
-<p>Because both forces can point the same direction or oppose each other, concentration alone cannot predict which way an ion will actually move. Consider potassium ions (K⁺) inside a neuron at rest. The cell interior has a high K⁺ concentration compared to the outside, so the concentration gradient pushes K⁺ outward. But the inside of the membrane is also electrically negative relative to the outside, and that negative charge attracts the positively charged K⁺ back in. The electrochemical gradient is the sum of these two opposing tendencies. At a specific membrane voltage — the ion's <strong>equilibrium potential</strong> — the outward chemical push exactly balances the inward electrical pull, and there is no net flow of K⁺, even though concentration is far from equal on the two sides. This value is calculated using the Nernst equation, which quantifies the membrane potential at which a specific ion's electrochemical gradient is zero:</p>
-$$E_{ion} = \frac{RT}{zF} \ln\!\left(\frac{[\text{ion}]_{outside}}{[\text{ion}]_{inside}}\right)$$
-<p>where $R$ is the gas constant, $T$ is temperature in kelvin, $z$ is the ion's charge, $F$ is Faraday's constant, and the bracketed terms are the ion's concentrations outside and inside the cell. This equation is necessary here, not decorative, because "balance point" is not an intuitive quantity — it depends quantitatively on how steep the concentration difference is and how strong the charge separation is, and the Nernst equation is the only way to combine those two factors into one predictive number.</p>
-<p>In problem-solving terms, the electrochemical gradient explains why simply knowing "K⁺ is more concentrated inside the cell" is insufficient to predict its behavior. A student modeling neuron signaling must calculate $E_K$ and compare it to the actual membrane potential: if the membrane potential is more positive than $E_K$, K⁺ flows out; if more negative, K⁺ flows in. This reasoning generalizes to any charged solute — including drug ions in pharmacology or nutrient transport in plant biology — wherever concentration and charge jointly determine transport direction.</p>
+<p><strong>Definition.</strong> An <strong>electrochemical gradient</strong> is the net driving force on an ion across a membrane. It combines the <strong>chemical gradient</strong> (the difference in concentration) with the <strong>electrical gradient</strong> (the difference in charge, or membrane potential, $V_m$). The two may reinforce or oppose each other. The voltage at which they exactly balance for a given ion is its <strong>equilibrium potential</strong>, given by the Nernst equation. At 37 °C:</p>
+$$E_{ion} = \frac{61.5\ \text{mV}}{z}\log_{10}\frac{[\text{ion}]_{out}}{[\text{ion}]_{in}}$$
+<p>Here $z$ is the ion's charge and $V_m$ is measured inside relative to outside. When channels are open, an ion moves passively in the direction that pushes $V_m$ toward $E_{ion}$.</p>
+<p><strong>Worked example.</strong> A typical neuron has $V_m = -70$ mV, with $[\text{K}^+]_{out} = 5$ mM and $[\text{K}^+]_{in} = 140$ mM. Which way does $\text{K}^+$ move?</p>
+<li><strong>Chemical force:</strong> $\text{K}^+$ is more concentrated inside, so it tends to move out.</li>
+<li><strong>Electrical force:</strong> The negative interior attracts $\text{K}^+$ inward.</li>
+<li><strong>Compare:</strong> $E_K = 61.5 \log_{10}(5/140) \approx -89$ mV.</li>
+<p>Since $V_m = -70$ mV is less negative than $E_K$, the electrical pull is too weak to fully offset diffusion. $\text{K}^+$ has a net movement <strong>out</strong>, making the interior more negative.</p>
+<pre class="mermaid">flowchart LR
+    IN["Inside cell: 140 mM K+, negative"]
+    OUT["Outside cell: 5 mM K+, positive"]
+    IN -->|"Chemical force (stronger)"| OUT
+    OUT -->|"Electrical force (weaker)"| IN
+    IN --> NET["Net K+ movement: outward"]</pre>
+<p><em>Opposing forces on potassium in a resting neuron.</em></p>
+<p><strong>Problem-solving application.</strong> For the same neuron, $[\text{Na}^+]_{out} = 145$ mM and $[\text{Na}^+]_{in} = 12$ mM. Predict what happens when $\text{Na}^+$ channels open.</p>
+<p><em>Solve:</em> $E_{Na} = 61.5 \log_{10}(145/12) \approx +67$ mV. Both the concentration difference and the negative interior push $\text{Na}^+$ <strong>inward</strong>. The driving force is $V_m - E_{Na} = -137$ mV, far larger in magnitude than potassium's $+19$ mV. Sodium therefore rushes in and depolarizes the cell, producing the rising phase of an action potential.</p>
+<p><strong>Strategy for any ion:</strong> find the direction of each force, calculate $E_{ion}$, then compare it with $V_m$. Do not rely on concentration alone. For an anion such as $\text{Cl}^-$, remember that $z = -1$ and that a negative interior repels it.</p>
+<p>Moving an ion <em>against</em> its electrochemical gradient requires energy. The $\text{Na}^+/\text{K}^+$ pump uses ATP to export 3 $\text{Na}^+$ and import 2 $\text{K}^+$, maintaining the gradients that cells use for signaling and transport.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

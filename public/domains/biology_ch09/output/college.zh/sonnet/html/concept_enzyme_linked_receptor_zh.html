@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enzyme Linked Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="enzyme-linked-receptor">Enzyme Linked Receptor</h2>
+<p><strong>酶联受体</strong>（enzyme-linked receptor）是一类细胞表面受体：胞外结构域结合配体（如生长因子、胰岛素），单次或少数几次跨膜，胞内结构域本身具有酶活性，或与某种酶直接结合。配体结合常使受体<strong>二聚化</strong>或改变构象，从而激活胞内的酶。最常见的类型是<strong>受体酪氨酸激酶</strong>（RTK）：两个受体单体靠近后相互磷酸化酪氨酸残基（交叉自磷酸化），这些磷酸化位点再招募下游信号蛋白。胰岛素受体是特例，它在结合胰岛素前就已是二聚体。</p>
+<pre class="mermaid">flowchart TD
+    A["配体结合胞外结构域"] --> B["受体二聚化或构象改变"]
+    B --> C["胞内激酶交叉磷酸化"]
+    C --> D["招募接头蛋白"]
+    D --> E["激活Ras蛋白"]
+    E --> F["MAPK级联反应"]
+    F --> G["基因表达改变，细胞增殖"]</pre>
+<p><em>图：以生长因子激活受体酪氨酸激酶为例的信号通路。</em></p>
+<h3 id="实例分析">实例分析</h3>
+<p>表皮生长因子（EGF）促进皮肤伤口愈合的过程如下：</p>
+<li>EGF 结合 EGF 受体（EGFR），两个受体形成二聚体。</li>
+<li>胞内激酶结构域利用 ATP，使对方尾部的酪氨酸磷酸化。</li>
+<li>接头蛋白 Grb2 识别磷酸酪氨酸，并带来 Sos 蛋白。</li>
+<li>Sos 促使 Ras 释放 GDP、结合 GTP，Ras 由此活化。</li>
+<li>Ras 启动 Raf → MEK → ERK 激酶级联，最终促进细胞分裂。</li>
+<p>级联反应能放大信号：一个活化的激酶可以磷酸化许多下游分子，因此少量配体即可引起显著反应。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某肿瘤细胞在培养液中没有 EGF 时仍持续增殖。研究者加入一种阻断 EGF 结合位点的抗体，增殖不受影响；改加 EGFR 激酶抑制剂，增殖停止。最可能的缺陷在哪里？若换一株细胞，两种药物都无效，又说明什么？</p>
+<p><strong>分析思路：</strong> 按通路顺序，判断每种干预作用于哪一步。</p>
+<li>抗体无效，说明增殖不依赖配体结合。</li>
+<li>激酶抑制剂有效，说明信号仍需 EGFR 的激酶活性。</li>
+<li><strong>结论：</strong> 最可能是 EGFR 发生突变，不需配体即可持续激活（组成型激活）。受体过量表达导致自发二聚化也可能产生类似结果。</li>
+<li>第二株细胞中两种药物均无效，提示缺陷可能位于受体<strong>下游</strong>，例如 Ras 突变后无法水解 GTP，一直处于“开启”状态。也可能是另一条独立的增殖通路被激活，需进一步检测 Ras 序列及 ERK 磷酸化水平加以区分。</li>
+<p><strong>通用策略：</strong> 抑制某一步后信号消失，说明异常源头在该步骤或其上游；信号依旧，则源头多在其下游或存在旁路。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chain Termination Sequencing | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chain-termination-sequencing">Chain Termination Sequencing</h2>
+<p><strong>链终止测序法</strong>（又称 Sanger 测序法）是利用<strong>双脱氧核苷三磷酸（ddNTP）</strong>使 DNA 合成随机停止，从而读出碱基顺序的方法。反应体系包含单链模板、引物、DNA 聚合酶、四种普通 dNTP 和少量带标记的 ddNTP。DNA 链的延伸依靠末端的 3′-OH 与下一个核苷酸形成磷酸二酯键，而 ddNTP 缺少 3′-OH，一旦掺入，延伸即告终止。</p>
+<p>由于掺入是随机的，反应会产生一系列长短不一的片段。凝胶电泳按长度分离它们，分辨率可达 1 个核苷酸，片段越短，迁移越远。经典做法是设四个反应，每个只加一种 ddNTP，在四条泳道中电泳；现代做法是用四种荧光染料分别标记四种 ddNTP，在一个反应中完成，再经毛细管电泳自动读取。</p>
+<h3 id="例题-读胶">例题：读胶</h3>
+<p>下表列出各泳道条带的长度（从引物之后开始计数）。求模板序列。</p>
+<p>| 泳道 | ddATP | ddTTP | ddGTP | ddCTP | |---|---|---|---|---| | 片段长度 | 2, 5 | 3, 7 | 1, 6 | 4 |</p>
+<p><strong>解：</strong></p>
+<li>按长度从短到长（即从凝胶底部向顶部）依次读取末端碱基，得到<strong>新合成链</strong>：5′-GATCAGT-3′。</li>
+<li>模板链与它互补且反向平行：3′-CTAGTCA-5′，按惯例写作 5′-ACTGATC-3′。</li>
+<p>常见错误是把胶上读出的序列直接当作模板序列。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：预测条带。</strong> 引物长 20 nt，其结合位点旁的模板为 3′-TACGTTAG-5′。ddATP 泳道会出现多长的片段？</p>
+<p><strong>分析：</strong> 新链为 5′-ATGCAATC-3′，A 位于第 1、5、6 位。片段总长须计入引物，因此为 <strong>21、25、26 nt</strong>。</p>
+<p><strong>问题 2：排查实验故障。</strong> 某次测序只得到很短的片段，长片段信号几乎消失。最可能的原因是什么？</p>
+<p><strong>分析：</strong> 终止发生的概率取决于 <strong>ddNTP 与相应 dNTP 的浓度比</strong>。比值过高，多数链在早期就已终止，应降低 ddNTP 的比例。反之，若比值过低，短片段信号会很弱，大量产物集中在长片段区。</p>
+<p><strong>解题要点：</strong> 先确定读出的是哪条链，再标明 5′ 和 3′ 方向，最后检查片段长度是否包含引物。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

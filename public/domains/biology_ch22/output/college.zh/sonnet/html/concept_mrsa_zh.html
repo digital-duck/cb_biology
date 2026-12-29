@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mrsa | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mrsa">Mrsa</h2>
+<p><strong>定义</strong>：MRSA（耐甲氧西林金黄色葡萄球菌，methicillin-resistant <em>Staphylococcus aureus</em>）是对甲氧西林及几乎所有 β-内酰胺类抗生素（青霉素类和多数头孢菌素类）耐药的金黄色葡萄球菌。耐药的关键通常是 <em>mecA</em> 基因，它位于一段可水平转移的 DNA（SCC<em>mec</em>）上，编码一种改变了结构的青霉素结合蛋白 PBP2a。β-内酰胺类药物本应结合青霉素结合蛋白，阻止细胞壁肽聚糖交联；但 PBP2a 与这些药物的亲和力很低，细胞壁因此照常合成。许多菌株还对其他类别的抗生素耐药。</p>
+<p>抗生素并非“教会”细菌耐药，而是施加<strong>选择压力</strong>：敏感菌被杀死，原本就携带耐药基因的少数个体存活并增殖。</p>
+<pre class="mermaid">flowchart TD
+    A["菌群：多数敏感，少数携带 mecA"] --> B["使用 β-内酰胺类抗生素"]
+    B --> C["敏感菌：细胞壁交联受阻而死亡"]
+    B --> D["耐药菌：PBP2a 继续交联"]
+    D --> E["耐药菌增殖，成为优势菌群"]
+    E --> F["传播给他人，治疗选择减少"]</pre>
+<p><em>图示：抗生素的选择作用使 MRSA 在菌群中占据优势。</em></p>
+<p><strong>例题</strong>：某感染部位有 $10^6$ 个敏感菌和 $10^2$ 个 MRSA。假设用药 6 小时后敏感菌存活 0.01%，而 MRSA 每 1 小时分裂一次且不受药物影响。问此时 MRSA 占比是多少？（这是理想化模型。）</p>
+<li>敏感菌：$10^6 \times 10^{-4} = 100$ 个</li>
+<li>MRSA：$10^2 \times 2^6 = 6400$ 个</li>
+<li>占比：$\dfrac{6400}{6400+100} \approx 98.5\%$</li>
+<p>MRSA 起初只占约 0.01%，短短 6 小时就成为绝对多数。</p>
+<p><strong>解题应用</strong>：一名患者的皮肤脓肿使用头孢氨苄（一种第一代头孢菌素）三天后仍在加重。应如何分析？</p>
+<li><strong>提出假设</strong>：头孢氨苄属于 β-内酰胺类，治疗无效提示可能是 MRSA。</li>
+<li><strong>验证</strong>：取脓液做细菌培养和药敏试验（常用头孢西丁检测），或用 PCR 检测 <em>mecA</em>。</li>
+<li><strong>处理</strong>：脓肿应切开引流；抗生素依药敏结果选择，例如复方磺胺甲噁唑或多西环素，重症或血流感染常用静脉万古霉素。</li>
+<li><strong>防控</strong>：做好手卫生、覆盖伤口、不共用毛巾；住院患者需采取接触隔离。</li>
+<p><strong>思考练习</strong>：为什么单纯加大头孢氨苄剂量通常无效？提示：问题在于药物难以结合靶点 PBP2a，在人体可安全达到的浓度下仍无法充分抑制它。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

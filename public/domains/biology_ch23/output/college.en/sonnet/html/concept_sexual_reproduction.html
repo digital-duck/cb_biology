@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,31 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="sexual-reproduction">Sexual Reproduction</h2>
-<p>Sexual reproduction is a strategy in which two parents each contribute a haploid set of chromosomes—produced by meiosis—that combine at fertilization to form a genetically unique diploid offspring. Meiosis halves the chromosome number (from $2n$ to $n$) while also shuffling genetic material through crossing over and independent assortment, so no two gametes from the same individual are identical. Fertilization then restores the full chromosome number and merges genetic contributions from two distinct individuals.</p>
-<p><strong>Worked example.</strong> Consider a human parent with 23 pairs of chromosomes ($2n = 46$). During meiosis, independent assortment alone allows $2^{23}$ possible chromosome combinations in a single gamete—over 8 million distinct possibilities, before accounting for crossing over. When a gamete from each parent combines at fertilization, the number of possible genetically distinct offspring exceeds $2^{23} \times 2^{23} \approx 7 \times 10^{13}$. This explosion of combinations, not any single "master" gene, is why full siblings resemble each other yet are never identical (except in the special case of monozygotic twins, who arise from one fertilized zygote splitting after fertilization rather than from two separate gametes).</p>
-<p><strong>Problem-solving application.</strong> Suppose a plant breeder wants to combine disease resistance from one parent strain with drought tolerance from another. Because each parent's gametes carry a random subset of that parent's alleles, a single cross will not guarantee offspring with both traits together—some offspring will get resistance without tolerance, some tolerance without resistance, some both, and some neither. The breeder must therefore grow out a population of offspring (not just one), screen individuals for both traits, and select the rare combination for further breeding. This illustrates the core practical trade-off of sexual reproduction: it generates variation that natural selection or artificial selection can act on, but it does not let a single parent transmit its entire genome intact. That trade-off is precisely why sexual reproduction is favored in populations facing changing environments or pathogens (variation improves the odds some offspring survive) while asexual reproduction—which clones a parent's genome exactly—is favored when an environment is stable and a proven genotype should simply be replicated without the risk of reshuffling it away.</p>
+<p><strong>Sexual reproduction</strong> is the production of offspring by combining genetic material from two parents, giving each offspring a unique genotype. It relies on two complementary processes. <strong>Meiosis</strong> produces haploid gametes ($n$) from diploid cells ($2n$), and <strong>fertilization</strong> fuses two gametes into a diploid zygote. In humans, $n = 23$ and $2n = 46$.</p>
+<p>Variation arises from three sources:</p>
+<li><strong>Crossing over:</strong> homologous chromosomes exchange segments during prophase I.</li>
+<li><strong>Independent assortment:</strong> each homologous pair orients randomly at metaphase I, giving $2^n$ chromosome combinations in gametes.</li>
+<li><strong>Random fertilization:</strong> any sperm may fuse with any egg.</li>
+<pre class="mermaid">flowchart LR
+    A["Parent 1 (2n)"] -->|meiosis| C["Sperm (n)"]
+    B["Parent 2 (2n)"] -->|meiosis| D["Egg (n)"]
+    C -->|fertilization| E["Zygote (2n)"]
+    D -->|fertilization| E
+    E -->|mitosis| F["Offspring (2n)"]</pre>
+<p><em>Meiosis halves the chromosome number, and fertilization restores it.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A fruit fly has $2n = 8$. Ignoring crossing over, how many genetically distinct gametes can one fly produce, and how many chromosome combinations are possible in the offspring of two flies? Assume the homologs in each pair carry different alleles.</p>
+<li>Find the haploid number: $n = 8/2 = 4$.</li>
+<li>Apply independent assortment: $2^4 = 16$ gamete types per parent.</li>
+<li>Combine both parents: $16 \times 16 = 256$ possible zygote combinations.</li>
+<p>Crossing over would push the actual number far higher.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A farmer's banana plants are propagated from cuttings, while a neighboring field of maize is grown from cross-pollinated seed. A new fungal pathogen arrives. Which crop is more likely to include resistant individuals?</p>
+<p>To solve this, trace the source of variation. The bananas are clones: apart from rare mutations, they share one genotype, so if one plant is susceptible, essentially all are. The maize plants each inherited a different allele combination through meiosis and fertilization. If resistance alleles exist in the population, some plants are likely to carry them, survive, and pass them on. Maize is therefore the better bet, although sexual reproduction does not <em>guarantee</em> resistance. It reshuffles existing alleles, while mutation is what creates new ones.</p>
+<p>The same reasoning exposes a trade-off. Cloning preserves a successful genotype and needs only one parent. Sexual reproduction costs more (finding mates, producing males or pollen) and can break up favorable combinations, but it helps populations respond to changing environments.</p>
+<p><strong>Try it:</strong> An organism has $2n = 10$. How many gamete types can independent assortment produce? (Answer: $2^5 = 32$.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Horticultural Applications | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="园艺应用">园艺应用</h2>
+<p><strong>园艺应用</strong>是指通过施用植物激素（或其人工合成类似物、抑制剂）以及调控光周期，按生产需要控制作物的生根、开花、结果和成熟。</p>
+<p>| 目标 | 常用手段 | 要点 | |---|---|---| | 扦插生根 | 生长素类（IBA、NAA） | 浓度过高反而抑制生长，甚至损伤组织 | | 增大无核葡萄果粒 | 赤霉素（$\text{GA}_3$） | 喷施时期决定效果 | | 催熟 | 乙烯或乙烯利 | 对香蕉、番茄等呼吸跃变型果实效果明显 | | 延缓成熟 | 1-甲基环丙烯（1-MCP） | 占据乙烯受体，阻断乙烯信号 | | 调节花期 | 遮光或补光 | 植物感受的关键是<strong>连续黑暗</strong>的长度 |</p>
+<h3 id="例题-安排菊花开花">例题：安排菊花开花</h3>
+<p>某菊花品种是短日植物，假设其连续黑暗超过 $10.5$ 小时才能形成花芽。夏季自然条件为光照 $15$ 小时、黑暗 $9$ 小时。怎样让它开花？</p>
+<p><strong>分析：</strong></p>
+<li>当前夜长 $9 < 10.5$ 小时，植株保持营养生长。</li>
+<li>可在傍晚或清晨用不透光黑布遮盖，使每天连续黑暗达到 $12$ 小时。</li>
+<li>即每天比自然条件多遮光 $12-9=3$ 小时，并持续到花芽充分发育。</li>
+<p>反过来，若在长夜的冬季想<strong>推迟</strong>开花，可在午夜短时补光（“夜间间断”），把长夜分成两段短夜。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 配制 $50\ \text{mL}$ 浓度为 $2000\ \text{mg/L}$ 的 IBA 生根液，需要多少 IBA？</p>
+$$m = cV = 2000\ \text{mg/L}\times 0.050\ \text{L} = 100\ \text{mg}$$
+<p>实际操作中，IBA 难溶于水，应先用少量酒精溶解，再加水定容。</p>
+<p><strong>问题 2：</strong> 香蕉需长途运输，到达后两天内上架销售。应如何处理？</p>
+<p><strong>思路：</strong></p>
+<li><strong>采收：</strong> 在果实已充分长大但仍青硬时采摘。</li>
+<li><strong>运输：</strong> 低温但不低于约 $13\,^\circ\text{C}$（避免冷害），并通风或使用乙烯吸收剂。</li>
+<li><strong>到货：</strong> 在密闭催熟室中通入受控浓度的乙烯，之后通风。</li>
+<p>如果换成草莓，这一方案就行不通：草莓属于非呼吸跃变型果实，采后用乙烯处理不能使其明显变甜，因此应在接近成熟时采收。</p>
+<p><strong>解题步骤小结：</strong> 先明确目标是促进还是延缓，再确定起主导作用的激素或光信号，最后检查物种、浓度和时期是否合适。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gap Junction Signaling | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gap-junction-signaling">Gap Junction Signaling</h2>
+<p><strong>间隙连接信号传导</strong>是指小分子经由充满液体的膜通道，从一个细胞的细胞质直接进入相邻细胞。信号无需分泌到细胞外，接收细胞也无需为它配备膜受体。</p>
+<li><strong>动物细胞的间隙连接</strong>：两个细胞各提供一个连接子（由6个连接蛋白组成），对接成通道。通常允许约 1 kDa 以下的物质通过，如离子、cAMP 和 IP₃；蛋白质和 DNA 一般无法通过。</li>
+<li><strong>植物细胞的胞间连丝</strong>：穿过细胞壁，两侧细胞的质膜在此相互连续，中央有来自内质网的连丝微管。其通透上限可以调节，某些蛋白质和 RNA 也能通过。</li>
+<p>通道并非永远开放。例如，细胞受损后 Ca²⁺ 大量涌入，间隙连接随之关闭，避免损伤波及邻居。</p>
+<h3 id="例题解析">例题解析</h3>
+<p><strong>问题：</strong> 细胞甲和乙以间隙连接相连。某激素的受体只存在于甲，激活后使甲产生 cAMP。加入该激素后，乙中依赖 cAMP 的蛋白激酶 A 也被激活。为什么？</p>
+<p><strong>分析：</strong></p>
+<li>激素与甲的受体结合，甲内 cAMP 浓度升高。</li>
+<li>cAMP 是小分子，可顺浓度梯度经间隙连接扩散到乙。</li>
+<li>cAMP 在乙内激活蛋白激酶 A。</li>
+<p>因此，乙虽然没有该激素的受体，仍能作出反应。同样的原理使心肌细胞之间能直接传递离子电流，从而近乎同步地收缩。</p>
+<h3 id="解题应用-如何证明信号走的是间隙连接">解题应用：如何证明信号走的是间隙连接？</h3>
+<p><strong>实验设计：</strong> 向甲中同时注射两种荧光示踪剂：荧光黄（约 0.45 kDa）和大分子葡聚糖（10 kDa），再观察乙。</p>
+<p><strong>预期与推理：</strong></p>
+<li>荧光黄进入乙，葡聚糖留在甲：说明两细胞间存在有大小限制的直接通道。</li>
+<li>两者都进入乙：可能发生了细胞融合、胞质桥未分开或膜破损。</li>
+<li>两者都不进入乙：通道不存在或处于关闭状态。</li>
+<p>要进一步确认例题中的机制，可加入间隙连接阻断剂（如甘珀酸）后重复激素实验。若甲仍有反应而乙的反应消失，就支持信号经间隙连接传递。</p>
+<p><strong>自测：</strong> 如果阻断间隙连接后，乙的反应完全不变，应如何解释？</p>
+<p><strong>参考思路：</strong> 先用示踪剂确认阻断确实有效。若有效，则乙的激活另有途径，例如甲释放了旁分泌信号，或乙能以其他方式直接响应该激素。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

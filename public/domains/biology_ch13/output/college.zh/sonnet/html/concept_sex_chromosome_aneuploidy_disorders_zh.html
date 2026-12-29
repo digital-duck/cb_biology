@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sex Chromosome Aneuploidy Disorders | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sex-chromosome-aneuploidy-disorders">Sex Chromosome Aneuploidy Disorders</h2>
+<p><strong>性染色体非整倍体疾病</strong>是指性染色体数目异常所导致的遗传病。常见病因是减数分裂中的<strong>染色体不分离</strong>（nondisjunction），即同源染色体或姐妹染色单体未能正常分开，产生多一条或少一条性染色体的配子。受精卵早期有丝分裂出错则可形成<strong>嵌合体</strong>。典型例子包括克氏综合征（47,XXY）和特纳综合征（45,X）。</p>
+<p>这类疾病通常比常染色体非整倍体轻得多，主要原因是 <strong>X 染色体失活</strong>：细胞中多余的 X 染色体大多被浓缩为<strong>巴氏小体</strong>（Barr body）。一般规律为</p>
+$$\text{巴氏小体数} = \text{X 染色体数} - 1$$
+<p>失活并不完全，部分基因（如假常染色体区的 <em>SHOX</em>）仍会表达，因此剂量异常依然会产生表型：三份 <em>SHOX</em> 与身材偏高有关，只有一份则导致身材矮小。此外，Y 染色体基因较少，其中的 <em>SRY</em> 决定睾丸发育。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 一名男孩的核型为 47,XXY。他的体细胞中有几个巴氏小体？若母亲为 $X^AX^A$，父亲为 $X^aY$，男孩同时表达 A 与 a 两种等位基因（该基因会发生 X 失活），不分离发生在何处？</p>
+<p><strong>解答：</strong></p>
+<li>X 染色体有 2 条，故巴氏小体数为 $2-1=1$。</li>
+<li>男孩带有 $X^a$，只能来自父亲；他的 Y 也来自父亲。</li>
+<li>因此父亲的精子为 $X^aY$。</li>
+<li>X 与 Y 是配对的同源染色体，所以错误发生在父方<strong>减数第一次分裂</strong>。</li>
+<p>注意：两种等位基因是在不同细胞中分别表达的，因为每个细胞随机失活一条 X。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>分析这类题目时，可按三步进行：<strong>数染色体 → 追踪等位基因来源 → 判断分裂时期</strong>。</p>
+<p><strong>练习：</strong> 一名女孩核型为 45,X，患红绿色盲（X 连锁隐性）。母亲色觉正常，父亲色盲。哪一方的配子缺少性染色体？</p>
+<p><strong>分析：</strong> 女孩唯一的 X 带有色盲等位基因 $X^c$。父亲色盲，其 X 为 $X^c$；母亲可能是携带者（$X^CX^c$），因此仅凭表型存在两种可能：</p>
+<li>母亲为 $X^CX^C$：$X^c$ 必来自父亲，缺少性染色体的是<strong>卵细胞</strong>。</li>
+<li>母亲为携带者：$X^c$ 可能来自任一方，无法确定。</li>
+<p>可见题目信息不足时，应明确列出各种情况。若要进一步判断，可用 DNA 标记比较女孩与父母的 X 染色体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

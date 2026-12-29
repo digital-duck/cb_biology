@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,27 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="prokaryotic-metabolism">Prokaryotic Metabolism</h2>
-<p>Long before eukaryotic cells existed, prokaryotes had already invented the two metabolic processes that would come to define most life on Earth: oxygenic photosynthesis and aerobic respiration. Cyanobacteria evolved the ability to split water molecules using light energy, releasing oxygen as a byproduct while capturing energy to build sugars from carbon dioxide. Alpha-proteobacteria, a separate lineage, evolved efficient machinery for aerobic respiration — using that same oxygen to break down organic molecules and generate large amounts of usable cellular energy in the form of ATP. Both processes rely on electron transport chains: proteins embedded in a membrane that pass electrons from one to the next, pumping protons across the membrane to create a gradient that drives ATP synthesis.</p>
-<p>Consider a stromatolite-forming cyanobacterial mat in a shallow Archean sea roughly 2.4 billion years ago. During the day, these cells absorb light, split H₂O into oxygen, protons, and electrons, and use the resulting energy to fix atmospheric CO₂ into glucose. Over millions of years, the oxygen they release accumulates in the atmosphere — the Great Oxidation Event. This changes the evolutionary landscape: organisms that can safely use this reactive gas, rather than being poisoned by it, gain access to a far more efficient way of extracting energy from food. Alpha-proteobacteria are among the lineages that master aerobic respiration, extracting roughly 15 times more ATP per glucose molecule than fermentation alone.</p>
-<p>The problem-solving payoff comes when you use this history to explain eukaryotic cell structure without new machinery. Mitochondria and chloroplasts retain their own circular DNA, double membranes, and bacteria-sized ribosomes because they <em>are</em> descendants of these free-living prokaryotes, engulfed by a host cell in an endosymbiotic event. If you're asked why mitochondrial DNA resembles alpha-proteobacterial DNA more than it resembles the human nuclear genome, or why chloroplast genes cluster with cyanobacterial genes on a phylogenetic tree, the answer isn't a eukaryotic innovation — it's inheritance. Practice applying this by predicting what evidence you'd expect if two organelles evolved from <em>separate</em> endosymbiotic events (as mitochondria and chloroplasts did) versus a single shared one: distinct genomes, distinct membrane counts, and phylogenetic trees that group each organelle with a different bacterial lineage — exactly what molecular data confirm.</p>
+<p><strong>Prokaryotic metabolism</strong> is the full set of chemical reactions by which bacteria and archaea obtain energy and build cell material. Prokaryotes can draw energy from light, organic molecules, or inorganic chemicals such as hydrogen and ammonia. Two of their innovations now power most familiar life:</p>
+<li><strong>Oxygenic photosynthesis</strong>, which arose in ancestors of cyanobacteria, uses light energy to take electrons from water, fix $\text{CO}_2$ into sugar, and release $\text{O}_2$:</li>
+$$6\,\text{CO}_2 + 12\,\text{H}_2\text{O} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 + 6\,\text{H}_2\text{O}$$
+<li><strong>Aerobic respiration</strong> uses $\text{O}_2$ as the final electron acceptor to extract energy from fuels:</li>
+$$\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \rightarrow 6\,\text{CO}_2 + 6\,\text{H}_2\text{O} + \text{energy (captured partly as ATP)}$$
+<p>Eukaryotes acquired these abilities through <strong>endosymbiosis</strong>: an engulfed alpha-proteobacterium became the mitochondrion, and later an engulfed cyanobacterium became the chloroplast. Both pathways rely on electron transport chains that pump protons across a membrane, and the resulting gradient drives ATP synthase.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> Cyanobacteria are supplied with water containing the heavy isotope $^{18}\text{O}$, while their $\text{CO}_2$ contains ordinary oxygen. Where does the label first appear?</p>
+<p><strong>Solution:</strong> Photosystem II splits water:</p>
+$$2\,\text{H}_2\text{O} \rightarrow \text{O}_2 + 4\,\text{H}^+ + 4\,e^-$$
+<p>The released $\text{O}_2$ therefore carries the $^{18}\text{O}$. Producing $6\,\text{O}_2$ requires 12 oxygen atoms, so 12 water molecules must be split. This is why the detailed photosynthesis equation shows water on both sides.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> The herbicide DCMU blocks electron flow out of photosystem II. You add it to an illuminated culture of cyanobacteria. Predict the effects on $\text{O}_2$ release, carbon fixation, and survival.</p>
+<p><strong>Approach:</strong> Trace what depends on the blocked step.</p>
+<li>Electrons cannot leave photosystem II, so water splitting and $\text{O}_2$ release stop.</li>
+<li>Water can no longer supply electrons to make NADPH. Without NADPH, the Calvin cycle slows to a halt.</li>
+<li>Photosystem I can still cycle electrons, producing some ATP but no NADPH.</li>
+<li>Respiration is not the direct target, so cells can survive for a while by oxidizing stored glycogen, provided $\text{O}_2$ is available.</li>
+<p><strong>Conclusion:</strong> Growth stops as photosynthetic carbon fixation fails, but cells do not necessarily die immediately. When solving similar problems, identify each pathway's electron donor, electron acceptor, and products, then follow the consequences downstream from the block.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

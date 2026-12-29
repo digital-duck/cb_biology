@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptor Mediated Endocytosis | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="receptor-mediated-endocytosis">Receptor Mediated Endocytosis</h2>
+<p><strong>受体介导的内吞作用</strong>是细胞选择性摄取特定物质的方式：胞外的<strong>配体</strong>与膜上的特异性受体结合，受体聚集在<strong>网格蛋白包被小窝</strong>中，随后膜向内凹陷，形成囊泡进入细胞。与非选择性的胞饮作用相比，它能从低浓度环境中高效富集目标分子。</p>
+<p>基本步骤是：配体结合受体；衔接蛋白（如 AP2）连接受体尾部与网格蛋白；小窝内陷，发动蛋白（dynamin）将囊泡从膜上切下；囊泡脱去包被，与内体融合。内体的酸性环境常使配体与受体分离，受体可返回细胞膜重复使用。</p>
+<pre class="mermaid">flowchart TD
+    A["配体结合受体"] --> B["受体聚集于网格蛋白包被小窝"]
+    B --> C["小窝内陷，发动蛋白切断膜颈"]
+    C --> D["包被囊泡脱去网格蛋白"]
+    D --> E["早期内体：酸性环境使配体解离"]
+    E --> F["配体进入溶酶体降解"]
+    E --> G["受体随运输囊泡返回细胞膜"]
+    G --> A</pre>
+<p><em>图：受体介导内吞的过程与受体循环（以低密度脂蛋白为例）。</em></p>
+<h3 id="例题-细胞摄取胆固醇的速率">例题：细胞摄取胆固醇的速率</h3>
+<p>血液中的胆固醇主要由低密度脂蛋白（LDL）运输。假设某细胞有 $2\times10^4$ 个 LDL 受体，每个受体每次结合 1 个 LDL 颗粒，每 10 分钟完成一次循环。若受体始终饱和，该细胞每小时最多摄取多少个 LDL？</p>
+<p><strong>解：</strong> 每个受体每小时循环 $60/10=6$ 次，因此</p>
+$$2\times10^4 \times 6 = 1.2\times10^5 \text{ 个 LDL/小时}$$
+<p>可见，受体循环使少量受体就能完成大量运输。</p>
+<h3 id="解题应用-定位故障环节">解题应用：定位故障环节</h3>
+<p>家族性高胆固醇血症常由 LDL 受体缺陷引起。研究者先在 4°C（可结合，但内吞基本停止）下加入荧光标记的 LDL，洗去未结合者，再升温至 37°C。请判断下列细胞的缺陷：</p>
+<p>| 细胞 | 观察结果 | 推断 | |---|---|---| | 甲 | 4°C 时表面几乎无荧光 | 受体缺失、未到达膜表面，或无法结合 LDL | | 乙 | 表面有荧光，升温后仍停留在表面 | 能结合但不能内吞，可能是受体胞内尾部突变，无法与衔接蛋白结合 | | 丙 | LDL 能进入细胞，但表面受体逐渐减少 | 受体可能无法在内体中释放 LDL，导致不能循环而被降解 |</p>
+<p><strong>解题思路：</strong> 按“结合 → 内吞 → 解离与循环”的顺序逐一排查，第一个出现异常的环节就是最可能的故障点。三种缺陷都会减少细胞对 LDL 的清除，使血液中 LDL 水平升高。</p>
+<p><strong>自测：</strong> 若药物阻止内体酸化，短时间内与长时间后，LDL 摄取会怎样变化？（提示：最初的结合和内吞仍可进行，但受体难以释放配体并返回膜表面，摄取量随后下降。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

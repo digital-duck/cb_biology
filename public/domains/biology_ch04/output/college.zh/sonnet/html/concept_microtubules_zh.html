@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microtubules | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microtubules-微管">Microtubules（微管）</h2>
+<p><strong>定义</strong>：微管是细胞骨架中最粗的纤维，为外径约 25 nm 的中空管。其基本单位是由 α-微管蛋白和 β-微管蛋白组成的二聚体。二聚体首尾相连成原纤丝，通常 13 条原纤丝围成一根微管。</p>
+<p>微管具有<strong>极性</strong>：正端（β 端暴露）生长和缩短较快；负端常锚定在微管组织中心，如动物细胞的中心体。微管可通过添加或移除二聚体而快速伸缩，这一过程与 GTP 水解有关。</p>
+<p>微管的主要功能包括：</p>
+<li><strong>抗压</strong>：像细小的支柱，帮助维持细胞形状。</li>
+<li><strong>运输轨道</strong>：驱动蛋白（kinesin）多向正端移动，动力蛋白（dynein）向负端移动，两者消耗 ATP 搬运囊泡和细胞器。</li>
+<li><strong>运动与分裂</strong>：构成纺锤体；真核细胞的纤毛和鞭毛具有“9+2”排列（9 组二联体围绕 2 根中央微管）；中心粒则由 9 组三联体构成。</li>
+<p><strong>例题</strong>：一根长 10 μm 的微管约含多少个微管蛋白二聚体？（每个二聚体长约 8 nm）</p>
+<p>每条原纤丝含有的二聚体数为：</p>
+$$\frac{10{,}000\ \text{nm}}{8\ \text{nm}} = 1250$$
+<p>13 条原纤丝共有：</p>
+$$1250 \times 13 = 16{,}250\ \text{个二聚体}$$
+<p>可见，即使是一根很短的微管，也需要上万个亚基组装而成。</p>
+<p><strong>解题应用</strong>：某神经元轴突长 0.5 m，轴突内微管的正端朝向轴突末梢。一个囊泡要从细胞体运到末梢，应由哪种马达蛋白运输？若平均速度为 $1\ \mu\text{m/s}$，需要多久？</p>
+<li><strong>判断方向</strong>：细胞体 → 末梢，即朝正端运动，应由驱动蛋白运输。</li>
+<li><strong>统一单位</strong>：$0.5\ \text{m} = 5 \times 10^{5}\ \mu\text{m}$。</li>
+<li><strong>计算时间</strong>：$t = 5 \times 10^{5}\ \text{s} \approx 5.8$ 天。</li>
+<p><strong>进一步思考</strong>：秋水仙素会阻止微管蛋白聚合。用它处理正在分裂的细胞，会出现什么结果？</p>
+<p>推理链条是：微管无法组装 → 纺锤体不能正常形成 → 染色体无法被拉向两极 → 细胞停滞在有丝分裂中期。此时染色体高度凝缩，便于观察，因此秋水仙素常用于制备核型分析样本。解这类题时，应先找出药物影响了微管的哪种行为（组装或解聚），再推断依赖该行为的细胞过程。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

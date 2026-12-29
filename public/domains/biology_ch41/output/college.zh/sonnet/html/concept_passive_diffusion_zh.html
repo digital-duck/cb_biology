@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Passive Diffusion | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="passive-diffusion">Passive Diffusion</h2>
+<p><strong>定义</strong></p>
+<p><strong>被动扩散</strong>（passive diffusion）是指物质不消耗细胞能量（如 ATP），顺着浓度梯度从高浓度区域向低浓度区域的净移动。分子本身一直在做随机热运动，两个方向都有分子穿膜。只是高浓度一侧穿过去的分子更多，因此出现<strong>净通量</strong>。当两侧浓度相等时达到动态平衡：分子仍在移动，但净通量为零。</p>
+<p>能否直接穿过磷脂双分子层，主要取决于分子性质：</p>
+<li><strong>容易通过</strong>：小的非极性分子（O₂、CO₂、类固醇激素）。</li>
+<li><strong>缓慢通过</strong>：小的不带电极性分子（水、尿素）。</li>
+<li><strong>几乎不能通过</strong>：离子和较大的极性分子（Na⁺、葡萄糖）。它们需借助通道或载体蛋白，这称为<strong>易化扩散</strong>，同样不耗能。</li>
+<p>水穿膜的扩散称为<strong>渗透</strong>：水从溶质浓度低的一侧，净移向溶质浓度高的一侧。</p>
+<p>对简单扩散，通量可用菲克定律近似描述：</p>
+$$J = P\,(C_{外} - C_{内})$$
+<p>其中 $J$ 是单位面积、单位时间进入细胞的物质的量，$P$ 是膜对该物质的通透系数。</p>
+<pre class="mermaid">flowchart LR
+    A["膜外：高浓度"] -->|"简单扩散：O₂、CO₂"| B["膜内：低浓度"]
+    A -->|"易化扩散：经通道或载体蛋白"| B
+    B --> C["浓度相等：净通量为零"]</pre>
+<p><em>两种被动运输都顺浓度梯度进行，不消耗 ATP。</em></p>
+<p><strong>例题</strong></p>
+<p>某细胞膜对一种小分子的 $P = 2\times10^{-6}\ \text{m/s}$，膜外浓度为 $5\ \text{mol/m}^3$，膜内为 $1\ \text{mol/m}^3$。求通量。</p>
+$$J = (2\times10^{-6})(5-1) = 8\times10^{-6}\ \text{mol·m}^{-2}\text{·s}^{-1}$$
+<p>结果为正，表示净移动方向是由外向内。若细胞表面积为 $5\times10^{-10}\ \text{m}^2$，则此刻进入速率为 $J \times A = 4\times10^{-15}\ \text{mol/s}$。</p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题</strong>：将红细胞（内部渗透浓度约 300 mOsm/L）分别放入 (a) 蒸馏水、(b) 600 mOsm/L 的 NaCl 溶液，会发生什么？假设 NaCl 不能透过细胞膜。</p>
+<p><strong>思路</strong>：先找出哪种物质能穿膜，再比较两侧的溶质总浓度。</p>
+<li>(a) 胞外为低渗环境，水净流入细胞，红细胞膨胀，可能破裂（溶血）。</li>
+<li>(b) 胞外为高渗环境，水净流出细胞，红细胞皱缩。</li>
+<p><strong>自测</strong>：若改用 300 mOsm/L 的尿素溶液，细胞体积能保持不变吗？不能。尿素可以穿过红细胞膜，会顺梯度进入细胞，使胞内总溶质浓度升高，水随之流入，最终导致溶血。可见判断<strong>张力</strong>时，只看渗透浓度是不够的，还必须考虑溶质能否透膜。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

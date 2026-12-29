@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ubiquitination Degradation | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ubiquitination-degradation">Ubiquitination Degradation</h2>
+<p><strong>Ubiquitination-dependent degradation</strong> is the process by which a cell covalently attaches ubiquitin, a small 76-amino-acid protein, to a target protein, marking it for destruction by the <strong>26S proteasome</strong>. It removes damaged or misfolded proteins and also switches off regulatory proteins at precise times.</p>
+<p>Tagging uses three enzymes in sequence:</p>
+<li><strong>E1 (activating enzyme)</strong> uses ATP to activate ubiquitin and hold it through a high-energy thioester bond.</li>
+<li><strong>E2 (conjugating enzyme)</strong> accepts the activated ubiquitin.</li>
+<li><strong>E3 (ligase)</strong> recognizes a specific target and promotes ubiquitin transfer to it, usually onto a lysine side chain.</li>
+<p>Repeating the cycle builds a chain. A chain of at least four ubiquitins linked through lysine 48 (K48) is the classic degradation signal. The proteasome binds the chain, removes it so the ubiquitin can be reused, unfolds the target using ATP, and cuts it into short peptides. Specificity comes mainly from the hundreds of different E3 ligases.</p>
+<pre class="mermaid">flowchart LR
+    U[Ubiquitin + ATP] --> E1[E1 activates]
+    E1 --> E2[E2 carries]
+    E2 --> E3[E3 ligase + target]
+    E3 --> P[K48 polyubiquitin chain]
+    P --> S[26S proteasome]
+    S --> F[Peptides]
+    S --> R[Recycled ubiquitin]</pre>
+<p><em>The E1–E2–E3 cascade tags a target, which the proteasome degrades while ubiquitin is recycled.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>During mitosis, cyclin B keeps the kinase CDK1 active. Once all chromosomes are correctly attached to the spindle, an E3 ligase called the anaphase-promoting complex (APC/C) ubiquitinates cyclin B. The proteasome destroys it, CDK1 activity falls, and the cell can exit mitosis. Because degradation is irreversible, the old cyclin cannot simply be reactivated, which helps drive the cell cycle in one direction.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Cultured cells express a mutant cyclin B in which the short "destruction box" sequence recognized by APC/C is deleted. It still binds CDK1. Predict the outcome, and contrast it with treating normal mitotic cells with a proteasome inhibitor after their chromosomes have attached.</p>
+<p><strong>Reasoning:</strong></p>
+<li><em>Mutant:</em> APC/C cannot efficiently recognize cyclin B, so it is poorly tagged. It persists, CDK1 stays active, and cells arrest late in mitosis. Sister chromatids can still separate, because APC/C can still tag securin, the protein whose removal permits separation.</li>
+<li><em>Inhibitor:</em> Cyclin B and securin are tagged but not destroyed. Cells arrest at metaphase with chromatids still joined, and ubiquitinated proteins accumulate.</li>
+<p><strong>Strategy:</strong> To locate a block, ask whether the target is <em>tagged</em> and whether it is <em>degraded</em>. No tag points to a problem in recognition or the E1–E3 cascade; tagged but stable points to a problem at or near the proteasome.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

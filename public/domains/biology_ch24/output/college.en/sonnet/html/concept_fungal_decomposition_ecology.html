@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fungal Decomposition Ecology | Biology Ch24</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fungal-decomposition-ecology">Fungal Decomposition Ecology</h2>
+<p><strong>Fungal decomposition ecology</strong> is the study of how saprobic fungi, which feed on dead organic matter, break that matter down and control the return of its elements to ecosystems. Fungi digest food <em>externally</em>. Their thread-like hyphae penetrate a substrate, secrete enzymes, and absorb the small molecules released. Cellulases attack cellulose, while <strong>white-rot fungi</strong> can also degrade lignin, a tough polymer in wood. <strong>Brown-rot fungi</strong> mainly remove cellulose and hemicellulose, leaving a brown, modified lignin residue.</p>
+<p>Decomposition releases carbon as $\text{CO}_2$ through respiration. It can also <strong>mineralize</strong> nutrients, converting organic nitrogen and phosphorus into inorganic forms such as ammonium and phosphate that plants can use. Fungi need these nutrients too, so they do not always release them.</p>
+<h3 id="worked-example-release-or-retain-nitrogen">Worked Example: Release or Retain Nitrogen?</h3>
+<p>Suppose a fungus has a biomass C:N ratio of 10:1 and converts 40% of the carbon it consumes into biomass (the rest is respired). It decomposes leaf litter containing 100 g of carbon, with a C:N ratio of 20:1.</p>
+<li>Nitrogen supplied: $100/20 = 5$ g</li>
+<li>New fungal carbon: $0.40 \times 100 = 40$ g</li>
+<li>Nitrogen required: $40/10 = 4$ g</li>
+<li>Balance: $5 - 4 = +1$ g</li>
+<p>The extra 1 g of nitrogen is mineralized. For wood with a C:N ratio of 400:1, the supply is only 0.25 g, giving a balance of $-3.75$ g. The fungus must <strong>immobilize</strong> nitrogen from its surroundings, or decomposition slows. The break-even substrate C:N ratio here is $10/0.40 = 25$.</p>
+<h3 id="problem-solving-application-measuring-decay-rate">Problem-Solving Application: Measuring Decay Rate</h3>
+<p>Ecologists often place leaf litter in mesh bags and track the mass remaining, using the model</p>
+$$M_t = M_0 e^{-kt}$$
+<p>where $k$ is the decay constant. A bag starts with 10.0 g of dry litter and holds 6.7 g after one year. Then</p>
+$$k = -\ln(6.7/10.0) \approx 0.40 \text{ yr}^{-1}$$
+<p>and the half-life is $\ln 2 / k \approx 1.7$ years.</p>
+<p>Now suppose fungicide-treated bags retain 8.5 g, giving $k \approx 0.16 \text{ yr}^{-1}$. Decay is about 60% slower, which suggests that fungi drive much of the breakdown. Before concluding this, check that the fungicide did not also harm bacteria or invertebrates, and compare replicate bags under the same temperature and moisture.</p>
+<p><strong>Try it:</strong> A farmer plows in straw with a C:N ratio of 80:1. Using the fungal values above, find the nitrogen balance per 100 g of straw carbon. (Answer: $1.25 - 4 = -2.75$ g, so crops may face temporary nitrogen shortage unless nitrogen is added.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch24: Fungi (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

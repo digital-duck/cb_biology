@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sum Rule | Biology Ch12</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sum-rule-加法法则">Sum Rule（加法法则）</h2>
+<p><strong>定义</strong>：如果两个事件不可能同时发生，就称它们<strong>互斥</strong>。互斥事件 $A$ 与 $B$ 中任意一个发生的概率，等于两者概率之和：</p>
+$$P(A \text{ 或 } B) = P(A) + P(B)$$
+<p>这一法则可推广到多个两两互斥的事件。解题时，看到“或”要先问一句：这些结果能否同时出现？只有不能同时出现时，才可以直接相加。</p>
+<p><strong>例题</strong>：两个基因型为 $Aa$ 的亲本杂交，$A$ 对 $a$ 完全显性。子代表现显性性状的概率是多少？</p>
+<p>子代基因型的概率为：$AA$ 占 $\frac14$，$Aa$ 占 $\frac12$，$aa$ 占 $\frac14$。显性性状对应 $AA$ 或 $Aa$。一个个体只能有其中一种基因型，因此两者互斥：</p>
+$$P(\text{显性}) = \frac14 + \frac12 = \frac34$$
+<p>可以用<strong>补事件</strong>检验：$1 - P(aa) = 1 - \frac14 = \frac34$，结果一致。</p>
+<p><strong>解题应用一：先拆分，再相加</strong></p>
+<p>上述亲本生育两个子代，恰好有一个表现隐性性状的概率是多少？</p>
+<li>拆成互斥的情况：“第一个隐性、第二个显性”，或“第一个显性、第二个隐性”。</li>
+<li>两个子代的遗传结果相互独立，所以每种情况内部用乘法：$\frac14 \times \frac34 = \frac{3}{16}$。</li>
+<li>两种情况之间用加法：$\frac{3}{16} + \frac{3}{16} = \frac38$。</li>
+<p>常见错误是只计算一种出生顺序，从而漏掉一半的可能。</p>
+<p><strong>解题应用二：识别非互斥事件</strong></p>
+<p>在 $AaBb \times AaBb$ 杂交中（两对基因独立分配，且均为完全显性），子代至少表现一种显性性状的概率是多少？</p>
+<p>“表现 A 显性”和“表现 B 显性”可以同时发生，因此直接相加会得到 $\frac34 + \frac34 = \frac32$。概率大于 1，显然错误。原因是两者同时发生的部分被计算了两次，必须减去一次：</p>
+$$P(A \text{ 或 } B) = P(A) + P(B) - P(A \text{ 且 } B) = \frac34 + \frac34 - \frac{9}{16} = \frac{15}{16}$$
+<p>同样可用补事件验证：只有 $aabb$ 不表现任何显性性状，故 $1 - \frac1{16} = \frac{15}{16}$。</p>
+<p><strong>解题要点</strong>：先列出符合题意的所有情况，再检查它们是否重叠。互斥则直接相加；有重叠则扣除重复部分。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

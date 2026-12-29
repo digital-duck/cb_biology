@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phospholipid | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="phospholipid">Phospholipid</h2>
+<p><strong>磷脂</strong>（phospholipid）是一种<strong>两亲性</strong>脂质：以甘油为骨架，其中两个碳原子各通过酯键连接一条脂肪酸链，第三个碳原子连接一个带修饰基团（如胆碱）的磷酸基团。磷酸“头部”带电荷或具有极性，<strong>亲水</strong>；两条脂肪酸“尾部”是长烃链，<strong>疏水</strong>。</p>
+<p>在水中，这种“一头亲水、一头疏水”的结构使磷脂自发形成<strong>双分子层</strong>：头部朝向两侧的水环境，尾部藏在内部、彼此靠拢。其主要驱动力是疏水效应，即尾部避开水后，周围水分子的排列限制减少，体系熵增大。磷脂双分子层构成了质膜的基本骨架。</p>
+<h3 id="例题-细胞膜有几层磷脂">例题：细胞膜有几层磷脂？</h3>
+<p><strong>问题：</strong> 从 $1.0 \times 10^9$ 个人类红细胞中提取全部膜脂，在水面上铺成紧密的单分子层，测得面积为 $0.28\ \text{m}^2$。已知每个红细胞的表面积约为 $140\ \mu\text{m}^2$。膜中的脂质排成几层？（数据经过简化。）</p>
+<p><strong>解：</strong></p>
+<li>细胞总表面积：$1.0 \times 10^9 \times 140\ \mu\text{m}^2 = 1.4 \times 10^{11}\ \mu\text{m}^2$</li>
+<li>换算单位（$1\ \text{m}^2 = 10^{12}\ \mu\text{m}^2$）：总表面积为 $0.14\ \text{m}^2$</li>
+<li>求比值：$0.28 / 0.14 = 2$</li>
+<p><strong>结论：</strong> 脂质面积是细胞表面积的两倍，说明膜脂排成<strong>双层</strong>。这正是 Gorter 和 Grendel 在1925年经典实验的思路。选用成熟红细胞很关键：它没有细胞核和膜性细胞器，提取的脂质几乎都来自质膜。</p>
+<h3 id="应用-预测膜的流动性">应用：预测膜的流动性</h3>
+<p><strong>问题：</strong> 某细菌从 37 °C 转移到 15 °C 环境中。它应如何调整磷脂组成，以维持膜的正常功能？</p>
+<p><strong>分析思路：</strong></p>
+<li><strong>判断问题：</strong> 温度降低，分子运动减慢，尾部排列更紧密，膜趋于凝胶化，运输蛋白等膜蛋白的功能会受影响。</li>
+<li><strong>寻找对策：</strong> 顺式双键使脂肪酸链出现弯折，妨碍紧密堆积；较短的链之间范德华力较弱。</li>
+<li><strong>得出预测：</strong> 细菌应提高<strong>不饱和脂肪酸</strong>或<strong>短链脂肪酸</strong>的比例。</li>
+<p><strong>举一反三：</strong> 反过来，生活在高温环境中的细菌，通常需要更多长链、饱和的脂肪酸，以防膜过于松散、通透性过高。解这类题时，可沿着“结构 → 分子间作用力 → 膜的性质 → 生物功能”的链条逐步推理。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

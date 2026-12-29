@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glycosidic Bond | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="glycosidic-bond">Glycosidic Bond</h2>
+<p><strong>糖苷键</strong>（glycosidic bond）是单糖之间通过脱水反应形成的共价键。通常，一个单糖<strong>异头碳</strong>（醛糖的 C1、酮糖果糖的 C2）上的羟基与另一个单糖的某个羟基反应，脱去一分子水，两个糖单元由一个氧原子桥连（C–O–C）。反过来，<strong>水解</strong>反应加入一分子水，使糖苷键断裂。在细胞中，这两个过程都需要酶催化。</p>
+<p>命名糖苷键要说明两点：</p>
+<li><strong>构型</strong>：α 或 β，取决于异头碳上成键氧原子的空间取向。</li>
+<li><strong>位置</strong>：相连碳原子的编号。例如 α(1→4) 表示一个糖的 C1 以 α 构型连到另一个糖的 C4。</li>
+<h3 id="例题-麦芽糖的形成">例题：麦芽糖的形成</h3>
+<p>两分子葡萄糖以 α(1→4) 糖苷键结合，生成麦芽糖：</p>
+$$\mathrm{C_6H_{12}O_6 + C_6H_{12}O_6 \longrightarrow C_{12}H_{22}O_{11} + H_2O}$$
+<p>产物不是 $\mathrm{C_{12}H_{24}O_{12}}$，因为形成糖苷键时脱去了 2 个 H 和 1 个 O。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 一条由 100 个葡萄糖组成的直链淀粉，含有多少个糖苷键？摩尔质量是多少？（葡萄糖 180.16 g/mol，水 18.02 g/mol）</p>
+<p><strong>分析：</strong> 连接 $n$ 个单体的链状分子（不成环）需要 $n-1$ 个键，同时脱去 $n-1$ 分子水。</p>
+<li>糖苷键数：$100-1=99$</li>
+<li>摩尔质量：$100\times180.16-99\times18.02\approx 1.62\times10^4\ \mathrm{g/mol}$</li>
+<p>完全水解这条链也恰好需要 99 分子水。</p>
+<p><strong>问题 2：</strong> 淀粉和纤维素都由葡萄糖组成，为什么人能消化淀粉，却不能消化纤维素？</p>
+<p><strong>分析：</strong> 淀粉主链为 α(1→4) 键，纤维素为 β(1→4) 键。酶的活性部位对底物形状有专一性，人的淀粉酶能水解前者，却不能水解后者。可见判断多糖的性质时，不能只看单体种类，还要看连接方式。</p>
+<p><strong>自测：</strong> 蔗糖由葡萄糖的 C1 和果糖的 C2 相连。它是还原糖吗？（提示：还原性通常要求至少有一个异头碳未参与成键，能够开环。蔗糖的两个异头碳都已成键，所以不是还原糖。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

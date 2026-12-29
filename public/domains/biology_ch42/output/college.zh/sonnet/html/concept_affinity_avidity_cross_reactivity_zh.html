@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Affinity Avidity Cross Reactivity | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="affinity-avidity-cross-reactivity">Affinity Avidity Cross Reactivity</h2>
+<p><strong>亲和力</strong>（affinity）指抗体的单个抗原结合位点与单个表位之间的结合强度。对于反应 $Ab + Ag \rightleftharpoons AbAg$，结合常数与解离常数为：</p>
+$$K_a=\frac{[AbAg]}{[Ab][Ag]},\qquad K_d=\frac{1}{K_a}$$
+<p>$K_d$ 越小，亲和力越高。<strong>亲合力</strong>（avidity）是多个结合位点共同作用的总体结合强度，取决于亲和力、结合价以及抗原表位的排布。<strong>交叉反应性</strong>（cross-reactivity）指针对某一抗原的抗体，还能结合结构相似的其他表位。</p>
+<h3 id="例题">例题</h3>
+<p>抗体甲的 $K_d=10^{-9}\ \text{M}$，抗体乙的 $K_d=10^{-7}\ \text{M}$。当游离抗原浓度为 $10^{-8}\ \text{M}$ 时，各有多少结合位点被占据？</p>
+<p>对单一结合位点，平衡时的占据比例为：</p>
+$$f=\frac{[Ag]}{[Ag]+K_d}$$
+<li>甲：$f=10^{-8}/(10^{-8}+10^{-9})\approx 91\%$</li>
+<li>乙：$f=10^{-8}/(10^{-8}+10^{-7})\approx 9\%$</li>
+<p>两者的 $K_d$ 相差 100 倍，在此浓度下占据比例相差约 10 倍。可见比较抗体时，必须同时考虑抗原浓度。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：</strong> 初次免疫应答早期的 IgM 亲和力通常较低，为什么仍能有效结合细菌？</p>
+<p>IgM 五聚体有 10 个结合位点，细菌表面又有大量重复表位。某一位点解离时，其他位点仍可将抗体固定在原处，使它容易重新结合，因此亲合力很高。注意：亲合力不能简单地用“亲和力 × 位点数”计算，空间位阻常使 10 个位点无法同时结合。</p>
+<p><strong>情境二：</strong> 某病毒抗体检测呈阳性，但受检者可能只感染过一种近缘病毒。如何判断是否为交叉反应？</p>
+<p>可做<strong>竞争抑制实验</strong>：先将血清分别与两种病毒抗原温育，再检测它对目标抗原的剩余结合量。若近缘病毒抗原在较低浓度下就能消除信号，而目标病毒抗原抑制较弱，提示抗体更可能由近缘病毒诱导。若两者都能抑制，则说明存在共同或相似的表位，还需结合中和试验、核酸检测或感染史判断。</p>
+<p><strong>解题要点：</strong> 问“单个位点结合多牢”，分析亲和力；问“整个抗体结合多牢”，分析亲合力；问“还能结合哪些抗原”，分析交叉反应性。交叉反应未必有害，它可能提供交叉保护，也可能造成假阳性或自身免疫损伤（如风湿热）。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

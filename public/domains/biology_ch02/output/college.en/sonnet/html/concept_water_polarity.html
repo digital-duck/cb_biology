@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="water-polarity">Water Polarity</h2>
-<p>Water's chemical formula, $\text{H}_2\text{O}$, hides the geometric and electrical asymmetry that makes it one of the most consequential molecules in chemistry and biology. Oxygen is more electronegative than hydrogen — it pulls the shared bonding electrons in each O–H bond closer to itself. This unequal sharing leaves oxygen with a partial negative charge ($\delta^-$) and each hydrogen with a partial positive charge ($\delta^+$). Because the molecule is bent (roughly 104.5° between the two O–H bonds, not linear), these charge imbalances don't cancel out. The result is a <em>polar</em> molecule: one with a permanent, unevenly distributed charge, often summarized as a molecular dipole.</p>
-<p><strong>Worked example.</strong> Compare water to carbon dioxide, $\text{CO}_2$. Both molecules contain polar bonds — carbon and oxygen also differ in electronegativity. But $\text{CO}_2$ is linear, with the two C=O bond dipoles pointing in exactly opposite directions. They cancel, so $\text{CO}_2$ is a nonpolar molecule overall. Water's bent shape prevents this cancellation: the two O–H dipoles add together instead, producing a net dipole pointing from the hydrogens toward the oxygen. This comparison shows that polarity depends on both bond character <em>and</em> molecular geometry — you cannot predict it from the atoms alone.</p>
-<p><strong>Problem-solving application.</strong> Polarity explains why water dissolves salts and sugars but not oils. When table salt (NaCl) is added to water, the $\delta^-$ oxygen ends of surrounding water molecules orient toward $\text{Na}^+$ ions, while the $\delta^+$ hydrogens orient toward $\text{Cl}^-$ ions — the ionic bond is overwhelmed, and the salt dissolves. Oils, made of nonpolar hydrocarbon chains, have no charge separation for water to interact with, so water molecules preferentially bond to each other, excluding the oil — the basis of the phrase "oil and water don't mix." If you're asked to predict whether a new compound will be water-soluble, the practical test is: does it have charged or highly electronegative atoms (like O, N, or charged groups) that can form these attractive interactions with water's partial charges? If yes, expect solubility; if it's a long, uniform hydrocarbon chain, expect it to resist mixing with water.</p>
+<p><strong>Water polarity</strong> is the uneven distribution of electric charge within a water molecule. Oxygen (electronegativity 3.44) attracts shared electrons more strongly than hydrogen (2.20), so each O–H covalent bond is polar. Oxygen carries a partial negative charge ($\delta^-$), and each hydrogen carries a partial positive charge ($\delta^+$).</p>
+<p>Shape matters as much as bond polarity. Oxygen also holds two lone pairs, which help bend the molecule to an H–O–H angle of about $104.5^\circ$. The two bond dipoles therefore do not cancel, leaving a net dipole with its negative end at oxygen and its positive end between the hydrogens. The molecule as a whole remains electrically neutral.</p>
+<p>This polarity lets the $\delta^+$ hydrogen of one water molecule attract the $\delta^-$ oxygen of another, forming a <strong>hydrogen bond</strong>. Hydrogen bonding underlies water's cohesion, high specific heat, and high boiling point.</p>
+<pre class="mermaid">flowchart LR
+    A["Unequal electron sharing"] --> C["Net molecular dipole"]
+    B["Bent shape"] --> C
+    C --> D["Hydrogen bonding"]
+    C --> E["Attraction to ions and polar solutes"]</pre>
+<p><em>Bond polarity and molecular shape together produce water's dipole and its consequences.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Question:</strong> Carbon dioxide has polar C=O bonds. Why is $\text{CO}_2$ nonpolar while $\text{H}_2\text{O}$ is polar?</p>
+<p><strong>Solution:</strong></p>
+<li><strong>Check the bonds.</strong> Oxygen is more electronegative than both carbon and hydrogen, so both molecules have polar bonds.</li>
+<li><strong>Check the shape.</strong> $\text{CO}_2$ is linear ($180^\circ$), while water is bent.</li>
+<li><strong>Combine the dipoles.</strong> In $\text{CO}_2$, two equal dipoles point in opposite directions and cancel. In water, they partly point the same way and add.</li>
+<p><strong>Conclusion:</strong> Polar bonds alone do not guarantee a polar molecule.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> You stir table salt into one beaker of water and vegetable oil into another. Predict and explain each result.</p>
+<p><strong>Salt:</strong> $\text{NaCl}$ consists of $\text{Na}^+$ and $\text{Cl}^-$ ions. Water molecules turn their oxygen ends toward $\text{Na}^+$ and their hydrogen ends toward $\text{Cl}^-$. These <em>hydration shells</em> stabilize the separated ions, so the salt dissolves.</p>
+<p><strong>Oil:</strong> Oil molecules consist largely of nonpolar hydrocarbon chains. They cannot form hydrogen bonds with water, and mixing them in would disrupt water's hydrogen-bond network without enough compensation. The oil separates into its own layer.</p>
+<p><strong>Try it:</strong> Which end of a water molecule would point toward a dissolved $\text{Mg}^{2+}$ ion? Would you expect its attraction to water to be stronger or weaker than that of $\text{Na}^+$? Justify your answer using charge and ionic size.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

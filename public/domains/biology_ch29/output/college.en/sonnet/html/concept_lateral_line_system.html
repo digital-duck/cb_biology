@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lateral Line System | Biology Ch29</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lateral-line-system">Lateral Line System</h2>
+<p>The <strong>lateral line system</strong> is a sensory system in fishes and aquatic amphibians that detects water movement and pressure differences along the body. Its functional unit is the <strong>neuromast</strong>, a cluster of hair cells whose hairlike projections are embedded in a gelatinous cap called the <strong>cupula</strong>. When water pushes the cupula, the projections bend. Bending toward the longest one (the kinocilium) depolarizes the hair cell and <em>increases</em> the firing rate of the associated neuron. Bending the opposite way hyperpolarizes the cell and <em>decreases</em> the rate.</p>
+<p>Neuromasts occur in two places. <strong>Superficial neuromasts</strong> sit on the skin and respond mainly to flow velocity. <strong>Canal neuromasts</strong> lie in fluid-filled channels that open to the surface through pores, and respond mainly to pressure differences between neighboring pores, which makes them useful for picking out nearby moving objects against a steady current.</p>
+<pre class="mermaid">flowchart LR
+    A[Water movement] --> B[Cupula deflects]
+    B --> C[Hair cell projections bend]
+    C --> D{Direction of bend}
+    D -->|Toward kinocilium| E[Firing rate increases]
+    D -->|Away from kinocilium| F[Firing rate decreases]
+    E --> G[Brain interprets pattern]
+    F --> G</pre>
+<p><em>How a neuromast converts water movement into a neural signal.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A neuron from a neuromast fires at 30 spikes per second in still water. A vibrating source makes the cupula swing back and forth 20 times per second. What should you observe?</p>
+<p>Because the neuron is already active at rest, it can signal both directions. Its rate rises above 30 spikes per second during one half of each cycle and falls below it during the other. This pattern repeats at 20 Hz, so the signal carries the source's <strong>frequency</strong>. Comparing neuromasts with different orientations and positions gives information about <strong>direction</strong> and <strong>location</strong>.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A blind cavefish avoids the walls of its tank. How would you test whether it relies on its lateral line?</p>
+<p><strong>Approach:</strong></p>
+<li><strong>Hypothesize.</strong> The swimming fish creates a flow field that is distorted near solid objects, and its lateral line detects the distortion.</li>
+<li><strong>Manipulate one variable.</strong> Temporarily disable the neuromasts in one group, for example with a controlled dose of cobalt chloride. Treat a control group identically but without the chemical.</li>
+<li><strong>Measure.</strong> Compare wall collisions and average distance from the wall.</li>
+<li><strong>Interpret.</strong> More collisions in treated fish support the hypothesis. To rule out general illness, check that swimming speed and feeding are normal, and confirm that avoidance returns after the hair cells recover.</li>
+<p>Notice the limit this mechanism implies: a fish that stops moving generates no flow field of its own, so it loses this way of detecting stationary objects.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

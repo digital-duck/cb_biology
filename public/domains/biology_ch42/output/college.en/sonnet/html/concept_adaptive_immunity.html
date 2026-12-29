@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,38 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="adaptive-immunity">Adaptive Immunity</h2>
-<p>Adaptive immunity is the arm of the immune system that builds a targeted response to a specific pathogen and, critically, remembers it. Unlike innate immunity — the fast, generic defense present from birth (skin barriers, inflammation, phagocytic cells) — adaptive immunity takes days to develop on first exposure because it must identify the exact molecular signature of the invader, called an antigen, and manufacture custom weapons against it. Two main cell types carry out this response: B cells, which produce antibodies that bind and neutralize antigens, and T cells, which directly kill infected cells or coordinate the response. Once activated, a subset of these cells becomes long-lived memory cells that persist for years, allowing a much faster and stronger response if the same pathogen returns.</p>
-<p>Consider a concrete case: a child is infected with chickenpox (varicella-zoster virus) for the first time. The innate immune system responds within hours, but it cannot clear the virus alone. Over the next one to two weeks, B cells that recognize viral surface proteins multiply and secrete antibodies, while T cells destroy infected cells. The child feels sick during this window because the adaptive response is still ramping up. After recovery, memory B and T cells specific to varicella remain in circulation. Years later, if re-exposed to the same virus, these memory cells recognize it within hours and mount a response so fast that the person typically shows no symptoms — this is the biological basis of long-term immunity and the entire rationale behind vaccination, which trains the adaptive system without requiring an actual illness.</p>
-<p>This memory effect has direct problem-solving value in public health and clinical settings. Suppose a clinic must decide how many doses of a vaccine to administer for durable protection. The first dose acts like a "practice" infection, generating an initial, modest wave of memory cells. A second dose, given weeks later, re-stimulates those existing memory cells rather than starting from zero, producing a faster, larger, and longer-lasting antibody response — the same principle explains why many vaccines (MMR, HPV, hepatitis B) use a multi-dose schedule. Recognizing that adaptive immunity's strength comes from memory retention, rather than innate reactions, allows you to reason correctly about why booster shots work, why reinfection with a <em>different</em> virus offers no protection, and why immunocompromised patients — who lack functional B or T cells — remain vulnerable even after prior exposure.</p>
+<p>Adaptive immunity is the defense that targets specific antigens (molecules that immune receptors recognize) and improves after exposure. Its central idea is <strong>clonal selection</strong>: an antigen activates only the lymphocytes whose receptors match it, and those cells multiply into copies of themselves.</p>
+<p>Each lymphocyte's receptor specificity is set randomly before any encounter, so the antigen <em>selects</em> cells rather than instructing them. Some copies fight now, while long-lived memory cells remain for later. Innate immunity responds within hours, but a first adaptive response takes about 1–2 weeks to peak.</p>
+<p>Selection operates in cooperating groups of lymphocytes:</p>
+<li><strong>B cells</strong> give rise to cells that secrete antibodies against pathogens and toxins outside host cells.</li>
+<li><strong>Cytotoxic T cells</strong> kill infected cells that display antigen fragments on their surface.</li>
+<li><strong>Helper T cells</strong> recognize displayed fragments and send chemical signals that help activate the other two.</li>
+<pre class="mermaid">flowchart TD
+    A[Antigen] --> C[Matching helper T cells multiply]
+    A --> D[Matching B cells multiply]
+    A --> E[Matching cytotoxic T cells multiply]
+    C -->|help| D
+    C -->|help| E
+    D --> F[Antibody-secreting cells]
+    E --> H[Infected cells killed]
+    C --> G[Memory cells]
+    D --> G
+    E --> G</pre>
+<p><em>One selection rule applies to all three groups.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A child receives a tetanus vaccine (containing inactivated toxin) and, years later, a booster. Compare the antibody responses.</p>
+<li><strong>First dose:</strong> Few B and helper T cells match. They must be activated and multiply, so antibody takes several days to appear and reaches a modest level.</li>
+<li><strong>Booster:</strong> Matching memory cells are more numerous and activate faster. Antibody rises sooner, climbs much higher, and binds the toxin more tightly.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mouse is injected with protein X. Four weeks later, it receives X and an unrelated protein Y together. On day 5, anti-X antibody is high, but anti-Y antibody is low. Explain why, and predict the result if the mouse had lacked helper T cells from the start.</p>
+<p><strong>Solution:</strong></p>
+<li><strong>Identify each history.</strong> X is a second exposure; Y is a first.</li>
+<li><strong>Apply clonal selection.</strong> X previously expanded matching clones and left memory cells. These do not recognize Y, so its few matching cells must start from the beginning.</li>
+<li><strong>Trace the dependency.</strong> B cells generally need helper T cells to respond strongly to proteins and form memory.</li>
+<li><strong>Predict.</strong> Without helper T cells, both antibody responses would be weak, including the second response to X.</li>
+<p><strong>Strategy:</strong> Ask which clones match, whether they have expanded before, and what help they need.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

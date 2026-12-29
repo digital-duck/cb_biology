@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mycorrhizae">Mycorrhizae</h2>
-<p>Mycorrhizae are mutualistic partnerships between fungi and plant roots. Fine fungal filaments called hyphae either penetrate root cortical cells (arbuscular mycorrhizae, the most common type) or wrap around root surfaces without entering cells (ectomycorrhizae, typical of forest trees like pines and oaks). In both cases, the fungal network vastly extends the effective surface area of the root system, reaching pockets of soil moisture and mineral nutrients — especially phosphorus and nitrogen — that root hairs alone cannot access. In exchange, the plant supplies the fungus with sugars produced through photosynthesis, since fungi cannot photosynthesize and depend entirely on organic carbon from a host or from decomposing matter.</p>
-<p><strong>Worked example.</strong> Consider a pine seedling growing in phosphorus-poor soil. Without a fungal partner, its roots can only absorb phosphate ions that diffuse within a few millimeters of the root surface, and phosphate diffuses slowly because it binds tightly to soil particles. An ectomycorrhizal fungus colonizing the root system extends thread-like hyphae up to several centimeters beyond the depletion zone. Because hyphae are only a few micrometers wide, the fungus can explore a soil volume that is orders of magnitude larger than the root itself for a much lower carbon cost per unit of soil explored than growing equivalent root tissue. The seedling essentially "outsources" nutrient foraging to a partner that is more efficient at it, while paying in sugar rather than in root biomass.</p>
-<p><strong>Problem-solving application.</strong> Suppose an agricultural researcher is designing a low-phosphorus-fertilizer strategy for a crop rotation. Knowing that mycorrhizal associations reduce a plant's dependence on synthetic phosphate, the researcher must decide which practices to avoid: excessive tillage physically shreds fungal networks, and very high fertilizer application suppresses the symbiosis because the plant has less incentive to "pay" for fungal partners when nutrients are already abundant in the soil solution. A sound recommendation would be to reduce tillage, apply phosphorus fertilizer only at levels that do not fully saturate soil nutrient demand, and choose crop species known to form strong mycorrhizal associations (such as many legumes and cereals) rather than species in families that resist colonization (such as brassicas, including cabbage and canola). This reasoning illustrates the general problem-solving pattern for mycorrhizae: identify the resource each partner needs, then ask which management choices preserve versus disrupt the exchange.</p>
+<p><strong>Mycorrhizae</strong> (singular <em>mycorrhiza</em>, "fungus root") are symbiotic associations between fungi and plant roots. Thread-like fungal filaments called <strong>hyphae</strong> extend into the soil and absorb water and minerals, especially phosphate, and pass some to the plant. In return, the plant supplies carbon as sugars and, in some types, lipids.</p>
+<p>There are two major types. <strong>Arbuscular mycorrhizae</strong>, found in most land plants, penetrate the walls of root cortex cells and form tiny branched structures called arbuscules, where nutrients are exchanged. The plant cell membrane folds around each arbuscule, so the fungus never enters the cytoplasm. <strong>Ectomycorrhizae</strong>, common on trees such as pines and oaks, form a sheath around the root and grow <em>between</em> cells.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>Why not simply grow more roots? Phosphate moves slowly through soil, so a root quickly depletes its immediate surroundings and must reach new soil.</p>
+<p>Compare a fine root of radius $r_r = 200\ \mu\text{m}$ with a hypha of radius $r_h = 2\ \mu\text{m}$, built from the same volume of tissue. Treating each as a cylinder, $V = \pi r^2 L$, so the length ratio is</p>
+$$\frac{L_h}{L_r} = \left(\frac{r_r}{r_h}\right)^2 = 100^2 = 10{,}000$$
+<p>Since surface area is $A = 2\pi rL$, the area ratio is</p>
+$$\frac{A_h}{A_r} = \frac{r_r}{r_h} = 100$$
+<p>For the same volume, the hypha is 10,000 times longer and has 100 times more absorptive surface. This simplified model ignores differences in tissue construction and uptake rate, but shows why thin hyphae are economical explorers.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Seedlings are grown in sterilized soil, with or without a mycorrhizal fungus. Predict and interpret the effect of phosphate using these hypothetical dry masses.</p>
+<p>| Soil phosphate | Without fungus | With fungus | |---|---|---| | Low | 2.0 g | 5.0 g | | High | 8.0 g | 7.4 g |</p>
+<p><strong>Solution:</strong> Calculate the growth response:</p>
+$$\text{Response} = \frac{M_{\text{with}} - M_{\text{without}}}{M_{\text{without}}} \times 100\%$$
+<p>At low phosphate, the response is $+150\%$. At high phosphate, it is $-7.5\%$.</p>
+<p>When phosphate is scarce, the nutrient benefit far outweighs the carbon cost. When it is plentiful, roots can absorb enough on their own, and the fungus may become a net drain on the plant. The relationship therefore depends on conditions and is not always equally mutualistic. In practice, heavy phosphate fertilization often reduces root colonization.</p>
+<p><strong>Check the design:</strong> Sterilization removes other organisms that could confuse the comparison. A strong experiment would also add a fungus-free microbial wash from the inoculum to the control pots, so both groups receive similar bacteria.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

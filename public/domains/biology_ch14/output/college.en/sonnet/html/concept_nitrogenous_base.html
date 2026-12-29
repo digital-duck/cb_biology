@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="nitrogenous-base">Nitrogenous Base</h2>
-<p>A nitrogenous base is the nitrogen-containing ring structure attached to the sugar in a nucleotide, and it is the part of DNA and RNA that actually carries genetic information. There are two structural families. Purines — adenine (A) and guanine (G) — have a double-ring structure fused from a six-membered and a five-membered ring. Pyrimidines — cytosine (C), thymine (T), and uracil (U) — have a single six-membered ring. This structural difference is not cosmetic: it is the reason DNA's double helix has a uniform width. A purine (larger, two rings) always pairs with a pyrimidine (smaller, one ring), so every "rung" of the DNA ladder spans the same distance, regardless of which specific bases are paired. If two purines paired together, the helix would bulge; two pyrimidines would create a gap too wide to bond across.</p>
-<p>The specific pairing rule is chemical, not arbitrary: adenine pairs with thymine via two hydrogen bonds, and guanine pairs with cytosine via three hydrogen bonds. This is Chargaff's rule, and it lets you solve real problems from partial sequence data. Suppose a double-stranded DNA molecule is found to be 30% adenine. Because A pairs with T, thymine must also be 30%. That leaves 40% for guanine and cytosine combined, and because G pairs with C in a 1:1 ratio, each must be 20%.</p>
-<p>This reasoning extends directly to predicting a complementary strand. Given a template strand 5′-ATGGCTA-3′, apply the pairing rule base by base — A↔T, T↔A, G↔C, C↔G — to get the complementary strand 3′-TACCGAT-5′ (antiparallel, running in the opposite direction). This is exactly the logic your body's replication and transcription machinery uses, and it is why PCR, DNA sequencing, and CRISPR guide-RNA design all start from the same base-pairing rule.</p>
-<p>One added wrinkle distinguishes DNA from RNA: RNA uses uracil instead of thymine. Uracil pairs with adenine just as thymine does, but lacks a methyl group thymine carries — a small structural difference with a large functional consequence, since it is one reason DNA is chemically more stable and better suited for long-term genetic storage, while RNA's greater reactivity suits its short-lived, working roles in the cell.</p>
+<p>A <strong>nitrogenous base</strong> is a nitrogen-containing ring structure attached to the 1′ carbon of the sugar in a nucleotide. Bases come in two families:</p>
+<li><strong>Purines</strong> have two fused rings: adenine (A) and guanine (G).</li>
+<li><strong>Pyrimidines</strong> have a single ring: cytosine (C), thymine (T), and, in RNA, uracil (U), which takes thymine's place.</li>
+<p>The sugar and phosphate form the repeating backbone of DNA and RNA, while the order of the bases stores genetic information. In double-stranded DNA, bases on opposite strands pair through hydrogen bonds: A with T (two bonds) and G with C (three bonds). Each pair joins one purine to one pyrimidine, which keeps the width of the double helix nearly uniform.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A double-stranded DNA fragment is 200 base pairs long, and 22% of its bases are adenine. How many hydrogen bonds hold the two strands together?</p>
+<p><strong>Step 1: Count the bases.</strong> There are $200 \times 2 = 400$ bases.</p>
+<p><strong>Step 2: Apply base pairing.</strong> Every A pairs with a T, so their percentages are equal:</p>
+$$A = T = 0.22 \times 400 = 88$$
+<p><strong>Step 3: Find G and C.</strong> The remaining bases are split equally:</p>
+$$G = C = \frac{400 - 176}{2} = 112$$
+<p><strong>Step 4: Count hydrogen bonds.</strong> There are 88 A–T pairs and 112 G–C pairs:</p>
+$$(88 \times 2) + (112 \times 3) = 512$$
+<p>The fragment has <strong>512 hydrogen bonds</strong>.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Base composition can help you identify an unknown nucleic acid. Suppose a viral genome contains 24% A, 33% T, 19% G, and 24% C. What kind of molecule is it?</p>
+<li><strong>DNA or RNA?</strong> It contains thymine rather than uracil, so it is DNA.</li>
+<li><strong>One strand or two?</strong> Double-stranded DNA should have $A = T$ and $G = C$, a pattern known as <strong>Chargaff's rule</strong>. Here, $24\% \neq 33\%$ and $19\% \neq 24\%$.</li>
+<li><strong>Conclusion:</strong> The genome is almost certainly single-stranded DNA.</li>
+<p>Be careful with the reverse argument: equal proportions are consistent with a double-stranded molecule but do not prove it, since a single strand can have matching percentages by chance.</p>
+<p><strong>Try it:</strong> Two DNA fragments have the same length. One is 30% G and the other is 15% G. Which needs a higher temperature to separate its strands? The 30% G fragment has 60% G–C pairs, compared with 30% in the other. It therefore has more hydrogen bonds, along with generally stronger stacking between neighboring bases, so it has the higher melting temperature.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

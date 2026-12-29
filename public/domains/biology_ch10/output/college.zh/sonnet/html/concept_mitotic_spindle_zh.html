@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mitotic Spindle | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mitotic-spindle">Mitotic Spindle</h2>
+<p><strong>有丝分裂纺锤体</strong>（mitotic spindle）是细胞分裂时由微管及相关蛋白组成的装置，负责把复制后的染色体平均分配到两个子细胞。在动物细胞中，它主要由两极的<strong>中心体</strong>组织形成；高等植物细胞没有中心体，但同样能组装纺锤体。</p>
+<p>微管由微管蛋白聚合而成，能快速伸长和缩短。纺锤体微管分为三类：</p>
+<li><strong>动粒微管</strong>：连接染色体着丝粒处的动粒，牵引染色体。</li>
+<li><strong>极间微管</strong>：来自两极的微管在中部重叠，由马达蛋白推动两极分开。</li>
+<li><strong>星体微管</strong>：伸向细胞膜附近，帮助纺锤体定位。</li>
+<p><strong>纺锤体组装检查点</strong>会监控动粒的连接情况。只要有动粒未正确连接，细胞就暂不进入后期。</p>
+<h3 id="例题">例题</h3>
+<p>人类体细胞有 $2n=46$ 条染色体。中期时两极相距 $10\ \mu\text{m}$，染色体位于正中央。后期中，每条动粒微管缩短至 $1\ \mu\text{m}$，两极间距增至 $14\ \mu\text{m}$。若动粒微管以 $1\ \mu\text{m/min}$ 的速度缩短，求：缩短过程需多久？两组染色体最终相距多远？每极得到几条染色体？</p>
+<p><strong>解：</strong></p>
+<li>中期时，每个动粒距同侧极 $10/2=5\ \mu\text{m}$，需缩短 $5-1=4\ \mu\text{m}$，用时 $4\ \text{min}$。</li>
+<li>两组染色体相距 $14-2\times1=12\ \mu\text{m}$。</li>
+<li>中期有 $46$ 条染色体、$92$ 条染色单体。着丝粒分开后，每条染色单体成为独立的染色体，因此每极得到 $46$ 条。</li>
+<p>注意，分离距离来自两种运动：染色体向两极移动（后期 A），以及两极彼此远离（后期 B）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 秋水仙素抑制微管聚合，紫杉醇则阻止微管解聚。两者作用相反，为什么都能使细胞停滞在有丝分裂期？</p>
+<p><strong>分析思路：</strong> 关键在于纺锤体需要微管<strong>既能伸长，又能缩短</strong>。</p>
+<li>秋水仙素使微管无法正常组装，动粒得不到连接。</li>
+<li>紫杉醇使微管过度稳定，动态调整受阻，动粒难以建立正确连接并产生正常张力。</li>
+<p>两种情况都会使检查点持续处于激活状态，后期因此被推迟。紫杉醇正是利用这一原理成为抗癌药物；由于正常的分裂细胞也会受影响，它会带来副作用。</p>
+<p><strong>自测：</strong> 若某细胞的动粒微管功能正常，但极间微管的马达蛋白失活，后期 A 和后期 B 哪个受影响更大？（提示：判断哪个过程依赖两极之间的推力。答案：主要是后期 B。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

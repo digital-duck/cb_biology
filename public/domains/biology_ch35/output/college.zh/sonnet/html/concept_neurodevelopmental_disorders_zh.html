@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neurodevelopmental Disorders | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="neurodevelopmental-disorders-神经发育障碍">Neurodevelopmental Disorders（神经发育障碍）</h2>
+<h3 id="定义">定义</h3>
+<p><strong>神经发育障碍</strong>是由于神经系统发育过程受到干扰，导致皮层结构或突触功能异常的一类疾病。症状通常在儿童早期显现，影响认知、语言、运动或社会交往。常见类型包括智力发育障碍、孤独症谱系障碍（ASD）和注意缺陷多动障碍（ADHD）。</p>
+<p>病因可以是遗传的（基因突变、染色体异常），也可以是环境的（如产前酒精暴露、感染），多数情况是多基因与环境共同作用。分析时应抓住两个问题：</p>
+<li><strong>哪个发育环节受损？</strong> 神经元增殖、迁移、突触形成，还是突触修剪？</li>
+<li><strong>何时受损？</strong> 同一因素作用于不同时期，后果可能完全不同。</li>
+<h3 id="实例分析-脆性x综合征">实例分析：脆性X综合征</h3>
+<p>致病基因是 X 染色体上的 <em>FMR1</em>，其非翻译区含有 CGG 三核苷酸重复序列：</p>
+<p>| CGG 重复次数 | 类别 | |---|---| | < 45 | 正常 | | 45–54 | 中间型 | | 55–200 | 前突变 | | > 200 | 全突变 |</p>
+<p>因果链如下：全突变 → DNA 高度甲基化 → <em>FMR1</em> 沉默 → FMRP 蛋白缺失 → 突触处蛋白质合成失去抑制 → 树突棘细长而不成熟，突触可塑性异常 → 智力障碍，常伴孤独症样行为。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 一位女性携带约 100 次重复的前突变，伴侣基因正常。她生下患脆性X综合征儿子的概率约为多少？</p>
+<p><strong>第一步：传递。</strong> 儿子的 X 染色体来自母亲，获得突变 X 的概率为 $\tfrac{1}{2}$。</p>
+<p><strong>第二步：扩增。</strong> 重复序列经母亲传递时可能进一步扩增。约 100 次的前突变扩增为全突变的概率很高，接近 1。</p>
+<p><strong>第三步：计算。</strong> 在已知胎儿为男性的条件下：</p>
+$$P(\text{患病}) \approx \frac{1}{2} \times 1 = \frac{1}{2}$$
+<p>若问题是“下一个孩子是患病男孩”的概率，还须乘以生男孩的概率，约为 $\tfrac{1}{4}$。</p>
+<p><strong>注意陷阱：</strong> 不能直接套用普通 X 连锁隐性遗传规律。女儿若获得全突变，也可能患病，但由于 X 染色体随机失活，症状差异很大，通常较轻。</p>
+<p><strong>延伸思考：</strong> 动物实验显示，抑制 mGluR5 受体可纠正多种突触异常，但相关人体试验未达到预期疗效。可能的原因有哪些？可从给药年龄（是否错过发育关键期）、疗效指标是否敏感、小鼠与人类的差异三方面提出假设，并为每个假设设计一个检验方法。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

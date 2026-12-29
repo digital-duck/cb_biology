@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fever Response | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="fever-response">Fever Response</h2>
+<p><strong>发热反应</strong>（fever）是指感染或炎症时，下丘脑体温调节中枢的<strong>调定点</strong>（set point）上移，机体主动把体温升高到新目标值。调定点好比恒温器的设定温度。</p>
+<p>其信号链为：</p>
+<li><strong>外源性致热原</strong>（如革兰氏阴性菌的脂多糖）被巨噬细胞等免疫细胞识别。</li>
+<li>免疫细胞释放<strong>内源性致热原</strong>，主要是细胞因子 IL-1、IL-6 和 TNF-α。</li>
+<li>这些信号作用于下丘脑附近的血管和组织，诱导环氧合酶（COX）合成<strong>前列腺素 E₂</strong>（PGE₂）。</li>
+<li>PGE₂ 使调定点上移，机体随之增加产热、减少散热。</li>
+<p>适度发热可抑制部分病原体的繁殖，并增强免疫细胞的活性；代价是耗能和失水增加。</p>
+<h3 id="例题">例题</h3>
+<p><strong>情境：</strong> 某患者调定点由 $37.0\,^\circ\text{C}$ 升至 $39.5\,^\circ\text{C}$，此刻体温为 $37.8\,^\circ\text{C}$。他会觉得冷还是热？身体如何反应？</p>
+<p><strong>分析：</strong> 判断的关键是比较当前体温与<strong>调定点</strong>，而不是与正常体温比较。</p>
+$$37.8\,^\circ\text{C} - 39.5\,^\circ\text{C} = -1.7\,^\circ\text{C}$$
+<p>体温比目标低 $1.7\,^\circ\text{C}$，所以尽管已高于正常值，患者仍会<strong>觉得冷</strong>。此时皮肤血管收缩以减少散热，骨骼肌战栗以增加产热，患者还会想加盖被子。这是<strong>体温上升期</strong>。</p>
+<p>当体温达到 $39.5\,^\circ\text{C}$ 后，产热与散热在较高水平上重新平衡。致热原减少后，调定点回落，体温暂时高于目标值，于是皮肤血管舒张、大量出汗，即<strong>退热期</strong>。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 甲因流感体温达 $39.5\,^\circ\text{C}$；乙在烈日下剧烈运动后体温也达 $39.5\,^\circ\text{C}$。布洛芬对两人的降温效果是否相同？</p>
+<p><strong>推理步骤：</strong></p>
+<li><strong>判断调定点是否改变。</strong> 甲的调定点已上移，属于发热；乙的调定点基本正常，只是产热和吸热超过了散热能力，属于<strong>过热</strong>（hyperthermia）。</li>
+<li><strong>确定药物靶点。</strong> 布洛芬抑制 COX，从而减少 PGE₂ 合成。</li>
+<li><strong>得出结论。</strong> 甲的调定点会回落，随后通过出汗和血管舒张降温。乙的体温升高并不依赖 PGE₂ 改变调定点，因此布洛芬基本无效，应立即转移到阴凉处并进行物理降温；若出现意识混乱，可能是热射病，须按急症处理。</li>
+<p><strong>解题要诀：</strong> 遇到体温题，先问“调定点在哪里”，再比较实际体温：低于调定点则产热、保热，高于调定点则散热。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

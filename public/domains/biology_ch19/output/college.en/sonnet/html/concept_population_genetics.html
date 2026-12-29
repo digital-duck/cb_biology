@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Population Genetics | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="population-genetics">Population Genetics</h2>
+<p><strong>Population genetics</strong> is the study of how allele and genotype frequencies change in a population over time. The new idea in this section is <strong>fitness</strong> ($w$): the relative success of a genotype at surviving and reproducing.</p>
+<p>Our starting point is the familiar Hardy–Weinberg result. For alleles $A$ (frequency $p$) and $a$ (frequency $q = 1 - p$), random mating gives genotype frequencies of $p^2$ ($AA$), $2pq$ ($Aa$), and $q^2$ ($aa$). These stay constant if there is no selection, mutation, or migration, and the population is very large.</p>
+<p>Natural selection breaks this equilibrium when genotypes differ in fitness. To find the result, weight each genotype's frequency by its fitness. The total of these weighted values is the population's average fitness:</p>
+$$\bar{w} = p^2 w_{AA} + 2pq\,w_{Aa} + q^2 w_{aa}$$
+<p>Dividing by this total makes the frequencies add to 1 again, so the frequency of $A$ in the next generation is</p>
+$$p' = \frac{p^2 w_{AA} + pq\,w_{Aa}}{\bar{w}}$$
+<h3 id="worked-example">Worked Example</h3>
+<p>In an insect population, allele $a$ has frequency $q = 0.4$. A pesticide is applied, giving fitnesses $w_{AA} = 1$, $w_{Aa} = 1$, and $w_{aa} = 0.5$. What is $q$ after one generation?</p>
+<li><strong>Starting genotype frequencies:</strong> $AA = 0.36$, $Aa = 0.48$, $aa = 0.16$.</li>
+<li><strong>Weight by fitness:</strong> $0.36$, $0.48$, $0.08$.</li>
+<li><strong>Average fitness:</strong> $\bar{w} = 0.92$.</li>
+<li><strong>Divide by the total:</strong> $AA = 0.391$, $Aa = 0.522$, $aa = 0.087$.</li>
+<li><strong>New allele frequency:</strong> $q' = 0.087 + \tfrac{1}{2}(0.522) = 0.348$.</li>
+<p>Selection lowered $q$ from $0.40$ to about $0.35$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A recessive allele is lethal before reproduction ($w_{aa} = 0$) and currently has $q = 0.10$. The other genotypes have fitness 1. What is $q$ in the next generation, and why is elimination slow?</p>
+<p><strong>Solution:</strong> The weighted values for the survivors are $AA = 0.81$ and $Aa = 0.18$, so $\bar{w} = 0.99$. Only heterozygotes carry $a$:</p>
+$$q' = \frac{0.09}{0.99} \approx 0.091$$
+<p>Even with total selection against $aa$, $q$ falls only slightly. At low $q$, most copies of the allele are hidden in heterozygotes, where selection cannot act on them. Here, the fraction of $a$ alleles carried by heterozygotes before selection is $1 - q = 90\%$.</p>
+<p><strong>Strategy for similar problems:</strong> List genotype frequencies, multiply by fitness, divide by $\bar{w}$, then count alleles. If heterozygotes instead have the highest fitness, as with sickle-cell trait where malaria is common, selection maintains <em>both</em> alleles in the population.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

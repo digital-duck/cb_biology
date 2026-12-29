@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gametophyte | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gametophyte-配子体">Gametophyte（配子体）</h2>
+<p><strong>配子体</strong>是植物生活史中多细胞的单倍体（$n$）阶段，通过<strong>有丝分裂</strong>产生配子。植物具有<strong>世代交替</strong>现象：二倍体（$2n$）的孢子体经减数分裂产生单倍体孢子，孢子经有丝分裂长成配子体；配子体产生精子和卵细胞，两者受精形成合子（$2n$），再发育为新的孢子体。</p>
+<p>要特别注意：植物的减数分裂产生的是<strong>孢子</strong>，而不是配子。</p>
+<p>不同类群的配子体差别很大：</p>
+<li><strong>苔藓植物</strong>：配子体占优势，常见的绿色“苔藓”就是配子体。</li>
+<li><strong>蕨类植物</strong>：配子体是能独立生活的小型原叶体。</li>
+<li><strong>种子植物</strong>：配子体高度退化，依赖孢子体。雄配子体是花粉粒（及花粉管）；被子植物的雌配子体是胚囊，典型的胚囊有7个细胞、8个核。</li>
+<h3 id="例题">例题</h3>
+<p>水稻体细胞中 $2n=24$。求花粉的精细胞、胚囊的卵细胞、合子和初生胚乳核的染色体数。</p>
+<p><strong>解：</strong></p>
+<li>花粉和胚囊都属于配子体，因此 $n=12$。精细胞和卵细胞由有丝分裂产生，染色体数不再减半，均为12条。</li>
+<li>合子由一个精细胞与卵细胞融合而成：$12+12=24$（$2n$）。</li>
+<li>另一个精细胞与中央细胞的两个极核融合：$12+12+12=36$（$3n$）。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某种蕨类的配子体为雌雄同体。一株基因型为 $Aa$ 的孢子体产生大量孢子。若每个配子体只能自体受精，子代孢子体的基因型比例是多少？</p>
+<p><strong>分析：</strong> 解题关键是分清哪一步发生了基因分离。</p>
+<li>减数分裂使等位基因分离，孢子中 $A$ 与 $a$ 各占 $\frac{1}{2}$。</li>
+<li>每个配子体由单个孢子经有丝分裂形成，所以（不考虑突变）它产生的精子和卵细胞基因型完全相同。</li>
+<li>$A$ 配子体自交只得到 $AA$，$a$ 配子体自交只得到 $aa$。</li>
+<p>因此子代为 $AA:aa=1:1$，<strong>没有杂合子</strong>。</p>
+<p><strong>对比：</strong> 如果来自该孢子体的不同配子体之间随机受精，则结果为 $AA:Aa:aa=1:2:1$。可见，“自交”发生在配子体层面还是孢子体层面，结果截然不同。</p>
+<p><strong>解题口诀：</strong> 先判断细胞处于哪个世代，再确定倍性；看到“孢子 → 配子体 → 配子”，记住其中的分裂都是有丝分裂。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

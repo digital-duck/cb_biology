@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mesocosm | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mesocosm">Mesocosm</h2>
+<p><strong>中宇宙</strong>（mesocosm，又称中型实验生态系统）是从自然生态系统中隔出、或仿照自然条件构建的一部分，用于开展受控实验。它介于实验室微宇宙（microcosm）与整个生态系统之间：既保留了多种生物及其相互作用，又允许研究者设置对照、重复和处理变量。常见形式有湖泊中的围隔袋、室外水槽和带增温装置的草地样方。其代价是规模有限，且边界会限制物质交换和生物迁移。</p>
+<h3 id="例题">例题</h3>
+<p>为判断某湖泊浮游植物受哪种养分限制，研究者设置 12 个围隔，随机分为 4 组，每组 3 个重复。两周后叶绿素 a 的平均浓度如下（假设数据）：</p>
+<p>| 处理 | 对照 | 加氮 (N) | 加磷 (P) | 加氮和磷 | |---|---|---|---|---| | 叶绿素 a（$\mu\text{g/L}$） | 5 | 6 | 9 | 20 |</p>
+<p><strong>分析：</strong> 各处理相对对照的增量为</p>
+$$\Delta_N = 1,\quad \Delta_P = 4,\quad \Delta_{N+P} = 15$$
+<p>由于 $\Delta_{N+P} > \Delta_N + \Delta_P = 5$，两种养分表现出<strong>协同效应</strong>。单独加磷的响应大于单独加氮，而同时添加时增幅最大，说明浮游植物受氮、磷共同限制，其中磷的限制更强。下结论前，还应结合组内变异做统计检验（如双因素方差分析）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某学生想研究升温 $3\,^\circ\text{C}$ 对浮游动物的影响，计划只用一个加热水槽和一个常温水槽，各取 10 个水样。这个设计有何问题？</p>
+<p><strong>解答思路：</strong></p>
+<li><strong>找实验单元：</strong> 接受处理的是水槽，而不是水样。因此每组实际只有 $n=1$，10 个水样属于<strong>伪重复</strong>，无法区分温度效应与水槽本身的差异。</li>
+<li><strong>改进设计：</strong> 每种温度至少设 3 个水槽（条件允许时应更多），随机分配处理和摆放位置。</li>
+<li><strong>控制初始条件：</strong> 各水槽注入充分混匀的同一来源湖水，并在处理前测定基线。</li>
+<li><strong>限定结论：</strong> 注意“壁效应”（如器壁上附着藻类生长）。短期、小体积的实验结果不能直接外推到整个湖泊，最好与野外长期观测相互印证。</li>
+<p>遇到中宇宙实验题时，可依次检查四点：<strong>对照、重复、随机化、外推范围</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

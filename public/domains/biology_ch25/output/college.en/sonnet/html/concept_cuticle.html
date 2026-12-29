@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cuticle">Cuticle</h2>
-<p>The cuticle is a waxy, waterproof layer secreted by the epidermal cells of leaves and stems, composed mainly of cutin (a polymer of fatty acids) and layered with waxes. Its primary function is to limit water loss from plant surfaces through evaporation — a process called desiccation. Because plants cannot move to find water on demand, controlling water loss is one of the central engineering problems of terrestrial life, and the cuticle is the plant's first line of defense against it.</p>
-<p>Consider a simple comparison: a leaf with an intact, thick cuticle versus one with a damaged or thin cuticle, both placed in the same warm, dry, breezy environment. Water evaporates from the surface of any moist tissue exposed to air, and the rate of that evaporation depends on how much of the tissue's surface is directly exposed to the atmosphere versus how much is shielded by a waterproof barrier. The intact-cuticle leaf loses water almost exclusively through small, regulated pores called stomata, which the plant can open or close. The damaged-cuticle leaf, by contrast, loses water uncontrollably across its entire surface, wilting within hours even though both leaves started with the same internal water content. This is why cracked or scraped leaves wilt faster than intact ones, and why desert and other drought-adapted plants typically have unusually thick, glossy cuticles.</p>
-<p>This principle has direct problem-solving applications in agriculture and plant science. Suppose a crop breeder is selecting varieties for drought tolerance: measuring cuticle thickness and wax composition (using microscopy or extracting and weighing surface waxes) gives a quantifiable proxy for water-loss resistance, allowing candidate varieties to be ranked without waiting for a full drought trial. Similarly, when a horticulturist chooses a foliar spray, wetting agents are added specifically because the cuticle repels water — without them, sprayed liquid beads up and runs off instead of adhering to the leaf. Understanding the cuticle also explains post-harvest storage: fruits like apples retain moisture and shelf life longer than leafy greens partly because of a thicker cuticle, informing decisions about which produce needs refrigeration or humidity control versus which is naturally self-protecting. In each case, the cuticle's function as a physical barrier to water movement translates directly into a testable, manageable variable.</p>
+<p>The <strong>cuticle</strong> is a waterproof layer covering the outer surfaces of leaves and young stems. It is secreted by the epidermis and consists mainly of <strong>cutin</strong>, a tough polymer built from fatty acids, combined with <strong>waxes</strong>. Because these materials are hydrophobic, water diffuses through them very slowly, which protects the plant from drying out (desiccation). The waxes provide most of the water resistance, so a thicker cuticle is not automatically a better barrier.</p>
+<p>The cuticle also slows the entry of carbon dioxide, which photosynthesis requires. Plants handle this trade-off with <strong>stomata</strong>, adjustable pores that open to admit $\text{CO}_2$ and close to conserve water. Even with stomata closed, some water still escapes through the cuticle.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A leaf has a total surface area of $0.010\ \text{m}^2$. With its stomata closed, it loses water through the cuticle at $0.10\ \text{mmol m}^{-2}\,\text{s}^{-1}$. How much water does it lose in 10 hours?</p>
+$$0.10\ \text{mmol m}^{-2}\,\text{s}^{-1} \times 0.010\ \text{m}^2 \times 36{,}000\ \text{s} = 36\ \text{mmol}$$
+$$0.036\ \text{mol} \times 18\ \text{g mol}^{-1} \approx 0.65\ \text{g}$$
+<p>A leaf whose cuticle is five times more permeable would lose about $3.2\ \text{g}$ under the same conditions, a serious cost during drought.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>You seal the cut stalks of four similar leaves, coat some surfaces with petroleum jelly, and measure the mass each leaf loses in one day.</p>
+<p>| Surface coated | Mass lost (g) | |---|---| | None | 2.1 | | Upper only | 1.8 | | Lower only | 0.4 | | Both | 0.1 |</p>
+<p><strong>How much water leaves through each surface, and what explains the difference?</strong></p>
+<li>The loss with both surfaces coated (0.1 g) is background leakage.</li>
+<li>With the lower surface coated, loss comes from the upper surface plus background, so the upper surface loses $0.4 - 0.1 = 0.3\ \text{g}$.</li>
+<li>With the upper surface coated, the lower surface loses $1.8 - 0.1 = 1.7\ \text{g}$.</li>
+<li>Check the total: $0.3 + 1.7 + 0.1 = 2.1\ \text{g}$, matching the uncoated leaf.</li>
+<p>The lower surface loses far more water, which suggests that it has most of the stomata. If microscopy showed no stomata on the upper surface, its 0.3 g loss could be attributed to the cuticle. To compare species' cuticles, you would measure such stomata-free surfaces under identical temperature, humidity, and airflow, and express loss per unit area.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

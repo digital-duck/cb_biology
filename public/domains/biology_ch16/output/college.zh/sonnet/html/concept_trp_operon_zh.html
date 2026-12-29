@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trp Operon | Biology Ch16</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="trp-operon">Trp Operon</h2>
+<p><strong>色氨酸操纵子</strong>（trp operon）是原核生物（如大肠杆菌）中控制色氨酸合成的一组基因。它包括启动子、操纵基因（operator）、前导序列 <em>trpL</em> 和五个结构基因 <em>trpE、D、C、B、A</em>。这五个基因转录成一条多顺反子 mRNA，因此可以同步开启或关闭。</p>
+<p>它属于<strong>可阻遏型</strong>操纵子，通常处于开启状态。调节基因 <em>trpR</em> 编码的阻遏蛋白单独存在时无法结合操纵基因。当色氨酸充足时，色氨酸作为<strong>辅阻遏物</strong>与阻遏蛋白结合并改变其构象，使复合物结合到操纵基因上，阻止 RNA 聚合酶起始转录。色氨酸不足时，它从阻遏蛋白上解离，转录恢复。这是一种负反馈：终产物抑制自身的合成。</p>
+<p>此外还有第二层调控，称为<strong>衰减作用</strong>。<em>trpL</em> 中有两个相邻的色氨酸密码子。色氨酸充足时，核糖体快速通过该处，mRNA 形成终止发夹，转录提前结束；色氨酸缺乏时，核糖体停滞，形成抗终止结构，转录继续。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某突变株的阻遏蛋白不能结合色氨酸。在富含色氨酸的培养基中，该操纵子会怎样？</p>
+<p><strong>分析：</strong></p>
+<li>没有辅阻遏物，阻遏蛋白无法变为活性构象。</li>
+<li>因此它不能结合操纵基因，阻遏作用丧失。</li>
+<li>衰减作用仍然完好，会提前终止大部分转录。</li>
+<p><strong>结论：</strong> 转录起始不再受阻遏，但完整 mRNA 的产量仍低于色氨酸缺乏时的水平。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>判断突变效应时，依次问三个问题：改变的是蛋白质还是 DNA 位点？阻遏蛋白能否结合？该作用是顺式还是反式？</p>
+<p><strong>练习：</strong> 部分二倍体细菌的染色体为 $trpR^-\ trpO^+$，质粒携带 $trpR^+$ 和一套操纵子。色氨酸充足时，染色体上的操纵子能否被阻遏？如果染色体改为 $trpR^+\ trpO^c$（操纵基因组成型突变）呢？</p>
+<p><strong>解答：</strong></p>
+<li>第一种情况：<strong>能</strong>。质粒产生的正常阻遏蛋白可以在细胞内扩散，作用于染色体，即<strong>反式作用</strong>。</li>
+<li>第二种情况：<strong>不能</strong>。$trpO^c$ 使阻遏蛋白无法结合，而质粒上的正常操纵基因不能替代它，因为操纵基因只影响同一 DNA 分子上的基因，即<strong>顺式作用</strong>。质粒上的操纵子则仍可正常被阻遏。</li>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

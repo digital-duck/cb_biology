@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardiac Cycle | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="cardiac-cycle">Cardiac Cycle</h2>
+<p><strong>心动周期</strong>（cardiac cycle）是指心脏完成一次收缩与舒张的全过程。收缩期（systole）心肌收缩、射出血液，舒张期（diastole）心肌舒张、血液充盈。瓣膜的开闭完全由两侧的<strong>压力差</strong>决定，据此可将心室的活动分为以下阶段：</p>
+<p>| 阶段 | 房室瓣 | 半月瓣 | 心室容积 | |---|---|---|---| | 心室充盈（末段有心房收缩） | 开 | 关 | 增大 | | 等容收缩 | 关 | 关 | 不变 | | 心室射血 | 关 | 开 | 减小 | | 等容舒张 | 关 | 关 | 不变 |</p>
+<p>第一心音主要来自房室瓣关闭，标志心室收缩开始；第二心音主要来自半月瓣关闭，标志心室舒张开始。</p>
+<h3 id="例题">例题</h3>
+<p>某人静息心率为 75 次/分，左心室舒张末期容积（EDV）为 120 mL，收缩末期容积（ESV）为 50 mL。求心动周期时长、每搏输出量、射血分数和心输出量。</p>
+<p><strong>解：</strong></p>
+<li>周期时长：$T = 60/75 = 0.8\ \text{s}$</li>
+<li>每搏输出量：$SV = EDV - ESV = 120 - 50 = 70\ \text{mL}$</li>
+<li>射血分数：$EF = SV/EDV = 70/120 \approx 58\%$</li>
+<li>心输出量：$CO = HR \times SV = 75 \times 70 = 5250\ \text{mL/min} = 5.25\ \text{L/min}$</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 静息时（75 次/分），心室收缩期约 0.3 s。运动时心率升至 150 次/分，设收缩期缩短为 0.25 s。舒张期如何变化？有什么后果？</p>
+<p><strong>分析：</strong></p>
+<li>静息时舒张期为 $0.8 - 0.3 = 0.5\ \text{s}$。</li>
+<li>运动时周期为 $60/150 = 0.4\ \text{s}$，舒张期为 $0.4 - 0.25 = 0.15\ \text{s}$。</li>
+<li>收缩期只缩短约 17%，舒张期却缩短了 70%。</li>
+<p><strong>结论：</strong> 心率加快主要“挤占”舒张期。心室充盈时间减少；左心室的冠状动脉血流又主要发生在舒张期，因此心肌的供血时间也随之减少，而此时耗氧量反而增加。健康人运动时，交感神经兴奋使心肌舒张加快、心房收缩增强，有助于维持充盈。但若心率过快，充盈严重不足，每搏输出量会明显下降，心输出量可能不增反降。</p>
+<p><strong>解题要诀：</strong> 遇到心动周期问题，依次判断“哪里压力高 → 哪些瓣膜开或关 → 容积如何变化”；涉及心率时，再检查舒张期是否足够。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

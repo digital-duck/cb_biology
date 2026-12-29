@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,13 +43,33 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="carbohydrate-digestion">Carbohydrate Digestion</h2>
-<p>Carbohydrate digestion is the enzymatic process that converts dietary starches and disaccharides into monosaccharides — single sugar units like glucose, fructose, and galactose — small enough to cross the intestinal lining into the bloodstream. Cells can only absorb and metabolize these single units, so every larger carbohydrate must be dismantled step by step before it becomes usable fuel.</p>
-<p>The first tool in this dismantling process is a single enzyme family called <strong>amylase</strong>, which cleaves the internal bonds of starch (a long chain of glucose units). Amylase appears twice along the digestive tract: salivary amylase begins the job in the mouth, shortening starch into fragments and the two-glucose-unit sugar maltose; this pauses in the acidic stomach, where amylase does not function well; then pancreatic amylase, released into the small intestine, finishes reducing starch to maltose and other short glucose chains.</p>
-<p>The final cleavage happens at the brush border — the finger-like folds lining the small intestine's wall — where a second class of enzymes, the <strong>brush-border disaccharidases</strong>, split any remaining two-sugar unit into its two single sugars. Maltase acts on maltose (from starch), lactase acts on lactose (milk sugar), and sucrase acts on sucrose (table sugar) — three enzymes doing the same job on three different disaccharides. Only after this cleavage can transport proteins carry the sugars into intestinal cells and then into the blood.</p>
-<p>Consider a person eating bread (starch) and drinking milk (lactose). The bread's starch is shortened by amylase into maltose, then finished by the disaccharidase maltase into two glucose molecules. The milk's lactose skips the amylase stage entirely — it is already a disaccharide — and goes straight to the disaccharidase lactase, which yields glucose and galactose. Both pathways converge on the same absorption step but enter the disaccharidase stage from different starting points.</p>
-<p>This structure explains lactose intolerance: if the brush border produces too little lactase, lactose passes undigested into the colon, where bacteria ferment it, causing gas, bloating, and osmotic diarrhea. Because each disaccharidase is a separate, independently functioning protein, a lactase deficiency leaves maltase and sucrase — and therefore starch and sucrose digestion — unaffected. Tracing which enzyme is missing from a given symptom, or predicting which stage a carbohydrate enters, is the core problem-solving skill here.</p>
+<p><strong>Carbohydrate digestion</strong> breaks larger sugar molecules into single sugar units (glucose, fructose, galactose), the forms the small intestine absorbs. The one key idea is <strong>enzymatic hydrolysis</strong>: an enzyme uses a water molecule to split a bond between two sugar units. Each enzyme acts only on particular bonds.</p>
+<p>Starch digestion begins in the mouth, where <strong>salivary amylase</strong> hydrolyzes bonds inside the long chains. Stomach acid inactivates this enzyme. In the small intestine, <strong>pancreatic amylase</strong> continues the job, yielding two-glucose sugars (maltose), three-glucose chains, and short branched fragments. Enzymes on the surface of the intestinal lining finish the process:</p>
+<p>| Enzyme | Acts on | Products | |---|---|---| | Maltase | Maltose | 2 glucose | | Sucrase | Sucrose (table sugar) | glucose + fructose | | Lactase | Lactose (milk sugar) | glucose + galactose | | Isomaltase | Branch-point bonds | glucose |</p>
+<p>Humans lack an enzyme to hydrolyze the bonds in cellulose, so it passes on as fiber.</p>
+<pre class="mermaid">flowchart LR
+    A[Starch] -->|amylase| B[Short glucose chains and branched fragments]
+    B -->|intestinal surface enzymes| C[Glucose]
+    D[Sucrose] -->|sucrase| C
+    D -->|sucrase| E[Fructose]
+    F[Lactose] -->|lactase| C
+    F -->|lactase| G[Galactose]
+    C --> H[Absorption]
+    E --> H
+    G --> H</pre>
+<p><em>Starches and two-unit sugars are hydrolyzed to single units before absorption.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A meal contains one molecule each of sucrose and lactose, plus an unbranched starch fragment of 10 glucose units. How many water molecules are needed for complete digestion, and what is produced?</p>
+<li>Sucrose has 1 bond, so it needs 1 water and yields 1 glucose + 1 fructose.</li>
+<li>Lactose has 1 bond, so it needs 1 water and yields 1 glucose + 1 galactose.</li>
+<li>An unbranched chain of 10 units has 9 bonds, so it needs 9 waters and yields 10 glucose.</li>
+<p><strong>Total:</strong> 11 water molecules, giving 12 glucose, 1 fructose, and 1 galactose.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> After drinking milk, a student has bloating and diarrhea. Rice and table sugar cause no symptoms. Which step has failed?</p>
+<p><strong>Reasoning:</strong> Rice tolerance indicates that starch digestion works. Table sugar tolerance indicates that sucrase works. Milk's main sugar is lactose, so low <strong>lactase</strong> activity is the likely cause. The unsplit lactose stays in the intestine, where it draws in water and is broken down by gut bacteria, producing gas.</p>
+<p><strong>Prediction to test:</strong> Lactose-free milk, in which lactose has already been split, should relieve the symptoms. If it does not, consider another cause, such as a milk protein allergy.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

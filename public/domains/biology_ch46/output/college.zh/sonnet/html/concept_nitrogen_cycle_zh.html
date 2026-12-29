@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nitrogen Cycle | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nitrogen-cycle">Nitrogen Cycle</h2>
+<p><strong>氮循环</strong>是指氮元素在大气、土壤、水体和生物之间不断转化的过程。大气约 78% 是 $\mathrm{N_2}$，但其 $\mathrm{N\equiv N}$ 三键非常稳定，多数生物无法直接利用。氮循环的关键步骤主要由原核生物完成：</p>
+<p>| 过程 | 主要转化 | 执行者与条件 | |---|---|---| | 固氮 | $\mathrm{N_2 \to NH_3}$ | 根瘤菌、蓝细菌等；固氮酶怕氧，且耗能很高 | | 硝化 | $\mathrm{NH_4^+ \to NO_2^- \to NO_3^-}$ | 氨氧化细菌和古菌、亚硝酸氧化细菌（少数细菌可独自完成两步）；需氧 | | 氨化 | 有机氮 $\to \mathrm{NH_3/NH_4^+}$ | 分解者（细菌、真菌） | | 反硝化 | $\mathrm{NO_3^- \to NO_2^- \to NO \to N_2O \to N_2}$ | 反硝化菌；缺氧，通常需要有机碳 |</p>
+<p>植物吸收 $\mathrm{NH_4^+}$ 或 $\mathrm{NO_3^-}$ 合成蛋白质和核酸，氮再沿食物链传递。分析氮循环问题时，先问三点：<strong>氮是什么形态？环境有没有氧？氮会留在原地还是流失？</strong></p>
+<h3 id="例题">例题</h3>
+<p>某农田施用铵态氮肥，含氮 $100\ \mathrm{kg}$。假设全部被硝化，需要消耗多少氧气？产生的酸需要多少 $\mathrm{CaCO_3}$ 中和？</p>
+<p><strong>解：</strong> 硝化总反应为</p>
+$$\mathrm{NH_4^+ + 2O_2 \to NO_3^- + 2H^+ + H_2O}$$
+<p>氮的物质的量为 $100/14 \approx 7.14\ \mathrm{kmol}$。</p>
+<li>耗氧量：$7.14\times2\times32 \approx 457\ \mathrm{kg}$</li>
+<li>产生 $\mathrm{H^+}$：$14.3\ \mathrm{kmol}$</li>
+<li>由 $\mathrm{CaCO_3 + 2H^+ \to Ca^{2+} + CO_2 + H_2O}$，需 $\mathrm{CaCO_3}$ 约 $7.14\times100 = 714\ \mathrm{kg}$</li>
+<p>这说明长期施用铵态氮肥会使土壤酸化。实际所需石灰量还受植物吸收等因素影响。</p>
+<h3 id="解决问题-稻田的氮肥为什么-不见了">解决问题：稻田的氮肥为什么“不见了”？</h3>
+<p><strong>情境：</strong> 农民向淹水稻田表面撒施铵态氮肥，水稻却仍表现缺氮。</p>
+<p><strong>分析：</strong></p>
+<li>水层和表层土含有氧气，$\mathrm{NH_4^+}$ 在此被硝化为 $\mathrm{NO_3^-}$。</li>
+<li>$\mathrm{NO_3^-}$ 带负电，不易被同样以负电荷为主的土壤胶体吸附，因而向下迁移。</li>
+<li>进入缺氧层后，它被反硝化为 $\mathrm{N_2O}$ 和 $\mathrm{N_2}$ 逸出。</li>
+<p><strong>对策：</strong> 将铵态氮肥<strong>深施</strong>到缺氧层，使 $\mathrm{NH_4^+}$ 吸附在土壤颗粒上，减少硝化，从源头上限制反硝化损失。深施还能减少氨挥发。</p>
+<p><strong>举一反三：</strong> 污水处理要去除氨氮，目标恰好相反：应先曝气进行硝化，再在缺氧池中反硝化（必要时补充碳源），让氮以 $\mathrm{N_2}$ 形式离开水体。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

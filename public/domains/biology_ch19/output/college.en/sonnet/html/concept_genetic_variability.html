@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genetic Variability | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="genetic-variability">Genetic Variability</h2>
+<p><strong>Genetic variability</strong> is the diversity of alleles and genotypes within a population. New alleles arise when DNA changes by mutation. Sexual reproduction then reshuffles alleles into new combinations, and individuals arriving from other populations can bring in more. Chance losses of alleles and most kinds of natural selection tend to reduce variability, although some kinds of selection preserve it.</p>
+<p>To measure variability at one gene, biologists can use the proportion of heterozygotes. Recall that under Hardy–Weinberg conditions (a large, randomly mating population with no mutation, migration, or selection), two alleles with frequencies $p$ and $q$ (where $p + q = 1$) give expected genotype frequencies</p>
+$$p^2 + 2pq + q^2 = 1$$
+<p>The expected proportion of heterozygotes, $2pq$, is largest when $p = q = 0.5$.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In a sample of 200 wildflowers, 98 are $RR$ (red), 84 are $Rr$ (pink), and 18 are $rr$ (white).</p>
+<li>Count allele copies: there are $2 \times 200 = 400$.</li>
+<li>Find the frequencies: $p = \dfrac{2(98) + 84}{400} = 0.70$, so $q = 0.30$.</li>
+<li>Calculate the expected proportion of heterozygotes: $2pq = 2(0.70)(0.30) = 0.42$.</li>
+<li>Calculate the observed proportion: $84/200 = 0.42$.</li>
+<p>The observed and expected values match, so this gene shows no evidence of departure from Hardy–Weinberg proportions.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A conservation team compares two populations of a wild cat at the same gene. Population A has $p = 0.5$; Population B has $p = 0.95$. Which is more vulnerable to a new disease if resistance depends on variation at this gene?</p>
+<p><strong>Solve:</strong> For A, $2pq = 2(0.5)(0.5) = 0.50$. For B, $2pq = 2(0.95)(0.05) = 0.095$.</p>
+<p><strong>Interpret:</strong> Population B has far less variability. If the rare allele confers resistance, few individuals carry it, and chance events could eliminate it entirely. Population B is therefore likely at greater risk. However, if the common allele is the resistant one, B could fare well against this particular disease. Low variability mainly limits a population's capacity to respond to <em>unpredictable</em> challenges.</p>
+<p><strong>Management decision:</strong> Introducing unrelated individuals from a genetically different population can raise variability in B. The team should first confirm low diversity across many genes, since one gene may not represent the whole genome.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

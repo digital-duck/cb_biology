@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exotic Species | Biology Ch47</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="exotic-species">Exotic Species</h2>
+<p><strong>外来物种（exotic species）</strong>，又称非本地物种，是指被有意或无意地引入到其并非在其中演化形成的生态系统中的物种。其中能够扩散并造成生态或经济危害的，称为<strong>入侵物种</strong>。因此，外来物种不一定都会入侵，例如许多农作物是外来物种，但通常不会失控。</p>
+<p>外来物种主要通过三种方式威胁本地物种：</p>
+<li><strong>竞争</strong>：争夺食物、光照或栖息地。例如北美的斑马贻贝大量滤食浮游生物。</li>
+<li><strong>捕食</strong>：本地猎物往往缺乏相应的防御行为。例如棕树蛇使关岛多种森林鸟类消失。</li>
+<li><strong>疾病</strong>：引入本地宿主从未接触过的病原体。例如栗疫病菌几乎摧毁了美洲栗。</li>
+<p>入侵成功的常见原因包括：缺少原产地的天敌和寄生者、繁殖快、食性或耐受范围广。</p>
+<h3 id="例题">例题</h3>
+<p>某湖泊引入一种外来鱼，初始数量 $N_0=50$ 条。假设资源充足，种群呈指数增长，内禀增长率 $r=0.8\ \text{年}^{-1}$。5 年后约有多少条？</p>
+<p><strong>解：</strong></p>
+$$N_t=N_0e^{rt}=50\times e^{0.8\times 5}=50\times e^{4}\approx 2730$$
+<p>种群增至初始值的约 55 倍。倍增时间为 $\ln 2/0.8\approx 0.87$ 年，说明早期清除远比后期治理容易。实际中，随着资源减少，增长会放缓，趋向逻辑斯谛增长。</p>
+<h3 id="解决问题-如何判断与应对">解决问题：如何判断与应对</h3>
+<p><strong>情境：</strong> 某湖引入外来鱼后，本地小鱼数量下降。能否断定是外来鱼造成的？</p>
+<li><strong>提出假说</strong>：捕食、竞争或疾病。</li>
+<li><strong>收集证据</strong>：胃内容物中有本地小鱼，支持捕食；两者食物高度重叠且食物有限，支持竞争；病鱼中检出新病原体，支持疾病。</li>
+<li><strong>排除混杂因素</strong>：同期的污染、水温变化或过度捕捞也可能导致下降。应比较有、无外来鱼的相似湖泊，或做围隔实验。</li>
+<li><strong>选择对策</strong>：预防（检疫、清洗船只）通常成本最低；其次是早期发现并清除；种群已广泛建立时，只能长期控制。若考虑引入天敌进行生物防治，必须先检验其专一性。澳大利亚引入的海蟾蜍不仅未能有效控制甘蔗害虫，反而毒害了本地捕食者。</li>
+<p><strong>练习：</strong> 若通过持续捕捞使上述鱼群的年净增长率 $r$ 降为负值，种群会如何变化？（提示：当 $r<0$ 时，$e^{rt}$ 随时间减小，种群逐渐衰退。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch47: Conservation Biology and Biodiversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

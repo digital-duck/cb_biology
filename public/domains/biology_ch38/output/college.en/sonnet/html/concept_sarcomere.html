@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarcomere | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sarcomere">Sarcomere</h2>
+<p>A <strong>sarcomere</strong> is the basic contractile unit of skeletal muscle: the segment of a myofibril running from one <strong>Z disc</strong> to the next. Its organized protein filaments give skeletal muscle its striped appearance.</p>
+<li><strong>Thin filaments</strong>, mainly actin with the regulatory proteins troponin and tropomyosin, are anchored to the Z discs and point inward.</li>
+<li><strong>Thick filaments</strong>, made of myosin, sit in the center, anchored at the <strong>M line</strong>.</li>
+<li>The <strong>A band</strong> spans the full length of the thick filaments.</li>
+<li>The <strong>I band</strong> contains thin filaments only and straddles a Z disc.</li>
+<li>The <strong>H zone</strong> is the central region of the A band containing thick filaments only.</li>
+<p>According to the <strong>sliding filament model</strong>, myosin heads bind actin and use energy from ATP to pull the thin filaments toward the M line. The sarcomere shortens, but the filaments themselves keep essentially the same length.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A sarcomere is $2.4\ \mu\text{m}$ long, with thick filaments of $1.6\ \mu\text{m}$ and thin filaments of $1.0\ \mu\text{m}$ each. Find the band widths before and after it contracts to $2.0\ \mu\text{m}$, treating Z discs as having negligible width.</p>
+<li><strong>A band</strong> = thick filament length</li>
+<li><strong>Total I band</strong> (two half-bands per sarcomere) = sarcomere length − A band</li>
+<li><strong>H zone</strong> = sarcomere length − $2 \times$ thin filament length</li>
+<li><strong>Overlap in each half</strong> = thin filament length − half the total I band</li>
+<p>| Measurement ($\mu$m) | Before | After | |---|---|---| | A band | 1.6 | 1.6 | | Total I band | 0.8 | 0.4 | | H zone | 0.4 | 0 | | Overlap per half | 0.6 | 0.8 |</p>
+<p>The I band and H zone narrow and overlap increases, while the A band stays constant.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem 1:</strong> A muscle fiber $4.8\ \text{cm}$ long has sarcomeres $2.4\ \mu\text{m}$ long. How much does the fiber shorten if each sarcomere contracts to $2.0\ \mu\text{m}$?</p>
+<p>The number of sarcomeres in series along each myofibril is</p>
+$$N = \frac{48{,}000\ \mu\text{m}}{2.4\ \mu\text{m}} = 20{,}000$$
+<p>Total shortening is $20{,}000 \times 0.4\ \mu\text{m} = 8{,}000\ \mu\text{m} = 0.8\ \text{cm}$. Tiny movements add up to a visible one.</p>
+<p><strong>Problem 2:</strong> The same sarcomere is stretched to $3.8\ \mu\text{m}$. Can it generate active force?</p>
+<p>The thick and thin filaments can overlap only if the sarcomere is shorter than $1.6 + 2(1.0) = 3.6\ \mu\text{m}$. At $3.8\ \mu\text{m}$, a gap separates them, so myosin heads cannot reach actin and <strong>no active force</strong> is produced. This reasoning explains the <strong>length–tension relationship</strong>: force is greatest at intermediate lengths, where many myosin heads can bind, and declines when the sarcomere is overstretched or excessively compressed.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

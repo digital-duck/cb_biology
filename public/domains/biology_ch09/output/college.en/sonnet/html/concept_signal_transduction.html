@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="signal-transduction">Signal Transduction</h2>
-<p><strong>Definition.</strong> Signal transduction is the process by which a cell converts an extracellular signal—a hormone, neurotransmitter, or growth factor—into an intracellular response, without the signaling molecule itself ever entering the cell. Most signals bind to a receptor embedded in the plasma membrane, triggering a chain of molecular events inside the cytoplasm that ultimately changes the cell's behavior: activating an enzyme, opening an ion channel, or switching on a gene. The key idea is relay and amplification—a single receptor-binding event can be converted into thousands of downstream molecular changes, allowing a faint signal to produce a large, fast, and reversible effect.</p>
-<p><strong>Worked example.</strong> Consider a liver cell responding to the hormone epinephrine ("fight or flight"). Epinephrine binds a G-protein-coupled receptor (GPCR) on the cell surface. This activates a G-protein, which in turn activates the enzyme adenylyl cyclase. That enzyme converts ATP into cyclic AMP (cAMP), a small diffusible "second messenger." Rising cAMP activates protein kinase A (PKA), which attaches phosphate groups to target enzymes, ultimately switching on glycogen phosphorylase—the enzyme that breaks glycogen into glucose. Trace the amplification: one hormone molecule activates one receptor, but that receptor can activate many G-proteins, each G-protein can activate adenylyl cyclase to produce many cAMP molecules, and each PKA molecule can phosphorylate many enzyme targets. A single hormone-binding event can thus liberate hundreds of thousands of glucose molecules within seconds—far faster than could occur if the hormone had to enter the cell and act directly.</p>
-<p><strong>Problem-solving application.</strong> Signal transduction pathways are the primary targets of many drugs, because disrupting one step anywhere in the chain blocks the entire downstream response. Suppose a pharmacologist wants to reduce excessive glucose release in a patient. They could design a molecule that blocks the receptor (a beta-blocker), inhibits adenylyl cyclase, or degrades cAMP faster (a phosphodiesterase inhibitor)—each intervention point exploits the multistep, amplifying structure of the pathway. Understanding <em>where</em> in a cascade a drug or mutation acts, and whether it affects a step before or after the amplification stages, lets you predict whether the effect on the cell will be modest or dramatic—a reasoning skill directly transferable to analyzing cancer-driving mutations in growth-factor signaling pathways.</p>
+<p><strong>Signal transduction</strong> is the process by which a cell converts an external signal into an internal molecular response. Many signaling molecules, such as peptide hormones, cannot cross the plasma membrane. Instead, the molecule binds a receptor protein that spans the membrane and changes the receptor's shape or clustering. That change alters the receptor's cytoplasmic side, so <em>information</em> crosses the membrane even though the signaling molecule does not.</p>
+<p>Inside the cell, proteins and small molecules relay the message, often amplifying it along the way. The signal must also be switched off, or the response would continue after it is no longer needed.</p>
+<h3 id="worked-example-epinephrine-in-a-liver-cell">Worked Example: Epinephrine in a Liver Cell</h3>
+<p>The hormone epinephrine binds the β-adrenergic receptor on the cell surface. The receptor changes shape and causes an attached relay protein, $G_{\alpha s}$, to release GDP and bind GTP, which turns it on. Active $G_{\alpha s}$ stimulates the enzyme adenylyl cyclase, which converts ATP to cyclic AMP (cAMP). cAMP then activates an enzyme called protein kinase A (PKA), which adds phosphate groups to other proteins, leading to glycogen breakdown. To switch off, $G_{\alpha s}$ hydrolyzes its GTP back to GDP.</p>
+<p>Suppose one receptor activates 20 $G_{\alpha s}$ proteins, each activates one adenylyl cyclase, and each cyclase makes 500 cAMP before shutting off. The yield is</p>
+$$20 \times 500 = 10{,}000 \text{ cAMP}$$
+<p>Each inactive PKA needs 4 cAMP to release its 2 catalytic subunits, so this could free up to</p>
+$$\frac{10{,}000}{4} \times 2 = 5{,}000 \text{ active subunits}$$
+<p>This is an upper limit, since some cAMP is degraded before reaching PKA. Amplification occurs from receptor to $G_{\alpha s}$ and from cyclase to cAMP, but not at the one-to-one step between $G_{\alpha s}$ and cyclase.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A mutation prevents $G_{\alpha s}$ from hydrolyzing GTP. Would a drug that blocks the β-adrenergic receptor stop the excess cAMP production?</p>
+<p><strong>Strategy:</strong> Locate the defect in the pathway, then ask whether the drug acts upstream or downstream of it.</p>
+<p><strong>Solution:</strong> No. Once $G_{\alpha s}$ binds GTP, it stays active because its "off switch" is broken. Blocking the receptor can reduce <em>new</em> activation, but it cannot inactivate $G_{\alpha s}$ proteins that are already on. An effective treatment must act at or below the defect, such as by inhibiting adenylyl cyclase or PKA.</p>
+<p>Cholera toxin produces this kind of defect in intestinal cells. The resulting high cAMP drives chloride secretion, and water follows, causing severe diarrhea.</p>
+<p><strong>Try it:</strong> How would a drug that inhibits the enzyme that degrades cAMP affect the duration of epinephrine's signal?</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

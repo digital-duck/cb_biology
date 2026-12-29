@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endocytosis | Biology Ch05</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endocytosis">Endocytosis</h2>
+<p><strong>胞吞作用</strong>（endocytosis）是细胞将颗粒或液体摄入细胞内的过程：质膜向内凹陷，包住胞外物质，再缢断形成囊泡。它属于需要消耗能量的主动运输（常称“批量运输”）。被摄入的物质始终由膜包裹，并没有直接穿过脂双层，因此大分子甚至整个细菌都能进入细胞。</p>
+<p>胞吞主要有三种类型：</p>
+<p>| 类型 | 摄入对象 | 特异性 | 实例 | |---|---|---|---| | 吞噬作用 | 大颗粒 | 通常由受体识别触发 | 巨噬细胞吞噬细菌 | | 胞饮作用 | 液体及其中溶质 | 基本无选择性 | 多数细胞持续摄取胞外液 | | 受体介导的胞吞 | 特定配体 | 高 | 细胞摄取低密度脂蛋白（LDL） |</p>
+<h3 id="例题解析-细胞如何摄取胆固醇">例题解析：细胞如何摄取胆固醇</h3>
+<p>血液中的胆固醇主要装载在 LDL 颗粒中，其摄取步骤如下：</p>
+<li>LDL 与质膜上的 LDL 受体结合。</li>
+<li>受体聚集在网格蛋白包被的小窝处，膜向内凹陷。</li>
+<li>发动蛋白（dynamin）水解 GTP，使囊泡从质膜上缢断。</li>
+<li>囊泡脱去包被，与内体融合；内体的酸性环境使 LDL 与受体分离。</li>
+<li>受体返回质膜循环利用，LDL 则在溶酶体中被降解，释放出胆固醇。</li>
+<p><strong>问题：</strong> 若某人的 LDL 受体基因突变，使受体无法结合 LDL，会发生什么？</p>
+<p><strong>分析：</strong> 第 1 步受阻，细胞难以摄入 LDL，LDL 便滞留并积累在血液中，增加动脉粥样硬化的风险。这正是家族性高胆固醇血症的常见病因。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：</strong> 研究者用药物阻断细胞的 ATP 合成后，发现 $\text{O}_2$ 仍能进入细胞，而细菌的吞噬几乎停止。为什么？</p>
+<p><strong>思路：</strong> $\text{O}_2$ 顺浓度梯度简单扩散，不需要细胞供能；吞噬则需要肌动蛋白重排来伸出伪足，依赖 ATP。判断运输方式时，可先问两点：是否需要能量？是否形成囊泡？</p>
+<p><strong>问题二：</strong> 某巨噬细胞每分钟通过胞吞内化约 3% 的质膜。内化相当于全部质膜面积的膜，大约需要多久？细胞为何没有迅速缩小？</p>
+<p><strong>思路：</strong></p>
+$$t \approx \frac{100\%}{3\%/\text{min}} \approx 33\ \text{min}$$
+<p>细胞大小基本不变，是因为胞吐作用和膜循环不断把膜送回表面，补偿胞吞移走的部分。由此可推断：如果胞吐受阻而胞吞暂时继续，质膜面积将会减小。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch5: Structure and Function of Plasma Membranes (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

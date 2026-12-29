@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxon | Biology Ch20</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="taxon">Taxon</h2>
+<p><strong>Taxon</strong>（分类单元，复数 taxa）是生物分类系统中任何一个被命名的类群。它可以很大，如动物界（Animalia）；也可以很小，如灰狼这一物种（<em>Canis lupus</em>）。</p>
+<p>需要区分两个容易混淆的概念：</p>
+<li><strong>分类阶元（rank）</strong>是层级的名称，如"科""属""种"，相当于一个空的"格子"。</li>
+<li><strong>分类单元（taxon）</strong>是填入格子的具体生物类群，如"犬科""犬属"。</li>
+<p>因此，"科"是阶元，"犬科（Canidae）"才是一个 taxon。常用阶元从大到小依次为：域、界、门、纲、目、科、属、种。层级越低，所含生物的种类通常越少，亲缘关系越近。</p>
+<p>现代分类学还希望每个 taxon 是一个<strong>单系群</strong>（monophyletic group），即包含一个共同祖先及其<strong>全部</strong>后代。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong>灰狼（<em>Canis lupus</em>）、赤狐（<em>Vulpes vulpes</em>）和狮（<em>Panthera leo</em>）中，哪两者亲缘关系更近？</p>
+<p><strong>第一步：</strong>列出各自所属的分类单元。</p>
+<p>| 阶元 | 灰狼 | 赤狐 | 狮 | |---|---|---|---| | 纲 | 哺乳纲 | 哺乳纲 | 哺乳纲 | | 目 | 食肉目 | 食肉目 | 食肉目 | | 科 | 犬科 | 犬科 | 猫科 | | 属 | 犬属 | 狐属 | 豹属 |</p>
+<p><strong>第二步：</strong>找出每一对生物共享的最低阶元 taxon。灰狼与赤狐同属犬科；灰狼与狮最低只共享食肉目。</p>
+<p><strong>结论：</strong>灰狼与赤狐亲缘关系更近。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境：</strong>传统的"爬行纲"包括龟、蜥蜴、蛇和鳄，但不包括鸟类。系统发育证据表明，鳄与鸟的亲缘关系比鳄与蜥蜴更近。传统的爬行纲是单系群吗？</p>
+<p><strong>分析思路：</strong></p>
+<li>找出该类群所有成员的最近共同祖先。</li>
+<li>检查这个祖先的后代是否都在类群内。</li>
+<li>鸟类也是该祖先的后代，却被排除在外。</li>
+<p><strong>答案：</strong>不是。传统爬行纲是<strong>并系群</strong>（paraphyletic group）。若要使它成为单系群，就必须把鸟类纳入其中。</p>
+<p>这说明 taxon 并非一成不变的标签，而是关于亲缘关系的<strong>科学假说</strong>。当 DNA 序列或化石提供新证据时，分类单元的范围和名称都可能修订。</p>
+<p><strong>自测：</strong>"属"和"豹属"哪一个是 taxon？如果两种生物同科但不同属，它们是否一定同目？（答案：豹属；是，因为分类层级是嵌套的。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch20: Phylogenies and the History of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

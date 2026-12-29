@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensory Coding | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="感觉编码">感觉编码</h2>
+<p><strong>定义</strong> 感觉编码（sensory coding）是指感受器和传入神经用电活动表示刺激的四个属性：类型、部位、强度和持续时间。单个动作电位遵循“全或无”原则，幅度不随刺激增强而增大，因此信息必须靠“哪些纤维放电、放电多快、何时放电”来传递。</p>
+<li><strong>类型（模态）</strong>：由被激活的感受器及其通路决定，称为“标记线路”。例如，按压眼球也会“看到”光斑，因为视觉通路无论因何兴奋，都被脑解读为光。</li>
+<li><strong>部位</strong>：由感受野和通路在皮层的投射位置决定。感受野越小、重叠排布越密，定位越精细；侧抑制可进一步增强边界对比。</li>
+<li><strong>强度</strong>：靠<strong>频率编码</strong>（刺激越强，放电频率越高）和<strong>群体编码</strong>（刺激越强，募集的纤维越多）。</li>
+<li><strong>持续时间</strong>：慢适应感受器在刺激期间持续放电；快适应感受器主要在刺激开始和撤除时放电，擅长报告变化。</li>
+<pre class="mermaid">flowchart LR
+    S["刺激"] --> R["感受器与传入纤维"]
+    R --> A["类型：哪条通路兴奋"]
+    R --> B["部位：哪个感受野兴奋"]
+    R --> C["强度：放电频率与纤维数目"]
+    R --> D["持续时间：放电时程与适应"]
+    A --> N["中枢整合与知觉"]
+    B --> N
+    C --> N
+    D --> N</pre>
+<p><em>图：传入活动从四个方面编码刺激，再由中枢整合为知觉。</em></p>
+<p><strong>例题</strong> 对指尖某一压力感受器施加持续 2 s 的压力。轻压时记录到 20 个动作电位，且均匀分布在 2 s 内；重压时记录到 80 个，同时邻近纤维也开始放电。请分析编码方式。</p>
+<p><strong>解</strong>：平均频率分别为</p>
+$$f_{轻}=\frac{20}{2\ \text{s}}=10\ \text{Hz},\qquad f_{重}=\frac{80}{2\ \text{s}}=40\ \text{Hz}$$
+<p>频率升至 4 倍，属于频率编码；邻近纤维加入，属于群体编码。放电贯穿整个刺激期，说明它是慢适应感受器。注意：频率升至 4 倍并不意味着压力或主观感受也恰好是 4 倍，因为两者不一定呈线性关系。</p>
+<p><strong>解题应用</strong> 分析此类问题时，可依次追问：哪条通路兴奋？感受野在哪里？频率和纤维数如何变化？放电是否适应？</p>
+<p><strong>练习</strong>：戴上手表几分钟后便不再察觉它，但移动表带时又能感觉到。为什么？</p>
+<p><strong>分析</strong>：表带位置不变时，快适应触觉感受器很快减少或停止放电；表带移动产生新的变化，使它们再次放电。中枢对无关的持续输入进行过滤，也会减弱知觉。因此，“感觉不到”并不等于“刺激消失”。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

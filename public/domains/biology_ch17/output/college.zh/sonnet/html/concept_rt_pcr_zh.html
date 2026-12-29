@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rt Pcr | Biology Ch17</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="rt-pcr">Rt Pcr</h2>
+<p><strong>逆转录聚合酶链式反应（RT-PCR）</strong>是以 RNA 为起始模板的 PCR 技术。常规 PCR 使用的 DNA 聚合酶（如 Taq 酶）不能有效地以 RNA 为模板，因此需要先由<strong>逆转录酶</strong>将 RNA 转成<strong>互补 DNA（cDNA）</strong>，再对目标片段进行扩增。它常用于检测基因是否表达，以及检测流感病毒等 RNA 病毒。</p>
+<p>反应分为两个阶段：</p>
+<li><strong>逆转录</strong>：引物结合 RNA，逆转录酶合成第一链 cDNA。引物可选 oligo(dT)（结合 mRNA 的 poly-A 尾）、随机引物或基因特异性引物。</li>
+<li><strong>PCR 扩增</strong>：经变性、退火、延伸的反复循环，使目标序列呈指数增长。</li>
+<p>注意，“RT”指逆转录，不是“实时”（real-time）。实时定量的版本通常写作 RT-qPCR。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问</strong>：某 RNA 片段为 5′-AUGGCUUAC-3′。写出第一链 cDNA；若得到 1000 个双链 DNA 分子后，又经过 30 个理想循环，会有多少个分子？</p>
+<p><strong>解</strong>：cDNA 与 RNA 互补且反向平行，并用 T 代替 U，因此第一链 cDNA 为 <strong>5′-GTAAGCCAT-3′</strong>。</p>
+<p>理想情况下每个循环数量加倍：</p>
+$$N = N_0 \times 2^n = 1000 \times 2^{30} \approx 1.07 \times 10^{12}$$
+<p>实际扩增效率低于 100%，后期还会因试剂消耗等原因进入平台期。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境一：比较表达量。</strong> 在 RT-qPCR 中，$C_t$ 值是荧光信号超过阈值时的循环数，起始模板越多，$C_t$ 越小。样本甲的 $C_t = 22$，样本乙的 $C_t = 25$。若两者 RNA 投入量、逆转录效率和阈值相同，且扩增效率均为 100%，则甲的目标 RNA 量约为乙的</p>
+$$2^{25-22} = 8 \text{ 倍}$$
+<p>实际实验中，通常还要用稳定表达的内参基因校正上样差异。</p>
+<p><strong>情境二：排查基因组 DNA 污染。</strong> 某引物对分别位于两个外显子上，中间隔着一个 900 bp 的内含子。由 cDNA 扩增的产物为 200 bp。如果电泳还出现 1100 bp 条带，应如何解释？</p>
+<p><strong>分析</strong>：成熟 mRNA 已剪去内含子，而基因组 DNA 仍保留它，所以 1100 bp 条带（$200 + 900$）提示样本可能混有基因组 DNA（也可能来自未剪接的前体 mRNA）。可设置<strong>无逆转录酶对照（−RT）</strong>加以区分：若该对照仍出现条带，说明存在 DNA 污染，应使用 DNase 处理 RNA 样本后重新实验。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

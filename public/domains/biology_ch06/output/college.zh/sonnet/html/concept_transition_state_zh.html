@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transition State | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="过渡态">过渡态</h2>
+<p><strong>过渡态</strong>（transition state，记作 ‡）是反应路径上从底物到产物之间能量最高的状态。此时旧键部分断裂，新键部分形成，结构极不稳定，寿命约为一次键振动的时间（约 $10^{-13}$ 秒），无法分离出来。它不同于<strong>中间体</strong>：中间体位于能量曲线的“谷底”，过渡态则位于“峰顶”。</p>
+<p>过渡态与底物的自由能之差称为活化自由能 $\Delta G^{\ddagger}$。$\Delta G^{\ddagger}$ 越大，反应越慢。酶通过更紧密地结合过渡态（相对于底物）来降低 $\Delta G^{\ddagger}$，从而加快反应，但不改变反应的总自由能变 $\Delta G$。</p>
+<h3 id="例题">例题</h3>
+<p>某酶在 298 K 下使 $\Delta G^{\ddagger}$ 降低 34.2 kJ/mol，反应加快多少倍？</p>
+<p>假设指前因子不变，则 $k \propto e^{-\Delta G^{\ddagger}/RT}$，其中 $RT \approx 2.48$ kJ/mol：</p>
+$$\frac{k_{\text{酶}}}{k_{\text{无酶}}} = e^{34.2/2.48} \approx e^{13.8} \approx 1\times10^{6}$$
+<p>即加快约一百万倍。在室温下，$\Delta G^{\ddagger}$ 每降低约 5.7 kJ/mol，速率就提高约 10 倍。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题一：读能量图。</strong> 某两步反应各状态的自由能（kJ/mol）依次为：底物 0、过渡态一 +60、中间体 +20、过渡态二 +75、产物 −15。哪一步是决速步？</p>
+<p><strong>分析：</strong> 两步各自的能垒为 60 和 $75-20=55$。只比较这两个数，容易误选第一步。若中间体能迅速退回底物，应找整条路径上的最高点，即过渡态二。因此第二步是决速步，总有效能垒为 75 kJ/mol，总 $\Delta G=-15$ kJ/mol。</p>
+<p><strong>问题二：设计抑制剂。</strong> 脯氨酸消旋酶的过渡态中，α-碳接近平面构型。底物类似物和平面形的吡咯-2-甲酸，哪个抑制效果可能更好？</p>
+<p><strong>分析：</strong> 应选吡咯-2-甲酸。它模拟过渡态的形状，能利用酶对过渡态的额外结合力。实验中，它与酶的结合比脯氨酸紧约 160 倍，相当于多出 $RT\ln160 \approx 12.6$ kJ/mol 的结合自由能。这类<strong>过渡态类似物</strong>是药物设计的重要思路，例如流感药物奥司他韦的设计就借鉴了神经氨酸酶的过渡态结构。</p>
+<p><strong>解题要点：</strong> 先找能量最高点，再分清过渡态与中间体；分析酶或抑制剂时，关键要问：它稳定了哪一种结构？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life Table | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="life-table">Life Table</h2>
+<p><strong>生命表</strong>（life table）把一个种群按年龄分组，逐组列出存活数、死亡率和预期寿命。追踪同一批个体从出生到全部死亡而编制的表，称为同生群生命表。核心各列如下：</p>
+<li>$n_x$：活到年龄 $x$ 开始时的个体数</li>
+<li>$d_x=n_x-n_{x+1}$：该年龄段内的死亡数</li>
+<li>$q_x=d_x/n_x$：年龄别死亡率</li>
+<li>$l_x=n_x/n_0$：从出生存活到年龄 $x$ 的比例</li>
+<li>$e_x$：活到年龄 $x$ 的个体平均还能活多久</li>
+<p>计算 $e_x$ 时，先求各年龄段的平均存活数 $L_x=(n_x+n_{x+1})/2$（假设死亡在段内均匀分布），再从该年龄累加到最后得 $T_x$，最后计算 $e_x=T_x/n_x$。</p>
+<h3 id="例题">例题</h3>
+<p>追踪某种小型动物的 1000 个新生个体，年龄单位为年：</p>
+<p>| $x$ | $n_x$ | $d_x$ | $q_x$ | $l_x$ | $L_x$ | $T_x$ | $e_x$ | |---|---|---|---|---|---|---|---| | 0 | 1000 | 400 | 0.40 | 1.0 | 800 | 1500 | 1.50 | | 1 | 600 | 300 | 0.50 | 0.6 | 450 | 700 | 1.17 | | 2 | 300 | 200 | 0.67 | 0.3 | 200 | 250 | 0.83 | | 3 | 100 | 100 | 1.00 | 0.1 | 50 | 50 | 0.50 |</p>
+<p>以 1 龄为例：$T_1=450+200+50=700$，故 $e_1=700/600\approx1.17$ 年。注意 $q_x$ 的分母是该年龄段开始时的存活数，而不是最初的 1000。</p>
+<h3 id="解题应用-应优先保护哪个年龄段">解题应用：应优先保护哪个年龄段？</h3>
+<p>设 1、2、3 龄个体平均产雌性后代数 $m_x$ 分别为 1、2、1（只计雌性，上表视为雌性个体）。净增殖率为</p>
+$$R_0=\sum l_x m_x=0.6(1)+0.3(2)+0.1(1)=1.3$$
+<p>$R_0>1$，表明每一世代种群约增长为原来的 1.3 倍。</p>
+<p>现有两个保护方案，各能把某一阶段的存活率提高 0.1，其他阶段的存活率和繁殖力不变：</p>
+<p><strong>方案甲（保护幼体）</strong>：0 龄存活率由 0.6 升至 0.7。此后的 $l_x$ 全部按比例提高：</p>
+$$R_0=1.3\times\frac{0.7}{0.6}\approx1.52$$
+<p><strong>方案乙（保护 2 龄个体）</strong>：2 龄存活率由 $1/3$ 升至约 0.433。只有 $l_3$ 改变，变为 $0.3\times0.433=0.13$：</p>
+$$R_0=0.6+0.6+0.13=1.33$$
+<p>因此应选方案甲：早期存活率的改善会影响之后所有的繁殖机会。但这一结论取决于具体的 $l_x$ 和 $m_x$ 数据；对寿命长、成熟晚的物种（如海龟），保护较大的个体可能更有效。解此类题时，应先找出哪些 $l_x$ 会改变，再重新计算 $R_0$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

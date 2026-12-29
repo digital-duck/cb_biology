@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reaction Center | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="reaction-center">Reaction Center</h2>
+<p><strong>反应中心</strong>（reaction center）是光系统中把光能转化为化学能的部位。其核心是一对特殊的叶绿素 a 分子（special pair），周围由蛋白质和电子受体固定。天线色素吸收光子后，将<strong>能量</strong>（而非电子）逐步传给这对叶绿素，使其进入激发态 $P^<em>$。随后 $P^</em>$ 把一个高能<strong>电子</strong>交给初级电子受体 $A$，自身被氧化：</p>
+$$P \xrightarrow{\text{光能}} P^*,\qquad P^* + A \rightarrow P^+ + A^-$$
+<p>这一步称为<strong>光化学反应</strong>（photoact）。$P^+$ 必须从电子供体处补回电子，才能进行下一次反应。</p>
+<p>光系统 II（PSII）的反应中心称为 P680，光系统 I（PSI）的称为 P700，数字表示其吸收峰波长（nm）。$P680^+$ 的电子最终来自水，$P700^+$ 的电子来自质体蓝素。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> 1 mol 波长为 680 nm 的光子携带多少能量？</p>
+<p><strong>解：</strong></p>
+$$E=\frac{N_Ahc}{\lambda}=\frac{(6.022\times10^{23})(6.626\times10^{-34})(2.998\times10^{8})}{680\times10^{-9}}\approx 1.76\times10^{5}\ \text{J/mol}$$
+<p>即约 $176\ \text{kJ/mol}$。波长越短，光子能量越高。因此，吸收 650 nm 光的叶绿素 b 可以顺利地把能量传给 P680，多余的少量能量以热的形式散失。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题 1：</strong> 释放 1 分子 $O_2$，两个光系统的反应中心至少共需多少次光化学反应？</p>
+<p><strong>分析：</strong> 由 $2H_2O \rightarrow O_2 + 4H^+ + 4e^-$ 可知，需要转移 4 个电子。每次光化学反应只送出 1 个电子，而每个电子要依次经过 PSII 和 PSI，所以共需 $4\times2=8$ 次，即理论上至少吸收 8 个光子。</p>
+<p><strong>问题 2：</strong> 除草剂 DCMU 阻断电子从 PSII 流向质体醌。持续光照下，P680 和 P700 会怎样？</p>
+<p><strong>分析：</strong> 沿电子传递链分别考察上下游。</p>
+<li><strong>PSII：</strong> 电子受体保持还原状态，无法继续接收电子。P680 即使被激发，也不能完成有效的电荷分离，吸收的能量多以荧光和热释放，放氧随之停止。</li>
+<li><strong>PSI：</strong> P700 仍能把电子交出去，但得不到来自 PSII 的补充，因此逐渐积累为 $P700^+$（环式电子传递可返还一部分电子）。</li>
+<p><strong>解题要点：</strong> 分析反应中心时，依次追问三点：能量从哪里来？电子交给谁？空缺由谁填补？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

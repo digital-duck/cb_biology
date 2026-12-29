@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calvin Cycle | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="calvin-cycle-卡尔文循环">Calvin Cycle（卡尔文循环）</h2>
+<p><strong>定义</strong>：卡尔文循环是光合作用的暗反应（不依赖光的反应），发生在叶绿体基质中。它利用光反应提供的 ATP 和 NADPH，把大气中的 CO₂ 转化为糖类。"不依赖光"不等于"在黑暗中进行"：它依赖光反应的产物，部分关键酶还需经光激活。</p>
+<p>循环分三个阶段：</p>
+<li><strong>羧化</strong>：Rubisco 酶催化 CO₂ 与五碳糖 RuBP 结合，生成的不稳定六碳中间体立即裂解为两分子 3-磷酸甘油酸（3-PGA）。</li>
+<li><strong>还原</strong>：3-PGA 消耗 ATP 和 NADPH，被还原为甘油醛-3-磷酸（G3P）。</li>
+<li><strong>再生</strong>：大部分 G3P 消耗 ATP，重新生成 RuBP。</li>
+<pre class="mermaid">flowchart LR
+    A["3 CO₂"] --> B["羧化（Rubisco）"]
+    R["3 RuBP（五碳）"] --> B
+    B --> P["6 个 3-PGA（三碳）"]
+    P -->|"6 ATP + 6 NADPH"| G["6 个 G3P"]
+    G -->|"5 个 G3P"| X["再生"]
+    X -->|"消耗 3 ATP"| R
+    G -->|"1 个 G3P"| S["合成葡萄糖等糖类"]</pre>
+<p><em>图示：固定 3 分子 CO₂ 时卡尔文循环的物质流向。</em></p>
+<p>总反应可写为：</p>
+$$3\,\text{CO}_2 + 9\,\text{ATP} + 6\,\text{NADPH} \rightarrow \text{G3P} + 9\,\text{ADP} + 6\,\text{NADP}^+ + 8\,\text{P}_i$$
+<p>（为简洁省略了 H₂O 和 H⁺。）</p>
+<h3 id="例题">例题</h3>
+<p><strong>问</strong>：合成 1 分子葡萄糖需要多少 CO₂、ATP 和 NADPH？</p>
+<p><strong>解</strong>：葡萄糖含 6 个碳，故需固定 6 个 CO₂，即上述反应进行两轮，生成 2 个 G3P。因此需要 <strong>6 CO₂、18 ATP、12 NADPH</strong>。</p>
+<p><strong>检验碳守恒</strong>：6 个 RuBP（30 碳）加 6 个 CO₂（6 碳）得 12 个 G3P（36 碳）。其中 2 个输出（6 碳），其余 10 个（30 碳）再生出 6 个 RuBP。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：正在进行光合作用的藻类突然被移到黑暗中，短时间内 3-PGA 和 RuBP 的含量如何变化？</p>
+<p><strong>分析思路</strong>：先找出哪些步骤需要光反应产物。</p>
+<li>黑暗使 ATP 和 NADPH 迅速减少。</li>
+<li>3-PGA 的还原受阻，但羧化本身不消耗二者，短期内仍可进行，因此 <strong>3-PGA 积累</strong>。</li>
+<li>RuBP 继续被羧化消耗，再生却因缺少 ATP 和 G3P 而受阻，因此 <strong>RuBP 下降</strong>。</li>
+<p>（实际上 Rubisco 等酶在黑暗中也会逐渐失活，上述推断描述的是最初的瞬时变化。）</p>
+<p><strong>举一反三</strong>：如果光照不变，但突然切断 CO₂ 供应呢？此时羧化受阻，应得出相反结果：RuBP 积累，3-PGA 下降。解此类题的关键是分清每种物质的"来源"与"去路"，再判断哪一端被切断。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

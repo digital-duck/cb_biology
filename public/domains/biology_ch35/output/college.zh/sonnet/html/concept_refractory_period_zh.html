@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refractory Period | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="refractory-period">Refractory Period</h2>
+<p><strong>不应期</strong>（refractory period）是指神经元产生一次动作电位后，短时间内难以或无法再次放电的时期。它分为两个阶段：</p>
+<p>| 阶段 | 能否再次放电 | 主要原因 | |---|---|---| | <strong>绝对不应期</strong> | 无论刺激多强都不能 | 电压门控 $\text{Na}^+$ 通道已开放或处于失活状态 | | <strong>相对不应期</strong> | 可以，但需要更强的刺激 | 仅部分 $\text{Na}^+$ 通道恢复；部分 $\text{K}^+$ 通道仍开放，膜可能超极化 |</p>
+<p>关键在于：失活的 $\text{Na}^+$ 通道必须等膜电位复极化后，才能回到“关闭但可开放”的状态。</p>
+<p>不应期有两个重要功能：一是限制放电频率；二是保证动作电位在轴突上<strong>单向传导</strong>，因为刚兴奋过的膜段暂时不能被重新激活。</p>
+<h3 id="例题">例题</h3>
+<p>某神经元的绝对不应期为 $1\ \text{ms}$，随后的相对不应期为 $4\ \text{ms}$。求：(1) 理论最大放电频率；(2) 若刺激强度仅等于静息时的阈值，最大频率约为多少？</p>
+<p><strong>解：</strong></p>
+<p>(1) 极强的刺激可以在绝对不应期刚结束时就引发下一次动作电位，因此</p>
+$$f_{\max}=\frac{1}{1\times10^{-3}\ \text{s}}=1000\ \text{Hz}$$
+<p>(2) 阈强度刺激必须等相对不应期也结束，即间隔 $1+4=5\ \text{ms}$：</p>
+$$f=\frac{1}{5\times10^{-3}\ \text{s}}=200\ \text{Hz}$$
+<p>可见在一定范围内，<strong>刺激越强，放电频率越高</strong>。神经元正是用频率（而不是动作电位的幅度）来编码刺激强度。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某药物延缓 $\text{Na}^+$ 通道从失活中恢复，使绝对不应期从 $1\ \text{ms}$ 延长到 $2.5\ \text{ms}$。现每隔 $2\ \text{ms}$ 给予一次强刺激（假设只要处于相对不应期，该刺激就足以引发放电）。用药前后的放电频率各是多少？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>用药前：</strong> $2\ \text{ms} > 1\ \text{ms}$，每次刺激都有效，频率为 $500\ \text{Hz}$。</li>
+<li><strong>用药后：</strong> 设 $t=0$ 时放电。$t=2\ \text{ms}$ 的刺激落在绝对不应期内，无效；$t=4\ \text{ms}$ 的刺激有效。</li>
+<li><strong>结论：</strong> 每两次刺激只引发一次放电，频率降为 $250\ \text{Hz}$。</li>
+<p><strong>延伸思考：</strong> 一些抗癫痫药和局部麻醉药正是作用于 $\text{Na}^+$ 通道，并对频繁放电的神经元抑制更明显。解这类题时，先判断刺激落在哪个阶段，再判断强度是否足够。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thermoregulation | Biology Ch33</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="体温调节">体温调节</h2>
+<p><strong>体温调节</strong>（thermoregulation）是生物体把体温维持在适宜范围内的过程。<strong>内温动物</strong>（如鸟类和哺乳类）主要依靠代谢产热，<strong>外温动物</strong>（如蜥蜴）主要从环境获取热量。体温是否稳定，取决于热量收支：</p>
+$$\text{储存热量}=\text{代谢产热}\pm\text{辐射}\pm\text{传导}\pm\text{对流}-\text{蒸发散热}$$
+<p>人体的调节是一个典型的<strong>负反馈</strong>回路：皮肤和体内的温度感受器发出信号，下丘脑将其与“调定点”（约 37 °C）比较，再指挥效应器纠正偏差。主要手段有四类：</p>
+<li><strong>神经控制</strong>：下丘脑调控出汗、颤抖和皮肤血管口径。</li>
+<li><strong>循环适应</strong>：热时皮肤血管舒张以增加散热，冷时收缩以保热。许多动物的四肢还有<strong>逆流热交换</strong>，即温暖的动脉血把热量传给回流的冷静脉血。</li>
+<li><strong>隔热</strong>：脂肪、毛发和羽毛减缓热量流失。</li>
+<li><strong>行为</strong>：寻找阴凉、晒太阳、蜷缩或增减衣物。</li>
+<h3 id="例题-出汗有多重要">例题：出汗有多重要？</h3>
+<p>一名 70 kg 的跑步者在 1 小时内有 2400 kJ 的多余热量需要散去。人体比热容约为 $3.5\ \mathrm{kJ/(kg\cdot{}^\circ C)}$，每蒸发 1 g 汗液约带走 2.4 kJ。</p>
+<p><strong>（1）若热量完全无法散出，体温升高多少？</strong></p>
+$$\Delta T=\frac{Q}{mc}=\frac{2400}{70\times 3.5}\approx 9.8\ ^\circ\mathrm{C}$$
+<p>这样的升幅足以致命。</p>
+<p><strong>（2）若全靠蒸发散热，需蒸发多少汗液？</strong></p>
+$$m_{\text{汗}}=\frac{2400}{2.4}=1000\ \mathrm{g}$$
+<p>即约 1 L。滴落的汗水几乎不带走蒸发热，所以实际出汗量往往更多，需要及时补水。在潮湿环境中蒸发变慢，中暑风险随之上升。</p>
+<h3 id="解题应用-发烧时为什么会发冷">解题应用：发烧时为什么会发冷？</h3>
+<p><strong>问题</strong>：某患者体温 37.5 °C，却裹着被子发抖。几小时后体温达 39 °C，服退烧药后大量出汗。请解释原因。</p>
+<p><strong>思路</strong>：先找调定点，再比较实际体温与调定点，最后推断效应器的反应。</p>
+<li><strong>发热初期</strong>：致热原使下丘脑调定点升至约 39 °C。此时 37.5 °C 相对“偏低”，于是皮肤血管收缩、肌肉颤抖，人感到冷并主动盖被。</li>
+<li><strong>服药后</strong>：调定点回落至 37 °C，而体温仍接近 39 °C，相对“偏高”，于是血管舒张、出汗。</li>
+<p><strong>要点</strong>：发烧是调定点上移，调节功能仍在工作；中暑则是产热和吸热超过了散热能力，调定点并未改变。因此，中暑的首要处理是立即进行物理降温并呼救，退烧药对它无效。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch33: The Animal Body: Basic Form and Function (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

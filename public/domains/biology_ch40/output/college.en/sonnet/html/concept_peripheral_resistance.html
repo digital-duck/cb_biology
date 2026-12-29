@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peripheral Resistance | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="peripheral-resistance">Peripheral Resistance</h2>
+<p><strong>Peripheral resistance</strong> is the opposition to blood flow created by friction between moving blood and the vessels of the systemic circulation. The sum over all these vessels is called <strong>total peripheral resistance (TPR)</strong>. Small arteries and especially <strong>arterioles</strong> contribute the most, because they are narrow and have smooth muscle that can change their diameter.</p>
+<p>For smooth, steady flow in a rigid tube, Poiseuille's law gives the resistance $R$:</p>
+$$R = \frac{8\eta L}{\pi r^4}$$
+<p>Here $\eta$ is blood viscosity, $L$ is vessel length, and $r$ is vessel radius. Because of the fourth power, small changes in radius have large effects. <strong>Vasoconstriction</strong> (narrowing) raises resistance, while <strong>vasodilation</strong> (widening) lowers it.</p>
+<p>For the circulation as a whole, mean arterial pressure (MAP) depends on cardiac output (CO) and TPR:</p>
+$$\text{MAP} \approx \text{CO} \times \text{TPR}$$
+<p>This approximation neglects the small pressure in the veins returning blood to the heart.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A resting person has a blood pressure of 120/80 mmHg and a cardiac output of 5.0 L/min. Find the TPR.</p>
+<p><strong>Step 1: Estimate MAP.</strong> The heart spends more time relaxing than contracting, so at rest:</p>
+$$\text{MAP} \approx 80 + \frac{120 - 80}{3} \approx 93 \text{ mmHg}$$
+<p><strong>Step 2: Solve for TPR.</strong></p>
+$$\text{TPR} = \frac{\text{MAP}}{\text{CO}} = \frac{93}{5.0} \approx 18.7 \text{ mmHg·min/L}$$
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> After blood loss, this person's cardiac output falls to 4.0 L/min. How much must the arterioles constrict to keep MAP at 93 mmHg?</p>
+<p><strong>Step 1: Find the required TPR.</strong></p>
+$$\text{TPR}_{\text{new}} = \frac{93}{4.0} \approx 23.3 \text{ mmHg·min/L}$$
+<p>This is 1.25 times the original value.</p>
+<p><strong>Step 2: Relate resistance to radius.</strong> Assuming viscosity and length are unchanged, and treating the resistance vessels as if they control TPR and all constrict equally:</p>
+$$\frac{R_{\text{new}}}{R_{\text{old}}} = \left(\frac{r_{\text{old}}}{r_{\text{new}}}\right)^4 = 1.25$$
+$$\frac{r_{\text{new}}}{r_{\text{old}}} = (1.25)^{-1/4} \approx 0.946$$
+<p><strong>Interpretation:</strong> A decrease in radius of only about 5% can compensate for a 20% drop in cardiac output. The sympathetic nervous system triggers this response. The same principle explains why some antihypertensive drugs are vasodilators: widening arterioles lowers TPR and therefore blood pressure, provided cardiac output does not rise enough to offset the change.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

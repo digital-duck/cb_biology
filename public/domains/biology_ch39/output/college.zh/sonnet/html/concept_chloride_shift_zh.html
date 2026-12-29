@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chloride Shift | Biology Ch39</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chloride-shift">Chloride Shift</h2>
+<p><strong>定义</strong>：氯离子转移（又称 Hamburger 现象）是指红细胞在运输二氧化碳时，细胞内的碳酸氢根（$\mathrm{HCO_3^-}$）与血浆中的氯离子（$\mathrm{Cl^-}$）进行 1:1 交换的过程。</p>
+<p>在组织毛细血管中，$\mathrm{CO_2}$ 扩散进入红细胞，在碳酸酐酶催化下发生反应：</p>
+$$\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}$$
+<p>生成的 $\mathrm{H^+}$ 主要由血红蛋白缓冲；$\mathrm{HCO_3^-}$ 浓度升高后，经膜上的阴离子交换蛋白（带3蛋白，AE1）运出，同时 $\mathrm{Cl^-}$ 进入细胞。一进一出都是一价负离子，因此膜两侧保持电中性。在肺部，整个过程逆转：$\mathrm{HCO_3^-}$ 回到红细胞，$\mathrm{Cl^-}$ 返回血浆，$\mathrm{CO_2}$ 重新生成并被呼出。</p>
+<p><strong>例题</strong>：假设每升血液流经组织时吸收 $1.8\ \mathrm{mmol}$ $\mathrm{CO_2}$，其中 70% 转化为 $\mathrm{HCO_3^-}$，而这些 $\mathrm{HCO_3^-}$ 又有 70% 进入血浆。若心输出量为 $5\ \mathrm{L/min}$，每分钟有多少 $\mathrm{Cl^-}$ 进入红细胞？</p>
+<p><strong>解</strong>：</p>
+<li>每升血液生成的 $\mathrm{HCO_3^-}$：$1.8 \times 0.70 = 1.26\ \mathrm{mmol}$</li>
+<li>运出红细胞的量：$1.26 \times 0.70 \approx 0.88\ \mathrm{mmol}$</li>
+<li>按 1:1 交换，每升血液有约 $0.88\ \mathrm{mmol}$ $\mathrm{Cl^-}$ 进入细胞</li>
+<li>每分钟总量：$0.88 \times 5 = 4.4\ \mathrm{mmol}$</li>
+<p><strong>解题应用</strong>：若某药物阻断了带3蛋白，组织中的 $\mathrm{CO_2}$ 运输会怎样？</p>
+<p>分析时沿因果链逐步推理：</p>
+<li><strong>直接效应</strong>：$\mathrm{HCO_3^-}$ 无法运出，$\mathrm{Cl^-}$ 也无法经此交换进入。</li>
+<li><strong>化学平衡</strong>：产物在红细胞内积累，根据勒夏特列原理，$\mathrm{CO_2}$ 的水合反应会更早达到平衡。</li>
+<li><strong>生理结果</strong>：血液携带 $\mathrm{CO_2}$ 的能力下降，组织中的 $\mathrm{CO_2}$ 分压升高，肺部排出 $\mathrm{CO_2}$ 的效率也随之降低。</li>
+<p>注意，碳酸酐酶此时仍然正常工作。可见快速催化还不够，产物必须及时运走，血浆这一巨大的“储存空间”才能得到利用。</p>
+<p><strong>自测</strong>：静脉血与动脉血相比，哪一个血浆 $\mathrm{Cl^-}$ 浓度较低？红细胞体积哪一个较大？</p>
+<p><strong>答案</strong>：静脉血的血浆 $\mathrm{Cl^-}$ 较低，红细胞体积较大。原因是静脉血红细胞内的 $\mathrm{Cl^-}$ 和 $\mathrm{HCO_3^-}$ 总量增多，渗透活性粒子增加，水随之进入细胞。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch39: The Respiratory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

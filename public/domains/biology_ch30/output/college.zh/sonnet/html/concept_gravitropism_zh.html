@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gravitropism | Biology Ch30</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gravitropism">Gravitropism</h2>
+<p><strong>向重力性</strong>（gravitropism）是植物器官依据重力方向调整生长方向的反应。茎背离重力向上弯曲，称为<strong>负向重力性</strong>；主根顺着重力向下弯曲，称为<strong>正向重力性</strong>。弯曲来自器官两侧细胞<strong>伸长速率不同</strong>，而不是重力把器官"拉弯"。</p>
+<p>其过程可分为三步：</p>
+<li><strong>感知</strong>：根冠的柱状细胞和茎的内皮层（淀粉鞘）细胞含有充满淀粉粒的<strong>淀粉体</strong>。器官方向改变后，淀粉体沉降到细胞新的"底部"。</li>
+<li><strong>传递</strong>：沉降信号使生长素外运蛋白（如 PIN3）重新分布，更多<strong>生长素</strong>流向器官下侧。</li>
+<li><strong>反应</strong>：茎中下侧较高浓度的生长素<strong>促进</strong>伸长，因此茎向上弯；根对生长素更敏感，同样的积累会<strong>抑制</strong>下侧伸长，因此根向下弯。根中的信号还需从根冠运回伸长区才能引起弯曲。</li>
+<h3 id="例题">例题</h3>
+<p>把一株幼苗水平放置。一段时间后，根的伸长区上侧伸长了 $1.2\ \text{mm}$，下侧伸长了 $0.6\ \text{mm}$，根的直径为 $0.5\ \text{mm}$。根向哪个方向弯曲？大约弯了多少度？</p>
+<p><strong>解</strong>：上侧长得更快，较长的一侧位于弯曲外侧，所以根<strong>向下</strong>弯。将弯曲段近似为同心圆弧，弯曲角为两侧长度差除以直径：</p>
+$$\theta \approx \frac{\Delta L}{d}=\frac{1.2-0.6}{0.5}=1.2\ \text{rad}\approx 69^\circ$$
+<p>要从水平转到竖直向下（$90^\circ$），根尖还需再弯约 $21^\circ$。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：一条竖直向下生长的根，只切除左半侧根冠。它会怎样生长？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>找信号来源</strong>：根冠既感知重力，又向伸长区输送生长素。</li>
+<li><strong>比较两侧</strong>：右侧保留根冠，回运的生长素较多；左侧较少。</li>
+<li><strong>判断效应</strong>：在根中，较多的生长素抑制伸长，所以右侧长得慢，左侧长得快。</li>
+<p><strong>结论</strong>：根向<strong>右侧</strong>（保留根冠的一侧）弯曲。实际实验中还需考虑切割损伤的影响，因此应设置只造成伤口、不移除根冠的对照。</p>
+<p><strong>举一反三</strong>：缺乏淀粉的拟南芥突变体（如 <em>pgm</em>）仍有向重力性，但反应明显减弱。这说明淀粉体沉降对灵敏感知很重要，但可能不是唯一的感知机制。分析此类题目时，应区分"某结构使反应更强"和"某结构是反应绝对必需的"这两种结论。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

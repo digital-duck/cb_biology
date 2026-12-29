@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="citric-acid-cycle">Citric Acid Cycle</h2>
-<p><strong>Definition.</strong> The citric acid cycle (also called the Krebs cycle or TCA cycle) is a closed loop of eight enzyme-catalyzed reactions in the mitochondrial matrix. Each turn accepts one acetyl group (a 2-carbon fragment delivered as acetyl-CoA) and combines it with the 4-carbon molecule oxaloacetate to form 6-carbon citrate. Over the course of the cycle, two carbons leave as $\text{CO}_2$, and oxaloacetate is regenerated at the end — ready to accept another acetyl group. Along the way, the cycle strips high-energy electrons from carbon bonds and loads them onto electron carriers: three molecules of NADH, one of $\text{FADH}_2$, and one molecule of GTP (or ATP, depending on the tissue) are produced per turn. The cycle itself makes almost no ATP directly; its real output is <em>reduced electron carriers</em>, which feed the electron transport chain, where the bulk of ATP is generated.</p>
-<p><strong>Worked example.</strong> Suppose a cell fully oxidizes one glucose molecule. Glycolysis and pyruvate oxidation produce two acetyl-CoA molecules per glucose, so the citric acid cycle turns <em>twice</em>. Per turn: 3 NADH + 1 $\text{FADH}_2$ + 1 GTP + 2 $\text{CO}_2$. For two turns, tally the totals: $3 \times 2 = 6$ NADH, $1 \times 2 = 2$ $\text{FADH}_2$, $2$ GTP, and $4$ $\text{CO}_2$. Each NADH yields roughly 2.5 ATP equivalents at the electron transport chain, and each $\text{FADH}_2$ yields roughly 1.5, so the cycle's electron carriers alone contribute approximately $6(2.5) + 2(1.5) = 18$ ATP equivalents — before even counting glycolysis or pyruvate oxidation. This is why the citric acid cycle is often described as the "hub" of aerobic respiration: it doesn't generate energy itself so much as it packages energy for downstream extraction.</p>
-<p><strong>Problem-solving application.</strong> A common exam-style question gives you a labeled carbon (e.g., glucose with a radioactive carbon at a specific position) and asks you to trace when that carbon appears as $\text{CO}_2$. Because the cycle is a loop, not a linear pathway, you must track which two carbons are lost at each decarboxylation step (catalyzed by isocitrate dehydrogenase and $\alpha$-ketoglutarate dehydrogenase) rather than assuming the original acetyl carbons leave immediately — in fact, the first turn's $\text{CO}_2$ comes from oxaloacetate's original carbons, not from the incoming acetyl group. Solving these problems requires mapping the cycle's intermediates in order (citrate → isocitrate → $\alpha$-ketoglutarate → succinyl-CoA → succinate → fumarate → malate → oxaloacetate) and identifying exactly where each carbon, electron, or bond is added, removed, or rearranged.</p>
+<p>The <strong>citric acid cycle</strong> (also called the Krebs or TCA cycle) is a loop of eight enzyme-catalyzed reactions that oxidizes the two-carbon acetyl group of acetyl CoA. In eukaryotes it occurs in the mitochondrial matrix, although one enzyme, succinate dehydrogenase, is embedded in the inner membrane.</p>
+<p>The acetyl group joins four-carbon <strong>oxaloacetate</strong> to form six-carbon <strong>citrate</strong>. The remaining reactions convert citrate back into oxaloacetate:</p>
+$$\text{citrate (6C)} \rightarrow \text{isocitrate (6C)} \rightarrow \alpha\text{-ketoglutarate (5C)} \rightarrow \text{succinyl CoA (4C)}$$
+$$\rightarrow \text{succinate} \rightarrow \text{fumarate} \rightarrow \text{malate} \rightarrow \text{oxaloacetate (all 4C)}$$
+<p>Each turn releases 2 $\text{CO}_2$ and produces 3 NADH, 1 $\text{FADH}_2$, and 1 ATP or GTP. Most of the usable energy leaves as electrons carried by NADH and $\text{FADH}_2$ to the electron transport chain. The cycle uses no $\text{O}_2$ directly, but it stops without oxygen because the electron transport chain is needed to regenerate $\text{NAD}^+$ and FAD.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> How much ATP can the cycle account for per glucose molecule? Assume 2.5 ATP per NADH and 1.5 ATP per $\text{FADH}_2$.</p>
+<p><strong>Solution:</strong> For one turn:</p>
+$$3(2.5) + 1(1.5) + 1 = 10 \text{ ATP}$$
+<p>Glycolysis splits one glucose into two pyruvate, each of which becomes one acetyl CoA. Glucose therefore drives <strong>two turns</strong>, for about 20 ATP. Only 2 of these are made directly in the cycle. The other 18 depend on oxidative phosphorylation.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Malonate blocks succinate dehydrogenase. You add malonate to respiring mitochondria that are supplied with pyruvate. What happens, and can adding fumarate restore the cycle?</p>
+<p><strong>Reasoning:</strong></p>
+<li><strong>Find the block.</strong> Succinate cannot be converted to fumarate, so succinate accumulates.</li>
+<li><strong>Trace what runs out.</strong> Fumarate, malate, and then oxaloacetate are no longer regenerated. Without oxaloacetate, acetyl CoA cannot enter the cycle, so $\text{CO}_2$ and NADH production fall.</li>
+<li><strong>Bypass the block.</strong> Added fumarate lies downstream of the inhibited step. It can be converted to malate and then oxaloacetate, allowing acetyl CoA to enter again.</li>
+<li><strong>Check the limit.</strong> The loop is still broken. Each added fumarate supports only one pass before ending up as succinate, so it cannot act catalytically as it normally would.</li>
+<p>The general strategy for any inhibitor problem is to identify the blocked step, predict accumulation upstream and depletion downstream, and then follow the consequences around the loop.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch7: Cellular Respiration (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

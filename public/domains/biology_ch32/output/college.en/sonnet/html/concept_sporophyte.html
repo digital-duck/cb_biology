@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,24 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="sporophyte">Sporophyte</h2>
-<p>The sporophyte is the multicellular, diploid ($2n$) generation in the life cycle of a plant. It develops from a zygote — the cell formed when a haploid egg and haploid sperm fuse during fertilization — and grows by ordinary mitotic cell division. Its defining functional role is to produce spores through meiosis, the cell-division process that halves the chromosome number. Those spores, each haploid, germinate and grow into the plant's next generation, the gametophyte, which in turn produces the gametes (egg and sperm) that fuse to restart the cycle. This back-and-forth between a diploid, spore-producing phase and a haploid, gamete-producing phase is called alternation of generations, and it is universal among land plants.</p>
-<p><strong>Worked example.</strong> Consider a moss. The green, leafy moss you see carpeting a shaded rock is actually the gametophyte — haploid tissue. After fertilization, a small stalked capsule grows out of the top of that moss mat; this capsule-and-stalk structure is the sporophyte. It stays physically attached to and nutritionally dependent on the gametophyte, absorbing water and nutrients from it, and its sole job is to run meiosis inside the capsule and release spores into the air. Contrast this with a fern or a flowering plant, where the visible, long-lived, independent plant — the fern frond, the oak tree — is the sporophyte, and the gametophyte has been reduced to a tiny, short-lived structure (a few millimeters of tissue in ferns, or the pollen grain and embryo sac in flowering plants).</p>
-<p><strong>Problem-solving application.</strong> Suppose you are given an unlabeled diagram of a plant life cycle with two stages connected by arrows, one arrow passing through a box labeled "meiosis" and the other through a box labeled "fertilization." To identify which stage is the sporophyte, trace the arrow leaving it: if that arrow passes through meiosis, the stage you started from is the sporophyte, because only diploid tissue can undergo meiosis to produce haploid spores. This rule lets you correctly label any plant life cycle diagram — moss, fern, or flowering plant — even without knowing the species, simply by locating which process each stage feeds into.</p>
+<p>A <strong>sporophyte</strong> is the diploid ($2n$), spore-producing generation of a plant life cycle. It grows by mitosis from a diploid zygote into a multicellular body. Certain of its cells then undergo meiosis to produce haploid ($n$) spores, which are single cells that can grow without fertilization.</p>
+<p>Each spore divides by mitosis into a separate, multicellular haploid generation, which makes eggs or sperm. Fertilization then restores the diploid number and starts a new sporophyte. A plant's life cycle therefore switches back and forth between diploid and haploid bodies.</p>
+<p>The key distinction is that the sporophyte makes <em>spores by meiosis</em>, while the haploid generation makes <em>eggs or sperm by mitosis</em>.</p>
+<p>The size of the sporophyte varies among plant groups. In mosses, it is a small stalk and capsule that depends on the leafy haploid plant. In ferns, it is the large plant with fronds, while the haploid plant is tiny but lives independently. In seed plants, the sporophyte is dominant: an oak tree or a corn plant is a sporophyte. Their haploid generations are microscopic and are found in pollen grains and deep within seed-forming structures.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Corn has $2n = 20$. How many chromosomes are in a leaf cell, a spore that will become a pollen grain, a sperm cell, and a zygote?</p>
+<li><strong>Leaf cell:</strong> It belongs to the sporophyte, so it has $20$.</li>
+<li><strong>Spore:</strong> Meiosis halves the number, so it has $10$.</li>
+<li><strong>Sperm cell:</strong> It is produced by mitosis within the pollen grain, so it still has $10$.</li>
+<li><strong>Zygote:</strong> Fertilization combines $10 + 10 = 20$. This is the first cell of the next sporophyte.</li>
+<p>Notice that the number changes at meiosis and fertilization, not at mitosis.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>A pine has $2n = 24$. A student claims that all tissues in one pine seed belong to the same generation. Is this correct?</p>
+<p>To solve this, trace where each tissue came from:</p>
+<p>| Seed tissue | Origin | Generation | Chromosomes | |---|---|---|---| | Seed coat | Outer tissue of the parent tree's seed-forming structure | Parent sporophyte | $24$ | | Nutritive tissue | Spore dividing by mitosis | Haploid generation | $12$ | | Embryo | Fertilized egg | New sporophyte | $24$ |</p>
+<p>The claim is false: one seed contains tissues from three genetically distinct generations. The seed coat and embryo are both diploid, but they are not genetically identical, because the embryo received half its chromosomes through pollen. When solving similar problems, ask about each tissue's <strong>origin</strong> first. Chromosome number alone cannot tell you which generation it belongs to.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

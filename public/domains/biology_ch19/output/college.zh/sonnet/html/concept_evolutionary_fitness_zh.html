@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evolutionary Fitness | Biology Ch19</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="evolutionary-fitness-进化适合度">Evolutionary Fitness（进化适合度）</h2>
+<p><strong>定义</strong></p>
+<p>进化适合度指个体存活并繁殖的能力，以它对下一代的<strong>遗传贡献</strong>来衡量。适合度并不等于"强壮"或"长寿"：一个体格健壮却没有后代的个体，适合度为零。适合度还取决于环境，同一性状在一种环境中有利，在另一种环境中可能有害。</p>
+<p>生物学中常用<strong>相对适合度</strong> $w$：把繁殖最成功的基因型设为 $1$，其他基因型与之比较：</p>
+$$w=\frac{\text{该基因型平均存活后代数}}{\text{最成功基因型的平均存活后代数}}$$
+<p><strong>选择系数</strong> $s=1-w$ 表示该基因型在选择中处于劣势的程度。</p>
+<p><strong>例题</strong></p>
+<p>某种甲虫有三种基因型。每个个体存活到繁殖期的概率和存活者的平均后代数如下：</p>
+<p>| 基因型 | 存活率 | 平均后代数 | 绝对适合度（两者之积） | $w$ | |---|---|---|---|---| | $AA$ | 0.8 | 5 | 4.0 | 0.80 | | $Aa$ | 0.5 | 10 | 5.0 | 1.00 | | $aa$ | 0.2 | 10 | 2.0 | 0.40 |</p>
+<p>$AA$ 存活率最高，适合度却不是最高。$Aa$ 兼顾了存活与繁殖，所以 $w=1$；$aa$ 的选择系数为 $s=1-0.40=0.60$。</p>
+<pre class="mermaid">flowchart LR
+    A["可遗传的性状差异"] --> C["存活率"]
+    A --> D["繁殖成功率"]
+    B["环境条件"] --> C
+    B --> D
+    C --> E["对下一代的遗传贡献（适合度）"]
+    D --> E
+    E --> F["种群等位基因频率改变"]</pre>
+<p><em>性状与环境共同影响存活和繁殖，进而决定适合度和等位基因频率的变化。</em></p>
+<p><strong>解题应用</strong></p>
+<p><strong>问题：</strong>上述种群中，某代受精卵的基因型频率为 $AA:Aa:aa=0.25:0.50:0.25$。经过选择后，下一代中等位基因 $A$ 的频率是多少？</p>
+<p><strong>第一步：</strong>计算平均适合度。</p>
+$$\bar{w}=0.25(0.80)+0.50(1.00)+0.25(0.40)=0.80$$
+<p><strong>第二步：</strong>计算各基因型对下一代基因库的贡献比例。$AA$ 为 $0.25\times0.80/0.80=0.25$，$Aa$ 为 $0.50\times1.00/0.80=0.625$。</p>
+<p><strong>第三步：</strong>$AA$ 只提供 $A$，$Aa$ 提供的配子中一半是 $A$：</p>
+$$p'=0.25+\tfrac{1}{2}(0.625)=0.5625$$
+<p>$A$ 的频率从 $0.50$ 升至约 $0.56$。注意，虽然杂合子适合度最高，$a$ 并不会因此消失：$Aa$ 个体会持续把 $a$ 传给后代。这种<strong>杂合子优势</strong>能够在种群中维持遗传多样性。</p>
+<p><strong>解题要点：</strong>比较适合度时，要同时考虑存活和繁殖，并明确所处的环境。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch19: The Evolution of Populations (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

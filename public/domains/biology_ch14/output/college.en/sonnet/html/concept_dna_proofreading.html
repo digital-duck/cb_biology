@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Proofreading | Biology Ch14</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-proofreading">Dna Proofreading</h2>
+<p><strong>DNA proofreading</strong> is the ability of DNA polymerase to detect a mispaired nucleotide it has just added, remove it, and try again before continuing. A mismatched base pair distorts the shape of the growing end, so polymerase extends it poorly. The delay allows the 3′ end of the new strand to shift into a separate <strong>3′→5′ exonuclease</strong> site, which cuts off the wrong nucleotide. The strand then returns to the polymerase site, and synthesis resumes in the 5′→3′ direction.</p>
+<p>Note the two opposite directions: the enzyme <em>builds</em> 5′→3′ and <em>corrects</em> 3′→5′, backing up over its most recent addition.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A dividing human cell copies about $6.4 \times 10^9$ base pairs. Assume base selection alone makes 1 error per $10^5$ nucleotides, and proofreading catches 99% of those errors. How many errors remain?</p>
+<p><strong>Without proofreading:</strong></p>
+$$(6.4 \times 10^9)(1 \times 10^{-5}) = 64{,}000 \text{ errors}$$
+<p><strong>With proofreading</strong>, only 1% survive:</p>
+$$64{,}000 \times 0.01 = 640 \text{ errors}$$
+<p>Proofreading gives a 100-fold improvement. A later system, <strong>mismatch repair</strong>, removes most of the remaining errors.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>You need to copy a 1,000 bp gene by PCR and then express the protein, so the sequence must be accurate. You can use <em>Taq</em> polymerase, which lacks proofreading, or <em>Pfu</em> polymerase, which has it. Which should you choose?</p>
+<p>Use illustrative error rates per base per duplication of $1 \times 10^{-4}$ for <em>Taq</em> and $2 \times 10^{-6}$ for <em>Pfu</em>. For a product that has gone through 30 duplications, estimate the average number of errors as</p>
+$$\text{errors} = \text{error rate} \times \text{length} \times \text{duplications}$$
+<li><em>Taq</em>: $(1 \times 10^{-4})(1000)(30) = 3$ errors per molecule</li>
+<li><em>Pfu</em>: $(2 \times 10^{-6})(1000)(30) = 0.06$ errors per molecule</li>
+<p>Choose <em>Pfu</em>. Most of its products will be error-free, while most <em>Taq</em> products will carry at least one mutation.</p>
+<p><strong>Try it yourself:</strong> A mutation disables a polymerase's exonuclease site but leaves its polymerase site intact. Predict the effect on replication.</p>
+<p><em>Reasoning:</em> The enzyme can still synthesize DNA, but it loses the ability to remove its own mistakes. More mismatches persist, so the mutation rate rises. Such a cell is called a <strong>mutator</strong>. In humans, inherited defects in the proofreading domains of certain polymerases increase the risk of colorectal cancer.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

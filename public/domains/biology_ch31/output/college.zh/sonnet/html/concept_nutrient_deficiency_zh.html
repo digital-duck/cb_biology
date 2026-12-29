@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutrient Deficiency | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="nutrient-deficiency-营养缺乏">Nutrient Deficiency（营养缺乏）</h2>
+<p><strong>营养缺乏</strong>是指植物得不到足量的某种必需元素，导致生长和代谢受损。原因可能是土壤中含量不足，也可能是元素存在但无法被吸收（例如碱性土壤中铁形成难溶物）。必需元素分为两类：<strong>大量营养素</strong>（如 N、P、K、Ca、Mg、S）和<strong>微量营养素</strong>（如 Fe、Mn、Zn、B、Cu、Mo）。常见症状包括生长迟缓、<strong>缺绿症</strong>（叶片发黄）、组织坏死和叶色发紫。</p>
+<p>诊断的关键是元素在植物体内的<strong>移动性</strong>：</p>
+<li><strong>可移动元素</strong>（N、P、K、Mg）能从老叶转运到新生组织，因此症状<strong>先出现在老叶</strong>。</li>
+<li><strong>难移动元素</strong>（Ca、Fe、B，以及移动性较低的 S、Mn）被固定在原处，因此症状<strong>先出现在幼叶或顶芽</strong>。</li>
+<pre class="mermaid">flowchart TD
+    A["观察到缺素症状"] --> B{"最先出现在哪里"}
+    B -->|老叶| C["可移动元素"]
+    B -->|幼叶或顶芽| D["难移动元素"]
+    C --> E["整叶均匀发黄：氮"]
+    C --> F["叶脉间发黄：镁"]
+    C --> G["叶缘焦枯：钾"]
+    D --> H["叶脉间发黄：铁"]
+    D --> I["顶芽坏死：钙或硼"]</pre>
+<p><em>依据症状出现的部位和形态初步判断所缺元素的流程。</em></p>
+<h3 id="例题">例题</h3>
+<p>一株番茄的<strong>下部老叶</strong>叶脉间发黄，叶脉仍为绿色，上部新叶正常。最可能缺什么？</p>
+<p><strong>分析：</strong></p>
+<li>症状始于老叶，说明是可移动元素。</li>
+<li>表现为叶脉间缺绿，而非整叶均匀发黄。</li>
+<li>结论：最可能<strong>缺镁</strong>。镁是叶绿素分子的中心原子，缺镁时植物会分解老叶中的叶绿素，把镁运往新叶。</li>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某农场玉米老叶均匀发黄，植株矮小。土壤检测表明需补充纯氮 $60\ \text{kg/ha}$。若施用尿素 $\text{CO(NH}_2)_2$（摩尔质量 $60\ \text{g/mol}$），每公顷需多少？</p>
+<p><strong>解：</strong> 每个尿素分子含 2 个氮原子，故氮的质量分数为</p>
+$$w_N=\frac{2\times 14}{60}\approx 46.7\%$$
+<p>所需尿素量为</p>
+$$m=\frac{60\ \text{kg/ha}}{0.467}\approx 129\ \text{kg/ha}$$
+<p>实际生产中，部分氮会因挥发和淋失而损失，施用方案还需考虑利用率。例如，若利用率仅为 $60\%$，则需约 $129/0.60\approx 214\ \text{kg/ha}$。</p>
+<p><strong>思考题：</strong> 一株柑橘的新叶叶脉间发黄，但土壤含铁丰富，pH 为 8.2。仅施普通铁盐为何效果有限？（提示：高 pH 下铁易沉淀；可改用螯合铁，或调节土壤酸碱度。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

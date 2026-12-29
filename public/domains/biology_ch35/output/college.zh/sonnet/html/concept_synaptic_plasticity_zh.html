@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Synaptic Plasticity | Biology Ch35</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="synaptic-plasticity">Synaptic Plasticity</h2>
+<p><strong>突触可塑性</strong>（synaptic plasticity）是指突触传递的强度随神经活动而增强或减弱的能力，一般认为它是学习与记忆的细胞基础。按持续时间可分为两类：<strong>短时程可塑性</strong>持续数毫秒到数分钟，常源于突触前神经递质释放量的变化；<strong>长时程可塑性</strong>可持续数小时以上，包括长时程增强（LTP）和长时程抑制（LTD）。</p>
+<p>以研究最深入的海马CA1区突触为例，关键分子是NMDA受体。它是一个“巧合检测器”：只有当突触前释放谷氨酸，<strong>同时</strong>突触后膜充分去极化、解除 $\mathrm{Mg^{2+}}$ 对通道的阻塞时，$\mathrm{Ca^{2+}}$ 才能大量内流。</p>
+<li><strong>快速、大幅的</strong> $\mathrm{Ca^{2+}}$ 升高激活蛋白激酶（如CaMKII），使突触后膜插入更多AMPA受体，产生LTP。</li>
+<li><strong>缓慢、小幅而持续的</strong> $\mathrm{Ca^{2+}}$ 升高激活蛋白磷酸酶，使AMPA受体内吞，产生LTD。</li>
+<h3 id="例题">例题</h3>
+<p>研究者记录海马切片的场兴奋性突触后电位（fEPSP），用其上升斜率衡量突触强度。基线斜率为 $0.20\ \mathrm{mV/ms}$。对通路A施加强直刺激（$100\ \mathrm{Hz}$，持续 $1\ \mathrm{s}$），60分钟后斜率为 $0.32\ \mathrm{mV/ms}$；未受强直刺激的通路B仍为基线水平。如何解释？</p>
+<p><strong>解：</strong> 通路A的相对强度为</p>
+$$\frac{0.32}{0.20}\times 100\% = 160\%$$
+<p>即增强了 $60\%$，且维持至少一小时，说明诱导出了LTP。通路B没有变化，说明LTP具有<strong>输入特异性</strong>：同一神经元上，只有被激活的突触得到加强。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>沿用上述实验，预测下列处理的结果。解题时先问：药物作用于<strong>诱导</strong>、<strong>表达</strong>还是<strong>维持</strong>阶段？</p>
+<li><strong>强直刺激前加入NMDA受体阻断剂AP5。</strong> 预测：LTP不能形成。$\mathrm{Ca^{2+}}$ 内流不足，诱导被阻断；基础传递主要依靠AMPA受体，因此基线几乎不变。</li>
+<li><strong>LTP建立后才加入AP5。</strong> 预测：斜率仍约为 $0.32\ \mathrm{mV/ms}$。NMDA受体主要负责诱导，而增强的表达依靠新增的AMPA受体。</li>
+<li><strong>诱导期间加入蛋白质合成抑制剂。</strong> 预测：早期LTP仍出现，但通常在数小时内逐渐衰退。晚期LTP需要合成新蛋白质，以巩固突触结构的改变。</li>
+<p><strong>自测：</strong> 单独的弱刺激不能引起LTP，但与同一神经元上另一通路的强刺激同时进行时，弱通路也被增强。为什么？（提示：强输入提供了去极化，弱输入提供了谷氨酸，两者共同满足NMDA受体的开放条件。这称为<strong>联合性</strong>。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch35: The Nervous System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

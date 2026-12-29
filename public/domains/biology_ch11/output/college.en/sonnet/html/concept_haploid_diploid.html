@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,14 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="haploid-diploid">Haploid Diploid</h2>
-<p>Every eukaryotic species has a characteristic number of chromosomes, but not every cell in the body carries the same amount of genetic material. A <strong>diploid</strong> cell contains two complete sets of chromosomes, denoted $2n$ — one set inherited from the mother, one from the father. A <strong>haploid</strong> cell contains only a single set, $n$. In humans, $n = 23$, so diploid somatic cells (skin, muscle, liver) are $2n = 46$, while haploid gametes (sperm and eggs) are $n = 23$.</p>
-<p>The reason this distinction matters is inheritance and reproduction. If gametes were diploid like body cells, fertilization would double the chromosome number every generation: $46 + 46 = 92$, then $184$, and so on — an unsustainable trajectory. Instead, a special division process called meiosis halves the chromosome number, producing haploid gametes. When a haploid sperm ($n$) fuses with a haploid egg ($n$) at fertilization, the resulting zygote is restored to diploid ($2n$), matching the parents' chromosome count. This alternation — diploid organism $\to$ haploid gametes $\to$ diploid zygote — is what keeps a species' chromosome number constant across generations.</p>
-<p><strong>Worked example.</strong> A fruit fly (<em>Drosophila melanogaster</em>) has a diploid number of $2n = 8$. How many chromosomes are in (a) a fly's diploid body cell, (b) a haploid gamete, and (c) the zygote formed after fertilization?</p>
-<p>(a) Diploid body cells have $2n = 8$ chromosomes. (b) Meiosis halves this: $n = 8/2 = 4$ chromosomes per gamete. (c) Fertilization combines two haploid gametes: $4 + 4 = 8 = 2n$, restoring the diploid number.</p>
-<p><strong>Problem-solving application.</strong> Suppose a newly discovered organism produces gametes with 12 chromosomes each. What is the diploid chromosome number of its body cells, and would that number ever appear doubled within a single diploid cell?</p>
-<p>The gamete number tells you $n = 12$, so the diploid number is $2n = 24$. The answer to the second question is yes: shortly before a cell divides, each of its 24 chromosomes duplicates itself so that the cell temporarily holds twice the usual amount of DNA, even though it is still counted as diploid and still has 24 chromosomes. This is a common point of confusion — chromosome <em>number</em> and DNA <em>amount</em> are not the same thing, and a cell can double its DNA content without changing how many chromosomes it has. Keeping $n$ versus $2n$ straight, and remembering that "amount of DNA" is a separate question from "number of chromosomes," is the key to resolving problems like this one correctly.</p>
+<p><strong>Definition.</strong> The one new idea here is the <strong>number of chromosome sets</strong> in a cell. A set contains one of each kind of chromosome, and $n$ is the number of chromosomes in one set. A <strong>haploid</strong> cell ($n$) has one set. A <strong>diploid</strong> cell ($2n$) has two sets, one inherited from each parent. In humans $n = 23$, so most body cells have $2n = 46$, while sperm and eggs have $n = 23$.</p>
+<p>In a diploid cell, each chromosome from one parent has a matching partner from the other. The two partners carry the same genes in the same positions, but may carry different versions of them. Making sperm or eggs takes $2n$ to $n$, and their joining restores $2n$. Ordinary cell division for growth keeps the number of sets unchanged.</p>
+<pre class="mermaid">flowchart LR
+    A["Diploid adult (2n = 46)"] -->|Halving division| B["Sperm (n = 23)"]
+    C["Diploid adult (2n = 46)"] -->|Halving division| D["Egg (n = 23)"]
+    B --> E["Fertilized egg (2n = 46)"]
+    D --> E
+    E -->|Copying division| F["Diploid offspring (2n = 46)"]</pre>
+<p><em>The human life cycle alternates between diploid and haploid stages.</em></p>
+<p><strong>Worked example.</strong> A fruit fly body cell has 8 chromosomes. How many are in its egg, and how many matching pairs are in a body cell?</p>
+<li>Body cells are diploid, so $2n = 8$.</li>
+<li>Eggs are haploid, so $n = 4$.</li>
+<li>Each pair contains two partners, so a body cell has $4$ pairs. An egg has no matching pairs, only one chromosome from each.</li>
+<p><strong>Problem-solving application.</strong> A plant has $2n = 14$. A student observes one of its cells, not currently dividing, with 7 chromosomes, and another with 14. What can you conclude, and how many chromosome combinations can its sex cells have?</p>
+<p><em>Identify the sets.</em> Since $n = 7$, the first cell is haploid and the second is diploid. Do not assume the haploid cell is a sex cell: plants also have a many-celled haploid stage whose cells divide to make more haploid cells.</p>
+<p><em>Count the combinations.</em> During the halving process, each matching pair separates independently of the others, giving 2 choices per pair:</p>
+$$2^n = 2^7 = 128$$
+<p>This count ignores the swapping of segments between partners, which increases the variety further.</p>
+<p><em>Check for errors.</em> After a human cell copies its DNA, each of its 46 chromosomes consists of two joined copies. That makes 92 copies but still 46 chromosomes, and the cell is still diploid. Copying DNA does not change the number of chromosome sets.</p>
+<p><strong>Try it.</strong> A species has sperm and eggs with 12 chromosomes. Find the number of chromosomes in its fertilized egg and in a skin cell. (Answer: 24 in each, assuming an ordinary diploid animal.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch11: Meiosis and Sexual Reproduction (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

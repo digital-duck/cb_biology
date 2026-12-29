@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valence Shell | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="valence-shell">Valence Shell</h2>
+<p><strong>價電子層</strong>（valence shell）是原子中已填入電子的最外層電子殼層，通常即主量子數 $n$ 最大的那一層；其中的電子稱為<strong>價電子</strong>。內層電子被原子核束縛得較緊，一般不參與反應；價電子離核較遠，容易被轉移或共用，因此決定了元素的成鍵方式與化學反應性。</p>
+<p>對主族元素而言，價電子數可直接由週期表判斷：第 1、2 族分別有 1、2 個；第 13 至 18 族則為「族數減 10」（氦例外，只有 2 個）。過渡金屬的 $(n-1)d$ 電子也可能參與成鍵，不適用這個簡易規則。</p>
+<p>許多主族原子傾向藉由得失或共用電子，使價電子層達到 8 個電子，稱為<strong>八隅體規則</strong>；氫則以 2 個為穩定。</p>
+<h3 id="範例">範例</h3>
+<p><strong>問題：</strong> 氯（原子序 17）有幾個價電子？它容易形成什麼離子？</p>
+<p><strong>解：</strong></p>
+<li>寫出電子組態：$1s^2\,2s^2\,2p^6\,3s^2\,3p^5$。</li>
+<li>找出最大的主量子數：$n=3$。</li>
+<li>合計該層電子：$3s^2 3p^5$，共 $2+5=7$ 個價電子。</li>
+<li>氯只差 1 個電子即達八隅體，因此容易獲得電子，形成 $\text{Cl}^-$。</li>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong> 鎂（原子序 12）與氯反應，生成物的化學式為何？</p>
+<p><strong>思路：</strong></p>
+<li><strong>找價電子：</strong> 鎂的組態為 $[\text{Ne}]\,3s^2$，有 2 個價電子；氯有 7 個。</li>
+<li><strong>判斷得失：</strong> 鎂失去 2 個電子形成 $\text{Mg}^{2+}$；每個氯原子獲得 1 個電子形成 $\text{Cl}^-$。</li>
+<li><strong>電荷守恆：</strong> 總電荷須為零，$(+2)+2(-1)=0$，故需要 2 個氯離子。</li>
+<li><strong>結論：</strong> 化學式為 $\text{MgCl}_2$，反應式為 $\text{Mg} + \text{Cl}_2 \rightarrow \text{MgCl}_2$。</li>
+<p><strong>自我練習：</strong> 鋁（原子序 13）與氧（原子序 8）會形成什麼化合物？先分別求價電子數，再判斷離子電荷，最後用最小公倍數使電荷平衡。（答案：$\text{Al}_2\text{O}_3$）</p>
+<p><strong>易錯提醒：</strong> 「最後填入的次殼層」不一定等於價電子層。例如鐵的組態為 $[\text{Ar}]\,3d^6\,4s^2$，最外層是 $n=4$，而非 $n=3$；形成離子時也是先失去 $4s$ 電子。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

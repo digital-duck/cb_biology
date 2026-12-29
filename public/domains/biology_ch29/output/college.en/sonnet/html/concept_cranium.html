@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="cranium">Cranium</h2>
-<p>The cranium is the protective case of bone, cartilage, or fibrous tissue that encloses the brain and supports the jaw and facial skeleton. Its presence defines Craniata, the clade that includes hagfishes, lampreys, and all jawed vertebrates. Not every craniate has a fully bony skull — hagfish and lamprey craniums are cartilaginous — but all share the same basic function: a rigid or semi-rigid vault that shields the central nervous system's most vulnerable organ from mechanical injury while anchoring the muscles used for feeding, sensing, and movement.</p>
-<p>Structurally, the cranium is not one bone but a fused assembly of several, connected by sutures (in mammals) or by continuous cartilage (in some fishes). It typically includes a neurocranium, the case surrounding the brain itself, and a splanchnocranium, which forms the jaw and gill-arch-derived facial bones. This two-part organization matters for understanding cranial evolution: the neurocranium evolved first, as a simple cartilaginous brain case in jawless ancestors, while the splanchnocranium's jaw elements evolved later from the skeletal supports of the anterior gill arches. Comparing a lamprey (neurocranium only, no jaw) to a shark (both parts, cartilaginous) to a human (both parts, ossified and fused) traces this evolutionary sequence directly onto skull anatomy.</p>
-<p>Applying this concept means using cranial structure as diagnostic evidence. Suppose a paleontologist finds a fossil skull with a well-developed cartilage-replacement brain case but no hinged jaw structure — what can be inferred? The specimen belongs to a jawless craniate lineage (like modern hagfish or lamprey relatives, or extinct ostracoderms), not a true vertebrate with jaws (gnathostome), because jaw elements are a defining addition to the splanchnocranium that arose later. Conversely, finding paired jaw cartilages fused to a braincase signals a gnathostome. This reasoning — reading skull architecture to place an organism on the vertebrate family tree — is exactly how comparative anatomists and paleontologists classify fossil and living species: not by a single feature in isolation, but by which components of the cranium (neurocranium alone, or neurocranium plus splanchnocranium) are present and how they are constructed.</p>
+<p>The <strong>cranium</strong> is the bony, cartilaginous, or fibrous structure that surrounds the brain and supports the jaws and face. Its presence defines the clade <strong>Craniata</strong>, which includes hagfishes and all vertebrates. In human anatomy, the word is often used more narrowly for the braincase (<strong>neurocranium</strong>), while the whole head skeleton is called the skull. In the broader sense, the cranium also includes the <strong>viscerocranium</strong>, the bones of the face and jaws.</p>
+<p>The adult human skull is usually counted as 22 bones, excluding the middle-ear ossicles and hyoid:</p>
+<li><strong>Neurocranium (8):</strong> frontal, occipital, sphenoid, ethmoid, two parietal, and two temporal bones</li>
+<li><strong>Viscerocranium (14):</strong> two each of the maxillae, zygomatics, nasals, lacrimals, palatines, and inferior nasal conchae, plus the vomer and mandible</li>
+<p>At birth, several skull bones are separated by fibrous <strong>sutures</strong> and wider soft spots called <strong>fontanelles</strong>. These allow the head to deform during delivery and the skull to expand as the brain grows.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A newly discovered marine animal is eel-like and has no jaws. It has a cartilaginous case around its brain but only rudimentary vertebral elements. Does it belong to Craniata?</p>
+<p><strong>Solution:</strong></p>
+<li>Identify the defining trait: a cranium.</li>
+<li>Check its material. Cartilage qualifies, so bone is not required.</li>
+<li>Set aside irrelevant traits. Jaws and a well-developed vertebral column are not needed for membership.</li>
+<p>The animal is a craniate. Its features resemble those of a hagfish, although these traits alone do not establish its exact lineage.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p>To reason about cranial injuries or development, connect structure to function: the neurocranium is a protective, nearly rigid container in adults but a growing, flexible one in infants.</p>
+<p><strong>Scenario:</strong> An adult and a 4-month-old each develop a condition that steadily increases the volume of fluid inside the skull. Which signs would differ?</p>
+<p>In the adult, fused sutures prevent meaningful expansion. Added volume must be offset by displacing cerebrospinal fluid or venous blood. Once that compensation is exhausted, intracranial pressure rises sharply, compressing brain tissue.</p>
+<p>In the infant, open sutures and fontanelles permit some expansion. You would therefore look for a bulging anterior fontanelle and an unusually rapid increase in head circumference. This flexibility does not make the infant safe, since pressure can still damage the brain.</p>
+<p><strong>Try it:</strong> If an infant's sutures along one side fuse too early (<strong>craniosynostosis</strong>), predict the effect on head shape. <em>Hint:</em> growth is restricted perpendicular to the fused suture and often compensates elsewhere, producing an asymmetrical skull.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

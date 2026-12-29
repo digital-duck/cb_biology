@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="hydrogen-bond">Hydrogen Bond</h2>
-<p>A hydrogen bond is a weak, noncovalent attraction that forms when a hydrogen atom, already covalently bonded to a highly electronegative atom (typically N, O, or F), is drawn toward a lone pair of electrons on another electronegative atom nearby. The bond within the molecule (say, O–H) is polar: oxygen pulls electron density toward itself, leaving the hydrogen with a partial positive charge ($\delta^+$) and the electronegative atom with a partial negative charge ($\delta^-$). When that exposed $\delta^+$ hydrogen encounters a $\delta^-$ atom on a neighboring molecule, an electrostatic attraction forms — the hydrogen bond. It is far weaker than a covalent bond (roughly 5–30 kJ/mol versus 400+ kJ/mol) but far stronger than typical van der Waals forces, and it is directional, forming preferentially in a nearly straight line between donor and acceptor.</p>
-<p><strong>Worked example.</strong> Consider water, $\text{H}_2\text{O}$. Each molecule has two $\delta^+$ hydrogens and two lone pairs on oxygen ($\delta^-$), so a single water molecule can form up to four hydrogen bonds with neighbors — two as donor, two as acceptor. This extensive network explains why water has an unusually high boiling point (100°C) compared to structurally similar molecules like $\text{H}_2\text{S}$ (boiling at $-60$°C), even though sulfur is heavier than oxygen: hydrogen bonding, not just molecular mass, dominates the intermolecular forces holding water together.</p>
-<p><strong>Problem-solving application.</strong> Predicting whether a molecule can hydrogen-bond, and how strongly, is a practical skill used constantly in chemistry, biology, and materials science. Given a molecule, check two things: (1) does it have an H directly bonded to N, O, or F (a donor)? and (2) does it have an available lone pair on N, O, or F (an acceptor)? Methanol ($\text{CH}_3\text{OH}$) has both, so it hydrogen-bonds and boils at 65°C, far above the nonpolar, similarly sized ethane ($-89$°C). This same logic explains why DNA's two strands zip together through hydrogen bonds between base pairs (A–T forms two, G–C forms three), why proteins fold into stable secondary structures like $\alpha$-helices, and why hydrogen-bonding solvents like water dissolve polar solutes efficiently. When solving problems about boiling points, solubility, or biomolecular stability, always ask first whether hydrogen bonding is possible — it usually explains the anomaly.</p>
+<p>A <strong>hydrogen bond</strong> is an attraction between a partially positive hydrogen atom ($\delta^+$) and a lone pair on a partially negative atom ($\delta^-$), either in another molecule or elsewhere in the same one. In the standard case, the hydrogen is covalently bonded to nitrogen, oxygen, or fluorine and is attracted to a lone pair on another N, O, or F. These three elements are small and strongly electronegative, so the one bonded to hydrogen pulls electron density away from it.</p>
+<p>We write it as $\text{X–H}\cdots\text{Y}$, where the solid line is a covalent bond and the dots are the hydrogen bond. A typical hydrogen bond in water has a strength of about $20\ \text{kJ/mol}$, far weaker than the O–H covalent bond (about $460\ \text{kJ/mol}$). Yet large numbers of them strongly affect boiling points, the structure of ice, protein folding, and DNA base pairing.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Which has the higher boiling point: ethanol ($\text{CH}_3\text{CH}_2\text{OH}$) or dimethyl ether ($\text{CH}_3\text{OCH}_3$)?</strong></p>
+<li><strong>Compare size.</strong> Both are $\text{C}_2\text{H}_6\text{O}$ (46 g/mol), so the general attractions that act between all molecules are broadly similar.</li>
+<li><strong>Look for a suitable hydrogen.</strong> Ethanol has an H bonded to O. All of dimethyl ether's hydrogens are bonded to carbon.</li>
+<li><strong>Look for lone pairs.</strong> Both have an oxygen with lone pairs.</li>
+<li><strong>Conclude.</strong> Ethanol molecules can hydrogen-bond to <em>each other</em>; dimethyl ether molecules cannot. Ethanol therefore needs more energy to separate its molecules.</li>
+<p>The data agree: ethanol boils at $78\,^\circ\text{C}$ and dimethyl ether at $-24\,^\circ\text{C}$.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p>Use this checklist: <strong>find the hydrogen on N, O, or F, find the lone pair, then count the possible interactions.</strong></p>
+<p><strong>Problem:</strong> Dimethyl ether is noticeably soluble in water, even though it cannot hydrogen-bond with itself. Why?</p>
+<p><strong>Solution:</strong> A hydrogen bond between two <em>different</em> molecules only requires a suitable hydrogen on one and a lone pair on the other. Water supplies the $\text{O–H}$ hydrogen, and the ether oxygen supplies the lone pair.</p>
+<p><strong>Try it:</strong> In DNA, an A–T base pair has two hydrogen bonds and a G–C pair has three. Which 10-base-pair double strand should require a higher temperature to separate: one with 3 G–C pairs or one with 8?</p>
+<p><strong>Check your reasoning:</strong> The first has $3(3) + 7(2) = 23$ hydrogen bonds; the second has $8(3) + 2(2) = 28$. The second should separate at a higher temperature. Hydrogen bonds are only part of the explanation, however: attractions between neighboring base pairs stacked on one another also contribute substantially, and these are generally stronger in G–C-rich sequences.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

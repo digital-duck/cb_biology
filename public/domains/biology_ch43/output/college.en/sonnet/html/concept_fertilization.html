@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,28 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="fertilization">Fertilization</h2>
-<p>Fertilization is the union of two haploid gametes—typically a sperm and an egg—to form a diploid zygote. Each gamete carries one complete set of chromosomes ($n$), the product of meiosis. When they fuse, the resulting zygote contains two complete sets ($2n$), restoring the chromosome number characteristic of the parent species. This restoration is the essential counterbalance to meiosis: meiosis halves the chromosome number to produce gametes, and fertilization doubles it back, keeping the chromosome count stable across generations. Without this pairing of halving and restoring, chromosome number would double every generation.</p>
-<p>Fertilization also does more than restore a number—it generates genetic novelty. Because each gamete is itself a unique combination of parental chromosomes (shuffled during meiosis through independent assortment and crossing over), the zygote inherits a genetic combination distinct from either parent. In humans, each gamete carries 23 chromosomes; fertilization brings the total to 46, arranged as 23 homologous pairs, one member of each pair from each parent.</p>
-<p><strong>Worked example.</strong> Consider a species with a diploid number of $2n = 8$. A given somatic cell has 8 chromosomes (4 homologous pairs). During meiosis, each gamete produced receives $n = 4$ chromosomes—one from each pair, chosen independently. If a sperm with 4 chromosomes fuses with an egg with 4 chromosomes, the zygote has $4 + 4 = 8$ chromosomes, matching the parental diploid number. This is why counting chromosomes before and after fertilization is a reliable check on whether gametogenesis and fertilization proceeded correctly.</p>
-<p><strong>Applying the concept.</strong> Suppose you're given an organism's zygote with 24 chromosomes and asked to determine (a) the haploid number contributed by each parent and (b) how many chromosomes would appear in that organism's gametes. Since the zygote is diploid, $2n = 24$, so $n = 12$. Each parent gamete therefore contributed 12 chromosomes, and any gamete this organism eventually produces (via meiosis) will also carry 12 chromosomes. This kind of reasoning—moving between $n$ and $2n$ using the zygote or gamete chromosome count as your anchor—is the standard tool for solving problems involving karyotypes, ploidy errors (such as nondisjunction), and cross-species chromosome comparisons.</p>
+<p><strong>Fertilization</strong> is the fusion of a sperm and an egg (oocyte) to form a single cell, the <strong>zygote</strong>. Each gamete is haploid ($n$), so their union restores the diploid number ($2n$) and combines genetic material from two parents.</p>
+<p>Fertilization can be <strong>external</strong> or <strong>internal</strong>. In external fertilization, typical of many fish and amphibians, gametes are released into water, and animals often compensate for heavy losses by producing many eggs and synchronizing their release. In internal fertilization, as in mammals, birds, and reptiles, sperm meet the egg inside the female reproductive tract, which protects the gametes from drying out.</p>
+<p>In mammals, the process follows a sequence:</p>
+<li><strong>Capacitation:</strong> Sperm become able to fertilize while in the female tract.</li>
+<li><strong>Acrosome reaction:</strong> Enzymes released from the sperm head help it penetrate the zona pellucida, the egg's protective coat.</li>
+<li><strong>Membrane fusion:</strong> The sperm and egg plasma membranes merge.</li>
+<li><strong>Block to polyspermy:</strong> A rise in $\text{Ca}^{2+}$ inside the egg triggers the release of cortical granules, which modify the zona so that other sperm cannot get through.</li>
+<li><strong>Union of genomes:</strong> The egg completes meiosis II, and the maternal and paternal chromosomes come together for the first mitotic division.</li>
+<h3 id="worked-example">Worked Example</h3>
+<p><strong>Problem:</strong> A human egg is accidentally fertilized by two sperm. How many chromosomes does the resulting cell have?</p>
+<p><strong>Solution:</strong> For humans, $n = 23$. The egg contributes 23 chromosomes (after completing meiosis II), and each sperm contributes 23:</p>
+$$23 + 2(23) = 69$$
+<p>The cell is <strong>triploid</strong> ($3n$) rather than diploid ($2n = 46$). Human triploid embryos rarely survive to birth, which shows why blocking polyspermy matters.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> Sea urchin eggs normally block extra sperm within seconds: the first sperm triggers an influx of $\text{Na}^+$ that makes the membrane potential less negative. Predict what happens if the eggs are fertilized in seawater with very little $\text{Na}^+$.</p>
+<p><strong>Reasoning:</strong></p>
+<li><strong>Identify the mechanism.</strong> This "fast block" depends on a change in membrane voltage, and sperm cannot fuse with a depolarized egg.</li>
+<li><strong>Change the variable.</strong> With little external $\text{Na}^+$, less positive charge enters, so depolarization is weak.</li>
+<li><strong>Predict the outcome.</strong> Polyspermy becomes more frequent, producing abnormal embryos.</li>
+<li><strong>Design a control.</strong> Use the same eggs and sperm concentration in normal seawater. The solutions should also have matching osmotic concentration, so replace the missing $\text{Na}^+$ salt with a suitable substitute. This isolates $\text{Na}^+$ as the cause.</li>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

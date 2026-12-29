@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dna Virus | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="dna-virus">Dna Virus</h2>
+<p><strong>定义</strong>　DNA 病毒（DNA virus）是以 DNA 为遗传物质的病毒。它没有自己的核糖体和代谢系统，必须进入宿主细胞，借助宿主的酶、原料和能量复制基因组，并合成病毒蛋白。其基因组可以是双链（dsDNA，如疱疹病毒、腺病毒），也可以是单链（ssDNA，如细小病毒）。</p>
+<p>信息流动方向通常为：</p>
+$$\text{病毒 DNA}\xrightarrow{\text{转录}}\text{mRNA}\xrightarrow{\text{翻译}}\text{病毒蛋白}$$
+<p>多数 DNA 病毒在细胞核内复制，因为那里有 DNA 聚合酶和 RNA 聚合酶。痘病毒是重要例外：它自带所需的聚合酶，可在细胞质中复制。单链 DNA 病毒须先合成互补链，形成双链中间体，才能转录。</p>
+<pre class="mermaid">flowchart LR
+    A["吸附宿主细胞"] --> B["进入并释放 DNA"]
+    B --> C["DNA 进入细胞核"]
+    C --> D["转录出 mRNA"]
+    D --> E["核糖体翻译病毒蛋白"]
+    C --> F["复制病毒 DNA"]
+    E --> G["组装新病毒颗粒"]
+    F --> G
+    G --> H["释放"]</pre>
+<p><em>典型双链 DNA 病毒的复制周期（痘病毒等例外不在此列）。</em></p>
+<p><strong>例题</strong>　某单链 DNA 病毒的基因组含 A 24%、T 32%、G 21%、C 23%。它复制时形成的双链中间体中，各碱基比例是多少？</p>
+<p><strong>解</strong>　单链不必满足 $A=T$、$G=C$。互补链按碱基配对合成，其组成为 T 24%、A 32%、C 21%、G 23%。两条链等长，取平均值：</p>
+$$A=T=\frac{24\%+32\%}{2}=28\%,\qquad G=C=\frac{21\%+23\%}{2}=22\%$$
+<p>因此，只要发现 $A\neq T$ 或 $G\neq C$，就可推断该 DNA 基本上是单链。反过来则不一定成立：比例相等的样本也可能碰巧是单链。</p>
+<p><strong>解题应用</strong>　实验室发现一种未知病毒，需判断其类型并选择药物靶点。</p>
+<li><strong>判断核酸类型</strong>：若核酸能被 DNA 酶降解而不受 RNA 酶影响，说明基因组是 DNA。</li>
+<li><strong>判断链型</strong>：测定碱基组成，方法如上题。</li>
+<li><strong>寻找靶点</strong>：若该病毒编码自己的 DNA 聚合酶，可优先抑制这种酶。例如，阿昔洛韦主要由疱疹病毒的胸苷激酶启动磷酸化，活化后抑制病毒 DNA 聚合酶并终止链延伸，所以对未感染细胞的影响较小。</li>
+<p><strong>自测</strong>　一种药物只抑制宿主细胞核内的 RNA 聚合酶 II。它对腺病毒和痘病毒的影响相同吗？</p>
+<p><strong>提示与答案</strong>：不同。腺病毒依赖该酶转录，会受到明显抑制；痘病毒使用自带的 RNA 聚合酶，受直接影响小得多。不过，这种药物同样会损害宿主细胞，并不是理想的抗病毒药。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

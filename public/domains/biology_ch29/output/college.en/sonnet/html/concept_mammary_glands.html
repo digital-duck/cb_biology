@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="mammary-glands">Mammary Glands</h2>
-<p>Mammary glands are modified sweat glands found in all female mammals (and, in vestigial form, in most males) that synthesize and secrete milk to feed newborn offspring. Structurally, each gland consists of clusters of milk-producing cells called alveoli, which are organized into lobules and connected by a branching network of ducts that carry milk toward the nipple or teat. The alveolar cells are surrounded by contractile myoepithelial cells that squeeze stored milk into the ducts when stimulated by the hormone oxytocin — a reflex triggered by the mechanical and sensory stimulus of a nursing infant.</p>
-<p>Consider a newborn mammal that cannot yet regulate its own body temperature, digest solid food, or fend off pathogens. Milk solves all three problems at once: it delivers concentrated calories and fat for thermoregulation and growth, easily digestible proteins and sugars (like lactose) matched to an immature gut, and — critically in early milk, or colostrum — maternal antibodies that give the infant passive immunity before its own immune system matures. This is why colostrum, produced in the first days after birth, is compositionally distinct from mature milk: it is lower in fat but far richer in immunoglobulins.</p>
-<p>Applying this concept requires thinking about mammary function as a regulated system rather than a fixed output. Milk production and release depend on a feedback loop: nipple stimulation triggers oxytocin release (causing "let-down") and prolactin release (stimulating continued milk synthesis), while milk removal itself signals the gland to keep producing — a demand-driven supply. This explains a common problem-solving scenario in animal husbandry and human lactation: if an infant nurses less frequently, milk supply drops, because reduced removal reduces the hormonal signal for production. Conversely, more frequent removal upregulates supply. This same logic explains why dairy farmers use regular milking schedules to sustain high output in cows, and why interruptions in nursing (illness, separation) can cause a rapid, physiologically predictable decline in milk volume. Understanding mammary glands, then, is not just about naming their anatomy but about recognizing them as a hormonally regulated, demand-responsive system — a framework you can apply to diagnose lactation problems in both clinical and agricultural contexts.</p>
+<p><strong>Definition.</strong> Mammary glands are modified skin (apocrine-type sweat gland–related) glands, unique to mammals, that synthesize and secrete milk to nourish offspring. In humans, each breast contains roughly 15–20 lobes. Within them, clusters of sac-like <strong>alveoli</strong> are lined by milk-secreting epithelial cells, and ducts carry milk to the nipple. <strong>Myoepithelial cells</strong> wrap around the alveoli and can contract.</p>
+<p>Two hormones do distinct jobs. <strong>Prolactin</strong> (anterior pituitary) stimulates milk <em>production</em>. <strong>Oxytocin</strong> (released from the posterior pituitary) triggers myoepithelial contraction, causing milk <em>ejection</em>, or let-down. During pregnancy, estrogen and progesterone develop the glands, but high progesterone holds back copious secretion until the placenta is delivered.</p>
+<pre class="mermaid">flowchart LR
+    A[Infant suckling] --> B[Sensory nerves to hypothalamus]
+    B --> C[Anterior pituitary: prolactin]
+    B --> D[Posterior pituitary: oxytocin]
+    C --> E[Alveolar cells make milk]
+    D --> F[Myoepithelial cells contract]
+    E --> G[Milk stored in alveoli]
+    G --> H[Milk ejected through ducts]
+    F --> H</pre>
+<p><em>Suckling drives two parallel hormonal pathways: one for milk production and one for milk ejection.</em></p>
+<p><strong>Worked example.</strong> Human milk provides about 0.7 kcal per mL. If an infant drinks 750 mL in a day, the energy transferred is</p>
+$$750\ \text{mL} \times 0.7\ \text{kcal/mL} = 525\ \text{kcal}$$
+<p>For a 5 kg infant, this is $525 / 5 = 105$ kcal per kg per day. The mother must supply this energy, plus the cost of synthesizing the milk, from her diet and stored fat.</p>
+<p><strong>Problem-solving application.</strong> A breastfeeding patient makes plenty of milk, shown by full, firm breasts, but little flows when the baby feeds, especially when the patient is stressed. Which step is failing?</p>
+<li><strong>Separate the processes.</strong> Full breasts indicate that milk has been produced, so a lack of prolactin is unlikely to be the immediate problem.</li>
+<li><strong>Check ejection.</strong> Poor flow points to the let-down reflex, which depends on oxytocin and myoepithelial contraction. Stress can inhibit oxytocin release.</li>
+<li><strong>Consider alternatives.</strong> A poor latch or a blocked duct can also limit flow, so both should be checked.</li>
+<li><strong>Predict consequences.</strong> If milk is not removed, local feedback in the gland and reduced suckling stimulation will gradually lower production. Supply depends on demand.</li>
+<p>A reasonable plan is to reduce stress, use skin-to-skin contact, assess the latch, and keep removing milk frequently. The same reasoning applies to other endocrine problems: identify which link in the pathway is broken before choosing a remedy.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch29: Vertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

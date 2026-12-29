@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intercellular Signaling | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="intercellular-signaling">Intercellular Signaling</h2>
+<p><strong>细胞间信号传导</strong>（intercellular signaling）是指一个细胞（信号细胞）发出<strong>配体</strong>，另一个细胞（靶细胞）通过特异性<strong>受体</strong>接收并作出反应的通讯过程。基本链条是：配体释放 → 与受体结合 → 细胞内信号转导 → 细胞应答。只有带有相应受体的细胞才能响应；同一配体作用于不同细胞，也可能引发不同结果。</p>
+<p>按作用距离和方式，常见类型有：</p>
+<li><strong>自分泌</strong>：细胞响应自己释放的信号。</li>
+<li><strong>旁分泌</strong>：信号扩散到邻近细胞，如生长因子。</li>
+<li><strong>突触传递</strong>：神经递质跨越突触间隙，快速而定点。</li>
+<li><strong>内分泌</strong>：激素经血液运到远处，如胰岛素。</li>
+<li><strong>接触依赖型</strong>：配体留在膜上不释放，两细胞须直接接触。</li>
+<h3 id="例题-受体占有率">例题：受体占有率</h3>
+<p>在简单的一对一结合且达到平衡时，被配体占据的受体比例为：</p>
+$$
+\theta=\frac{[L]}{[L]+K_d}
+$$
+<p>其中 $[L]$ 是游离配体浓度；解离常数 $K_d$ 越小，亲和力越高。</p>
+<p><strong>问题：</strong> 某受体的 $K_d = 2\ \text{nM}$。配体浓度由 $2\ \text{nM}$ 升至 $18\ \text{nM}$ 时，占有率如何变化？</p>
+<p><strong>解：</strong></p>
+$$
+\theta_1=\frac{2}{2+2}=0.50,\qquad \theta_2=\frac{18}{18+2}=0.90
+$$
+<p>浓度增至 9 倍，占有率却只增至 1.8 倍，因为受体逐渐趋于饱和。注意，占有率不一定等于应答强度：有些细胞只需少数受体被占据，就能产生接近最大的应答。</p>
+<h3 id="解题应用-故障出在哪一环">解题应用：故障出在哪一环？</h3>
+<p><strong>情境：</strong> 某激素的靶组织没有反应。研究者测得血中激素水平正常偏高；加入更多激素仍无效；但用药物直接激活受体下游的某种激酶后，应答恢复。</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>信号是否缺失？</strong> 激素水平不低，且补充无效，因此不太可能是分泌不足。</li>
+<li><strong>下游机器是否完好？</strong> 激活该激酶能恢复应答，说明从它往后的通路可以工作。</li>
+<li><strong>定位故障：</strong> 问题应在该激酶的上游，可能是受体数量减少、受体结构异常，或受体与激酶之间的传递中断。</li>
+<li><strong>设计下一步实验：</strong> 用标记配体检测结合。若结合明显减少，支持受体缺陷；若结合正常，则应检查受体的激活及其后续传递蛋白。</li>
+<p><strong>练习：</strong> 两群细胞用只允许小分子通过、细胞无法穿越的滤膜隔开，靶细胞仍有应答。这能排除哪种信号方式？（答案：接触依赖型。信号是可扩散的分子，但仅凭此实验还不能区分它在体内属于旁分泌还是内分泌。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

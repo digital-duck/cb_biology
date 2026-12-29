@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deductive Reasoning | Biology Ch01</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="deductive-reasoning">Deductive Reasoning</h2>
+<p><strong>演绎推理</strong>（deductive reasoning）是从一般性的原理或定律出发，推出具体情境中应得结果的逻辑思维方式。它的基本结构是：</p>
+<li><strong>大前提</strong>：一条普遍规律。</li>
+<li><strong>小前提</strong>：当前情况属于该规律的适用范围。</li>
+<li><strong>结论</strong>：这个具体情况必然呈现的结果。</li>
+<p>只要推理形式有效且前提为真，结论就一定为真。反过来，如果结论与观察不符，就说明至少有一个前提有问题。科学家正是借此检验假说：“如果假说成立，那么在某个实验中应当观察到某个结果。”</p>
+<h3 id="实例解析">实例解析</h3>
+<p><strong>问题</strong>：某植物细胞的细胞液浓度相当于 0.3 mol/L 蔗糖溶液。把它放入 0.6 mol/L 蔗糖溶液中，会发生什么？</p>
+<li><strong>大前提</strong>：水通过选择透过性膜时，净移动方向是从水势高处到水势低处；溶质浓度越高，溶质势越低。</li>
+<li><strong>小前提</strong>：外界溶液的溶质浓度高于细胞液，且蔗糖不易透过细胞膜。初始时外界水势低于细胞的水势。</li>
+<li><strong>结论</strong>：水净流出细胞，液泡缩小，细胞发生质壁分离。</li>
+<p>注意，这个预测是在实验之前得出的。若在显微镜下没有看到质壁分离，就应检查前提：细胞是否已经死亡？溶液浓度是否配错？</p>
+<h3 id="解题应用">解题应用</h3>
+<p>遇到“预测结果”类题目时，可按以下步骤进行：</p>
+<li>写出相关的一般原理。</li>
+<li>逐一核对题目条件是否满足原理的适用前提。</li>
+<li>推出具体结论，并说明什么观察结果会与它矛盾。</li>
+<p><strong>练习</strong>：一种酶的活性依赖其特定的三维结构，而高温通常会破坏这种结构。现将某种人体消化酶煮沸，冷却后加入底物，预测结果。</p>
+<p><strong>解答</strong>：煮沸使酶变性；多数酶经此处理后无法恢复原有结构，因此可预测反应速率大幅下降，接近无酶时的水平。但如果实验发现活性仍然很高，就要质疑小前提，例如这种酶可能异常耐热，或加热并不充分。</p>
+<p><strong>常见陷阱</strong>：“变性的酶没有活性；这支试管没有反应；所以酶一定变性了。”这个推理是无效的，因为缺少底物、pH 不适宜或存在抑制剂也可能导致没有反应。由结果反推唯一原因，犯了“肯定后件”的逻辑错误。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch1: The Study of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

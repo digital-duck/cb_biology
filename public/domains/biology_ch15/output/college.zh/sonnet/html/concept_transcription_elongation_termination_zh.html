@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transcription Elongation Termination | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="transcription-elongation-termination">Transcription Elongation Termination</h2>
+<p><strong>定义</strong>：<strong>延伸</strong>是RNA聚合酶沿DNA模板链按 $3'\to5'$ 方向移动，并将核糖核苷三磷酸（NTP）逐个接到RNA的 $3'$ 端，使RNA按 $5'\to3'$ 方向增长的过程。<strong>终止</strong>是聚合酶停止合成，RNA与DNA模板、聚合酶分离。</p>
+<p>延伸时，聚合酶维持一个“转录泡”，其中约有8–9 bp的RNA–DNA杂合链。细菌的终止主要有两类：</p>
+<li><strong>内在终止（不依赖Rho）</strong>：新生RNA形成富含GC的发夹，后接一串U。发夹使聚合酶暂停并破坏复合体，而较弱的rU–dA配对使RNA容易脱离。</li>
+<li><strong>Rho依赖终止</strong>：Rho蛋白结合RNA上富含C的<em>rut</em>位点，消耗ATP沿RNA向 $3'$ 端追赶，在聚合酶暂停处解开杂合链。</li>
+<p>真核生物RNA聚合酶II的终止与 $3'$ 端加工偶联：RNA在多聚腺苷酸化信号（AAUAAA）下游被切割；剩余RNA被 $5'\to3'$ 外切酶（Xrn2）降解，外切酶追上聚合酶后促使其脱落。这一机制称为“鱼雷模型”。</p>
+<pre class="mermaid">flowchart LR
+    A["延伸：RNA按5'到3'增长"] --> B{"终止信号类型"}
+    B -->|内在终止| C["GC发夹加连续U"]
+    B -->|Rho依赖| D["Rho结合rut位点并追赶"]
+    C --> E["RNA释放"]
+    D --> E</pre>
+<p><em>细菌转录从延伸到两种终止途径的流程。</em></p>
+<p><strong>例题</strong>：某细菌基因的非模板链末端为 $5'$-GCCGCCAGTTCGGCGGCTTTTTT-$3'$。写出对应RNA并判断终止类型。</p>
+<li>RNA序列与非模板链相同，只需将T换成U：$5'$-GCCGCCAGUUCGGCGGCUUUUUU-$3'$。</li>
+<li>寻找反向互补区：GCCGCC与GGCGGC可配对成6 bp的茎，中间的AGUUC形成环。</li>
+<li>发夹富含GC，其后紧接6个U，因此这是<strong>内在终止子</strong>，不需要Rho。</li>
+<p><strong>解题应用</strong>：研究者发现，基因X在野生型细菌中产生 $1.2$ kb的转录本；在Rho温度敏感突变株中，升至限制温度后出现 $2.0$ kb的转录本。已知聚合酶延伸速率为 $50$ nt/s。</p>
+<li><strong>推断机制</strong>：Rho失活后转录本变长，说明原终止位点很可能依赖Rho，聚合酶发生了“通读”。</li>
+<li><strong>计算额外时间</strong>：多转录 $2000-1200=800$ nt，所需时间为 $800/50=16$ s（假设速率恒定、无暂停）。</li>
+<li><strong>设计验证</strong>：用纯化的DNA模板、RNA聚合酶和NTP做体外转录，比较加与不加Rho的产物。若仅在加入Rho时出现 $1.2$ kb产物，即支持Rho直接参与终止。</li>
+<p><strong>自测</strong>：若将例题中的连续T改为GC序列（模板链随之改变），结果如何？发夹仍可形成并引起暂停，但RNA–DNA杂合链更稳定，终止效率通常明显下降，通读增加。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

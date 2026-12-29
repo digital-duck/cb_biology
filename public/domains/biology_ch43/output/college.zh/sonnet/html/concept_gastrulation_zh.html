@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gastrulation | Biology Ch43</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="gastrulation-原肠胚形成">Gastrulation（原肠胚形成）</h2>
+<p><strong>原肠胚形成</strong>是指囊胚的细胞通过有序迁移和重排，变成具有多个胚层的<strong>原肠胚</strong>的过程。它的重点不是增加细胞数量，而是改变细胞的<strong>位置</strong>。位置改变后，细胞会接触到新的邻居和信号，发育命运随之逐步确定。</p>
+<p>三胚层动物会形成三个胚层：</p>
+<p>| 胚层 | 位置 | 主要衍生结构 | |---|---|---| | 外胚层 | 外层 | 表皮、神经系统 | | 中胚层 | 中间 | 肌肉、骨骼（大部分）、血液、肾脏 | | 内胚层 | 内层 | 消化道上皮、肝、胰、肺上皮 |</p>
+<p><strong>原肠腔</strong>是原肠胚形成中产生的原始消化腔，它与外界相通的开口称为<strong>胚孔</strong>。</p>
+<h3 id="实例解析-海胆">实例解析：海胆</h3>
+<li>囊胚是一个中空的单层细胞球，其植物极增厚，形成植物极板。</li>
+<li>部分细胞脱离上皮，进入囊胚腔，成为初级间充质细胞（属中胚层，将形成幼虫骨针）。</li>
+<li>植物极板向内凹陷（<strong>内陷</strong>），形成原肠腔。</li>
+<li>原肠腔继续伸长，并与另一侧的外胚层接通，形成口。</li>
+<p>海胆是<strong>后口动物</strong>，胚孔发育为肛门，口则在另一端新形成。</p>
+<pre class="mermaid">flowchart LR
+    A["囊胚（单层细胞）"] --> B["细胞内移与内陷"]
+    B --> C["原肠胚"]
+    C --> D["外胚层"]
+    C --> E["中胚层"]
+    C --> F["内胚层"]
+    F --> G["原肠腔内壁"]</pre>
+<p><em>图：从囊胚到原肠胚，细胞重排产生三个胚层。</em></p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题1：</strong> 研究者在囊胚期用无毒染料标记一小群表面细胞。幼虫阶段，染料只出现在肠道内壁。这群细胞属于哪个胚层？它们经历了什么？</p>
+<p><strong>思路：</strong> 先由器官推胚层，再由位置变化推运动方式。肠道内壁来自<strong>内胚层</strong>；标记细胞原在表面，后来位于内部，说明它们在原肠胚形成时进入了胚胎内部（在海胆中主要通过内陷及随后的原肠伸长）。</p>
+<p><strong>问题2：</strong> 某药物阻止细胞改变形状和迁移，但不影响细胞分裂。在原肠胚形成开始前加药，会出现什么结果？</p>
+<p><strong>思路：</strong> 细胞数目仍可增加，但内陷和内移受阻，原肠腔无法正常形成，内、中胚层细胞也到不了应有位置。由此可见，<strong>细胞增殖不能代替细胞运动</strong>。</p>
+<p><strong>解题要诀：</strong> 遇到这类题目，依次追问三点：细胞原来在哪里？移动到了哪里？最终形成什么结构？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch43: Animal Reproduction and Development (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

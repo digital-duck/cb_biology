@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osmoregulation | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="osmoregulation-渗透调节">Osmoregulation（渗透调节）</h2>
+<p><strong>定义</strong>：渗透调节是生物体维持体液中水与盐（溶质）平衡的过程。水通过<strong>渗透作用</strong>跨越半透膜，从渗透浓度低的一侧流向高的一侧。渗透浓度指每升溶液中溶质颗粒的总摩尔数（Osm/L）：</p>
+$$\text{渗透浓度} \approx i \times c$$
+<p>其中 $c$ 为摩尔浓度，$i$ 为每个溶质单位解离出的颗粒数（NaCl 约为 2，葡萄糖为 1）。</p>
+<p>人体血浆渗透浓度约为 $290\ \text{mOsm/L}$。下丘脑的渗透压感受器监测这一数值：当它升高时，人会感到口渴，垂体后叶释放<strong>抗利尿激素（ADH）</strong>，使肾脏集合管插入更多水通道蛋白，从而重吸收更多水，排出少而浓的尿液。当渗透浓度降低时，ADH 减少，尿液变得多而稀。</p>
+<pre class="mermaid">flowchart LR
+    A["血浆渗透浓度升高"] --> B["下丘脑感受器"]
+    B --> C["口渴，饮水"]
+    B --> D["垂体后叶释放抗利尿激素"]
+    D --> E["集合管重吸收水增多"]
+    C --> F["渗透浓度回落"]
+    E --> F</pre>
+<p><em>图示：血浆渗透浓度升高后，机体通过饮水和保水两条途径进行负反馈调节。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：$0.9\%$ 生理盐水（每升含 $9\ \text{g}$ NaCl，摩尔质量 $58.44\ \text{g/mol}$）与血浆相比是否等渗？红细胞放入其中会怎样？</p>
+<p><strong>解</strong>：</p>
+$$c = \frac{9}{58.44} \approx 0.154\ \text{mol/L}$$
+$$\text{渗透浓度} \approx 2 \times 0.154 = 0.308\ \text{Osm/L} = 308\ \text{mOsm/L}$$
+<p>该值与 $290\ \text{mOsm/L}$ 接近（实际溶液中离子并非完全独立，有效值更接近血浆），因此可视为等渗，红细胞体积基本不变。若改放入纯水，水会大量进入细胞，导致溶血；若放入高渗盐水，细胞则会失水皱缩。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：一名马拉松运动员大量出汗，途中只喝纯水，赛后出现头痛和意识模糊。原因是什么？</p>
+<p><strong>分析步骤</strong>：</p>
+<li><strong>看得失</strong>：汗液同时带走水和 Na⁺，但只补回了水。</li>
+<li><strong>判断浓度变化</strong>：细胞外液的 Na⁺ 被稀释，渗透浓度下降（低钠血症）。</li>
+<li><strong>判断水的流向</strong>：细胞内渗透浓度相对较高，水进入细胞。</li>
+<li><strong>联系症状</strong>：脑细胞肿胀，而颅骨限制了体积扩张，颅内压升高。</li>
+<p><strong>结论</strong>：处理重点是限制纯水摄入；症状严重时，需在医疗监护下输注高渗盐水，且纠正速度不能过快，以免损伤神经。</p>
+<p><strong>练习</strong>：海水渗透浓度约为 $1000\ \text{mOsm/L}$，人肾浓缩尿液的上限约为 $1200\ \text{mOsm/L}$。请思考：为什么喝海水解渴得不偿失？（提示：比较排出海水中的盐及代谢废物各需要多少水。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

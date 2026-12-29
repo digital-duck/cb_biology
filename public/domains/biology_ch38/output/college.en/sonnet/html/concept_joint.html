@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="joint">Joint</h2>
-<p>A joint is the location where two or more bones connect, forming the structural interface that permits the body to move, bear load, and maintain stability. Joints are classified functionally by the degree of motion they allow: synarthroses (immovable, like the sutures of the skull), amphiarthroses (slightly movable, like the pubic symphysis), and diarthroses (freely movable, like the knee or shoulder). Structurally, most freely movable joints are synovial joints, meaning the bone ends are cushioned by cartilage and enclosed in a fluid-filled capsule that reduces friction. The design of a given joint is a direct trade-off between range of motion and mechanical stability — a relationship worth analyzing rather than just memorizing.</p>
-<p>Consider the shoulder versus the hip as a worked comparison. Both are ball-and-socket synovial joints, capable of rotation in nearly every direction. But the shoulder's socket (the glenoid cavity) is shallow, while the hip's socket (the acetabulum) is deep and tightly encloses the femoral head. This structural difference explains a functional one: the shoulder has the greatest range of motion of any joint in the body but dislocates far more easily, while the hip sacrifices some rotational freedom for the stability needed to bear the body's full weight during standing and walking. Anatomy here is not arbitrary — it reflects the mechanical demands placed on each joint.</p>
-<p>This trade-off becomes a useful diagnostic and design tool. Suppose you are evaluating why a knee injury (like a torn ACL) is common in athletes who pivot quickly, while hip injuries from the same motion are rarer. The knee is a hinge joint, optimized mainly for flexion and extension in one plane; it relies heavily on ligaments (like the ACL) rather than bone shape for stability. When an athletic movement forces rotation — a motion the joint's structure wasn't built for — the ligaments, not the bones, absorb the mismatch and are the most likely structure to fail. Applying this logic, you can predict injury risk for other joints: a joint's vulnerability under a given motion is highest when that motion falls outside the range its structural type is built to stabilize. This kind of structure-to-function reasoning is exactly what allows clinicians and biomechanists to anticipate injury patterns before they occur, rather than simply cataloguing them after the fact.</p>
+<p>A <strong>joint</strong> (articulation) is a site where two or more bones meet. Joints hold the skeleton together and determine how, and how much, its parts can move. They are classified in two ways:</p>
+<p>| Structural class (what connects the bones) | Example | |---|---| | <strong>Fibrous:</strong> dense connective tissue | Skull sutures | | <strong>Cartilaginous:</strong> cartilage | Pubic symphysis | | <strong>Synovial:</strong> a fluid-filled cavity enclosed by a capsule | Knee |</p>
+<p>| Functional class (how much movement occurs) | Meaning | |---|---| | <strong>Synarthrosis</strong> | Essentially immovable | | <strong>Amphiarthrosis</strong> | Slightly movable | | <strong>Diarthrosis</strong> | Freely movable |</p>
+<p>In synovial joints, <strong>articular cartilage</strong> covers the bone ends, <strong>synovial fluid</strong> reduces friction, and <strong>ligaments</strong> connect bone to bone. Their shapes limit motion: a <em>hinge</em> joint moves mainly in one plane, while a <em>ball-and-socket</em> joint moves in many planes and also rotates.</p>
+<p>A central principle is the <strong>trade-off between mobility and stability</strong>: the more freely a joint moves, the less its structure usually restrains it.</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Classify the elbow joint between the humerus and ulna.</strong></p>
+<li><strong>What connects the bones?</strong> A capsule surrounds a fluid-filled cavity, so it is <em>synovial</em>.</li>
+<li><strong>How much does it move?</strong> It moves freely, so it is a <em>diarthrosis</em>.</li>
+<li><strong>In what directions?</strong> It bends (flexion) and straightens (extension) in one plane, so it is a <em>hinge</em> joint.</li>
+<p>Turning your palm up and down does not contradict this. That rotation occurs at the radioulnar joints of the forearm.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>An athlete falls on an outstretched arm and dislocates a shoulder. Why is the shoulder more vulnerable to dislocation than the hip, although both are ball-and-socket joints?</strong></p>
+<p><em>Strategy:</em> Compare the structures that resist separation.</p>
+<li><strong>Socket depth:</strong> The shoulder's glenoid cavity is shallow and small relative to the head of the humerus. The hip's acetabulum deeply cups the head of the femur.</li>
+<li><strong>Soft-tissue support:</strong> The shoulder has a loose capsule and relies heavily on the rotator cuff muscles. The hip has a tight capsule reinforced by strong ligaments.</li>
+<p><em>Conclusion:</em> The shoulder gains a wide range of motion at the cost of stability. The hip gives up some motion to bear body weight securely.</p>
+<p><em>Apply it further:</em> Rehabilitation after a shoulder dislocation typically strengthens the rotator cuff. Since the shallow socket cannot be changed by exercise, stronger muscles help hold the humeral head in place. To analyze any joint, ask what its structure permits, what it prevents, and which tissues are stressed when it is forced beyond those limits.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bioremediation | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="bioremediation">Bioremediation</h2>
+<p><strong>生物修复</strong>（bioremediation）是利用微生物的代谢活动清除环境污染物，或降低其毒性的技术。许多有机污染物（如石油烃和部分农药）可作为微生物的碳源和能源，最终矿化为 $\mathrm{CO_2}$、水等无机物。有毒金属是元素，无法被“分解”，但微生物能改变其价态或存在形式。例如，把易迁移、毒性强的 $\mathrm{Cr(VI)}$ 还原为毒性较低、易沉淀的 $\mathrm{Cr(III)}$。</p>
+<p>常用策略有两种：<strong>生物刺激</strong>是补充氧气、氮、磷等，促进土著微生物生长；<strong>生物强化</strong>是投加具有特定降解能力的菌株。处理可以原位进行，也可以把污染物质挖出或抽出后异位处理。</p>
+<h3 id="例题-清理溢油需要什么">例题：清理溢油需要什么？</h3>
+<p>以十六烷代表石油烃，假设有 1000 kg 泄漏，其完全氧化反应为：</p>
+$$\mathrm{2\,C_{16}H_{34} + 49\,O_2 \rightarrow 32\,CO_2 + 34\,H_2O}$$
+<p><strong>需氧量：</strong> 十六烷的摩尔质量约为 226 g/mol，因此</p>
+$$m(\mathrm{O_2}) = 1000 \times \frac{49 \times 32}{2 \times 226}\approx 3.47\times10^3\ \text{kg}$$
+<p>若海水溶解氧约为 8 g/m³，这相当于约 $4.3\times10^5$ m³ 海水所含的全部溶解氧。可见供氧（包括大气向水中的复氧）十分关键。</p>
+<p><strong>养分：</strong> 油中含碳约 850 kg。按经验比例 C:N:P ≈ 100:10:1（质量比），约需 85 kg 氮和 8.5 kg 磷。实际投加量还应扣除环境中已有的养分，并分批施用，以免引起富营养化。</p>
+<h3 id="解题应用-修复要多久">解题应用：修复要多久？</h3>
+<p><strong>问题：</strong> 某农田土壤中农药浓度为 80 mg/kg，目标值为 10 mg/kg。小试表明降解近似符合一级动力学，半衰期为 30 天。至少需要处理多久？</p>
+<p><strong>解：</strong></p>
+$$\frac{10}{80}=\left(\frac{1}{2}\right)^{t/30}\quad\Rightarrow\quad t=90\ \text{天}$$
+<p><strong>判断与检验：</strong> 90 天只是基于小试的估计。田间的低温、缺氧或污染物被土壤颗粒吸附，都可能使降解变慢。因此应定期取样，并设置未处理的对照区，以区分生物降解与挥发、淋溶或稀释。还要检测中间产物，因为母体农药消失并不代表毒性已经消除。</p>
+<p><strong>举一反三：</strong> 设计方案时依次回答四个问题：污染物能否被降解或转化？现场有无合适的微生物？限制因素是什么？用什么指标证明风险确实降低了？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

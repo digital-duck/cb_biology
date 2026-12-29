@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exponential Growth | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="exponential-growth-指数增长">Exponential Growth（指数增长）</h2>
+<p><strong>定义</strong>：当资源（食物、空间等）没有限制时，种群在单位时间内的增加量与当前个体数 $N$ 成正比，这种加速增长称为指数增长。其表达式为</p>
+$$\frac{dN}{dt}=rN,\qquad N_t=N_0e^{rt}$$
+<p>其中 $N_0$ 为初始数量，$r$ 为内禀增长率（出生率减死亡率，按每个个体计算），$t$ 为时间。$r>0$ 时，以 $N$ 对 $t$ 作图得到“J 形曲线”：起初平缓，随后越来越陡。注意 $r$ 保持不变，变大的是种群整体的增长速度 $rN$。</p>
+<pre class="mermaid">flowchart LR
+    A["资源不受限制"] --> B["种群数量 N 增加"]
+    B --> C["增长速度 rN 变大"]
+    C --> D["单位时间新增个体更多"]
+    D --> E["J 形曲线越来越陡"]</pre>
+<p><em>图：在资源充足时，个体越多，新增个体越快，使曲线呈 J 形。</em></p>
+<p><strong>例题</strong>：某细菌培养物起始有 500 个细胞，每 20 分钟分裂一次。假设无细胞死亡，2 小时后有多少细胞？</p>
+<p>2 小时即 120 分钟，共经历 $120/20=6$ 个世代：</p>
+$$N=500\times 2^{6}=32{,}000$$
+<p>若改用连续形式，由倍增时间 $T_d$ 得 $r=\ln 2/T_d=0.693/20\ \text{min}^{-1}\approx 0.0347\ \text{min}^{-1}$，代入 $N_t=500e^{rt}$ 结果相同。</p>
+<p><strong>解题应用</strong>：一个引入岛屿的兔群由 40 只增至 3 年后的 320 只。若条件不变，何时达到 5000 只？</p>
+<li><strong>求 $r$</strong>：由 $320=40e^{3r}$，得 $r=\ln 8/3\approx 0.693\ \text{年}^{-1}$，即每年翻一倍。</li>
+<li><strong>求时间</strong>：由 $5000=40e^{rt}$，得 $t=\ln 125/0.693\approx 6.97$ 年，即从引入时算起约 7 年。</li>
+<li><strong>检验假设</strong>：这一预测只在食物充足、天敌和疾病影响很小时成立。现实中资源终会短缺，增长放缓，曲线可能转为 S 形的逻辑斯谛增长。</li>
+<p><strong>解题提示</strong>：判断数据是否符合指数增长，可看相等时间间隔内数量是否乘以<strong>相同倍数</strong>，而不是增加相同数量；也可作 $\ln N$ 对 $t$ 的图，若近似为直线，其斜率就是 $r$。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

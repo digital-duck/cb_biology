@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perforin Granzyme | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="perforin-granzyme">Perforin Granzyme</h2>
+<p><strong>Perforin</strong> and <strong>granzymes</strong> are proteins stored in the cytotoxic granules of natural killer (NK) cells and cytotoxic T lymphocytes (CTLs), which use them to kill virus-infected and cancerous cells. When a killer cell recognizes a target, it forms a tight contact zone called an immunological synapse and releases its granules into that gap (degranulation).</p>
+<p>The two proteins divide the labor:</p>
+<li><strong>Perforin</strong> binds the target membrane in a $\text{Ca}^{2+}$-dependent manner and assembles into ring-shaped pores.</li>
+<li><strong>Granzymes</strong> are proteases that enter the target cell with perforin's help, either directly through pores or through vesicles that the cell takes in while repairing its membrane. Granzyme B activates caspases, directly and through mitochondrial damage, triggering <strong>apoptosis</strong>.</li>
+<p>Perforin provides access, while granzymes deliver the death signal. Apoptosis dismantles the cell in an orderly way, limiting the spill of infectious or inflammatory contents.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In a chromium-release assay, target cells are loaded with radioactive $^{51}\text{Cr}$, which escapes when their membranes break down.</p>
+$$\%\ \text{specific lysis} = \frac{\text{experimental} - \text{spontaneous}}{\text{maximum} - \text{spontaneous}} \times 100$$
+<p>Suppose targets alone release 400 counts per minute (spontaneous), detergent-treated targets release 2400 (maximum), and targets mixed with CTLs release 1400.</p>
+$$\frac{1400 - 400}{2400 - 400} \times 100 = 50\%$$
+<p>The CTLs caused 50% specific lysis.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> You repeat the assay with EGTA, which binds $\text{Ca}^{2+}$, and add extra $\text{Mg}^{2+}$ so the cells can still adhere. Release falls to 500 counts. What does this suggest about the killing mechanism?</p>
+<p><strong>Solution:</strong></p>
+<li>Calculate: $(500 - 400)/2000 \times 100 = 5\%$.</li>
+<li>Compare: lysis fell from 50% to 5%, a 90% reduction.</li>
+<li>Interpret: killing depends strongly on $\text{Ca}^{2+}$, consistent with the perforin-granzyme pathway, since both degranulation and perforin binding require it.</li>
+<li>Qualify: EGTA affects other calcium-dependent events, so this is not proof. A stronger test would use CTLs lacking functional perforin.</li>
+<p><strong>Try this:</strong> A patient's NK cells release their granules normally but barely kill target cells. Which component would you check first?</p>
+<p><em>Reasoning:</em> Recognition and degranulation appear intact, so examine perforin. Inherited perforin defects cause familial hemophagocytic lymphohistiocytosis type 2, in which immune cells remain overactivated, producing dangerous inflammation. Killer cells therefore help end immune responses as well as fight infections.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

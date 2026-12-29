@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Receptor | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="receptor">Receptor</h2>
+<p><strong>受体</strong>（receptor）是位于靶细胞表面或细胞内部、能特异性结合<strong>配体</strong>（ligand，如激素、神经递质、药物）的蛋白质。结合会改变受体的构象，从而引发细胞反应。理解受体要抓住三点：</p>
+<li><strong>特异性</strong>：结合位点的形状和化学性质只匹配特定配体。</li>
+<li><strong>位置</strong>：亲水性配体（如胰岛素、肾上腺素）一般不能穿过细胞膜，作用于<strong>膜受体</strong>；脂溶性小分子（如皮质醇、睾酮）可穿膜，主要作用于<strong>胞内受体</strong>，常直接调控基因转录。</li>
+<li><strong>亲和力</strong>：常用解离常数 $K_d$ 表示，$K_d$ 越小，亲和力越高。对单一结合位点，平衡时被占据的受体比例为</li>
+$$f=\frac{[L]}{[L]+K_d}$$
+<p>其中 $[L]$ 是游离配体浓度。</p>
+<h3 id="例题">例题</h3>
+<p>某激素与受体的 $K_d = 2\ \text{nM}$。当游离激素浓度分别为 $2\ \text{nM}$ 和 $18\ \text{nM}$ 时，受体占据比例各是多少？</p>
+<p><strong>解</strong>：</p>
+$$f_1=\frac{2}{2+2}=0.50,\qquad f_2=\frac{18}{18+2}=0.90$$
+<p>可见 $[L]=K_d$ 时恰有一半受体被占据。浓度提高到原来的 9 倍，占据比例只从 50% 升到 90%，说明结合呈<strong>饱和性</strong>：受体数量有限，曲线越接近上限，增长越慢。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>情境</strong>：药物 X 与上述激素竞争同一结合位点，但结合后不激活受体。加入 X 后，细胞对 $2\ \text{nM}$ 激素的反应明显减弱。X 属于哪类物质？如何恢复反应？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>判断作用类型</strong>：结合受体并激活它的是<strong>激动剂</strong>；结合但不激活、并阻碍激动剂结合的是<strong>拮抗剂</strong>。因此 X 是拮抗剂。</li>
+<li><strong>判断竞争方式</strong>：X 与激素争夺同一位点，属于<strong>竞争性拮抗剂</strong>。</li>
+<li><strong>提出对策</strong>：若 X 可逆结合，提高激素浓度就能在竞争中“挤掉”X，使反应回升。</li>
+<li><strong>设计验证</strong>：在固定 X 浓度下逐步增加激素浓度，测量反应。竞争性拮抗剂应使剂量–反应曲线<strong>右移</strong>，而最大反应基本不变；若最大反应下降，则应考虑非竞争性或不可逆抑制。</li>
+<p><strong>易错提醒</strong>：细胞是否响应某信号，首先取决于它是否有相应受体；而同一配体作用于不同受体或不同细胞，可产生不同效果。例如，肾上腺素使心率加快，却使某些气道平滑肌舒张。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

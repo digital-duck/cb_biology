@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,11 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="prokaryotic-cell">Prokaryotic Cell</h2>
-<p><strong>Definition.</strong> A prokaryotic cell is the simplest known cellular life form, characteristic of the domains Archaea and Bacteria. Unlike eukaryotic cells, it has no nucleus and no membrane-bound organelles (mitochondria, endoplasmic reticulum, Golgi apparatus, etc.). Its genetic material — typically a single circular chromosome of double-stranded DNA — floats freely in a region of the cytoplasm called the nucleoid, rather than being enclosed by a nuclear envelope. Prokaryotic cells are also much smaller than eukaryotic cells (roughly 1–5 micrometers versus 10–100 micrometers) and reproduce mainly by binary fission, a fast asexual division that lets bacterial populations grow explosively under favorable conditions. Fossil and molecular evidence place prokaryotes as the earliest cellular life on Earth and as the evolutionary ancestors of eukaryotic cells; the endosymbiotic theory proposes that mitochondria and chloroplasts originated as prokaryotes engulfed by an early eukaryotic ancestor.</p>
-<p><strong>Worked example.</strong> <em>Escherichia coli</em> (E. coli), a common gut bacterium, is a standard model organism for studying prokaryotic biology. Under optimal lab conditions it divides by binary fission roughly every 20 minutes. Starting from a single cell, after $n$ divisions the population size is $2^n$. In 4 hours (240 minutes), $n = 240/20 = 12$ divisions occur, giving $2^{12} = 4096$ cells from one starting cell — illustrating why bacterial cultures can go from barely detectable to fully turbid overnight, and why contamination control in labs and food storage matters practically, not just theoretically.</p>
-<p><strong>Problem-solving application.</strong> Suppose a bacterial culture starts with 500 cells and has a doubling time of 30 minutes. How many cells are present after 3 hours, and how would this estimate change if antibiotic exposure extended the doubling time to 45 minutes? For the first case, 3 hours = 180 minutes gives $n = 180/30 = 6$ doublings, so the population is $500 \times 2^6 = 32{,}000$ cells. With a 45-minute doubling time, $n = 180/45 = 4$, giving $500 \times 2^4 = 8{,}000$ cells — a nearly fourfold reduction. This kind of calculation underlies real decisions in medicine (dosing intervals for antibiotics) and food safety (how long perishable food can sit before bacterial counts become dangerous), showing how a simple structural fact about prokaryotic cells — the absence of complex regulatory organelles and their reliance on rapid binary fission — translates directly into a quantitative, actionable model.</p>
+<p>A prokaryotic cell is the structurally simplest form of life: a single-celled organism whose genetic material floats freely in the cytoplasm rather than being enclosed in a nucleus, and which lacks the membrane-bound organelles found in more complex cells. Bacteria and archaea are the two domains built entirely from prokaryotic cells. Despite this simplicity, prokaryotes are metabolically diverse and occupy nearly every environment on Earth, from boiling hydrothermal vents to the human gut. Structurally, a typical prokaryotic cell consists of a plasma membrane enclosing the cytoplasm, ribosomes that manufacture proteins, a single loop of DNA carrying all of the cell's genetic instructions, and usually a rigid outer wall that gives the cell its shape and protects it from bursting. Many prokaryotes also have external structures that help them move or attach to surfaces.</p>
+<p><strong>Worked example.</strong> Suppose you examine a cell under a light microscope: it is roughly 2 micrometers long, shows no visible internal compartments, and splits into two identical cells every 20 minutes under ideal conditions. You suspect it is prokaryotic. The small size, rapid division rate, and absence of any internal membrane-bound structures are all consistent with a prokaryotic cell — but no single feature is sufficient on its own, since a fragment of a eukaryotic cell or a stray organelle could also be small and lack visible compartments. Confirming the identification would require a further test of its DNA arrangement or cell-wall chemistry.</p>
+<p><strong>Problem-solving application.</strong> Because a prokaryotic cell has no nucleus separating its DNA from the rest of the cytoplasm, its machinery for reading genetic instructions and building proteins operates as one continuous process, without the extra step of moving instructions out of a nuclear compartment first. Biotechnologists exploit this directly: when a human gene is inserted into a bacterium such as <em>E. coli</em> to mass-produce a protein like insulin, the bacterium's own protein-making machinery reads and acts on the new instructions almost immediately, with no compartment boundary to cross. Recognizing whether a cell is prokaryotic is therefore not just a classification exercise — it determines which techniques for gene insertion, large-scale protein production, or antibiotic treatment will actually work, since these methods rely on structural features unique to cells that lack a nucleus.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch23: Protists (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,14 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="lophophore-trochophore">Lophophore Trochophore</h2>
-<p><strong>Definition</strong></p>
-<p>These two terms name distinct but related structures found in the superphylum Lophotrochozoa (which includes annelids, mollusks, brachiopods, and bryozoans). A <strong>lophophore</strong> is a horseshoe- or crescent-shaped ring of ciliated tentacles surrounding the mouth, used to capture suspended food particles from water and pass them toward the gut. A <strong>trochophore</strong> is a microscopic, free-swimming larval stage marked by a distinctive belt (or belts) of cilia, called the prototroch, encircling the body near its equator; beating of these cilia both propels the larva and sweeps food toward the mouth. Though the lophophore is an adult feeding organ and the trochophore is a larval body plan, both rely on the same underlying mechanism — coordinated ciliary beating — to move water and particles, which is why comparative zoology groups them as a shared evolutionary signature of this lineage.</p>
-<p><strong>Worked example</strong></p>
-<p>Consider a marine bryozoan colony. Each individual zooid extends a lophophore into the water column. The cilia lining the tentacles beat in a coordinated, metachronal wave, generating a feeding current that draws water — and suspended phytoplankton — into the funnel formed by the tentacle ring. Particles are trapped in mucus, then transported by a separate ciliary tract down a food groove to the mouth at the lophophore's center. Meanwhile, that same bryozoan began life as a trochophore-like larva released into the plankton, using its prototroch cilia to swim and orient toward light before settling on a substrate and metamorphosing into the sessile, lophophore-bearing adult.</p>
-<p><strong>Problem-solving application</strong></p>
-<p>Suppose you are given water samples from two depths and asked to determine, using only a microscope, whether a captured organism is a juvenile trochophore or an adult lophophore-feeder fragment. You would look for two diagnostic clues: (1) overall body plan — a trochophore is a complete, free-swimming organism with a girdle of cilia around its middle and no tentacles, while a lophophore is an appendage attached to a larger, often sessile animal; and (2) function of the ciliary bands — in the trochophore, cilia serve locomotion first and feeding second, whereas in the lophophore, cilia serve almost exclusively in generating feeding currents, since the adult is usually anchored in place. This distinction matters ecologically too: because trochophore larvae disperse in the plankton, they determine how far a sessile, lophophore-bearing species can spread geographically — a key variable in modeling the biogeography of reef and seafloor communities.</p>
+<p>The term joins two structures that help define the <strong>Lophotrochozoa</strong>, a major protostome clade supported mainly by molecular data. A <strong>lophophore</strong> is a ring or horseshoe of hollow, ciliated tentacles surrounding the mouth, used by adults such as brachiopods, bryozoans (ectoprocts), and phoronids to filter food. A <strong>trochophore</strong> is a small, free-swimming larva with a band of cilia (the <em>prototroch</em>) encircling its body in front of the mouth, typical of many molluscs and annelids. They are not one combined structure, and most lophotrochozoans do not have both.</p>
+<p>| Feature | Lophophore | Trochophore | |---|---|---| | What it is | Feeding organ | Larval stage | | Cilia used for | Creating feeding currents | Swimming and often feeding | | Examples | Brachiopods, bryozoans, phoronids | Marine snails, clams, polychaete worms |</p>
+<h3 id="worked-example">Worked example</h3>
+<p><strong>Problem:</strong> A marine animal has a two-part hinged shell and lives attached to a rock. Is it a clam (mollusc) or a brachiopod?</p>
+<p><strong>Solution:</strong></p>
+<li><strong>Look inside.</strong> A coiled, tentacle-bearing lophophore indicates a brachiopod. Clams lack one and usually feed using their gills.</li>
+<li><strong>Check shell symmetry.</strong> Brachiopod valves cover the dorsal and ventral sides and usually differ from each other. Clam valves cover the left and right sides and are often near mirror images.</li>
+<li><strong>Check development, if available.</strong> A trochophore followed by a shelled <em>veliger</em> larva points to a marine bivalve.</li>
+<p>The shells look alike because of convergent evolution, so the shell alone can mislead you.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Scenario:</strong> You collect plankton and find a top-shaped larva with a ciliary band around its middle. Can you conclude it will become a segmented worm?</p>
+<p><strong>Reasoning:</strong> No. A trochophore occurs in both annelids and molluscs, so it narrows the possibilities without settling them. Look for further evidence: developing segments and bristles (chaetae) suggest an annelid, while a shell gland, foot, or velum suggests a mollusc. DNA barcoding could identify the species more precisely.</p>
+<p><strong>Try it:</strong> A colony of tiny animals encrusts a kelp blade, and each individual extends a crown of ciliated tentacles that withdraws when touched. To tell a bryozoan from a cnidarian hydroid, check the gut and tentacles. A bryozoan has a U-shaped, complete gut, with the anus outside the tentacle ring, and ciliated tentacles. A hydroid has a single gut opening and tentacles armed with stinging cells.</p>
+<p>The key habit is to ask whether a trait describes an <strong>adult feeding organ</strong> or a <strong>larval form</strong>, then combine it with independent evidence before classifying.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch28: Invertebrates (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

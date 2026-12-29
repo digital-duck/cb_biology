@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="receptor-potential">Receptor Potential</h2>
-<p><strong>Definition.</strong> A receptor potential is a graded, local change in the membrane voltage of a sensory receptor cell, produced by transduction — the conversion of a stimulus (light, pressure, sound, an odorant, heat) into an electrical signal. Unlike an action potential, a receptor potential has no fixed size and no threshold requirement: its amplitude and duration vary continuously with how strong and how long the stimulus is. A bigger or longer stimulus opens more ion channels, producing a larger shift in membrane voltage. Because the response scales smoothly with the stimulus, the receptor potential is how a sensory cell first represents "how much" of something is happening before that information is passed on as action potentials.</p>
-<p><strong>Worked example.</strong> Consider a pressure receptor in the skin. Mechanical deformation opens ion channels in the receptor's membrane. A light touch opens a few channels, producing a small voltage change — say 2 mV — too weak to trigger any action potentials in the connected neuron. A firmer press opens more channels, producing a larger change — say 15 mV — large enough to cross the neuron's threshold and trigger a burst of action potentials. The key relationship: the receptor potential rises and falls smoothly with stimulus strength, while the action potentials it triggers are fixed in size — only their <em>frequency</em> changes. That frequency, not the size of any single spike, is what ultimately tells the nervous system how intense the stimulus is, and that information originates from the graded receptor potential.</p>
-<p><strong>Problem-solving application.</strong> Suppose an experimenter records receptor-potential amplitudes from a stretch receptor at three stimulus intensities: 3 mV, 8 mV, and 14 mV, with the neuron firing only once its membrane voltage rises 10 mV above resting level. Which stimuli produce action potentials, and what happens to firing rate as intensity increases further? Only the 14 mV response is large enough to cross the 10 mV requirement, so only that stimulus generates spikes; as intensity increases beyond this, the receptor potential grows even larger, pushing the neuron past its firing requirement faster and more often, which raises the firing rate. This same logic — a smoothly varying receptor potential driving a fixed-size but variable-frequency output — applies to sensory cells throughout the body, whatever stimulus they detect.</p>
+<p>A <strong>receptor potential</strong> is a graded change in the membrane potential of a sensory receptor, produced when the cell converts a stimulus (pressure, light, a chemical) into an electrical signal. A stimulus typically changes the opening of ion channels, either directly or through a signaling cascade, and the resulting ion flow shifts the voltage. Many receptors depolarize, but in vertebrate light-sensing cells (rods and cones), light makes the membrane potential <em>more</em> negative.</p>
+<p>Unlike an action potential, a receptor potential is not all-or-none. Its size increases with stimulus strength (up to a maximum), it fades with distance along the membrane, and successive potentials can add together. If it brings a spike-generating region to threshold, action potentials fire. A larger receptor potential generally produces more spikes per second, not taller spikes. In receptors without action potentials, such as the hair cells of the inner ear, the receptor potential directly alters neurotransmitter release.</p>
+<h3 id="worked-example">Worked example</h3>
+<p>A stretch receptor rests at $-70\ \text{mV}$, and its spike-generating region has a threshold of $-55\ \text{mV}$. Assume the depolarizations below are those measured at that region.</p>
+<p>| Stretch | Depolarization | Membrane potential | Result | |---|---|---|---| | Weak | $8\ \text{mV}$ | $-62\ \text{mV}$ | No spikes | | Moderate | $18\ \text{mV}$ | $-52\ \text{mV}$ | Spikes at low frequency | | Strong | $30\ \text{mV}$ | $-40\ \text{mV}$ | Spikes at higher frequency |</p>
+<p>The minimum depolarization needed is $(-55) - (-70) = 15\ \text{mV}$. The weak stretch changes the membrane voltage but sends no message along the axon.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> A touch receptor is pressed with constant force. Its receptor potential jumps to $20\ \text{mV}$ above rest, then decays to $5\ \text{mV}$ while the force remains. Threshold is $12\ \text{mV}$ above rest. What does the brain receive?</p>
+<p><strong>Solution:</strong></p>
+<li>Compare with threshold. At first, $20 > 12$, so action potentials fire.</li>
+<li>As the potential falls below $12\ \text{mV}$, firing stops, although the stimulus is still present.</li>
+<li>Interpret the signal. The brain receives a brief burst of spikes when the pressure begins, then nothing from this receptor.</li>
+<p>The receptor therefore reports the <em>onset</em> of pressure more than its continued presence, which helps explain why you soon stop noticing your clothing.</p>
+<p><strong>Try it:</strong> A drug blocks the voltage-gated $\text{Na}^+$ channels in this neuron but not the channels opened by pressure. Predict the outcome. (A receptor potential still appears, because the stimulus is still converted into a voltage change, but no action potentials are generated, so the signal does not reach the brain.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Template Strand | Biology Ch15</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="template-strand">Template Strand</h2>
+<p><strong>模板链</strong>（template strand）是转录时被 RNA 聚合酶“读取”、用来指导 mRNA 合成的那一条 DNA 链。RNA 聚合酶使 DNA 局部解旋，形成一个长约十几个碱基对的<strong>转录泡</strong>，模板链在泡内暴露出碱基，与进入的核糖核苷酸配对：A–U、T–A、G–C、C–G。</p>
+<p>两条关键规则：</p>
+<li><strong>方向</strong>：聚合酶沿模板链 $3' \to 5'$ 方向移动，mRNA 则按 $5' \to 3'$ 方向延长。</li>
+<li><strong>序列关系</strong>：mRNA 与模板链互补且反向平行；另一条链称为<strong>编码链</strong>，其序列与 mRNA 相同，只是 T 换成了 U。</li>
+<p>模板链是针对具体基因而言的：同一 DNA 分子上，不同基因可以使用不同的链作模板，由启动子的位置和朝向决定。</p>
+<h3 id="例题">例题</h3>
+<p>已知模板链为 $3'\text{-TACGGCATTAGC-}5'$，求 mRNA 序列及其编码的氨基酸。</p>
+<p><strong>解：</strong> 模板链已按 $3' \to 5'$ 书写，因此从左到右逐个配对，即得 $5' \to 3'$ 的 mRNA：</p>
+$$5'\text{-AUGCCGUAAUCG-}3'$$
+<p>按密码子划分为 AUG｜CCG｜UAA｜UCG。AUG 编码甲硫氨酸（起始），CCG 编码脯氨酸，UAA 是终止密码子，所以产物为“甲硫氨酸–脯氨酸”，其后的 UCG 不被翻译。</p>
+<h3 id="解题应用-判断哪条链是模板链">解题应用：判断哪条链是模板链</h3>
+<p>某基因片段如下，已知其转录产物包含一个完整的开放阅读框（从起始密码子到终止密码子）：</p>
+<li>链 I：$5'\text{-TTAAGCCCACAT-}3'$</li>
+<li>链 II：$3'\text{-AATTCGGGTGTA-}5'$</li>
+<p><strong>思路：</strong> 分别假设每条链为模板，写出 $5' \to 3'$ 的 mRNA，再检查阅读框。</p>
+<li><strong>若链 I 为模板</strong>：需从它的 $3'$ 端开始读，得到 $5'\text{-AUGUGGGCUUAA-}3'$，即 AUG｜UGG｜GCU｜UAA，编码“甲硫氨酸–色氨酸–丙氨酸”后终止。</li>
+<li><strong>若链 II 为模板</strong>：得到 $5'\text{-UUAAGCCCACAU-}3'$，其中没有起始密码子 AUG。</li>
+<p>因此<strong>链 I 是模板链</strong>，链 II 是编码链。</p>
+<p><strong>易错提醒：</strong> 不要根据链写在上方还是下方来判断模板链，也不要忽略方向。做题时先标出 $5'$ 与 $3'$ 端，再做碱基配对，最后把 mRNA 统一写成 $5' \to 3'$。</p>
+<p><strong>自测：</strong> 若编码链为 $5'\text{-ATGAAATGA-}3'$，请写出模板链和 mRNA。（答案：模板链 $3'\text{-TACTTTACT-}5'$；mRNA 为 $5'\text{-AUGAAAUGA-}3'$。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch15: Genes and Proteins (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

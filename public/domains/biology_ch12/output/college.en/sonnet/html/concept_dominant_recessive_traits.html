@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,22 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="dominant-recessive-traits">Dominant Recessive Traits</h2>
-<p>When Gregor Mendel crossed pea plants with contrasting traits—say, purple-flowered plants with white-flowered plants—he did not observe a blend. The first filial generation (F1) showed only purple flowers. White seemed to vanish. But when Mendel allowed F1 plants to self-pollinate, white reappeared in the second generation (F2), in a strikingly consistent ratio of roughly 3 purple to 1 white. This pattern revealed two foundational ideas: traits come in discrete alternative forms (alleles), and one allele can mask the expression of another without destroying it.</p>
-<p>The masking allele is called <strong>dominant</strong>; the masked one is <strong>recessive</strong>. Each pea plant carries two alleles for flower color, one inherited from each parent. A plant with two identical alleles (PP or pp) is <em>homozygous</em>; one with two different alleles (Pp) is <em>heterozygous</em>. When P (purple) and p (white) are both present, only purple appears—dominance means the heterozygote looks identical to the homozygous dominant, even though the recessive allele is still physically present in the genome, simply not expressed.</p>
-<p><strong>Worked example.</strong> Suppose two heterozygous F1 plants (Pp × Pp) are crossed. Each parent produces gametes carrying either P or p with equal probability. Combining gametes gives four equally likely offspring genotypes: PP, Pp, pP, and pp. Three of these four combinations contain at least one P allele and are therefore purple; only pp is white. This 3:1 phenotypic ratio matches Mendel's actual F2 data and explains why the recessive trait, though invisible in F1, resurfaces once two carriers are crossed.</p>
-<p><strong>Applying the concept.</strong> Suppose a plant breeder finds that a rare recessive trait—brittle stems, useful for a fiber crop—has disappeared from a field but breeders suspect some plants are silent carriers. To detect a carrier, cross the suspect plant with a known homozygous recessive (a <em>test cross</em>). If any offspring show the recessive trait, the suspect must be heterozygous, since a homozygous dominant parent could only pass the dominant allele. This logic—inferring hidden genotype from observed offspring ratios—is the same reasoning used today in agricultural breeding programs and in counseling families about recessive genetic conditions, where a phenotypically normal parent may still carry and transmit a hidden allele.</p>
+<p>A <strong>dominant trait</strong> is one that appears unchanged in the offspring of a cross between two true-breeding parents with contrasting forms of a character. A <strong>recessive trait</strong> is hidden (latent) in that first filial generation, F1, but reappears when F1 individuals are crossed or self-fertilized to produce the F2 generation.</p>
+<p>Each diploid individual carries two <strong>alleles</strong> (versions) of a gene. By convention, an uppercase letter $A$ denotes the dominant allele and a lowercase $a$ the recessive one. The <strong>genotype</strong> is the allele combination, and the <strong>phenotype</strong> is the observable trait. Under complete dominance, $AA$ and $Aa$ look the same, and only $aa$ shows the recessive phenotype. The recessive allele is not destroyed or blended in an $Aa$ individual. It can still be passed to offspring.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>In pea plants, purple flowers ($P$) are dominant to white ($p$). A true-breeding purple plant ($PP$) is crossed with a true-breeding white plant ($pp$).</p>
+<p>All F1 plants are $Pp$ and purple. When F1 plants self-fertilize, each gamete receives $P$ or $p$ with probability $\tfrac{1}{2}$:</p>
+<p>| | $P$ | $p$ | |---|---|---| | $P$ | $PP$ (purple) | $Pp$ (purple) | | $p$ | $Pp$ (purple) | $pp$ (white) |</p>
+<p>The F2 genotype ratio is $1\,PP : 2\,Pp : 1\,pp$, giving a phenotype ratio of <strong>3 purple : 1 white</strong>.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> In guinea pigs, black fur ($B$) is dominant to brown ($b$). A black guinea pig of unknown genotype is mated with a brown one. The litter contains black and brown pups. What is the black parent's genotype, and what is the chance that the next pup is brown?</p>
+<p><strong>Step 1: Start with what is certain.</strong> The brown parent shows the recessive trait, so it must be $bb$.</p>
+<p><strong>Step 2: Work backward from the offspring.</strong> A brown pup is $bb$, so it received one $b$ from <em>each</em> parent. The black parent therefore carries $b$ and is $Bb$.</p>
+<p><strong>Step 3: Predict.</strong> The cross $Bb \times bb$ yields $\tfrac{1}{2}\,Bb$ (black) and $\tfrac{1}{2}\,bb$ (brown). The chance that the next pup is brown is $\tfrac{1}{2}$, regardless of earlier births.</p>
+<p>Crossing an individual of unknown genotype with a homozygous recessive one is called a <strong>test cross</strong>. A single recessive offspring shows that the unknown parent is heterozygous. If all offspring are dominant, the parent is <em>probably</em> homozygous, with confidence increasing as the number of offspring grows.</p>
+<p>Note that "dominant" describes how alleles interact in a heterozygote. It does not mean the trait is more common or more beneficial.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch12: Mendel's Experiments and Heredity (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

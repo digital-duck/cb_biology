@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unidirectional Circulation | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="unidirectional-circulation">Unidirectional Circulation</h2>
+<p><strong>单向循环</strong>在这里指鱼类典型的<strong>单循环</strong>：血液每绕身体一周，只经过心脏<strong>一次</strong>，路线固定为：</p>
+$$\text{心脏（心房→心室）}\rightarrow\text{鳃毛细血管}\rightarrow\text{背主动脉}\rightarrow\text{全身毛细血管}\rightarrow\text{静脉}\rightarrow\text{心脏}$$
+<p>心脏只泵送缺氧血。血液在鳃部摄取 $O_2$、排出 $CO_2$ 后，不回心脏加压，而是直接流向全身。因此鳃和全身两组毛细血管床是<strong>串联</strong>的，血压会逐级下降。注意，“单向”是指血液不倒流（由瓣膜保证），“单循环”是指只有一个回路；哺乳动物的血液同样单向流动，却属于双循环。</p>
+<h3 id="例题">例题</h3>
+<p>某鱼的腹主动脉（入鳃前）血压为 $40\ \text{mmHg}$，背主动脉（出鳃后）为 $28\ \text{mmHg}$，回心静脉为 $2\ \text{mmHg}$。求鳃与全身血管的阻力之比。</p>
+<p><strong>解：</strong> 串联回路中各处血流量 $Q$ 相同，由 $\Delta P = QR$ 可知阻力与压降成正比：</p>
+$$\frac{R_{鳃}}{R_{身}}=\frac{40-28}{28-2}=\frac{12}{26}\approx 0.46$$
+<p>鳃消耗了总压降 $38\ \text{mmHg}$ 中的 $12\ \text{mmHg}$，约占 32%。可见心脏产生的压力有相当一部分在血液到达肌肉和器官之前就已损失。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 污染物使鳃血管收缩，$R_{鳃}$ 增大 50%。若腹主动脉压和静脉压不变，全身供血会怎样变化？</p>
+<p><strong>思路：</strong></p>
+<li>以相对单位表示原阻力：$R_{鳃}=12$，$R_{身}=26$。</li>
+<li>新的总阻力为 $12\times1.5+26=44$。</li>
+<li>血流量之比为 $Q'/Q=38/44\approx0.86$，即下降约 14%。</li>
+<li>新的背主动脉压为 $2+26\times0.86\approx24.5\ \text{mmHg}$。</li>
+<p><strong>结论：</strong> 虽然病变只发生在鳃部，全身的血流量和灌注压却同时降低，这正是串联回路的特点。即使血液在鳃部仍能充分氧合，组织得到的氧也会因血流减少而减少。</p>
+<p><strong>解题要诀：</strong> 遇到单循环问题，先画出串联路线，再依次判断每一段的血氧高低、压力变化和流量关系。特别要记住：压力沿途<strong>下降</strong>，而稳态下流经鳃和全身的总血流量<strong>相等</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

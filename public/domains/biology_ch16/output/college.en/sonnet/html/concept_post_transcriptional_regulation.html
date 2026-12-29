@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,23 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="post-transcriptional-regulation">Post Transcriptional Regulation</h2>
-<p>After RNA polymerase finishes transcribing a gene, the resulting messenger RNA (mRNA) is not yet ready to direct protein synthesis, and it is not guaranteed to survive long enough to do so. Between transcription and translation lies a layer of control called post-transcriptional regulation: the set of processes that determine how a pre-mRNA is processed, how long the mature mRNA persists in the cell, and how efficiently it gets translated. This layer matters because it lets a cell change protein output quickly — in minutes rather than the hours a new round of transcription might take — and it allows a single gene to produce multiple protein variants.</p>
-<p>Two mechanisms illustrate this well. The first is splicing: introns are removed from the pre-mRNA and exons are joined together by the spliceosome. Alternative splicing — including or excluding particular exons in different cell types or conditions — means one gene can encode several distinct mRNAs, and therefore several proteins. The gene for the fruit fly protein Dscam, for instance, can be spliced in thousands of different ways, generating enormous molecular diversity from a single genetic locus. The second mechanism is control of RNA stability. Every mRNA has a characteristic half-life, influenced by features such as the length of its poly-A tail, sequences in its 3' untranslated region (UTR), and binding by regulatory molecules like microRNAs. A microRNA that base-pairs with a target mRNA's 3' UTR can recruit machinery that degrades the transcript or blocks its translation, effectively silencing that gene without touching the DNA or the act of transcription itself.</p>
-<p>Consider a practical problem: a cell needs to shut down production of a stress-response protein quickly once the stress has passed. Increasing mRNA degradation is faster than waiting for transcription to stop and existing mRNA to be diluted out by cell division. If a given mRNA has a half-life of 30 minutes under normal conditions, and a microRNA reduces that half-life to 6 minutes, the amount of that mRNA remaining after 30 minutes drops from 50% to roughly 3%, since RNA decay follows first-order kinetics, $N(t) = N_0 e^{-\lambda t}$, where $\lambda = \ln(2)/t_{1/2}$. This kind of calculation shows why cells favor destabilizing an existing mRNA pool over waiting for transcriptional shutoff when a fast response is required, and why RNA stability is itself a tunable control knob, not a fixed property of a transcript.</p>
+<p><strong>Post-transcriptional regulation</strong> is the control of gene expression after an RNA has been transcribed but before it is translated. In eukaryotes, a pre-mRNA receives a 5′ cap and a poly-A tail, and has its introns removed by splicing. Cells can regulate these steps, as well as the export, location and lifespan of the mRNA. <strong>Alternative splicing</strong> joins exons in different combinations, so one gene can encode several proteins. <strong>RNA stability control</strong> changes how quickly an mRNA is degraded, often through proteins or microRNAs that bind its 3′ untranslated region (UTR).</p>
+<h3 id="worked-example-counting-splice-variants">Worked Example: Counting Splice Variants</h3>
+<p>A gene has six exons. Exons 1, 3 and 6 are always included, while exons 2, 4 and 5 can each be independently included or skipped. How many different mRNAs are possible?</p>
+<p>Each optional exon has two outcomes, so the number of combinations is</p>
+$$2^3 = 8$$
+<p>A single gene could therefore produce up to eight mRNA isoforms. Real cells may make fewer, because splicing choices are often coordinated. Which isoforms appear depends on the regulatory proteins present in that cell type, which explains how muscle and nerve cells can produce different proteins from the same gene.</p>
+<h3 id="problem-solving-application-diagnosing-an-mrna-increase">Problem-Solving Application: Diagnosing an mRNA Increase</h3>
+<p><strong>Problem:</strong> When cells are deprived of iron, the level of transferrin receptor (TfR) mRNA rises fivefold. The transcription rate does not change. The mRNA half-life is 45 minutes when iron is plentiful. Predict the half-life when iron is scarce.</p>
+<p><strong>Step 1: Locate the control point.</strong> Transcription is constant, so the change is most likely in degradation.</p>
+<p><strong>Step 2: Relate abundance to half-life.</strong> At steady state, synthesis balances first-order decay. With synthesis rate $k_s$, decay constant $k_d$ and half-life $t_{1/2}$:</p>
+$$[\text{mRNA}] = \frac{k_s}{k_d} = \frac{k_s \, t_{1/2}}{\ln 2}$$
+<p><strong>Step 3: Solve.</strong> Because $k_s$ is constant, mRNA level is proportional to half-life. A fivefold increase requires</p>
+$$t_{1/2} = 5 \times 45 = 225 \text{ minutes}$$
+<p><strong>Step 4: Explain the mechanism.</strong> When iron is scarce, iron regulatory proteins bind hairpins called iron-responsive elements in the 3′ UTR of TfR mRNA. This blocks endonuclease cleavage, so the mRNA lasts longer and more receptor can be made to import iron.</p>
+<p><strong>Check your reasoning:</strong> If a mutation deleted these hairpins along with the nearby cleavage sites, what would happen? The mRNA could no longer be regulated by iron. It would likely remain stable even when iron is plentiful, risking excess iron uptake.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch16: Gene Expression (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

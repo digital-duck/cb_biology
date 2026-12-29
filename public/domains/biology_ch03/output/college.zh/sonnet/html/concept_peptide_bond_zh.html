@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peptide Bond | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="peptide-bond">Peptide Bond</h2>
+<p><strong>肽键</strong>是一个氨基酸的羧基（$-\text{COOH}$）与另一个氨基酸的氨基（$-\text{NH}_2$）脱水缩合形成的共价键，本质上是一种酰胺键（$-\text{CO}-\text{NH}-$）。羧基提供 $-\text{OH}$，氨基提供一个 $\text{H}$，二者结合成水，羰基碳与氮原子直接相连。</p>
+<p>肽键的 C–N 键因电子离域而带有部分双键性质，不能自由旋转，因此肽键周围的原子基本处于同一平面，且多为反式构型。这一特点限制了多肽链的折叠方式。在细胞中，肽键由核糖体催化形成，需要消耗能量；其逆反应是<strong>水解</strong>，即加入水使肽键断裂，蛋白质的消化就是如此。</p>
+<h3 id="例题">例题</h3>
+<p>甘氨酸（$M=75$）与丙氨酸（$M=89$）缩合成二肽，求产物的相对分子质量。</p>
+$$\text{C}_2\text{H}_5\text{NO}_2+\text{C}_3\text{H}_7\text{NO}_2\rightarrow\text{C}_5\text{H}_{10}\text{N}_2\text{O}_3+\text{H}_2\text{O}$$
+<p>形成 1 个肽键，脱去 1 分子水：$75+89-18=146$。</p>
+<p>注意：多肽链有方向性，一端是游离氨基（N 端），另一端是游离羧基（C 端）。因此“甘氨酰丙氨酸”与“丙氨酰甘氨酸”虽然分子式相同，却是两种不同的物质。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>核心规律：</strong> $n$ 个氨基酸形成 $m$ 条直链肽时，肽键数 = 脱水数 = $n-m$。</p>
+<p><strong>问题 1：</strong> 人胰岛素含 51 个氨基酸，由 2 条肽链组成，链间以二硫键相连。它有多少个肽键？</p>
+<p><strong>解：</strong> $51-2=49$ 个。二硫键不是肽键，不计入。</p>
+<p><strong>问题 2：</strong> 某单链直链多肽的相对分子质量为 11018，氨基酸平均相对分子质量为 128。它含多少个肽键？</p>
+<p><strong>解：</strong> 设有 $n$ 个氨基酸，产物质量等于氨基酸总质量减去脱水质量：</p>
+$$128n-18(n-1)=11018$$
+<p>解得 $n=100$，故肽键数为 $99$。</p>
+<p><strong>易错提醒：</strong> 环状肽首尾也以肽键相连，所以 $n$ 个氨基酸形成的环肽有 $n$ 个肽键，而不是 $n-1$ 个。解题前应先判断肽链是直链还是环状，并确认链数。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skeletal Muscle Fiber Structure | Biology Ch38</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="skeletal-muscle-fiber-structure">Skeletal Muscle Fiber Structure</h2>
+<p><strong>Definition.</strong> A skeletal muscle fiber is a single long, cylindrical, multinucleate cell, formed by the fusion of many myoblasts. Its parts are organized to turn an electrical signal into force:</p>
+<li><strong>Sarcolemma:</strong> the plasma membrane, which conducts action potentials.</li>
+<li><strong>Transverse (T) tubules:</strong> inward folds of the sarcolemma that carry the signal deep into the cell.</li>
+<li><strong>Sarcoplasmic reticulum (SR):</strong> a specialized smooth endoplasmic reticulum that stores $\text{Ca}^{2+}$ and surrounds each myofibril.</li>
+<li><strong>Myofibrils:</strong> parallel protein rods that fill most of the cytoplasm (sarcoplasm), with mitochondria packed between them.</li>
+<p>Each myofibril is a chain of <strong>sarcomeres</strong>, the contractile units, running from one Z disc to the next. Thin (actin) filaments anchor at the Z discs. Thick (myosin) filaments occupy the <strong>A band</strong> and are linked at the central <strong>M line</strong>. The <strong>I band</strong> contains thin filaments only, and the <strong>H zone</strong> contains thick filaments only. This repeating pattern produces the visible striations.</p>
+<pre class="mermaid">flowchart TD
+    F[Muscle fiber] --> S[Sarcolemma]
+    S --> T[T tubules]
+    T -->|signal triggers Ca release| R[Sarcoplasmic reticulum]
+    F --> M[Myofibrils]
+    R -->|surrounds| M
+    M --> Z[Sarcomeres in series]
+    Z --> A[Thick myosin filaments]
+    Z --> B[Thin actin filaments]</pre>
+<p><em>How the membrane system and contractile machinery of a muscle fiber are organized.</em></p>
+<p><strong>Worked example.</strong> A resting sarcomere is $2.4\ \mu\text{m}$ long, with an A band of $1.6\ \mu\text{m}$ and thin filaments of $1.0\ \mu\text{m}$ each. Find the I band and H zone widths.</p>
+<p>The I band material within one sarcomere (two half-bands) totals</p>
+$$I = 2.4 - 1.6 = 0.8\ \mu\text{m}$$
+<p>The H zone is the sarcomere length not reached by thin filaments from either end:</p>
+$$H = 2.4 - 2(1.0) = 0.4\ \mu\text{m}$$
+<p><strong>Problem-solving application.</strong> The sarcomere above shortens to $2.0\ \mu\text{m}$. What happens to each region?</p>
+<p>Apply the sliding filament principle: filaments slide past one another, but their lengths stay essentially constant.</p>
+<li>A band: remains $1.6\ \mu\text{m}$.</li>
+<li>I band: $2.0 - 1.6 = 0.4\ \mu\text{m}$.</li>
+<li>H zone: $2.0 - 2(1.0) = 0\ \mu\text{m}$.</li>
+<p>The thin filaments now just meet at the M line. If a myofibril contains $10{,}000$ such sarcomeres in series, its length changes from $24\ \text{mm}$ to $20\ \text{mm}$. Small changes of $0.4\ \mu\text{m}$ therefore add up to $4\ \text{mm}$ of shortening.</p>
+<p><strong>Check your reasoning:</strong> if a drug destroyed the T tubules, surface action potentials could still travel along the sarcolemma, but they would not effectively reach the interior. $\text{Ca}^{2+}$ release from the SR would be impaired, especially around deep myofibrils, and contraction would be weak despite intact actin and myosin.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch38: The Musculoskeletal System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

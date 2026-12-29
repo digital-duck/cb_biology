@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,15 +43,26 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="apical-meristem">Apical Meristem</h2>
-<p>An apical meristem is a small region of undifferentiated, actively dividing cells located at the very tip of a plant's shoot or root. These cells retain the capacity to divide indefinitely (a property called indeterminate growth) and to differentiate into the specialized tissues that make up the mature plant body: epidermis, vascular tissue, and ground tissue. Because the meristem itself never stops producing new cells, plants — unlike most animals — continue to grow in length throughout their lives, adding new organs (leaves, branches, root branches) as they go.</p>
-<p><strong>Worked example.</strong> Consider a corn seedling whose root tip is marked with a line of ink dots spaced 1 mm apart, starting right at the tip. After 24 hours, the dots nearest the very tip (within about 2 mm) have spread apart to 3–4 mm spacing, while dots farther back (5–10 mm from the tip) have barely moved. This pattern reveals the functional zonation behind root growth: the apical meristem itself (the first ~1 mm) supplies new cells by division, but the dramatic elongation happens just behind it, in the "zone of elongation," where recently produced cells absorb water and expand lengthwise before finishing differentiation farther back in the "zone of maturation." The meristem is the source of new cells, not the primary site of length increase — a distinction students often blur.</p>
-<p><strong>Problem-solving application.</strong> Suppose an agronomist wants to estimate how much a root will elongate over a week, given a measured meristematic cell-division rate. If the meristem produces cells at a rate of $r$ cells per hour, and each cell elongates by an average length $L$ before ceasing expansion, the daily length added is approximately:</p>
-$$
-\Delta \ell \approx r \times L \times 24 \text{ hours/day}
-$$
-<p>This simple rate model lets you predict growth under different conditions — for instance, comparing root elongation at two temperatures where division rate $r$ differs, or explaining why cutting off the root tip (removing the meristem) halts elongation almost immediately, even though older cells downstream may still be finishing their expansion. This same reasoning explains why herbicides or grazing damage targeting shoot or root tips can be so effective at stunting growth: destroy the meristem, and the plant loses its engine for producing new elongating tissue at that location.</p>
+<p>An <strong>apical meristem</strong> is a region of undifferentiated, mitotically active cells at the tip of a shoot or root. It is responsible for <strong>primary growth</strong>, the increase in length of a plant. Its <strong>stem cells</strong> divide slowly and renew themselves, while many of their descendants divide further, then elongate and differentiate into dermal, ground, and vascular tissues.</p>
+<p>The two types differ in structure. The <strong>shoot apical meristem</strong> is a dome that produces stems, leaves, and flowers, often protected by young leaves. The <strong>root apical meristem</strong> is covered by a <strong>root cap</strong>, which shields it as the root pushes through soil. Near its center, the slowly dividing <strong>quiescent center</strong> helps maintain the surrounding stem cells.</p>
+<p>Meristems <em>add</em> cells, but most of the visible increase in length comes from those cells <em>expanding</em> afterward, largely through water uptake into their vacuoles.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A single file of cells in a root tip contains $N = 50$ dividing cells, each with a cell cycle of $T = 24$ hours. Mature cells are $200\ \mu\text{m}$ long. If growth is steady, how fast does the root elongate?</p>
+<p><strong>Step 1: Find the rate of cell production.</strong> For a steadily proliferating population,</p>
+$$P = \frac{N \ln 2}{T} = \frac{50(0.693)}{1\ \text{day}} \approx 35\ \text{cells/day}$$
+<p><strong>Step 2: Convert cells to length.</strong> Each cell leaving the meristem eventually reaches mature size:</p>
+$$\text{growth rate} = 35\ \text{cells/day} \times 200\ \mu\text{m/cell} = 7000\ \mu\text{m/day}$$
+<p>The root grows about <strong>7 mm per day</strong>. Faster division, more dividing cells, or longer mature cells would each increase this rate.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A gardener wants a tall, single-stemmed basil plant to become bushier. What should they do, and why will it work?</p>
+<p><strong>Reasoning:</strong></p>
+<li>The shoot tip produces the hormone <strong>auxin</strong>, which travels down the stem and helps suppress the growth of lateral buds. This is called <strong>apical dominance</strong>.</li>
+<li>Pinching off the tip removes both the apical meristem and a major auxin source.</li>
+<li>Lateral (axillary) buds, which contain their own meristems, are released from suppression. Changes in other signals, including cytokinins, strigolactones, and sugar supply, also influence this response.</li>
+<p><strong>Solution:</strong> Pinch the stem just above a pair of leaves. The buds at that node can grow into two new branches.</p>
+<p><strong>Check your understanding:</strong> A nail is driven into a young tree trunk 1 m above the ground. If the tree grows 0.5 m taller each year, how high is the nail after 6 years? It is still about <strong>1 m</strong> high: apical meristems lengthen the tree only at its tips, not by stretching older trunk below.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch25: Seedless Plants (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

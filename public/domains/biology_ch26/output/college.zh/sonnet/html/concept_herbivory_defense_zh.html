@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Herbivory Defense | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="herbivory-defense-植食防御">Herbivory Defense（植食防御）</h2>
+<p><strong>定义</strong>：植食（herbivory）是指动物取食植物组织。植物无法逃跑，因此在自然选择下演化出多种防御：</p>
+<li><strong>物理防御</strong>：刺（thorns，由枝变态而成）、叶刺（spines，由叶变态而成）、皮刺（prickles，表皮突起）、毛状体、硅质颗粒。</li>
+<li><strong>化学防御</strong>：生物碱（如尼古丁、咖啡因）、萜类、单宁等次生代谢物。</li>
+<li><strong>互利共生</strong>：植物为“保镖”提供食物或住所，例如金合欢为蚂蚁提供空心刺和蜜露，蚂蚁则攻击取食者。</li>
+<p>防御按表达时机分为<strong>组成型</strong>（始终存在）和<strong>诱导型</strong>（受害后才增强）。防御要消耗碳、氮和能量，可能挤占生长和繁殖，因此存在<strong>权衡</strong>。取食者也会演化出解毒或规避能力，形成<strong>协同演化</strong>。</p>
+<pre class="mermaid">flowchart LR
+    A["植食者取食"] --> B["植物受损"]
+    B --> C["茉莉酸信号"]
+    C --> D["诱导化学防御"]
+    C --> E["释放挥发物"]
+    E --> F["吸引天敌"]
+    D --> G["取食减少"]
+    F --> G
+    G --> H["选择压力:植食者演化反制"]</pre>
+<p><em>图：诱导型防御的直接途径（毒素）与间接途径（招引天敌）。</em></p>
+<p><strong>例题</strong>：研究者比较烟草的两组植株。甲组叶片先被毛虫取食，乙组未受害。三天后，甲组叶片尼古丁含量为干重的 $0.8\%$，乙组为 $0.2\%$；用两组叶片分别饲喂新毛虫，甲组上的毛虫增重较少。如何解释？</p>
+<p><strong>分析</strong>：尼古丁含量升至原来的 $0.8/0.2 = 4$ 倍，说明这是诱导型防御。毛虫增重较少，与防御增强的预测一致。但取食还可能改变叶片营养，因此仅凭此实验不能断定尼古丁是唯一原因。可再使用无法合成尼古丁的突变株做同样处理：若两组毛虫的增重差异消失，就支持尼古丁起关键作用；若差异仍在，则还有其他防御机制。</p>
+<p><strong>解题应用</strong>：某种金合欢在有大型食草动物的地区刺长、蚂蚁多。用围栏排除这些动物数年后，新枝的刺变短，提供给蚂蚁的蜜露减少。请解释原因，并判断这是否为演化。</p>
+<p><strong>思路</strong>：</p>
+<li><strong>找成本与收益</strong>：刺和蜜露消耗资源；取食压力消失后，防御收益下降。</li>
+<li><strong>判断时间尺度</strong>：同一批树在几年内改变，属于表型可塑性（诱导反应减弱），不是种群基因频率的改变，因此不能称为演化。</li>
+<li><strong>预测后果</strong>：节省的资源可能用于生长，但蚂蚁减少后，蛀干昆虫等其他敌害可能乘虚而入，所以植株未必获益。</li>
+<li><strong>设计检验</strong>：将围栏内外植株的种子种在相同条件下（同质园实验）。若差异仍能稳定遗传，才支持遗传分化；同时还需考虑母体效应。</li>
+<p><strong>要点</strong>：分析防御问题时，依次追问：防御类型是什么？何时表达？代价与收益如何？证据能否区分可塑性与演化？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Second Messenger | Biology Ch09</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="第二信使">第二信使</h2>
+<p><strong>第二信使</strong>（second messenger）是受体被激活后，在细胞内迅速生成或释放、把信号继续向下传递的非蛋白质小分子或离子。"第一信使"是激素、神经递质等胞外信号，它们往往不必进入细胞，就能通过第二信使改变细胞活动。</p>
+<p>常见的第二信使包括：</p>
+<li><strong>cAMP</strong>：由腺苷酸环化酶催化 ATP 生成，主要激活蛋白激酶 A（PKA）。</li>
+<li><strong>IP₃ 与 DAG</strong>：由磷脂酶 C（PLC）切割膜磷脂 PIP₂ 产生。IP₃ 扩散到内质网，促使其释放 Ca²⁺；DAG 留在膜上，参与激活蛋白激酶 C（PKC）。</li>
+<li><strong>Ca²⁺</strong>：静息时胞质浓度很低（约 100 nM），受刺激后可升至约 1 μM。</li>
+<p>它们的共同特点是扩散快、能放大信号，并且可以被及时清除，使信号终止。</p>
+<h3 id="例题-信号放大">例题：信号放大</h3>
+<p>肾上腺素作用于肝细胞。假设 1 个活化受体激活 20 个 G 蛋白，每个 G 蛋白激活 1 个腺苷酸环化酶，每个酶在信号关闭前生成 100 个 cAMP。已知激活 1 个 PKA 全酶需要 4 个 cAMP，并释放 2 个催化亚基。最多能释放多少个催化亚基？</p>
+<p><strong>解：</strong></p>
+$$
+\text{cAMP 数}=20\times 100=2000
+$$
+$$
+\text{催化亚基数}=\frac{2000}{4}\times 2=1000
+$$
+<p>因此，1 个受体最终最多可产生 1000 个活性催化亚基，而每个亚基还能磷酸化许多底物。实际数值因细胞而异。</p>
+<h3 id="解题应用-推断信号通路">解题应用：推断信号通路</h3>
+<p><strong>问题：</strong> 某激素使细胞内 Ca²⁺ 升高。去除胞外 Ca²⁺ 后，升高现象仍然出现；加入 PLC 抑制剂后，升高现象消失。Ca²⁺ 最可能来自哪里？通路是什么？</p>
+<p><strong>分析：</strong></p>
+<li>无胞外 Ca²⁺ 时仍有反应，说明 Ca²⁺ 主要来自细胞内储库，通常是内质网。</li>
+<li>反应依赖 PLC，提示 IP₃ 参与其中。</li>
+<li>合理的通路为：激素 → 受体（常为 Gq 蛋白偶联受体）→ PLC → IP₃ → 内质网 Ca²⁺ 通道开放 → 胞质 Ca²⁺ 升高。</li>
+<p><strong>进一步验证：</strong> 若直接向细胞内导入 IP₃，即使存在 PLC 抑制剂，Ca²⁺ 也应当升高，因为 IP₃ 作用于 PLC 的下游。</p>
+<p><strong>自测：</strong> 磷酸二酯酶（PDE）负责降解 cAMP。加入 PDE 抑制剂后，上述肝细胞的信号会怎样变化？</p>
+<p><strong>答案：</strong> cAMP 降解变慢，浓度更高、持续时间更长，PKA 介导的反应随之增强或延长。解这类题的关键是分清药物影响的是第二信使的<strong>生成</strong>、<strong>作用</strong>还是<strong>清除</strong>。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch9: Cell Communication (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,12 +43,34 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="hormone-receptor">Hormone Receptor</h2>
-<p>A hormone receptor is a protein that binds a specific hormone with high affinity, triggering a change in the target cell's activity. Receptors act as molecular switches: without the correct hormone bound, the receptor is inactive; once bound, it changes shape or function and initiates a response inside the cell. Because each receptor recognizes only one hormone (or a small family of closely related ones), hormones can travel throughout the bloodstream yet affect only the specific tissues whose cells carry the matching receptor. This is why a hormone like insulin, though delivered everywhere, only markedly affects insulin-receptor-bearing cells such as those in muscle, liver, and fat.</p>
-<p>Receptors fall into two broad classes based on the chemistry of the hormone they bind. Steroid and thyroid hormones are lipid-soluble, so they diffuse directly across the plasma membrane and bind receptors located inside the cell, in the cytoplasm or nucleus. The hormone-receptor complex then acts directly on DNA, turning specific genes on or off — a relatively slow response, since it requires new protein synthesis. Peptide and amino-acid-derived hormones (like insulin or epinephrine), by contrast, cannot cross the membrane, so their receptors sit embedded in the cell surface. Binding on the outside triggers a cascade of chemical signals inside the cell — a "second messenger" system — producing a fast response, often within seconds, by activating existing enzymes rather than making new ones.</p>
-<p>Consider a worked example: epinephrine (adrenaline) released during a stress response binds beta-adrenergic receptors on heart muscle cells. This activates an enzyme that raises intracellular cAMP levels, which in turn triggers a chain of protein activations that increase heart rate within seconds — consistent with a surface receptor mechanism.</p>
-<p>This receptor logic explains real clinical scenarios. If a patient has normal or elevated hormone levels but no physiological response, the problem often lies not in hormone production but in the receptor. In type 2 diabetes, cells can become less responsive to insulin because insulin receptors reduce in number or sensitivity — a phenomenon called insulin resistance. Diagnosing whether a hormonal disorder stems from insufficient hormone versus a defective or insensitive receptor is a key diagnostic distinction, since the two conditions require entirely different treatments: hormone replacement versus therapies that improve receptor sensitivity or bypass the receptor pathway altogether.</p>
+<p>A <strong>hormone receptor</strong> is a cellular protein that binds a specific hormone and converts that binding into a change in the cell's activity. A hormone circulating in the blood reaches many tissues, but only <strong>target cells</strong>, those with a matching receptor, respond.</p>
+<p>Receptor location depends largely on the hormone's solubility. Water-soluble hormones, such as insulin and epinephrine, cannot easily cross the plasma membrane, so they bind <strong>cell-surface receptors</strong> that relay the signal inward, often through second messengers such as cyclic AMP (cAMP). Lipid-soluble hormones, such as cortisol and estrogen, diffuse through the membrane and mainly bind <strong>intracellular receptors</strong> that regulate gene transcription.</p>
+<p>Binding is specific, reversible, and usually noncovalent. The strength of binding is described by the dissociation constant, $K_d$, the hormone concentration at which half the receptors are occupied. For a simple one-site receptor,</p>
+$$\text{fraction occupied} = \frac{[H]}{[H] + K_d}$$
+<p>where $[H]$ is the free hormone concentration. A <em>lower</em> $K_d$ means <em>higher</em> affinity.</p>
+<pre class="mermaid">flowchart LR
+    A[Hormone in blood] --> B{Solubility}
+    B -->|Water-soluble| C[Surface receptor]
+    B -->|Lipid-soluble| D[Intracellular receptor]
+    C --> E[Second messengers and protein activity]
+    D --> F[Gene transcription]
+    E --> G[Cell response]
+    F --> G</pre>
+<p><em>The two main routes by which hormone receptors turn a signal into a cellular response.</em></p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A receptor has $K_d = 2\ \text{nM}$. What fraction is occupied when the free hormone concentration is $6\ \text{nM}$?</p>
+$$\frac{6}{6+2} = 0.75$$
+<p>So 75% of the receptors are occupied. This does not necessarily mean the response is 75% of maximum: in some cells, occupying only a few receptors produces a full response because the signal is amplified.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Problem:</strong> A patient has high blood insulin, yet their blood glucose remains high. Propose a receptor-level explanation.</p>
+<p><strong>Reasoning:</strong></p>
+<li>High insulin indicates that the hormone is being produced, so a simple lack of insulin is unlikely.</li>
+<li>The fault may therefore lie in the target cells' response.</li>
+<li>Possible causes include fewer surface receptors, reduced receptor function, or defects in the signaling steps after binding.</li>
+<p>This pattern is called <strong>insulin resistance</strong>, a central feature of type 2 diabetes, in which defects downstream of the receptor are especially important.</p>
+<p><strong>Test your prediction:</strong> If cells have normal insulin binding but still take up little glucose, where is the defect? Because binding is intact, look <em>after</em> the binding step, for example at receptor activation, intracellular signaling proteins, or the movement of glucose transporters to the membrane.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch37: The Endocrine System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

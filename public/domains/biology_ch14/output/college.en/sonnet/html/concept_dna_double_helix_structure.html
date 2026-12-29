@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,25 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="dna-double-helix-structure">Dna Double Helix Structure</h2>
-<p>Deoxyribonucleic acid (DNA) stores genetic information as a sequence of four nucleotide bases — adenine (A), thymine (T), guanine (G), and cytosine (C) — attached to a sugar-phosphate backbone. In the Watson-Crick model, two such strands run antiparallel (one oriented $5' \to 3'$, the other $3' \to 5'$) and twist around a common axis to form a right-handed double helix. The strands are held together not by covalent bonds but by hydrogen bonds between complementary bases on opposite strands: A pairs with T via two hydrogen bonds, and G pairs with C via three. Because pairing is strict — A only with T, G only with C — each strand is a template for reconstructing the other, which is the structural basis for both DNA replication and information storage.</p>
-<p><strong>Worked example.</strong> Suppose one strand reads $5'$-ATGCCGTA-$3'$. Its complementary strand must be antiparallel and base-paired, so reading in the $3' \to 5'$ direction it is TACGGCAT, which written conventionally $5' \to 3'$ becomes ATGCCGTA reversed and complemented: $5'$-TACGGCAT-$3'$. Check each pair: A-T, T-A, G-C, C-G, C-G, G-C, T-A, A-T — every pair is valid, confirming the strand was constructed correctly.</p>
-<p><strong>Problem-solving application.</strong> This complementarity rule lets you predict outcomes without memorizing the whole helix geometry. For instance, in a double-stranded DNA sample, if you're told that G makes up 30% of all bases, you can immediately deduce C is also 30% (since G pairs only with C, they must be equal), leaving 40% split evenly between A and T (20% each) — this is Chargaff's rule, a direct consequence of obligate base pairing. Similarly, PCR primer design, restriction enzyme cutting, and CRISPR guide-RNA targeting all depend on correctly predicting a complementary sequence: given any strand, you can compute its partner by reversing the sequence and swapping A↔T, G↔C. Practicing this transformation — as in the worked example — is the core computational skill needed before tackling more advanced topics like mutation analysis or sequence alignment, where errors in complementary pairing (mismatches) are exactly what such algorithms are designed to detect.</p>
+<p>The <strong>DNA double helix</strong>, described by Watson and Crick in 1953, consists of two nucleotide strands wound into a right-handed spiral. Each nucleotide has a phosphate, a deoxyribose sugar, and a base. Sugars and phosphates form the outer backbone, while the bases stack inside.</p>
+<p>Three features are key to solving problems:</p>
+<li><strong>Antiparallel strands:</strong> one runs $5' \to 3'$, its partner $3' \to 5'$.</li>
+<li><strong>Complementary base pairing:</strong> adenine (A) pairs with thymine (T) through two hydrogen bonds, and guanine (G) pairs with cytosine (C) through three.</li>
+<li><strong>Regular geometry:</strong> each base pair (bp) adds about 0.34 nm of length, with about 10.5 bp per turn.</li>
+<p>Hydrogen bonds and base stacking together stabilize the helix.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>A double-stranded DNA fragment is 1500 bp long, and 22% of its bases are adenine. Find its base composition, hydrogen bond count, and length.</p>
+<li><strong>Composition:</strong> Because A pairs with T, T is also 22%. The remaining 56% splits equally, so G and C are each 28%. This equality ($A = T$, $G = C$) is <strong>Chargaff's rule</strong>.</li>
+<li><strong>Base counts:</strong> There are 3000 bases, giving 660 A, 660 T, 840 G, and 840 C.</li>
+<li><strong>Hydrogen bonds:</strong> There are 660 A–T pairs and 840 G–C pairs:</li>
+$$660(2) + 840(3) = 3840$$
+<li><strong>Length:</strong> $1500 \times 0.34 \text{ nm} = 510 \text{ nm}$, or about $1500 / 10.5 \approx 143$ turns.</li>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Writing a partner strand.</strong> Given $5'$-ATGCCGTT-$3'$, pair each base to get $3'$-TACGGCAA-$5'$. Rewritten in the conventional direction, this is $5'$-AACGGCAT-$3'$. Forgetting to reverse the order is a common error.</p>
+<p><strong>Diagnosing an unknown genome.</strong> A viral DNA sample contains 30% A, 20% T, 30% G, and 20% C. Since $A \neq T$ and $G \neq C$, it cannot be fully double-stranded; it is most likely single-stranded. The converse is not automatically true: matching percentages are consistent with double-stranded DNA but do not prove it.</p>
+<p><strong>Predicting stability.</strong> Two fragments of equal length have 35% and 60% G–C content. Under the same salt conditions, the 60% fragment should have the higher <strong>melting temperature</strong>, the point at which half the DNA has separated into single strands. G–C-rich DNA is more stable because of stronger base-stacking interactions as well as the extra hydrogen bond. This matters when designing PCR primers, since the heating and cooling temperatures must suit the sequences involved.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch14: DNA Structure and Function (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

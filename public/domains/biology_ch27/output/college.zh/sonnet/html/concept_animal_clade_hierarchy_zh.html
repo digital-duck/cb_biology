@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animal Clade Hierarchy | Biology Ch27</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="animal-clade-hierarchy">Animal Clade Hierarchy</h2>
+<p><strong>动物演化支层级</strong>（animal clade hierarchy）是按共同祖先把动物逐级嵌套分组的体系。一个演化支（clade）包含某一祖先及其全部后代，因此属于内层类群的动物，也必然属于所有外层类群。主要分支点如下：</p>
+<li><strong>动物界（Metazoa）</strong>：多细胞异养生物。</li>
+<p>  - <strong>多孔动物</strong>（海绵）：没有真正的组织。   - <strong>真后生动物（Eumetazoa）</strong>：具有真正的组织。     - <strong>刺胞动物</strong>：多为辐射对称，两胚层。     - <strong>两侧对称动物（Bilateria）</strong>：两侧对称，三胚层。       - <strong>后口动物</strong>：如棘皮动物、脊索动物。       - <strong>原口动物</strong>：分为<strong>冠轮动物</strong>（如软体、环节动物）和<strong>蜕皮动物</strong>（如节肢动物、线虫）。</p>
+<p>栉水母的位置仍有争议，上面的框架未将其列入。传统上，原口动物的胚孔发育为口，后口动物的胚孔则多发育为肛门。但例外不少，现代分类主要依靠分子系统发育证据。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：海星成体呈五辐射对称，它应与水母归为一类吗？</p>
+<p><strong>分析</strong>：</p>
+<li>海星有真正的组织，属于真后生动物。</li>
+<li>海星幼虫两侧对称，胚胎有三个胚层，说明它属于两侧对称动物。</li>
+<li>海星的胚孔发育为肛门，分子证据也支持它属于后口动物。</li>
+<p><strong>结论</strong>：海星与人类的亲缘关系比与水母更近。成体的辐射对称是后来次生演化出来的，不能据此归类。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：某未知动物有三个胚层，身体两侧对称，生长时周期性蜕去外骨骼，体节明显，附肢分节。请写出它由外到内的演化支，并判断蚯蚓和线虫哪个与它亲缘更近。</p>
+<p><strong>解法</strong>：</p>
+<li>三胚层、两侧对称：动物界 → 真后生动物 → 两侧对称动物。</li>
+<li>蜕皮是关键线索：原口动物 → 蜕皮动物。</li>
+<li>分节附肢进一步说明它是节肢动物。</li>
+<li>比较亲缘关系时，要找<strong>最近共同祖先</strong>。线虫同属蜕皮动物，蚯蚓属于冠轮动物，因此<strong>线虫更近</strong>。</li>
+<p><strong>易错点</strong>：蚯蚓和节肢动物都分节，容易让人以为二者最亲近。然而相似特征可能独立演化，也可能在某些支系中丢失。判断亲缘关系应看共享衍征和分子证据，而不是单凭外形相似。</p>
+<p><strong>解题口诀</strong>：先看组织，再看对称与胚层，然后区分原口与后口，最后用蜕皮等特征和分子证据细分。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch27: Introduction to Animal Diversity (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

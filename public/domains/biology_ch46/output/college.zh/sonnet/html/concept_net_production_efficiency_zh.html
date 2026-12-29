@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Net Production Efficiency | Biology Ch46</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="net-production-efficiency">Net Production Efficiency</h2>
+<p><strong>净生产效率</strong>（net production efficiency，NPE）是指消费者<strong>同化</strong>的能量中，有多少转化成了新的生物量（个体生长与繁殖）：</p>
+$$\text{NPE}=\frac{P}{A}\times 100\%,\qquad A=I-F=P+R$$
+<p>其中 $I$ 为摄入能量，$F$ 为粪便中未被吸收的能量，$A$ 为同化量，$R$ 为呼吸消耗，$P$ 为净次级生产量。为简化计算，这里将尿液等排泄损失忽略不计。</p>
+<p>注意分母是 $A$ 而不是 $I$：粪便中的能量从未进入机体代谢，计算前必须先扣除。</p>
+<h3 id="例题">例题</h3>
+<p>一条毛虫吃下含 200 J 能量的叶片，其中 100 J 随粪便排出，67 J 用于细胞呼吸。求其净生产效率。</p>
+<li>同化量：$A=200-100=100\ \text{J}$</li>
+<li>生产量：$P=A-R=100-67=33\ \text{J}$</li>
+<li>效率：$\text{NPE}=33/100=33\%$</li>
+<p>若误用摄入量作分母，会得到 $16.5\%$，这是最常见的错误。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某农场计划用同样的饲料生产动物蛋白。假设鱼和牛每天都同化 10 000 kJ，鱼的 NPE 为 30%，牛的 NPE 为 3%。两者各形成多少生物量能量？如何解释差异？</p>
+<p><strong>分析：</strong> 由 $P=A\times\text{NPE}$ 得：</p>
+<li>鱼：$P=10\,000\times 0.30=3000\ \text{kJ}$，呼吸消耗 7000 kJ</li>
+<li>牛：$P=10\,000\times 0.03=300\ \text{kJ}$，呼吸消耗 9700 kJ</li>
+<p>鱼的产出是牛的 10 倍。主要原因是牛为恒温动物，需要消耗大量代谢能量维持体温；鱼是变温动物，这项开支很小。一般而言，鸟类和哺乳动物的 NPE 约为 1%–3%，鱼类约为 10% 或更高，昆虫可达约 40%。题中鱼的 30% 属于假设的较高值，实际数值会随物种、年龄和环境而变化。</p>
+<p><strong>延伸思考：</strong> NPE 不同于<strong>营养级效率</strong>。前者衡量一类生物如何分配已同化的能量；后者是相邻两个营养级的生产量之比，还包含“猎物未被吃掉”和“吃掉但未被同化”的损失。因此营养级效率通常更低，常以约 10% 作为粗略估计。解题时应先判断题目比较的是<strong>同一营养级内部</strong>，还是<strong>两个营养级之间</strong>，再选择公式。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch46: Ecosystems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

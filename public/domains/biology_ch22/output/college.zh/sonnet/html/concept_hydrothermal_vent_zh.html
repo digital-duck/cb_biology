@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydrothermal Vent | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hydrothermal-vent">Hydrothermal Vent</h2>
+<p><strong>热液喷口</strong>（hydrothermal vent）是地球表面的裂隙，向外释放被地热加热的水，常见于洋中脊等火山活动区。海水沿裂缝下渗，受热后与岩石反应，再携带 $\mathrm{H_2}$、$\mathrm{H_2S}$、$\mathrm{Fe^{2+}}$ 等还原性物质涌出。“黑烟囱”型喷口的水温可达约 350 °C，深海高压使其不易沸腾；碱性喷口则温和得多（约 40–90 °C）。</p>
+<p>这些物质是<strong>化能合成</strong>的能量来源：微生物不依靠阳光，而是通过氧化还原反应获能。早期地球大气几乎没有 $\mathrm{O_2}$，产甲烷作用因此被视为一种可能的古老代谢方式：</p>
+$$\mathrm{CO_2 + 4H_2 \rightarrow CH_4 + 2H_2O}$$
+<p>所以，热液喷口可能为早期微生物席提供了能量。</p>
+<h3 id="例题">例题</h3>
+<p>某喷口流量为 $2.0\ \mathrm{L/s}$，流体含 $\mathrm{H_2}$ $16\ \mathrm{mmol/L}$。若 $\mathrm{CO_2}$ 充足，产甲烷菌每天最多生成多少 $\mathrm{CH_4}$？</p>
+<p><strong>解：</strong> 每天供应的氢气为</p>
+$$2.0 \times 0.016 \times 86400 \approx 2.76\times10^{3}\ \mathrm{mol}$$
+<p>按 $4:1$ 的化学计量比，$\mathrm{CH_4}$ 最多为 $6.9\times10^{2}\ \mathrm{mol}$，约 $11\ \mathrm{kg}$。这是理论上限，实际中部分 $\mathrm{H_2}$ 会扩散流失或被其他反应消耗。</p>
+<h3 id="解题应用-微生物能住在哪里">解题应用：微生物能住在哪里？</h3>
+<p><strong>问题：</strong> 350 °C 的喷口流体与 2 °C 的海水混合。已知生命的生长温度上限约为 122 °C，混合水中喷口流体的比例 $f$ 最高是多少？此处 $\mathrm{H_2}$ 浓度是多少？</p>
+<p><strong>思路：</strong> 忽略散热并假设两种水比热容相同，则混合温度是两者的加权平均：</p>
+$$350f + 2(1-f) \le 122 \quad\Rightarrow\quad f \le \frac{120}{348} \approx 0.34$$
+<p>若海水不含 $\mathrm{H_2}$，且混合过程中没有消耗，则该处浓度约为 $16 \times 0.34 \approx 5.5\ \mathrm{mmol/L}$。</p>
+<p><strong>结论：</strong> 越靠近喷口，$\mathrm{H_2}$ 越丰富，但温度也越高。微生物的适宜栖息地是能量供应与耐热能力相互权衡的混合带。分析任何喷口生态系统时，都可以依次追问：电子供体是什么？电子受体是什么？温度是否允许生存？</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

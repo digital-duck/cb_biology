@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Wave | Biology Ch36</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="light-wave">Light Wave</h2>
+<p><strong>光波</strong>是人眼可感知的电磁波。它由相互垂直、同步振荡的电场与磁场组成，不需要介质即可传播，所以阳光能穿过近似真空的太空到达地球。可见光的真空波长约为 $380\sim750\ \text{nm}$。</p>
+<p>解题时要抓住两个特征量：</p>
+<li><strong>波长</strong> $\lambda$：相邻两个波峰的距离，主要决定单色光的<strong>色调</strong>。短波端呈紫色，长波端呈红色。它与频率 $f$ 的关系为</li>
+$$c=\lambda f,\qquad c\approx 3.00\times10^8\ \text{m/s（真空中）}$$
+<li><strong>振幅</strong> $A$：电场振荡的最大值，影响<strong>亮度</strong>。光强满足 $I\propto A^2$。</li>
+<p>注意，色调和亮度是视觉感受，并非完全由单一物理量决定。例如红光与绿光混合可以看成黄色；光强相同时，人眼通常觉得绿光比红光或紫光更亮。</p>
+<h3 id="例题">例题</h3>
+<p>一支激光笔发出真空波长为 $532\ \text{nm}$ 的光。求其频率，并判断颜色。若电场振幅增至原来的 2 倍，光强如何变化？</p>
+<p><strong>解：</strong> 先将单位换算为米：$532\ \text{nm}=5.32\times10^{-7}\ \text{m}$。</p>
+$$f=\frac{c}{\lambda}=\frac{3.00\times10^8}{5.32\times10^{-7}}\approx5.64\times10^{14}\ \text{Hz}$$
+<p>$532\ \text{nm}$ 位于绿光区域，因此呈绿色。由 $I\propto A^2$ 得</p>
+$$\frac{I_2}{I_1}=\left(\frac{A_2}{A_1}\right)^2=2^2=4$$
+<p>光强变为原来的 4 倍。它看起来会更亮，但主观亮度<strong>不一定</strong>是原来的 4 倍。</p>
+<h3 id="解题应用-光进入水中会变色吗">解题应用：光进入水中会变色吗？</h3>
+<p>真空波长为 $650\ \text{nm}$ 的红光射入水中（折射率 $n=1.33$），求水中的波长。潜在水下的观察者会看到什么颜色？</p>
+<p><strong>分析：</strong> 光跨越界面时，频率由光源决定，保持不变；传播速度变为 $v=c/n$，所以波长随之缩短：</p>
+$$\lambda_{\text{水}}=\frac{v}{f}=\frac{\lambda_0}{n}=\frac{650}{1.33}\approx489\ \text{nm}$$
+<p>$489\ \text{nm}$ 在真空中对应蓝青色，但观察者看到的<strong>仍是红色</strong>（忽略水的吸收等影响）。视网膜感光细胞的响应取决于光子能量，也就是频率，而频率并未改变。因此，用“波长决定颜色”时，通常指的是<strong>真空（或空气）中的波长</strong>。</p>
+<p><strong>解题要诀：</strong> 遇到换介质的问题，先写“$f$ 不变”，再求 $v$ 和 $\lambda$；遇到亮度问题，先区分可测量的光强与人眼感受到的亮度。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch36: Sensory Systems (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

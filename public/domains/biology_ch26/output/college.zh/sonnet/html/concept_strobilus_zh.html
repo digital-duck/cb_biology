@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strobilus | Biology Ch26</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="strobilus">Strobilus</h2>
+<p><strong>孢子叶球</strong>（strobilus，复数 strobili）是许多裸子植物的生殖结构：多枚<strong>孢子叶</strong>（sporophyll，着生孢子囊的变态叶）或鳞片紧密排列在一根中轴上，外形呈锥状。松柏类的孢子叶球通常称为球果（cone），分为两类：</p>
+<li><strong>雄球花（小孢子叶球）</strong>：小孢子囊内的细胞经减数分裂产生小孢子，小孢子发育为花粉粒（雄配子体）。</li>
+<li><strong>雌球花（大孢子叶球）</strong>：胚珠内的大孢子囊经减数分裂产生大孢子，大孢子发育为雌配子体，其中形成卵细胞。受精后，胚珠发育为种子。</li>
+<p>松的雌球果结构较复杂：每枚种鳞着生在一枚苞鳞的腋部，整个球果相当于缩短的枝系，而雄球花是简单的孢子叶球。“裸子”指胚珠和种子没有子房包被。石松、木贼等无种子植物也有孢子叶球，因此有孢子叶球不等于是裸子植物。</p>
+<h3 id="例题">例题</h3>
+<p>松树体细胞染色体数 $2n=24$。写出下列细胞或组织的染色体数：(a) 小孢子叶细胞；(b) 花粉粒中的细胞核；(c) 雌配子体（胚乳）；(d) 种子中的胚。</p>
+<p><strong>解题思路</strong>：找出减数分裂和受精这两个节点。减数分裂使染色体数减半，受精使其恢复。</p>
+<li>(a) 小孢子叶属于孢子体：$2n=24$。</li>
+<li>(b) 花粉粒来自减数分裂后的小孢子：$n=12$。</li>
+<li>(c) 雌配子体由大孢子经有丝分裂形成：$n=12$。</li>
+<li>(d) 胚由受精卵发育而来：$n+n=2n=24$。</li>
+<p>注意：裸子植物种子中的营养组织是单倍体的雌配子体，而被子植物的胚乳通常是三倍体（$3n$）。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题</strong>：一个松树雌球果有 80 枚种鳞，每枚种鳞有 2 个胚珠。若 75% 的胚珠发育成种子，能得到多少粒种子？形成这些种子的胚，至少需要多少个精细胞？</p>
+<p><strong>分析</strong>：</p>
+<li>胚珠总数：$80\times2=160$。</li>
+<li>种子数：$160\times75\%=120$。</li>
+<li>每个胚由一个卵细胞和一个精细胞结合而成。按每粒种子最终保留一个胚计算，这些胚共需 120 个精细胞。</li>
+<p>实际参与受精的精细胞可能更多，因为一个胚珠中的多个卵细胞可以分别受精，但通常只有一个胚最终发育成熟。</p>
+<p><strong>思考题</strong>：为什么许多松树的雌球果多长在树冠上部，雄球花多长在下部？提示：花粉主要靠风传播，通常不易垂直向上飘移很远，这种分布有利于减少自花传粉，促进异花传粉。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch26: Seed Plants (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

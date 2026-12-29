@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osmoregulator Osmoconformer | Biology Ch41</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="osmoregulator-osmoconformer">Osmoregulator Osmoconformer</h2>
+<p><strong>定义</strong></p>
+<p><strong>渗透调节者</strong>（osmoregulator）通过耗能的生理机制，使体液渗透浓度保持相对稳定，不随环境大幅变化，例如淡水鱼、海水硬骨鱼和人类。<strong>渗透顺应者</strong>（osmoconformer）的体液渗透浓度则随环境改变，与外界大致等渗，例如多数海洋无脊椎动物。</p>
+<p>判断时要注意两点：</p>
+<li>水的净移动方向是从<strong>低渗透浓度</strong>一侧到<strong>高渗透浓度</strong>一侧。</li>
+<li>“顺应”指总渗透浓度相近，不代表各种离子的浓度都与海水相同，顺应者仍可主动调节特定离子。</li>
+<p><strong>例题</strong></p>
+<p>将两种蟹放入不同浓度的海水中，平衡后测得体液渗透浓度（单位：$\mathrm{mOsm/L}$）如下：</p>
+<p>| 外界环境 | 500 | 750 | 1000 | |---|---|---|---| | 甲蟹体液 | 500 | 750 | 1000 | | 乙蟹体液 | 650 | 700 | 750 |</p>
+<p><strong>问：</strong> 两种蟹各属哪一类？乙蟹在两端环境中面临什么挑战？</p>
+<p><strong>解：</strong> 比较体液变化量与环境变化量之比（即图线斜率）：</p>
+$$k_{甲}=\frac{1000-500}{1000-500}=1,\qquad k_{乙}=\frac{750-650}{1000-500}=0.2$$
+<p>斜率接近 1 表示顺应，接近 0 表示调节。因此甲是渗透顺应者，乙在此范围内表现为渗透调节者（调节并不完全）。</p>
+<li>环境为 500 时，乙的体液浓度较高，水会渗入，盐会流失。它需要排出多余水分，并主动吸收离子。</li>
+<li>环境为 1000 时，乙的体液浓度较低，水会流失，盐会进入。它需要保水并排出多余盐分。</li>
+<p><strong>解题应用</strong></p>
+<p><strong>情境：</strong> 鲑鱼从河流游入海洋，体液始终维持在约 $300\text{–}400\ \mathrm{mOsm/L}$，而海水约为 $1000\ \mathrm{mOsm/L}$。它的鳃、肾和饮水行为应如何改变？</p>
+<p><strong>分析步骤：</strong></p>
+<li><strong>比较浓度：</strong> 在河中，体液高于环境；在海中，体液低于环境。</li>
+<li><strong>判断被动流动：</strong> 入海后，水倾向于流出体外，盐离子倾向于进入体内。</li>
+<li><strong>推出对策：</strong> 与被动流动“反向操作”。</li>
+<p>| 项目 | 淡水中 | 海水中 | |---|---|---| | 饮水 | 极少 | 大量饮用海水 | | 鳃 | 主动吸收盐 | 主动排出盐 | | 尿液 | 量多而稀 | 量少 |</p>
+<p><strong>易错辨析：</strong> 鲨鱼体内的盐浓度远低于海水，但它保留大量尿素和氧化三甲胺（TMAO），使总渗透浓度略高于海水。因此，不能只凭盐浓度判断渗透类型。鲨鱼的总渗透浓度接近环境，离子组成却受到严格调节。</p>
+<p><strong>迁移练习：</strong> 若将海星（渗透顺应者）移入稀释的海水，它的体重短时间内会怎样变化？（提示：水进入体内，体重增加；由于调节能力有限，它通常难以耐受盐度的大幅变化。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch41: Osmotic Regulation and Excretion (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

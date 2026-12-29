@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Electron Orbital | Biology Ch02</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="electron-orbital">Electron Orbital</h2>
+<p><strong>电子轨道</strong>（原子轨道）是由量子力学波函数 $\psi$ 描述的电子状态。$|\psi|^2$ 表示在空间某点附近发现电子的概率密度。常见的轨道图形是一个包含约 90% 概率的边界面，它不是电子绕核运行的路线。</p>
+<p>每个轨道由三个量子数确定：</p>
+<li><strong>主量子数</strong> $n=1,2,3,\dots$：决定电子层，$n$ 越大，轨道一般越大、能量越高。</li>
+<li><strong>角量子数</strong> $l=0,1,\dots,n-1$：决定形状。$l=0,1,2,3$ 分别对应 s、p、d、f 亚层，其中 s 轨道呈球形，p 轨道呈哑铃形。</li>
+<li><strong>磁量子数</strong> $m_l=-l,\dots,+l$：决定空间取向，因此每个亚层有 $2l+1$ 个轨道。</li>
+<p>根据<strong>泡利不相容原理</strong>，一个轨道最多容纳两个电子，且自旋必须相反。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> $n=3$ 的电子层有多少个轨道？最多容纳多少电子？</p>
+<p><strong>解：</strong> $l$ 可取 $0,1,2$，即 3s、3p、3d 亚层，分别含 $1,3,5$ 个轨道。轨道总数为 $1+3+5=9=n^2$，最多容纳 $2n^2=18$ 个电子。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问：</strong> $\text{Fe}$（原子序数 26）和 $\text{Fe}^{3+}$ 各有几个未成对电子？</p>
+<p><strong>思路：</strong></p>
+<li><strong>按能量顺序填充</strong>（构造原理）：中性铁原子的排布为 $[\text{Ar}]\,3d^6 4s^2$。</li>
+<li><strong>应用洪特规则</strong>：同一亚层的电子先以相同自旋分占不同轨道，然后才配对。5 个 3d 轨道放 6 个电子，结果是 1 个轨道成对、4 个轨道各有 1 个电子，所以 $\text{Fe}$ 有 <strong>4 个</strong>未成对电子。</li>
+<li><strong>处理离子</strong>：过渡金属形成阳离子时，先失去 $4s$ 电子，再失去 $3d$ 电子。因此 $\text{Fe}^{3+}$ 为 $[\text{Ar}]\,3d^5$，有 <strong>5 个</strong>未成对电子。</li>
+<p>这一结果有助于理解 $\text{Fe}^{3+}$ 的稳定性：半充满的 $3d^5$ 排布中，电子分占不同轨道，没有同轨道内的配对排斥。</p>
+<p><strong>自测：</strong> 写出 $\text{Cu}^{2+}$ 的电子排布，并判断未成对电子数。注意铜原子是常见的例外：$[\text{Ar}]\,3d^{10}4s^1$。（答案：$[\text{Ar}]\,3d^9$，1 个。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch2: The Chemical Foundation of Life (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

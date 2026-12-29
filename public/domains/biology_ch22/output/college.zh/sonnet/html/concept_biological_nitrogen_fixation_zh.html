@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biological Nitrogen Fixation | Biology Ch22</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="biological-nitrogen-fixation">Biological Nitrogen Fixation</h2>
+<p><strong>生物固氮</strong>（biological nitrogen fixation）是指某些原核生物（细菌和古菌）利用<strong>固氮酶</strong>，将大气中的 $\mathrm{N_2}$ 还原为氨（$\mathrm{NH_3}$）的过程。真核生物不能独立固氮。固氮者可以自由生活（如固氮菌 <em>Azotobacter</em>、某些蓝细菌），也可以共生（如豆科植物根瘤中的根瘤菌）。在最适条件下，总反应为：</p>
+$$\mathrm{N_2 + 8H^+ + 8e^- + 16ATP \rightarrow 2NH_3 + H_2 + 16ADP + 16P_i}$$
+<p>理解这一过程要抓住三点：</p>
+<li><strong>耗能高</strong>：$\mathrm{N \equiv N}$ 三键非常稳定。</li>
+<li><strong>电子有“损耗”</strong>：8 个电子中有 2 个用于生成 $\mathrm{H_2}$。</li>
+<li><strong>怕氧</strong>：固氮酶遇氧会失活。根瘤中的<strong>豆血红蛋白</strong>能结合氧，使游离氧浓度很低，同时仍向类菌体供氧以合成 ATP。</li>
+<p>在共生关系中，植物提供碳源，根瘤菌回馈含氮化合物。</p>
+<h3 id="例题-固定-1-0-kg-氮至少需要多少葡萄糖">例题：固定 1.0 kg 氮至少需要多少葡萄糖？</h3>
+<p>假设每对电子相当于 1 个 NADH（约 2.5 ATP），每摩尔葡萄糖可产生 30 mol ATP。</p>
+<li>$\mathrm{N_2}$ 的物质的量：$1000 \div 28.0 = 35.7\ \mathrm{mol}$</li>
+<li>每摩尔 $\mathrm{N_2}$ 的总能量成本：$16 + 4 \times 2.5 = 26\ \mathrm{mol\ ATP}$</li>
+<li>ATP 总量：$35.7 \times 26 \approx 929\ \mathrm{mol}$</li>
+<li>葡萄糖质量：$(929 \div 30) \times 180\ \mathrm{g/mol} \approx 5.6\ \mathrm{kg}$</li>
+<p>这是理论估算的下限，未计入根瘤的生长和维持。由此可见，当土壤中铵态氮或硝态氮充足时，豆科植物通常会减少结瘤。</p>
+<h3 id="解题应用-乙炔还原法">解题应用：乙炔还原法</h3>
+<p>固氮酶也能催化 $\mathrm{C_2H_2 + 2H^+ + 2e^- \rightarrow C_2H_4}$，乙烯可用气相色谱测定，因此常用来间接测量固氮活性。</p>
+<p><strong>问题</strong>：一份根瘤样品在 2 小时内生成 12 μmol 乙烯，估算其固氮速率。</p>
+<p><strong>分析</strong>：关键是按<strong>电子数守恒</strong>换算，而不是按气体分子数一比一换算。</p>
+<li>转移的电子：$12 \times 2 = 24\ \mu\mathrm{mol}$</li>
+<li>相当于固定的 $\mathrm{N_2}$：$24 \div 8 = 3\ \mu\mathrm{mol}$</li>
+<li>生成的 $\mathrm{NH_3}$：$6\ \mu\mathrm{mol}$，即速率为 $3\ \mu\mathrm{mol/h}$</li>
+<p><strong>检验假设</strong>：若忽略 $\mathrm{H_2}$ 的生成，按每个 $\mathrm{N_2}$ 需 6 个电子计算，会得到 $4\ \mu\mathrm{mol\ N_2}$，比上述结果高约 33%。实际换算系数会随菌种和环境而变化，精确研究需用 $^{15}\mathrm{N_2}$ 示踪法校准。</p>
+<p><strong>思考题</strong>：某豆科植物长出了根瘤，但切面呈白色而非粉红色，植株仍表现缺氮。最可能的原因是什么？（提示：粉红色来自豆血红蛋白；白色根瘤往往说明固氮功能没有正常建立，可考虑菌株无效或与宿主不匹配。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch22: Prokaryotes: Bacteria and Archaea (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

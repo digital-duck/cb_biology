@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,32 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="proteomics">Proteomics</h2>
-<p>Genomics tells you which genes an organism carries; proteomics tells you what those genes are actually doing. The proteome — the full set of proteins expressed in a cell, tissue, or organism at a given moment — is not fixed the way a genome is. It changes with cell type, developmental stage, environmental stress, and disease state, because genes are transcribed and translated selectively, and proteins are modified after translation (phosphorylated, cleaved, glycosylated) in ways the DNA sequence never reveals. Proteomics is therefore the discipline that tests genomic hypotheses at the level where biological function is actually executed.</p>
-<p><strong>Worked example.</strong> Suppose genomic sequencing identifies a mutation in a gene predicted to encode a kinase involved in cell-cycle regulation. The genomic data alone cannot tell you whether the mutant protein is even produced, whether it folds correctly, or whether it retains enzymatic activity. A proteomics workflow addresses this directly: mass spectrometry is used to detect and quantify the protein in mutant versus wild-type cells. If the protein is present at normal levels but a downstream substrate is no longer phosphorylated, the data localize the defect to loss of catalytic function rather than loss of expression — a distinction the genome sequence alone could never make. This is the core logic of proteomics: it converts a genetic hypothesis ("this mutation matters") into a testable, measurable claim about protein abundance, modification, or interaction.</p>
-<p><strong>Problem-solving application.</strong> In practice, proteomics is used to prioritize which of thousands of candidate genes from a genome-wide study deserve further investigation. If a genomic screen flags 200 genes associated with a disease, proteomic profiling of patient tissue can narrow that list by asking: which of the corresponding proteins actually show altered abundance or modification in diseased versus healthy samples? Genes whose protein products are unchanged are deprioritized; genes whose protein products show a clear signal become candidates for drug targeting or biomarker development. This is precisely how many cancer biomarkers and drug targets are validated — genomics generates the hypothesis space, and proteomics supplies the functional evidence needed to act on it. The two fields are complementary rather than redundant: DNA sequence sets the range of possibility, while the proteome reveals which possibilities are realized in a given biological context.</p>
+<p><strong>Proteomics</strong> is the large-scale study of a <strong>proteome</strong>, the complete set of proteins that a cell, tissue, or organism produces under a particular set of conditions. It measures which proteins are present, how abundant they are, how they are chemically modified, and which partners they bind, all of which help reveal what they do. A genome is nearly the same in most of your cells, but the proteome differs between a neuron and a liver cell and changes over time. Genomics suggests hypotheses ("this gene helps cells respond to stress"), and proteomics tests them at the protein level. This matters because mRNA levels do not always predict protein levels, and a protein's activity can change through modifications such as phosphorylation without any change in the gene.</p>
+<p>A common workflow uses <strong>mass spectrometry</strong>. Proteins are extracted and cut into peptides with the enzyme trypsin, the peptides are separated by liquid chromatography, and the mass spectrometer measures their mass-to-charge ratios ($m/z$) and those of their fragments. Software matches these measurements to protein sequences predicted from the genome.</p>
+<pre class="mermaid">flowchart LR
+  A[Gene-based hypothesis] --> B[Extract proteins]
+  B --> C[Digest with trypsin]
+  C --> D[Liquid chromatography]
+  D --> E[Mass spectrometry]
+  E --> F[Match to sequence database]
+  F --> G[Compare conditions]
+  G --> A</pre>
+<p><em>A mass spectrometry workflow tests a genomic hypothesis, and the results refine the next one.</em></p>
+<h3 id="worked-example">Worked example</h3>
+<p>A peptide ion carries two extra protons $(z = 2)$ and has $m/z = 785.84$. What is the neutral peptide's mass, $M$?</p>
+<p>Each proton adds about $1.007$ Da, so</p>
+$$\frac{M + z(1.007)}{z} = 785.84$$
+$$M = 2(785.84) - 2(1.007) \approx 1569.67 \text{ Da}$$
+<p>If a second ion from the same sample corresponds to a mass about $79.97$ Da higher, this suggests the same peptide carrying one phosphate group. Fragment data would be needed to confirm this and locate the modified amino acid.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> RNA sequencing shows that heat stress leaves the mRNA for protein X unchanged, yet cells clearly respond through the pathway involving X. How would you test whether X is involved?</p>
+<p><strong>Approach:</strong> Compare stressed and unstressed cells, using several biological replicates.</p>
+<li><strong>Abundance:</strong> Quantify protein X. A rise despite constant mRNA would point to increased translation or slower degradation.</li>
+<li><strong>Modification:</strong> If abundance is unchanged, enrich for phosphopeptides and look for changes on X.</li>
+<li><strong>Interaction:</strong> Pull X out with an antibody and identify the proteins that come with it. New partners under stress suggest a change in function.</li>
+<p>These results show association, not necessarily causation. To test whether X is required, disable its gene or mutate the modified site, then measure whether the stress response fails.</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch17: Biotechnology and Genomics (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microscope | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="microscope-显微镜">Microscope（显微镜）</h2>
+<p><strong>显微镜</strong>是一种放大微小物体的仪器，使我们能够观察肉眼看不清的细胞及其结构。课堂上最常用的是复式光学显微镜：光线穿过薄标本，再依次经过<strong>物镜</strong>和<strong>目镜</strong>两组透镜放大。</p>
+<p>使用时要区分两个概念：</p>
+<li><strong>放大倍数</strong>：图像比实物大多少倍，$\text{总放大倍数} = \text{目镜倍数} \times \text{物镜倍数}$。</li>
+<li><strong>分辨率</strong>：能把两个靠得很近的点区分开的能力。普通光学显微镜的极限约为 $0.2\ \mu\text{m}$。</li>
+<p>只提高放大倍数而分辨率不足，只会得到更大的模糊图像。</p>
+<h3 id="例题-估算细胞大小">例题：估算细胞大小</h3>
+<p>某学生用 $10\times$ 目镜和 $4\times$ 物镜观察洋葱表皮，测得视野直径为 $4.5\ \text{mm}$。换用 $40\times$ 物镜后，沿视野直径恰好排列着 $3$ 个细胞。每个细胞大约多长？</p>
+<p><strong>第一步：求总放大倍数。</strong> 低倍时为 $10 \times 4 = 40\times$，高倍时为 $10 \times 40 = 400\times$。</p>
+<p><strong>第二步：求高倍视野直径。</strong> 视野直径与放大倍数成反比。放大倍数变为原来的 $10$ 倍，视野直径就变为 $\frac{1}{10}$：</p>
+$$4.5\ \text{mm} \times \frac{40}{400} = 0.45\ \text{mm} = 450\ \mu\text{m}$$
+<p><strong>第三步：求细胞长度。</strong></p>
+$$\frac{450\ \mu\text{m}}{3} = 150\ \mu\text{m}$$
+<h3 id="解题应用-选择合适的工具">解题应用：选择合适的工具</h3>
+<p>选择显微镜时，先问两个问题：目标有多大？标本需要保持存活吗？</p>
+<p><strong>情境 1：</strong> 观察草履虫如何游动。草履虫长约 $100$–$300\ \mu\text{m}$，而且需要观察活体，应选<strong>光学显微镜</strong>。</p>
+<p><strong>情境 2：</strong> 观察核糖体的形态。核糖体直径约 $20$–$30\ \text{nm}$，远小于 $0.2\ \mu\text{m}$（即 $200\ \text{nm}$），应选<strong>电子显微镜</strong>。电子的波长远短于可见光，因此分辨率高得多；但常规电镜的标本需置于真空中，通常不能观察活细胞。</p>
+<p><strong>操作排错：</strong> 如果换到高倍镜后找不到目标，应先回到低倍镜，把目标移到视野中央，再转换物镜，并只用细准焦螺旋调焦。注意复式显微镜成的是倒像：图像偏向左上方时，应把玻片向<strong>左上方</strong>移动，目标才会移向中央。</p>
+<p><strong>自测：</strong> 目镜为 $10\times$、物镜为 $100\times$ 时，总放大倍数是多少？这能让你看清 $25\ \text{nm}$ 的核糖体吗？（答案：$1000\times$；不能，因为它仍小于光学显微镜的分辨极限。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

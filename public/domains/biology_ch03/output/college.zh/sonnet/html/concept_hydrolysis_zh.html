@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hydrolysis | Biology Ch03</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="hydrolysis">Hydrolysis</h2>
+<p><strong>水解</strong>（hydrolysis）是指水分子参与反应、使共价键断裂的过程。在生物大分子中，水解把聚合物拆成较小的片段，直至单体：水分子裂为 $-\text{H}$ 和 $-\text{OH}$，分别接到断键两侧。它是脱水缩合的逆过程。</p>
+<p>蛋白质的肽键、多糖的糖苷键、核酸的磷酸二酯键和脂肪的酯键都能被水解（脂肪虽不是聚合物，反应原理相同）。这些反应在热力学上通常有利，但没有催化剂时往往极慢，因此生物体依靠淀粉酶、蛋白酶等水解酶来加速反应。</p>
+<p>解题的关键是<strong>数键</strong>：一条含 $n$ 个单体的链状聚合物有 $n-1$ 个连接键，完全水解需要 $n-1$ 个水分子。</p>
+<h3 id="例题">例题</h3>
+<p><strong>问：</strong> $34.2\ \text{g}$ 麦芽糖完全水解，需要多少克水？生成多少克葡萄糖？（摩尔质量：麦芽糖 $342$，水 $18$，葡萄糖 $180\ \text{g/mol}$）</p>
+<p><strong>解：</strong> 反应式为</p>
+$$\text{C}_{12}\text{H}_{22}\text{O}_{11} + \text{H}_2\text{O} \rightarrow 2\,\text{C}_6\text{H}_{12}\text{O}_6$$
+<p>麦芽糖的物质的量为 $34.2/342 = 0.100\ \text{mol}$。因此消耗水 $0.100 \times 18 = 1.80\ \text{g}$，生成葡萄糖 $0.200 \times 180 = 36.0\ \text{g}$。</p>
+<p><strong>检验：</strong> $34.2 + 1.80 = 36.0\ \text{g}$，符合质量守恒。</p>
+<h3 id="解题应用-反推聚合物长度">解题应用：反推聚合物长度</h3>
+<p><strong>问：</strong> 某链状寡糖只由葡萄糖组成，摩尔质量为 $828\ \text{g/mol}$。它含几个单体？完全水解 1 mol 该糖需要多少水？</p>
+<p><strong>思路：</strong> 聚合物的质量等于全部单体的质量减去缩合时脱去的水：</p>
+$$180n - 18(n-1) = 828$$
+<p>解得 $162n = 810$，即 $n = 5$。完全水解 1 mol 该五糖需要 $4\ \text{mol}$ 水。</p>
+<p><strong>注意结构：</strong> 如果是环状聚合物，$n$ 个单体由 $n$ 个键相连，完全水解需要 $n$ 个水分子。另外，第一次切开环只会得到一条链，分子数并不增加。</p>
+<p><strong>自测：</strong> 一条由 100 个氨基酸组成的单链多肽被蛋白酶切成 4 段，消耗了几个水分子？</p>
+<p><strong>答：</strong> 把一条链切成 4 段只需断开 3 个肽键，所以消耗 3 个水分子，而不是 99 个。做题时应先判断水解是<strong>部分</strong>的还是<strong>完全</strong>的。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch3: Biological Macromolecules (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stoma | Biology Ch08</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="stoma">Stoma</h2>
+<p><strong>气孔</strong>（stoma，复数 stomata）是植物表皮上由一对<strong>保卫细胞</strong>围成、开度可调节的小孔，多数陆生植物叶片的下表皮分布较多。它让 $\mathrm{CO_2}$ 进入叶内供光合作用利用，同时让 $\mathrm{O_2}$ 和水蒸气逸出。水分经此散失是<strong>蒸腾作用</strong>的主要途径，因此植物始终面临“获取碳”与“保住水”的权衡。</p>
+<p>气孔开闭取决于保卫细胞的膨压：</p>
+<li><strong>张开</strong>：保卫细胞吸收 $\mathrm{K^+}$ 等溶质，细胞内水势降低，水渗透进入，细胞膨胀。由于内外壁厚度不均，且纤维素微纤丝呈放射状排列，两个细胞会向外弯曲，孔隙随之打开。</li>
+<li><strong>关闭</strong>：溶质流出，水随之离开，细胞变软，孔隙闭合。缺水时，植物激素<strong>脱落酸</strong>（ABA）会促进这一过程。</li>
+<h3 id="例题-计算气孔密度">例题：计算气孔密度</h3>
+<p>在叶片下表皮涂透明指甲油，干燥后撕下印膜镜检。视野直径为 $0.40\ \mathrm{mm}$，数得 25 个气孔。求气孔密度。</p>
+<p>视野面积：</p>
+$$A=\pi r^2=\pi(0.20\ \mathrm{mm})^2\approx 0.126\ \mathrm{mm^2}$$
+<p>气孔密度：</p>
+$$D=\frac{25}{0.126\ \mathrm{mm^2}}\approx 2.0\times10^2\ \text{个}/\mathrm{mm^2}$$
+<p>实际实验中应统计多个视野并取平均值，以减小取样误差。</p>
+<h3 id="解题应用-水从哪一面散失">解题应用：水从哪一面散失？</h3>
+<p>取四片大小相近的叶，用凡士林做不同处理，在相同条件下放置一天，测得质量减少量如下：</p>
+<p>| 处理 | 质量减少量 | |---|---| | 不涂 | 1.20 g | | 只涂上表皮 | 1.05 g | | 只涂下表皮 | 0.25 g | | 两面都涂 | 0.10 g |</p>
+<p><strong>分析思路：</strong> 两面都涂时仍失去的 0.10 g 可视为背景失水（如经叶柄切口），应先扣除。</p>
+<li>下表皮失水：$1.05-0.10=0.95\ \mathrm{g}$</li>
+<li>上表皮失水：$0.25-0.10=0.15\ \mathrm{g}$</li>
+<p>下表皮失水约为上表皮的 6 倍，说明该植物的气孔很可能主要分布在下表皮。可再用印膜法比较两面的气孔密度加以验证。</p>
+<p><strong>迁移思考：</strong> 炎热干燥的中午，植物关闭部分气孔，光合速率为什么可能下降？关键在于推理链：气孔关闭 → 蒸腾减少（保水）→ $\mathrm{CO_2}$ 进入也减少 → 碳固定受限。注意，睡莲等浮水植物的气孔主要在上表皮，所以判断气孔分布时要结合植物的生活环境。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch8: Photosynthesis (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

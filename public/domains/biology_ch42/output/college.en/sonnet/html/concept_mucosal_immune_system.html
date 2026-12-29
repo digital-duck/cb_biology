@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mucosal Immune System | Biology Ch42</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="mucosal-immune-system">Mucosal Immune System</h2>
+<p><strong>Definition.</strong> The mucosal immune system consists of lymphoid tissue working together with the epithelium that lines mucosal surfaces: the gut, airways, urogenital tract, eyes, and exocrine glands such as the lactating breast. Collectively called mucosa-associated lymphoid tissue (MALT), it operates semi-independently of the systemic immune system. It must block pathogens while tolerating food antigens and harmless resident microbes.</p>
+<p>Its organized sites, such as Peyer's patches in the small intestine and the tonsils, are where immune responses start. In Peyer's patches, specialized epithelial <strong>M cells</strong> carry antigens from the lumen to dendritic cells and lymphocytes below. Activated B and T cells leave through lymph, enter the blood, and then "home" back to mucosal tissues. The signature antibody is <strong>secretory IgA</strong>, a dimer transported across epithelial cells into mucus, where it neutralizes microbes and toxins, usually without triggering strong inflammation.</p>
+<pre class="mermaid">flowchart LR
+    A[Antigen in gut lumen] --> B[M cell]
+    B --> C[Dendritic cell]
+    C --> D[T and B cell activation in Peyer's patch]
+    D --> E[Lymph and blood]
+    E --> F[Homing to mucosal tissues]
+    F --> G[Plasma cells make dimeric IgA]
+    G --> H[Transport across epithelium]
+    H --> I[Secretory IgA in mucus]</pre>
+<p><em>How an antigen sampled in the gut leads to secretory IgA at mucosal surfaces.</em></p>
+<p><strong>Worked example.</strong> <em>Why can breast milk protect an infant against intestinal pathogens the mother has swallowed?</em></p>
+<li>The pathogen's antigens are sampled by M cells in the mother's Peyer's patches.</li>
+<li>B cells are activated and begin switching to IgA.</li>
+<li>These cells circulate, and some home to the mammary glands.</li>
+<li>There, as plasma cells, they release IgA that is transported into milk.</li>
+<li>The infant swallows antibodies matched to microbes in the shared environment.</li>
+<p>This linking of separate mucosal sites is called the <strong>common mucosal immune system</strong>.</p>
+<p><strong>Problem-solving application.</strong> A vaccine developer wants to stop an intestinal virus from <em>establishing infection</em>, not merely prevent severe disease. Should the vaccine be injected or given orally?</p>
+<li><strong>Identify the target location:</strong> the virus enters through the intestinal epithelium.</li>
+<li><strong>Match the antibody:</strong> intramuscular injection mainly produces circulating IgG and typically little secretory IgA.</li>
+<li><strong>Choose the route:</strong> an oral vaccine stimulates gut lymphoid tissue, favoring IgA at the entry site.</li>
+<li><strong>Check constraints:</strong> the antigen must survive digestion and overcome the gut's tendency toward tolerance. A live attenuated vaccine can help, but it carries safety concerns, especially for immunocompromised people.</li>
+<p>Polio illustrates the trade-off: the oral vaccine produces stronger intestinal immunity, while the inactivated injected vaccine cannot cause vaccine-derived polio.</p>
+<p><strong>Try it yourself:</strong> A person lacks IgA but has normal IgG. Which infections would you expect to become more likely, and why might some people still have no symptoms? <em>(Hint: consider mucosal surfaces and whether secretory IgM can partly compensate.)</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch42: The Immune System (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

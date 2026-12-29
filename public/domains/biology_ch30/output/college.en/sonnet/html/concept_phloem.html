@@ -11,6 +11,8 @@ MathJax = {
 };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
@@ -26,6 +28,12 @@ p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
 footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
       font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
 footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
 .page{max-width:780px;margin:0 auto;padding:40px 32px}
 section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
 section:first-of-type{border-top:none;padding-top:0}
@@ -35,11 +43,29 @@ section:first-of-type{border-top:none;padding-top:0}
 <div class="page">
   <main>
     <h2 id="phloem">Phloem</h2>
-<p>Phloem is the living vascular tissue in plants that transports the organic compounds produced by photosynthesis—primarily sucrose—from sites of production (sources) to sites of use or storage (sinks). Unlike xylem, which moves water largely through dead, hollow cells via passive physical forces, phloem tissue consists of living cells: sieve-tube elements (the conducting cells, which lose their nuclei at maturity), companion cells (which support the sieve-tube elements metabolically and load sugar into them), phloem parenchyma (for storage and lateral transport), and phloem fibers (for structural support). Because sieve-tube elements are alive but lack a nucleus, they depend entirely on their companion cells to survive and function—an unusual division of labor found almost nowhere else in biology.</p>
-<p>Consider a maple tree in early summer. Leaves near the top of the canopy are photosynthesizing rapidly, producing more sugar than the leaf cells need. Companion cells actively pump this sucrose into adjacent sieve tubes, raising the solute concentration inside them. Water follows osmotically from the xylem into the sieve tubes, raising internal pressure at the source end. Meanwhile, at a sink—say, a growing root or developing fruit—cells are consuming sugar, so companion cells there unload sucrose out of the sieve tubes, lowering pressure at that end. The resulting pressure gradient, not gravity or evaporation, pushes the sugar-water solution ("phloem sap") through the sieve tubes from source to sink, a mechanism called pressure-flow (or bulk flow) transport.</p>
-<p>This source-sink framework is directly useful for problem-solving: given a plant with two possible destinations for sugar—say, new leaves versus a storage root—predicting flow direction only requires identifying which tissue is currently a net producer (source) and which is a net consumer (sink) of sugar. This can shift with the seasons: in spring, a storage root becomes a source, exporting stored sugar upward to fuel new leaf growth, reversing the flow direction phloem carried the previous autumn. Because the driving force is a concentration-generated pressure gradient rather than a fixed anatomical direction, phloem transport is bidirectional and dynamic, adjusting to the plant's changing physiological needs.</p>
+<p><strong>Phloem</strong> is the living vascular tissue that carries organic compounds, mainly sucrose along with amino acids and signaling molecules, from where they are made or stored to where they are needed. In flowering plants it has four cell types:</p>
+<li><strong>Sieve-tube elements</strong> join end to end through perforated sieve plates. They are alive at maturity but lack a nucleus and most organelles, leaving room for flow.</li>
+<li><strong>Companion cells</strong> provide metabolic support and help load sugar.</li>
+<li><strong>Phloem parenchyma</strong> stores and transfers materials.</li>
+<li><strong>Phloem fibers</strong>, dead at maturity, give mechanical support.</li>
+<p>Gymnosperms have simpler <em>sieve cells</em>, assisted by albuminous cells.</p>
+<p>Transport follows the <strong>pressure-flow model</strong>. At a <strong>source</strong> (such as a photosynthesizing leaf), sugar is loaded into sieve tubes, lowering their water potential. Water enters by osmosis, mostly from the xylem, and raises the pressure. At a <strong>sink</strong> (such as a root or fruit), sugar is removed, water leaves, and pressure falls. Sap flows from high to low pressure.</p>
+<h3 id="worked-example">Worked Example</h3>
+<p>Water potential is $\Psi = \Psi_s + \Psi_p$, the sum of solute and pressure potentials. Suppose each sieve tube is in equilibrium with the neighboring xylem:</p>
+<p>| Location | Sieve-tube $\Psi_s$ (MPa) | Xylem $\Psi$ (MPa) | |---|---|---| | Leaf | $-2.0$ | $-0.6$ | | Root | $-0.9$ | $-0.4$ |</p>
+<p><strong>Which way does sap flow?</strong> Solve $\Psi_p = \Psi - \Psi_s$ at each end:</p>
+$$\Psi_{p,\text{leaf}} = -0.6 - (-2.0) = 1.4 \text{ MPa}$$
+$$\Psi_{p,\text{root}} = -0.4 - (-0.9) = 0.5 \text{ MPa}$$
+<p>Sap flows from leaf to root, driven by a $0.9$ MPa pressure difference. Notice that the leaf has the <em>lower</em> total water potential, yet sap still moves away from it. Bulk flow inside a sieve tube depends on the pressure gradient.</p>
+<h3 id="problem-solving-application">Problem-Solving Application</h3>
+<p><strong>Scenario:</strong> A strip of bark is removed in a complete ring around a tree trunk (<em>girdling</em>). The leaves stay green, but a swelling forms just above the ring, and the tree dies months later. Why?</p>
+<p><strong>Reasoning:</strong></p>
+<li>Phloem lies in the inner bark, so it was removed. Xylem lies deeper and remains, so water still reaches the leaves.</li>
+<li>Sugar moving down from the leaves is blocked and accumulates above the ring, promoting swelling.</li>
+<li>Roots lose their sugar supply. Once stored starch is exhausted, respiration can no longer meet energy needs, and the roots die. Water uptake then fails, killing the tree.</li>
+<p><strong>Try it:</strong> In early spring, before its leaves open, a sugar maple moves sugar to its buds. Identify the source and sink. The key is that these are roles, not fixed organs: a storage tissue that was a sink in summer can become a source in spring. (In maples, much of this early sugar also travels in the xylem, which is why tapped sap comes largely from wood.)</p>
   </main>
-  <footer class="spl-credit">Generated by SPL &middot; Powered by SPL.py</footer>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch30: Plant Form and Physiology (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
 </div>
 </body>
 </html>

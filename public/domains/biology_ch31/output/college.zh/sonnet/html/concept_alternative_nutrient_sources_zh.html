@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alternative Nutrient Sources | Biology Ch31</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="alternative-nutrient-sources">Alternative Nutrient Sources</h2>
+<p><strong>定義</strong>：多數植物靠光合作用取得有機碳，並由根部自土壤吸收水分與礦物質。有些植物則另闢<strong>替代營養來源</strong>，主要類型如下：</p>
+<li><strong>寄生植物</strong>：以吸器（haustorium）侵入寄主維管束。全寄生者（如菟絲子）幾乎全靠寄主供應養分；半寄生者（如槲寄生）能行光合作用，但向寄主奪取水分與礦物質。</li>
+<li><strong>菌異營植物</strong>（舊稱「腐生植物」，如水晶蘭）：並非直接分解腐植質，而是經由真菌取得有機物。真正的腐生生物是真菌與細菌。</li>
+<li><strong>共生</strong>：豆科植物與根瘤菌互利，細菌固定氮，植物供應醣類；菌根真菌則協助吸收磷。</li>
+<li><strong>附生植物</strong>（如多種蘭花、空氣鳳梨）：僅依附他物生長，通常不奪取養分，靠雨水、落塵與碎屑獲得礦物質。</li>
+<li><strong>食蟲植物</strong>（如豬籠草、捕蠅草）：仍行光合作用，捕蟲主要是為了補充氮與磷。</li>
+<p>固氮的總反應式為：</p>
+$$\mathrm{N_2 + 8H^+ + 8e^- + 16ATP \rightarrow 2NH_3 + H_2 + 16ADP + 16P_i}$$
+<p>可見固氮極耗能量，因此植物提供醣類是一項實質的「成本」。</p>
+<pre class="mermaid">flowchart TD
+    A["觀察某植物"] --> B{"侵入活寄主組織？"}
+    B -->|是| C["寄生"]
+    B -->|否| D{"缺葉綠素並依賴真菌？"}
+    D -->|是| E["菌異營"]
+    D -->|否| F{"會捕捉消化昆蟲？"}
+    F -->|是| G["食蟲"]
+    F -->|否| H{"與微生物互利交換？"}
+    H -->|是| I["共生"]
+    H -->|否| J{"僅附著於其他植物？"}
+    J -->|是| K["附生"]</pre>
+<p><em>圖：依取得養分的方式判斷植物營養適應類型的簡化流程（實際上一種植物可兼具多種類型）。</em></p>
+<p><strong>範例解析</strong>：某植物莖呈橙黃色、幾乎無葉，纏繞番茄並長出突起刺入其莖；番茄生長明顯變差。它屬於哪一類？</p>
+<li>突起刺入活體組織，即為吸器，可判定是寄生。</li>
+<li>葉片退化、缺少明顯綠色，表示光合能力極低。</li>
+<li>寄主生長變差，表示養分被奪取。</li>
+<p>結論：這是菟絲子類的<strong>全寄生植物</strong>（嚴格而言，部分菟絲子仍有微弱光合作用）。</p>
+<p><strong>解題應用</strong>：在缺氮土壤中比較三組豌豆：甲組接種根瘤菌；乙組不接種；丙組不接種但施加硝酸鹽。預測生長結果，並說明丙組的用途。</p>
+<p><em>推理</em>：甲組可經固氮獲得氮，生長應優於乙組；乙組會因缺氮而葉片黃化。丙組若恢復正常，可證明限制生長的因素確實是<strong>氮</strong>。若改在高氮土壤接種，根瘤通常減少，因為直接吸收硝酸鹽比供養細菌更省能量。</p>
+<p>解題時請依序追問：<strong>碳從哪裡來？礦物質從哪裡來？另一方是受益還是受害？</strong> 這三問能有效區分各種營養策略。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch31: Soil and Plant Nutrition (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

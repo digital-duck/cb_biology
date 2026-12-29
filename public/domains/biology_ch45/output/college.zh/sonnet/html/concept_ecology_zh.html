@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecology | Biology Ch45</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="ecology">Ecology</h2>
+<p><strong>生态学</strong>（ecology）是研究生物与其环境之间相互作用的科学。“环境”既包括<strong>非生物因素</strong>（如温度、水分、光照、土壤养分），也包括<strong>生物因素</strong>（如捕食者、竞争者、寄生物和共生伙伴）。生态学的核心问题是：生物为什么分布在某些地方？数量为什么是这么多，又为什么会变化？</p>
+<p>生态学家按由小到大的层次研究这些问题：</p>
+<li><strong>个体</strong>：一只青蛙如何应对干旱？</li>
+<li><strong>种群</strong>：同一区域内同种个体的数量如何变化？</li>
+<li><strong>群落</strong>：同一区域内的不同种群如何相互影响？</li>
+<li><strong>生态系统</strong>：群落与非生物环境之间，能量如何流动、物质如何循环？</li>
+<li><strong>生物圈</strong>：地球上所有生态系统构成的整体。</li>
+<p>解题时，先判断问题属于哪个层次，再找出相关的生物与非生物因素。</p>
+<h3 id="例题-估算种群数量">例题：估算种群数量</h3>
+<p>研究者想知道一个池塘里有多少只龟。第一次捕捉 $M=50$ 只，做标记后放回。一周后第二次捕捉 $C=40$ 只，其中带标记的有 $R=8$ 只。</p>
+<p><strong>标记重捕法</strong>假设：第二次样本中的标记比例近似等于整个种群中的标记比例：</p>
+$$\frac{R}{C}\approx\frac{M}{N}\quad\Rightarrow\quad N\approx\frac{MC}{R}$$
+<p>代入数据：</p>
+$$N\approx\frac{50\times 40}{8}=250$$
+<p>因此，池塘中约有 250 只龟。</p>
+<p>该估算要求两次捕捉之间没有明显的出生、死亡、迁入或迁出，标记不脱落也不影响生存，并且每只个体被捕到的机会相同。</p>
+<h3 id="应用-判断误差方向">应用：判断误差方向</h3>
+<p><strong>问题</strong>：如果龟被捕过一次后学会了躲避陷阱，第二次只捕到 5 只带标记的龟（样本总数仍为 40），估算结果会怎样？</p>
+<p><strong>分析</strong>：</p>
+$$N\approx\frac{50\times 40}{5}=400$$
+<p>躲避行为使标记个体在样本中的比例偏低，公式会误以为“标记个体被大量未标记个体稀释了”，从而<strong>高估</strong>种群数量。改进办法包括换用另一种捕捉方式进行重捕，或采用无需再次捕捉的观察记录法。</p>
+<p><strong>自测</strong>：如果部分标记在第二次捕捉前脱落，估算值会偏高还是偏低？（提示：先判断 $R$ 如何变化。答案：$R$ 偏小，所以 $N$ 偏高。）</p>
+<p>这个例子体现了生态学的基本思路：用样本推断自然界的规律，同时检查生物行为和环境条件是否符合模型假设。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch45: Population and Community Ecology (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

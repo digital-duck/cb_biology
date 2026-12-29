@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sporophyte | Biology Ch32</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="sporophyte">Sporophyte</h2>
+<p><strong>孢子体</strong>（sporophyte）是植物生活史中的多细胞二倍体（$2n$）阶段。它由受精卵经<strong>有丝分裂</strong>发育而来，成熟后在孢子囊中通过<strong>减数分裂</strong>产生单倍体（$n$）孢子。孢子再经有丝分裂长成多细胞的单倍体<strong>配子体</strong>（gametophyte），配子体产生配子，配子结合又形成受精卵。这种二倍体与单倍体多细胞阶段的交替，称为<strong>世代交替</strong>。</p>
+<p>记住一条主线：</p>
+$$\text{受精卵}(2n)\xrightarrow{\text{有丝分裂}}\text{孢子体}(2n)\xrightarrow{\text{减数分裂}}\text{孢子}(n)$$
+<p>不同类群中，孢子体的地位差别很大。苔藓以配子体为主，孢子体依附配子体获得营养；蕨类的孢子体占优势，配子体虽小但能独立生活；种子植物的孢子体高度发达，配子体极度退化，依赖孢子体生存。</p>
+<h3 id="例题">例题</h3>
+<p>豌豆的体细胞含14条染色体（$2n=14$）。求下列细胞的染色体数：受精卵、叶肉细胞、小孢子母细胞、小孢子、精细胞。</p>
+<p><strong>分析：</strong> 先判断每个细胞处于减数分裂之前还是之后。</p>
+<li>受精卵、叶肉细胞、小孢子母细胞都属于孢子体世代，为 $2n=14$。</li>
+<li>小孢子是减数分裂的产物，为 $n=7$。</li>
+<li>精细胞由雄配子体经有丝分裂产生，仍为 $n=7$。</li>
+<p>注意：植物的减数分裂直接产生的是<strong>孢子</strong>，而不是配子，这与动物不同。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某蕨类的一个孢子囊中有16个孢子母细胞，全部正常完成减数分裂。（1）可产生多少个孢子？（2）若亲代孢子体的基因型为 $Aa$，孢子的基因型比例是多少？（3）叶片和由孢子长成的原叶体，分别属于哪个世代？</p>
+<p><strong>解答：</strong></p>
+<li>每个孢子母细胞经减数分裂产生4个孢子，故共有 $16\times4=64$ 个。</li>
+<li>等位基因 $A$ 与 $a$ 在减数分裂中分离，因此 $A:a=1:1$。</li>
+<li>蕨类的大型叶片属于孢子体（$2n$）；原叶体是配子体（$n$）。</li>
+<p><strong>解题技巧：</strong> 判断某个结构属于哪个世代时，不要只看大小或外形，而要追问两点：它从<strong>受精卵</strong>还是<strong>孢子</strong>发育而来？它的细胞是 $2n$ 还是 $n$？例如，花粉粒虽由花产生，却是由小孢子发育成的雄配子体，并不是孢子体的一部分。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch32: Plant Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

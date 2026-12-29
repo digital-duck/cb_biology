@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Endomembrane System | Biology Ch04</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="endomembrane-system">Endomembrane System</h2>
+<p>The <strong>endomembrane system</strong> is the set of connected membranes and membrane-bound compartments in eukaryotic cells that make, modify, sort, and transport proteins and lipids. It includes the nuclear envelope, rough and smooth endoplasmic reticulum (ER), Golgi apparatus, lysosomes, vesicles, and plasma membrane. Its parts are linked either directly (the outer nuclear membrane is continuous with the rough ER) or by vesicles, small membrane sacs that pinch off from one compartment and merge with another. Mitochondria and chloroplasts are not included.</p>
+<pre class="mermaid">flowchart LR
+    N[Nuclear envelope] --- R[Rough ER]
+    R --- S[Smooth ER]
+    R -->|vesicles| G[Golgi apparatus]
+    G --> V[Secretory vesicles]
+    V --> P[Plasma membrane]
+    G --> L[Lysosomes]
+    P -->|material taken in| E[Sorting compartments]
+    E --> L</pre>
+<p><em>Plain lines show direct or closely connected membranes; arrows show transport routes.</em></p>
+<h3 id="worked-example-secreting-insulin">Worked example: secreting insulin</h3>
+<p>Follow insulin through an insulin-producing cell in the pancreas:</p>
+<li><strong>Rough ER:</strong> A ribosome starts building an early form of insulin. A short "address label" at the front of the chain directs the ribosome to the ER, and the growing chain enters the ER's interior. The label is removed, and the protein folds, held in shape by bonds between sulfur atoms.</li>
+<li><strong>Transport:</strong> A vesicle carries this insulin precursor to the Golgi.</li>
+<li><strong>Golgi:</strong> The precursor is sorted into secretory vesicles.</li>
+<li><strong>Secretory vesicle:</strong> Enzymes cut out a middle segment, producing mature insulin.</li>
+<li><strong>Plasma membrane:</strong> When blood glucose rises, the vesicles merge with this membrane and release insulin outside the cell.</li>
+<p>Notice that insulin never crosses a membrane after entering the ER. The space inside a vesicle becomes continuous with the outside of the cell when the two membranes merge.</p>
+<h3 id="problem-solving-application">Problem-solving application</h3>
+<p><strong>Problem:</strong> Researchers briefly give cells radioactive amino acids, then track where the radioactivity goes. In normal cells it appears in the rough ER, then the Golgi, then secretory vesicles, then outside the cell. In mutant cells, it builds up in the rough ER and goes no further. Where is the defect?</p>
+<p><strong>Reasoning:</strong> The label reaches the rough ER, so protein building and ER entry work. It never reaches the Golgi, so the block lies between these compartments. Likely causes include vesicles failing to form at the ER, vesicles failing to merge with the Golgi, or a misfolded protein being held back by the ER's quality checks.</p>
+<p><strong>Distinguishing the causes:</strong> Electron microscope images can help. Few forming vesicles suggests a problem leaving the ER, while a pile of vesicles near the Golgi suggests a merging problem. If only one secreted protein is retained while others move normally, misfolding of that protein is more likely than a general transport failure.</p>
+<p><strong>Try it:</strong> A cell makes digestive enzymes normally but releases them outside instead of delivering them to lysosomes. Which sorting step failed? (Hint: in animal cells, the Golgi attaches a chemical "lysosome tag" to many of these enzymes.)</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch4: Cell Structure (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

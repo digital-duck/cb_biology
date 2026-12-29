@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Viral Classification By Structure | Biology Ch21</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="viral-classification-by-structure">Viral Classification By Structure</h2>
+<p><strong>依結構分類病毒</strong>，是根據病毒顆粒（virion）的構造特徵，以及其遺傳物質的類型來分組。早期系統主要看兩類依據。</p>
+<p><strong>一、核酸類型與結構</strong></p>
+<li>DNA 或 RNA</li>
+<li>單股（ss）或雙股（ds）</li>
+<li>線狀、環狀或分段</li>
+<p><strong>二、衣殼與套膜</strong></p>
+<li>衣殼（capsid）是包住核酸的蛋白質外殼，由重複的次單位（殼粒）組成。</li>
+<li><strong>二十面體</strong>：近似球形，有 20 個三角形面。</li>
+<li><strong>螺旋形</strong>：蛋白質沿核酸盤繞成桿狀或絲狀。</li>
+<li><strong>複合形</strong>：不屬於單純的上述兩型，例如具有頭部與尾部的 T4 噬菌體。</li>
+<li><strong>套膜</strong>（envelope）是取自宿主膜、嵌有病毒蛋白的脂雙層。有套膜者稱為套膜病毒，沒有者稱為裸露病毒。</li>
+<p>結構分類描述的是「長什麼樣子」，不一定反映演化親緣。現行分類已大量採用基因體序列比較。</p>
+<h3 id="實例演練">實例演練</h3>
+<p><strong>題目：</strong> 某病毒具雙股線狀 DNA、二十面體衣殼，沒有套膜。請分類並推論其特性。</p>
+<p><strong>解析：</strong></p>
+<li>核酸：dsDNA，線狀。</li>
+<li>衣殼：二十面體。</li>
+<li>外層：無套膜，屬裸露病毒。</li>
+<li>比對：腺病毒（adenovirus）符合以上特徵。</li>
+<li>推論：它不依賴脂質膜進行感染，因此對酒精及清潔劑的抵抗力通常比套膜病毒強。</li>
+<h3 id="解題應用">解題應用</h3>
+<p><strong>情境：</strong> 實驗室取得未知病毒 X 與 Y，結果如下：</p>
+<p>| 測試 | X | Y | |---|---|---| | 乙醚（溶解脂質）處理後的感染力 | 喪失 | 保留 | | 核酸經 DNase 處理 | 不分解 | 分解 | | 核酸經 RNase 處理 | 分解 | 不分解 | | 電子顯微鏡觀察 | 外膜內有螺旋形核殼 | 二十面體，無外膜 |</p>
+<p><strong>推理步驟：</strong></p>
+<li><strong>判斷套膜：</strong> X 經乙醚處理後失去感染力，且可見外膜，故有套膜。Y 則為裸露病毒。</li>
+<li><strong>判斷核酸：</strong> 能被 RNase 分解的是 RNA，能被 DNase 分解的是 DNA。因此 X 為 RNA 病毒，Y 為 DNA 病毒。</li>
+<li><strong>整合結果：</strong> X 是有套膜的螺旋形 RNA 病毒，流感病毒即屬此類。Y 是裸露的二十面體 DNA 病毒。</li>
+<li><strong>檢查限制：</strong> 酵素測試只能分辨 DNA 與 RNA，不足以確定單股或雙股，也無法鑑定病毒種類。還需鹼基組成分析或定序。</li>
+<p><strong>防疫延伸：</strong> 若只能選擇一種消毒策略，不能假設酒精對 Y 同樣有效。應選用經證實可對抗裸露病毒的消毒劑，例如適當濃度的含氯漂白水。</p>
+<p><strong>解題口訣：</strong> 先問「是什麼核酸」，再問「衣殼什麼形狀」，最後問「有沒有套膜」。</p>
+<pre class="mermaid">flowchart TD
+    A["未知病毒"] --> B["核酸類型與股數"]
+    B --> C["衣殼形狀：二十面體、螺旋形、複合形"]
+    C --> D{"有套膜嗎？"}
+    D -->|有| E["套膜病毒：通常易被脂溶劑破壞"]
+    D -->|無| F["裸露病毒：通常較耐脂溶劑"]</pre>
+<p><em>圖：依核酸、衣殼與套膜逐步分類病毒的流程。</em></p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch21: Viruses (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

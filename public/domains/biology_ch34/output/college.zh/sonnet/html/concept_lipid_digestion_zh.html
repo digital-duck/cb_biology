@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lipid Digestion | Biology Ch34</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="lipid-digestion">Lipid Digestion</h2>
+<p><strong>脂质消化</strong>是把食物中的大脂肪滴（主要成分为甘油三酯）分解为可吸收小分子的过程，主要发生在小肠，分两步协同完成：</p>
+<li><strong>乳化</strong>：肝脏合成、胆囊储存的胆汁盐具有两亲性，疏水面贴住脂肪，亲水面朝向水。在肠道蠕动的搅拌下，大油滴被分散成许多小液滴。这是物理变化，化学键没有断裂。</li>
+<li><strong>酶解</strong>：胰脂肪酶在油水界面上水解甘油三酯 1 位和 3 位的酯键，需要辅脂酶帮助它锚定在被胆汁盐覆盖的液滴表面：</li>
+$$\text{甘油三酯} + 2\,\text{H}_2\text{O} \xrightarrow{\text{胰脂肪酶}} \text{2-单酰甘油} + 2\,\text{脂肪酸}$$
+<p>产物与胆汁盐组成<strong>微胶粒</strong>，被运送到小肠上皮表面后吸收。在上皮细胞内，长链脂肪酸和单酰甘油重新合成甘油三酯，包装成<strong>乳糜微粒</strong>进入淋巴。</p>
+<pre class="mermaid">flowchart LR
+    A["大脂肪滴"] -->|"胆汁盐乳化"| B["小脂肪滴"]
+    B -->|"胰脂肪酶与辅脂酶"| C["脂肪酸和单酰甘油"]
+    C -->|"胆汁盐包裹"| D["微胶粒"]
+    D -->|"释放产物"| E["小肠上皮细胞"]
+    E -->|"重新酯化并包装"| F["乳糜微粒"]
+    F --> G["淋巴系统"]</pre>
+<p><em>图示：脂质从大油滴到进入淋巴系统的消化与吸收路径。</em></p>
+<h3 id="例题">例题</h3>
+<p><strong>问题</strong>：一个直径 $100\ \mu\text{m}$ 的油滴被乳化成直径 $1\ \mu\text{m}$ 的小液滴。总表面积变为原来的几倍？这有什么意义？</p>
+<p><strong>解</strong>：乳化前后总体积不变，因此小液滴数目为</p>
+$$n=\left(\frac{100}{1}\right)^3=10^6$$
+<p>球的表面积与直径的平方成正比，所以</p>
+$$\frac{A_后}{A_前}=10^6\times\left(\frac{1}{100}\right)^2=100$$
+<p>总表面积增大到原来的 <strong>100 倍</strong>。胰脂肪酶只能在界面上起作用，因此在酶量充足时，可接触的底物增多，消化速率显著提高。</p>
+<h3 id="问题解决应用">问题解决应用</h3>
+<p><strong>情境</strong>：某患者胆总管被结石完全堵塞，但胰液仍能正常进入小肠。进食高脂餐后出现脂肪泻。为什么有脂肪酶仍消化不良？</p>
+<p><strong>分析思路</strong>：</p>
+<li><strong>找缺失环节</strong>：胆汁无法进入小肠，缺少胆汁盐。</li>
+<li><strong>推断对消化的影响</strong>：乳化不足，油水界面面积小，酶解变慢（但并非完全停止）。</li>
+<li><strong>推断对吸收的影响</strong>：微胶粒难以形成，长链脂肪酸和单酰甘油难以到达上皮表面。</li>
+<li><strong>推断连带后果</strong>：脂溶性维生素 A、D、E、K 吸收减少；维生素 K 不足可导致凝血障碍。</li>
+<p><strong>自测</strong>：如果胆汁正常而胰脂肪酶缺乏，粪便中增多的脂质主要是甘油三酯还是脂肪酸？（提示：判断哪一步受阻。答案：主要是甘油三酯，不过肠道细菌可将其中一部分水解。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch34: Animal Nutrition and the Digestive System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

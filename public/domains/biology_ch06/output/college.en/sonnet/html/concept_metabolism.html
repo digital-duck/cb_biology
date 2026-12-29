@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metabolism | Biology Ch06</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="metabolism">Metabolism</h2>
+<p><strong>Metabolism</strong> is the sum of all chemical reactions that take place inside a cell. These reactions are organized into <strong>pathways</strong>, sequences in which each product becomes the next reactant and a specific enzyme catalyzes each step. Pathways fall into two broad categories:</p>
+<li><strong>Catabolism</strong> breaks larger molecules into smaller ones and releases energy. Cellular respiration is an example.</li>
+<li><strong>Anabolism</strong> builds larger molecules from smaller ones and requires energy. Protein synthesis is an example.</li>
+<p>The two are linked mainly by <strong>ATP</strong> and by electron carriers. Catabolism captures energy in ATP and reduced carriers such as NADH, while anabolism spends ATP and reducing power, often as NADPH.</p>
+<h3 id="worked-example-how-efficient-is-respiration">Worked example: How efficient is respiration?</h3>
+<p>The overall catabolism of glucose is</p>
+$$\mathrm{C_6H_{12}O_6 + 6\,O_2 \rightarrow 6\,CO_2 + 6\,H_2O} \qquad \Delta G^{\circ\prime} \approx -2870\ \text{kJ/mol}$$
+<p>A typical eukaryotic cell makes about 30 ATP per glucose, and each ATP requires about $30.5$ kJ/mol under standard conditions. What fraction of the released energy is captured?</p>
+$$\text{Efficiency} = \frac{30 \times 30.5}{2870} \approx 0.32$$
+<p>About 32% is stored in ATP. Most of the rest is released as heat, which helps warm your body. Actual values inside cells differ because concentrations are not at standard conditions.</p>
+<h3 id="problem-solving-application-can-atp-drive-this-reaction">Problem-solving application: Can ATP drive this reaction?</h3>
+<p>A cell must make the amino acid glutamine, an anabolic task:</p>
+$$\text{glutamate} + \mathrm{NH_3} \rightarrow \text{glutamine} + \mathrm{H_2O} \qquad \Delta G^{\circ\prime} = +14.2\ \text{kJ/mol}$$
+<p><strong>Step 1: Interpret the sign.</strong> A positive $\Delta G^{\circ\prime}$ means the reaction is not spontaneous under standard conditions.</p>
+<p><strong>Step 2: Couple it to ATP hydrolysis</strong>, which has $\Delta G^{\circ\prime} = -30.5$ kJ/mol.</p>
+<p><strong>Step 3: Add the free energy changes.</strong></p>
+$$\Delta G^{\circ\prime}_{\text{net}} = +14.2 + (-30.5) = -16.3\ \text{kJ/mol}$$
+<p>The coupled process is spontaneous.</p>
+<p><strong>Step 4: Identify the mechanism.</strong> Adding the numbers works only if the reactions share an intermediate. Here, the enzyme glutamine synthetase transfers a phosphate from ATP to glutamate. Ammonia then displaces that phosphate, forming glutamine. If ATP were simply hydrolyzed nearby, its energy would be lost as heat.</p>
+<p><strong>Try it:</strong> A reaction has $\Delta G^{\circ\prime} = +42$ kJ/mol. Is one ATP enough? No, because $42 - 30.5 = +11.5$ kJ/mol. Coupling to two ATP hydrolyses gives $42 - 61 = -19$ kJ/mol, which is favorable.</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch6: Metabolism (Level: College &middot; Language: EN &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

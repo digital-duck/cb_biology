@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromosome | Biology Ch10</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromosome">Chromosome</h2>
+<p><strong>染色体（chromosome）</strong>是细胞内携带遗传信息的包装结构，由一条DNA分子及与之结合的蛋白质组成。原核生物通常只有一条环状DNA，位于拟核区（也有例外，如霍乱弧菌有两条染色体）。真核生物则有多条线状染色体，DNA缠绕在<strong>组蛋白</strong>上形成核小体，再进一步折叠压缩。</p>
+<p>包装的必要性可以用数字说明。人体二倍体细胞约有 $6.4\times10^{9}$ 个碱基对，每个碱基对长约 $0.34\ \text{nm}$，总长度为</p>
+$$6.4\times10^{9}\times0.34\ \text{nm}\approx2.2\ \text{m}$$
+<p>而细胞核直径通常只有约 $6\ \mu\text{m}$。</p>
+<p>计数时要分清几个概念。<strong>同源染色体</strong>是分别来自父方和母方的一对染色体，基因位置相同，但等位基因可能不同。<strong>姐妹染色单体</strong>是一条染色体复制后形成的两份拷贝，由着丝粒相连。计数规则是：<strong>染色体数等于独立着丝粒数</strong>。</p>
+<h3 id="例题">例题</h3>
+<p>人的体细胞 $2n=46$。求有丝分裂各阶段一个细胞中的染色体数和核DNA分子数。</p>
+<p>| 阶段 | 染色体数 | DNA分子数 | |---|---|---| | G₁期 | 46 | 46 | | G₂期至中期 | 46 | 92 | | 后期 | 92 | 92 | | 每个子细胞 | 46 | 46 |</p>
+<p>关键在于：S期使DNA加倍，但染色体数不变；后期着丝粒分开，每条染色单体才算作独立的染色体。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong>某动物 $2n=8$。(1) 减数第一次分裂中期有多少条染色单体？(2) 不考虑交换，一个个体可产生多少种染色体组合的配子？(3) 若某一对同源染色体在减数第一次分裂时未分离，配子的染色体数是多少？</p>
+<p><strong>分析与解答：</strong></p>
+<li>此时8条染色体均已复制，所以有 $8\times2=16$ 条染色单体。</li>
+<li>$n=4$，每对同源染色体独立分配，各有2种可能，因此共有 $2^4=16$ 种。</li>
+<li>一个次级性母细胞多得到一条染色体，另一个少一条。减数第二次分裂正常进行时，四个配子的染色体数为 <strong>5、5、3、3</strong>，全部异常。</li>
+<p><strong>解题策略：</strong>先确定 $n$，再判断DNA是否已复制，最后看分开的是同源染色体（减数第一次分裂）还是姐妹染色单体（有丝分裂或减数第二次分裂）。</p>
+<p><strong>自测：</strong>若不分离发生在减数第二次分裂，且只涉及一个次级性母细胞中的一条染色体，结果如何？（答案：5、3、4、4，即一半配子正常。）</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch10: Cell Reproduction (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

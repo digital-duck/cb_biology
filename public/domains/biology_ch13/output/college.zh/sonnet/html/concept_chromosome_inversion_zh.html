@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chromosome Inversion | Biology Ch13</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="chromosome-inversion">Chromosome Inversion</h2>
+<p><strong>染色体倒位</strong>（chromosome inversion）是一种结构变异：染色体发生两处断裂，中间片段旋转 180° 后重新接回原处。按倒位片段是否包含着丝粒，可分为两类：</p>
+<li><strong>臂内倒位</strong>（paracentric）：两个断点在同一条臂上，不含着丝粒，臂长比不变。</li>
+<li><strong>臂间倒位</strong>（pericentric）：两个断点分别在两条臂上，包含着丝粒，臂长比可能改变。</li>
+<p>倒位通常不增减遗传物质，所以携带者往往表型正常。但如果断点破坏了某个基因或其调控区，仍可能致病。</p>
+<h3 id="例题">例题</h3>
+<p>正常染色体的基因顺序为 ABC●DEFGH（● 表示着丝粒）。判断下列倒位的类型。</p>
+<li><strong>ABC●DGFEH</strong>：EFG 段颠倒，不含着丝粒，属于臂内倒位。</li>
+<li><strong>ADcentric●CBEFGH</strong> 可简写为 <strong>AD●CBEFGH</strong>：BC●D 段颠倒，包含着丝粒，属于臂间倒位。</li>
+<p>再看臂长。设某染色体短臂长 30 个单位，长臂长 70 个单位，两个断点分别距着丝粒 10（短臂）和 40（长臂）个单位。倒位后，原长臂上的 40 个单位换到了短臂一侧：</p>
+$$p' = (30-10)+40 = 60,\qquad q' = 100-60 = 40$$
+<p>原来的短臂反而成了较长的臂，这种变化在核型分析中可以观察到。</p>
+<h3 id="解题应用">解题应用</h3>
+<p><strong>问题：</strong> 某植物是臂内倒位杂合体。若 40% 的减数分裂细胞在倒位区段内发生一次单交换，预期有多少花粉败育？</p>
+<p><strong>分析：</strong></p>
+<li>同源染色体配对时形成<strong>倒位环</strong>。</li>
+<li>环内一次单交换涉及四条染色单体中的两条，产物为：1 条正常、1 条倒位、1 条双着丝粒、1 条无着丝粒。</li>
+<li>双着丝粒染色体在后期被拉成“染色体桥”并断裂，无着丝粒片段则会丢失。因此得到这两类产物的配子通常因基因缺失而死亡。</li>
+<li>所以每个发生交换的细胞有一半配子败育：</li>
+$$0.40 \times \tfrac{1}{2} = 0.20$$
+<p><strong>答案：</strong> 约 20% 的花粉败育。</p>
+<p>存活的配子中几乎检测不到该区段的单交换重组体，因此倒位常被称为“交换抑制因子”。实际上，交换仍然发生，只是重组产物无法存活。</p>
+<p><strong>举一反三：</strong> 臂间倒位杂合体发生同样的单交换时，两条重组染色单体各有一个着丝粒，但都带有重复和缺失。因此不会形成染色体桥，却同样会产生不育配子。如果显微镜下看到后期桥和无着丝粒片段，就应优先考虑臂内倒位。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch13: Modern Understandings of Inheritance (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>

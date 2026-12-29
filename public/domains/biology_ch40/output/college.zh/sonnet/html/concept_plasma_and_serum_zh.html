@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plasma And Serum | Biology Ch40</title>
+<script>
+MathJax = {
+  tex: { inlineMath: [['$','$'],['\\(','\\)']], displayMath: [['$$','$$'],['\\[','\\]']] },
+  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" async></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({ startOnLoad: true, theme: 'neutral' });</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:#fafaf8;color:#1a1a1a;line-height:1.7}
+h2{font-size:1.45rem;color:#1e3a5f;margin-bottom:12px}
+h3{font-size:1.1rem;color:#2e4a7f;margin:20px 0 8px}
+h4{font-size:1rem;color:#3a5a8f;margin:16px 0 6px}
+p{margin-bottom:16px;font-size:1rem}
+li{margin-bottom:6px;margin-left:24px;font-size:1rem}
+pre{background:#f4f4f0;border:1px solid #d8d8d0;border-radius:6px;
+    padding:16px 20px;overflow-x:auto;margin:16px 0}
+code{font-family:Menlo,Consolas,monospace;font-size:.87em}
+p code{background:#f0f0ea;padding:1px 4px;border-radius:3px}
+footer.spl-credit{margin-top:32px;padding-top:16px;border-top:1px solid #e0e0d8;
+      font-family:system-ui,sans-serif;font-size:.78rem;color:#999;text-align:center}
+footer.spl-credit a{color:#2563eb;text-decoration:none}
+footer.spl-credit span{display:block}
+footer.spl-credit .spl-credit__meta{margin-bottom:4px}
+.cb-figure{margin:24px 0;text-align:center}
+.cb-figure img{max-width:100%;height:auto;border:1px solid #e0e0d8;border-radius:6px}
+figcaption{font-size:.82rem;color:#666;margin-top:8px;font-style:italic;text-align:center}
+pre.mermaid{background:none;border:none;padding:0;overflow:visible;margin:16px 0}
+.page{max-width:780px;margin:0 auto;padding:40px 32px}
+section{margin-bottom:48px;border-top:1px solid #e0e0d8;padding-top:36px}
+section:first-of-type{border-top:none;padding-top:0}
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <h2 id="plasma-and-serum">Plasma And Serum</h2>
+<p><strong>血浆</strong>（plasma）是血液的液体成分，约占全血体积的55%。其中约90%是水，其余为蛋白质（白蛋白、球蛋白、纤维蛋白原等）、电解质、葡萄糖、激素和代谢废物。<strong>血清</strong>（serum）是血液凝固后分离出的液体。常说“血清是去除了凝血因子的血浆”，更准确地说，是纤维蛋白原已转变为纤维蛋白并留在血块中，部分其他凝血因子也被消耗，但并非所有凝血因子都消失。</p>
+<p>两者的区别源于制备方法：</p>
+<li><strong>血浆</strong>：采血管中加抗凝剂，混匀后直接离心。</li>
+<li><strong>血清</strong>：采血管中不加抗凝剂，待血液凝固后再离心。</li>
+<h3 id="例题">例题</h3>
+<p><strong>问题：</strong> 某人的血样为5.0 mL，血细胞比容（红细胞占全血体积的比例）为0.45。(1) 最多约含多少血浆？(2) 若测得血浆总蛋白为72 g/L，同一人的血清总蛋白为69 g/L，差值说明什么？</p>
+<p><strong>解：</strong></p>
+<p>(1) 忽略体积很小的白细胞和血小板层：</p>
+$$V_{\text{血浆}} \approx 5.0\ \text{mL} \times (1-0.45) = 2.75\ \text{mL}$$
+<p>实际操作中无法全部吸出，可用量会更少。</p>
+<p>(2) 差值为 $72-69=3\ \text{g/L}$，主要来自凝血时被移除的纤维蛋白原。</p>
+<h3 id="解题应用">解题应用</h3>
+<p>选择血浆还是血清，取决于要测什么。分析时可依次问两个问题：<strong>目标物质会被凝血消耗吗？添加剂会干扰测定吗？</strong></p>
+<p>| 检测任务 | 合适样本 | 理由 | |---|---|---| | 纤维蛋白原或凝血时间 | 柠檬酸钠血浆 | 保留凝血因子；柠檬酸根结合 $\text{Ca}^{2+}$ 的作用可通过补钙逆转 | | 抗体检测 | 通常用血清 | 抗体保留在液体中，且无纤维蛋白凝块干扰 | | 急诊生化 | 肝素血浆 | 无需等待凝血，出结果更快 |</p>
+<p><strong>情境分析：</strong> 一份样本显示血钾异常高、血钙接近零，但患者没有任何症状。原因可能是什么？</p>
+<p><strong>推理：</strong> 常用抗凝剂 EDTA 通常以钾盐形式加入，并能螯合 $\text{Ca}^{2+}$。钾升高与钙降低同时出现，强烈提示样本被 EDTA 污染，应重新采血，而不是立即治疗患者。</p>
+<p>另需注意，凝血过程中血小板会释放钾，因此血清钾通常略高于血浆钾。比较同一患者的历次结果时，应确认样本类型一致。</p>
+  </main>
+  <footer class="spl-credit"><span class="spl-credit__meta">Biology 2e Ch40: The Circulatory System (Level: College &middot; Language: ZH &middot; Model: sonnet)</span><span class="spl-credit__powered">Generated and Powered by <a href="https://github.com/digital-duck/SPL.py" target="_blank" rel="noopener">SPL</a></span></footer>
+</div>
+</body>
+</html>
